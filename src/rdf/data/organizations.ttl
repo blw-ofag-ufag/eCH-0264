@@ -1,0 +1,224 @@
+# ==============================================================================
+# ORGANISATIONEN
+# ==============================================================================
+#
+# Herausgeberinnen von Kontrollpunkten im landwirtschaftlichen Kontrollwesen:
+# die drei Bundesämter, deren Kontrollrubriken in Acontrol geführt werden, und
+# die Label-Organisationen, deren Kontrollpunkte auf Agricheck/LINDAS
+# publiziert sind (Bereich «Labels»).
+#
+# Identität: Jede Organisation hat eine UID (Unternehmens-Identifikationsnummer,
+# UIDG SR 431.03). Das UID-Register des BFS (https://www.uid.admin.ch) ist die
+# Single Source of Truth für Name, Adresse und Rechtsform; die Angaben sind von
+# dort übernommen (Stand 10.11.2026). Mehrsprachige Namen, Kurznamen und
+# Verweise auf andere Register kommen hinzu.
+#
+# IRI: https://agriculture.ld.admin.ch/inspections/organization/{uuid}
+# Die UUID ist eine UUIDv5 (Namespace URL) über
+# "https://agriculture.ld.admin.ch/inspections/organization/{UID}", also aus
+# der UID reproduzierbar, ohne dass die UID Teil der IRI ist.
+
+@prefix organization:    <https://agriculture.ld.admin.ch/inspections/organization/> .
+@prefix org:             <https://register.ld.admin.ch/opendataswiss/org/> .
+@prefix schema:          <http://schema.org/> .
+@prefix wikidata:        <http://www.wikidata.org/entity/> .
+@prefix xsd:             <http://www.w3.org/2001/XMLSchema#> .
+
+# ==============================================================================
+# BUND
+# ==============================================================================
+
+organization:abd289cb-3c63-57a9-b502-7458df457e04 a schema:GovernmentOrganization ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "UID" ;
+        schema:value "CHE-113.614.519"
+    ] ;
+    schema:legalName "Bundesamt für Landwirtschaft BLW"@de ;
+    schema:name "Bundesamt für Landwirtschaft"@de,
+        "Office fédéral de l'agriculture"@fr,
+        "Ufficio federale dell'agricoltura"@it,
+        "Federal Office for Agriculture"@en ;
+    schema:alternateName "BLW"@de, "OFAG"@fr, "UFAG"@it, "FOAG"@en ;
+    schema:address [
+        a schema:PostalAddress ;
+        schema:streetAddress "Schwarzenburgstrasse 165" ;
+        schema:postalCode "3008" ;
+        schema:addressLocality "Bern" ;
+        schema:addressCountry "CH"
+    ] ;
+    schema:url <https://www.blw.admin.ch/> ;
+    schema:email "info@blw.admin.ch" ;
+    schema:sameAs org:blw-ofag-ufag ,
+        <https://fedlex.data.admin.ch/vocabulary/legal-institution/9> .
+
+organization:da9950a8-bece-50d0-a702-ce529326e218 a schema:GovernmentOrganization ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "UID" ;
+        schema:value "CHE-403.244.345"
+    ] ;
+    schema:legalName "Bundesamt für Lebensmittelsicherheit und Veterinärwesen BLV"@de,
+        "Office fédéral de la sécurité alimentaire et des affaires vétérinaires OSAV"@fr,
+        "Ufficio federale della sicurezza alimentare e di veterinaria USAV"@it ;
+    schema:name "Bundesamt für Lebensmittelsicherheit und Veterinärwesen"@de,
+        "Office fédéral de la sécurité alimentaire et des affaires vétérinaires"@fr,
+        "Ufficio federale della sicurezza alimentare e di veterinaria"@it,
+        "Federal Food Safety and Veterinary Office"@en ;
+    schema:alternateName "BLV"@de, "OSAV"@fr, "USAV"@it, "FSVO"@en ;
+    schema:address [
+        a schema:PostalAddress ;
+        schema:streetAddress "Schwarzenburgstrasse 155" ;
+        schema:postalCode "3097" ;
+        schema:addressLocality "Liebefeld" ;
+        schema:addressCountry "CH"
+    ] ;
+    schema:url <https://www.blv.admin.ch/> ;
+    schema:sameAs wikidata:Q1005501 ,
+        <https://fedlex.data.admin.ch/vocabulary/legal-institution/209> ,
+        <https://www.staatskalender.admin.ch/organization/10008671> .
+
+organization:f86a274a-ba0b-580a-ac7f-46c672a1f390 a schema:GovernmentOrganization ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "UID" ;
+        schema:value "CHE-449.312.098"
+    ] ;
+    schema:legalName "Bundesamt für Umwelt (BAFU)"@de,
+        "Office fédéral de l'environnement (OFEV)"@fr,
+        "Ufficio federale dell'ambiente (UFAM)"@it ;
+    schema:name "Bundesamt für Umwelt"@de,
+        "Office fédéral de l'environnement"@fr,
+        "Ufficio federale dell'ambiente"@it,
+        "Federal Office for the Environment"@en ;
+    schema:alternateName "BAFU"@de, "OFEV"@fr, "UFAM"@it, "FOEN"@en ;
+    schema:address [
+        a schema:PostalAddress ;
+        schema:streetAddress "Worblentalstrasse 68" ;
+        schema:postalCode "3063" ;
+        schema:addressLocality "Ittigen" ;
+        schema:addressCountry "CH"
+    ] ;
+    schema:url <https://www.bafu.admin.ch/> .
+
+# ==============================================================================
+# LABEL-ORGANISATIONEN
+# ==============================================================================
+
+organization:8d6e24cd-5bf9-5824-a080-874c13d9723f a schema:Organization ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "UID" ;
+        schema:value "CHE-106.506.215"
+    ] ;
+    schema:legalName "Bio Suisse, Vereinigung Schweizer Biolandbau-Organisationen"@de,
+        "Bio Suisse, Associazione svizzera delle organizzazioni per l'agricoltura biologica"@it,
+        "Bio Suisse, Uniun svizra da las organisaziuns d'agricultura biologica"@rm ;
+    schema:name "Bio Suisse"@de, "Bio Suisse"@fr, "Bio Suisse"@it ;
+    schema:address [
+        a schema:PostalAddress ;
+        schema:streetAddress "Peter Merian-Strasse 34" ;
+        schema:postalCode "4052" ;
+        schema:addressLocality "Basel" ;
+        schema:addressCountry "CH"
+    ] ;
+    schema:foundingDate "1981-09-01"^^xsd:date ;
+    schema:url <https://www.bio-suisse.ch/> .
+
+organization:9575d36f-42f0-56c0-819f-61e9c73f5108 a schema:Organization ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "UID" ;
+        schema:value "CHE-110.013.660"
+    ] ;
+    schema:legalName "Schweizerische Vereinigung integriert produzierender Bauern und Bäuerinnen (IP-SUISSE)"@de ;
+    schema:name "IP-SUISSE"@de, "IP-SUISSE"@fr, "IP-SUISSE"@it ;
+    schema:address [
+        a schema:PostalAddress ;
+        schema:streetAddress "Molkereistrasse 21" ;
+        schema:postalCode "3052" ;
+        schema:addressLocality "Zollikofen" ;
+        schema:addressCountry "CH"
+    ] ;
+    schema:url <https://www.ipsuisse.ch/> .
+
+organization:44bc823f-d365-5659-84b8-50ecdd093924 a schema:Organization ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "UID" ;
+        schema:value "CHE-112.017.108"
+    ] ;
+    schema:legalName "Mutterkuh Schweiz"@de,
+        "Vache mère Suisse"@fr,
+        "Vacca madre Svizzera"@it,
+        "Vatga mamma Svizra"@rm ;
+    schema:name "Mutterkuh Schweiz"@de,
+        "Vache mère Suisse"@fr,
+        "Vacca madre Svizzera"@it ;
+    schema:address [
+        a schema:PostalAddress ;
+        schema:streetAddress "Gass 10" ;
+        schema:postalCode "5242" ;
+        schema:addressLocality "Lupfig" ;
+        schema:addressCountry "CH"
+    ] ;
+    schema:url <https://www.mutterkuh.ch/> .
+
+organization:caa6d8d6-184c-5324-8152-07be7865b020 a schema:Organization ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "UID" ;
+        schema:value "CHE-108.088.677"
+    ] ;
+    schema:legalName "Schweizer Bauernverband (SBV)"@de,
+        "Union Suisse des Paysans (USP)"@fr,
+        "Unione Svizzera dei Contadini (USC)"@it,
+        "Uniun Purila Svizra (UPS)"@rm ;
+    schema:name "Schweizer Bauernverband"@de,
+        "Union Suisse des Paysans"@fr,
+        "Unione Svizzera dei Contadini"@it,
+        "Swiss Farmers' Union"@en ;
+    schema:alternateName "SBV"@de, "USP"@fr, "USC"@it ;
+    schema:address [
+        a schema:PostalAddress ;
+        schema:streetAddress "Laurstrasse 10" ;
+        schema:postalCode "5200" ;
+        schema:addressLocality "Brugg" ;
+        schema:addressCountry "CH"
+    ] ;
+    schema:url <https://www.sbv-usp.ch/> .
+
+organization:b797174c-e172-53b2-831a-b0f31ffa4c63 a schema:Organization ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "UID" ;
+        schema:value "CHE-100.777.483"
+    ] ;
+    schema:legalName "Agro-Marketing Suisse (AMS)"@de ;
+    schema:name "Agro-Marketing Suisse"@de, "Agro-Marketing Suisse"@fr, "Agro-Marketing Suisse"@it ;
+    schema:alternateName "AMS"@de, "AMS"@fr, "AMS"@it ;
+    schema:address [
+        a schema:PostalAddress ;
+        schema:streetAddress "Laubeggstrasse 68" ;
+        schema:postalCode "3006" ;
+        schema:addressLocality "Bern" ;
+        schema:addressCountry "CH"
+    ] ;
+    schema:url <https://www.suissegarantie.ch/> .
+
+organization:f74498d5-7a3a-5486-9e79-e36ab0ca080a a schema:Organization ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "UID" ;
+        schema:value "CHE-114.817.870"
+    ] ;
+    schema:legalName "Verein SwissGAP"@de ;
+    schema:name "SwissGAP"@de, "SwissGAP"@fr, "SwissGAP"@it ;
+    schema:address [
+        a schema:PostalAddress ;
+        schema:streetAddress "Belpstrasse 26" ;
+        schema:postalCode "3007" ;
+        schema:addressLocality "Bern" ;
+        schema:addressCountry "CH"
+    ] ;
+    schema:url <https://www.swissgap.ch/> .

@@ -19,6 +19,12 @@
 @prefix certstatus:      <https://agriculture.ld.admin.ch/eCH-0264/1/certificate-status/> .
 @prefix example:         <https://agriculture.ld.admin.ch/eCH-0264/1/example/> .
 
+# Instance namespaces (data of the inspection domain). The eCH-0264 namespace
+# above is reserved for classes, properties and shapes; instances live under
+# https://agriculture.ld.admin.ch/inspections/{class}/{uuid}.
+@prefix organization:    <https://agriculture.ld.admin.ch/inspections/organization/> .
+@prefix document:        <https://agriculture.ld.admin.ch/inspections/document/> .
+
 # LINDAS-specific namespaces/qnames
 @prefix org:             <https://register.ld.admin.ch/opendataswiss/org/> .
 @prefix cube:            <https://cube.link/> .
