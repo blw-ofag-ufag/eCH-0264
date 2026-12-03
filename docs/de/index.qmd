@@ -232,19 +232,61 @@ Damit das Glossar verlässlich bleibt, wird folgende Governance umgesetzt:
 - **Versionierung:** Das Glossar wird nach Semantic Versioning versioniert. Nur eine inkompatible Änderung erhöht die Hauptversion und damit den Namensraum (`https://agriculture.ld.admin.ch/eCH-0264/1/`).
 - **Jahreszyklus:** Änderungen am Glossar werden auf die jährliche Veröffentlichung der öffentlich-rechtlichen Kontrollpunkte im Herbst abgestimmt.
 
-# Logisches Datenmodell {#sec-data-model}
+# Datenmodell {#sec-data-model}
 
 ::: {.callout-note title="In Erarbeitung"}
-Das logische Datenmodell ist noch in Erarbeitung, es wird in einer späteren Version ergänzt.
+Das Datenmodell ist noch in Erarbeitung. Dieses Kapitel beschreibt es auf konzeptioneller Ebene. Die technische Umsetzung mit Klassen, Attributen und Kardinalitäten wird in einer späteren Version ergänzt.
 :::
 
-Das logische Datenmodell beschreibt die Geschäftsobjekte des landwirtschaftlichen Kontrollwesens, ihre Merkmale und Beziehungen sowie die zugehörigen Codelisten.
+Das Datenmodell beschreibt die Geschäftsobjekte des landwirtschaftlichen Kontrollwesens und ihre Beziehungen.
 Es baut auf den Begriffen des Fachglossars (@sec-glossary) auf und leitet sich aus den Anwendungsfällen und Bedürfnissen der Akteure ab (@sec-use-cases).
 Damit soll es insbesondere die heutigen Einschränkungen der Kontrolldaten (@sec-limitations) adressieren, etwa die fehlende Unterscheidung zwischen kontrollierten und nicht kontrollierten Kontrollpunkten.
 
-Das Datenmodell legt fest, welche Objekte und Merkmale für den Austausch von Kontrolldaten benötigt werden und was sie bedeuten.
+Das Datenmodell legt fest, welche Objekte für den Austausch von Kontrolldaten benötigt werden und was sie bedeuten.
 Es schreibt nicht vor, wie einzelne Systeme ihre Daten intern speichern.
-Wie die heutigen Kontrolldaten soll es keine Stammdaten von Betrieben und Personen enthalten, sondern auf diese über Identifikatoren verweisen (@sec-inspection-data).
+
+## Grundprinzipien {#sec-principles}
+
+Das Datenmodell beruht auf vier Prinzipien:
+
+1. **Trennung von Referenz- und Transaktionsdaten.** Referenzdaten beschreiben, *was* kontrolliert wird: Rechtsgrundlagen, Anforderungen und Kontrollpunkte. Sie ändern sich selten und gelten für viele Kontrollen. Transaktionsdaten beschreiben, *was bei einer Kontrolle festgestellt wurde*: die Kontrolle selbst, ihre Beobachtungen, Mängel und Massnahmen.
+2. **Verweise statt Stammdaten.** Wie die heutigen Kontrolldaten (@sec-inspection-data) enthält das Datenmodell keine Stammdaten von Betrieben, Personen und Organisationen. Es verweist über Identifikatoren auf die Stammdaten der zuständigen Systeme.
+3. **Rückverfolgbarkeit bis zur Rechtsgrundlage.** Jeder Kontrollpunkt prüft eine Anforderung, und jede Anforderung ist aus einer Textstelle eines Dokuments abgeleitet. So lässt sich zu jeder Beobachtung nachvollziehen, auf welcher Rechtsgrundlage oder Richtlinie sie beruht.
+4. **Beobachtungen statt nur Mängel.** Eine Kontrolle hält für jeden geprüften Kontrollpunkt eine Beobachtung fest, nicht nur für die festgestellten Mängel. Ein Mangel ist ein spezieller Fall einer Beobachtung. Damit wird sichtbar, welche Kontrollpunkte kontrolliert wurden und welche nicht.
+
+![Konzeptionelles Datenmodell von eCH-0264. Die Referenzdaten beschreiben, was kontrolliert wird, die Transaktionsdaten, was bei einer Kontrolle festgestellt wurde. Externe Stammdaten (gestrichelt) werden nicht im Datenmodell geführt, sondern über Identifikatoren referenziert.](assets/img/conceptual_model.svg){#fig-conceptual-model width="100%"}
+
+## Referenzdaten {#sec-reference-data}
+
+Die Referenzdaten bilden die Kette von der Rechtsgrundlage bis zum Kontrollpunkt ab (@fig-conceptual-model):
+
+- **Dokument.** Ein Dokument ist eine Rechtsgrundlage oder Richtlinie, zum Beispiel eine Verordnung oder die Richtlinien einer Label-Organisation. Es wird von einer Organisation herausgegeben, hat einen Namen und einen Identifikator und gilt in einem bestimmten Zeitraum. Ein Dokument kann andere Dokumente zitieren.
+- **Textstelle.** Eine Textstelle ist ein Teil eines Dokuments, zum Beispiel ein Artikel oder ein Absatz, und enthält dessen Wortlaut. Textstellen können ineinander verschachtelt sein.
+- **Anforderung.** Eine Anforderung ist aus einer Textstelle abgeleitet und beschreibt, was ein Betrieb erfüllen muss. Sie gilt für ein Programm.
+- **Programm.** Ein Programm ist zum Beispiel ein Direktzahlungsprogramm oder ein Label-Programm, für das ein Betrieb Anforderungen erfüllen muss.
+- **Kontrollpunkt.** Ein Kontrollpunkt prüft eine Anforderung. Er hat einen Identifikator, einen Namen und eine Beschreibung.
+- **Kontrollpunktekatalog.** Ein Kontrollpunktekatalog fasst Kontrollpunkte zusammen und wird von einer Organisation verantwortet, zum Beispiel vom BLW für ein bestimmtes Jahr. Kataloge können weitere Kataloge umfassen und bilden so die Gliederung der Kontrollpunkte ab (@sec-control-point-hierarchy).
+
+## Transaktionsdaten {#sec-transaction-data}
+
+Die Transaktionsdaten halten fest, was bei einer Kontrolle geschieht (@fig-conceptual-model):
+
+- **Kontrolle.** Eine Kontrolle betrifft eine örtliche Einheit und wird von einer Person im Auftrag einer Organisation durchgeführt. Sie hat ein Datum, eine Kontrollart, einen Status und einen Kontrollgrund.
+- **Beobachtung.** Eine Kontrolle enthält Beobachtungen. Jede Beobachtung prüft einen Kontrollpunkt und hält das Ergebnis fest, bei Bedarf mit einer Bemerkung.
+- **Mangel.** Ein Mangel ist ein spezieller Fall einer Beobachtung, bei der eine Anforderung nicht erfüllt ist. Er wird beschrieben und führt zu einer Massnahme.
+- **Massnahme.** Eine Massnahme richtet sich an eine rechtliche Einheit, zum Beispiel eine Kürzung von Direktzahlungen. Sie kann eine Nachkontrolle auslösen.
+- **Qualifikation.** Eine Person besitzt Qualifikationen, die sie für bestimmte Kontrollen berechtigen.
+
+## Externe Stammdaten {#sec-master-data}
+
+Das Datenmodell verweist auf vier Arten von Stammdaten, die in anderen Systemen geführt werden, zum Beispiel im Agrarpolitischen Informationssystem (AGIS):
+
+- **Person**, zum Beispiel die Kontrollperson,
+- **Organisation**, zum Beispiel eine Kontrollstelle oder die Herausgeberin eines Dokuments,
+- **Örtliche Einheit**, zum Beispiel ein Betrieb, und
+- **Rechtliche Einheit**, zu der eine örtliche Einheit gehört.
+
+Die Begriffe folgen eCH-0261. Das Datenmodell übernimmt von diesen Objekten nur die Identifikatoren.
 
 # Haftungsausschluss {#sec-disclaimer}
 
