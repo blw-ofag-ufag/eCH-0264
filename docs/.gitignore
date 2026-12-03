@@ -1,4 +1,5 @@
 /.quarto/
 **/*.quarto_ipynb
 /assets/img/uml.*
+/*/assets/img/
 codelists.md
