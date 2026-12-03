@@ -245,14 +245,11 @@ Das Datenmodell unterscheidet zwei Arten von Daten:
 - **Referenzdaten** legen fest, was kontrolliert wird.
   Eine Organisation erlässt ein Regelwerk, zum Beispiel eine Verordnung oder eine Label-Richtlinie, in einer bestimmten Fassung.
   Ein Regelwerk ist öffentlich-rechtlich oder privatrechtlich und enthält Anforderungen.
-  Ein Programm, zum Beispiel ein Direktzahlungsprogramm wie RAUS oder BTS, ist in einem Regelwerk festgelegt und umfasst die Anforderungen, zu deren Einhaltung sich ein Betrieb mit der Anmeldung verpflichtet.
   Ein Kontrollpunkt prüft eine oder mehrere Anforderungen und wird von einer Organisation herausgegeben.
   Alle Anforderungen eines Kontrollpunkts stammen aus Regelwerken mit derselben Rechtsnatur (öffentlich-rechtlich, oder privatrechtlich).
   Der Kontrollpunkt legt mindestens ein mögliches Ergebnis fest, zum Beispiel einen vordefinierten Mangel.
   Jeder Kontrollpunkt ist einem Gliederungselement zugeordnet.
   Gliederungselemente können einem übergeordneten Gliederungselement angehören und so beliebig tief verschachtelt werden, zum Beispiel als Kontrollbereich, Rubrik und Gruppe.
-  Jede Herausgeberin veröffentlicht ihre gültigen Kontrollpunkte in einem Kontrollpunktkatalog, zum Beispiel das BLW jährlich in der Masterliste oder eine Label-Organisation bei jeder Änderung ihrer Richtlinien.
-  Zu einem Katalog kann eine Auswahl der Fokuskontrollpunkte gehören.
   Ein neuer Kontrollpunkt kann einen oder mehrere frühere Kontrollpunkte derselben Herausgeberin ersetzen.
   Ein Kontrollpunkt kann eine Qualifikation erfordern, die eine Kontrollperson besitzen muss, um ihn abschliessend zu prüfen.
   Kontrollpersonen gehören einer oder mehreren Organisationen an, zum Beispiel einer Kontrollstelle oder einem kantonalen Veterinäramt.
@@ -289,10 +286,10 @@ So entsteht ein Baum, der beliebig viele Ebenen haben kann.
 
 Wir haben uns aus folgenden Gründen dafür entschieden:
 
-- **Kataloge sind unterschiedlich aufgebaut.**
-  Die Kataloge von Bund, Kantonen und privaten Labels haben nicht alle die gleichen Ebenen.
+- **Die Herausgeberinnen gliedern ihre Kontrollpunkte unterschiedlich.**
+  Die Kontrollpunkte von Bund, Kantonen und privaten Labels haben nicht alle die gleichen Ebenen.
   Manche haben mehr, andere weniger, manche nennen sie anders.
-  Mit einer einzigen, verschachtelbaren Struktur passen alle Kataloge ins gleiche Modell, ohne dass es geändert werden muss.
+  Mit einer einzigen, verschachtelbaren Struktur passen alle Gliederungen ins gleiche Modell, ohne dass es geändert werden muss.
 - **Jeder Kontrollpunkt ist gleich eingeordnet.**
   Ein Kontrollpunkt ist immer genau einem Gliederungselement zugeordnet.
   Ob dieses Gliederungselement einer Gruppe oder einer Rubrik entspricht, muss im Modell nicht unterschieden werden.
@@ -333,36 +330,10 @@ Wir haben uns aus folgenden Gründen dafür entschieden:
   Prüfen zwei Kontrollpunkte die gleiche Anforderung, zum Beispiel ein Kontrollpunkt des Bundes und ein kantonsspezifischer Kontrollpunkt, ist das im Modell sichtbar.
 :::
 
-#### Programme bündeln Anforderungen {#sec-decision-programmes}
-
-::: {.entscheid}
-![](assets/excerpts/programm.svg){fig-alt="Ausschnitt aus dem konzeptionellen Datenmodell: Regelwerk, Programm, Anforderung und Kontrollpunkt"}
-
-Betriebe melden sich für Programme an, zum Beispiel für Direktzahlungsprogramme wie RAUS oder BTS oder für Label-Programme (Bio, Demeter etc.).
-Mit der Anmeldung verpflichten sie sich, die Anforderungen des Programms zu erfüllen.
-Das Datenmodell bildet ein Programm deshalb als eigenes Geschäftsobjekt ab, das in einem Regelwerk festgelegt ist und Anforderungen umfasst.
-
-Wir haben uns aus folgenden Gründen dafür entschieden:
-
-- **Eine Anforderung kann zu mehreren Programmen gehören.**
-  In der Masterliste  übernimmt zum Beispiel der Weidebeitrag Anforderungen von RAUS: Mehrere Kontrollpunkte des Weidebeitrags verlangen Auslauf «gemäss RAUS», und einzelne Kontrollpunkte kommen in beiden Programmen wortgleich vor.
-  Mit einer eigenen Klasse Programm wird eine solche Anforderung nur einmal erfasst und beiden Programmen zugeordnet.
-- **Die Zugehörigkeit steht nicht nur im Text.**
-  Welche Anforderungen zu einem Programm gehören, ist ausdrücklich erfasst und nicht nur aus der Fundstelle im Regelwerk ablesbar.
-  So lassen sich Kontrollergebnisse auch pro Programm auswerten.
-- **Programm und Gliederung bleiben getrennt.**
-  Wie eine Herausgeberin ihren Katalog gliedert, ist etwas anderes als die Frage, wozu sich ein Betrieb verpflichtet.
-  Die Masterliste des BLW teilt zum Beispiel RAUS in mehrere Rubriken pro Tierkategorie auf, das Programm ist aber eines.
-- **Kontrollpunkte bleiben unverändert.**
-  Welche Kontrollpunkte zu einem Programm gehören, ergibt sich über die Anforderungen, die sie prüfen.
-
-Programme haben vorerst keine innere Struktur, zum Beispiel keine Teilprogramme pro Tierkategorie.
-:::
-
 #### Eine Klasse Organisation für alle Rollen {#sec-decision-organisation}
 
 ::: {.entscheid}
-![](assets/excerpts/organisation.svg){fig-alt="Ausschnitt aus dem konzeptionellen Datenmodell: die Beziehungen von Regelwerk, Kontrollpunkt, Kontrollpunktkatalog, Kontrollperson und Kontrolle zur Organisation"}
+![](assets/excerpts/organisation.svg){fig-alt="Ausschnitt aus dem konzeptionellen Datenmodell: die Beziehungen von Regelwerk, Kontrollpunkt, Kontrollperson und Kontrolle zur Organisation"}
 
 Organisationen haben im Kontrollwesen verschiedene Rollen: Sie erlassen Regelwerke, geben Kontrollpunkte heraus oder führen als Kontrollstelle Kontrollen durch.
 Das Datenmodell kennt dafür nur eine Klasse Organisation.
@@ -380,46 +351,6 @@ Wir haben uns aus folgenden Gründen dafür entschieden:
 
 Organisationen werden über die Unternehmens-Identifikationsnummer (UID) identifiziert [@uid-register].
 Alle Organisationen im Kontrollwesen haben eine UID, auch Bundesämter, kantonale Ämter und Vereine.
-:::
-
-#### Kontrollpunktkataloge der Herausgeberinnen {#sec-decision-catalogues}
-
-::: {.entscheid}
-![](assets/excerpts/katalog.svg){fig-alt="Ausschnitt aus dem konzeptionellen Datenmodell: Kontrollpunktkatalog mit Auswahl der Fokuskontrollpunkte, Kontrollpunkt und Organisation"}
-
-Die Herausgeberinnen ändern ihre Kontrollpunkte in unterschiedlichem Rhythmus:
-
-- **Bund:** Das BLW veröffentlicht die Kontrollpunkte und Fokuskontrollpunkte des Bundes jeweils Ende August für das Folgejahr (Art. 9 Abs. 2 VKKL [@vkkl]).
-  Dabei übernimmt es auch die Fokuskontrollpunkte des BLV zum Tierschutz.
-  Sie gelten jeweils ab dem 1. Januar.
-- **Label-Organisationen:** Sie passen ihre Richtlinien und damit ihre Kontrollpunkte deutlich häufiger an, auch unterjährig (@sec-control-point-hierarchy).
-  Häufig handelt es sich um Lockerungen, befristete Ausnahmen oder die Aufhebung einzelner Anforderungen.
-
-Das Datenmodell bildet beides gleich ab: Jede Herausgeberin veröffentlicht ihre gültigen Kontrollpunkte in einem Kontrollpunktkatalog.
-Ein Katalog hat ein Publikationsdatum und einen Gültigkeitszeitraum.
-Ändert eine Herausgeberin ihre Kontrollpunkte, veröffentlicht sie eine neue Ausgabe ihres Katalogs, beim BLW einmal im Jahr, bei einer Label-Organisation so oft wie nötig.
-Zu einem Katalog kann eine Auswahl der Fokuskontrollpunkte gehören, die bei einer Grundkontrolle zwingend geprüft werden müssen.
-Heute gibt es solche Auswahlen nur im Katalog des Bundes, gestützt auf die VKKL.
-Ob ein Kontrollpunkt ein Fokuskontrollpunkt ist, ist also kein Merkmal des Kontrollpunkts selbst.
-
-Wir haben uns aus folgenden Gründen dafür entschieden:
-
-- **Ein Modell für alle Rhythmen.**
-  Der Katalog ist nicht an das Kalenderjahr gebunden.
-  Jährliche und unterjährige Änderungen werden auf die gleiche Weise ausgetauscht.
-- **Nachvollziehbar, was zum Kontrollzeitpunkt galt.**
-  Kontrollpunkte und Kataloge haben einen Gültigkeitszeitraum.
-  Auch bei unterjährigen Änderungen ist für jede Kontrolle klar, welche Fassung eines Kontrollpunkts geprüft wurde.
-- **Unveränderte Kontrollpunkte bleiben bestehen.**
-  Eine neue Ausgabe eines Katalogs enthält auch die Kontrollpunkte, die sich nicht geändert haben.
-  Sie erhalten keine neue Version, nur weil sich andere Kontrollpunkte oder die Auswahl der Fokuskontrollpunkte geändert haben.
-- **Die Kantone erhalten alles in einer Lieferung.**
-  Die kantonale Kontrollkoordinationsstelle braucht die gültigen Kontrollpunkte und die Fokuskontrollpunkte, um die Grundkontrollen in Kontrollpakete aufzuteilen.
-  Beides ist im gleichen Katalog enthalten.
-- **Das Modell ist offen für weitere Herausgeberinnen.**
-  Grundsätzlich kann jede Organisation Kontrollpunkte herausgeben.
-  Bund, Kantone, Label-Organisationen und künftig weitere Organisationen veröffentlichen ihre Kontrollpunkte je in einem eigenen Katalog und in ihrem eigenen Rhythmus.
-  Kommt eine neue Herausgeberin hinzu, muss das Modell nicht angepasst werden.
 :::
 
 #### Ersetzung von Kontrollpunkten {#sec-decision-replacement}
@@ -468,7 +399,7 @@ Wir haben uns aus folgenden Gründen dafür entschieden:
   Stellt eine Kontrollperson ohne die erforderliche Qualifikation etwas fest, zum Beispiel ungepflegte Klauen bei einer Kontrolle ausserhalb des Auftrags, ist klar, dass eine qualifizierte Kontrollperson nachprüfen muss (Anwendungsfall UC-17).
   Dazu hält die Kontrolle fest, mit welchen Qualifikationen sie durchgeführt wurde (@sec-decision-one-control-person).
 - **Qualifikationen sind ein überschaubarer Katalog.**
-  Sie werden von wenigen Organisationen festgelegt und gehören deshalb wie Regelwerke und Programme zu den Referenzdaten.
+  Sie werden von wenigen Organisationen festgelegt und gehören deshalb wie Regelwerke zu den Referenzdaten.
 - **Die Anforderung steht beim Kontrollpunkt.**
   Auch wenn eine Qualifikation heute für eine ganze Rubrik gilt, wird sie bei jedem Kontrollpunkt erfasst.
   Ob Angaben für alle Kontrollpunkte eines Bereichs gelten sollen, ist eine offene Frage (@sec-open-questions).
@@ -569,13 +500,13 @@ Die tatsächliche Beobachtung muss aber nicht auf ein vordefiniertes Ergebnis ve
 Sie hält immer ihr eigenes Ergebnis fest, zum Beispiel «Mangel», und kann eine Abweichung frei beschreiben und eine Menge angeben.
 Damit sind drei Fälle möglich:
 
-- ein vordefinierter Mangel, so wie er im Katalog steht,
+- ein vordefinierter Mangel, so wie er beim Kontrollpunkt festgelegt ist,
 - ein vordefinierter Mangel mit einer Beschreibung, wie der konkrete Fall davon abweicht,
-- ein Mangel, der im Katalog nicht vorgesehen ist, nur mit freier Beschreibung.
+- ein Mangel, der beim Kontrollpunkt nicht vorgesehen ist, nur mit freier Beschreibung.
 
 Wir haben uns aus folgenden Gründen dafür entschieden:
 
-- **Kataloge decken nie alle Fälle ab.**
+- **Vordefinierte Mängel decken nie alle Fälle ab.**
   Die Masterliste 2027 enthält deshalb bei 604 von 610 Kontrollpunkten mit vordefinierten Mängeln zusätzlich den allgemeinen Eintrag «Anderer Mangel».
   Abweichungen zu den vordefinierten Mängeln sollen flexibel erfasst werden können.
 - **Vordefinierte Mängel bleiben auswertbar.**
@@ -595,15 +526,18 @@ Für die Neuformulierung, die Massnahmen und die Anmeldedaten sind folgende Frag
 
 - **Geltungsbereich:** Viele Kontrollpunkte werden heute wiederholt, weil sie für verschiedene Tierkategorien, Kulturen oder Betriebsarten gelten.
   Soll ein Kontrollpunkt künftig einen Geltungsbereich als Merkmal haben, und gehört dieser zur Anforderung, zum Kontrollpunkt oder zu beiden?
-- **Übergreifende Anforderungen:** Manche Anforderungen gelten für alle Kontrollpunkte eines Programms oder eines Bereichs, zum Beispiel vollständige Aufzeichnungen.
+- **Übergreifende Anforderungen:** Manche Anforderungen gelten für alle Kontrollpunkte eines Bereichs, zum Beispiel vollständige Aufzeichnungen.
   Sollen solche Anforderungen für alle Kontrollpunkte darunter gelten, oder verweist jeder Kontrollpunkt ausdrücklich auf sie?
 - **Ausnahmen:** Ausnahmen wie «Suhlen für Yaks und Wasserbüffel» lockern oder heben andere Anforderungen für einen bestimmten Fall auf.
   Wie werden solche Ausnahmen erfasst, auch wenn sie nur befristet gelten?
 - **Massnahmen:** Massnahmen und Sanktionen sind noch nicht modelliert.
   Zu klären ist, wie vorgeschlagene Massnahmen, zum Beispiel die Sanktionen in der Masterliste, und tatsächlich angeordnete Massnahmen abgebildet werden, welche Arten es braucht, zum Beispiel Sanktionspunkte oder Kürzungen in CHF, und ob angeordnete Massnahmen als besonders schützenswerte Daten überhaupt ausgetauscht werden dürfen.
-- **Anmeldedaten:** Für welche Programme ein Betrieb angemeldet ist, wird im kantonalen Agrarinformationssystem erfasst und in AGIS zusammengeführt.
-  Das Datenmodell bildet die Anmeldung deshalb vorerst nicht ab.
-  Zu bestätigen ist, dass die kantonalen Kontrollkoordinationsstellen Zugriff auf diese Daten in AGIS haben und dass sich die Programme der Referenzdaten eindeutig den Programmen in AGIS zuordnen lassen, zum Beispiel über einen gemeinsamen Identifikator.
+- **Programme und Anmeldedaten:** Für welche Programme ein Betrieb angemeldet ist, zum Beispiel für Direktzahlungsprogramme wie RAUS oder BTS, wird im kantonalen Agrarinformationssystem erfasst und in AGIS zusammengeführt.
+  Das Datenmodell bildet weder die Programme noch die Anmeldung ab.
+  Zu klären ist, ob die kantonalen Kontrollkoordinationsstellen Zugriff auf diese Daten in AGIS haben und wie sie erkennen, welche Kontrollpunkte zu einem Programm gehören und für einen Betrieb deshalb zutreffen oder nicht.
+- **Fokuskontrollpunkte:** Bei einer Grundkontrolle müssen nur die Fokuskontrollpunkte zwingend geprüft werden, die das BLW jährlich festlegt (Art. 9 Abs. 2 VKKL [@vkkl]).
+  Das Datenmodell bildet die Auswahl der Fokuskontrollpunkte vorerst nicht ab.
+  Zu klären ist, wie die kantonalen Kontrollkoordinationsstellen erfahren, welche Kontrollpunkte Fokuskontrollpunkte sind, und ob diese Auswahl mit den Kontrolldaten ausgetauscht werden muss.
 
 ## Logisches Datenmodell {#sec-logical-model}
 
@@ -612,7 +546,7 @@ Es richtet sich an Personen, die Systeme entwickeln oder Daten austauschen.
 Die Klassen und Beziehungen entsprechen dem konzeptionellen Datenmodell.
 Hinzu kommen die Attribute, ihre Kardinalitäten sowie die verwendeten Vokabulare und Datentypen:
 
-- **SKOS** [@skos] für die Gliederung, den Katalog und die Auswahl der Fokuskontrollpunkte,
+- **SKOS** [@skos] für die Gliederung,
 - **schema.org** [@schemaorg] für allgemeine Merkmale wie Name, Beschreibung, Gültigkeit und Identifikatoren,
 - **Dublin Core** [@dcterms] für die Ersetzung von Kontrollpunkten (`dcterms:replaces`),
 - **PROV-O** [@prov-o] für die Korrektur von Beobachtungen (`prov:wasRevisionOf`),
@@ -624,15 +558,11 @@ Merkmale ohne Präfix werden im Namensraum von eCH-0264 definiert.
 |---|---|
 | Gliederungselement | `skos:Concept` |
 | Gliederungselement übergeordnet | `skos:broader` |
-| Kontrollpunktkatalog | `skos:ConceptScheme` |
-| Kontrollpunktkatalog enthält Kontrollpunkt | `skos:inScheme` (vom Kontrollpunkt zum Katalog) |
-| Auswahl Fokuskontrollpunkte | `skos:Collection` |
-| Auswahl umfasst Kontrollpunkt | `skos:member` |
 | Kontrollpunkt ersetzt Kontrollpunkt | `dcterms:replaces` |
 | Beobachtung korrigiert Beobachtung | `prov:wasRevisionOf` |
 | Beobachtung folgt auf Beobachtung | `folgtAuf` (Namensraum von eCH-0264) |
 | Identifikator der Kontrollperson | `schema:identifier` mit einem `schema:PropertyValue` (`schema:value`, `schema:propertyID`) |
-| Organisation, Kontrollperson, Qualifikation, Regelwerk, Programm, Anforderung, Kontrollpunkt, Mögliches Ergebnis, Kontrolle, Tatsächliche Beobachtung | Klassen im Namensraum von eCH-0264 |
+| Organisation, Kontrollperson, Qualifikation, Regelwerk, Anforderung, Kontrollpunkt, Mögliches Ergebnis, Kontrolle, Tatsächliche Beobachtung | Klassen im Namensraum von eCH-0264 |
 | übrige Beziehungen | Merkmale im Namensraum von eCH-0264 |
 
 : Abbildung des konzeptionellen auf das logische Datenmodell {#tbl-logical-mapping tbl-colwidths="[45,55]"}
@@ -641,21 +571,20 @@ Merkmale ohne Präfix werden im Namensraum von eCH-0264 definiert.
 
 ### Modellierungsentscheide {#sec-logical-modelling-decisions}
 
-#### SKOS für Gliederung, Katalog und Fokuskontrollpunkte {#sec-decision-skos}
+#### SKOS für die Gliederung {#sec-decision-skos}
 
 ::: {.entscheid}
-![](assets/excerpts/skos.svg){fig-alt="Ausschnitt aus dem logischen Datenmodell: Kontrollpunkt, Gliederungselement als skos:Concept, Kontrollpunktkatalog als skos:ConceptScheme und Fokuskontrollpunkte als skos:Collection"}
+![](assets/excerpts/skos.svg){fig-alt="Ausschnitt aus dem logischen Datenmodell: Kontrollpunkt und Gliederungselement als skos:Concept mit skos:broader"}
 
 Die Gliederungselemente werden als `skos:Concept` umgesetzt und über `skos:broader` verschachtelt.
-Ein Kontrollpunktkatalog ist ein `skos:ConceptScheme`, die Auswahl der Fokuskontrollpunkte eine `skos:Collection`.
 
 Wir haben uns aus folgenden Gründen dafür entschieden:
 
 - **SKOS ist ein bewährter Standard.**
   SKOS [@skos] ist eine Empfehlung des W3C für Begriffssysteme und Klassifikationen.
-  Es bietet Bezeichnungen in mehreren Sprachen, Codes (`skos:notation`) und Gruppierungen (`skos:Collection`) bereits an.
-- **Kontrollpunkte verschiedener Kataloge lassen sich verknüpfen.**
-  Mit SKOS kann man festhalten, dass ein Punkt eines Katalogs einem Punkt eines anderen Katalogs entspricht (`skos:exactMatch`, `skos:closeMatch`).
+  Es bietet Bezeichnungen in mehreren Sprachen und Codes (`skos:notation`) bereits an.
+- **Kontrollpunkte verschiedener Herausgeberinnen lassen sich verknüpfen.**
+  Mit SKOS kann man festhalten, dass ein Kontrollpunkt einer Herausgeberin einem Kontrollpunkt einer anderen Herausgeberin entspricht (`skos:exactMatch`, `skos:closeMatch`).
   Das ist eine Voraussetzung, damit Kontrolldaten zwischen den Systemen weiterverwendet werden können.
 - **Das Fachglossar verwendet ebenfalls SKOS.**
   Das Fachglossar (@sec-glossary) ist als SKOS-Konzeptschema modelliert, die Daten bleiben dadurch einheitlich.

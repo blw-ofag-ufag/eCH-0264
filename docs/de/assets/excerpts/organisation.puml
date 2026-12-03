@@ -17,7 +17,6 @@ package "Referenzdaten" as REF {
   class "Organisation" as ORG
   class "Regelwerk" as RW
   class "Kontrollpunkt" as KP
-  class "Kontrollpunkt-\nkatalog" as KAT
   class "Kontrollperson" as PER
 }
 package "Transaktionsdaten" as TRX {
@@ -26,7 +25,6 @@ package "Transaktionsdaten" as TRX {
 RW -up-> ORG : erlassen von
 PER -up-> ORG : gehört an
 KP -up-> ORG : herausgegeben von
-KAT -up-> ORG : herausgegeben von
 KON -up-> ORG : durchgeführt von\n(Kontrollstelle)
 KON -up-> PER : durchgeführt von
 @enduml

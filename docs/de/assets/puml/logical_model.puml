@@ -53,10 +53,6 @@ package "Referenzdaten" as REF {
     schema:description : rdf:langString [1..*]
     fundstelle : xsd:string [0..1]
   }
-  class "Programm" as PRG {
-    schema:name : rdf:langString [1..*]
-    schema:identifier : xsd:string [0..1]
-  }
   class "Qualifikation" as QUA {
     schema:name : rdf:langString [1..*]
   }
@@ -77,13 +73,6 @@ package "Referenzdaten" as REF {
   enum "Ergebniswert" as ERGW <<enumeration>> {
     ...
   }
-  class "Kontrollpunktkatalog" as KAT <<skos:ConceptScheme>> {
-    schema:name : rdf:langString [1..*]
-    schema:datePublished : xsd:date
-    schema:validFrom : xsd:date
-    schema:validThrough : xsd:date [0..1]
-  }
-  class "Fokuskontrollpunkte" as FKP <<skos:Collection>>
 
   ' Herkunft: Organisation erlässt Regelwerk, Regelwerk enthält Anforderungen
   RW "0..*" -up-> "1" ORG : erlassen von
@@ -95,10 +84,6 @@ package "Referenzdaten" as REF {
     Regelwerken mit derselben
     Rechtsnatur (SHACL-Regel).
   end note
-
-  ' Programm: bündelt Anforderungen, zu deren Einhaltung sich ein Betrieb verpflichtet (Anmeldedaten in AGIS)
-  PRG "0..*" -up-> "1" RW : festgelegt in
-  PRG "0..*" -down-> "1..*" ANF : umfasst
 
   ' Kontrollperson: nur Identifikatoren, eindeutig zusammen mit der vergebenden Organisation
   PER "0..*" -up-> "1..*" ORG : gehört an
@@ -116,12 +101,6 @@ package "Referenzdaten" as REF {
   KP "0..*" -up-> "1..*" ANF : prüft
   KP "0..*" -up-> "1" ORG : herausgeberin
   KP "0..*" -up-> "0..*" QUA : erfordert
-
-  ' Katalog mit gültigen Kontrollpunkten und Auswahl der Fokuskontrollpunkte
-  KAT "0..*" -up-> "1" ORG : herausgeberin
-  KAT "1" *-down- "0..1" FKP
-  KP "1..*" -up-> "1..*" KAT : skos:inScheme
-  FKP "0..*" -down-> "1..*" KP : skos:member
 
   ' Ersetzung: ein neuer Kontrollpunkt ersetzt einen oder mehrere frühere Kontrollpunkte
   KP --> KP : dcterms:replaces [0..*]
@@ -174,6 +153,7 @@ note bottom of BEO
   Beobachtung der Kette (SHACL-Regel).
 end note
 QUA -[hidden]down- KON
+PER -[hidden]down- KON
 
 legend bottom right
   <b>Kardinalitäten</b>

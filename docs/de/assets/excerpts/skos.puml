@@ -29,17 +29,7 @@ package "Referenzdaten" as REF {
     schema:validThrough : xsd:date [0..1]
   }
   class "Gliederungselement" as KZ <<skos:Concept>>
-  class "Kontrollpunktkatalog" as KAT <<skos:ConceptScheme>> {
-    schema:name : rdf:langString [1..*]
-    schema:datePublished : xsd:date
-    schema:validFrom : xsd:date
-    schema:validThrough : xsd:date [0..1]
-  }
-  class "Fokuskontrollpunkte" as FKP <<skos:Collection>>
 }
-KAT "1" *-down- "0..1" FKP
-KP "1..*" -up-> "1..*" KAT : skos:inScheme
-FKP "0..*" -down-> "1..*" KP : skos:member
 KP "0..*" -down-> "1" KZ : zugeordnet
 KZ --> KZ : skos:broader [0..1]
 @enduml

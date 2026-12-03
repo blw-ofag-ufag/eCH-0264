@@ -25,12 +25,9 @@ hide empty members
 
 package "Referenzdaten" as REF {
   class "Organisation" as ORG
-  class "Kontrollpunkt-\nkatalog" as KAT
-  class "Auswahl Fokus-\nkontrollpunkte" as FKP
   class "Regelwerk" as RW
   class "Kontrollperson" as PER
   class "Anforderung" as ANF
-  class "Programm" as PRG
   class "Qualifikation" as QUA
   class "Kontrollpunkt" as KP
   class "Gliederungselement" as GE
@@ -38,17 +35,11 @@ package "Referenzdaten" as REF {
 
   RW -up-> ORG : erlassen von
   ANF -up-> RW : stammt aus
-  PRG -up-> RW : festgelegt in
-  PRG -down-> ANF : umfasst
   PER -up-> ORG : gehört an
   QUA -up-> RW : festgelegt in
   KP -up-> ANF : prüft
   KP -up-> ORG : herausgegeben von
   KP -up-> QUA : erfordert
-  KAT -up-> ORG : herausgegeben von
-  KAT *-down- FKP
-  KAT -down-> KP : enthält
-  FKP -down-> KP : umfasst
   KP --> KP : ersetzt
   KP -down-> GE : zugeordnet
   GE --> GE : übergeordnet

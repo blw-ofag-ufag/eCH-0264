@@ -15,18 +15,10 @@ herkunft:
   source: conceptual_model.puml
   classes: [ORG, RW, ANF, KP]
   skip: [ersetzt]
-programm:
-  source: conceptual_model.puml
-  classes: [RW, PRG, ANF, KP]
-  skip: [ersetzt]
 organisation:
   source: conceptual_model.puml
-  classes: [ORG, RW, KP, KAT, PER, KON]
+  classes: [ORG, RW, KP, PER, KON]
   skip: [enthält, ersetzt]
-katalog:
-  source: conceptual_model.puml
-  classes: [ORG, KAT, FKP, KP]
-  skip: [ersetzt]
 ersetzung:
   source: conceptual_model.puml
   classes: [ORG, KP]
@@ -52,7 +44,7 @@ maengel:
 # Logisches Datenmodell (Kapitel 4.2)
 skos:
   source: logical_model.puml
-  classes: [KP, KZ, KAT, FKP]
+  classes: [KP, KZ]
   notes: false
   skip: ["dcterms:replaces [0..*]"]
 pruefregeln:
