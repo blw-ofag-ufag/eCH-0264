@@ -448,18 +448,6 @@ document:ee251b1d-5f21-5dea-8001-59b1173d37c0 a schema:DigitalDocument ;
         <https://fedlex.data.admin.ch/eli/cc/2005/752/20250101> ,
         <https://fedlex.data.admin.ch/eli/cc/2005/821/20250101> .
 
-# Schlüssel: document/blw-aktionsplan-kontrollen-2025
-document:6cce5df9-4394-5bfa-94fb-5612fc79820c a schema:DigitalDocument ;
-    schema:name "Aktionsplan Kontrollen auf Landwirtschaftsbetrieben"@de ;
-    schema:description "Vom Runden Tisch am 4. September 2025 unterzeichneter Aktionsplan von Bund, Kantonen und Branche. Massnahme «Agricheck»: jährliche Publikation aller Kontrollpunkte der Unterzeichnenden."@de ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:datePublished "2025-09-04"^^xsd:date ;
-    schema:temporalCoverage "2025-09-04/.." ;
-    schema:inLanguage "de" ;
-    schema:url <https://www.blw.admin.ch/dam/de/sd-web/HtCH-BMgy5II/Aktionsplan%20Kontrollen%20Landwirtschaft%20-%20DE%20-%20von%20allen%20Teilnehmern%20unterzeichnet%2C%2004.09.25.pdf> ;
-    schema:citation
-        <https://fedlex.data.admin.ch/eli/cc/2018/673/20260101> .
-
 # ==============================================================================
 # BLV: TECHNISCHE WEISUNGEN UND KONTROLLHANDBÜCHER
 # ==============================================================================
