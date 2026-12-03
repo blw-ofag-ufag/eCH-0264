@@ -44,6 +44,8 @@ IMG_DIR          := $(BUILD_DIR)/img
 UML_PUML         := $(IMG_DIR)/uml.puml
 DOCS_IMG_DIR     := $(DOCS_DIR)/assets/img
 DOCS_UML_PNG     := $(DOCS_IMG_DIR)/uml.png
+PUML_SRC         := $(wildcard $(DOCS_DIR)/*/assets/puml/*.puml)
+PUML_SVG         := $(subst /puml/,/img/,$(PUML_SRC:.puml=.svg))
 
 # Logs
 LOG_DIR          := $(BUILD_DIR)/log
@@ -228,6 +230,18 @@ $(DOCS_UML_PNG): $(SHAPES) | $(IMG_DIR) $(LOG_DIR) $(SHACL_PLAY_JAR) $(PLANTUML_
 	cp $(IMG_DIR)/uml.png $(DOCS_UML_PNG); \
 	printf "$(NC)"
 
+# Hand-drawn PlantUML diagrams of the documentation, per language:
+# docs/<lang>/assets/puml/<name>.puml -> docs/<lang>/assets/img/<name>.svg
+define PUML_RULE
+$(subst /puml/,/img/,$(1:.puml=.svg)): $(1) | $(PLANTUML_JAR) $(JAVA17)
+	@printf "$(BOLD)[*] Rendering $(notdir $(1)) with PlantUML...$(NC)\n"
+	@mkdir -p $$(dir $$@)
+	@printf "$(GREY)"; \
+	$(JAVA17) -jar $(PLANTUML_JAR) -tsvg $$< -o $$(abspath $$(dir $$@)) || { printf "$(NC)"; exit 1; }; \
+	printf "$(NC)"
+endef
+$(foreach puml,$(PUML_SRC),$(eval $(call PUML_RULE,$(puml))))
+
 generate-shacl-docs: $(SHAPES) $(PREFIXES) $(PROCESSED_DATA) $(DOCS_DIR)/_ech.yml src/python/utils/generate_shacl_docs.py | $(VENV)/.requirements-installed.stamp ## Generate the data model and code list pages from the SHACL shapes and the graph
 	@printf "$(BOLD)[*] Generating SHACL documentation...$(NC)\n"
 	@printf "$(GREY)"; \
@@ -241,7 +255,7 @@ generate-glossary-docs: src/rdf/data/glossary.skos.ttl $(PREFIXES) src/python/ut
 	printf "$(NC)"
 
 # Quarto runs the Python code chunks with the interpreter of the virtual environment
-docs: $(SHACL_REPORT) generate-shacl-docs generate-glossary-docs | $(VENV)/.requirements-installed.stamp ## Generate the glossary pages and render the documentation (website, PDF)
+docs: $(SHACL_REPORT) generate-shacl-docs generate-glossary-docs $(PUML_SVG) | $(VENV)/.requirements-installed.stamp ## Generate the glossary pages, render the diagrams and the documentation (website, PDF)
 	@printf "$(BOLD)[*] Rendering documentation with Quarto...$(NC)\n"
 	@printf "$(GREY)"; \
 	QUARTO_PYTHON=$(VENV_PYTHON) quarto render docs > $(QUARTO_LOG) 2>&1 || { printf "$(NC)\n$(RED)ERROR: Quarto rendering failed. See log below:$(NC)\n$(GREY)"; cat $(QUARTO_LOG); printf "$(NC)\n"; exit 1; }; \
