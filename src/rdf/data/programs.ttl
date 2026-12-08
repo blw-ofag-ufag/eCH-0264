@@ -49,7 +49,8 @@
 #   dcterms:isPartOf          Übergeordnetes Programm (genau eines, ausser bei den zwei Wurzeln)
 #   schema:provider           Trägerin: Organisation aus organizations.ttl
 #   rdfs:isDefinedBy          Definierendes Dokument aus documents.ttl, in der geltenden Fassung
-#   schema:citation           Fundstelle im definierenden Dokument (Artikel, Anhang, Ziffer)
+#   schema:citation           Fundstelle im definierenden Dokument als Text, z. B. «Art. 75a DZV»; mit Angabe
+#                             der Fassung, wenn sie nicht im geltenden Recht steht
 #   dcterms:requires          Vorausgesetztes Programm (alle müssen erfüllt sein)
 #   eCH-0264:requiresOneOf    Liste von Programmen, von denen mindestens eines erfüllt sein muss;
 #                             pro Alternativengruppe ein Tripel mit einer RDF-Liste
@@ -199,10 +200,10 @@ program:676c957e-d871-5f90-a85e-3eedda01910a a eCH-0264:Program ;
     dcterms:isPartOf program:e53abb2c-7d51-5672-b34f-fd041ea728a6 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_2>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_3>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_97>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_98> ;
+    schema:citation "Art. 2 DZV"@de,
+        "Art. 3 DZV"@de,
+        "Art. 97 DZV"@de,
+        "Art. 98 DZV"@de ;
     schema:url <https://www.blw.admin.ch/de/direktzahlungen> .
 
 program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c a eCH-0264:Program ;
@@ -216,8 +217,8 @@ program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c a eCH-0264:Program ;
     dcterms:isPartOf program:676c957e-d871-5f90-a85e-3eedda01910a ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_11>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_1> ;
+    schema:citation "Art. 11 DZV"@de,
+        "Anhang 1 DZV"@de ;
     schema:url <https://www.blw.admin.ch/de/oekologischer-leistungsnachweis> .
 
 program:c9073425-0c0e-54b0-9979-20798d3cefa0 a eCH-0264:Program ;
@@ -228,8 +229,8 @@ program:c9073425-0c0e-54b0-9979-20798d3cefa0 a eCH-0264:Program ;
     dcterms:isPartOf program:676c957e-d871-5f90-a85e-3eedda01910a ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_26>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_2> .
+    schema:citation "Art. 26 DZV"@de,
+        "Anhang 2 DZV"@de .
 
 program:fffd8896-69f8-5e34-937a-71820caca128 a eCH-0264:Program ;
     schema:name "Kulturlandschaftsbeiträge"@de,
@@ -239,7 +240,7 @@ program:fffd8896-69f8-5e34-937a-71820caca128 a eCH-0264:Program ;
     dcterms:isPartOf program:676c957e-d871-5f90-a85e-3eedda01910a ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_2> ;
+    schema:citation "Art. 2 DZV"@de ;
     schema:url <https://www.blw.admin.ch/de/kulturlandschaftsbeitraege> .
 
 program:49129a5e-2fac-5c25-8afd-8a935d03a6f3 a eCH-0264:Program ;
@@ -250,7 +251,7 @@ program:49129a5e-2fac-5c25-8afd-8a935d03a6f3 a eCH-0264:Program ;
     dcterms:isPartOf program:fffd8896-69f8-5e34-937a-71820caca128 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_42> ;
+    schema:citation "Art. 42 DZV"@de ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
 
 program:2fe9ce06-fa18-5f9d-824a-e5cea08eab2d a eCH-0264:Program ;
@@ -261,7 +262,7 @@ program:2fe9ce06-fa18-5f9d-824a-e5cea08eab2d a eCH-0264:Program ;
     dcterms:isPartOf program:fffd8896-69f8-5e34-937a-71820caca128 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_43> ;
+    schema:citation "Art. 43 DZV"@de ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
 
 program:52f5eddd-1a47-5a31-8bc1-73ffdb1e2826 a eCH-0264:Program ;
@@ -272,7 +273,7 @@ program:52f5eddd-1a47-5a31-8bc1-73ffdb1e2826 a eCH-0264:Program ;
     dcterms:isPartOf program:fffd8896-69f8-5e34-937a-71820caca128 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_44> ;
+    schema:citation "Art. 44 DZV"@de ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
 
 program:7caa1eb0-d388-547f-a5b0-ec564d1bf060 a eCH-0264:Program ;
@@ -283,8 +284,8 @@ program:7caa1eb0-d388-547f-a5b0-ec564d1bf060 a eCH-0264:Program ;
     dcterms:isPartOf program:fffd8896-69f8-5e34-937a-71820caca128 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_45>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_3> ;
+    schema:citation "Art. 45 DZV"@de,
+        "Anhang 3 DZV"@de ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
 
 program:698c3f2f-1aa0-5f6d-b85b-bce9c2ca3382 a eCH-0264:Program ;
@@ -295,7 +296,7 @@ program:698c3f2f-1aa0-5f6d-b85b-bce9c2ca3382 a eCH-0264:Program ;
     dcterms:isPartOf program:fffd8896-69f8-5e34-937a-71820caca128 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_46> ;
+    schema:citation "Art. 46 DZV"@de ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
 
 program:69bfa67e-c44d-5704-a635-239e1d1e2d6f a eCH-0264:Program ;
@@ -306,9 +307,9 @@ program:69bfa67e-c44d-5704-a635-239e1d1e2d6f a eCH-0264:Program ;
     dcterms:isPartOf program:fffd8896-69f8-5e34-937a-71820caca128 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_47>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_48>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_49> ;
+    schema:citation "Art. 47 DZV"@de,
+        "Art. 48 DZV"@de,
+        "Art. 49 DZV"@de ;
     dcterms:requires program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
 
 program:5211fc74-749f-572f-b70d-10f596fa342a a eCH-0264:Program ;
@@ -317,8 +318,8 @@ program:5211fc74-749f-572f-b70d-10f596fa342a a eCH-0264:Program ;
     dcterms:isPartOf program:69bfa67e-c44d-5704-a635-239e1d1e2d6f ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_47>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_2/lvl_u1/lvl_4/lvl_4_1> .
+    schema:citation "Art. 47 DZV"@de,
+        "Anhang 2 Ziff. 4.1 DZV"@de .
 
 program:052a61d0-4694-5a51-a8a5-d4d15eda9404 a eCH-0264:Program ;
     schema:name "Sömmerungsbeitrag für Schafe bei Umtriebsweide"@de ;
@@ -326,8 +327,8 @@ program:052a61d0-4694-5a51-a8a5-d4d15eda9404 a eCH-0264:Program ;
     dcterms:isPartOf program:69bfa67e-c44d-5704-a635-239e1d1e2d6f ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_47>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_2/lvl_u1/lvl_4/lvl_4_2> .
+    schema:citation "Art. 47 DZV"@de,
+        "Anhang 2 Ziff. 4.2 DZV"@de .
 
 program:35f081c5-ea21-5dd5-8cb4-04a981cac4a6 a eCH-0264:Program ;
     schema:name "Sömmerungsbeitrag für Schafe bei übrigen Weiden"@de ;
@@ -335,8 +336,8 @@ program:35f081c5-ea21-5dd5-8cb4-04a981cac4a6 a eCH-0264:Program ;
     dcterms:isPartOf program:69bfa67e-c44d-5704-a635-239e1d1e2d6f ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_47>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_2/lvl_u1/lvl_4/lvl_4_3> .
+    schema:citation "Art. 47 DZV"@de,
+        "Anhang 2 Ziff. 4.3 DZV"@de .
 
 program:7086c8e8-d2c9-55f8-9089-49ebfeed6d84 a eCH-0264:Program ;
     schema:name "Zusatzbeitrag für die Milchproduktion"@de,
@@ -346,7 +347,7 @@ program:7086c8e8-d2c9-55f8-9089-49ebfeed6d84 a eCH-0264:Program ;
     dcterms:isPartOf program:69bfa67e-c44d-5704-a635-239e1d1e2d6f ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_47_a> ;
+    schema:citation "Art. 47a DZV"@de ;
     schema:startDate "2024-01-01"^^xsd:date .
 
 program:9d8ff6af-6368-5e37-9263-c38742880b4d a eCH-0264:Program ;
@@ -357,7 +358,7 @@ program:9d8ff6af-6368-5e37-9263-c38742880b4d a eCH-0264:Program ;
     dcterms:isPartOf program:69bfa67e-c44d-5704-a635-239e1d1e2d6f ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_47_b> ;
+    schema:citation "Art. 47b DZV"@de ;
     schema:startDate "2024-01-01"^^xsd:date .
 
 program:959bbc08-0d58-5faa-a9ed-1571864fee8b a eCH-0264:Program ;
@@ -368,7 +369,7 @@ program:959bbc08-0d58-5faa-a9ed-1571864fee8b a eCH-0264:Program ;
     dcterms:isPartOf program:676c957e-d871-5f90-a85e-3eedda01910a ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_2> ;
+    schema:citation "Art. 2 DZV"@de ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;
     schema:url <https://www.blw.admin.ch/de/versorgungssicherheitsbeitraege> .
 
@@ -380,8 +381,8 @@ program:d6d7884d-4b0a-514b-9ce1-76f6caa713e2 a eCH-0264:Program ;
     dcterms:isPartOf program:959bbc08-0d58-5faa-a9ed-1571864fee8b ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_50>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_51> .
+    schema:citation "Art. 50 DZV"@de,
+        "Art. 51 DZV"@de .
 
 program:c61cda6e-d0f9-5ddc-9646-cce59b8a3075 a eCH-0264:Program ;
     schema:name "Produktionserschwernisbeitrag"@de,
@@ -391,7 +392,7 @@ program:c61cda6e-d0f9-5ddc-9646-cce59b8a3075 a eCH-0264:Program ;
     dcterms:isPartOf program:959bbc08-0d58-5faa-a9ed-1571864fee8b ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_52> .
+    schema:citation "Art. 52 DZV"@de .
 
 program:6beed394-03e2-520e-a844-3a9a67fcee0e a eCH-0264:Program ;
     schema:name "Beitrag für die offene Ackerfläche und für Dauerkulturen"@de,
@@ -401,7 +402,7 @@ program:6beed394-03e2-520e-a844-3a9a67fcee0e a eCH-0264:Program ;
     dcterms:isPartOf program:959bbc08-0d58-5faa-a9ed-1571864fee8b ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_53> .
+    schema:citation "Art. 53 DZV"@de .
 
 program:10a9d79e-dc30-5d84-87a1-3f8ade6b24af a eCH-0264:Program ;
     schema:name "Biodiversitätsbeitrag"@de,
@@ -412,10 +413,10 @@ program:10a9d79e-dc30-5d84-87a1-3f8ade6b24af a eCH-0264:Program ;
     dcterms:isPartOf program:676c957e-d871-5f90-a85e-3eedda01910a ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_56>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_57>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4> ;
+    schema:citation "Art. 55 DZV"@de,
+        "Art. 56 DZV"@de,
+        "Art. 57 DZV"@de,
+        "Anhang 4 DZV"@de ;
     schema:url <https://www.blw.admin.ch/de/biodiversitaetsbeitraege> .
 
 program:487b57e5-bc47-508c-912b-3cbbbd0e2a4a a eCH-0264:Program ;
@@ -427,9 +428,9 @@ program:487b57e5-bc47-508c-912b-3cbbbd0e2a4a a eCH-0264:Program ;
     dcterms:isPartOf program:10a9d79e-dc30-5d84-87a1-3f8ade6b24af ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_56>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_58>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A> ;
+    schema:citation "Art. 56 DZV"@de,
+        "Art. 58 DZV"@de,
+        "Anhang 4 Bst. A DZV"@de ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
 
 program:b04ed431-e27f-5d42-826b-9d38b9efd226 a eCH-0264:Program ;
@@ -442,9 +443,9 @@ program:b04ed431-e27f-5d42-826b-9d38b9efd226 a eCH-0264:Program ;
     dcterms:isPartOf program:10a9d79e-dc30-5d84-87a1-3f8ade6b24af ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_56>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_59>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A> .
+    schema:citation "Art. 56 DZV"@de,
+        "Art. 59 DZV"@de,
+        "Anhang 4 Bst. A DZV"@de .
 
 program:1c18554f-d1c0-523c-83da-aa80b25c3dfb a eCH-0264:Program ;
     schema:name "Extensiv genutzte Wiesen (Qualitätsstufe I)"@de,
@@ -454,8 +455,8 @@ program:1c18554f-d1c0-523c-83da-aa80b25c3dfb a eCH-0264:Program ;
     dcterms:isPartOf program:487b57e5-bc47-508c-912b-3cbbbd0e2a4a ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_1> .
+    schema:citation "Art. 55 DZV"@de,
+        "Anhang 4 Bst. A Ziff. 1 DZV"@de .
 
 program:882655a0-5ccc-5f3d-acf4-5c7a2f5e78d4 a eCH-0264:Program ;
     schema:name "Extensiv genutzte Wiesen (Qualitätsstufe II)"@de,
@@ -465,8 +466,8 @@ program:882655a0-5ccc-5f3d-acf4-5c7a2f5e78d4 a eCH-0264:Program ;
     dcterms:isPartOf program:b04ed431-e27f-5d42-826b-9d38b9efd226 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_1> ;
+    schema:citation "Art. 55 DZV"@de,
+        "Anhang 4 Bst. A Ziff. 1 DZV"@de ;
     dcterms:requires program:1c18554f-d1c0-523c-83da-aa80b25c3dfb .
 
 program:4e9eeea4-e5c2-5cb2-8dcc-d151a3996553 a eCH-0264:Program ;
@@ -477,8 +478,8 @@ program:4e9eeea4-e5c2-5cb2-8dcc-d151a3996553 a eCH-0264:Program ;
     dcterms:isPartOf program:487b57e5-bc47-508c-912b-3cbbbd0e2a4a ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_2> .
+    schema:citation "Art. 55 DZV"@de,
+        "Anhang 4 Bst. A Ziff. 2 DZV"@de .
 
 program:db1c0d1a-b168-5652-ba4e-95834c1214a5 a eCH-0264:Program ;
     schema:name "Wenig intensiv genutzte Wiesen (Qualitätsstufe II)"@de,
@@ -488,8 +489,8 @@ program:db1c0d1a-b168-5652-ba4e-95834c1214a5 a eCH-0264:Program ;
     dcterms:isPartOf program:b04ed431-e27f-5d42-826b-9d38b9efd226 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_2> ;
+    schema:citation "Art. 55 DZV"@de,
+        "Anhang 4 Bst. A Ziff. 2 DZV"@de ;
     dcterms:requires program:4e9eeea4-e5c2-5cb2-8dcc-d151a3996553 .
 
 program:596a0609-8f63-5092-9b79-53101c2f0d30 a eCH-0264:Program ;
@@ -500,8 +501,8 @@ program:596a0609-8f63-5092-9b79-53101c2f0d30 a eCH-0264:Program ;
     dcterms:isPartOf program:487b57e5-bc47-508c-912b-3cbbbd0e2a4a ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_3> .
+    schema:citation "Art. 55 DZV"@de,
+        "Anhang 4 Bst. A Ziff. 3 DZV"@de .
 
 program:209b4314-becb-5776-afbc-4ed1c8510066 a eCH-0264:Program ;
     schema:name "Extensiv genutzte Weiden (Qualitätsstufe II)"@de,
@@ -511,8 +512,8 @@ program:209b4314-becb-5776-afbc-4ed1c8510066 a eCH-0264:Program ;
     dcterms:isPartOf program:b04ed431-e27f-5d42-826b-9d38b9efd226 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_3> ;
+    schema:citation "Art. 55 DZV"@de,
+        "Anhang 4 Bst. A Ziff. 3 DZV"@de ;
     dcterms:requires program:596a0609-8f63-5092-9b79-53101c2f0d30 .
 
 program:7ff96d3b-595c-5c32-9cd4-4e48a3e8b584 a eCH-0264:Program ;
@@ -523,8 +524,8 @@ program:7ff96d3b-595c-5c32-9cd4-4e48a3e8b584 a eCH-0264:Program ;
     dcterms:isPartOf program:487b57e5-bc47-508c-912b-3cbbbd0e2a4a ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_4> .
+    schema:citation "Art. 55 DZV"@de,
+        "Anhang 4 Bst. A Ziff. 4 DZV"@de .
 
 program:af986fd4-2e30-5df1-abbd-d1dc246096ec a eCH-0264:Program ;
     schema:name "Waldweiden (Qualitätsstufe II)"@de,
@@ -534,8 +535,8 @@ program:af986fd4-2e30-5df1-abbd-d1dc246096ec a eCH-0264:Program ;
     dcterms:isPartOf program:b04ed431-e27f-5d42-826b-9d38b9efd226 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_4> ;
+    schema:citation "Art. 55 DZV"@de,
+        "Anhang 4 Bst. A Ziff. 4 DZV"@de ;
     dcterms:requires program:7ff96d3b-595c-5c32-9cd4-4e48a3e8b584 .
 
 program:8cdf314f-2a3d-574d-9309-1e9b3d2f4e0d a eCH-0264:Program ;
@@ -546,8 +547,8 @@ program:8cdf314f-2a3d-574d-9309-1e9b3d2f4e0d a eCH-0264:Program ;
     dcterms:isPartOf program:487b57e5-bc47-508c-912b-3cbbbd0e2a4a ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_5> .
+    schema:citation "Art. 55 DZV"@de,
+        "Anhang 4 Bst. A Ziff. 5 DZV"@de .
 
 program:96d9233d-e852-5e97-90a9-0c7def66b9cb a eCH-0264:Program ;
     schema:name "Streueflächen (Qualitätsstufe II)"@de,
@@ -557,8 +558,8 @@ program:96d9233d-e852-5e97-90a9-0c7def66b9cb a eCH-0264:Program ;
     dcterms:isPartOf program:b04ed431-e27f-5d42-826b-9d38b9efd226 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_5> ;
+    schema:citation "Art. 55 DZV"@de,
+        "Anhang 4 Bst. A Ziff. 5 DZV"@de ;
     dcterms:requires program:8cdf314f-2a3d-574d-9309-1e9b3d2f4e0d .
 
 program:792a4fc7-30f9-5ef2-bb0c-6a83eb19f1cf a eCH-0264:Program ;
@@ -569,8 +570,8 @@ program:792a4fc7-30f9-5ef2-bb0c-6a83eb19f1cf a eCH-0264:Program ;
     dcterms:isPartOf program:487b57e5-bc47-508c-912b-3cbbbd0e2a4a ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_6> .
+    schema:citation "Art. 55 DZV"@de,
+        "Anhang 4 Bst. A Ziff. 6 DZV"@de .
 
 program:9a417a00-6523-5229-963e-5cb862fef8bb a eCH-0264:Program ;
     schema:name "Hecken, Feld- und Ufergehölze (Qualitätsstufe II)"@de,
@@ -580,8 +581,8 @@ program:9a417a00-6523-5229-963e-5cb862fef8bb a eCH-0264:Program ;
     dcterms:isPartOf program:b04ed431-e27f-5d42-826b-9d38b9efd226 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_6> ;
+    schema:citation "Art. 55 DZV"@de,
+        "Anhang 4 Bst. A Ziff. 6 DZV"@de ;
     dcterms:requires program:792a4fc7-30f9-5ef2-bb0c-6a83eb19f1cf .
 
 program:0e93d145-72fa-5d6b-b91e-b0033d71129b a eCH-0264:Program ;
@@ -592,8 +593,8 @@ program:0e93d145-72fa-5d6b-b91e-b0033d71129b a eCH-0264:Program ;
     dcterms:isPartOf program:487b57e5-bc47-508c-912b-3cbbbd0e2a4a ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_7> .
+    schema:citation "Art. 55 DZV"@de,
+        "Anhang 4 Bst. A Ziff. 7 DZV"@de .
 
 program:7f25dea6-b4cd-592a-9051-6ff1f664de32 a eCH-0264:Program ;
     schema:name "Buntbrachen (Qualitätsstufe I)"@de,
@@ -603,8 +604,8 @@ program:7f25dea6-b4cd-592a-9051-6ff1f664de32 a eCH-0264:Program ;
     dcterms:isPartOf program:487b57e5-bc47-508c-912b-3cbbbd0e2a4a ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_8> ;
+    schema:citation "Art. 55 DZV"@de,
+        "Anhang 4 Bst. A Ziff. 8 DZV"@de ;
     dcterms:isReplacedBy program:23cb6384-b40d-5d20-a65e-012b944a15f0 ;
     schema:endDate "2026-12-31"^^xsd:date .
 
@@ -616,8 +617,8 @@ program:492f856c-e371-551a-8e4b-287004858b4a a eCH-0264:Program ;
     dcterms:isPartOf program:487b57e5-bc47-508c-912b-3cbbbd0e2a4a ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_9> ;
+    schema:citation "Art. 55 DZV"@de,
+        "Anhang 4 Bst. A Ziff. 9 DZV"@de ;
     dcterms:isReplacedBy program:23cb6384-b40d-5d20-a65e-012b944a15f0 ;
     schema:endDate "2026-12-31"^^xsd:date .
 
@@ -630,8 +631,8 @@ program:3a77ac2b-61ae-5b0d-8d9d-bd5e392602db a eCH-0264:Program ;
     dcterms:isPartOf program:487b57e5-bc47-508c-912b-3cbbbd0e2a4a ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_10> .
+    schema:citation "Art. 55 DZV"@de,
+        "Anhang 4 Bst. A Ziff. 10 DZV"@de .
 
 program:849ee47e-2d35-59b7-8b1d-b92d306378e0 a eCH-0264:Program ;
     schema:name "Saum auf Ackerfläche (Qualitätsstufe I)"@de,
@@ -641,8 +642,8 @@ program:849ee47e-2d35-59b7-8b1d-b92d306378e0 a eCH-0264:Program ;
     dcterms:isPartOf program:487b57e5-bc47-508c-912b-3cbbbd0e2a4a ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_11> ;
+    schema:citation "Art. 55 DZV"@de,
+        "Anhang 4 Bst. A Ziff. 11 DZV"@de ;
     dcterms:isReplacedBy program:23cb6384-b40d-5d20-a65e-012b944a15f0 ;
     schema:endDate "2026-12-31"^^xsd:date .
 
@@ -654,8 +655,8 @@ program:309fae3e-a96e-55b2-9dcf-e301c5c10ecb a eCH-0264:Program ;
     dcterms:isPartOf program:487b57e5-bc47-508c-912b-3cbbbd0e2a4a ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_12> .
+    schema:citation "Art. 55 DZV"@de,
+        "Anhang 4 Bst. A Ziff. 12 DZV"@de .
 
 program:745b5db0-a350-54d0-91c3-fb2e2b8a7dec a eCH-0264:Program ;
     schema:name "Hochstamm-Feldobstbäume (Qualitätsstufe II)"@de,
@@ -665,8 +666,8 @@ program:745b5db0-a350-54d0-91c3-fb2e2b8a7dec a eCH-0264:Program ;
     dcterms:isPartOf program:b04ed431-e27f-5d42-826b-9d38b9efd226 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_12> ;
+    schema:citation "Art. 55 DZV"@de,
+        "Anhang 4 Bst. A Ziff. 12 DZV"@de ;
     dcterms:requires program:309fae3e-a96e-55b2-9dcf-e301c5c10ecb .
 
 program:23272f57-ecb2-5076-86fb-a7a84bab9cd2 a eCH-0264:Program ;
@@ -677,8 +678,8 @@ program:23272f57-ecb2-5076-86fb-a7a84bab9cd2 a eCH-0264:Program ;
     dcterms:isPartOf program:b04ed431-e27f-5d42-826b-9d38b9efd226 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_14> ;
+    schema:citation "Art. 55 DZV"@de,
+        "Anhang 4 Bst. A Ziff. 14 DZV"@de ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
 
 program:ae057ae0-e832-5d21-a110-3cc65f0fde70 a eCH-0264:Program ;
@@ -689,8 +690,8 @@ program:ae057ae0-e832-5d21-a110-3cc65f0fde70 a eCH-0264:Program ;
     dcterms:isPartOf program:b04ed431-e27f-5d42-826b-9d38b9efd226 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_15> ;
+    schema:citation "Art. 55 DZV"@de,
+        "Anhang 4 Bst. A Ziff. 15 DZV"@de ;
     dcterms:requires program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
 
 program:23cb6384-b40d-5d20-a65e-012b944a15f0 a eCH-0264:Program ;
@@ -701,8 +702,8 @@ program:23cb6384-b40d-5d20-a65e-012b944a15f0 a eCH-0264:Program ;
     dcterms:isPartOf program:487b57e5-bc47-508c-912b-3cbbbd0e2a4a ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20270101> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20270101/de#art_55>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20270101/de#annex_4/lvl_u1/lvl_A/lvl_8> ;
+    schema:citation "Art. 55 DZV (Fassung vom 1. Januar 2027)"@de,
+        "Anhang 4 Bst. A Ziff. 8 DZV (Fassung vom 1. Januar 2027)"@de ;
     dcterms:replaces program:7f25dea6-b4cd-592a-9051-6ff1f664de32 ;
     dcterms:replaces program:492f856c-e371-551a-8e4b-287004858b4a ;
     dcterms:replaces program:849ee47e-2d35-59b7-8b1d-b92d306378e0 ;
@@ -717,9 +718,9 @@ program:b7df326e-fafb-5517-aacd-e25064b9c096 a eCH-0264:Program ;
     dcterms:isPartOf program:10a9d79e-dc30-5d84-87a1-3f8ade6b24af ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20251201> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20251201/de#art_61>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20251201/de#art_62>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_115_i> ;
+    schema:citation "Art. 61 DZV (Fassung vom 1. Dezember 2025)"@de,
+        "Art. 62 DZV (Fassung vom 1. Dezember 2025)"@de,
+        "Art. 115i DZV"@de ;
     dcterms:requires program:487b57e5-bc47-508c-912b-3cbbbd0e2a4a ;
     dcterms:isReplacedBy program:1ed76bb2-86d4-51df-ac0c-c249cfe94f5a ;
     schema:endDate "2027-12-31"^^xsd:date .
@@ -732,8 +733,8 @@ program:afc15239-f781-5744-847a-61a02ab24bf6 a eCH-0264:Program ;
     dcterms:isPartOf program:10a9d79e-dc30-5d84-87a1-3f8ade6b24af ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20251201> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20251201/de#art_55>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_115_i> ;
+    schema:citation "Art. 55 DZV (Fassung vom 1. Dezember 2025)"@de,
+        "Art. 115i DZV"@de ;
     dcterms:isReplacedBy program:1ed76bb2-86d4-51df-ac0c-c249cfe94f5a ;
     schema:endDate "2027-12-31"^^xsd:date .
 
@@ -746,7 +747,7 @@ program:0f14f447-f7c4-5db4-99ee-e9b039db0905 a eCH-0264:Program ;
     dcterms:isPartOf program:afc15239-f781-5744-847a-61a02ab24bf6 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20251201> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_115_i> ;
+    schema:citation "Art. 115i DZV"@de ;
     schema:endDate "2027-12-31"^^xsd:date .
 
 program:5c23e13d-c61e-599f-b60b-6695a00f5a53 a eCH-0264:Program ;
@@ -758,8 +759,8 @@ program:5c23e13d-c61e-599f-b60b-6695a00f5a53 a eCH-0264:Program ;
     dcterms:isPartOf program:676c957e-d871-5f90-a85e-3eedda01910a ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_65>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_82_h> ;
+    schema:citation "Art. 65 DZV"@de,
+        "Art. 82h DZV"@de ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;
     eCH-0264:excludes program:acb95f6c-b102-55bc-aa92-1d161c4eec58 ;
     schema:url <https://www.blw.admin.ch/de/produktionssystembeitraege> .
@@ -774,8 +775,8 @@ program:be176b18-f1ed-5328-a267-027d01158645 a eCH-0264:Program ;
     dcterms:isPartOf program:5c23e13d-c61e-599f-b60b-6695a00f5a53 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_66>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_67> ;
+    schema:citation "Art. 66 DZV"@de,
+        "Art. 67 DZV"@de ;
     dcterms:requires program:088cecef-7c9a-5a29-a126-df76c5cbe3fa ;
     eCH-0264:excludes program:9905125a-3d8c-5df3-8687-b87682b2872b .
 
@@ -787,7 +788,7 @@ program:83c3f332-6027-5ce5-9ba0-6f4f61887301 a eCH-0264:Program ;
     dcterms:isPartOf program:5c23e13d-c61e-599f-b60b-6695a00f5a53 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_65> .
+    schema:citation "Art. 65 DZV"@de .
 
 program:d059f94d-a7df-5dc2-9a38-f4c6a0e8afc0 a eCH-0264:Program ;
     schema:name "Beitrag für den Verzicht auf Pflanzenschutzmittel im Ackerbau"@de,
@@ -798,7 +799,7 @@ program:d059f94d-a7df-5dc2-9a38-f4c6a0e8afc0 a eCH-0264:Program ;
     dcterms:isPartOf program:83c3f332-6027-5ce5-9ba0-6f4f61887301 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_68> .
+    schema:citation "Art. 68 DZV"@de .
 
 program:511cfc8e-ceba-5894-b997-dc2ecf3ae225 a eCH-0264:Program ;
     schema:name "Beitrag für den Verzicht auf Insektizide und Akarizide im Gemüse- und Beerenanbau"@de,
@@ -809,7 +810,7 @@ program:511cfc8e-ceba-5894-b997-dc2ecf3ae225 a eCH-0264:Program ;
     dcterms:isPartOf program:83c3f332-6027-5ce5-9ba0-6f4f61887301 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_69> .
+    schema:citation "Art. 69 DZV"@de .
 
 program:a7c2b9fc-2dbb-5cd3-be77-e9181a35bd7f a eCH-0264:Program ;
     schema:name "Beitrag für den Verzicht auf Insektizide, Akarizide und Fungizide nach der Blüte bei Dauerkulturen"@de,
@@ -820,7 +821,7 @@ program:a7c2b9fc-2dbb-5cd3-be77-e9181a35bd7f a eCH-0264:Program ;
     dcterms:isPartOf program:83c3f332-6027-5ce5-9ba0-6f4f61887301 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_70> .
+    schema:citation "Art. 70 DZV"@de .
 
 program:9905125a-3d8c-5df3-8687-b87682b2872b a eCH-0264:Program ;
     schema:name "Beitrag für die Bewirtschaftung von Flächen mit Dauerkulturen mit Hilfsmitteln nach der biologischen Landwirtschaft"@de,
@@ -831,7 +832,7 @@ program:9905125a-3d8c-5df3-8687-b87682b2872b a eCH-0264:Program ;
     dcterms:isPartOf program:83c3f332-6027-5ce5-9ba0-6f4f61887301 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_71> ;
+    schema:citation "Art. 71 DZV"@de ;
     eCH-0264:excludes program:be176b18-f1ed-5328-a267-027d01158645 .
 
 program:e850fc52-a3c2-5460-a568-9bf18225ad83 a eCH-0264:Program ;
@@ -843,7 +844,7 @@ program:e850fc52-a3c2-5460-a568-9bf18225ad83 a eCH-0264:Program ;
     dcterms:isPartOf program:83c3f332-6027-5ce5-9ba0-6f4f61887301 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_71_a> .
+    schema:citation "Art. 71a DZV"@de .
 
 program:a63f7da1-e8c4-5e84-9ca5-ff20f5236e58 a eCH-0264:Program ;
     schema:name "Beitrag für die funktionale Biodiversität in Form eines Beitrags für Nützlingsstreifen"@de,
@@ -855,8 +856,8 @@ program:a63f7da1-e8c4-5e84-9ca5-ff20f5236e58 a eCH-0264:Program ;
     dcterms:isPartOf program:5c23e13d-c61e-599f-b60b-6695a00f5a53 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_71_b>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4_a> ;
+    schema:citation "Art. 71b DZV"@de,
+        "Anhang 4a DZV"@de ;
     schema:startDate "2023-01-01"^^xsd:date .
 
 program:87288a98-dd51-5bd3-8fb3-7ee8df8f95ca a eCH-0264:Program ;
@@ -867,7 +868,7 @@ program:87288a98-dd51-5bd3-8fb3-7ee8df8f95ca a eCH-0264:Program ;
     dcterms:isPartOf program:5c23e13d-c61e-599f-b60b-6695a00f5a53 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_65> ;
+    schema:citation "Art. 65 DZV"@de ;
     schema:startDate "2023-01-01"^^xsd:date .
 
 program:6dc43c2d-ade0-5432-8a0b-5bd140dc4695 a eCH-0264:Program ;
@@ -878,7 +879,7 @@ program:6dc43c2d-ade0-5432-8a0b-5bd140dc4695 a eCH-0264:Program ;
     dcterms:isPartOf program:87288a98-dd51-5bd3-8fb3-7ee8df8f95ca ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_71_c> ;
+    schema:citation "Art. 71c DZV"@de ;
     schema:startDate "2023-01-01"^^xsd:date .
 
 program:f5241267-e8f4-5e1d-9cf8-985c3daed249 a eCH-0264:Program ;
@@ -890,7 +891,7 @@ program:f5241267-e8f4-5e1d-9cf8-985c3daed249 a eCH-0264:Program ;
     dcterms:isPartOf program:6dc43c2d-ade0-5432-8a0b-5bd140dc4695 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_71_c> .
+    schema:citation "Art. 71c DZV"@de .
 
 program:fd2654df-b823-5511-8cfb-9455432f9be3 a eCH-0264:Program ;
     schema:name "Angemessene Bedeckung des Bodens: übrige Hauptkulturen auf offener Ackerfläche"@de,
@@ -901,7 +902,7 @@ program:fd2654df-b823-5511-8cfb-9455432f9be3 a eCH-0264:Program ;
     dcterms:isPartOf program:6dc43c2d-ade0-5432-8a0b-5bd140dc4695 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_71_c> .
+    schema:citation "Art. 71c DZV"@de .
 
 program:39fc62df-e4d2-5ceb-9ea4-05855c307431 a eCH-0264:Program ;
     schema:name "Angemessene Bedeckung des Bodens: Reben"@de,
@@ -912,7 +913,7 @@ program:39fc62df-e4d2-5ceb-9ea4-05855c307431 a eCH-0264:Program ;
     dcterms:isPartOf program:6dc43c2d-ade0-5432-8a0b-5bd140dc4695 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_71_c> .
+    schema:citation "Art. 71c DZV"@de .
 
 program:4a5b82f2-1178-5ed5-bacb-bc914078b3f0 a eCH-0264:Program ;
     schema:name "Beitrag für die schonende Bodenbearbeitung von Hauptkulturen auf der Ackerfläche"@de,
@@ -923,7 +924,7 @@ program:4a5b82f2-1178-5ed5-bacb-bc914078b3f0 a eCH-0264:Program ;
     dcterms:isPartOf program:87288a98-dd51-5bd3-8fb3-7ee8df8f95ca ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_71_d> ;
+    schema:citation "Art. 71d DZV"@de ;
     schema:startDate "2023-01-01"^^xsd:date .
 
 program:2b4adfd3-60da-5b07-a422-d4ee43044169 a eCH-0264:Program ;
@@ -935,7 +936,7 @@ program:2b4adfd3-60da-5b07-a422-d4ee43044169 a eCH-0264:Program ;
     dcterms:isPartOf program:5c23e13d-c61e-599f-b60b-6695a00f5a53 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_71_e> ;
+    schema:citation "Art. 71e DZV"@de ;
     schema:startDate "2023-01-01"^^xsd:date .
 
 program:2d53c282-a809-5af4-82db-f989aada3014 a eCH-0264:Program ;
@@ -950,9 +951,9 @@ program:2d53c282-a809-5af4-82db-f989aada3014 a eCH-0264:Program ;
     dcterms:isPartOf program:5c23e13d-c61e-599f-b60b-6695a00f5a53 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_71_f>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_71_g>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_5> .
+    schema:citation "Art. 71f DZV"@de,
+        "Art. 71g DZV"@de,
+        "Anhang 5 DZV"@de .
 
 program:be6a4410-634e-58fb-ae1d-9b0b47c5f394 a eCH-0264:Program ;
     schema:name "Tierwohlbeiträge"@de,
@@ -962,10 +963,10 @@ program:be6a4410-634e-58fb-ae1d-9b0b47c5f394 a eCH-0264:Program ;
     dcterms:isPartOf program:5c23e13d-c61e-599f-b60b-6695a00f5a53 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_72>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_73>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_76>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6> .
+    schema:citation "Art. 72 DZV"@de,
+        "Art. 73 DZV"@de,
+        "Art. 76 DZV"@de,
+        "Anhang 6 DZV"@de .
 
 program:6333494f-5b34-5b09-a531-29a908876901 a eCH-0264:Program ;
     schema:name "Beitrag für besonders tierfreundliche Stallhaltungssysteme"@de,
@@ -979,9 +980,9 @@ program:6333494f-5b34-5b09-a531-29a908876901 a eCH-0264:Program ;
     dcterms:isPartOf program:be6a4410-634e-58fb-ae1d-9b0b47c5f394 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_74>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_A>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_A/lvl_1> .
+    schema:citation "Art. 74 DZV"@de,
+        "Anhang 6 Bst. A DZV"@de,
+        "Anhang 6 Bst. A Ziff. 1 DZV"@de .
 
 program:a79761f7-36c1-5c98-a57f-2e72c583d9bb a eCH-0264:Program ;
     schema:name "Beitrag für regelmässigen Auslauf im Freien"@de,
@@ -995,9 +996,9 @@ program:a79761f7-36c1-5c98-a57f-2e72c583d9bb a eCH-0264:Program ;
     dcterms:isPartOf program:be6a4410-634e-58fb-ae1d-9b0b47c5f394 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_75>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_B>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_B/lvl_1> .
+    schema:citation "Art. 75 DZV"@de,
+        "Anhang 6 Bst. B DZV"@de,
+        "Anhang 6 Bst. B Ziff. 1 DZV"@de .
 
 program:c710958c-c06e-5a94-b084-9f6217b46305 a eCH-0264:Program ;
     schema:name "BTS-Beitrag: Rindergattung und Wasserbüffel"@de,
@@ -1007,9 +1008,9 @@ program:c710958c-c06e-5a94-b084-9f6217b46305 a eCH-0264:Program ;
     dcterms:isPartOf program:6333494f-5b34-5b09-a531-29a908876901 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_73>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_74>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_A/lvl_2> .
+    schema:citation "Art. 73 DZV"@de,
+        "Art. 74 DZV"@de,
+        "Anhang 6 Bst. A Ziff. 2 DZV"@de .
 
 program:57784514-8bf0-5de2-919b-230bb36edfe0 a eCH-0264:Program ;
     schema:name "BTS-Beitrag: Pferdegattung"@de,
@@ -1019,9 +1020,9 @@ program:57784514-8bf0-5de2-919b-230bb36edfe0 a eCH-0264:Program ;
     dcterms:isPartOf program:6333494f-5b34-5b09-a531-29a908876901 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_73>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_74>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_A/lvl_3> .
+    schema:citation "Art. 73 DZV"@de,
+        "Art. 74 DZV"@de,
+        "Anhang 6 Bst. A Ziff. 3 DZV"@de .
 
 program:8a765e73-013e-53c7-a462-5ae9670ddee8 a eCH-0264:Program ;
     schema:name "BTS-Beitrag: Ziegengattung"@de,
@@ -1031,9 +1032,9 @@ program:8a765e73-013e-53c7-a462-5ae9670ddee8 a eCH-0264:Program ;
     dcterms:isPartOf program:6333494f-5b34-5b09-a531-29a908876901 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_73>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_74>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_A/lvl_4> .
+    schema:citation "Art. 73 DZV"@de,
+        "Art. 74 DZV"@de,
+        "Anhang 6 Bst. A Ziff. 4 DZV"@de .
 
 program:640376e4-2c2d-5efb-9466-477360447888 a eCH-0264:Program ;
     schema:name "BTS-Beitrag: Schweinegattung"@de,
@@ -1043,9 +1044,9 @@ program:640376e4-2c2d-5efb-9466-477360447888 a eCH-0264:Program ;
     dcterms:isPartOf program:6333494f-5b34-5b09-a531-29a908876901 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_73>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_74>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_A/lvl_5> .
+    schema:citation "Art. 73 DZV"@de,
+        "Art. 74 DZV"@de,
+        "Anhang 6 Bst. A Ziff. 5 DZV"@de .
 
 program:62135bcc-fd82-5aca-a9f2-8197f87b2fc7 a eCH-0264:Program ;
     schema:name "BTS-Beitrag: Kaninchen"@de,
@@ -1055,9 +1056,9 @@ program:62135bcc-fd82-5aca-a9f2-8197f87b2fc7 a eCH-0264:Program ;
     dcterms:isPartOf program:6333494f-5b34-5b09-a531-29a908876901 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_73>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_74>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_A/lvl_6> .
+    schema:citation "Art. 73 DZV"@de,
+        "Art. 74 DZV"@de,
+        "Anhang 6 Bst. A Ziff. 6 DZV"@de .
 
 program:4c72683c-9aaa-5e6f-9078-a24625c065e6 a eCH-0264:Program ;
     schema:name "BTS-Beitrag: Nutzgeflügel"@de,
@@ -1067,9 +1068,9 @@ program:4c72683c-9aaa-5e6f-9078-a24625c065e6 a eCH-0264:Program ;
     dcterms:isPartOf program:6333494f-5b34-5b09-a531-29a908876901 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_73>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_74>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_A/lvl_7> .
+    schema:citation "Art. 73 DZV"@de,
+        "Art. 74 DZV"@de,
+        "Anhang 6 Bst. A Ziff. 7 DZV"@de .
 
 program:2d6c9fbd-56a6-5776-9e80-51a980e66895 a eCH-0264:Program ;
     schema:name "RAUS-Beitrag: Rindergattung und Wasserbüffel"@de,
@@ -1079,9 +1080,9 @@ program:2d6c9fbd-56a6-5776-9e80-51a980e66895 a eCH-0264:Program ;
     dcterms:isPartOf program:a79761f7-36c1-5c98-a57f-2e72c583d9bb ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_73>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_75>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_B/lvl_2> ;
+    schema:citation "Art. 73 DZV"@de,
+        "Art. 75 DZV"@de,
+        "Anhang 6 Bst. B Ziff. 2 DZV"@de ;
     eCH-0264:excludes program:33e18754-5703-57e9-85e6-7394662d2f17 .
 
 program:7817acc4-1b7c-5c1b-ac40-7d067cf62a55 a eCH-0264:Program ;
@@ -1092,9 +1093,9 @@ program:7817acc4-1b7c-5c1b-ac40-7d067cf62a55 a eCH-0264:Program ;
     dcterms:isPartOf program:a79761f7-36c1-5c98-a57f-2e72c583d9bb ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_73>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_75>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_B/lvl_2> .
+    schema:citation "Art. 73 DZV"@de,
+        "Art. 75 DZV"@de,
+        "Anhang 6 Bst. B Ziff. 2 DZV"@de .
 
 program:f8c47138-b1c5-5966-b073-de5c53856c2d a eCH-0264:Program ;
     schema:name "RAUS-Beitrag: Ziegengattung"@de,
@@ -1104,9 +1105,9 @@ program:f8c47138-b1c5-5966-b073-de5c53856c2d a eCH-0264:Program ;
     dcterms:isPartOf program:a79761f7-36c1-5c98-a57f-2e72c583d9bb ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_73>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_75>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_B/lvl_2> .
+    schema:citation "Art. 73 DZV"@de,
+        "Art. 75 DZV"@de,
+        "Anhang 6 Bst. B Ziff. 2 DZV"@de .
 
 program:0072075f-f8b5-51e2-addf-e5da723d83ae a eCH-0264:Program ;
     schema:name "RAUS-Beitrag: Schafgattung"@de,
@@ -1116,9 +1117,9 @@ program:0072075f-f8b5-51e2-addf-e5da723d83ae a eCH-0264:Program ;
     dcterms:isPartOf program:a79761f7-36c1-5c98-a57f-2e72c583d9bb ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_73>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_75>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_B/lvl_2> .
+    schema:citation "Art. 73 DZV"@de,
+        "Art. 75 DZV"@de,
+        "Anhang 6 Bst. B Ziff. 2 DZV"@de .
 
 program:6e320c42-f6da-5da0-a134-2c7ca34bec97 a eCH-0264:Program ;
     schema:name "RAUS-Beitrag: Schweinegattung"@de,
@@ -1128,9 +1129,9 @@ program:6e320c42-f6da-5da0-a134-2c7ca34bec97 a eCH-0264:Program ;
     dcterms:isPartOf program:a79761f7-36c1-5c98-a57f-2e72c583d9bb ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_73>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_75>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_B/lvl_3> .
+    schema:citation "Art. 73 DZV"@de,
+        "Art. 75 DZV"@de,
+        "Anhang 6 Bst. B Ziff. 3 DZV"@de .
 
 program:e7020962-9603-52d3-bf17-ed609b65cecd a eCH-0264:Program ;
     schema:name "RAUS-Beitrag: Nutzgeflügel"@de,
@@ -1140,9 +1141,9 @@ program:e7020962-9603-52d3-bf17-ed609b65cecd a eCH-0264:Program ;
     dcterms:isPartOf program:a79761f7-36c1-5c98-a57f-2e72c583d9bb ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_73>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_75>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_B/lvl_4> .
+    schema:citation "Art. 73 DZV"@de,
+        "Art. 75 DZV"@de,
+        "Anhang 6 Bst. B Ziff. 4 DZV"@de .
 
 program:01512a53-681f-5db0-8462-859d3402826a a eCH-0264:Program ;
     schema:name "RAUS-Beitrag: Wildtiere"@de,
@@ -1152,10 +1153,10 @@ program:01512a53-681f-5db0-8462-859d3402826a a eCH-0264:Program ;
     dcterms:isPartOf program:a79761f7-36c1-5c98-a57f-2e72c583d9bb ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_73>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_75>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_B/lvl_5>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_B/lvl_6> .
+    schema:citation "Art. 73 DZV"@de,
+        "Art. 75 DZV"@de,
+        "Anhang 6 Bst. B Ziff. 5 DZV"@de,
+        "Anhang 6 Bst. B Ziff. 6 DZV"@de .
 
 program:33e18754-5703-57e9-85e6-7394662d2f17 a eCH-0264:Program ;
     schema:name "Beitrag für besonders hohen Auslauf- und Weideanteil für die Tierkategorien der Rindergattung und Wasserbüffel"@de,
@@ -1168,9 +1169,9 @@ program:33e18754-5703-57e9-85e6-7394662d2f17 a eCH-0264:Program ;
     dcterms:isPartOf program:be6a4410-634e-58fb-ae1d-9b0b47c5f394 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_73>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_75_a>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_C> ;
+    schema:citation "Art. 73 DZV"@de,
+        "Art. 75a DZV"@de,
+        "Anhang 6 Bst. C DZV"@de ;
     eCH-0264:excludes program:2d6c9fbd-56a6-5776-9e80-51a980e66895 ;
     schema:startDate "2023-01-01"^^xsd:date .
 
@@ -1182,7 +1183,7 @@ program:a1a5d11b-fbaf-5dc8-a96c-032fc7ea4c09 a eCH-0264:Program ;
     dcterms:isPartOf program:5c23e13d-c61e-599f-b60b-6695a00f5a53 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_77> ;
+    schema:citation "Art. 77 DZV"@de ;
     schema:startDate "2024-01-01"^^xsd:date .
 
 program:1ed76bb2-86d4-51df-ac0c-c249cfe94f5a a eCH-0264:Program ;
@@ -1197,10 +1198,10 @@ program:1ed76bb2-86d4-51df-ac0c-c249cfe94f5a a eCH-0264:Program ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124>,
         document:6c1dceec-db19-55e5-8157-99f2db359c0f ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_78>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_79>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_80>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_115_i> ;
+    schema:citation "Art. 78 DZV"@de,
+        "Art. 79 DZV"@de,
+        "Art. 80 DZV"@de,
+        "Art. 115i DZV"@de ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;
     dcterms:replaces program:afc15239-f781-5744-847a-61a02ab24bf6 ;
     dcterms:replaces program:b7df326e-fafb-5517-aacd-e25064b9c096 ;
@@ -1218,9 +1219,9 @@ program:887461b8-0232-54da-a1c0-11d17daeb8ba a eCH-0264:Program ;
     dcterms:isPartOf program:676c957e-d871-5f90-a85e-3eedda01910a ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20251201> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20251201/de#art_63>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20251201/de#art_64>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_115_i> ;
+    schema:citation "Art. 63 DZV (Fassung vom 1. Dezember 2025)"@de,
+        "Art. 64 DZV (Fassung vom 1. Dezember 2025)"@de,
+        "Art. 115i DZV"@de ;
     dcterms:isReplacedBy program:1ed76bb2-86d4-51df-ac0c-c249cfe94f5a ;
     schema:endDate "2027-12-31"^^xsd:date ;
     schema:url <https://www.blw.admin.ch/de/landschaftsqualitaet> .
@@ -1233,10 +1234,10 @@ program:4cff822d-a660-5601-b7a4-fb879d685a06 a eCH-0264:Program ;
     dcterms:isPartOf program:676c957e-d871-5f90-a85e-3eedda01910a ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20251201> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20251201/de#art_82_b>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20251201/de#art_82_c>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20251201/de#annex_6_a>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_115_i> ;
+    schema:citation "Art. 82b DZV (Fassung vom 1. Dezember 2025)"@de,
+        "Art. 82c DZV (Fassung vom 1. Dezember 2025)"@de,
+        "Anhang 6a DZV (Fassung vom 1. Dezember 2025)"@de,
+        "Art. 115i DZV"@de ;
     schema:endDate "2026-12-31"^^xsd:date ;
     schema:url <https://www.blw.admin.ch/de/ressourceneffizienzbeitraege> .
 
@@ -1248,7 +1249,7 @@ program:5d7ebab4-519f-5ad8-947d-acf7333f6f51 a eCH-0264:Program ;
     dcterms:isPartOf program:676c957e-d871-5f90-a85e-3eedda01910a ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_84> ;
+    schema:citation "Art. 84 DZV"@de ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;
     schema:url <https://www.blw.admin.ch/de/uebergangsbeitrag> .
 
@@ -1265,7 +1266,7 @@ program:64f06f42-ed80-53ab-af18-dccbba0fa686 a eCH-0264:Program ;
     dcterms:isPartOf program:e53abb2c-7d51-5672-b34f-fd041ea728a6 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/873/20260101> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/873/20260101/de#art_6_a> ;
+    schema:citation "Art. 6a EKBV"@de ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
 
 program:26fce247-b9bd-5e36-bd7d-68389a873c4e a eCH-0264:Program ;
@@ -1277,8 +1278,8 @@ program:26fce247-b9bd-5e36-bd7d-68389a873c4e a eCH-0264:Program ;
     dcterms:isPartOf program:64f06f42-ed80-53ab-af18-dccbba0fa686 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/873/20260101> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/873/20260101/de#art_1>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/873/20260101/de#art_2> ;
+    schema:citation "Art. 1 EKBV"@de,
+        "Art. 2 EKBV"@de ;
     schema:url <https://www.blw.admin.ch/de/einzelkulturbeitraege> .
 
 program:f8e1bd09-5d9d-5090-b8a4-7361887c5659 a eCH-0264:Program ;
@@ -1289,7 +1290,7 @@ program:f8e1bd09-5d9d-5090-b8a4-7361887c5659 a eCH-0264:Program ;
     dcterms:isPartOf program:26fce247-b9bd-5e36-bd7d-68389a873c4e ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/873/20260101> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/873/20260101/de#art_2> .
+    schema:citation "Art. 2 EKBV"@de .
 
 program:06ef5438-2a5d-57c3-acfb-2109a38779ec a eCH-0264:Program ;
     schema:name "Einzelkulturbeitrag: Saatgut von Kartoffeln"@de,
@@ -1299,7 +1300,7 @@ program:06ef5438-2a5d-57c3-acfb-2109a38779ec a eCH-0264:Program ;
     dcterms:isPartOf program:26fce247-b9bd-5e36-bd7d-68389a873c4e ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/873/20260101> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/873/20260101/de#art_2> .
+    schema:citation "Art. 2 EKBV"@de .
 
 program:15e63e0e-f5f6-5d6a-a09c-a60631ad9631 a eCH-0264:Program ;
     schema:name "Einzelkulturbeitrag: Saatgut von Futtergräsern, Futterleguminosen und Mais"@de,
@@ -1309,7 +1310,7 @@ program:15e63e0e-f5f6-5d6a-a09c-a60631ad9631 a eCH-0264:Program ;
     dcterms:isPartOf program:26fce247-b9bd-5e36-bd7d-68389a873c4e ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/873/20260101> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/873/20260101/de#art_2> .
+    schema:citation "Art. 2 EKBV"@de .
 
 program:3e6ef15c-911d-5c04-800b-046592fd6c15 a eCH-0264:Program ;
     schema:name "Einzelkulturbeitrag: Soja"@de,
@@ -1319,7 +1320,7 @@ program:3e6ef15c-911d-5c04-800b-046592fd6c15 a eCH-0264:Program ;
     dcterms:isPartOf program:26fce247-b9bd-5e36-bd7d-68389a873c4e ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/873/20260101> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/873/20260101/de#art_2> .
+    schema:citation "Art. 2 EKBV"@de .
 
 program:273a6000-12ad-59fb-8d80-8a669c850534 a eCH-0264:Program ;
     schema:name "Einzelkulturbeitrag: Bohnen, Erbsen, Lupinen, Wicken, Kichererbsen und Linsen"@de,
@@ -1329,7 +1330,7 @@ program:273a6000-12ad-59fb-8d80-8a669c850534 a eCH-0264:Program ;
     dcterms:isPartOf program:26fce247-b9bd-5e36-bd7d-68389a873c4e ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/873/20260101> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/873/20260101/de#art_2> .
+    schema:citation "Art. 2 EKBV"@de .
 
 program:37756a5c-05e4-5fe8-bc23-0d6493d7fb39 a eCH-0264:Program ;
     schema:name "Einzelkulturbeitrag: Zuckerrüben zur Zuckerherstellung"@de,
@@ -1339,7 +1340,7 @@ program:37756a5c-05e4-5fe8-bc23-0d6493d7fb39 a eCH-0264:Program ;
     dcterms:isPartOf program:26fce247-b9bd-5e36-bd7d-68389a873c4e ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/873/20260101> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/873/20260101/de#art_2> .
+    schema:citation "Art. 2 EKBV"@de .
 
 program:9d3075f3-be3a-5ff0-94c2-587ea8a99a76 a eCH-0264:Program ;
     schema:name "Zusatzbeitrag für Zuckerrüben zur Zuckerherstellung"@de,
@@ -1349,8 +1350,8 @@ program:9d3075f3-be3a-5ff0-94c2-587ea8a99a76 a eCH-0264:Program ;
     dcterms:isPartOf program:37756a5c-05e4-5fe8-bc23-0d6493d7fb39 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/873/20260101> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/873/20260101/de#art_1>,
-        <https://www.fedlex.admin.ch/eli/cc/2013/873/20260101/de#art_2> ;
+    schema:citation "Art. 1 EKBV"@de,
+        "Art. 2 EKBV"@de ;
     eCH-0264:requiresOneOf ( program:be176b18-f1ed-5328-a267-027d01158645 program:d059f94d-a7df-5dc2-9a38-f4c6a0e8afc0 ) ;
     schema:endDate "2026-12-31"^^xsd:date .
 
@@ -1363,7 +1364,7 @@ program:8b19a510-0fea-5ef7-8a4c-b1eb82a996d0 a eCH-0264:Program ;
     dcterms:isPartOf program:64f06f42-ed80-53ab-af18-dccbba0fa686 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/873/20260101> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/873/20260101/de#art_4> ;
+    schema:citation "Art. 4 EKBV"@de ;
     schema:url <https://www.blw.admin.ch/de/getreidezulage> .
 
 
@@ -1383,7 +1384,7 @@ program:4ef49282-3864-5274-a33a-948e72002a3b a eCH-0264:Program ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2015/766/20180101>,
         document:fba9a6d1-a2ce-5bcf-8261-19f828c1b282 ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2015/766/20180101/de#art_6_a> ;
+    schema:citation "Art. 6a PGRELV"@de ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;
     schema:startDate "2018-01-01"^^xsd:date ;
     schema:url <https://www.blw.admin.ch/de/in-situ-beitrag> .
@@ -1397,7 +1398,7 @@ program:bff8e708-137d-57b8-b54a-ca3ad7d29df1 a eCH-0264:Program ;
     dcterms:isPartOf program:4ef49282-3864-5274-a33a-948e72002a3b ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2015/766/20180101> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2015/766/20180101/de#art_6_a> .
+    schema:citation "Art. 6a PGRELV"@de .
 
 program:14a312d3-5b8a-52c1-b71f-21e86196b98b a eCH-0264:Program ;
     schema:name "In-situ-Erhaltung: Bärenklau-Knaulgraswiese"@de,
@@ -1408,7 +1409,7 @@ program:14a312d3-5b8a-52c1-b71f-21e86196b98b a eCH-0264:Program ;
     dcterms:isPartOf program:4ef49282-3864-5274-a33a-948e72002a3b ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2015/766/20180101> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2015/766/20180101/de#art_6_a> .
+    schema:citation "Art. 6a PGRELV"@de .
 
 program:136bb644-7c84-5d4b-944d-811e9ef615d0 a eCH-0264:Program ;
     schema:name "In-situ-Erhaltung: Italienisch Raigraswiese"@de,
@@ -1419,7 +1420,7 @@ program:136bb644-7c84-5d4b-944d-811e9ef615d0 a eCH-0264:Program ;
     dcterms:isPartOf program:4ef49282-3864-5274-a33a-948e72002a3b ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2015/766/20180101> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2015/766/20180101/de#art_6_a> .
+    schema:citation "Art. 6a PGRELV"@de .
 
 program:8cad629d-90e6-5b39-a0ce-7ad99124edef a eCH-0264:Program ;
     schema:name "In-situ-Erhaltung: Weissklee-Wiesenfuchsschwanz-Wiese"@de,
@@ -1430,7 +1431,7 @@ program:8cad629d-90e6-5b39-a0ce-7ad99124edef a eCH-0264:Program ;
     dcterms:isPartOf program:4ef49282-3864-5274-a33a-948e72002a3b ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2015/766/20180101> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2015/766/20180101/de#art_6_a> .
+    schema:citation "Art. 6a PGRELV"@de .
 
 program:fc4373b4-c915-5069-98f7-afc18bdb694c a eCH-0264:Program ;
     schema:name "In-situ-Erhaltung: Englisch Raigras-Wiesenrispen-Mähweide"@de,
@@ -1441,7 +1442,7 @@ program:fc4373b4-c915-5069-98f7-afc18bdb694c a eCH-0264:Program ;
     dcterms:isPartOf program:4ef49282-3864-5274-a33a-948e72002a3b ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2015/766/20180101> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2015/766/20180101/de#art_6_a> .
+    schema:citation "Art. 6a PGRELV"@de .
 
 program:f0dde5fa-7ca3-523c-93db-5f9f7fe64079 a eCH-0264:Program ;
     schema:name "In-situ-Erhaltung: Rispengras-Hahnenfuss-Kriechrasen"@de,
@@ -1452,7 +1453,7 @@ program:f0dde5fa-7ca3-523c-93db-5f9f7fe64079 a eCH-0264:Program ;
     dcterms:isPartOf program:4ef49282-3864-5274-a33a-948e72002a3b ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2015/766/20180101> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2015/766/20180101/de#art_6_a> .
+    schema:citation "Art. 6a PGRELV"@de .
 
 program:5858c59d-3c20-535f-8927-97434096aaba a eCH-0264:Program ;
     schema:name "In-situ-Erhaltung: Goldhaferwiese"@de,
@@ -1463,7 +1464,7 @@ program:5858c59d-3c20-535f-8927-97434096aaba a eCH-0264:Program ;
     dcterms:isPartOf program:4ef49282-3864-5274-a33a-948e72002a3b ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2015/766/20180101> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2015/766/20180101/de#art_6_a> .
+    schema:citation "Art. 6a PGRELV"@de .
 
 program:b6ca47dd-bfbd-54f3-a046-19d63b93a346 a eCH-0264:Program ;
     schema:name "In-situ-Erhaltung: Kammgrasweide"@de,
@@ -1474,7 +1475,7 @@ program:b6ca47dd-bfbd-54f3-a046-19d63b93a346 a eCH-0264:Program ;
     dcterms:isPartOf program:4ef49282-3864-5274-a33a-948e72002a3b ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2015/766/20180101> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2015/766/20180101/de#art_6_a> .
+    schema:citation "Art. 6a PGRELV"@de .
 
 program:5584149d-11df-57c0-9d67-0ba9084cc657 a eCH-0264:Program ;
     schema:name "In-situ-Erhaltung: Milchkrautweide"@de,
@@ -1485,7 +1486,7 @@ program:5584149d-11df-57c0-9d67-0ba9084cc657 a eCH-0264:Program ;
     dcterms:isPartOf program:4ef49282-3864-5274-a33a-948e72002a3b ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2015/766/20180101> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2015/766/20180101/de#art_6_a> .
+    schema:citation "Art. 6a PGRELV"@de .
 
 
 # ==============================================================================
@@ -1501,9 +1502,9 @@ program:088cecef-7c9a-5a29-a126-df76c5cbe3fa a eCH-0264:Program ;
     dcterms:isPartOf program:e53abb2c-7d51-5672-b34f-fd041ea728a6 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20250101> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/1997/2498_2498_2498/20250101/de#art_6>,
-        <https://www.fedlex.admin.ch/eli/cc/1997/2498_2498_2498/20250101/de#art_8>,
-        <https://www.fedlex.admin.ch/eli/cc/1997/2498_2498_2498/20250101/de#art_30> .
+    schema:citation "Art. 6 Bio-Verordnung"@de,
+        "Art. 8 Bio-Verordnung"@de,
+        "Art. 30 Bio-Verordnung"@de .
 
 program:038ec4b1-b4ad-5a8c-9baa-cf43c982c8b5 a eCH-0264:Program ;
     schema:name "Bezeichnungen «Berg» und «Alp»"@de,
@@ -1516,8 +1517,8 @@ program:038ec4b1-b4ad-5a8c-9baa-cf43c982c8b5 a eCH-0264:Program ;
     dcterms:isPartOf program:e53abb2c-7d51-5672-b34f-fd041ea728a6 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2011/340/20240515> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2011/340/20240515/de#art_10>,
-        <https://www.fedlex.admin.ch/eli/cc/2011/340/20240515/de#art_12> .
+    schema:citation "Art. 10 BAlV"@de,
+        "Art. 12 BAlV"@de .
 
 program:a4ab89b3-5fed-5fe6-a637-3d232021e2f9 a eCH-0264:Program ;
     schema:name "Geschützte Ursprungsbezeichnungen und geografische Angaben"@de,
@@ -1530,8 +1531,8 @@ program:a4ab89b3-5fed-5fe6-a637-3d232021e2f9 a eCH-0264:Program ;
     dcterms:isPartOf program:e53abb2c-7d51-5672-b34f-fd041ea728a6 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20240101> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/1997/1198_1198_1198/20240101/de#art_7>,
-        <https://www.fedlex.admin.ch/eli/cc/1997/1198_1198_1198/20240101/de#art_18> .
+    schema:citation "Art. 7 GUB/GGA-Verordnung"@de,
+        "Art. 18 GUB/GGA-Verordnung"@de .
 
 program:acb95f6c-b102-55bc-aa92-1d161c4eec58 a eCH-0264:Program ;
     schema:name "Ressourcenprogramm Landwirtschaft"@de,
@@ -1541,8 +1542,8 @@ program:acb95f6c-b102-55bc-aa92-1d161c4eec58 a eCH-0264:Program ;
     dcterms:isPartOf program:e53abb2c-7d51-5672-b34f-fd041ea728a6 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20260101> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/1998/3033_3033_3033/20260101/de#art_77_a>,
-        <https://www.fedlex.admin.ch/eli/cc/1998/3033_3033_3033/20260101/de#art_77_b> ;
+    schema:citation "Art. 77a LwG"@de,
+        "Art. 77b LwG"@de ;
     eCH-0264:excludes program:5c23e13d-c61e-599f-b60b-6695a00f5a53 ;
     schema:url <https://www.blw.admin.ch/de/das-ressourcenprogramm-landwirtschaft> .
 
@@ -1554,7 +1555,7 @@ program:0d3dfb38-9016-5b81-9f4e-05999fbd14ae a eCH-0264:Program ;
     dcterms:isPartOf program:e53abb2c-7d51-5672-b34f-fd041ea728a6 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20250801> ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/1992/1860_1860_1860/20250801/de#art_62_a> ;
+    schema:citation "Art. 62a GSchG"@de ;
     schema:url <https://www.blw.admin.ch/de/gewasserschutzprogramm> .
 
 
