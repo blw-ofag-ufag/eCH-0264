@@ -24,6 +24,7 @@
 # https://agriculture.ld.admin.ch/inspections/{class}/{uuid}.
 @prefix organization:    <https://agriculture.ld.admin.ch/inspections/organization/> .
 @prefix document:        <https://agriculture.ld.admin.ch/inspections/document/> .
+@prefix program:         <https://agriculture.ld.admin.ch/inspections/program/> .
 
 # LINDAS-specific namespaces/qnames
 @prefix org:             <https://register.ld.admin.ch/opendataswiss/org/> .
