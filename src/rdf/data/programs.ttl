@@ -37,10 +37,9 @@
 # ------------------------------------------------------------------------------
 #
 # Klasse eCH-0264:Program (Entwurf, siehe Issue #24; noch ohne Shape).
-# IRI: https://agriculture.ld.admin.ch/inspections/program/{uuid}, UUIDv5
-# (Namespace URL) über den Schlüssel im Kommentar vor jedem Programm. Der
-# Schlüssel bildet die Hierarchie ab, die IRI nicht: ein Programm behält seine
-# IRI, wenn es umgehängt wird.
+# IRI: https://agriculture.ld.admin.ch/inspections/program/{uuid}. Die IRI
+# trägt keine Bedeutung: Ein Programm behält sie, wenn es umbenannt oder in
+# der Hierarchie umgehängt wird.
 #
 #   schema:name               Offizielle Bezeichnung (de, fr, it gemäss Erlass oder Regelwerk)
 #   schema:alternateName      Kurzname oder Abkürzung
@@ -181,7 +180,6 @@
 # ÖFFENTLICH-RECHTLICHE PROGRAMME
 # ==============================================================================
 
-# Schlüssel: program/oeffentlich
 program:e53abb2c-7d51-5672-b34f-fd041ea728a6 a eCH-0264:Program ;
     schema:name "Öffentlich-rechtliche Programme"@de,
         "Programmes de droit public"@fr,
@@ -193,7 +191,6 @@ program:e53abb2c-7d51-5672-b34f-fd041ea728a6 a eCH-0264:Program ;
 # DIREKTZAHLUNGEN (DZV, SR 910.13)
 # ==============================================================================
 
-# Schlüssel: program/dz
 program:676c957e-d871-5f90-a85e-3eedda01910a a eCH-0264:Program ;
     schema:name "Direktzahlungen"@de,
         "Paiements directs"@fr,
@@ -208,7 +205,6 @@ program:676c957e-d871-5f90-a85e-3eedda01910a a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_98> ;
     schema:url <https://www.blw.admin.ch/de/direktzahlungen> .
 
-# Schlüssel: program/dz/oeln
 program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c a eCH-0264:Program ;
     schema:name "Ökologischer Leistungsnachweis"@de,
         "Prestations écologiques requises"@fr,
@@ -224,7 +220,6 @@ program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_1> ;
     schema:url <https://www.blw.admin.ch/de/oekologischer-leistungsnachweis> .
 
-# Schlüssel: program/dz/soemmerung
 program:c9073425-0c0e-54b0-9979-20798d3cefa0 a eCH-0264:Program ;
     schema:name "Bewirtschaftungsanforderungen für die Sömmerung und das Sömmerungsgebiet"@de,
         "Exigences relatives à l’exploitation concernant l’estivage et la région d’estivage"@fr,
@@ -236,7 +231,6 @@ program:c9073425-0c0e-54b0-9979-20798d3cefa0 a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_26>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_2> .
 
-# Schlüssel: program/dz/klb
 program:fffd8896-69f8-5e34-937a-71820caca128 a eCH-0264:Program ;
     schema:name "Kulturlandschaftsbeiträge"@de,
         "Contributions au paysage cultivé"@fr,
@@ -248,7 +242,6 @@ program:fffd8896-69f8-5e34-937a-71820caca128 a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_2> ;
     schema:url <https://www.blw.admin.ch/de/kulturlandschaftsbeitraege> .
 
-# Schlüssel: program/dz/klb/offenhaltung
 program:49129a5e-2fac-5c25-8afd-8a935d03a6f3 a eCH-0264:Program ;
     schema:name "Offenhaltungsbeitrag"@de,
         "Contribution pour le maintien d’un paysage ouvert"@fr,
@@ -260,7 +253,6 @@ program:49129a5e-2fac-5c25-8afd-8a935d03a6f3 a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_42> ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .   # Ökologischer Leistungsnachweis
 
-# Schlüssel: program/dz/klb/hang
 program:2fe9ce06-fa18-5f9d-824a-e5cea08eab2d a eCH-0264:Program ;
     schema:name "Hangbeitrag"@de,
         "Contribution pour surfaces en pente"@fr,
@@ -272,7 +264,6 @@ program:2fe9ce06-fa18-5f9d-824a-e5cea08eab2d a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_43> ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .   # Ökologischer Leistungsnachweis
 
-# Schlüssel: program/dz/klb/steillagen
 program:52f5eddd-1a47-5a31-8bc1-73ffdb1e2826 a eCH-0264:Program ;
     schema:name "Steillagenbeitrag"@de,
         "Contribution pour surfaces en forte pente"@fr,
@@ -284,7 +275,6 @@ program:52f5eddd-1a47-5a31-8bc1-73ffdb1e2826 a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_44> ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .   # Ökologischer Leistungsnachweis
 
-# Schlüssel: program/dz/klb/hang-reben
 program:7caa1eb0-d388-547f-a5b0-ec564d1bf060 a eCH-0264:Program ;
     schema:name "Hangbeitrag für Rebflächen"@de,
         "Contribution pour surfaces viticoles en pente"@fr,
@@ -297,7 +287,6 @@ program:7caa1eb0-d388-547f-a5b0-ec564d1bf060 a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_3> ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .   # Ökologischer Leistungsnachweis
 
-# Schlüssel: program/dz/klb/alpung
 program:698c3f2f-1aa0-5f6d-b85b-bce9c2ca3382 a eCH-0264:Program ;
     schema:name "Alpungsbeitrag"@de,
         "Contribution de mise à l’alpage"@fr,
@@ -309,7 +298,6 @@ program:698c3f2f-1aa0-5f6d-b85b-bce9c2ca3382 a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_46> ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .   # Ökologischer Leistungsnachweis
 
-# Schlüssel: program/dz/klb/soemmerungsbeitrag
 program:69bfa67e-c44d-5704-a635-239e1d1e2d6f a eCH-0264:Program ;
     schema:name "Sömmerungsbeitrag"@de,
         "Contribution d’estivage"@fr,
@@ -323,7 +311,6 @@ program:69bfa67e-c44d-5704-a635-239e1d1e2d6f a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_49> ;
     dcterms:requires program:c9073425-0c0e-54b0-9979-20798d3cefa0 .   # Bewirtschaftungsanforderungen für die Sömmerung und das Sömmerungsgebiet
 
-# Schlüssel: program/dz/klb/soemmerungsbeitrag/schafe-behirtung
 program:5211fc74-749f-572f-b70d-10f596fa342a a eCH-0264:Program ;
     schema:name "Sömmerungsbeitrag für Schafe bei ständiger Behirtung"@de ;
     schema:description "Kategorie nach Artikel 47 Absatz 2 Buchstabe a; Anforderungen an das Weidesystem in Anhang 2 Ziffer 4.1."@de ;
@@ -333,7 +320,6 @@ program:5211fc74-749f-572f-b70d-10f596fa342a a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_47>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_2/lvl_u1/lvl_4/lvl_4_1> .
 
-# Schlüssel: program/dz/klb/soemmerungsbeitrag/schafe-umtriebsweide
 program:052a61d0-4694-5a51-a8a5-d4d15eda9404 a eCH-0264:Program ;
     schema:name "Sömmerungsbeitrag für Schafe bei Umtriebsweide"@de ;
     schema:description "Kategorie nach Artikel 47 Absatz 2 Buchstabe b; Anforderungen an das Weidesystem in Anhang 2 Ziffer 4.2."@de ;
@@ -343,7 +329,6 @@ program:052a61d0-4694-5a51-a8a5-d4d15eda9404 a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_47>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_2/lvl_u1/lvl_4/lvl_4_2> .
 
-# Schlüssel: program/dz/klb/soemmerungsbeitrag/schafe-uebrige-weiden
 program:35f081c5-ea21-5dd5-8cb4-04a981cac4a6 a eCH-0264:Program ;
     schema:name "Sömmerungsbeitrag für Schafe bei übrigen Weiden"@de ;
     schema:description "Kategorie nach Artikel 47 Absatz 2 Buchstabe c; Anforderungen in Anhang 2 Ziffer 4.3."@de ;
@@ -353,7 +338,6 @@ program:35f081c5-ea21-5dd5-8cb4-04a981cac4a6 a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_47>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_2/lvl_u1/lvl_4/lvl_4_3> .
 
-# Schlüssel: program/dz/klb/soemmerungsbeitrag/zusatz-milch
 program:7086c8e8-d2c9-55f8-9089-49ebfeed6d84 a eCH-0264:Program ;
     schema:name "Zusatzbeitrag für die Milchproduktion"@de,
         "Contribution supplémentaire pour la production de lait"@fr,
@@ -365,7 +349,6 @@ program:7086c8e8-d2c9-55f8-9089-49ebfeed6d84 a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_47_a> ;
     schema:startDate "2024-01-01"^^xsd:date .
 
-# Schlüssel: program/dz/klb/soemmerungsbeitrag/zusatz-herdenschutz
 program:9d8ff6af-6368-5e37-9263-c38742880b4d a eCH-0264:Program ;
     schema:name "Zusatzbeitrag für die Umsetzung einzelbetrieblicher Herdenschutzmassnahmen"@de,
         "Contribution supplémentaire pour la mise en œuvre de mesures individuelles de protection des troupeaux"@fr,
@@ -377,7 +360,6 @@ program:9d8ff6af-6368-5e37-9263-c38742880b4d a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_47_b> ;
     schema:startDate "2024-01-01"^^xsd:date .
 
-# Schlüssel: program/dz/vsb
 program:959bbc08-0d58-5faa-a9ed-1571864fee8b a eCH-0264:Program ;
     schema:name "Versorgungssicherheitsbeiträge"@de,
         "Contributions à la sécurité de l’approvisionnement"@fr,
@@ -390,7 +372,6 @@ program:959bbc08-0d58-5faa-a9ed-1571864fee8b a eCH-0264:Program ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;   # Ökologischer Leistungsnachweis
     schema:url <https://www.blw.admin.ch/de/versorgungssicherheitsbeitraege> .
 
-# Schlüssel: program/dz/vsb/basis
 program:d6d7884d-4b0a-514b-9ce1-76f6caa713e2 a eCH-0264:Program ;
     schema:name "Basisbeitrag"@de,
         "Contribution de base"@fr,
@@ -402,7 +383,6 @@ program:d6d7884d-4b0a-514b-9ce1-76f6caa713e2 a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_50>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_51> .
 
-# Schlüssel: program/dz/vsb/erschwernis
 program:c61cda6e-d0f9-5ddc-9646-cce59b8a3075 a eCH-0264:Program ;
     schema:name "Produktionserschwernisbeitrag"@de,
         "Contribution pour la production dans des conditions difficiles"@fr,
@@ -413,7 +393,6 @@ program:c61cda6e-d0f9-5ddc-9646-cce59b8a3075 a eCH-0264:Program ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_52> .
 
-# Schlüssel: program/dz/vsb/acker-dauerkulturen
 program:6beed394-03e2-520e-a844-3a9a67fcee0e a eCH-0264:Program ;
     schema:name "Beitrag für die offene Ackerfläche und für Dauerkulturen"@de,
         "Contribution pour terres ouvertes et cultures pérennes"@fr,
@@ -424,7 +403,6 @@ program:6beed394-03e2-520e-a844-3a9a67fcee0e a eCH-0264:Program ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_53> .
 
-# Schlüssel: program/dz/bdb
 program:10a9d79e-dc30-5d84-87a1-3f8ade6b24af a eCH-0264:Program ;
     schema:name "Biodiversitätsbeitrag"@de,
         "Contribution à la biodiversité"@fr,
@@ -440,7 +418,6 @@ program:10a9d79e-dc30-5d84-87a1-3f8ade6b24af a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4> ;
     schema:url <https://www.blw.admin.ch/de/biodiversitaetsbeitraege> .
 
-# Schlüssel: program/dz/bdb/q1
 program:487b57e5-bc47-508c-912b-3cbbbd0e2a4a a eCH-0264:Program ;
     schema:name "Biodiversitätsbeitrag der Qualitätsstufe I"@de,
         "Contribution pour le niveau de qualité I"@fr,
@@ -455,7 +432,6 @@ program:487b57e5-bc47-508c-912b-3cbbbd0e2a4a a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A> ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .   # Ökologischer Leistungsnachweis
 
-# Schlüssel: program/dz/bdb/q2
 program:b04ed431-e27f-5d42-826b-9d38b9efd226 a eCH-0264:Program ;
     schema:name "Biodiversitätsbeitrag der Qualitätsstufe II"@de,
         "Contribution pour le niveau de qualité II"@fr,
@@ -470,7 +446,6 @@ program:b04ed431-e27f-5d42-826b-9d38b9efd226 a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_59>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A> .
 
-# Schlüssel: program/dz/bdb/q1/extensive-wiesen
 program:1c18554f-d1c0-523c-83da-aa80b25c3dfb a eCH-0264:Program ;
     schema:name "Extensiv genutzte Wiesen (Qualitätsstufe I)"@de,
         "Prairies extensives (niveau de qualité I)"@fr,
@@ -482,7 +457,6 @@ program:1c18554f-d1c0-523c-83da-aa80b25c3dfb a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_1> .
 
-# Schlüssel: program/dz/bdb/q2/extensive-wiesen
 program:882655a0-5ccc-5f3d-acf4-5c7a2f5e78d4 a eCH-0264:Program ;
     schema:name "Extensiv genutzte Wiesen (Qualitätsstufe II)"@de,
         "Prairies extensives (niveau de qualité II)"@fr,
@@ -495,7 +469,6 @@ program:882655a0-5ccc-5f3d-acf4-5c7a2f5e78d4 a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_1> ;
     dcterms:requires program:1c18554f-d1c0-523c-83da-aa80b25c3dfb .   # Extensiv genutzte Wiesen (Qualitätsstufe I)
 
-# Schlüssel: program/dz/bdb/q1/wenig-intensive-wiesen
 program:4e9eeea4-e5c2-5cb2-8dcc-d151a3996553 a eCH-0264:Program ;
     schema:name "Wenig intensiv genutzte Wiesen (Qualitätsstufe I)"@de,
         "Prairies peu intensives (niveau de qualité I)"@fr,
@@ -507,7 +480,6 @@ program:4e9eeea4-e5c2-5cb2-8dcc-d151a3996553 a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_2> .
 
-# Schlüssel: program/dz/bdb/q2/wenig-intensive-wiesen
 program:db1c0d1a-b168-5652-ba4e-95834c1214a5 a eCH-0264:Program ;
     schema:name "Wenig intensiv genutzte Wiesen (Qualitätsstufe II)"@de,
         "Prairies peu intensives (niveau de qualité II)"@fr,
@@ -520,7 +492,6 @@ program:db1c0d1a-b168-5652-ba4e-95834c1214a5 a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_2> ;
     dcterms:requires program:4e9eeea4-e5c2-5cb2-8dcc-d151a3996553 .   # Wenig intensiv genutzte Wiesen (Qualitätsstufe I)
 
-# Schlüssel: program/dz/bdb/q1/extensive-weiden
 program:596a0609-8f63-5092-9b79-53101c2f0d30 a eCH-0264:Program ;
     schema:name "Extensiv genutzte Weiden (Qualitätsstufe I)"@de,
         "Pâturages extensifs (niveau de qualité I)"@fr,
@@ -532,7 +503,6 @@ program:596a0609-8f63-5092-9b79-53101c2f0d30 a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_3> .
 
-# Schlüssel: program/dz/bdb/q2/extensive-weiden
 program:209b4314-becb-5776-afbc-4ed1c8510066 a eCH-0264:Program ;
     schema:name "Extensiv genutzte Weiden (Qualitätsstufe II)"@de,
         "Pâturages extensifs (niveau de qualité II)"@fr,
@@ -545,7 +515,6 @@ program:209b4314-becb-5776-afbc-4ed1c8510066 a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_3> ;
     dcterms:requires program:596a0609-8f63-5092-9b79-53101c2f0d30 .   # Extensiv genutzte Weiden (Qualitätsstufe I)
 
-# Schlüssel: program/dz/bdb/q1/waldweiden
 program:7ff96d3b-595c-5c32-9cd4-4e48a3e8b584 a eCH-0264:Program ;
     schema:name "Waldweiden (Qualitätsstufe I)"@de,
         "Pâturages boisés (niveau de qualité I)"@fr,
@@ -557,7 +526,6 @@ program:7ff96d3b-595c-5c32-9cd4-4e48a3e8b584 a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_4> .
 
-# Schlüssel: program/dz/bdb/q2/waldweiden
 program:af986fd4-2e30-5df1-abbd-d1dc246096ec a eCH-0264:Program ;
     schema:name "Waldweiden (Qualitätsstufe II)"@de,
         "Pâturages boisés (niveau de qualité II)"@fr,
@@ -570,7 +538,6 @@ program:af986fd4-2e30-5df1-abbd-d1dc246096ec a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_4> ;
     dcterms:requires program:7ff96d3b-595c-5c32-9cd4-4e48a3e8b584 .   # Waldweiden (Qualitätsstufe I)
 
-# Schlüssel: program/dz/bdb/q1/streueflaechen
 program:8cdf314f-2a3d-574d-9309-1e9b3d2f4e0d a eCH-0264:Program ;
     schema:name "Streueflächen (Qualitätsstufe I)"@de,
         "Surfaces à litière (niveau de qualité I)"@fr,
@@ -582,7 +549,6 @@ program:8cdf314f-2a3d-574d-9309-1e9b3d2f4e0d a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_5> .
 
-# Schlüssel: program/dz/bdb/q2/streueflaechen
 program:96d9233d-e852-5e97-90a9-0c7def66b9cb a eCH-0264:Program ;
     schema:name "Streueflächen (Qualitätsstufe II)"@de,
         "Surfaces à litière (niveau de qualité II)"@fr,
@@ -595,7 +561,6 @@ program:96d9233d-e852-5e97-90a9-0c7def66b9cb a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_5> ;
     dcterms:requires program:8cdf314f-2a3d-574d-9309-1e9b3d2f4e0d .   # Streueflächen (Qualitätsstufe I)
 
-# Schlüssel: program/dz/bdb/q1/hecken
 program:792a4fc7-30f9-5ef2-bb0c-6a83eb19f1cf a eCH-0264:Program ;
     schema:name "Hecken, Feld- und Ufergehölze (Qualitätsstufe I)"@de,
         "Haies, bosquets champêtres et berges boisées (niveau de qualité I)"@fr,
@@ -607,7 +572,6 @@ program:792a4fc7-30f9-5ef2-bb0c-6a83eb19f1cf a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_6> .
 
-# Schlüssel: program/dz/bdb/q2/hecken
 program:9a417a00-6523-5229-963e-5cb862fef8bb a eCH-0264:Program ;
     schema:name "Hecken, Feld- und Ufergehölze (Qualitätsstufe II)"@de,
         "Haies, bosquets champêtres et berges boisées (niveau de qualité II)"@fr,
@@ -620,7 +584,6 @@ program:9a417a00-6523-5229-963e-5cb862fef8bb a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_6> ;
     dcterms:requires program:792a4fc7-30f9-5ef2-bb0c-6a83eb19f1cf .   # Hecken, Feld- und Ufergehölze (Qualitätsstufe I)
 
-# Schlüssel: program/dz/bdb/q1/uferwiesen
 program:0e93d145-72fa-5d6b-b91e-b0033d71129b a eCH-0264:Program ;
     schema:name "Uferwiesen (Qualitätsstufe I)"@de,
         "Prairies riveraines (niveau de qualité I)"@fr,
@@ -632,7 +595,6 @@ program:0e93d145-72fa-5d6b-b91e-b0033d71129b a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_7> .
 
-# Schlüssel: program/dz/bdb/q1/buntbrachen
 program:7f25dea6-b4cd-592a-9051-6ff1f664de32 a eCH-0264:Program ;
     schema:name "Buntbrachen (Qualitätsstufe I)"@de,
         "Jachères florales (niveau de qualité I)"@fr,
@@ -646,7 +608,6 @@ program:7f25dea6-b4cd-592a-9051-6ff1f664de32 a eCH-0264:Program ;
     dcterms:isReplacedBy program:23cb6384-b40d-5d20-a65e-012b944a15f0 ;   # Brachen und Säume (Qualitätsstufe I)
     schema:endDate "2026-12-31"^^xsd:date .
 
-# Schlüssel: program/dz/bdb/q1/rotationsbrachen
 program:492f856c-e371-551a-8e4b-287004858b4a a eCH-0264:Program ;
     schema:name "Rotationsbrachen (Qualitätsstufe I)"@de,
         "Jachères tournantes (niveau de qualité I)"@fr,
@@ -660,7 +621,6 @@ program:492f856c-e371-551a-8e4b-287004858b4a a eCH-0264:Program ;
     dcterms:isReplacedBy program:23cb6384-b40d-5d20-a65e-012b944a15f0 ;   # Brachen und Säume (Qualitätsstufe I)
     schema:endDate "2026-12-31"^^xsd:date .
 
-# Schlüssel: program/dz/bdb/q1/ackerschonstreifen
 program:3a77ac2b-61ae-5b0d-8d9d-bd5e392602db a eCH-0264:Program ;
     schema:name "Ackerschonstreifen (Qualitätsstufe I)"@de,
         "Bandes culturales extensives (niveau de qualité I)"@fr,
@@ -673,7 +633,6 @@ program:3a77ac2b-61ae-5b0d-8d9d-bd5e392602db a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_10> .
 
-# Schlüssel: program/dz/bdb/q1/saum
 program:849ee47e-2d35-59b7-8b1d-b92d306378e0 a eCH-0264:Program ;
     schema:name "Saum auf Ackerfläche (Qualitätsstufe I)"@de,
         "Ourlet sur terres assolées (niveau de qualité I)"@fr,
@@ -687,7 +646,6 @@ program:849ee47e-2d35-59b7-8b1d-b92d306378e0 a eCH-0264:Program ;
     dcterms:isReplacedBy program:23cb6384-b40d-5d20-a65e-012b944a15f0 ;   # Brachen und Säume (Qualitätsstufe I)
     schema:endDate "2026-12-31"^^xsd:date .
 
-# Schlüssel: program/dz/bdb/q1/hochstamm
 program:309fae3e-a96e-55b2-9dcf-e301c5c10ecb a eCH-0264:Program ;
     schema:name "Hochstamm-Feldobstbäume (Qualitätsstufe I)"@de,
         "Arbres fruitiers haute-tige (niveau de qualité I)"@fr,
@@ -699,7 +657,6 @@ program:309fae3e-a96e-55b2-9dcf-e301c5c10ecb a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_55>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_12> .
 
-# Schlüssel: program/dz/bdb/q2/hochstamm
 program:745b5db0-a350-54d0-91c3-fb2e2b8a7dec a eCH-0264:Program ;
     schema:name "Hochstamm-Feldobstbäume (Qualitätsstufe II)"@de,
         "Arbres fruitiers haute-tige (niveau de qualité II)"@fr,
@@ -712,7 +669,6 @@ program:745b5db0-a350-54d0-91c3-fb2e2b8a7dec a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_12> ;
     dcterms:requires program:309fae3e-a96e-55b2-9dcf-e301c5c10ecb .   # Hochstamm-Feldobstbäume (Qualitätsstufe I)
 
-# Schlüssel: program/dz/bdb/q2/rebflaechen
 program:23272f57-ecb2-5076-86fb-a7a84bab9cd2 a eCH-0264:Program ;
     schema:name "Rebflächen mit natürlicher Artenvielfalt (Qualitätsstufe II)"@de,
         "Surfaces viticoles présentant une biodiversité naturelle (niveau de qualité II)"@fr,
@@ -725,7 +681,6 @@ program:23272f57-ecb2-5076-86fb-a7a84bab9cd2 a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_14> ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .   # Ökologischer Leistungsnachweis
 
-# Schlüssel: program/dz/bdb/q2/soemmerungsgebiet
 program:ae057ae0-e832-5d21-a110-3cc65f0fde70 a eCH-0264:Program ;
     schema:name "Artenreiche Grün- und Streueflächen im Sömmerungsgebiet (Qualitätsstufe II)"@de,
         "Surfaces herbagères et surfaces à litière riches en espèces dans la région d’estivage (niveau de qualité II)"@fr,
@@ -738,7 +693,6 @@ program:ae057ae0-e832-5d21-a110-3cc65f0fde70 a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4/lvl_u1/lvl_A/lvl_15> ;
     dcterms:requires program:c9073425-0c0e-54b0-9979-20798d3cefa0 .   # Bewirtschaftungsanforderungen für die Sömmerung und das Sömmerungsgebiet
 
-# Schlüssel: program/dz/bdb/q1/brachen-saeume
 program:23cb6384-b40d-5d20-a65e-012b944a15f0 a eCH-0264:Program ;
     schema:name "Brachen und Säume (Qualitätsstufe I)"@de,
         "Jachères et ourlets (niveau de qualité I)"@fr,
@@ -754,7 +708,6 @@ program:23cb6384-b40d-5d20-a65e-012b944a15f0 a eCH-0264:Program ;
     dcterms:replaces program:849ee47e-2d35-59b7-8b1d-b92d306378e0 ;   # Saum auf Ackerfläche (Qualitätsstufe I)
     schema:startDate "2027-01-01"^^xsd:date .
 
-# Schlüssel: program/dz/bdb/vernetzung
 program:b7df326e-fafb-5517-aacd-e25064b9c096 a eCH-0264:Program ;
     schema:name "Vernetzungsbeitrag"@de,
         "Contribution pour la mise en réseau"@fr,
@@ -771,7 +724,6 @@ program:b7df326e-fafb-5517-aacd-e25064b9c096 a eCH-0264:Program ;
     dcterms:isReplacedBy program:1ed76bb2-86d4-51df-ac0c-c249cfe94f5a ;   # Beitrag für regionale Biodiversität und Landschaftsqualität
     schema:endDate "2027-12-31"^^xsd:date .
 
-# Schlüssel: program/dz/bdb/regionsspezifisch
 program:afc15239-f781-5744-847a-61a02ab24bf6 a eCH-0264:Program ;
     schema:name "Regionsspezifische Biodiversitätsförderflächen"@de,
         "Surfaces de promotion de la biodiversité spécifiques à la région"@fr,
@@ -785,7 +737,6 @@ program:afc15239-f781-5744-847a-61a02ab24bf6 a eCH-0264:Program ;
     dcterms:isReplacedBy program:1ed76bb2-86d4-51df-ac0c-c249cfe94f5a ;   # Beitrag für regionale Biodiversität und Landschaftsqualität
     schema:endDate "2027-12-31"^^xsd:date .
 
-# Schlüssel: program/dz/bdb/regionsspezifisch/getreide-weite-reihe
 program:0f14f447-f7c4-5db4-99ee-e9b039db0905 a eCH-0264:Program ;
     schema:name "Getreide in weiter Reihe"@de,
         "Céréales en rangée large"@fr,
@@ -798,7 +749,6 @@ program:0f14f447-f7c4-5db4-99ee-e9b039db0905 a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_115_i> ;
     schema:endDate "2027-12-31"^^xsd:date .
 
-# Schlüssel: program/dz/psb
 program:5c23e13d-c61e-599f-b60b-6695a00f5a53 a eCH-0264:Program ;
     schema:name "Produktionssystembeiträge"@de,
         "Contributions au système de production"@fr,
@@ -814,7 +764,6 @@ program:5c23e13d-c61e-599f-b60b-6695a00f5a53 a eCH-0264:Program ;
     eCH-0264:excludes program:acb95f6c-b102-55bc-aa92-1d161c4eec58 ;   # Ressourcenprogramm Landwirtschaft
     schema:url <https://www.blw.admin.ch/de/produktionssystembeitraege> .
 
-# Schlüssel: program/dz/psb/bio
 program:be176b18-f1ed-5328-a267-027d01158645 a eCH-0264:Program ;
     schema:name "Beitrag für die biologische Landwirtschaft"@de,
         "Contribution pour l’agriculture biologique"@fr,
@@ -830,7 +779,6 @@ program:be176b18-f1ed-5328-a267-027d01158645 a eCH-0264:Program ;
     dcterms:requires program:088cecef-7c9a-5a29-a126-df76c5cbe3fa ;   # Biologische Landwirtschaft nach Bio-Verordnung
     eCH-0264:excludes program:9905125a-3d8c-5df3-8687-b87682b2872b .   # Beitrag für die Bewirtschaftung von Flächen mit Dauerkulturen mit Hilfsmitteln nach der biologischen Landwirts
 
-# Schlüssel: program/dz/psb/psm
 program:83c3f332-6027-5ce5-9ba0-6f4f61887301 a eCH-0264:Program ;
     schema:name "Beiträge für den Verzicht auf Pflanzenschutzmittel"@de,
         "Contributions pour le non-recours aux produits phytosanitaires"@fr,
@@ -841,7 +789,6 @@ program:83c3f332-6027-5ce5-9ba0-6f4f61887301 a eCH-0264:Program ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_65> .
 
-# Schlüssel: program/dz/psb/psm/ackerbau
 program:d059f94d-a7df-5dc2-9a38-f4c6a0e8afc0 a eCH-0264:Program ;
     schema:name "Beitrag für den Verzicht auf Pflanzenschutzmittel im Ackerbau"@de,
         "Contribution pour le non-recours aux produits phytosanitaires dans les grandes cultures"@fr,
@@ -853,7 +800,6 @@ program:d059f94d-a7df-5dc2-9a38-f4c6a0e8afc0 a eCH-0264:Program ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_68> .
 
-# Schlüssel: program/dz/psb/psm/gemuese-beeren
 program:511cfc8e-ceba-5894-b997-dc2ecf3ae225 a eCH-0264:Program ;
     schema:name "Beitrag für den Verzicht auf Insektizide und Akarizide im Gemüse- und Beerenanbau"@de,
         "Contribution pour le non-recours aux insecticides et aux acaricides dans les cultures maraîchères et les cultures de petits fruits"@fr,
@@ -865,7 +811,6 @@ program:511cfc8e-ceba-5894-b997-dc2ecf3ae225 a eCH-0264:Program ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_69> .
 
-# Schlüssel: program/dz/psb/psm/dauerkulturen-nach-bluete
 program:a7c2b9fc-2dbb-5cd3-be77-e9181a35bd7f a eCH-0264:Program ;
     schema:name "Beitrag für den Verzicht auf Insektizide, Akarizide und Fungizide nach der Blüte bei Dauerkulturen"@de,
         "Contribution pour le non-recours aux insecticides, aux acaricides et aux fongicides dans les cultures pérennes après la floraison"@fr,
@@ -877,7 +822,6 @@ program:a7c2b9fc-2dbb-5cd3-be77-e9181a35bd7f a eCH-0264:Program ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_70> .
 
-# Schlüssel: program/dz/psb/psm/dauerkulturen-bio-hilfsmittel
 program:9905125a-3d8c-5df3-8687-b87682b2872b a eCH-0264:Program ;
     schema:name "Beitrag für die Bewirtschaftung von Flächen mit Dauerkulturen mit Hilfsmitteln nach der biologischen Landwirtschaft"@de,
         "Contribution pour l’exploitation de surfaces de cultures pérennes à l’aide d’intrants conformes à l’agriculture biologique"@fr,
@@ -890,7 +834,6 @@ program:9905125a-3d8c-5df3-8687-b87682b2872b a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_71> ;
     eCH-0264:excludes program:be176b18-f1ed-5328-a267-027d01158645 .   # Beitrag für die biologische Landwirtschaft
 
-# Schlüssel: program/dz/psb/psm/herbizide
 program:e850fc52-a3c2-5460-a568-9bf18225ad83 a eCH-0264:Program ;
     schema:name "Beitrag für den Verzicht auf Herbizide im Ackerbau und in Spezialkulturen"@de,
         "Contribution pour le non-recours aux herbicides dans les grandes cultures et les cultures spéciales"@fr,
@@ -902,7 +845,6 @@ program:e850fc52-a3c2-5460-a568-9bf18225ad83 a eCH-0264:Program ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_71_a> .
 
-# Schlüssel: program/dz/psb/nuetzlingsstreifen
 program:a63f7da1-e8c4-5e84-9ca5-ff20f5236e58 a eCH-0264:Program ;
     schema:name "Beitrag für die funktionale Biodiversität in Form eines Beitrags für Nützlingsstreifen"@de,
         "Contribution pour la biodiversité fonctionnelle sous forme d’une contribution pour les bandes semées pour organismes utiles"@fr,
@@ -917,7 +859,6 @@ program:a63f7da1-e8c4-5e84-9ca5-ff20f5236e58 a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_4_a> ;
     schema:startDate "2023-01-01"^^xsd:date .
 
-# Schlüssel: program/dz/psb/boden
 program:87288a98-dd51-5bd3-8fb3-7ee8df8f95ca a eCH-0264:Program ;
     schema:name "Beiträge für die Verbesserung der Bodenfruchtbarkeit"@de,
         "Contributions pour l’amélioration de la fertilité du sol"@fr,
@@ -929,7 +870,6 @@ program:87288a98-dd51-5bd3-8fb3-7ee8df8f95ca a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_65> ;
     schema:startDate "2023-01-01"^^xsd:date .
 
-# Schlüssel: program/dz/psb/boden/bedeckung
 program:6dc43c2d-ade0-5432-8a0b-5bd140dc4695 a eCH-0264:Program ;
     schema:name "Beitrag für eine angemessene Bedeckung des Bodens"@de,
         "Contribution pour une couverture appropriée du sol"@fr,
@@ -941,7 +881,6 @@ program:6dc43c2d-ade0-5432-8a0b-5bd140dc4695 a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_71_c> ;
     schema:startDate "2023-01-01"^^xsd:date .
 
-# Schlüssel: program/dz/psb/boden/bedeckung/gemuese
 program:f5241267-e8f4-5e1d-9cf8-985c3daed249 a eCH-0264:Program ;
     schema:name "Angemessene Bedeckung des Bodens: einjähriges Freilandgemüse, einjährige Beeren, Gewürz- und Medizinalpflanzen"@de,
         "Couverture appropriée du sol: cultures maraîchères annuelles de plein champ, cultures annuelles de petits fruits, plantes aromatiques et médicinales annuelles"@fr,
@@ -953,7 +892,6 @@ program:f5241267-e8f4-5e1d-9cf8-985c3daed249 a eCH-0264:Program ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_71_c> .
 
-# Schlüssel: program/dz/psb/boden/bedeckung/acker
 program:fd2654df-b823-5511-8cfb-9455432f9be3 a eCH-0264:Program ;
     schema:name "Angemessene Bedeckung des Bodens: übrige Hauptkulturen auf offener Ackerfläche"@de,
         "Couverture appropriée du sol: autres cultures principales sur terres ouvertes"@fr,
@@ -965,7 +903,6 @@ program:fd2654df-b823-5511-8cfb-9455432f9be3 a eCH-0264:Program ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_71_c> .
 
-# Schlüssel: program/dz/psb/boden/bedeckung/reben
 program:39fc62df-e4d2-5ceb-9ea4-05855c307431 a eCH-0264:Program ;
     schema:name "Angemessene Bedeckung des Bodens: Reben"@de,
         "Couverture appropriée du sol: vigne"@fr,
@@ -977,7 +914,6 @@ program:39fc62df-e4d2-5ceb-9ea4-05855c307431 a eCH-0264:Program ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_71_c> .
 
-# Schlüssel: program/dz/psb/boden/bodenbearbeitung
 program:4a5b82f2-1178-5ed5-bacb-bc914078b3f0 a eCH-0264:Program ;
     schema:name "Beitrag für die schonende Bodenbearbeitung von Hauptkulturen auf der Ackerfläche"@de,
         "Contribution pour des techniques culturales préservant le sol dans les cultures principales sur terres assolées"@fr,
@@ -990,7 +926,6 @@ program:4a5b82f2-1178-5ed5-bacb-bc914078b3f0 a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_71_d> ;
     schema:startDate "2023-01-01"^^xsd:date .
 
-# Schlüssel: program/dz/psb/stickstoff
 program:2b4adfd3-60da-5b07-a422-d4ee43044169 a eCH-0264:Program ;
     schema:name "Beitrag für Klimamassnahmen in Form eines Beitrags für den effizienten Stickstoffeinsatz im Ackerbau"@de,
         "Contribution pour des mesures en faveur du climat sous forme d’une contribution pour une utilisation efficiente de l’azote dans les grandes cultures"@fr,
@@ -1003,7 +938,6 @@ program:2b4adfd3-60da-5b07-a422-d4ee43044169 a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_71_e> ;
     schema:startDate "2023-01-01"^^xsd:date .
 
-# Schlüssel: program/dz/psb/gmf
 program:2d53c282-a809-5af4-82db-f989aada3014 a eCH-0264:Program ;
     schema:name "Beitrag für die graslandbasierte Milch- und Fleischproduktion"@de,
         "Contribution pour la production de lait et de viande basée sur les herbages"@fr,
@@ -1020,7 +954,6 @@ program:2d53c282-a809-5af4-82db-f989aada3014 a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_71_g>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_5> .
 
-# Schlüssel: program/dz/psb/tierwohl
 program:be6a4410-634e-58fb-ae1d-9b0b47c5f394 a eCH-0264:Program ;
     schema:name "Tierwohlbeiträge"@de,
         "Contributions au bien-être des animaux"@fr,
@@ -1034,7 +967,6 @@ program:be6a4410-634e-58fb-ae1d-9b0b47c5f394 a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_76>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6> .
 
-# Schlüssel: program/dz/psb/tierwohl/bts
 program:6333494f-5b34-5b09-a531-29a908876901 a eCH-0264:Program ;
     schema:name "Beitrag für besonders tierfreundliche Stallhaltungssysteme"@de,
         "Contribution pour les systèmes de stabulation particulièrement respectueux des animaux"@fr,
@@ -1051,7 +983,6 @@ program:6333494f-5b34-5b09-a531-29a908876901 a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_A>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_A/lvl_1> .
 
-# Schlüssel: program/dz/psb/tierwohl/raus
 program:a79761f7-36c1-5c98-a57f-2e72c583d9bb a eCH-0264:Program ;
     schema:name "Beitrag für regelmässigen Auslauf im Freien"@de,
         "Contribution pour les sorties régulières en plein air"@fr,
@@ -1068,7 +999,6 @@ program:a79761f7-36c1-5c98-a57f-2e72c583d9bb a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_B>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_B/lvl_1> .
 
-# Schlüssel: program/dz/psb/tierwohl/bts/rinder
 program:c710958c-c06e-5a94-b084-9f6217b46305 a eCH-0264:Program ;
     schema:name "BTS-Beitrag: Rindergattung und Wasserbüffel"@de,
         "Contribution SST: bovins et buffles d’Asie"@fr,
@@ -1081,7 +1011,6 @@ program:c710958c-c06e-5a94-b084-9f6217b46305 a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_74>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_A/lvl_2> .
 
-# Schlüssel: program/dz/psb/tierwohl/bts/pferde
 program:57784514-8bf0-5de2-919b-230bb36edfe0 a eCH-0264:Program ;
     schema:name "BTS-Beitrag: Pferdegattung"@de,
         "Contribution SST: équidés"@fr,
@@ -1094,7 +1023,6 @@ program:57784514-8bf0-5de2-919b-230bb36edfe0 a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_74>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_A/lvl_3> .
 
-# Schlüssel: program/dz/psb/tierwohl/bts/ziegen
 program:8a765e73-013e-53c7-a462-5ae9670ddee8 a eCH-0264:Program ;
     schema:name "BTS-Beitrag: Ziegengattung"@de,
         "Contribution SST: caprins"@fr,
@@ -1107,7 +1035,6 @@ program:8a765e73-013e-53c7-a462-5ae9670ddee8 a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_74>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_A/lvl_4> .
 
-# Schlüssel: program/dz/psb/tierwohl/bts/schweine
 program:640376e4-2c2d-5efb-9466-477360447888 a eCH-0264:Program ;
     schema:name "BTS-Beitrag: Schweinegattung"@de,
         "Contribution SST: porcins"@fr,
@@ -1120,7 +1047,6 @@ program:640376e4-2c2d-5efb-9466-477360447888 a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_74>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_A/lvl_5> .
 
-# Schlüssel: program/dz/psb/tierwohl/bts/kaninchen
 program:62135bcc-fd82-5aca-a9f2-8197f87b2fc7 a eCH-0264:Program ;
     schema:name "BTS-Beitrag: Kaninchen"@de,
         "Contribution SST: lapins"@fr,
@@ -1133,7 +1059,6 @@ program:62135bcc-fd82-5aca-a9f2-8197f87b2fc7 a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_74>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_A/lvl_6> .
 
-# Schlüssel: program/dz/psb/tierwohl/bts/gefluegel
 program:4c72683c-9aaa-5e6f-9078-a24625c065e6 a eCH-0264:Program ;
     schema:name "BTS-Beitrag: Nutzgeflügel"@de,
         "Contribution SST: volaille de rente"@fr,
@@ -1146,7 +1071,6 @@ program:4c72683c-9aaa-5e6f-9078-a24625c065e6 a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_74>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_A/lvl_7> .
 
-# Schlüssel: program/dz/psb/tierwohl/raus/rinder
 program:2d6c9fbd-56a6-5776-9e80-51a980e66895 a eCH-0264:Program ;
     schema:name "RAUS-Beitrag: Rindergattung und Wasserbüffel"@de,
         "Contribution SRPA: bovins et buffles d’Asie"@fr,
@@ -1160,7 +1084,6 @@ program:2d6c9fbd-56a6-5776-9e80-51a980e66895 a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_B/lvl_2> ;
     eCH-0264:excludes program:33e18754-5703-57e9-85e6-7394662d2f17 .   # Beitrag für besonders hohen Auslauf- und Weideanteil für die Tierkategorien der Rindergattung und Wasserbüffel
 
-# Schlüssel: program/dz/psb/tierwohl/raus/pferde
 program:7817acc4-1b7c-5c1b-ac40-7d067cf62a55 a eCH-0264:Program ;
     schema:name "RAUS-Beitrag: Pferdegattung"@de,
         "Contribution SRPA: équidés"@fr,
@@ -1173,7 +1096,6 @@ program:7817acc4-1b7c-5c1b-ac40-7d067cf62a55 a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_75>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_B/lvl_2> .
 
-# Schlüssel: program/dz/psb/tierwohl/raus/ziegen
 program:f8c47138-b1c5-5966-b073-de5c53856c2d a eCH-0264:Program ;
     schema:name "RAUS-Beitrag: Ziegengattung"@de,
         "Contribution SRPA: caprins"@fr,
@@ -1186,7 +1108,6 @@ program:f8c47138-b1c5-5966-b073-de5c53856c2d a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_75>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_B/lvl_2> .
 
-# Schlüssel: program/dz/psb/tierwohl/raus/schafe
 program:0072075f-f8b5-51e2-addf-e5da723d83ae a eCH-0264:Program ;
     schema:name "RAUS-Beitrag: Schafgattung"@de,
         "Contribution SRPA: ovins"@fr,
@@ -1199,7 +1120,6 @@ program:0072075f-f8b5-51e2-addf-e5da723d83ae a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_75>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_B/lvl_2> .
 
-# Schlüssel: program/dz/psb/tierwohl/raus/schweine
 program:6e320c42-f6da-5da0-a134-2c7ca34bec97 a eCH-0264:Program ;
     schema:name "RAUS-Beitrag: Schweinegattung"@de,
         "Contribution SRPA: porcins"@fr,
@@ -1212,7 +1132,6 @@ program:6e320c42-f6da-5da0-a134-2c7ca34bec97 a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_75>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_B/lvl_3> .
 
-# Schlüssel: program/dz/psb/tierwohl/raus/gefluegel
 program:e7020962-9603-52d3-bf17-ed609b65cecd a eCH-0264:Program ;
     schema:name "RAUS-Beitrag: Nutzgeflügel"@de,
         "Contribution SRPA: volaille de rente"@fr,
@@ -1225,7 +1144,6 @@ program:e7020962-9603-52d3-bf17-ed609b65cecd a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_75>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_B/lvl_4> .
 
-# Schlüssel: program/dz/psb/tierwohl/raus/wildtiere
 program:01512a53-681f-5db0-8462-859d3402826a a eCH-0264:Program ;
     schema:name "RAUS-Beitrag: Wildtiere"@de,
         "Contribution SRPA: animaux sauvages"@fr,
@@ -1239,7 +1157,6 @@ program:01512a53-681f-5db0-8462-859d3402826a a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_B/lvl_5>,
         <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#annex_6/lvl_u1/lvl_B/lvl_6> .
 
-# Schlüssel: program/dz/psb/tierwohl/weide
 program:33e18754-5703-57e9-85e6-7394662d2f17 a eCH-0264:Program ;
     schema:name "Beitrag für besonders hohen Auslauf- und Weideanteil für die Tierkategorien der Rindergattung und Wasserbüffel"@de,
         "Contribution pour une part de sorties et de mise au pâturage particulièrement élevée pour les catégories d’animaux des bovins et des buffles d’Asie"@fr,
@@ -1257,7 +1174,6 @@ program:33e18754-5703-57e9-85e6-7394662d2f17 a eCH-0264:Program ;
     eCH-0264:excludes program:2d6c9fbd-56a6-5776-9e80-51a980e66895 ;   # RAUS-Beitrag: Rindergattung und Wasserbüffel
     schema:startDate "2023-01-01"^^xsd:date .
 
-# Schlüssel: program/dz/psb/nutzungsdauer
 program:a1a5d11b-fbaf-5dc8-a96c-032fc7ea4c09 a eCH-0264:Program ;
     schema:name "Beitrag für die längere Nutzungsdauer von Kühen"@de,
         "Contribution pour une durée de vie productive plus longue des vaches"@fr,
@@ -1269,7 +1185,6 @@ program:a1a5d11b-fbaf-5dc8-a96c-032fc7ea4c09 a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de#art_77> ;
     schema:startDate "2024-01-01"^^xsd:date .
 
-# Schlüssel: program/dz/rblq
 program:1ed76bb2-86d4-51df-ac0c-c249cfe94f5a a eCH-0264:Program ;
     schema:name "Beitrag für regionale Biodiversität und Landschaftsqualität"@de,
         "Contribution à la biodiversité régionale et à la qualité du paysage"@fr,
@@ -1293,7 +1208,6 @@ program:1ed76bb2-86d4-51df-ac0c-c249cfe94f5a a eCH-0264:Program ;
     schema:startDate "2026-01-01"^^xsd:date ;
     schema:url <https://www.blw.admin.ch/de/beitraege-fuer-regionale-biodiversitaet-und-landschaftsqualitaet> .
 
-# Schlüssel: program/dz/lq
 program:887461b8-0232-54da-a1c0-11d17daeb8ba a eCH-0264:Program ;
     schema:name "Landschaftsqualitätsbeitrag"@de,
         "Contribution à la qualité du paysage"@fr,
@@ -1311,7 +1225,6 @@ program:887461b8-0232-54da-a1c0-11d17daeb8ba a eCH-0264:Program ;
     schema:endDate "2027-12-31"^^xsd:date ;
     schema:url <https://www.blw.admin.ch/de/landschaftsqualitaet> .
 
-# Schlüssel: program/dz/phasenfuetterung
 program:4cff822d-a660-5601-b7a4-fb879d685a06 a eCH-0264:Program ;
     schema:name "Beitrag für die stickstoffreduzierte Phasenfütterung von Schweinen"@de,
         "Contribution pour l’alimentation biphase des porcs appauvrie en matière azotée"@fr,
@@ -1327,7 +1240,6 @@ program:4cff822d-a660-5601-b7a4-fb879d685a06 a eCH-0264:Program ;
     schema:endDate "2026-12-31"^^xsd:date ;
     schema:url <https://www.blw.admin.ch/de/ressourceneffizienzbeitraege> .
 
-# Schlüssel: program/dz/uebergangsbeitrag
 program:5d7ebab4-519f-5ad8-947d-acf7333f6f51 a eCH-0264:Program ;
     schema:name "Übergangsbeitrag"@de,
         "Contribution de transition"@fr,
@@ -1345,7 +1257,6 @@ program:5d7ebab4-519f-5ad8-947d-acf7333f6f51 a eCH-0264:Program ;
 # EINZELKULTURBEITRÄGE (EKBV, SR 910.17)
 # ==============================================================================
 
-# Schlüssel: program/ekbv
 program:64f06f42-ed80-53ab-af18-dccbba0fa686 a eCH-0264:Program ;
     schema:name "Einzelkulturbeiträge und Getreidezulage"@de,
         "Contributions à des cultures particulières et supplément pour les céréales"@fr,
@@ -1357,7 +1268,6 @@ program:64f06f42-ed80-53ab-af18-dccbba0fa686 a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/873/20260101/de#art_6_a> ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .   # Ökologischer Leistungsnachweis
 
-# Schlüssel: program/ekbv/einzelkulturbeitrag
 program:26fce247-b9bd-5e36-bd7d-68389a873c4e a eCH-0264:Program ;
     schema:name "Einzelkulturbeitrag"@de,
         "Contribution à des cultures particulières"@fr,
@@ -1371,7 +1281,6 @@ program:26fce247-b9bd-5e36-bd7d-68389a873c4e a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/2013/873/20260101/de#art_2> ;
     schema:url <https://www.blw.admin.ch/de/einzelkulturbeitraege> .
 
-# Schlüssel: program/ekbv/einzelkulturbeitrag/oelsaaten
 program:f8e1bd09-5d9d-5090-b8a4-7361887c5659 a eCH-0264:Program ;
     schema:name "Einzelkulturbeitrag: Raps, Sonnenblumen, Ölkürbisse, Öllein, Mohn und Saflor"@de,
         "Contribution à des cultures particulières: Colza, tournesol, courges à huile, lin oléagineux, pavot et carthame des teinturiers"@fr,
@@ -1382,7 +1291,6 @@ program:f8e1bd09-5d9d-5090-b8a4-7361887c5659 a eCH-0264:Program ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/873/20260101> ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/873/20260101/de#art_2> .
 
-# Schlüssel: program/ekbv/einzelkulturbeitrag/saatgut-kartoffeln
 program:06ef5438-2a5d-57c3-acfb-2109a38779ec a eCH-0264:Program ;
     schema:name "Einzelkulturbeitrag: Saatgut von Kartoffeln"@de,
         "Contribution à des cultures particulières: Plants de pommes de terre"@fr,
@@ -1393,7 +1301,6 @@ program:06ef5438-2a5d-57c3-acfb-2109a38779ec a eCH-0264:Program ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/873/20260101> ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/873/20260101/de#art_2> .
 
-# Schlüssel: program/ekbv/einzelkulturbeitrag/saatgut-futterpflanzen-mais
 program:15e63e0e-f5f6-5d6a-a09c-a60631ad9631 a eCH-0264:Program ;
     schema:name "Einzelkulturbeitrag: Saatgut von Futtergräsern, Futterleguminosen und Mais"@de,
         "Contribution à des cultures particulières: Semences de graminées fourragères, de légumineuses fourragères et de maïs"@fr,
@@ -1404,7 +1311,6 @@ program:15e63e0e-f5f6-5d6a-a09c-a60631ad9631 a eCH-0264:Program ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/873/20260101> ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/873/20260101/de#art_2> .
 
-# Schlüssel: program/ekbv/einzelkulturbeitrag/soja
 program:3e6ef15c-911d-5c04-800b-046592fd6c15 a eCH-0264:Program ;
     schema:name "Einzelkulturbeitrag: Soja"@de,
         "Contribution à des cultures particulières: Soja"@fr,
@@ -1415,7 +1321,6 @@ program:3e6ef15c-911d-5c04-800b-046592fd6c15 a eCH-0264:Program ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/873/20260101> ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/873/20260101/de#art_2> .
 
-# Schlüssel: program/ekbv/einzelkulturbeitrag/koernerleguminosen
 program:273a6000-12ad-59fb-8d80-8a669c850534 a eCH-0264:Program ;
     schema:name "Einzelkulturbeitrag: Bohnen, Erbsen, Lupinen, Wicken, Kichererbsen und Linsen"@de,
         "Contribution à des cultures particulières: Haricots, pois, lupins, vesces, pois chiches et lentilles"@fr,
@@ -1426,7 +1331,6 @@ program:273a6000-12ad-59fb-8d80-8a669c850534 a eCH-0264:Program ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/873/20260101> ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/873/20260101/de#art_2> .
 
-# Schlüssel: program/ekbv/einzelkulturbeitrag/zuckerrueben
 program:37756a5c-05e4-5fe8-bc23-0d6493d7fb39 a eCH-0264:Program ;
     schema:name "Einzelkulturbeitrag: Zuckerrüben zur Zuckerherstellung"@de,
         "Contribution à des cultures particulières: Betteraves sucrières destinées à la fabrication de sucre"@fr,
@@ -1437,7 +1341,6 @@ program:37756a5c-05e4-5fe8-bc23-0d6493d7fb39 a eCH-0264:Program ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/873/20260101> ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/873/20260101/de#art_2> .
 
-# Schlüssel: program/ekbv/einzelkulturbeitrag/zuckerrueben/zusatzbeitrag
 program:9d3075f3-be3a-5ff0-94c2-587ea8a99a76 a eCH-0264:Program ;
     schema:name "Zusatzbeitrag für Zuckerrüben zur Zuckerherstellung"@de,
         "Contribution supplémentaire pour les betteraves sucrières destinées à la fabrication de sucre"@fr,
@@ -1451,7 +1354,6 @@ program:9d3075f3-be3a-5ff0-94c2-587ea8a99a76 a eCH-0264:Program ;
     eCH-0264:requiresOneOf ( program:be176b18-f1ed-5328-a267-027d01158645 program:d059f94d-a7df-5dc2-9a38-f4c6a0e8afc0 ) ;   # Beitrag für die biologische Landwirtschaft ODER Beitrag für den Verzicht auf Pflanzenschutzmittel im Ackerbau
     schema:endDate "2026-12-31"^^xsd:date .
 
-# Schlüssel: program/ekbv/getreidezulage
 program:8b19a510-0fea-5ef7-8a4c-b1eb82a996d0 a eCH-0264:Program ;
     schema:name "Getreidezulage"@de,
         "Supplément pour les céréales"@fr,
@@ -1469,7 +1371,6 @@ program:8b19a510-0fea-5ef7-8a4c-b1eb82a996d0 a eCH-0264:Program ;
 # IN-SITU-ERHALTUNG (PGRELV, SR 916.181)
 # ==============================================================================
 
-# Schlüssel: program/insitu
 program:4ef49282-3864-5274-a33a-948e72002a3b a eCH-0264:Program ;
     schema:name "Beitrag für die In-situ-Erhaltung von Futterpflanzen"@de,
         "Contribution pour la conservation in situ"@fr,
@@ -1487,7 +1388,6 @@ program:4ef49282-3864-5274-a33a-948e72002a3b a eCH-0264:Program ;
     schema:startDate "2018-01-01"^^xsd:date ;
     schema:url <https://www.blw.admin.ch/de/in-situ-beitrag> .
 
-# Schlüssel: program/insitu/01
 program:bff8e708-137d-57b8-b54a-ca3ad7d29df1 a eCH-0264:Program ;
     schema:name "In-situ-Erhaltung: Fromentalwiese"@de,
         "Conservation in situ: Prairie à fromental"@fr,
@@ -1499,7 +1399,6 @@ program:bff8e708-137d-57b8-b54a-ca3ad7d29df1 a eCH-0264:Program ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2015/766/20180101> ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2015/766/20180101/de#art_6_a> .
 
-# Schlüssel: program/insitu/02
 program:14a312d3-5b8a-52c1-b71f-21e86196b98b a eCH-0264:Program ;
     schema:name "In-situ-Erhaltung: Bärenklau-Knaulgraswiese"@de,
         "Conservation in situ: Prairie à berce et à dactyle"@fr,
@@ -1511,7 +1410,6 @@ program:14a312d3-5b8a-52c1-b71f-21e86196b98b a eCH-0264:Program ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2015/766/20180101> ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2015/766/20180101/de#art_6_a> .
 
-# Schlüssel: program/insitu/03
 program:136bb644-7c84-5d4b-944d-811e9ef615d0 a eCH-0264:Program ;
     schema:name "In-situ-Erhaltung: Italienisch Raigraswiese"@de,
         "Conservation in situ: Prairie à raygrass d’Italie"@fr,
@@ -1523,7 +1421,6 @@ program:136bb644-7c84-5d4b-944d-811e9ef615d0 a eCH-0264:Program ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2015/766/20180101> ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2015/766/20180101/de#art_6_a> .
 
-# Schlüssel: program/insitu/04
 program:8cad629d-90e6-5b39-a0ce-7ad99124edef a eCH-0264:Program ;
     schema:name "In-situ-Erhaltung: Weissklee-Wiesenfuchsschwanz-Wiese"@de,
         "Conservation in situ: Prairie à trèfle blanc et à vulpin"@fr,
@@ -1535,7 +1432,6 @@ program:8cad629d-90e6-5b39-a0ce-7ad99124edef a eCH-0264:Program ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2015/766/20180101> ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2015/766/20180101/de#art_6_a> .
 
-# Schlüssel: program/insitu/05
 program:fc4373b4-c915-5069-98f7-afc18bdb694c a eCH-0264:Program ;
     schema:name "In-situ-Erhaltung: Englisch Raigras-Wiesenrispen-Mähweide"@de,
         "Conservation in situ: Prairie de fauche à ray-grass anglais et à pâturin des prés"@fr,
@@ -1547,7 +1443,6 @@ program:fc4373b4-c915-5069-98f7-afc18bdb694c a eCH-0264:Program ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2015/766/20180101> ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2015/766/20180101/de#art_6_a> .
 
-# Schlüssel: program/insitu/06
 program:f0dde5fa-7ca3-523c-93db-5f9f7fe64079 a eCH-0264:Program ;
     schema:name "In-situ-Erhaltung: Rispengras-Hahnenfuss-Kriechrasen"@de,
         "Conservation in situ: Surface à litière à pâturin commun et à renoncule"@fr,
@@ -1559,7 +1454,6 @@ program:f0dde5fa-7ca3-523c-93db-5f9f7fe64079 a eCH-0264:Program ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2015/766/20180101> ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2015/766/20180101/de#art_6_a> .
 
-# Schlüssel: program/insitu/07
 program:5858c59d-3c20-535f-8927-97434096aaba a eCH-0264:Program ;
     schema:name "In-situ-Erhaltung: Goldhaferwiese"@de,
         "Conservation in situ: Prairie à avoine jaunâtre"@fr,
@@ -1571,7 +1465,6 @@ program:5858c59d-3c20-535f-8927-97434096aaba a eCH-0264:Program ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2015/766/20180101> ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2015/766/20180101/de#art_6_a> .
 
-# Schlüssel: program/insitu/08
 program:b6ca47dd-bfbd-54f3-a046-19d63b93a346 a eCH-0264:Program ;
     schema:name "In-situ-Erhaltung: Kammgrasweide"@de,
         "Conservation in situ: Pâturage à crételle"@fr,
@@ -1583,7 +1476,6 @@ program:b6ca47dd-bfbd-54f3-a046-19d63b93a346 a eCH-0264:Program ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2015/766/20180101> ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2015/766/20180101/de#art_6_a> .
 
-# Schlüssel: program/insitu/09
 program:5584149d-11df-57c0-9d67-0ba9084cc657 a eCH-0264:Program ;
     schema:name "In-situ-Erhaltung: Milchkrautweide"@de,
         "Conservation in situ: Pâturage à pâturin des Alpes"@fr,
@@ -1600,7 +1492,6 @@ program:5584149d-11df-57c0-9d67-0ba9084cc657 a eCH-0264:Program ;
 # WEITERE ÖFFENTLICH-RECHTLICHE PROGRAMME
 # ==============================================================================
 
-# Schlüssel: program/biov
 program:088cecef-7c9a-5a29-a126-df76c5cbe3fa a eCH-0264:Program ;
     schema:name "Biologische Landwirtschaft nach Bio-Verordnung"@de,
         "Agriculture biologique selon l’ordonnance sur l’agriculture biologique"@fr,
@@ -1614,7 +1505,6 @@ program:088cecef-7c9a-5a29-a126-df76c5cbe3fa a eCH-0264:Program ;
         <https://www.fedlex.admin.ch/eli/cc/1997/2498_2498_2498/20250101/de#art_8>,
         <https://www.fedlex.admin.ch/eli/cc/1997/2498_2498_2498/20250101/de#art_30> .
 
-# Schlüssel: program/balv
 program:038ec4b1-b4ad-5a8c-9baa-cf43c982c8b5 a eCH-0264:Program ;
     schema:name "Bezeichnungen «Berg» und «Alp»"@de,
         "Dénominations «montagne» et «alpage»"@fr,
@@ -1629,7 +1519,6 @@ program:038ec4b1-b4ad-5a8c-9baa-cf43c982c8b5 a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2011/340/20240515/de#art_10>,
         <https://www.fedlex.admin.ch/eli/cc/2011/340/20240515/de#art_12> .
 
-# Schlüssel: program/gub-gga
 program:a4ab89b3-5fed-5fe6-a637-3d232021e2f9 a eCH-0264:Program ;
     schema:name "Geschützte Ursprungsbezeichnungen und geografische Angaben"@de,
         "Appellations d’origine protégées et indications géographiques protégées"@fr,
@@ -1644,7 +1533,6 @@ program:a4ab89b3-5fed-5fe6-a637-3d232021e2f9 a eCH-0264:Program ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/1997/1198_1198_1198/20240101/de#art_7>,
         <https://www.fedlex.admin.ch/eli/cc/1997/1198_1198_1198/20240101/de#art_18> .
 
-# Schlüssel: program/lwg/ressourcenprogramme
 program:acb95f6c-b102-55bc-aa92-1d161c4eec58 a eCH-0264:Program ;
     schema:name "Ressourcenprogramm Landwirtschaft"@de,
         "Programme d’utilisation durable des ressources dans l’agriculture"@fr,
@@ -1658,7 +1546,6 @@ program:acb95f6c-b102-55bc-aa92-1d161c4eec58 a eCH-0264:Program ;
     eCH-0264:excludes program:5c23e13d-c61e-599f-b60b-6695a00f5a53 ;   # Produktionssystembeiträge
     schema:url <https://www.blw.admin.ch/de/das-ressourcenprogramm-landwirtschaft> .
 
-# Schlüssel: program/gschg/gewaesserschutzprogramm
 program:0d3dfb38-9016-5b81-9f4e-05999fbd14ae a eCH-0264:Program ;
     schema:name "Gewässerschutzprogramm"@de,
         "Programme de protection des eaux"@fr,
@@ -1675,7 +1562,6 @@ program:0d3dfb38-9016-5b81-9f4e-05999fbd14ae a eCH-0264:Program ;
 # PRIVATRECHTLICHE PROGRAMME
 # ==============================================================================
 
-# Schlüssel: program/privat
 program:629821b9-cc20-534f-8233-7ca2f41cb3b3 a eCH-0264:Program ;
     schema:name "Privatrechtliche Programme"@de,
         "Programmes de droit privé"@fr,
@@ -1687,7 +1573,6 @@ program:629821b9-cc20-534f-8233-7ca2f41cb3b3 a eCH-0264:Program ;
 # BIO SUISSE, DEMETER, KAGFREILAND
 # ==============================================================================
 
-# Schlüssel: program/knospe
 program:f1783a68-2550-50e9-bca0-42bc709d850c a eCH-0264:Program ;
     schema:name "Knospe (Bio Suisse)"@de,
         "Bourgeon (Bio Suisse)"@fr,
@@ -1702,7 +1587,6 @@ program:f1783a68-2550-50e9-bca0-42bc709d850c a eCH-0264:Program ;
     eCH-0264:fulfils program:108fcf0d-609e-595a-89bb-517ca007dfaf ;   # QM-Schweizer Fleisch
     schema:url <https://www.bio-suisse.ch/de/unser-verband/verbandsintern/richtlinien.html> .
 
-# Schlüssel: program/demeter
 program:0b2b567f-7b96-5fee-be07-4636a306a4c7 a eCH-0264:Program ;
     schema:name "Demeter"@de ;
     schema:description "Gesamtbetriebliches Label der biologisch-dynamischen Landwirtschaft. Den Demeter-Richtlinien sind die Richtlinien von Bio Suisse und die Bio-Verordnung vorgelagert: Sie sind einzuhalten, auch wenn der Betrieb nicht Knospe-zertifiziert ist. Beispiel für ein gestaffeltes Label-Programm."@de ;
@@ -1713,7 +1597,6 @@ program:0b2b567f-7b96-5fee-be07-4636a306a4c7 a eCH-0264:Program ;
     dcterms:requires program:088cecef-7c9a-5a29-a126-df76c5cbe3fa ;   # Biologische Landwirtschaft nach Bio-Verordnung
     schema:url <https://demeter.ch/mitglieder/produzentinnen/richtlinien/> .
 
-# Schlüssel: program/kagfreiland
 program:eb0adc2a-6f21-5169-af86-95700f036db7 a eCH-0264:Program ;
     schema:name "KAGfreiland"@de ;
     schema:description "Tierhaltungslabel für alle Nutztiere eines Betriebs. Voraussetzung sind die Einhaltung der Richtlinien von Bio Suisse und der Tierwohlprogramme BTS und RAUS des Bundes; welche Unterprogramme von BTS und RAUS gelten, ergibt sich aus den gehaltenen Tiergattungen."@de ;
@@ -1730,7 +1613,6 @@ program:eb0adc2a-6f21-5169-af86-95700f036db7 a eCH-0264:Program ;
 # IP-SUISSE
 # ==============================================================================
 
-# Schlüssel: program/ips
 program:717e1aed-5548-5a3b-8066-11de28387930 a eCH-0264:Program ;
     schema:name "IP-SUISSE"@de ;
     schema:description "Modulares Label-Programm in zwei Stufen. Stufe 1 (Grundanforderungen) gilt für den ganzen Betrieb; Stufe 2a (gesamtbetriebliche Labelanforderungen) ist Voraussetzung für die programmspezifische Labelproduktion der Stufe 2b, an der sich der Betrieb je Tierkategorie oder Kultur beteiligt. Die Hierarchie bildet die Stufen ab, die Voraussetzungen stehen bei den einzelnen Programmen."@de ;
@@ -1739,7 +1621,6 @@ program:717e1aed-5548-5a3b-8066-11de28387930 a eCH-0264:Program ;
     rdfs:isDefinedBy document:8e533dba-7ce5-503f-85a6-1f0b2c78fe2f ;
     schema:url <https://www.ipsuisse.ch/fuer-baeuerinnen-bauern/label-anforderungen> .
 
-# Schlüssel: program/ips/stufe-1
 program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 a eCH-0264:Program ;
     schema:name "IP-SUISSE Grundanforderungen (Stufe 1)"@de,
         "Exigences de base IP-SUISSE (niveau 1)"@fr ;
@@ -1750,7 +1631,6 @@ program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 a eCH-0264:Program ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;   # Ökologischer Leistungsnachweis
     eCH-0264:fulfils program:108fcf0d-609e-595a-89bb-517ca007dfaf .   # QM-Schweizer Fleisch
 
-# Schlüssel: program/ips/stufe-2a
 program:867f3168-13b3-54e9-930a-43be60bdc4d6 a eCH-0264:Program ;
     schema:name "IP-SUISSE Gesamtbetriebliche Labelanforderungen (Stufe 2a)"@de,
         "Exigences du label pour l’ensemble de l’exploitation IP-SUISSE (niveau 2a)"@fr ;
@@ -1760,7 +1640,6 @@ program:867f3168-13b3-54e9-930a-43be60bdc4d6 a eCH-0264:Program ;
     rdfs:isDefinedBy document:8e533dba-7ce5-503f-85a6-1f0b2c78fe2f ;
     dcterms:requires program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .   # IP-SUISSE Grundanforderungen (Stufe 1)
 
-# Schlüssel: program/ips/stufe-2a/biodiversitaet
 program:8c001867-c6c9-5066-b9b9-5555395f28b4 a eCH-0264:Program ;
     schema:name "IP-SUISSE Punktesystem Biodiversität"@de ;
     schema:description "Gesamtbetriebliches Punktesystem nach den Richtlinien Biodiversität."@de ;
@@ -1769,7 +1648,6 @@ program:8c001867-c6c9-5066-b9b9-5555395f28b4 a eCH-0264:Program ;
     rdfs:isDefinedBy document:8e533dba-7ce5-503f-85a6-1f0b2c78fe2f,
         document:f46a21d0-1d9a-5f7a-8649-0a6540048567 .
 
-# Schlüssel: program/ips/stufe-2a/klima
 program:67951717-66dc-50d3-8d84-850aa165ec6f a eCH-0264:Program ;
     schema:name "IP-SUISSE Punktesystem Klima- und Ressourcenschutz"@de ;
     schema:description "Gesamtbetriebliches Punktesystem nach Kapitel 8 der Richtlinien Gesamtbetrieb."@de ;
@@ -1777,7 +1655,6 @@ program:67951717-66dc-50d3-8d84-850aa165ec6f a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:8e533dba-7ce5-503f-85a6-1f0b2c78fe2f .
 
-# Schlüssel: program/ips/stufe-2b
 program:75176475-912e-5651-a900-6a3120b99ad7 a eCH-0264:Program ;
     schema:name "IP-SUISSE Programmspezifische Labelanforderungen (Stufe 2b)"@de ;
     schema:description "Gruppe der Labelprogramme je Tierkategorie und Kultur. Anbau und Produktion sind nur unter Vertrag möglich."@de ;
@@ -1785,7 +1662,6 @@ program:75176475-912e-5651-a900-6a3120b99ad7 a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:8e533dba-7ce5-503f-85a6-1f0b2c78fe2f .
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung
 program:bfc1d45a-968a-5645-96cb-5f397e6fa9d0 a eCH-0264:Program ;
     schema:name "IP-SUISSE Tierhaltung"@de ;
     schema:description "Programme der Richtlinien Tierhaltung. Auf einem Betrieb werden alle Tiere derselben Tierkategorie nach den Labelanforderungen gehalten. Die Programme verweisen für die Haltung auf die BTS- und RAUS-Anforderungen der DZV."@de ;
@@ -1793,7 +1669,6 @@ program:bfc1d45a-968a-5645-96cb-5f397e6fa9d0 a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:60919fc0-df14-5e71-bbf4-7d3b8af113e9 .
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung/schweinezucht
 program:6078f246-fc66-5535-9520-b66022f48468 a eCH-0264:Program ;
     schema:name "IP-SUISSE Schweinezucht"@de ;
     schema:description "Richtlinien Tierhaltung Kapitel 4.1. Je Tierkategorie der Schweinegattung gelten die BTS- oder RAUS-Anforderungen oder beide."@de ;
@@ -1804,7 +1679,6 @@ program:6078f246-fc66-5535-9520-b66022f48468 a eCH-0264:Program ;
     dcterms:requires program:640376e4-2c2d-5efb-9466-477360447888 ;   # BTS-Beitrag: Schweinegattung
     dcterms:requires program:6e320c42-f6da-5da0-a134-2c7ca34bec97 .   # RAUS-Beitrag: Schweinegattung
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung/schweinemast
 program:cd333606-0b4e-5252-8526-428cdfcd81c5 a eCH-0264:Program ;
     schema:name "IP-SUISSE Schweinemast"@de ;
     schema:description "Richtlinien Tierhaltung Kapitel 4.2. Mastschweine und Remonten werden nach BTS und RAUS gehalten, mit permanent zugänglichem Auslauf."@de ;
@@ -1815,7 +1689,6 @@ program:cd333606-0b4e-5252-8526-428cdfcd81c5 a eCH-0264:Program ;
     dcterms:requires program:640376e4-2c2d-5efb-9466-477360447888 ;   # BTS-Beitrag: Schweinegattung
     dcterms:requires program:6e320c42-f6da-5da0-a134-2c7ca34bec97 .   # RAUS-Beitrag: Schweinegattung
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung/schweinemast/freilandhaltung
 program:d3197f38-bf45-5250-b2f1-665fcbfac81b a eCH-0264:Program ;
     schema:name "IP-SUISSE Schweinemast: Freilandhaltung"@de ;
     schema:description "Richtlinien Tierhaltung Kapitel 4.2.4. Zusätzliche Anforderungen an die Freilandhaltung von Mastschweinen."@de ;
@@ -1823,7 +1696,6 @@ program:d3197f38-bf45-5250-b2f1-665fcbfac81b a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:60919fc0-df14-5e71-bbf4-7d3b8af113e9 .
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung/schweinemast/alpschweine
 program:c463b8a0-7694-531f-8510-84d403d19258 a eCH-0264:Program ;
     schema:name "IP-SUISSE Alpschweine"@de ;
     schema:description "Richtlinien Tierhaltung Kapitel 4.2.5. Mastschweine von kontrollierten und ausgezeichneten Alpbetrieben, mindestens 56 Tage auf der Alp."@de ;
@@ -1831,7 +1703,6 @@ program:c463b8a0-7694-531f-8510-84d403d19258 a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:60919fc0-df14-5e71-bbf4-7d3b8af113e9 .
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung/kaelbermast
 program:9ba62cf3-6138-5ba4-9ce5-6093ab7d518d a eCH-0264:Program ;
     schema:name "IP-SUISSE Kälbermast RAUS"@de ;
     schema:description "Richtlinien Tierhaltung Kapitel 5.1. Haltung nach den RAUS-Anforderungen."@de ;
@@ -1841,7 +1712,6 @@ program:9ba62cf3-6138-5ba4-9ce5-6093ab7d518d a eCH-0264:Program ;
     dcterms:requires program:867f3168-13b3-54e9-930a-43be60bdc4d6 ;   # IP-SUISSE Gesamtbetriebliche Labelanforderungen (Stufe 2a)
     dcterms:requires program:2d6c9fbd-56a6-5776-9e80-51a980e66895 .   # RAUS-Beitrag: Rindergattung und Wasserbüffel
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung/grossviehmast
 program:063cfa92-72df-5014-b8a2-95c5711965ad a eCH-0264:Program ;
     schema:name "IP-SUISSE Grossviehmast (Bankvieh)"@de ;
     schema:description "Richtlinien Tierhaltung Kapitel 5.2. Gruppe von vier Programmen. Werden mehrere auf demselben Betrieb geführt, gelten die Anforderungen des strengeren Programms für alle Tiere der Tierkategorie."@de ;
@@ -1850,7 +1720,6 @@ program:063cfa92-72df-5014-b8a2-95c5711965ad a eCH-0264:Program ;
     rdfs:isDefinedBy document:60919fc0-df14-5e71-bbf4-7d3b8af113e9 ;
     dcterms:requires program:867f3168-13b3-54e9-930a-43be60bdc4d6 .   # IP-SUISSE Gesamtbetriebliche Labelanforderungen (Stufe 2a)
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung/grossviehmast/bts-raus
 program:d31e0560-2722-566e-8982-e541a948bc32 a eCH-0264:Program ;
     schema:name "IP-SUISSE Grossvieh BTS & RAUS"@de ;
     schema:description "Richtlinien Tierhaltung Kapitel 5.2.1. Haltung nach den BTS- und RAUS-Anforderungen."@de ;
@@ -1860,7 +1729,6 @@ program:d31e0560-2722-566e-8982-e541a948bc32 a eCH-0264:Program ;
     dcterms:requires program:c710958c-c06e-5a94-b084-9f6217b46305 ;   # BTS-Beitrag: Rindergattung und Wasserbüffel
     dcterms:requires program:2d6c9fbd-56a6-5776-9e80-51a980e66895 .   # RAUS-Beitrag: Rindergattung und Wasserbüffel
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung/grossviehmast/pure-simmental
 program:99a6c4da-bdde-57b4-811a-e83b097d326a a eCH-0264:Program ;
     schema:name "PURE SIMMENTAL"@de ;
     schema:description "Richtlinien Tierhaltung Kapitel 5.2.2. Reinrassige Simmentaler Tiere; es gelten die Anforderungen der Grossviehmast oder der Kühe BTS & RAUS."@de ;
@@ -1869,7 +1737,6 @@ program:99a6c4da-bdde-57b4-811a-e83b097d326a a eCH-0264:Program ;
     rdfs:isDefinedBy document:60919fc0-df14-5e71-bbf4-7d3b8af113e9 ;
     eCH-0264:requiresOneOf ( program:d31e0560-2722-566e-8982-e541a948bc32 program:4ab700b4-05a7-5266-97f9-a177e96d13e3 ) .   # IP-SUISSE Grossvieh BTS & RAUS ODER IP-SUISSE Kühe BTS & RAUS
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung/grossviehmast/weidemast
 program:3877415b-db78-5efa-a407-97684d09a502 a eCH-0264:Program ;
     schema:name "IP-SUISSE Grossvieh Weidemastprogramme"@de ;
     schema:alternateName "Weidebeef"@de,
@@ -1882,7 +1749,6 @@ program:3877415b-db78-5efa-a407-97684d09a502 a eCH-0264:Program ;
     dcterms:requires program:2d6c9fbd-56a6-5776-9e80-51a980e66895 ;   # RAUS-Beitrag: Rindergattung und Wasserbüffel
     dcterms:requires program:2d53c282-a809-5af4-82db-f989aada3014 .   # Beitrag für die graslandbasierte Milch- und Fleischproduktion
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung/grossviehmast/swiss-black-angus
 program:b35796f2-cce1-5949-b3d5-97e5038b3b1e a eCH-0264:Program ;
     schema:name "Swiss Black Angus (SBA)"@de ;
     schema:description "Richtlinien Tierhaltung Kapitel 5.2.4. Mutterkühe und saugende Kälber nach den BTS- und RAUS-Anforderungen mit Weide in der Vegetationsperiode."@de ;
@@ -1892,7 +1758,6 @@ program:b35796f2-cce1-5949-b3d5-97e5038b3b1e a eCH-0264:Program ;
     dcterms:requires program:c710958c-c06e-5a94-b084-9f6217b46305 ;   # BTS-Beitrag: Rindergattung und Wasserbüffel
     dcterms:requires program:2d6c9fbd-56a6-5776-9e80-51a980e66895 .   # RAUS-Beitrag: Rindergattung und Wasserbüffel
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung/kuehe-bts-raus
 program:4ab700b4-05a7-5266-97f9-a177e96d13e3 a eCH-0264:Program ;
     schema:name "IP-SUISSE Kühe BTS & RAUS"@de ;
     schema:description "Richtlinien Tierhaltung Kapitel 5.3. Haltung nach den BTS- und RAUS-Anforderungen."@de ;
@@ -1903,7 +1768,6 @@ program:4ab700b4-05a7-5266-97f9-a177e96d13e3 a eCH-0264:Program ;
     dcterms:requires program:c710958c-c06e-5a94-b084-9f6217b46305 ;   # BTS-Beitrag: Rindergattung und Wasserbüffel
     dcterms:requires program:2d6c9fbd-56a6-5776-9e80-51a980e66895 .   # RAUS-Beitrag: Rindergattung und Wasserbüffel
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung/schlachtkuehe-raus
 program:738ad925-783f-52ee-b92c-fc24baf4a9a5 a eCH-0264:Program ;
     schema:name "IP-SUISSE Schlachtkühe RAUS"@de ;
     schema:description "Richtlinien Tierhaltung Kapitel 5.4. Haltung nach den RAUS-Anforderungen. Einziges Tierprogramm, für das die gesamtbetrieblichen Labelanforderungen der Stufe 2a nicht gelten: Es setzt nur die Grundanforderungen voraus."@de ;
@@ -1913,7 +1777,6 @@ program:738ad925-783f-52ee-b92c-fc24baf4a9a5 a eCH-0264:Program ;
     dcterms:requires program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 ;   # IP-SUISSE Grundanforderungen (Stufe 1)
     dcterms:requires program:2d6c9fbd-56a6-5776-9e80-51a980e66895 .   # RAUS-Beitrag: Rindergattung und Wasserbüffel
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung/wiesenmilch
 program:c4c86204-754c-5ac5-a76d-fc9e5b9a0a56 a eCH-0264:Program ;
     schema:name "IP-SUISSE Wiesenmilch"@de ;
     schema:description "Richtlinien Tierhaltung Kapitel 5.5. Milchkühe mit RAUS, keine Soja in der Fütterung, Punktesystem mit Indikatoren zu Weide, Grünfutter, Kraftfutter und Herdengesundheit."@de ;
@@ -1924,7 +1787,6 @@ program:c4c86204-754c-5ac5-a76d-fc9e5b9a0a56 a eCH-0264:Program ;
     dcterms:requires program:867f3168-13b3-54e9-930a-43be60bdc4d6 ;   # IP-SUISSE Gesamtbetriebliche Labelanforderungen (Stufe 2a)
     dcterms:requires program:2d6c9fbd-56a6-5776-9e80-51a980e66895 .   # RAUS-Beitrag: Rindergattung und Wasserbüffel
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung/wiesenmilch/heumilch
 program:1761b0b3-4d69-5c31-b0a5-7739d6ac9ee7 a eCH-0264:Program ;
     schema:name "IP-SUISSE Heumilch"@de ;
     schema:description "Richtlinien Tierhaltung Kapitel 5.5.4.1. Wiesenmilch ohne Einsatz von vergärten Futtermitteln (Silage)."@de ;
@@ -1932,7 +1794,6 @@ program:1761b0b3-4d69-5c31-b0a5-7739d6ac9ee7 a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:60919fc0-df14-5e71-bbf4-7d3b8af113e9 .
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung/wiesenmilch/bergmilch
 program:934be897-15e2-565d-883f-b879d5112d0a a eCH-0264:Program ;
     schema:name "IP-SUISSE Bergmilch"@de ;
     schema:description "Richtlinien Tierhaltung Kapitel 5.5.4.2. Wiesenmilch, deren Produktion der Berg- und Alp-Verordnung entspricht."@de ;
@@ -1941,7 +1802,6 @@ program:934be897-15e2-565d-883f-b879d5112d0a a eCH-0264:Program ;
     rdfs:isDefinedBy document:60919fc0-df14-5e71-bbf4-7d3b8af113e9 ;
     dcterms:requires program:038ec4b1-b4ad-5a8c-9baa-cf43c982c8b5 .   # Bezeichnungen «Berg» und «Alp»
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung/legehennen
 program:1e21962a-99af-5a13-95e0-22f1d3821620 a eCH-0264:Program ;
     schema:name "IP-SUISSE Legehennen BTS & RAUS"@de ;
     schema:description "Richtlinien Tierhaltung Kapitel 6.1. Haltung nach den BTS- und RAUS-Anforderungen."@de ;
@@ -1952,7 +1812,6 @@ program:1e21962a-99af-5a13-95e0-22f1d3821620 a eCH-0264:Program ;
     dcterms:requires program:4c72683c-9aaa-5e6f-9078-a24625c065e6 ;   # BTS-Beitrag: Nutzgeflügel
     dcterms:requires program:e7020962-9603-52d3-bf17-ed609b65cecd .   # RAUS-Beitrag: Nutzgeflügel
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung/mastpoulet
 program:e551b79d-80ee-5347-a518-739bd743cc4d a eCH-0264:Program ;
     schema:name "IP-SUISSE Mastpoulet BTS mit halb-extensiver Rasse"@de ;
     schema:description "Richtlinien Tierhaltung Kapitel 6.2. Haltung nach den BTS-Anforderungen. Eine parallele Produktion nach unterschiedlichen Haltungsstandards auf demselben Betrieb ist nicht zulässig."@de ;
@@ -1963,7 +1822,6 @@ program:e551b79d-80ee-5347-a518-739bd743cc4d a eCH-0264:Program ;
     dcterms:requires program:4c72683c-9aaa-5e6f-9078-a24625c065e6 ;   # BTS-Beitrag: Nutzgeflügel
     eCH-0264:excludes program:7ed7b856-dc58-580d-974f-1ef325582663 .   # IP-SUISSE Mastpoulet BTS mit halb-extensiver Rasse & Weide
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung/mastpoulet-weide
 program:7ed7b856-dc58-580d-974f-1ef325582663 a eCH-0264:Program ;
     schema:name "IP-SUISSE Mastpoulet BTS mit halb-extensiver Rasse & Weide"@de ;
     schema:description "Richtlinien Tierhaltung Kapitel 6.3. Wie Kapitel 6.2, zusätzlich mit Weide."@de ;
@@ -1974,7 +1832,6 @@ program:7ed7b856-dc58-580d-974f-1ef325582663 a eCH-0264:Program ;
     dcterms:requires program:4c72683c-9aaa-5e6f-9078-a24625c065e6 ;   # BTS-Beitrag: Nutzgeflügel
     eCH-0264:excludes program:e551b79d-80ee-5347-a518-739bd743cc4d .   # IP-SUISSE Mastpoulet BTS mit halb-extensiver Rasse
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung/trutenmast
 program:0af539a9-f394-59b7-8a89-eca8b36a6808 a eCH-0264:Program ;
     schema:name "IP-SUISSE Trutenmast"@de ;
     schema:description "Richtlinien Tierhaltung Kapitel 6.4. Haltung nach den BTS- und RAUS-Anforderungen."@de ;
@@ -1985,7 +1842,6 @@ program:0af539a9-f394-59b7-8a89-eca8b36a6808 a eCH-0264:Program ;
     dcterms:requires program:4c72683c-9aaa-5e6f-9078-a24625c065e6 ;   # BTS-Beitrag: Nutzgeflügel
     dcterms:requires program:e7020962-9603-52d3-bf17-ed609b65cecd .   # RAUS-Beitrag: Nutzgeflügel
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung/laemmerzucht
 program:6c3d9257-9654-5dee-8556-c21edb39c5f8 a eCH-0264:Program ;
     schema:name "IP-SUISSE Lämmerzucht"@de ;
     schema:description "Richtlinien Tierhaltung Kapitel 7.1. Haltung nach den RAUS-Anforderungen mit Weidegang."@de ;
@@ -1995,7 +1851,6 @@ program:6c3d9257-9654-5dee-8556-c21edb39c5f8 a eCH-0264:Program ;
     dcterms:requires program:867f3168-13b3-54e9-930a-43be60bdc4d6 ;   # IP-SUISSE Gesamtbetriebliche Labelanforderungen (Stufe 2a)
     dcterms:requires program:0072075f-f8b5-51e2-addf-e5da723d83ae .   # RAUS-Beitrag: Schafgattung
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung/laemmermast
 program:a737dd4d-051e-5757-bb0d-87286add636f a eCH-0264:Program ;
     schema:name "IP-SUISSE Lämmermast"@de ;
     schema:description "Richtlinien Tierhaltung Kapitel 7.2. Eigene Vorgaben zu Weidegang und Auslauf."@de ;
@@ -2004,7 +1859,6 @@ program:a737dd4d-051e-5757-bb0d-87286add636f a eCH-0264:Program ;
     rdfs:isDefinedBy document:60919fc0-df14-5e71-bbf4-7d3b8af113e9 ;
     dcterms:requires program:867f3168-13b3-54e9-930a-43be60bdc4d6 .   # IP-SUISSE Gesamtbetriebliche Labelanforderungen (Stufe 2a)
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung/laemmermast/alplaemmer
 program:31b079a2-0ffe-54d1-b45d-781ef23e5532 a eCH-0264:Program ;
     schema:name "IP-SUISSE Alplämmer"@de ;
     schema:description "Richtlinien Tierhaltung Kapitel 7.3. Anforderungen der Lämmermast, dazu mindestens 56 Tage auf einem Alp- oder Sömmerungsbetrieb."@de ;
@@ -2012,7 +1866,6 @@ program:31b079a2-0ffe-54d1-b45d-781ef23e5532 a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:60919fc0-df14-5e71-bbf4-7d3b8af113e9 .
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung/schaf-ziegenwiesenmilch
 program:3c4130a3-0834-5ea2-881b-03dd79f869e2 a eCH-0264:Program ;
     schema:name "IP-SUISSE Schaf- & Ziegenwiesenmilch"@de ;
     schema:description "Richtlinien Tierhaltung Kapitel 7.4. Milchschafe und Milchziegen mit RAUS, keine Soja in der Fütterung."@de ;
@@ -2023,7 +1876,6 @@ program:3c4130a3-0834-5ea2-881b-03dd79f869e2 a eCH-0264:Program ;
     dcterms:requires program:0072075f-f8b5-51e2-addf-e5da723d83ae ;   # RAUS-Beitrag: Schafgattung
     dcterms:requires program:f8c47138-b1c5-5966-b073-de5c53856c2d .   # RAUS-Beitrag: Ziegengattung
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung/mastkaninchen
 program:11d78046-5bf6-51ff-96ab-e23bcb6ae9dc a eCH-0264:Program ;
     schema:name "IP-SUISSE Mastkaninchen"@de ;
     schema:description "Richtlinien Tierhaltung Kapitel 8.1. Gruppenhaltung nach den BTS-Anforderungen."@de ;
@@ -2033,7 +1885,6 @@ program:11d78046-5bf6-51ff-96ab-e23bcb6ae9dc a eCH-0264:Program ;
     dcterms:requires program:867f3168-13b3-54e9-930a-43be60bdc4d6 ;   # IP-SUISSE Gesamtbetriebliche Labelanforderungen (Stufe 2a)
     dcterms:requires program:62135bcc-fd82-5aca-a9f2-8197f87b2fc7 .   # BTS-Beitrag: Kaninchen
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung/zuchtkaninchen
 program:d1ff5c0f-db76-501d-abf8-a8228a13f289 a eCH-0264:Program ;
     schema:name "IP-SUISSE Zuchtkaninchen"@de ;
     schema:description "Richtlinien Tierhaltung Kapitel 8.2. Einzelhaltung mit Mindestvorgaben oder Gruppenhaltung nach BTS."@de ;
@@ -2042,7 +1893,6 @@ program:d1ff5c0f-db76-501d-abf8-a8228a13f289 a eCH-0264:Program ;
     rdfs:isDefinedBy document:60919fc0-df14-5e71-bbf4-7d3b8af113e9 ;
     dcterms:requires program:867f3168-13b3-54e9-930a-43be60bdc4d6 .   # IP-SUISSE Gesamtbetriebliche Labelanforderungen (Stufe 2a)
 
-# Schlüssel: program/ips/stufe-2b/tierhaltung/soemmerung
 program:5211dfc6-7189-5fe8-9d8f-427ba89e2e72 a eCH-0264:Program ;
     schema:name "IP-SUISSE Sömmerung"@de ;
     schema:description "Richtlinien Tierhaltung Kapitel –. Anforderungen für Alpen mit IP-SUISSE Produktion nach den Richtlinien Sömmerung. Die Richtlinien sind publiziert, treten aber laut Titelseite erst im Juli 2027 in Kraft. Der Talbetrieb erfüllt die Richtlinien Gesamtbetrieb oder ähnliche Programme."@de ;
@@ -2052,7 +1902,6 @@ program:5211dfc6-7189-5fe8-9d8f-427ba89e2e72 a eCH-0264:Program ;
     dcterms:requires program:867f3168-13b3-54e9-930a-43be60bdc4d6 ;   # IP-SUISSE Gesamtbetriebliche Labelanforderungen (Stufe 2a)
     schema:startDate "2027-07-01"^^xsd:date .
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau
 program:0fb2a923-4c08-54b8-9536-3f2d6f07e505 a eCH-0264:Program ;
     schema:name "IP-SUISSE Pflanzenbau"@de ;
     schema:description "Programme je Kultur: Ackerkulturen und Gemüse in den Richtlinien Pflanzenbau, Früchte, Reben und Pilze in eigenen Richtlinien. Der Betrieb muss den ÖLN bereits im Vorjahr erfüllt haben; die Labelanforderungen gelten für die ganze Fläche der Kultur."@de ;
@@ -2061,7 +1910,6 @@ program:0fb2a923-4c08-54b8-9536-3f2d6f07e505 a eCH-0264:Program ;
     rdfs:isDefinedBy document:db85c607-7e51-56c7-b14f-48bfe508fb9d ;
     dcterms:requires program:867f3168-13b3-54e9-930a-43be60bdc4d6 .   # IP-SUISSE Gesamtbetriebliche Labelanforderungen (Stufe 2a)
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/getreide-extenso
 program:a0b8e2e3-7d8b-5685-9d39-90569009b761 a eCH-0264:Program ;
     schema:name "IP-SUISSE Getreide extenso"@de ;
     schema:description "Richtlinien Pflanzenbau Kapitel 2. Brotweizen, Hartweizen, Brotroggen, UrDinkel, Speisehafer, Gerste und Hirse ohne Fungizide, Insektizide und Phytoregulatoren auf der gesamten Getreidefläche zur menschlichen Ernährung. Für UrDinkel gelten zusätzlich die Richtlinien der IG Dinkel."@de ;
@@ -2069,7 +1917,6 @@ program:a0b8e2e3-7d8b-5685-9d39-90569009b761 a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:db85c607-7e51-56c7-b14f-48bfe508fb9d .
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/getreide-pestizidfrei
 program:afb3cc3b-7c4d-5d70-a0c0-71971bbe5f6c a eCH-0264:Program ;
     schema:name "IP-SUISSE Getreide ohne chemisch-synthetische Pflanzenschutzmittel"@de ;
     schema:alternateName "Pestizidfrei"@de,
@@ -2080,7 +1927,6 @@ program:afb3cc3b-7c4d-5d70-a0c0-71971bbe5f6c a eCH-0264:Program ;
     rdfs:isDefinedBy document:db85c607-7e51-56c7-b14f-48bfe508fb9d ;
     dcterms:requires program:a0b8e2e3-7d8b-5685-9d39-90569009b761 .   # IP-SUISSE Getreide extenso
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/emmer-einkorn
 program:7e6198c3-7e79-5d3e-bc1f-54998b878b79 a eCH-0264:Program ;
     schema:name "IP-SUISSE Emmer & Einkorn"@de ;
     schema:description "Richtlinien Pflanzenbau Kapitel 4. Die Einhaltung der Richtlinien für Getreide extenso ist Grundvoraussetzung."@de ;
@@ -2089,7 +1935,6 @@ program:7e6198c3-7e79-5d3e-bc1f-54998b878b79 a eCH-0264:Program ;
     rdfs:isDefinedBy document:db85c607-7e51-56c7-b14f-48bfe508fb9d ;
     dcterms:requires program:a0b8e2e3-7d8b-5685-9d39-90569009b761 .   # IP-SUISSE Getreide extenso
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/speisemais
 program:49570c40-f35c-5593-89c3-8156373ff650 a eCH-0264:Program ;
     schema:name "IP-SUISSE Speisemais"@de ;
     schema:description "Richtlinien Pflanzenbau Kapitel 5. Programm der Stufe 2b für diese Kultur."@de ;
@@ -2097,7 +1942,6 @@ program:49570c40-f35c-5593-89c3-8156373ff650 a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:db85c607-7e51-56c7-b14f-48bfe508fb9d .
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/raps
 program:8a888602-3ccd-50bd-a540-e5136853d06d a eCH-0264:Program ;
     schema:name "IP-SUISSE Raps"@de ;
     schema:description "Richtlinien Pflanzenbau Kapitel 6. Programm der Stufe 2b für diese Kultur."@de ;
@@ -2105,7 +1949,6 @@ program:8a888602-3ccd-50bd-a540-e5136853d06d a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:db85c607-7e51-56c7-b14f-48bfe508fb9d .
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/oelsonnenblumen
 program:4c9daaa8-15e9-5bf3-877c-252c3a8bbb68 a eCH-0264:Program ;
     schema:name "IP-SUISSE Ölsonnenblumen"@de ;
     schema:description "Richtlinien Pflanzenbau Kapitel 7. Programm der Stufe 2b für diese Kultur."@de ;
@@ -2113,7 +1956,6 @@ program:4c9daaa8-15e9-5bf3-877c-252c3a8bbb68 a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:db85c607-7e51-56c7-b14f-48bfe508fb9d .
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/ackerbohnen
 program:f4bda3a4-7f8a-5acc-8f5f-d70ddfe3adce a eCH-0264:Program ;
     schema:name "IP-SUISSE Ackerbohnen"@de ;
     schema:description "Richtlinien Pflanzenbau Kapitel 8. Programm der Stufe 2b für diese Kultur."@de ;
@@ -2121,7 +1963,6 @@ program:f4bda3a4-7f8a-5acc-8f5f-d70ddfe3adce a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:db85c607-7e51-56c7-b14f-48bfe508fb9d .
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/eiweisserbsen
 program:d0323031-1208-5e81-991b-5ab1a64e21bb a eCH-0264:Program ;
     schema:name "IP-SUISSE Eiweisserbsen"@de ;
     schema:description "Richtlinien Pflanzenbau Kapitel 9. Programm der Stufe 2b für diese Kultur."@de ;
@@ -2129,7 +1970,6 @@ program:d0323031-1208-5e81-991b-5ab1a64e21bb a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:db85c607-7e51-56c7-b14f-48bfe508fb9d .
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/kichererbsen
 program:1c33ffef-154a-528f-8cfb-7430e078f8dd a eCH-0264:Program ;
     schema:name "IP-SUISSE Kichererbsen"@de ;
     schema:description "Richtlinien Pflanzenbau Kapitel 10. Programm der Stufe 2b für diese Kultur."@de ;
@@ -2137,7 +1977,6 @@ program:1c33ffef-154a-528f-8cfb-7430e078f8dd a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:db85c607-7e51-56c7-b14f-48bfe508fb9d .
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/zuckerrueben
 program:e2eff5de-d2df-5011-ae06-04bbf3417dea a eCH-0264:Program ;
     schema:name "IP-SUISSE Zuckerrüben"@de ;
     schema:description "Richtlinien Pflanzenbau Kapitel 11. Programm der Stufe 2b für diese Kultur."@de ;
@@ -2145,7 +1984,6 @@ program:e2eff5de-d2df-5011-ae06-04bbf3417dea a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:db85c607-7e51-56c7-b14f-48bfe508fb9d .
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/kartoffeln
 program:6632fccc-370d-5328-a259-114bfae32f32 a eCH-0264:Program ;
     schema:name "IP-SUISSE Kartoffeln"@de ;
     schema:description "Richtlinien Pflanzenbau Kapitel 12. Programm der Stufe 2b für diese Kultur."@de ;
@@ -2153,7 +1991,6 @@ program:6632fccc-370d-5328-a259-114bfae32f32 a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:db85c607-7e51-56c7-b14f-48bfe508fb9d .
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/gemuese
 program:790c527d-dade-5fbb-947f-c7843090eff6 a eCH-0264:Program ;
     schema:name "IP-SUISSE Gemüse"@de ;
     schema:description "Richtlinien Pflanzenbau Kapitel 13. Nur für Betriebe, die den ÖLN erfüllen und für Suisse Garantie und SwissGAP anerkannt sind."@de ;
@@ -2163,7 +2000,6 @@ program:790c527d-dade-5fbb-947f-c7843090eff6 a eCH-0264:Program ;
     dcterms:requires program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb ;   # Suisse Garantie Früchte, Gemüse, Kartoffeln
     dcterms:requires program:045f4e26-b415-57b8-8a03-aa311ab1d236 .   # SwissGAP Gemüse
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/kernensonnenblumen
 program:549522b6-427a-524e-ad5c-6cf00e9c0316 a eCH-0264:Program ;
     schema:name "IP-SUISSE Kernensonnenblumen"@de ;
     schema:description "Richtlinien Pflanzenbau Kapitel 14. Programm der Stufe 2b für diese Kultur."@de ;
@@ -2171,7 +2007,6 @@ program:549522b6-427a-524e-ad5c-6cf00e9c0316 a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:db85c607-7e51-56c7-b14f-48bfe508fb9d .
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/quinoa
 program:2fa88342-ef85-549f-bfc4-28cf20498f8c a eCH-0264:Program ;
     schema:name "IP-SUISSE Quinoa"@de ;
     schema:description "Richtlinien Pflanzenbau Kapitel 15. Programm der Stufe 2b für diese Kultur."@de ;
@@ -2179,7 +2014,6 @@ program:2fa88342-ef85-549f-bfc4-28cf20498f8c a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:db85c607-7e51-56c7-b14f-48bfe508fb9d .
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/leinsamen
 program:a5eb9875-c036-5e01-9a16-481bda20ece0 a eCH-0264:Program ;
     schema:name "IP-SUISSE Leinsamen"@de ;
     schema:description "Richtlinien Pflanzenbau Kapitel 16. Programm der Stufe 2b für diese Kultur."@de ;
@@ -2187,7 +2021,6 @@ program:a5eb9875-c036-5e01-9a16-481bda20ece0 a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:db85c607-7e51-56c7-b14f-48bfe508fb9d .
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/mohn
 program:9fa047a5-bcf2-557d-b06a-ffd99aeda4ba a eCH-0264:Program ;
     schema:name "IP-SUISSE Mohn"@de ;
     schema:description "Richtlinien Pflanzenbau Kapitel 17. Programm der Stufe 2b für diese Kultur."@de ;
@@ -2195,7 +2028,6 @@ program:9fa047a5-bcf2-557d-b06a-ffd99aeda4ba a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:db85c607-7e51-56c7-b14f-48bfe508fb9d .
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/senf
 program:8d1ea53c-28d7-5cc7-b9f5-2a0ac3724b77 a eCH-0264:Program ;
     schema:name "IP-SUISSE Senf"@de ;
     schema:description "Richtlinien Pflanzenbau Kapitel 18. Programm der Stufe 2b für diese Kultur."@de ;
@@ -2203,7 +2035,6 @@ program:8d1ea53c-28d7-5cc7-b9f5-2a0ac3724b77 a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:db85c607-7e51-56c7-b14f-48bfe508fb9d .
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/buchweizen
 program:a150dd6f-03f5-5d84-89af-f9db671dfc97 a eCH-0264:Program ;
     schema:name "IP-SUISSE Buchweizen"@de ;
     schema:description "Richtlinien Pflanzenbau Kapitel 19. Programm der Stufe 2b für diese Kultur."@de ;
@@ -2211,7 +2042,6 @@ program:a150dd6f-03f5-5d84-89af-f9db671dfc97 a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:db85c607-7e51-56c7-b14f-48bfe508fb9d .
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/linsen
 program:5fc31e76-b69c-5041-9dbd-ab4038072e91 a eCH-0264:Program ;
     schema:name "IP-SUISSE Linsen"@de ;
     schema:description "Richtlinien Pflanzenbau Kapitel 20. Programm der Stufe 2b für diese Kultur."@de ;
@@ -2219,7 +2049,6 @@ program:5fc31e76-b69c-5041-9dbd-ab4038072e91 a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:db85c607-7e51-56c7-b14f-48bfe508fb9d .
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/hanf
 program:b4e4aa8c-25ca-5c4c-b154-e91e36a01c98 a eCH-0264:Program ;
     schema:name "IP-SUISSE Hanf"@de ;
     schema:description "Richtlinien Pflanzenbau Kapitel 21. Programm der Stufe 2b für diese Kultur."@de ;
@@ -2227,7 +2056,6 @@ program:b4e4aa8c-25ca-5c4c-b154-e91e36a01c98 a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:db85c607-7e51-56c7-b14f-48bfe508fb9d .
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/kernenkuerbisse
 program:bdfe13a6-8d9b-5c25-9b1c-6618cc39f5b6 a eCH-0264:Program ;
     schema:name "IP-SUISSE Kernenkürbisse"@de ;
     schema:description "Richtlinien Pflanzenbau Kapitel 22. Programm der Stufe 2b für diese Kultur."@de ;
@@ -2235,7 +2063,6 @@ program:bdfe13a6-8d9b-5c25-9b1c-6618cc39f5b6 a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:db85c607-7e51-56c7-b14f-48bfe508fb9d .
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/pilze
 program:2de97bec-beb6-5ea1-8b4e-cfb32313e95e a eCH-0264:Program ;
     schema:name "IP-SUISSE Pilze"@de ;
     schema:description "Eigene Richtlinien. Nur für Betriebe, die die Anforderungen von GLOBALG.A.P. IFA für Früchte und Gemüse erfüllen (hier nicht als Programm erfasst)."@de ;
@@ -2243,7 +2070,6 @@ program:2de97bec-beb6-5ea1-8b4e-cfb32313e95e a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:aa2711ca-7810-50e1-bafb-98bf376da00b .
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/tafelkernobst
 program:e72c946f-affc-5f43-9607-17909a05a55c a eCH-0264:Program ;
     schema:name "IP-SUISSE Tafelkernobst"@de ;
     schema:description "Eigene Richtlinien. Nur für Betriebe, die den ÖLN erfüllen und für Suisse Garantie anerkannt sind."@de ;
@@ -2252,7 +2078,6 @@ program:e72c946f-affc-5f43-9607-17909a05a55c a eCH-0264:Program ;
     rdfs:isDefinedBy document:c3d3d37c-d360-5e9e-be0c-cce45710f09b ;
     dcterms:requires program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .   # Suisse Garantie Früchte, Gemüse, Kartoffeln
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/steinobst
 program:a5525489-5c30-50b6-91db-3ae3e63c36e8 a eCH-0264:Program ;
     schema:name "IP-SUISSE Steinobst"@de ;
     schema:description "Eigene Richtlinien. Nur für Betriebe, die den ÖLN erfüllen und für Suisse Garantie anerkannt sind."@de ;
@@ -2261,7 +2086,6 @@ program:a5525489-5c30-50b6-91db-3ae3e63c36e8 a eCH-0264:Program ;
     rdfs:isDefinedBy document:da898690-caf4-57c4-9ce4-7fe85c7deb99 ;
     dcterms:requires program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .   # Suisse Garantie Früchte, Gemüse, Kartoffeln
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/beeren
 program:4c8d7538-bc88-5f3a-a71d-2d4b6a2d2136 a eCH-0264:Program ;
     schema:name "IP-SUISSE Beeren"@de ;
     schema:description "Eigene Richtlinien. Nur für Betriebe, die den ÖLN erfüllen und für Suisse Garantie anerkannt sind."@de ;
@@ -2270,7 +2094,6 @@ program:4c8d7538-bc88-5f3a-a71d-2d4b6a2d2136 a eCH-0264:Program ;
     rdfs:isDefinedBy document:ac6402f1-a2ad-55a0-a7df-c7097c762dc8 ;
     dcterms:requires program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .   # Suisse Garantie Früchte, Gemüse, Kartoffeln
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/baumnuesse
 program:a66ca10e-d8a9-53e7-84f5-84024f9fe58b a eCH-0264:Program ;
     schema:name "IP-SUISSE Baumnüsse"@de ;
     schema:description "Eigene Richtlinien. Nur für Betriebe, die den ÖLN erfüllen und für Suisse Garantie anerkannt sind."@de ;
@@ -2279,7 +2102,6 @@ program:a66ca10e-d8a9-53e7-84f5-84024f9fe58b a eCH-0264:Program ;
     rdfs:isDefinedBy document:21e85a41-e95c-53d5-9e41-c255af498f5a ;
     dcterms:requires program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .   # Suisse Garantie Früchte, Gemüse, Kartoffeln
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/mostobst
 program:4bf733d1-218e-5bbf-9809-afb5f83ca5c4 a eCH-0264:Program ;
     schema:name "IP-SUISSE Mostobst"@de ;
     schema:description "Eigene Richtlinien für Mostobst und Industrieobst, mit Vorgaben zum Hochstammanteil."@de ;
@@ -2287,7 +2109,6 @@ program:4bf733d1-218e-5bbf-9809-afb5f83ca5c4 a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:c9fc6fd6-3209-572d-bf1f-20331503d316 .
 
-# Schlüssel: program/ips/stufe-2b/pflanzenbau/rebbau
 program:6248def1-6f21-5a37-8def-91464e8051cd a eCH-0264:Program ;
     schema:name "IP-SUISSE Rebbau"@de ;
     schema:description "Eigene Richtlinien für einen nachhaltigen Rebbau mit Grundanforderungen und Punktesystem."@de ;
@@ -2300,7 +2121,6 @@ program:6248def1-6f21-5a37-8def-91464e8051cd a eCH-0264:Program ;
 # MUTTERKUH SCHWEIZ
 # ==============================================================================
 
-# Schlüssel: program/mks
 program:9d3c3021-3f27-58e0-a837-8ca2ffb4899a a eCH-0264:Program ;
     schema:name "Markenprogramme von Mutterkuh Schweiz"@de ;
     schema:description "Gruppe der Markenprogramme für Fleisch aus der Mutterkuhhaltung. Mutterkuhbetriebe müssen Mitglied von Mutterkuh Schweiz sein, Betriebe ohne Mutterkühe sind mit einem Lizenzvertrag gebunden. Kontrolliert wird durch die Inspektionsstelle beef control."@de ;
@@ -2308,7 +2128,6 @@ program:9d3c3021-3f27-58e0-a837-8ca2ffb4899a a eCH-0264:Program ;
     schema:provider organization:44bc823f-d365-5659-84b8-50ecdd093924 ;
     schema:url <https://www.mutterkuh.ch/label.html> .
 
-# Schlüssel: program/mks/natura
 program:2ca06fb2-9d46-5717-8fa7-8dd85bcfdd23 a eCH-0264:Program ;
     schema:name "Natura-Beef, Natura-Veal und Natura-Tiere"@de ;
     schema:description "Gemeinsames Produktionsreglement. Es gilt für alle Tiere der Mutterkuhherde und setzt den ÖLN, RAUS für die Kategorien A2–A9, BTS für alle Tiere ausser Milchkühen und die GMF für Mutterkühe, Kälber und Aufzuchtrinder voraus (ohne Mindesttierbesatz). Die Labeltiere sind von QM-Schweizer Fleisch als QM-konform anerkannt."@de ;
@@ -2321,7 +2140,6 @@ program:2ca06fb2-9d46-5717-8fa7-8dd85bcfdd23 a eCH-0264:Program ;
     dcterms:requires program:2d53c282-a809-5af4-82db-f989aada3014 ;   # Beitrag für die graslandbasierte Milch- und Fleischproduktion
     eCH-0264:fulfils program:108fcf0d-609e-595a-89bb-517ca007dfaf .   # QM-Schweizer Fleisch
 
-# Schlüssel: program/mks/natura/natura-beef
 program:dd6c2169-7e94-5dba-93b3-98998aa7560b a eCH-0264:Program ;
     schema:name "Natura-Beef"@de ;
     schema:description "Fleisch von Jungtieren, die als schlachtreife Absetzer im Alter von rund zehn Monaten direkt von der Mutter abgesetzt werden."@de ;
@@ -2329,7 +2147,6 @@ program:dd6c2169-7e94-5dba-93b3-98998aa7560b a eCH-0264:Program ;
     schema:provider organization:44bc823f-d365-5659-84b8-50ecdd093924 ;
     rdfs:isDefinedBy document:a63de0be-0aa0-553a-9d12-bfc39c3c1279 .
 
-# Schlüssel: program/mks/natura/natura-beef/bio
 program:dfbfb096-819a-5922-bc40-7355f63c5c66 a eCH-0264:Program ;
     schema:name "Natura-Beef-Bio"@de ;
     schema:description "Natura-Beef von Betrieben, die nach den Bestimmungen für die Knospe von Bio Suisse anerkannt sind."@de ;
@@ -2338,7 +2155,6 @@ program:dfbfb096-819a-5922-bc40-7355f63c5c66 a eCH-0264:Program ;
     rdfs:isDefinedBy document:a63de0be-0aa0-553a-9d12-bfc39c3c1279 ;
     dcterms:requires program:f1783a68-2550-50e9-bca0-42bc709d850c .   # Knospe (Bio Suisse)
 
-# Schlüssel: program/mks/natura/natura-veal
 program:2c9e5edf-aa5d-5ad3-9ebc-496835144a1e a eCH-0264:Program ;
     schema:name "Natura-Veal"@de ;
     schema:description "Fleisch von Kälbern, die als schlachtreife Bankkälber im Alter von rund fünf Monaten direkt von der Mutter abgesetzt werden."@de ;
@@ -2346,7 +2162,6 @@ program:2c9e5edf-aa5d-5ad3-9ebc-496835144a1e a eCH-0264:Program ;
     schema:provider organization:44bc823f-d365-5659-84b8-50ecdd093924 ;
     rdfs:isDefinedBy document:a63de0be-0aa0-553a-9d12-bfc39c3c1279 .
 
-# Schlüssel: program/mks/natura/natura-tiere
 program:ce07818c-5ff8-50d8-b05f-f00be2832e70 a eCH-0264:Program ;
     schema:name "Natura-Tiere"@de ;
     schema:description "Mutterkühe und Zuchtstiere aus der Mutterkuhhaltung."@de ;
@@ -2354,7 +2169,6 @@ program:ce07818c-5ff8-50d8-b05f-f00be2832e70 a eCH-0264:Program ;
     schema:provider organization:44bc823f-d365-5659-84b8-50ecdd093924 ;
     rdfs:isDefinedBy document:a63de0be-0aa0-553a-9d12-bfc39c3c1279 .
 
-# Schlüssel: program/mks/premium
 program:2e10ac96-61ef-53a1-939e-ed720a1f37ba a eCH-0264:Program ;
     schema:name "Premium-Beef, Naturafarm Auslaufrind und SwissPrimBeef"@de ;
     schema:description "Gemeinsames Produktionsreglement für Rindfleisch von Fleischrindern aus der Mutterkuhhaltung, mit ÖLN, RAUS und BTS wie bei den Natura-Programmen. Abgesetzte Tiere haben ganzjährig dauernden Zugang zu einem Laufhof. Die GMF steht bei den einzelnen Programmen, weil die Wegleitung SwissPrimBeef davon ausnimmt."@de ;
@@ -2366,7 +2180,6 @@ program:2e10ac96-61ef-53a1-939e-ed720a1f37ba a eCH-0264:Program ;
     dcterms:requires program:c710958c-c06e-5a94-b084-9f6217b46305 ;   # BTS-Beitrag: Rindergattung und Wasserbüffel
     eCH-0264:fulfils program:108fcf0d-609e-595a-89bb-517ca007dfaf .   # QM-Schweizer Fleisch
 
-# Schlüssel: program/mks/premium/premium-beef
 program:c17220f6-d0e2-5727-9f6c-0a6387acb0d6 a eCH-0264:Program ;
     schema:name "Premium-Beef"@de ;
     schema:description "Markenprogramm, auch als Premium-Beef Angus und Premium-Beef Simmental."@de ;
@@ -2375,7 +2188,6 @@ program:c17220f6-d0e2-5727-9f6c-0a6387acb0d6 a eCH-0264:Program ;
     rdfs:isDefinedBy document:315222c3-cb21-51d9-a6ea-7abd9e9a8eec ;
     dcterms:requires program:2d53c282-a809-5af4-82db-f989aada3014 .   # Beitrag für die graslandbasierte Milch- und Fleischproduktion
 
-# Schlüssel: program/mks/premium/naturafarm-auslaufrind
 program:f53c598f-ee02-50b5-b081-c3029f62ce2d a eCH-0264:Program ;
     schema:name "Naturafarm Auslaufrind"@de ;
     schema:description "Markenprogramm für den Absatzkanal Coop Naturafarm."@de ;
@@ -2384,7 +2196,6 @@ program:f53c598f-ee02-50b5-b081-c3029f62ce2d a eCH-0264:Program ;
     rdfs:isDefinedBy document:315222c3-cb21-51d9-a6ea-7abd9e9a8eec ;
     dcterms:requires program:2d53c282-a809-5af4-82db-f989aada3014 .   # Beitrag für die graslandbasierte Milch- und Fleischproduktion
 
-# Schlüssel: program/mks/premium/swissprimbeef
 program:b8cbb4ba-00c0-509e-81de-0d36203f078c a eCH-0264:Program ;
     schema:name "SwissPrimBeef"@de ;
     schema:description "Markenprogramm unter den Marken SwissPrimBeef und SwissPrimGourmet. Das Reglement verlangt die GMF für Mutterkühe, Kälber und Aufzuchtrinder; laut Wegleitung ist sie für die Produktion von SwissPrimBeef nicht erforderlich. Die Voraussetzung ist darum hier nicht gesetzt."@de ;
@@ -2392,7 +2203,6 @@ program:b8cbb4ba-00c0-509e-81de-0d36203f078c a eCH-0264:Program ;
     schema:provider organization:44bc823f-d365-5659-84b8-50ecdd093924 ;
     rdfs:isDefinedBy document:315222c3-cb21-51d9-a6ea-7abd9e9a8eec .
 
-# Schlüssel: program/mks/naturafarm-weiderind
 program:61c0ce71-4442-50a8-8140-1c08cd6c2ede a eCH-0264:Program ;
     schema:name "Naturafarm Weiderind"@de ;
     schema:description "Weidemast von Ochsen und Rindern für den Absatzkanal Coop Naturafarm: Halbtagesweidegang in der Vegetationszeit, permanenter Laufhof, 14 Aren Weidefläche je Grossvieheinheit, keine Soja. Die GMF gilt auch für die Weiderinder."@de ;
@@ -2404,7 +2214,6 @@ program:61c0ce71-4442-50a8-8140-1c08cd6c2ede a eCH-0264:Program ;
     dcterms:requires program:c710958c-c06e-5a94-b084-9f6217b46305 ;   # BTS-Beitrag: Rindergattung und Wasserbüffel
     dcterms:requires program:2d53c282-a809-5af4-82db-f989aada3014 .   # Beitrag für die graslandbasierte Milch- und Fleischproduktion
 
-# Schlüssel: program/mks/bio-weide-beef
 program:de7d44fd-fb93-5d34-a3ca-8c5bdcc0b608 a eCH-0264:Program ;
     schema:name "Bio Weide-Beef"@de ;
     schema:description "Weidemast von Rindern und Ochsen auf Knospe-Betrieben; seit 1.1.2026 liegt die Richtlinie in der Verantwortung von Mutterkuh Schweiz. Verlangt BTS und RAUS für alle Bio-Weide-Beef-Tiere und die GMF-Fütterungsvorschriften gesamtbetrieblich oder für die Tierkategorien des Programms."@de ;
@@ -2422,7 +2231,6 @@ program:de7d44fd-fb93-5d34-a3ca-8c5bdcc0b608 a eCH-0264:Program ;
 # QM-SCHWEIZER FLEISCH
 # ==============================================================================
 
-# Schlüssel: program/qm
 program:108fcf0d-609e-595a-89bb-517ca007dfaf a eCH-0264:Program ;
     schema:name "QM-Schweizer Fleisch"@de,
         "AQ-Viande Suisse"@fr,
@@ -2435,7 +2243,6 @@ program:108fcf0d-609e-595a-89bb-517ca007dfaf a eCH-0264:Program ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;   # Ökologischer Leistungsnachweis
     schema:url <https://www.qm-schweizerfleisch.ch/> .
 
-# Schlüssel: program/qm/rindvieh
 program:7cea8f8e-09b8-50e8-ac9a-d46aaa0b6621 a eCH-0264:Program ;
     schema:name "QM-Schweizer Fleisch: Rindvieh"@de ;
     schema:description "Tiergattungsspezifische Anforderungen der Produktionsrichtlinie (Kapitel 11.3 und 11.4)."@de ;
@@ -2443,7 +2250,6 @@ program:7cea8f8e-09b8-50e8-ac9a-d46aaa0b6621 a eCH-0264:Program ;
     schema:provider organization:caa6d8d6-184c-5324-8152-07be7865b020 ;
     rdfs:isDefinedBy document:2a9e0e8e-f8c7-572f-8614-e82eec3450df .
 
-# Schlüssel: program/qm/schweine
 program:048ac73d-725a-53d5-bd5f-0fe7205a8e1f a eCH-0264:Program ;
     schema:name "QM-Schweizer Fleisch: Schweine"@de ;
     schema:description "Tiergattungsspezifische Anforderungen der Produktionsrichtlinie (Kapitel 11.5 und 11.6). Schweinehalter nehmen zusätzlich an einem Schweine-Plus-Gesundheitsprogramm teil (Kapitel 2.2)."@de ;
@@ -2451,7 +2257,6 @@ program:048ac73d-725a-53d5-bd5f-0fe7205a8e1f a eCH-0264:Program ;
     schema:provider organization:caa6d8d6-184c-5324-8152-07be7865b020 ;
     rdfs:isDefinedBy document:2a9e0e8e-f8c7-572f-8614-e82eec3450df .
 
-# Schlüssel: program/qm/schafe-ziegen
 program:43cd17d7-d1dc-552b-a841-4a2ddc0194d4 a eCH-0264:Program ;
     schema:name "QM-Schweizer Fleisch: Schafe und Ziegen"@de ;
     schema:description "Tiergattungsspezifische Anforderungen der Produktionsrichtlinie (Kapitel 11.7 und 11.8)."@de ;
@@ -2459,7 +2264,6 @@ program:43cd17d7-d1dc-552b-a841-4a2ddc0194d4 a eCH-0264:Program ;
     schema:provider organization:caa6d8d6-184c-5324-8152-07be7865b020 ;
     rdfs:isDefinedBy document:2a9e0e8e-f8c7-572f-8614-e82eec3450df .
 
-# Schlüssel: program/qm/kaninchen
 program:77e6fd52-bd76-5b4f-a874-8a403d10415c a eCH-0264:Program ;
     schema:name "QM-Schweizer Fleisch: Kaninchen"@de ;
     schema:description "Tiergattungsspezifische Anforderungen der Produktionsrichtlinie (Kapitel 11.9 und 11.10)."@de ;
@@ -2472,7 +2276,6 @@ program:77e6fd52-bd76-5b4f-a874-8a403d10415c a eCH-0264:Program ;
 # SUISSE GARANTIE
 # ==============================================================================
 
-# Schlüssel: program/sg
 program:d55375bb-e0e9-5832-b083-59e7c32c14b7 a eCH-0264:Program ;
     schema:name "Suisse Garantie"@de ;
     schema:description "Garantiemarke der Agro-Marketing Suisse für Schweizer Herkunft. Zwei Regelwerksstufen: Das Dachreglement gilt für alle Branchen, je Branche konkretisiert ein Branchenreglement der zuständigen Trägerorganisation die Anforderungen. Grundsatz der Produktionsstufe ist die Teilnahme am ÖLN; wo er nicht anwendbar ist, legen die Branchenreglemente gleichwertige Anforderungen fest. Die Voraussetzungen stehen darum bei den Branchen, nicht hier."@de ;
@@ -2481,7 +2284,6 @@ program:d55375bb-e0e9-5832-b083-59e7c32c14b7 a eCH-0264:Program ;
     rdfs:isDefinedBy document:6c7daa0a-870f-5115-9fd6-80923ce68b8c ;
     schema:url <https://www.suissegarantie.ch/de/der-weg-zur-garantiemarke/anforderungen/branchenreglemente-64.html> .
 
-# Schlüssel: program/sg/milch
 program:d68c6ee3-3f09-5cbd-93ba-4e817301a592 a eCH-0264:Program ;
     schema:name "Suisse Garantie Milch und Milchprodukte"@de ;
     schema:description "Die Milch stammt von Betrieben, die am ÖLN teilnehmen. Die ab 1.1.2027 geltende Version 11 des Branchenreglements bezieht den Branchenstandard Nachhaltige Schweizer Milch ein."@de ;
@@ -2490,7 +2292,6 @@ program:d68c6ee3-3f09-5cbd-93ba-4e817301a592 a eCH-0264:Program ;
     rdfs:isDefinedBy document:fe198803-7542-5d9c-81c9-74c857c52382 ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .   # Ökologischer Leistungsnachweis
 
-# Schlüssel: program/sg/fleisch
 program:76636e10-f93d-59ca-8bfb-b04acf688c2f a eCH-0264:Program ;
     schema:name "Suisse Garantie Fleisch"@de ;
     schema:description "Neben dem ÖLN verlangt das Branchenreglement die Teilnahme an einem zugelassenen QS-Programm. Die Liste führt Proviande; von den dort zugelassenen Programmen sind hier jene als Alternativen erfasst, die in diesem Datensatz geführt werden. Nicht erfasst sind die Programme der Geflügelintegrationen und des Detailhandels."@de ;
@@ -2500,7 +2301,6 @@ program:76636e10-f93d-59ca-8bfb-b04acf688c2f a eCH-0264:Program ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;   # Ökologischer Leistungsnachweis
     eCH-0264:requiresOneOf ( program:108fcf0d-609e-595a-89bb-517ca007dfaf program:f1783a68-2550-50e9-bca0-42bc709d850c program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 program:2ca06fb2-9d46-5717-8fa7-8dd85bcfdd23 program:2e10ac96-61ef-53a1-939e-ed720a1f37ba ) .   # QM-Schweizer Fleisch ODER Knospe (Bio Suisse) ODER IP-SUISSE Grundanforderungen (Stufe 1) ODER Natura-Beef, Na
 
-# Schlüssel: program/sg/fgk
 program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb a eCH-0264:Program ;
     schema:name "Suisse Garantie Früchte, Gemüse, Kartoffeln"@de ;
     schema:description "Die Betriebe nehmen am ÖLN teil und lassen sich im Kontrollintervall von ÖLN und SwissGAP inspizieren; SwissGAP selbst ist keine Voraussetzung. Ausnahme: Für reine Most- und Brennobstproduzenten ohne ÖLN gilt Anhang 2c."@de ;
@@ -2509,7 +2309,6 @@ program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb a eCH-0264:Program ;
     rdfs:isDefinedBy document:508c4323-cec4-5ce3-b66e-0f3f0f941622 ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .   # Ökologischer Leistungsnachweis
 
-# Schlüssel: program/sg/speisepilze
 program:e6e62eb0-6e2c-5e92-9841-3b1216888a41 a eCH-0264:Program ;
     schema:name "Suisse Garantie Speisepilze"@de ;
     schema:description "Betriebe nehmen am ÖLN teil; Betriebe, die der DZV nicht entsprechen, setzen ökologische Massnahmen um."@de ;
@@ -2517,7 +2316,6 @@ program:e6e62eb0-6e2c-5e92-9841-3b1216888a41 a eCH-0264:Program ;
     schema:provider organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
     rdfs:isDefinedBy document:31e38a32-85af-53fd-b45e-1cc2aa5a33f6 .
 
-# Schlüssel: program/sg/eier
 program:a6a7b0b8-c25a-59fb-a95b-b2fbda5fe16c a eCH-0264:Program ;
     schema:name "Suisse Garantie Eier, Eiprodukte und Fleisch der Legelinie"@de ;
     schema:description "Die Eier stammen von Betrieben, die am ÖLN teilnehmen; für Legehennen und Elterntiere ist ein Aussenklimabereich obligatorisch."@de ;
@@ -2526,7 +2324,6 @@ program:a6a7b0b8-c25a-59fb-a95b-b2fbda5fe16c a eCH-0264:Program ;
     rdfs:isDefinedBy document:b7e73acc-9c8e-509b-b709-295f20a18505 ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .   # Ökologischer Leistungsnachweis
 
-# Schlüssel: program/sg/zucker
 program:05b89d99-843e-546b-a1f8-261c725a1d2e a eCH-0264:Program ;
     schema:name "Suisse Garantie Zucker"@de ;
     schema:description "Die Zuckerrüben stammen von Betrieben, die am ÖLN teilnehmen."@de ;
@@ -2535,7 +2332,6 @@ program:05b89d99-843e-546b-a1f8-261c725a1d2e a eCH-0264:Program ;
     rdfs:isDefinedBy document:d15737f4-fad0-5d48-9707-38deefe45612 ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .   # Ökologischer Leistungsnachweis
 
-# Schlüssel: program/sg/honig
 program:257ebad0-91c6-5be2-91fb-786bf685d44b a eCH-0264:Program ;
     schema:name "Suisse Garantie Honig und andere Bienenprodukte"@de ;
     schema:description "Branchenreglement für Imkereien: Die Bienen stehen während der Trachtzeit auf Landwirtschaftsland, im Wald oder im Alpgebiet."@de ;
@@ -2543,7 +2339,6 @@ program:257ebad0-91c6-5be2-91fb-786bf685d44b a eCH-0264:Program ;
     schema:provider organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
     rdfs:isDefinedBy document:5639efee-e235-544d-a523-aa9a56490151 .
 
-# Schlüssel: program/sg/druschfruechte
 program:500042ae-6960-5168-9af2-75135fc3620c a eCH-0264:Program ;
     schema:name "Suisse Garantie Druschfrüchte"@de ;
     schema:description "Getreide, Hülsenfrüchte und Ölsaaten von Betrieben, die am ÖLN teilnehmen."@de ;
@@ -2552,7 +2347,6 @@ program:500042ae-6960-5168-9af2-75135fc3620c a eCH-0264:Program ;
     rdfs:isDefinedBy document:dfed9ba1-1f89-5b8d-b7a1-609169253285 ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .   # Ökologischer Leistungsnachweis
 
-# Schlüssel: program/sg/hortikultur
 program:7fba2cfd-4980-5e40-ace1-6b3661dd5f62 a eCH-0264:Program ;
     schema:name "Suisse Garantie Hortikultur"@de ;
     schema:description "Topfpflanzen, Schnittblumen, Stauden, Gehölze und Gemüsejungpflanzen. Anstelle des ÖLN gelten gleichwertige Anforderungen; die Erfüllung des Standards SwissGAP Hortikultur ist eine kritische Anforderung."@de ;
@@ -2561,7 +2355,6 @@ program:7fba2cfd-4980-5e40-ace1-6b3661dd5f62 a eCH-0264:Program ;
     rdfs:isDefinedBy document:31032588-ccf1-5d52-ba23-4d3ce71de0d7 ;
     dcterms:requires program:9c9dc475-bb84-5783-a366-55b4083377a6 .   # SwissGAP Hortikultur
 
-# Schlüssel: program/sg/fisch
 program:3ae4f4b6-bc41-589e-9e14-a32b1a221901 a eCH-0264:Program ;
     schema:name "Suisse Garantie Fische und Krebstiere"@de ;
     schema:description "Wildfische und Wildkrebse sowie Fische und Krebstiere aus Zucht; nur am Rand ein Programm für Landwirtschaftsbetriebe."@de ;
@@ -2574,7 +2367,6 @@ program:3ae4f4b6-bc41-589e-9e14-a32b1a221901 a eCH-0264:Program ;
 # SWISSGAP
 # ==============================================================================
 
-# Schlüssel: program/swissgap
 program:589f0f90-5cdf-5159-b730-f10180030876 a eCH-0264:Program ;
     schema:name "SwissGAP"@de ;
     schema:description "Anforderungsstandard für die gute Agrarpraxis, kein Label und keine Marke. Zwei getrennte Teile mit eigenen normativen Dokumenten: Früchte, Gemüse, Kartoffeln sowie Hortikultur."@de ;
@@ -2582,7 +2374,6 @@ program:589f0f90-5cdf-5159-b730-f10180030876 a eCH-0264:Program ;
     schema:provider organization:f74498d5-7a3a-5486-9e79-e36ab0ca080a ;
     schema:url <https://www.swissgap.ch/> .
 
-# Schlüssel: program/swissgap/fgk
 program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 a eCH-0264:Program ;
     schema:name "SwissGAP Früchte, Gemüse, Kartoffeln (Stufe Produktion)"@de ;
     schema:alternateName "SwissGAP FGK"@de ;
@@ -2592,7 +2383,6 @@ program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 a eCH-0264:Program ;
     rdfs:isDefinedBy document:39980db8-e6ff-5c75-b316-041f76ac9612,
         document:f0908f6c-5907-55a2-8a60-9a5ba4a1021d .
 
-# Schlüssel: program/swissgap/fgk/fruechte
 program:273441b1-4794-5e4d-8938-96ec0ac6d9a5 a eCH-0264:Program ;
     schema:name "SwissGAP Früchte"@de ;
     schema:description "Sektor nach dem Inspektions- und Zertifizierungskonzept, Ziffer 2.1; die sektoriellen Kontrollpunkte gelten innerhalb der angemeldeten Sektoren."@de ;
@@ -2601,7 +2391,6 @@ program:273441b1-4794-5e4d-8938-96ec0ac6d9a5 a eCH-0264:Program ;
     rdfs:isDefinedBy document:39980db8-e6ff-5c75-b316-041f76ac9612,
         document:f0908f6c-5907-55a2-8a60-9a5ba4a1021d .
 
-# Schlüssel: program/swissgap/fgk/gemuese
 program:045f4e26-b415-57b8-8a03-aa311ab1d236 a eCH-0264:Program ;
     schema:name "SwissGAP Gemüse"@de ;
     schema:description "Sektor nach dem Inspektions- und Zertifizierungskonzept, Ziffer 2.1; die sektoriellen Kontrollpunkte gelten innerhalb der angemeldeten Sektoren."@de ;
@@ -2610,7 +2399,6 @@ program:045f4e26-b415-57b8-8a03-aa311ab1d236 a eCH-0264:Program ;
     rdfs:isDefinedBy document:39980db8-e6ff-5c75-b316-041f76ac9612,
         document:f0908f6c-5907-55a2-8a60-9a5ba4a1021d .
 
-# Schlüssel: program/swissgap/fgk/kartoffeln
 program:23797a3b-3b5e-5a66-aa51-76946b2b397a a eCH-0264:Program ;
     schema:name "SwissGAP Kartoffeln"@de ;
     schema:description "Sektor nach dem Inspektions- und Zertifizierungskonzept, Ziffer 2.1; die sektoriellen Kontrollpunkte gelten innerhalb der angemeldeten Sektoren."@de ;
@@ -2619,7 +2407,6 @@ program:23797a3b-3b5e-5a66-aa51-76946b2b397a a eCH-0264:Program ;
     rdfs:isDefinedBy document:39980db8-e6ff-5c75-b316-041f76ac9612,
         document:f0908f6c-5907-55a2-8a60-9a5ba4a1021d .
 
-# Schlüssel: program/swissgap/hortikultur
 program:9c9dc475-bb84-5783-a366-55b4083377a6 a eCH-0264:Program ;
     schema:name "SwissGAP Hortikultur"@de ;
     schema:description "Anforderungen der Version 2024-V1.0 für den Bereich Hortikultur; ihre Erfüllung ist Voraussetzung für Suisse Garantie Hortikultur."@de ;
@@ -2633,7 +2420,6 @@ program:9c9dc475-bb84-5783-a366-55b4083377a6 a eCH-0264:Program ;
 # WEITERE PRIVATRECHTLICHE PROGRAMME
 # ==============================================================================
 
-# Schlüssel: program/bnsm
 program:26f89d9d-fb47-57e7-b0ce-0d374c69bef2 a eCH-0264:Program ;
     schema:name "Branchenstandard Nachhaltige Schweizer Milch"@de,
         "Standard sectoriel pour le lait durable suisse"@fr ;
@@ -2650,7 +2436,6 @@ program:26f89d9d-fb47-57e7-b0ce-0d374c69bef2 a eCH-0264:Program ;
     eCH-0264:requiresOneOf ( program:c710958c-c06e-5a94-b084-9f6217b46305 program:2d6c9fbd-56a6-5776-9e80-51a980e66895 program:33e18754-5703-57e9-85e6-7394662d2f17 ) ;   # BTS-Beitrag: Rindergattung und Wasserbüffel ODER RAUS-Beitrag: Rindergattung und Wasserbüffel ODER Beitrag für
     schema:url <https://www.ip-lait.ch/nachhaltigkeit/gruener-teppich/> .
 
-# Schlüssel: program/hochstamm-suisse
 program:1c960d62-023a-5194-b3cf-b596984d6c67 a eCH-0264:Program ;
     schema:name "Hochstamm Suisse"@de ;
     schema:description "Label für Produkte aus Hochstammobstgärten. Als Grundanforderung an die Produktion müssen die technischen Mindestanforderungen des ÖLN oder der Richtlinien Suisse Garantie im Obstbau erfüllt sein."@de ;
@@ -2660,7 +2445,6 @@ program:1c960d62-023a-5194-b3cf-b596984d6c67 a eCH-0264:Program ;
     eCH-0264:requiresOneOf ( program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb ) ;   # Ökologischer Leistungsnachweis ODER Suisse Garantie Früchte, Gemüse, Kartoffeln
     schema:url <https://www.hochstammsuisse.ch/produzenten-hofverarbeiter> .
 
-# Schlüssel: program/urdinkel
 program:17c7e1c7-3260-532f-9c87-2a4466bd2fdf a eCH-0264:Program ;
     schema:name "UrDinkel"@de ;
     schema:description "Marke der IG Dinkel für Dinkel anerkannter Sorten aus den angestammten Gebieten, im Vertragsanbau. Mindestanforderung sind die Richtlinien der IP-SUISSE für Getreide; für biologisch angebauten UrDinkel gelten übergeordnet die Richtlinien von Bio Suisse."@de ;
