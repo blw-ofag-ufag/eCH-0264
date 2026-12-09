@@ -18,7 +18,8 @@
 #   Artikel  <…/eli/cc/2013/765/art_55/20260101>  (nur für je geänderte Artikel)
 # Die schema.org-Aussagen wiederholen Fedlex (title → name, titleShort →
 # alternateName, SR-Nummer → legislationIdentifier, dateApplicability →
-# legislationDateVersion/temporalCoverage, isMemberOf → legislationConsolidates).
+# legislationDateVersion/validFrom, dateEndApplicability → validThrough,
+# isMemberOf → legislationConsolidates).
 # Ein Enddatum fehlt, wenn Fedlex noch keine Nachfolgefassung kennt.
 #
 # Übrige Dokumente: IRI https://agriculture.ld.admin.ch/inspections/document/{uuid},
@@ -51,7 +52,8 @@
     schema:legislationResponsible organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:legislationDate "1998-04-29"^^xsd:date ;
     schema:legislationDateVersion "2026-01-01"^^xsd:date ;
-    schema:temporalCoverage "2026-01-01/2026-12-31" ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/1998/3033_3033_3033/20260101/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/2013/765/20260101> a schema:Legislation ;
@@ -63,7 +65,8 @@
     schema:legislationResponsible organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:legislationDate "2013-10-23"^^xsd:date ;
     schema:legislationDateVersion "2026-01-01"^^xsd:date ;
-    schema:temporalCoverage "2026-01-01/2026-11-23" ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:validThrough "2026-11-23"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/2013/765/20260101/de> .
 
 # Seit 24.11.2026 geltende Fassung der DZV (Stand 3.12.2026); gegenüber der Fassung vom 1.1.2026 nur in den Fussnoten geändert.
@@ -76,7 +79,8 @@
     schema:legislationResponsible organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:legislationDate "2013-10-23"^^xsd:date ;
     schema:legislationDateVersion "2026-11-24"^^xsd:date ;
-    schema:temporalCoverage "2026-11-24/2026-12-31" ;
+    schema:validFrom "2026-11-24"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de> .
 
 # Ab 1.1.2027 geltende Fassung (Änderung vom 28.10.2026): unter anderem «Brachen und Säume» als neuer Typ von Biodiversitätsförderflächen
@@ -90,7 +94,8 @@
     schema:legislationResponsible organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:legislationDate "2013-10-23"^^xsd:date ;
     schema:legislationDateVersion "2027-01-01"^^xsd:date ;
-    schema:temporalCoverage "2027-01-01/2027-12-31" ;
+    schema:validFrom "2027-01-01"^^xsd:date ;
+    schema:validThrough "2027-12-31"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/2013/765/20270101/de> .
 
 # Letzte Fassung des bisherigen Rechts: enthält den Vernetzungsbeitrag (Art. 61–62), den Landschaftsqualitätsbeitrag
@@ -104,7 +109,8 @@
     schema:legislationResponsible organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:legislationDate "2013-10-23"^^xsd:date ;
     schema:legislationDateVersion "2025-12-01"^^xsd:date ;
-    schema:temporalCoverage "2025-12-01/2025-12-31" ;
+    schema:validFrom "2025-12-01"^^xsd:date ;
+    schema:validThrough "2025-12-31"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/2013/765/20251201/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/2018/673/20260101> a schema:Legislation ;
@@ -116,7 +122,7 @@
     schema:legislationResponsible organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:legislationDate "2018-10-31"^^xsd:date ;
     schema:legislationDateVersion "2026-01-01"^^xsd:date ;
-    schema:temporalCoverage "2026-01-01/.." ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/2018/673/20260101/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/2013/873/20260101> a schema:Legislation ;
@@ -128,7 +134,8 @@
     schema:legislationResponsible organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:legislationDate "2013-10-23"^^xsd:date ;
     schema:legislationDateVersion "2026-01-01"^^xsd:date ;
-    schema:temporalCoverage "2026-01-01/2026-12-31" ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/2013/873/20260101/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20250101> a schema:Legislation ;
@@ -140,7 +147,7 @@
     schema:legislationResponsible organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:legislationDate "1997-09-22"^^xsd:date ;
     schema:legislationDateVersion "2025-01-01"^^xsd:date ;
-    schema:temporalCoverage "2025-01-01/.." ;
+    schema:validFrom "2025-01-01"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/1997/2498_2498_2498/20250101/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20260101> a schema:Legislation ;
@@ -151,7 +158,7 @@
     schema:legislationResponsible organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:legislationDate "1997-09-22"^^xsd:date ;
     schema:legislationDateVersion "2026-01-01"^^xsd:date ;
-    schema:temporalCoverage "2026-01-01/.." ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/1997/2519_2519_2519/20260101/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/1999/13/20260701> a schema:Legislation ;
@@ -163,7 +170,7 @@
     schema:legislationResponsible organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:legislationDate "1998-12-07"^^xsd:date ;
     schema:legislationDateVersion "2026-07-01"^^xsd:date ;
-    schema:temporalCoverage "2026-07-01/.." ;
+    schema:validFrom "2026-07-01"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/1999/13/20260701/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/2013/733/20250101> a schema:Legislation ;
@@ -175,7 +182,8 @@
     schema:legislationResponsible organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:legislationDate "2013-10-23"^^xsd:date ;
     schema:legislationDateVersion "2025-01-01"^^xsd:date ;
-    schema:temporalCoverage "2025-01-01/2026-12-31" ;
+    schema:validFrom "2025-01-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/2013/733/20250101/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/2015/766/20180101> a schema:Legislation ;
@@ -187,7 +195,7 @@
     schema:legislationResponsible organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:legislationDate "2015-10-28"^^xsd:date ;
     schema:legislationDateVersion "2018-01-01"^^xsd:date ;
-    schema:temporalCoverage "2018-01-01/.." ;
+    schema:validFrom "2018-01-01"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/2015/766/20180101/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/2005/752/20250101> a schema:Legislation ;
@@ -199,7 +207,7 @@
     schema:legislationResponsible organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:legislationDate "2005-11-23"^^xsd:date ;
     schema:legislationDateVersion "2025-01-01"^^xsd:date ;
-    schema:temporalCoverage "2025-01-01/.." ;
+    schema:validFrom "2025-01-01"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/2005/752/20250101/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/2005/821/20250101> a schema:Legislation ;
@@ -210,7 +218,7 @@
     schema:legislationResponsible organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:legislationDate "2005-11-23"^^xsd:date ;
     schema:legislationDateVersion "2025-01-01"^^xsd:date ;
-    schema:temporalCoverage "2025-01-01/.." ;
+    schema:validFrom "2025-01-01"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/2005/821/20250101/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/2005/824/20240201> a schema:Legislation ;
@@ -221,7 +229,7 @@
     schema:legislationResponsible organization:da9950a8-bece-50d0-a702-ce529326e218 ;
     schema:legislationDate "2005-11-23"^^xsd:date ;
     schema:legislationDateVersion "2024-02-01"^^xsd:date ;
-    schema:temporalCoverage "2024-02-01/.." ;
+    schema:validFrom "2024-02-01"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/2005/824/20240201/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20230901> a schema:Legislation ;
@@ -233,7 +241,7 @@
     schema:legislationResponsible organization:da9950a8-bece-50d0-a702-ce529326e218 ;
     schema:legislationDate "1966-07-01"^^xsd:date ;
     schema:legislationDateVersion "2023-09-01"^^xsd:date ;
-    schema:temporalCoverage "2023-09-01/.." ;
+    schema:validFrom "2023-09-01"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/1966/1565_1621_1604/20230901/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716/20261101> a schema:Legislation ;
@@ -245,7 +253,8 @@
     schema:legislationResponsible organization:da9950a8-bece-50d0-a702-ce529326e218 ;
     schema:legislationDate "1995-06-27"^^xsd:date ;
     schema:legislationDateVersion "2026-11-01"^^xsd:date ;
-    schema:temporalCoverage "2026-11-01/2026-11-14" ;
+    schema:validFrom "2026-11-01"^^xsd:date ;
+    schema:validThrough "2026-11-14"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/1995/3716_3716_3716/20261101/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/2021/751/20260101> a schema:Legislation ;
@@ -257,7 +266,8 @@
     schema:legislationResponsible organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:legislationDate "2021-11-03"^^xsd:date ;
     schema:legislationDateVersion "2026-01-01"^^xsd:date ;
-    schema:temporalCoverage "2026-01-01/2026-12-31" ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/2021/751/20260101/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/2008/414/20230901> a schema:Legislation ;
@@ -269,7 +279,7 @@
     schema:legislationResponsible organization:da9950a8-bece-50d0-a702-ce529326e218 ;
     schema:legislationDate "2005-12-16"^^xsd:date ;
     schema:legislationDateVersion "2023-09-01"^^xsd:date ;
-    schema:temporalCoverage "2023-09-01/.." ;
+    schema:validFrom "2023-09-01"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/2008/414/20230901/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/2008/416/20260201> a schema:Legislation ;
@@ -281,7 +291,8 @@
     schema:legislationResponsible organization:da9950a8-bece-50d0-a702-ce529326e218 ;
     schema:legislationDate "2008-04-23"^^xsd:date ;
     schema:legislationDateVersion "2026-02-01"^^xsd:date ;
-    schema:temporalCoverage "2026-02-01/2027-01-31" ;
+    schema:validFrom "2026-02-01"^^xsd:date ;
+    schema:validThrough "2027-01-31"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/2008/416/20260201/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/2008/610/20250201> a schema:Legislation ;
@@ -293,7 +304,7 @@
     schema:legislationResponsible organization:da9950a8-bece-50d0-a702-ce529326e218 ;
     schema:legislationDate "2008-08-27"^^xsd:date ;
     schema:legislationDateVersion "2025-02-01"^^xsd:date ;
-    schema:temporalCoverage "2025-02-01/.." ;
+    schema:validFrom "2025-02-01"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/2008/610/20250201/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/2001/422/20250101> a schema:Legislation ;
@@ -304,7 +315,8 @@
     schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S1> ;   # Bundesversammlung
     schema:legislationDate "2000-12-15"^^xsd:date ;
     schema:legislationDateVersion "2025-01-01"^^xsd:date ;
-    schema:temporalCoverage "2025-01-01/2026-12-31" ;
+    schema:validFrom "2025-01-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/2001/422/20250101/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/2004/592/20251125> a schema:Legislation ;
@@ -315,7 +327,8 @@
     schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S0> ;   # Bundesrat
     schema:legislationDate "2004-08-18"^^xsd:date ;
     schema:legislationDateVersion "2025-11-25"^^xsd:date ;
-    schema:temporalCoverage "2025-11-25/2026-11-30" ;
+    schema:validFrom "2025-11-25"^^xsd:date ;
+    schema:validThrough "2026-11-30"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/2004/592/20251125/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/2017/62/20241001> a schema:Legislation ;
@@ -326,7 +339,7 @@
     schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S1> ;   # Bundesversammlung
     schema:legislationDate "2014-06-20"^^xsd:date ;
     schema:legislationDateVersion "2024-10-01"^^xsd:date ;
-    schema:temporalCoverage "2024-10-01/.." ;
+    schema:validFrom "2024-10-01"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/2017/62/20241001/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/2020/459/20260101> a schema:Legislation ;
@@ -338,7 +351,7 @@
     schema:legislationResponsible organization:da9950a8-bece-50d0-a702-ce529326e218 ;
     schema:legislationDate "2020-05-27"^^xsd:date ;
     schema:legislationDateVersion "2026-01-01"^^xsd:date ;
-    schema:temporalCoverage "2026-01-01/.." ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/2020/459/20260101/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20250801> a schema:Legislation ;
@@ -350,7 +363,7 @@
     schema:legislationResponsible organization:f86a274a-ba0b-580a-ac7f-46c672a1f390 ;
     schema:legislationDate "1991-01-24"^^xsd:date ;
     schema:legislationDateVersion "2025-08-01"^^xsd:date ;
-    schema:temporalCoverage "2025-08-01/.." ;
+    schema:validFrom "2025-08-01"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/1992/1860_1860_1860/20250801/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20251201> a schema:Legislation ;
@@ -362,7 +375,8 @@
     schema:legislationResponsible organization:f86a274a-ba0b-580a-ac7f-46c672a1f390 ;
     schema:legislationDate "1998-10-28"^^xsd:date ;
     schema:legislationDateVersion "2025-12-01"^^xsd:date ;
-    schema:temporalCoverage "2025-12-01/2027-12-31" ;
+    schema:validFrom "2025-12-01"^^xsd:date ;
+    schema:validThrough "2027-12-31"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/1998/2863_2863_2863/20251201/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/1986/208_208_208/20260801> a schema:Legislation ;
@@ -374,7 +388,7 @@
     schema:legislationResponsible organization:f86a274a-ba0b-580a-ac7f-46c672a1f390 ;
     schema:legislationDate "1985-12-16"^^xsd:date ;
     schema:legislationDateVersion "2026-08-01"^^xsd:date ;
-    schema:temporalCoverage "2026-08-01/.." ;
+    schema:validFrom "2026-08-01"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/1986/208_208_208/20260801/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/2011/340/20240515> a schema:Legislation ;
@@ -386,7 +400,7 @@
     schema:legislationResponsible organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:legislationDate "2011-05-25"^^xsd:date ;
     schema:legislationDateVersion "2024-05-15"^^xsd:date ;
-    schema:temporalCoverage "2024-05-15/.." ;
+    schema:validFrom "2024-05-15"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/2011/340/20240515/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20240101> a schema:Legislation ;
@@ -397,7 +411,7 @@
     schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S0> ;   # Bundesrat
     schema:legislationDate "1997-05-28"^^xsd:date ;
     schema:legislationDateVersion "2024-01-01"^^xsd:date ;
-    schema:temporalCoverage "2024-01-01/.." ;
+    schema:validFrom "2024-01-01"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/1997/1198_1198_1198/20240101/de> .
 
 # ==============================================================================
@@ -411,7 +425,8 @@ document:c23a8f59-5fb8-5431-9039-7530bac90b35 a schema:DigitalDocument ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:version "2026" ;
     schema:datePublished "2026-01-01"^^xsd:date ;
-    schema:temporalCoverage "2026-01-01/2026-12-31" ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.blw.admin.ch/dam/de/sd-web/qdzIj6tCsijk/%5B697968514%5D%20Weisungen%20Acontrol%202026%20d.pdf> ;
     schema:citation
@@ -425,7 +440,8 @@ document:25680cbf-80c4-5829-ba3b-6fb9ee0dcd49 a schema:DigitalDocument ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:version "2026" ;
     schema:datePublished "2026-01-01"^^xsd:date ;
-    schema:temporalCoverage "2026-01-01/2026-12-31" ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.blw.admin.ch/dam/de/sd-web/ssccSoOL5ePw/VKKL%20mit%20Weisungen%20und%20Erl%C3%A4uterungen%202026_D.pdf> ;
     schema:citation
@@ -441,7 +457,8 @@ document:04e69d1d-300d-5e46-bace-f176d90913a7 a schema:DigitalDocument ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:version "2026" ;
     schema:datePublished "2025-08-31"^^xsd:date ;
-    schema:temporalCoverage "2026-01-01/2026-12-31" ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.blw.admin.ch/dam/de/sd-web/KDcHFyWZPHes/Masterliste%202026.zip> ;
     schema:citation
@@ -459,7 +476,8 @@ document:a2218e1b-09b0-5821-9974-4a9771905bb8 a schema:DigitalDocument ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:version "2026" ;
     schema:datePublished "2025-08-31"^^xsd:date ;
-    schema:temporalCoverage "2026-01-01/2026-12-31" ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.blw.admin.ch/de/anwendung-acontrol> ;
     schema:citation
@@ -473,7 +491,8 @@ document:2e2f738c-aabc-5400-a301-2ba924a1e337 a schema:DigitalDocument ;
     schema:publisher organization:f86a274a-ba0b-580a-ac7f-46c672a1f390 ;
     schema:version "2026" ;
     schema:datePublished "2025-08-31"^^xsd:date ;
-    schema:temporalCoverage "2026-01-01/2026-12-31" ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.blw.admin.ch/de/anwendung-acontrol> ;
     schema:citation
@@ -488,7 +507,8 @@ document:9c11a067-26ff-522d-bc30-b883b0a46130 a schema:DigitalDocument ;
     schema:publisher organization:f86a274a-ba0b-580a-ac7f-46c672a1f390 ;
     schema:version "2026" ;
     schema:datePublished "2025-08-31"^^xsd:date ;
-    schema:temporalCoverage "2026-01-01/2026-12-31" ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.blw.admin.ch/de/anwendung-acontrol> ;
     schema:citation
@@ -504,7 +524,7 @@ document:ee251b1d-5f21-5dea-8001-59b1173d37c0 a schema:DigitalDocument ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:version "2023" ;
     schema:datePublished "2022-06-01"^^xsd:date ;
-    schema:temporalCoverage "2023-01-01/.." ;
+    schema:validFrom "2023-01-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.blw.admin.ch/dam/de/sd-web/Mc1OpJ5FjGLn/Kontrollhandbuch_Hygiene_pflanzliche_PrP_d_ab_2023.pdf> ;
     schema:citation
@@ -519,7 +539,7 @@ document:6c1dceec-db19-55e5-8157-99f2db359c0f a schema:DigitalDocument ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:version "1.31" ;
     schema:datePublished "2026-07-03"^^xsd:date ;
-    schema:temporalCoverage "2026-07-03/.." ;
+    schema:validFrom "2026-07-03"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.blw.admin.ch/dam/de/sd-web/sdFBolY30THO/Richtlinie_V_1.31_D.pdf> ;
     schema:citation
@@ -532,7 +552,7 @@ document:fba9a6d1-a2ce-5bcf-8261-19f828c1b282 a schema:DigitalDocument ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:version "2.2" ;
     schema:datePublished "2023-11-01"^^xsd:date ;
-    schema:temporalCoverage "2023-11-01/.." ;
+    schema:validFrom "2023-11-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.blw.admin.ch/dam/de/sd-web/8uTkLNYGGnoh/2023.11%20Richtlinie%20in%20situ%20DE.pdf> ;
     schema:citation
@@ -549,7 +569,8 @@ document:140b22c8-d256-5772-9cb1-fc7dc14d03b9 a schema:DigitalDocument ;
     schema:publisher organization:da9950a8-bece-50d0-a702-ce529326e218 ;
     schema:version "2026" ;
     schema:datePublished "2025-11-25"^^xsd:date ;
-    schema:temporalCoverage "2026-01-01/2026-12-31" ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.blv.admin.ch/dam/de/sd-web/6fbncfjomwNJ/tw-amtliche-kontrollen-primaerproduktion-2026-de.pdf> ;
     schema:citation
@@ -572,7 +593,7 @@ document:e20b9756-deda-5cca-872e-87d1f7e4d90b a schema:DigitalDocument ;
     schema:publisher organization:da9950a8-bece-50d0-a702-ce529326e218 ;
     schema:version "4.3" ;
     schema:datePublished "2025-10-01"^^xsd:date ;
-    schema:temporalCoverage "2026-01-01/.." ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.blv.admin.ch/dam/de/sd-web/9ztyP3ODr1W9/kontrollhandbuch-tsch-schwein-de.pdf> ;
     schema:citation
@@ -587,7 +608,7 @@ document:6cae1f1d-a2c7-5fe4-89c4-e3a35c5896de a schema:DigitalDocument ;
     schema:publisher organization:da9950a8-bece-50d0-a702-ce529326e218 ;
     schema:version "4.4" ;
     schema:datePublished "2026-10-01"^^xsd:date ;
-    schema:temporalCoverage "2026-10-01/.." ;
+    schema:validFrom "2026-10-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.blv.admin.ch/dam/de/sd-web/DCehlDI6Vaar/kontrollhandbuch-tsch-rinder-de.pdf> ;
     schema:citation
@@ -610,7 +631,8 @@ document:8dda233a-5739-5841-a5e9-1625c3827f5c a schema:DigitalDocument ;
     schema:publisher organization:8d6e24cd-5bf9-5824-a080-874c13d9723f ;
     schema:version "2026" ;
     schema:datePublished "2026-01-01"^^xsd:date ;
-    schema:temporalCoverage "2026-01-01/2026-12-31" ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/2_BioSuisse_Allg/BioSuisse_Richtlinien_2026_de.pdf> ;
     schema:citation
@@ -626,7 +648,8 @@ document:44b8bfd5-c46a-5ba8-a7b6-264291efd4b9 a schema:DigitalDocument ;
     schema:description "Separat geführte, unterjährig änderbare Listen (zugelassene Kontrollstellen, Betriebsmittel, Ausnahmen) zu den Bio Suisse Richtlinien."@de ;
     schema:publisher organization:8d6e24cd-5bf9-5824-a080-874c13d9723f ;
     schema:version "2026" ;
-    schema:temporalCoverage "2026-01-01/2026-12-31" ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://partner.bio-suisse.ch/konsumenten/dam/jcr:10d25da7-8eeb-41cf-acfa-20310ea07842/Anhaenge_Bio_Suisse_Richtlinien_DE.pdf> ;
     schema:citation
@@ -641,7 +664,8 @@ document:39003bd2-e5fc-59ab-8636-c89fed40f1e3 a schema:DigitalDocument ;
     schema:publisher organization:8d6e24cd-5bf9-5824-a080-874c13d9723f ;
     schema:version "2027" ;
     schema:datePublished "2027-01-01"^^xsd:date ;
-    schema:temporalCoverage "2027-01-01/2027-12-31" ;
+    schema:validFrom "2027-01-01"^^xsd:date ;
+    schema:validThrough "2027-12-31"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.bio-suisse.ch/dam/jcr:9b158852-19c4-4493-b1e7-cf62918a9e3b/Bio_Suisse_Richtlinien_2027_DE.pdf> .
 
@@ -656,7 +680,7 @@ document:8e533dba-7ce5-503f-85a6-1f0b2c78fe2f a schema:DigitalDocument ;
     schema:publisher organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     schema:version "01.3.06" ;
     schema:datePublished "2025-04-01"^^xsd:date ;
-    schema:temporalCoverage "2025-05-01/.." ;
+    schema:validFrom "2025-05-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.ipsuisse.ch/fileadmin/user_upload/ipsuisse/Dateien/Richtlinien_und_Reglemente/IPS_Richtlinien-Gesamtbetrieb_DE_NEU__1_.pdf> ;
     schema:citation
@@ -682,7 +706,7 @@ document:f46a21d0-1d9a-5f7a-8649-0a6540048567 a schema:DigitalDocument ;
     schema:publisher organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     schema:version "2025-11" ;
     schema:datePublished "2025-11-01"^^xsd:date ;
-    schema:temporalCoverage "2026-01-01/.." ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.ipsuisse.ch/fileadmin/user_upload/ipsuisse/Dateien/Richtlinien_und_Reglemente/IPS_Richtlinien_Biodiversit%C3%A4t_DE_NEU.pdf> ;
     schema:citation
@@ -696,7 +720,7 @@ document:60919fc0-df14-5e71-bbf4-7d3b8af113e9 a schema:DigitalDocument ;
     schema:publisher organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     schema:version "2026-03" ;
     schema:datePublished "2026-03-01"^^xsd:date ;
-    schema:temporalCoverage "2026-03-20/.." ;
+    schema:validFrom "2026-03-20"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.ipsuisse.ch/fileadmin/user_upload/ipsuisse/Dateien/Richtlinien_und_Reglemente/IPS_Richtlinien_Tierhaltung_DE_NEU__1_.pdf> ;
     schema:citation
@@ -710,7 +734,7 @@ document:db85c607-7e51-56c7-b14f-48bfe508fb9d a schema:DigitalDocument ;
     schema:publisher organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     schema:version "2026-07" ;
     schema:datePublished "2026-07-01"^^xsd:date ;
-    schema:temporalCoverage "2026-08-01/.." ;
+    schema:validFrom "2026-08-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.ipsuisse.ch/fileadmin/user_upload/ipsuisse/Dateien/Richtlinien_und_Reglemente/IPS_Richtlinien_Pflanzenbau_DE_NEU__1_.pdf> ;
     schema:citation
@@ -723,7 +747,7 @@ document:b2f65a67-4891-54f2-b705-426dd536360f a schema:DigitalDocument ;
     schema:description "Version 11.3.01, laut Titelseite in Kraft ab Juli 2027."@de ;
     schema:publisher organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     schema:version "11.3.01" ;
-    schema:temporalCoverage "2027-07-01/.." ;
+    schema:validFrom "2027-07-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.ipsuisse.ch/fileadmin/user_upload/ipsuisse/Dateien/Dok_Tierhaltung/S%C3%B6mmerung_Alpen/IPS_Richtlinien-S%C3%B6mmerung_DE_NEU.pdf> ;
     schema:citation
@@ -736,7 +760,7 @@ document:a03f1291-b23c-58ba-bb17-ffa6621977b8 a schema:DigitalDocument ;
     schema:publisher organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     schema:version "2018-09" ;
     schema:datePublished "2018-09-01"^^xsd:date ;
-    schema:temporalCoverage "2019-01-01/.." ;
+    schema:validFrom "2019-01-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.ipsuisse.ch/fileadmin/user_upload/ipsuisse/Dateien/Dok_Tierhaltung/Wiesenmilch/Leitfaden-zum-Wiesenmilchpunktesystem.pdf> .
 
@@ -747,7 +771,7 @@ document:aa2711ca-7810-50e1-bafb-98bf376da00b a schema:DigitalDocument ;
     schema:publisher organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     schema:version "21.3.04" ;
     schema:datePublished "2026-01-01"^^xsd:date ;
-    schema:temporalCoverage "2026-01-01/.." ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.ipsuisse.ch/fileadmin/user_upload/ipsuisse/Dateien/Dok_Pflanzenbau/Pilze/IPS_Richtlinien-Pilze_DE-1.pdf> ;
     schema:citation
@@ -760,7 +784,7 @@ document:c3d3d37c-d360-5e9e-be0c-cce45710f09b a schema:DigitalDocument ;
     schema:publisher organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     schema:version "21.4.04" ;
     schema:datePublished "2023-11-01"^^xsd:date ;
-    schema:temporalCoverage "2024-01-01/.." ;
+    schema:validFrom "2024-01-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.ipsuisse.ch/fileadmin/user_upload/ipsuisse/Dateien/Dok_Pflanzenbau/Fr%C3%BCchte/Richtlinien_Tafelkernobst_A4_DE_RZ.pdf> ;
     schema:citation
@@ -773,7 +797,7 @@ document:da898690-caf4-57c4-9ce4-7fe85c7deb99 a schema:DigitalDocument ;
     schema:publisher organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     schema:version "21.5.05" ;
     schema:datePublished "2024-04-01"^^xsd:date ;
-    schema:temporalCoverage "2024-01-01/.." ;
+    schema:validFrom "2024-01-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.ipsuisse.ch/fileadmin/user_upload/ipsuisse/Dateien/Dok_Pflanzenbau/Fr%C3%BCchte/Richtlinien_Steinobst_A4_DE_RZ.pdf> ;
     schema:citation
@@ -786,7 +810,7 @@ document:c9fc6fd6-3209-572d-bf1f-20331503d316 a schema:DigitalDocument ;
     schema:publisher organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     schema:version "21.7.04" ;
     schema:datePublished "2024-04-01"^^xsd:date ;
-    schema:temporalCoverage "2024-01-01/.." ;
+    schema:validFrom "2024-01-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.ipsuisse.ch/fileadmin/user_upload/ipsuisse/Dateien/Dok_Pflanzenbau/Fr%C3%BCchte/Richtlinien_Mostobst_A4_DE_RZ.pdf> ;
     schema:citation
@@ -799,7 +823,7 @@ document:ac6402f1-a2ad-55a0-a7df-c7097c762dc8 a schema:DigitalDocument ;
     schema:publisher organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     schema:version "21.3.04" ;
     schema:datePublished "2024-04-01"^^xsd:date ;
-    schema:temporalCoverage "2024-01-01/.." ;
+    schema:validFrom "2024-01-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.ipsuisse.ch/fileadmin/user_upload/ipsuisse/Dateien/Dok_Pflanzenbau/Fr%C3%BCchte/Richtlinien_Beeren_A4_DE_RZ.pdf> ;
     schema:citation
@@ -812,7 +836,7 @@ document:21e85a41-e95c-53d5-9e41-c255af498f5a a schema:DigitalDocument ;
     schema:publisher organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     schema:version "21.2.04" ;
     schema:datePublished "2024-04-01"^^xsd:date ;
-    schema:temporalCoverage "2024-01-01/.." ;
+    schema:validFrom "2024-01-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.ipsuisse.ch/fileadmin/user_upload/ipsuisse/Dateien/Dok_Pflanzenbau/Fr%C3%BCchte/Richtlinien_Baumnuesse_A4_DE_RZ.pdf> ;
     schema:citation
@@ -825,7 +849,7 @@ document:322169d6-7291-564c-bdfa-45d4cbb3bd2c a schema:DigitalDocument ;
     schema:publisher organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     schema:version "26.01" ;
     schema:datePublished "2026-01-01"^^xsd:date ;
-    schema:temporalCoverage "2026-01-01/.." ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.ipsuisse.ch/fileadmin/user_upload/ipsuisse/Dateien/Dok_Pflanzenbau/Rebbau/IPS_Richtlinien-Rebbau_DE__1_.pdf> ;
     schema:citation
@@ -841,7 +865,7 @@ document:a63de0be-0aa0-553a-9d12-bfc39c3c1279 a schema:DigitalDocument ;
     schema:description "Reglement von Mutterkuh Schweiz vom 10. September 2024, in Kraft ab 1. November 2024. Kap. 2.1 nennt die Rechtsgrundlagen; setzt ÖLN (oder Knospe), BTS/RAUS, GMF und die QM-Schweizer-Fleisch-Richtlinie voraus."@de ;
     schema:publisher organization:44bc823f-d365-5659-84b8-50ecdd093924 ;
     schema:datePublished "2024-09-10"^^xsd:date ;
-    schema:temporalCoverage "2024-11-01/.." ;
+    schema:validFrom "2024-11-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.mutterkuh.ch/files/content/Downloads-Deutsch/03-DE-Label/DE-Natura-Beef-und-Natura-Veal/Reglement_Natura-Beef_und_Natura-Veal_d_10_09_2024.pdf> ;
     schema:citation
@@ -864,7 +888,7 @@ document:315222c3-cb21-51d9-a6ea-7abd9e9a8eec a schema:DigitalDocument ;
     schema:description "Reglement von Mutterkuh Schweiz vom 28. Januar 2025, in Kraft ab 1. Januar 2025; ersetzt das Reglement vom 10. September 2024."@de ;
     schema:publisher organization:44bc823f-d365-5659-84b8-50ecdd093924 ;
     schema:datePublished "2025-01-28"^^xsd:date ;
-    schema:temporalCoverage "2025-01-01/.." ;
+    schema:validFrom "2025-01-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.mutterkuh.ch/files/content/Downloads-Deutsch/03-DE-Label/DE-SwissPrimGourmet/Produktionsreglement_Premium%20Beef_%20Naturafarm%20Auslaufrind_SwissPrimBeef_de_280125.pdf> ;
     schema:citation
@@ -877,7 +901,7 @@ document:7e28694e-a18d-58b5-8eaa-191629a2478a a schema:DigitalDocument ;
     schema:description "Reglement von Mutterkuh Schweiz vom 12. November 2024, in Kraft ab 12. November 2024."@de ;
     schema:publisher organization:44bc823f-d365-5659-84b8-50ecdd093924 ;
     schema:datePublished "2024-11-12"^^xsd:date ;
-    schema:temporalCoverage "2024-11-12/.." ;
+    schema:validFrom "2024-11-12"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.mutterkuh.ch/files/content/Downloads-Deutsch/03-DE-Label/DE-Naturafarm-Weiderind/Reglement_Naturafarm_Weiderind_141124%20DE.pdf> ;
     schema:citation
@@ -891,7 +915,7 @@ document:3be39c3d-a903-5218-98e4-cd196789649c a schema:DigitalDocument ;
     schema:publisher organization:44bc823f-d365-5659-84b8-50ecdd093924 ;
     schema:version "2026" ;
     schema:datePublished "2025-12-12"^^xsd:date ;
-    schema:temporalCoverage "2026-01-01/.." ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.mutterkuh.ch/files/content/Downloads-Deutsch/03-DE-Label/DE-Bio%20Weide-Beef/Richtlinie_Bio_Weide-Beef_2026_d.pdf> ;
     schema:citation
@@ -913,7 +937,8 @@ document:1c9ad6d5-8719-56f1-90da-9ca02c303cda a schema:DigitalDocument ;
     schema:publisher organization:caa6d8d6-184c-5324-8152-07be7865b020 ;
     schema:version "2026-01" ;
     schema:datePublished "2026-01-01"^^xsd:date ;
-    schema:temporalCoverage "2026-01-01/2026-12-02" ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:validThrough "2026-12-02"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.qm-schweizerfleisch.ch/media/attachments/2025/12/09/qm-richtlinie-2025_11_dt.pdf> ;
     schema:citation
@@ -936,7 +961,7 @@ document:2a9e0e8e-f8c7-572f-8614-e82eec3450df a schema:DigitalDocument ;
     schema:publisher organization:caa6d8d6-184c-5324-8152-07be7865b020 ;
     schema:version "2026-08" ;
     schema:datePublished "2026-08-01"^^xsd:date ;
-    schema:temporalCoverage "2026-12-03/.." ;
+    schema:validFrom "2026-12-03"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.qm-schweizerfleisch.ch/media/attachments/2026/12/03/qm-richtlinie_2026_11_dt.pdf> ;
     schema:citation
@@ -963,7 +988,8 @@ document:6c7daa0a-870f-5115-9fd6-80923ce68b8c a schema:DigitalDocument ;
     schema:publisher organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
     schema:version "12" ;
     schema:datePublished "2024-04-23"^^xsd:date ;
-    schema:temporalCoverage "2024-06-01/2026-12-31" ;
+    schema:validFrom "2024-06-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.suissegarantie.ch/admin/data/files/asset/file_de/220/dr-2024-in-kraft-01.06.2024_d.pdf> ;
     schema:citation
@@ -977,7 +1003,8 @@ document:73bdb21c-9ce0-5309-8882-0dff7358aa00 a schema:DigitalDocument ;
     schema:publisher organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
     schema:version "9" ;
     schema:datePublished "2020-02-27"^^xsd:date ;
-    schema:temporalCoverage "2021-01-01/2024-12-31" ;
+    schema:validFrom "2021-01-01"^^xsd:date ;
+    schema:validThrough "2024-12-31"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.gallosuisse.ch/fileadmin/user_upload/webmaster/dokumente/Verband/Dienstleistungen/BR_Eier_2021_d_unterzeichnet.pdf> ;
     schema:citation
@@ -990,7 +1017,7 @@ document:31032588-ccf1-5d52-ba23-4d3ce71de0d7 a schema:DigitalDocument ;
     schema:publisher organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
     schema:version "6" ;
     schema:datePublished "2024-03-07"^^xsd:date ;
-    schema:temporalCoverage "2024-06-01/.." ;
+    schema:validFrom "2024-06-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://jardinsuisse.ch/documents/5664/SGA_BR_Hortikultur_Version_2024_d.pdf> ;
     schema:citation
@@ -1004,7 +1031,7 @@ document:b7e73acc-9c8e-509b-b709-295f20a18505 a schema:DigitalDocument ;
     schema:publisher organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
     schema:version "10" ;
     schema:datePublished "2024-12-06"^^xsd:date ;
-    schema:temporalCoverage "2025-01-01/.." ;
+    schema:validFrom "2025-01-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.gallosuisse.ch/fileadmin/user_upload/webmaster/dokumente/Verband/Dienstleistungen/BR_Eier_2024_d_def.pdf> ;
     schema:citation
@@ -1018,7 +1045,8 @@ document:fe198803-7542-5d9c-81c9-74c857c52382 a schema:DigitalDocument ;
     schema:publisher organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
     schema:version "10" ;
     schema:datePublished "2020-02-27"^^xsd:date ;
-    schema:temporalCoverage "2020-05-01/2026-12-31" ;
+    schema:validFrom "2020-05-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://api.swissmilk.ch/wp-content/uploads/2019/05/branchenreglement-suisse-garantie-milch-und-milchprodukte-vom-27-2-2020-gueltig-ab-1-5-2020-de.pdf> ;
     schema:citation
@@ -1032,7 +1060,8 @@ document:d3f54647-5e27-532f-bcbf-a3db961790ac a schema:DigitalDocument ;
     schema:publisher organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
     schema:version "6" ;
     schema:datePublished "2023-11-17"^^xsd:date ;
-    schema:temporalCoverage "2024-01-01/2026-12-31" ;
+    schema:validFrom "2024-01-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.proviande.ch/sites/proviande/files/2023-12/BR%20Fleisch_2023%20Version%206_d_InKraft_01.01.24.pdf> ;
     schema:citation
@@ -1046,7 +1075,7 @@ document:508c4323-cec4-5ce3-b66e-0f3f0f941622 a schema:DigitalDocument ;
     schema:publisher organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
     schema:version "7" ;
     schema:datePublished "2025-03-04"^^xsd:date ;
-    schema:temporalCoverage "2026-01-01/.." ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.gemuese.ch/media/nvqerctl/br-fgk-2026_d_def_webseitenversion.pdf> ;
     schema:citation
@@ -1060,7 +1089,8 @@ document:31e38a32-85af-53fd-b45e-1cc2aa5a33f6 a schema:DigitalDocument ;
     schema:publisher organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
     schema:version "5" ;
     schema:datePublished "2020-11-25"^^xsd:date ;
-    schema:temporalCoverage "2021-01-01/2026-12-31" ;
+    schema:validFrom "2021-01-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.schweizer-pilze.ch/documents/20/BR_Speisepilze_ab_01_01_2021_DEF_unterzeichnet.pdf> ;
     schema:citation
@@ -1074,7 +1104,7 @@ document:d15737f4-fad0-5d48-9707-38deefe45612 a schema:DigitalDocument ;
     schema:publisher organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
     schema:version "7" ;
     schema:datePublished "2020-01-24"^^xsd:date ;
-    schema:temporalCoverage "2020-05-01/.." ;
+    schema:validFrom "2020-05-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.zucker.ch/assets/documents/zertifikate/Branchenreglement_Zucker_2020_unterzeichnet.pdf> ;
     schema:citation
@@ -1088,7 +1118,7 @@ document:5639efee-e235-544d-a523-aa9a56490151 a schema:DigitalDocument ;
     schema:publisher organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
     schema:version "7" ;
     schema:datePublished "2021-09-01"^^xsd:date ;
-    schema:temporalCoverage "2022-01-01/.." ;
+    schema:validFrom "2022-01-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.wanderimker.ch/onewebmedia/Branchenreglement_2BHonig_2B2022_mit_2BUnterschriften.pdf> ;
     schema:citation
@@ -1101,7 +1131,7 @@ document:dfed9ba1-1f89-5b8d-b7a1-609169253285 a schema:DigitalDocument ;
     schema:publisher organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
     schema:version "11" ;
     schema:datePublished "2023-01-25"^^xsd:date ;
-    schema:temporalCoverage "2023-04-01/.." ;
+    schema:validFrom "2023-04-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.swissgranum.ch/fileadmin/user_upload/swiss-granum/dokumente/Richtlinien/SwissGarantie/2023-01-25_BR_SUISSEGARANTIE_Druschfruechte_D.pdf> ;
     schema:citation
@@ -1115,7 +1145,7 @@ document:4f68f1bf-4010-53fd-8518-9c02be96b4f0 a schema:DigitalDocument ;
     schema:publisher organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
     schema:version "4" ;
     schema:datePublished "2021-09-23"^^xsd:date ;
-    schema:temporalCoverage "2022-01-01/.." ;
+    schema:validFrom "2022-01-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.association-aquaculture.ch/assets/private/downloadFile/Suisse_Garantie_Branchenreglement_Fische_Krebstiere_DE_2022_2022-02-08-114852_wdme.pdf> ;
     schema:citation
@@ -1132,7 +1162,7 @@ document:3156f62d-fdd9-5636-a203-e8d95ae29f19 a schema:DigitalDocument ;
     schema:publisher organization:f74498d5-7a3a-5486-9e79-e36ab0ca080a ;
     schema:version "2024-V1.0" ;
     schema:datePublished "2024-06-01"^^xsd:date ;
-    schema:temporalCoverage "2024-06-01/.." ;
+    schema:validFrom "2024-06-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://jardinsuisse.ch/documents/5659/Anforderungen_SwissGAP_Hortikultur_Version_2024_V1_0_d.pdf> ;
     schema:citation
@@ -1148,7 +1178,7 @@ document:d589644b-d832-52eb-a5de-5a872d037b70 a schema:DigitalDocument ;
     schema:publisher organization:f74498d5-7a3a-5486-9e79-e36ab0ca080a ;
     schema:version "2024-V1.0" ;
     schema:datePublished "2024-06-01"^^xsd:date ;
-    schema:temporalCoverage "2024-06-01/.." ;
+    schema:validFrom "2024-06-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://jardinsuisse.ch/documents/5655/Inspektions_und_Zertifizierungskonzept_SwissGAP_Hortikultur_2024_V10_d.pdf> ;
     schema:citation
@@ -1160,7 +1190,7 @@ document:39980db8-e6ff-5c75-b316-041f76ac9612 a schema:DigitalDocument ;
     schema:description "Alle Kontrollpunkte der SwissGAP-Anforderungen für Früchte, Gemüse und Kartoffeln, Version 2026-V1.0, gültig ab 1. Januar 2026: je Punkt Sektor (F, G, K), Stufe (Produktion, Vermarktung), Niveau und Geltung (sektoriell oder gesamtbetrieblich)."@de ;
     schema:publisher organization:f74498d5-7a3a-5486-9e79-e36ab0ca080a ;
     schema:version "2026-V1.0" ;
-    schema:temporalCoverage "2026-01-01/.." ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://agrosolution.ch/wp-content/uploads/2025/12/A_3_DEU_Uebersicht-Kontrollpunkte_SGAP_Version-2026-V1.0_Definitiv.pdf> .
 
@@ -1170,7 +1200,7 @@ document:f0908f6c-5907-55a2-8a60-9a5ba4a1021d a schema:DigitalDocument ;
     schema:description "Version 2026-V1.0, gültig ab 1. Januar 2026. Definiert Produzent und Vermarkter, die sektorielle Umsetzung, Anerkennung, Inspektion und Zertifizierung."@de ;
     schema:publisher organization:f74498d5-7a3a-5486-9e79-e36ab0ca080a ;
     schema:version "2026-V1.0" ;
-    schema:temporalCoverage "2026-01-01/.." ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://agrosolution.ch/wp-content/uploads/2026/04/C_2_DEU_2026_Inspektions-und_Zertifizierungskonzept.pdf> ;
     schema:citation
@@ -1188,7 +1218,8 @@ document:1bddb2d5-f8c7-56c4-9ec4-d3538689c67a a schema:DigitalDocument ;
     schema:publisher organization:592db31e-1035-5c14-8b1b-16f8e793c5e4 ;
     schema:version "2026" ;
     schema:datePublished "2026-01-01"^^xsd:date ;
-    schema:temporalCoverage "2026-01-01/2026-12-31" ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://demeter.ch/wp-content/uploads/2026/02/Richtlinien_Richtliniendok_DemeterCH_2026_DE.pdf> ;
     schema:citation
@@ -1206,7 +1237,7 @@ document:e9991445-d674-56de-8ab5-f78c2c1a6ccf a schema:DigitalDocument ;
     schema:publisher organization:ca4805e6-b23a-5696-95ed-148da444905d ;
     schema:version "2026" ;
     schema:datePublished "2025-12-01"^^xsd:date ;
-    schema:temporalCoverage "2026-01-01/.." ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.kagfreiland.ch/media/kag_richtlinien_2026.pdf> ;
     schema:citation
@@ -1226,7 +1257,7 @@ document:d3bac6cf-3820-5a6e-a07e-f9513e9017b7 a schema:DigitalDocument ;
     schema:publisher organization:a710f9a4-3185-5628-98a4-b8fa2ad9e26f ;
     schema:version "3" ;
     schema:datePublished "2023-04-14"^^xsd:date ;
-    schema:temporalCoverage "2023-04-14/.." ;
+    schema:validFrom "2023-04-14"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.ip-lait.ch/230414_Reglement_BNSM_V3.pdf> ;
     schema:citation
@@ -1239,7 +1270,7 @@ document:4f33693c-c9a7-58eb-825c-bb5c2ccf527b a schema:DigitalDocument ;
     schema:publisher organization:a710f9a4-3185-5628-98a4-b8fa2ad9e26f ;
     schema:version "3" ;
     schema:datePublished "2023-11-17"^^xsd:date ;
-    schema:temporalCoverage "2024-01-01/.." ;
+    schema:validFrom "2024-01-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.ip-lait.ch/231117_Weisungen_Produktion.pdf> ;
     schema:citation
@@ -1256,7 +1287,7 @@ document:c7bfa7f4-fdef-59a7-8275-d04269626cd8 a schema:DigitalDocument ;
     schema:publisher organization:6272c5dc-8502-53d6-8fe1-ae6b899ed59a ;
     schema:version "2024-03-27" ;
     schema:datePublished "2024-03-27"^^xsd:date ;
-    schema:temporalCoverage "2024-03-27/.." ;
+    schema:validFrom "2024-03-27"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.hochstammsuisse.ch/_files/ugd/a98648_a799f7fe89e64ef5becad86fa4407441.pdf> ;
     schema:citation
@@ -1275,7 +1306,7 @@ document:2cf01b77-22bd-5dfd-8a00-c2862109c813 a schema:DigitalDocument ;
     schema:publisher organization:dcd85e69-aee6-50b1-bf60-a0a53279ba9a ;
     schema:version "2025 I" ;
     schema:datePublished "2025-08-14"^^xsd:date ;
-    schema:temporalCoverage "2025-08-14/.." ;
+    schema:validFrom "2025-08-14"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.urdinkel.ch/documents/12834/80863/Pflichtenheft+f%C3%BCr+UrDinkel/5eba2c2d-0cdd-4bd4-a6a0-d0c503af87ae> ;
     schema:citation
