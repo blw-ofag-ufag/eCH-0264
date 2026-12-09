@@ -63,8 +63,49 @@
     schema:legislationResponsible organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:legislationDate "2013-10-23"^^xsd:date ;
     schema:legislationDateVersion "2026-01-01"^^xsd:date ;
-    schema:temporalCoverage "2026-01-01/2026-12-31" ;
+    schema:temporalCoverage "2026-01-01/2026-11-23" ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/2013/765/20260101/de> .
+
+# Seit 24.11.2026 geltende Fassung der DZV (Stand 3.12.2026); gegenüber der Fassung vom 1.1.2026 nur in den Fussnoten geändert.
+<https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> a schema:Legislation ;
+    schema:name "Verordnung über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)"@de ;
+    schema:alternateName "DZV"@de ;
+    schema:legislationIdentifier "910.13" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/2013/765> ;
+    schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S0> ;   # Bundesrat
+    schema:legislationResponsible organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
+    schema:legislationDate "2013-10-23"^^xsd:date ;
+    schema:legislationDateVersion "2026-11-24"^^xsd:date ;
+    schema:temporalCoverage "2026-11-24/2026-12-31" ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de> .
+
+# Ab 1.1.2027 geltende Fassung (Änderung vom 28.10.2026): unter anderem «Brachen und Säume» als neuer Typ von Biodiversitätsförderflächen
+# (Art. 55 Abs. 1 Bst. h) anstelle von Buntbrachen, Rotationsbrachen und Saum auf Ackerfläche.
+<https://fedlex.data.admin.ch/eli/cc/2013/765/20270101> a schema:Legislation ;
+    schema:name "Verordnung über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)"@de ;
+    schema:alternateName "DZV"@de ;
+    schema:legislationIdentifier "910.13" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/2013/765> ;
+    schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S0> ;   # Bundesrat
+    schema:legislationResponsible organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
+    schema:legislationDate "2013-10-23"^^xsd:date ;
+    schema:legislationDateVersion "2027-01-01"^^xsd:date ;
+    schema:temporalCoverage "2027-01-01/2027-12-31" ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2013/765/20270101/de> .
+
+# Letzte Fassung des bisherigen Rechts: enthält den Vernetzungsbeitrag (Art. 61–62), den Landschaftsqualitätsbeitrag
+# (Art. 63–64) und die Ressourceneffizienzbeiträge (Art. 82–82c), die nach Art. 115i DZV übergangsweise weiter gelten.
+<https://fedlex.data.admin.ch/eli/cc/2013/765/20251201> a schema:Legislation ;
+    schema:name "Verordnung über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)"@de ;
+    schema:alternateName "DZV"@de ;
+    schema:legislationIdentifier "910.13" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/2013/765> ;
+    schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S0> ;   # Bundesrat
+    schema:legislationResponsible organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
+    schema:legislationDate "2013-10-23"^^xsd:date ;
+    schema:legislationDateVersion "2025-12-01"^^xsd:date ;
+    schema:temporalCoverage "2025-12-01/2025-12-31" ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2013/765/20251201/de> .
 
 <https://fedlex.data.admin.ch/eli/cc/2018/673/20260101> a schema:Legislation ;
     schema:name "Verordnung über die Koordination der Kontrollen auf Landwirtschaftsbetrieben (VKKL)"@de ;
@@ -336,6 +377,29 @@
     schema:temporalCoverage "2026-08-01/.." ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/1986/208_208_208/20260801/de> .
 
+<https://fedlex.data.admin.ch/eli/cc/2011/340/20240515> a schema:Legislation ;
+    schema:name "Verordnung über die Verwendung der Bezeichnungen «Berg» und «Alp» für landwirtschaftliche Erzeugnisse und daraus hergestellte Lebensmittel (Berg- und Alp-Verordnung, BAlV)"@de ;
+    schema:alternateName "BAlV"@de ;
+    schema:legislationIdentifier "910.19" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/2011/340> ;
+    schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S0> ;   # Bundesrat
+    schema:legislationResponsible organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
+    schema:legislationDate "2011-05-25"^^xsd:date ;
+    schema:legislationDateVersion "2024-05-15"^^xsd:date ;
+    schema:temporalCoverage "2024-05-15/.." ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2011/340/20240515/de> .
+
+<https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20240101> a schema:Legislation ;
+    schema:name "Verordnung über den Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse, verarbeitete landwirtschaftliche Erzeugnisse, waldwirtschaftliche Erzeugnisse und verarbeitete waldwirtschaftliche Erzeugnisse (GUB/GGA-Verordnung)"@de ;
+    schema:alternateName "GUB/GGA-Verordnung"@de ;
+    schema:legislationIdentifier "910.12" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198> ;
+    schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S0> ;   # Bundesrat
+    schema:legislationDate "1997-05-28"^^xsd:date ;
+    schema:legislationDateVersion "2024-01-01"^^xsd:date ;
+    schema:temporalCoverage "2024-01-01/.." ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/1997/1198_1198_1198/20240101/de> .
+
 # ==============================================================================
 # BLW UND BAFU: WEISUNGEN, KONTROLLRUBRIKEN, AKTIONSPLAN
 # ==============================================================================
@@ -448,6 +512,32 @@ document:ee251b1d-5f21-5dea-8001-59b1173d37c0 a schema:DigitalDocument ;
         <https://fedlex.data.admin.ch/eli/cc/2005/752/20250101> ,
         <https://fedlex.data.admin.ch/eli/cc/2005/821/20250101> .
 
+# Schlüssel: document/blw-richtlinie-brbl-v1.31
+document:6c1dceec-db19-55e5-8157-99f2db359c0f a schema:DigitalDocument ;
+    schema:name "Richtlinie Beitrag für regionale Biodiversität und Landschaftsqualität (BrBL)"@de ;
+    schema:description "Version 1.31 vom 3. Juli 2026. Konkretisiert die Artikel 78–80 DZV: Rahmenbedingungen für die Erarbeitung, Umsetzung und Evaluation der kantonalen Projekte für regionale Biodiversität und Landschaftsqualität, mit der Liste der Bundesmassnahmen."@de ;
+    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
+    schema:version "1.31" ;
+    schema:datePublished "2026-07-03"^^xsd:date ;
+    schema:temporalCoverage "2026-07-03/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.blw.admin.ch/dam/de/sd-web/sdFBolY30THO/Richtlinie_V_1.31_D.pdf> ;
+    schema:citation
+        <https://fedlex.data.admin.ch/eli/cc/2013/765/20260101> .
+
+# Schlüssel: document/blw-richtlinie-in-situ-v2.2
+document:fba9a6d1-a2ce-5bcf-8261-19f828c1b282 a schema:DigitalDocument ;
+    schema:name "Richtlinie In-situ-Erhaltung der genetischen Vielfalt von Futterpflanzen (In-situ-Richtlinie)"@de ;
+    schema:description "Version 2.2 vom November 2023. Konkretisiert als Weisung Artikel 6a PGRELV: Flächenkriterien der In-situ-Flächen mit den Wiesen- und Weidetypen, Bewirtschaftungskriterien, Anmeldung, Anerkennung und Kontrolle."@de ;
+    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
+    schema:version "2.2" ;
+    schema:datePublished "2023-11-01"^^xsd:date ;
+    schema:temporalCoverage "2023-11-01/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.blw.admin.ch/dam/de/sd-web/8uTkLNYGGnoh/2023.11%20Richtlinie%20in%20situ%20DE.pdf> ;
+    schema:citation
+        <https://fedlex.data.admin.ch/eli/cc/2015/766/20180101> .
+
 # ==============================================================================
 # BLV: TECHNISCHE WEISUNGEN UND KONTROLLHANDBÜCHER
 # ==============================================================================
@@ -511,6 +601,8 @@ document:6cae1f1d-a2c7-5fe4-89c4-e3a35c5896de a schema:DigitalDocument ;
 
 # Schlüssel: document/bio-suisse-richtlinien-2026
 # Auf Knospe-Betrieben werden die QM-Schweizer-Fleisch-Anforderungen mitkontrolliert.
+# URL: Kopie auf bioaktuell.ch (Fassung vom 15. April 2026). Die Adresse auf bio-suisse.ch leitet seit November 2026
+# auf die Fassung 2027 um.
 document:8dda233a-5739-5841-a5e9-1625c3827f5c a schema:DigitalDocument ;
     schema:name "Richtlinien für die Erzeugung, Verarbeitung und den Handel von Knospe-Produkten"@de ;
     schema:alternateName "Bio Suisse Richtlinien 2026"@de ;
@@ -520,7 +612,7 @@ document:8dda233a-5739-5841-a5e9-1625c3827f5c a schema:DigitalDocument ;
     schema:datePublished "2026-01-01"^^xsd:date ;
     schema:temporalCoverage "2026-01-01/2026-12-31" ;
     schema:inLanguage "de" ;
-    schema:url <https://www.bio-suisse.ch/dam/jcr%3Ab7287f32-078e-40c6-9c92-492687d90c9f/Bio_Suisse_Richtlinien_2026_DE_final.pdf> ;
+    schema:url <https://www.bioaktuell.ch/fileadmin/documents/ba/Bioregelwerk-2026/deutsch/2_BioSuisse_Allg/BioSuisse_Richtlinien_2026_de.pdf> ;
     schema:citation
         <https://fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20250101> ,
         <https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20260101> ,
@@ -528,6 +620,7 @@ document:8dda233a-5739-5841-a5e9-1625c3827f5c a schema:DigitalDocument ;
         document:1c9ad6d5-8719-56f1-90da-9ca02c303cda .
 
 # Schlüssel: document/bio-suisse-richtlinien-anhaenge-2026
+# Die URL liefert jeweils die aktuelle Fassung der Anhänge (am 3.12.2026: Fassung vom 1. Januar 2027).
 document:44b8bfd5-c46a-5ba8-a7b6-264291efd4b9 a schema:DigitalDocument ;
     schema:name "Anhänge zu den Bio Suisse Richtlinien"@de ;
     schema:description "Separat geführte, unterjährig änderbare Listen (zugelassene Kontrollstellen, Betriebsmittel, Ausnahmen) zu den Bio Suisse Richtlinien."@de ;
@@ -539,12 +632,24 @@ document:44b8bfd5-c46a-5ba8-a7b6-264291efd4b9 a schema:DigitalDocument ;
     schema:citation
         document:8dda233a-5739-5841-a5e9-1625c3827f5c .
 
+# Schlüssel: document/bio-suisse-richtlinien-2027
+# Seit November 2026 publiziert; die frühere Adresse der Fassung 2026 leitet auf diese Datei um.
+document:39003bd2-e5fc-59ab-8636-c89fed40f1e3 a schema:DigitalDocument ;
+    schema:name "Richtlinien für die Erzeugung, Verarbeitung und den Handel von Knospe-Produkten"@de ;
+    schema:alternateName "Bio Suisse Richtlinien 2027"@de ;
+    schema:description "Richtlinien von Bio Suisse, Fassung vom 1. Januar 2027. Löst die Fassung 2026 ab."@de ;
+    schema:publisher organization:8d6e24cd-5bf9-5824-a080-874c13d9723f ;
+    schema:version "2027" ;
+    schema:datePublished "2027-01-01"^^xsd:date ;
+    schema:temporalCoverage "2027-01-01/2027-12-31" ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.bio-suisse.ch/dam/jcr:9b158852-19c4-4493-b1e7-cf62918a9e3b/Bio_Suisse_Richtlinien_2027_DE.pdf> .
+
 # ==============================================================================
 # IP-SUISSE
 # ==============================================================================
 
 # Schlüssel: document/ip-suisse-richtlinien-gesamtbetrieb-01.3.06
-# URL: Kopie bei aniterra.ch; Original auf ipsuisse.ch nur über Servicecenter erreichbar.
 document:8e533dba-7ce5-503f-85a6-1f0b2c78fe2f a schema:DigitalDocument ;
     schema:name "Richtlinien Gesamtbetrieb: Grundanforderungen und gesamtbetriebliche Labelanforderungen der IP-SUISSE"@de ;
     schema:description "Version 01.3.06 (Änderung vom April 2025), in Kraft ab 1. Mai 2025. Stufe I gesetzliche Vorgaben und ÖLN, Stufe II Biodiversität, Klima- und Ressourcenschutz, Nährstoffausgleich, soziale Anforderungen."@de ;
@@ -553,7 +658,7 @@ document:8e533dba-7ce5-503f-85a6-1f0b2c78fe2f a schema:DigitalDocument ;
     schema:datePublished "2025-04-01"^^xsd:date ;
     schema:temporalCoverage "2025-05-01/.." ;
     schema:inLanguage "de" ;
-    schema:url <https://aniterra.ch/download/ips-gesamtbetriebliche-richtlinien.pdf> ;
+    schema:url <https://www.ipsuisse.ch/fileadmin/user_upload/ipsuisse/Dateien/Richtlinien_und_Reglemente/IPS_Richtlinien-Gesamtbetrieb_DE_NEU__1_.pdf> ;
     schema:citation
         <https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20260101> ,
         <https://fedlex.data.admin.ch/eli/cc/2013/765/20260101> ,
@@ -570,19 +675,160 @@ document:8e533dba-7ce5-503f-85a6-1f0b2c78fe2f a schema:DigitalDocument ;
         document:1c9ad6d5-8719-56f1-90da-9ca02c303cda ,
         document:6c7daa0a-870f-5115-9fd6-80923ce68b8c .
 
-# Schlüssel: document/ip-suisse-richtlinien-tierhaltung-22.07
-document:c2ef53f1-734b-5bd9-807b-8ffbaa923ff9 a schema:DigitalDocument ;
-    schema:name "Richtlinien Tierhaltung IP-SUISSE: Schweine, Rindvieh, Geflügel, Schafe & Ziegen, Kaninchen"@de ;
-    schema:description "Version 22.07 (Änderung vom Dezember 2024), in Kraft ab 1. Januar 2025."@de ;
+# Schlüssel: document/ip-suisse-richtlinien-biodiversitaet-2025-11
+document:f46a21d0-1d9a-5f7a-8649-0a6540048567 a schema:DigitalDocument ;
+    schema:name "Richtlinien Biodiversität IP-SUISSE"@de ;
+    schema:description "Änderung vom November 2025, in Kraft ab 1. Januar 2026. Richtlinien zur Anwendung des Punktesystems Biodiversität (Stufe 2a)."@de ;
     schema:publisher organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
-    schema:version "22.07" ;
-    schema:datePublished "2024-12-01"^^xsd:date ;
-    schema:temporalCoverage "2025-01-01/.." ;
+    schema:version "2025-11" ;
+    schema:datePublished "2025-11-01"^^xsd:date ;
+    schema:temporalCoverage "2026-01-01/.." ;
     schema:inLanguage "de" ;
-    schema:url <https://aniterra.ch/download/ips-tierhaltung-richtlinien.pdf> ;
+    schema:url <https://www.ipsuisse.ch/fileadmin/user_upload/ipsuisse/Dateien/Richtlinien_und_Reglemente/IPS_Richtlinien_Biodiversit%C3%A4t_DE_NEU.pdf> ;
     schema:citation
-        <https://fedlex.data.admin.ch/eli/cc/2008/416/20260201> ,
-        <https://fedlex.data.admin.ch/eli/cc/2008/610/20250201> ,
+        document:8e533dba-7ce5-503f-85a6-1f0b2c78fe2f .
+
+# Schlüssel: document/ip-suisse-richtlinien-tierhaltung-2026-03
+# Ersetzt den früheren Eintrag zur Version 22.07 (in Kraft ab 1.1.2025), die zweimal abgelöst wurde.
+document:60919fc0-df14-5e71-bbf4-7d3b8af113e9 a schema:DigitalDocument ;
+    schema:name "Richtlinien Tierhaltung IP-SUISSE: Schweine, Rindvieh, Geflügel, Schafe & Ziegen, Kaninchen"@de ;
+    schema:description "Änderung vom März 2026, in Kraft ab 20. März 2026; ersetzt die Version vom Dezember 2025. Programmspezifische Labelanforderungen (Stufe 2b) für alle Tierprogramme; stützt sich für die Haltung auf die BTS- und RAUS-Anforderungen der DZV."@de ;
+    schema:publisher organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
+    schema:version "2026-03" ;
+    schema:datePublished "2026-03-01"^^xsd:date ;
+    schema:temporalCoverage "2026-03-20/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.ipsuisse.ch/fileadmin/user_upload/ipsuisse/Dateien/Richtlinien_und_Reglemente/IPS_Richtlinien_Tierhaltung_DE_NEU__1_.pdf> ;
+    schema:citation
+        <https://fedlex.data.admin.ch/eli/cc/2013/765/20260101> ,
+        document:8e533dba-7ce5-503f-85a6-1f0b2c78fe2f .
+
+# Schlüssel: document/ip-suisse-richtlinien-pflanzenbau-2026-07
+document:db85c607-7e51-56c7-b14f-48bfe508fb9d a schema:DigitalDocument ;
+    schema:name "Richtlinien Pflanzenbau IP-SUISSE: Ackerkulturen, Spezialkulturen"@de ;
+    schema:description "Änderung vom Juli 2026, in Kraft ab 1. August 2026; ersetzt die Version vom Februar 2025. Programmspezifische Labelanforderungen (Stufe 2b) mit einem Kapitel je Kultur."@de ;
+    schema:publisher organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
+    schema:version "2026-07" ;
+    schema:datePublished "2026-07-01"^^xsd:date ;
+    schema:temporalCoverage "2026-08-01/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.ipsuisse.ch/fileadmin/user_upload/ipsuisse/Dateien/Richtlinien_und_Reglemente/IPS_Richtlinien_Pflanzenbau_DE_NEU__1_.pdf> ;
+    schema:citation
+        <https://fedlex.data.admin.ch/eli/cc/2013/765/20260101> ,
+        document:8e533dba-7ce5-503f-85a6-1f0b2c78fe2f .
+
+# Schlüssel: document/ip-suisse-richtlinien-soemmerung-11.3.01
+document:b2f65a67-4891-54f2-b705-426dd536360f a schema:DigitalDocument ;
+    schema:name "Richtlinien Sömmerung IP-SUISSE: Anforderungen für Alpen mit IP-SUISSE Produktion"@de ;
+    schema:description "Version 11.3.01, laut Titelseite in Kraft ab Juli 2027."@de ;
+    schema:publisher organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
+    schema:version "11.3.01" ;
+    schema:temporalCoverage "2027-07-01/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.ipsuisse.ch/fileadmin/user_upload/ipsuisse/Dateien/Dok_Tierhaltung/S%C3%B6mmerung_Alpen/IPS_Richtlinien-S%C3%B6mmerung_DE_NEU.pdf> ;
+    schema:citation
+        document:8e533dba-7ce5-503f-85a6-1f0b2c78fe2f .
+
+# Schlüssel: document/ip-suisse-leitfaden-wiesenmilch-2018
+document:a03f1291-b23c-58ba-bb17-ffa6621977b8 a schema:DigitalDocument ;
+    schema:name "Leitfaden light «IP-SUISSE Wiesenmilch»"@de ;
+    schema:description "Version vom September 2018, gültig ab 1. Januar 2019. Erläutert das Punktesystem der IP-SUISSE Wiesenmilch."@de ;
+    schema:publisher organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
+    schema:version "2018-09" ;
+    schema:datePublished "2018-09-01"^^xsd:date ;
+    schema:temporalCoverage "2019-01-01/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.ipsuisse.ch/fileadmin/user_upload/ipsuisse/Dateien/Dok_Tierhaltung/Wiesenmilch/Leitfaden-zum-Wiesenmilchpunktesystem.pdf> .
+
+# Schlüssel: document/ip-suisse-richtlinien-pilze-21.3.04
+document:aa2711ca-7810-50e1-bafb-98bf376da00b a schema:DigitalDocument ;
+    schema:name "Richtlinien Pilze IP-SUISSE"@de ;
+    schema:description "Version 21.3.04 (Änderung vom Januar 2026), in Kraft ab 1. Januar 2026."@de ;
+    schema:publisher organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
+    schema:version "21.3.04" ;
+    schema:datePublished "2026-01-01"^^xsd:date ;
+    schema:temporalCoverage "2026-01-01/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.ipsuisse.ch/fileadmin/user_upload/ipsuisse/Dateien/Dok_Pflanzenbau/Pilze/IPS_Richtlinien-Pilze_DE-1.pdf> ;
+    schema:citation
+        document:8e533dba-7ce5-503f-85a6-1f0b2c78fe2f .
+
+# Schlüssel: document/ip-suisse-richtlinien-tafelkernobst-21.4.04
+document:c3d3d37c-d360-5e9e-be0c-cce45710f09b a schema:DigitalDocument ;
+    schema:name "Richtlinien Tafelkernobst IP-SUISSE"@de ;
+    schema:description "Version 21.4.04 (Änderung vom November 2023), in Kraft ab 1. Januar 2024."@de ;
+    schema:publisher organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
+    schema:version "21.4.04" ;
+    schema:datePublished "2023-11-01"^^xsd:date ;
+    schema:temporalCoverage "2024-01-01/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.ipsuisse.ch/fileadmin/user_upload/ipsuisse/Dateien/Dok_Pflanzenbau/Fr%C3%BCchte/Richtlinien_Tafelkernobst_A4_DE_RZ.pdf> ;
+    schema:citation
+        document:8e533dba-7ce5-503f-85a6-1f0b2c78fe2f .
+
+# Schlüssel: document/ip-suisse-richtlinien-steinobst-21.5.05
+document:da898690-caf4-57c4-9ce4-7fe85c7deb99 a schema:DigitalDocument ;
+    schema:name "Richtlinien Steinobst IP-SUISSE"@de ;
+    schema:description "Version 21.5.05 (Änderung vom April 2024), in Kraft ab 1. Januar 2024."@de ;
+    schema:publisher organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
+    schema:version "21.5.05" ;
+    schema:datePublished "2024-04-01"^^xsd:date ;
+    schema:temporalCoverage "2024-01-01/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.ipsuisse.ch/fileadmin/user_upload/ipsuisse/Dateien/Dok_Pflanzenbau/Fr%C3%BCchte/Richtlinien_Steinobst_A4_DE_RZ.pdf> ;
+    schema:citation
+        document:8e533dba-7ce5-503f-85a6-1f0b2c78fe2f .
+
+# Schlüssel: document/ip-suisse-richtlinien-mostobst-21.7.04
+document:c9fc6fd6-3209-572d-bf1f-20331503d316 a schema:DigitalDocument ;
+    schema:name "Richtlinien Mostobst, Hochstamm Suisse & IP-SUISSE Industrie Äpfel und Birne (inkl. Mostobst)"@de ;
+    schema:description "Version 21.7.04 (Änderung vom April 2024), in Kraft ab 1. Januar 2024."@de ;
+    schema:publisher organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
+    schema:version "21.7.04" ;
+    schema:datePublished "2024-04-01"^^xsd:date ;
+    schema:temporalCoverage "2024-01-01/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.ipsuisse.ch/fileadmin/user_upload/ipsuisse/Dateien/Dok_Pflanzenbau/Fr%C3%BCchte/Richtlinien_Mostobst_A4_DE_RZ.pdf> ;
+    schema:citation
+        document:8e533dba-7ce5-503f-85a6-1f0b2c78fe2f .
+
+# Schlüssel: document/ip-suisse-richtlinien-beeren-21.3.04
+document:ac6402f1-a2ad-55a0-a7df-c7097c762dc8 a schema:DigitalDocument ;
+    schema:name "Richtlinien Beeren IP-SUISSE"@de ;
+    schema:description "Version 21.3.04 (Änderung vom April 2024), in Kraft ab 1. Januar 2024."@de ;
+    schema:publisher organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
+    schema:version "21.3.04" ;
+    schema:datePublished "2024-04-01"^^xsd:date ;
+    schema:temporalCoverage "2024-01-01/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.ipsuisse.ch/fileadmin/user_upload/ipsuisse/Dateien/Dok_Pflanzenbau/Fr%C3%BCchte/Richtlinien_Beeren_A4_DE_RZ.pdf> ;
+    schema:citation
+        document:8e533dba-7ce5-503f-85a6-1f0b2c78fe2f .
+
+# Schlüssel: document/ip-suisse-richtlinien-baumnuesse-21.2.04
+document:21e85a41-e95c-53d5-9e41-c255af498f5a a schema:DigitalDocument ;
+    schema:name "Richtlinien Baumnüsse IP-SUISSE"@de ;
+    schema:description "Version 21.2.04 (Änderung vom April 2024), in Kraft ab 1. Januar 2024."@de ;
+    schema:publisher organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
+    schema:version "21.2.04" ;
+    schema:datePublished "2024-04-01"^^xsd:date ;
+    schema:temporalCoverage "2024-01-01/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.ipsuisse.ch/fileadmin/user_upload/ipsuisse/Dateien/Dok_Pflanzenbau/Fr%C3%BCchte/Richtlinien_Baumnuesse_A4_DE_RZ.pdf> ;
+    schema:citation
+        document:8e533dba-7ce5-503f-85a6-1f0b2c78fe2f .
+
+# Schlüssel: document/ip-suisse-richtlinien-rebbau-26.01
+document:322169d6-7291-564c-bdfa-45d4cbb3bd2c a schema:DigitalDocument ;
+    schema:name "Richtlinien für einen nachhaltigen Rebbau IP-SUISSE"@de ;
+    schema:description "Version 26.01 (Änderung vom Januar 2026), in Kraft ab Januar 2026; ersetzt die Version 21.6.04. Grundanforderungen und Punktesystem Rebbau."@de ;
+    schema:publisher organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
+    schema:version "26.01" ;
+    schema:datePublished "2026-01-01"^^xsd:date ;
+    schema:temporalCoverage "2026-01-01/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.ipsuisse.ch/fileadmin/user_upload/ipsuisse/Dateien/Dok_Pflanzenbau/Rebbau/IPS_Richtlinien-Rebbau_DE__1_.pdf> ;
+    schema:citation
         document:8e533dba-7ce5-503f-85a6-1f0b2c78fe2f .
 
 # ==============================================================================
@@ -592,10 +838,10 @@ document:c2ef53f1-734b-5bd9-807b-8ffbaa923ff9 a schema:DigitalDocument ;
 # Schlüssel: document/mutterkuh-schweiz-produktionsreglement-natura-2024
 document:a63de0be-0aa0-553a-9d12-bfc39c3c1279 a schema:DigitalDocument ;
     schema:name "Produktionsreglement für Natura-Beef, Natura-Veal und Natura-Tiere"@de ;
-    schema:description "Reglement von Mutterkuh Schweiz vom 10. September 2024. Kap. 2.1 nennt die Rechtsgrundlagen; setzt ÖLN (oder Knospe), BTS/RAUS, GMF und die QM-Schweizer-Fleisch-Richtlinie voraus."@de ;
+    schema:description "Reglement von Mutterkuh Schweiz vom 10. September 2024, in Kraft ab 1. November 2024. Kap. 2.1 nennt die Rechtsgrundlagen; setzt ÖLN (oder Knospe), BTS/RAUS, GMF und die QM-Schweizer-Fleisch-Richtlinie voraus."@de ;
     schema:publisher organization:44bc823f-d365-5659-84b8-50ecdd093924 ;
     schema:datePublished "2024-09-10"^^xsd:date ;
-    schema:temporalCoverage "2024-09-10/.." ;
+    schema:temporalCoverage "2024-11-01/.." ;
     schema:inLanguage "de" ;
     schema:url <https://www.mutterkuh.ch/files/content/Downloads-Deutsch/03-DE-Label/DE-Natura-Beef-und-Natura-Veal/Reglement_Natura-Beef_und_Natura-Veal_d_10_09_2024.pdf> ;
     schema:citation
@@ -612,21 +858,87 @@ document:a63de0be-0aa0-553a-9d12-bfc39c3c1279 a schema:DigitalDocument ;
         <https://fedlex.data.admin.ch/eli/cc/2017/62/20241001> ,
         document:1c9ad6d5-8719-56f1-90da-9ca02c303cda .
 
+# Schlüssel: document/mutterkuh-schweiz-produktionsreglement-premium-beef-2025
+document:315222c3-cb21-51d9-a6ea-7abd9e9a8eec a schema:DigitalDocument ;
+    schema:name "Produktionsreglement für Premium-Beef, Naturafarm Auslaufrind und SwissPrimBeef"@de ;
+    schema:description "Reglement von Mutterkuh Schweiz vom 28. Januar 2025, in Kraft ab 1. Januar 2025; ersetzt das Reglement vom 10. September 2024."@de ;
+    schema:publisher organization:44bc823f-d365-5659-84b8-50ecdd093924 ;
+    schema:datePublished "2025-01-28"^^xsd:date ;
+    schema:temporalCoverage "2025-01-01/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.mutterkuh.ch/files/content/Downloads-Deutsch/03-DE-Label/DE-SwissPrimGourmet/Produktionsreglement_Premium%20Beef_%20Naturafarm%20Auslaufrind_SwissPrimBeef_de_280125.pdf> ;
+    schema:citation
+        <https://fedlex.data.admin.ch/eli/cc/2013/765/20260101> ,
+        document:1c9ad6d5-8719-56f1-90da-9ca02c303cda .
+
+# Schlüssel: document/mutterkuh-schweiz-produktionsreglement-naturafarm-weiderind-2024
+document:7e28694e-a18d-58b5-8eaa-191629a2478a a schema:DigitalDocument ;
+    schema:name "Produktionsreglement für Naturafarm Weiderind"@de ;
+    schema:description "Reglement von Mutterkuh Schweiz vom 12. November 2024, in Kraft ab 12. November 2024."@de ;
+    schema:publisher organization:44bc823f-d365-5659-84b8-50ecdd093924 ;
+    schema:datePublished "2024-11-12"^^xsd:date ;
+    schema:temporalCoverage "2024-11-12/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.mutterkuh.ch/files/content/Downloads-Deutsch/03-DE-Label/DE-Naturafarm-Weiderind/Reglement_Naturafarm_Weiderind_141124%20DE.pdf> ;
+    schema:citation
+        <https://fedlex.data.admin.ch/eli/cc/2013/765/20260101> ,
+        document:1c9ad6d5-8719-56f1-90da-9ca02c303cda .
+
+# Schlüssel: document/mutterkuh-schweiz-richtlinie-bio-weide-beef-2026
+document:3be39c3d-a903-5218-98e4-cd196789649c a schema:DigitalDocument ;
+    schema:name "Richtlinie Bio Weide-Beef"@de ;
+    schema:description "Vom Vorstand von Mutterkuh Schweiz am 12. Dezember 2025 beschlossen, in Kraft ab 1. Januar 2026. Seit diesem Datum liegt die Richtlinie in der Verantwortung von Mutterkuh Schweiz."@de ;
+    schema:publisher organization:44bc823f-d365-5659-84b8-50ecdd093924 ;
+    schema:version "2026" ;
+    schema:datePublished "2025-12-12"^^xsd:date ;
+    schema:temporalCoverage "2026-01-01/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.mutterkuh.ch/files/content/Downloads-Deutsch/03-DE-Label/DE-Bio%20Weide-Beef/Richtlinie_Bio_Weide-Beef_2026_d.pdf> ;
+    schema:citation
+        <https://fedlex.data.admin.ch/eli/cc/2013/765/20260101> ,
+        <https://fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20250101> ,
+        <https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20260101> ,
+        <https://fedlex.data.admin.ch/eli/cc/2008/416/20260201> ,
+        <https://fedlex.data.admin.ch/eli/cc/2004/592/20251125> ,
+        document:8dda233a-5739-5841-a5e9-1625c3827f5c .
+
 # ==============================================================================
 # SCHWEIZER BAUERNVERBAND: QM-SCHWEIZER FLEISCH
 # ==============================================================================
 
 # Schlüssel: document/sbv-qm-schweizer-fleisch-produktionsrichtlinie-2026
-# URL: Kopie bei agricon.ch; Original bei Agriquali/QM-Schweizer Fleisch.
 document:1c9ad6d5-8719-56f1-90da-9ca02c303cda a schema:DigitalDocument ;
     schema:name "QM-Schweizer Fleisch: Produktionsrichtlinie Rindvieh, Schweine, Schafe, Ziegen, Kaninchen & Allgemeine Geschäftsbedingungen"@de ;
     schema:description "Ausgabe Januar 2026. Kap. 14 nennt die gesetzlichen Grundlagen; QM-spezifische Kontrollpunkte sind grau markiert, die übrigen geben gesetzliche Anforderungen wieder."@de ;
     schema:publisher organization:caa6d8d6-184c-5324-8152-07be7865b020 ;
     schema:version "2026-01" ;
     schema:datePublished "2026-01-01"^^xsd:date ;
-    schema:temporalCoverage "2026-01-01/.." ;
+    schema:temporalCoverage "2026-01-01/2026-12-02" ;
     schema:inLanguage "de" ;
-    schema:url <https://agricon.ch/wp-content/uploads/2026/05/QM-Produktionsrichtlinien-2026.pdf> ;
+    schema:url <https://www.qm-schweizerfleisch.ch/media/attachments/2025/12/09/qm-richtlinie-2025_11_dt.pdf> ;
+    schema:citation
+        <https://fedlex.data.admin.ch/eli/cc/2008/414/20230901> ,
+        <https://fedlex.data.admin.ch/eli/cc/2008/416/20260201> ,
+        <https://fedlex.data.admin.ch/eli/cc/2008/610/20250201> ,
+        <https://fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20250801> ,
+        <https://fedlex.data.admin.ch/eli/cc/2004/592/20251125> ,
+        <https://fedlex.data.admin.ch/eli/cc/2017/62/20241001> ,
+        <https://fedlex.data.admin.ch/eli/cc/2013/765/20260101> ,
+        <https://fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20250101> ,
+        <https://fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716/20261101> ,
+        <https://fedlex.data.admin.ch/eli/cc/2021/751/20260101> .
+
+# Schlüssel: document/sbv-qm-schweizer-fleisch-produktionsrichtlinie-2026-08
+# Kein Inkrafttreten angegeben. Die Datei ist seit dem 3.12.2026 auf qm-schweizerfleisch.ch als geltende Richtlinie verlinkt; dieses Datum gilt hier als Beginn.
+document:2a9e0e8e-f8c7-572f-8614-e82eec3450df a schema:DigitalDocument ;
+    schema:name "QM-Schweizer Fleisch: Produktionsrichtlinie Rindvieh, Schweine, Schafe, Ziegen, Kaninchen & Allgemeine Geschäftsbedingungen"@de ;
+    schema:description "Ausgabe August 2026. Gegenüber der Ausgabe Januar 2026 redaktionell bereinigt und in den Allgemeinen Geschäftsbedingungen angepasst (wiederkehrende und risikobasierte Kontrollen)."@de ;
+    schema:publisher organization:caa6d8d6-184c-5324-8152-07be7865b020 ;
+    schema:version "2026-08" ;
+    schema:datePublished "2026-08-01"^^xsd:date ;
+    schema:temporalCoverage "2026-12-03/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.qm-schweizerfleisch.ch/media/attachments/2026/12/03/qm-richtlinie_2026_11_dt.pdf> ;
     schema:citation
         <https://fedlex.data.admin.ch/eli/cc/2008/414/20230901> ,
         <https://fedlex.data.admin.ch/eli/cc/2008/416/20260201> ,
@@ -647,11 +959,11 @@ document:1c9ad6d5-8719-56f1-90da-9ca02c303cda a schema:DigitalDocument ;
 document:6c7daa0a-870f-5115-9fd6-80923ce68b8c a schema:DigitalDocument ;
     schema:name "Reglement der Agro-Marketing Suisse AMS zur Garantiemarke Suisse Garantie (AMS-Dachreglement)"@de ;
     schema:alternateName "AMS-Dachreglement"@de ;
-    schema:description "Dok. Nr. 1d, Version 12 vom 23. April 2024, in Kraft ab 1. Juni 2024. Kernanforderungen: Schweizer Herkunft, ÖLN-Teilnahme und -Kontrolle, GVO-Freiheit; Branchenreglemente konkretisieren."@de ;
+    schema:description "Dok. Nr. 1d, Version 12 vom 23. April 2024, in Kraft ab 1. Juni 2024; die Version 13 tritt am 1. Januar 2027 in Kraft. Kernanforderungen: Schweizer Herkunft, ÖLN-Teilnahme und -Kontrolle, GVO-Freiheit; Branchenreglemente konkretisieren."@de ;
     schema:publisher organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
     schema:version "12" ;
     schema:datePublished "2024-04-23"^^xsd:date ;
-    schema:temporalCoverage "2024-06-01/.." ;
+    schema:temporalCoverage "2024-06-01/2026-12-31" ;
     schema:inLanguage "de" ;
     schema:url <https://www.suissegarantie.ch/admin/data/files/asset/file_de/220/dr-2024-in-kraft-01.06.2024_d.pdf> ;
     schema:citation
@@ -665,7 +977,7 @@ document:73bdb21c-9ce0-5309-8882-0dff7358aa00 a schema:DigitalDocument ;
     schema:publisher organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
     schema:version "9" ;
     schema:datePublished "2020-02-27"^^xsd:date ;
-    schema:temporalCoverage "2021-01-01/.." ;
+    schema:temporalCoverage "2021-01-01/2024-12-31" ;
     schema:inLanguage "de" ;
     schema:url <https://www.gallosuisse.ch/fileadmin/user_upload/webmaster/dokumente/Verband/Dienstleistungen/BR_Eier_2021_d_unterzeichnet.pdf> ;
     schema:citation
@@ -684,6 +996,130 @@ document:31032588-ccf1-5d52-ba23-4d3ce71de0d7 a schema:DigitalDocument ;
     schema:citation
         document:6c7daa0a-870f-5115-9fd6-80923ce68b8c ,
         document:3156f62d-fdd9-5636-a203-e8d95ae29f19 .
+
+# Schlüssel: document/ams-suisse-garantie-branchenreglement-eier-v10
+document:b7e73acc-9c8e-509b-b709-295f20a18505 a schema:DigitalDocument ;
+    schema:name "Suisse Garantie Branchenreglement Eier, Eiprodukte und Fleisch der Legelinie"@de ;
+    schema:description "Dok. Nr. 7.6d, Version 10 vom 6. Dezember 2024, in Kraft ab 1. Januar 2025; ersetzt die Version 9. Sachlich zuständig: GalloSuisse."@de ;
+    schema:publisher organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
+    schema:version "10" ;
+    schema:datePublished "2024-12-06"^^xsd:date ;
+    schema:temporalCoverage "2025-01-01/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.gallosuisse.ch/fileadmin/user_upload/webmaster/dokumente/Verband/Dienstleistungen/BR_Eier_2024_d_def.pdf> ;
+    schema:citation
+        document:6c7daa0a-870f-5115-9fd6-80923ce68b8c ,
+        <https://fedlex.data.admin.ch/eli/cc/2013/765/20260101> .
+
+# Schlüssel: document/ams-suisse-garantie-branchenreglement-milch-v10
+document:fe198803-7542-5d9c-81c9-74c857c52382 a schema:DigitalDocument ;
+    schema:name "Suisse Garantie Branchenreglement Milch und Milchprodukte"@de ;
+    schema:description "Dok. Nr. 7.1d, Version 10 vom 27. Februar 2020, in Kraft ab 1. Mai 2020; die Version 11 tritt am 1. Januar 2027 in Kraft. Sachlich zuständig: Schweizer Milchproduzenten SMP."@de ;
+    schema:publisher organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
+    schema:version "10" ;
+    schema:datePublished "2020-02-27"^^xsd:date ;
+    schema:temporalCoverage "2020-05-01/2026-12-31" ;
+    schema:inLanguage "de" ;
+    schema:url <https://api.swissmilk.ch/wp-content/uploads/2019/05/branchenreglement-suisse-garantie-milch-und-milchprodukte-vom-27-2-2020-gueltig-ab-1-5-2020-de.pdf> ;
+    schema:citation
+        document:6c7daa0a-870f-5115-9fd6-80923ce68b8c ,
+        <https://fedlex.data.admin.ch/eli/cc/2013/765/20260101> .
+
+# Schlüssel: document/ams-suisse-garantie-branchenreglement-fleisch-v6
+document:d3f54647-5e27-532f-bcbf-a3db961790ac a schema:DigitalDocument ;
+    schema:name "Suisse Garantie Branchenreglement Fleisch"@de ;
+    schema:description "Dok. Nr. 7.2d, Version 6 vom 17. November 2023, in Kraft ab 1. Januar 2024; die Version 7 tritt am 1. Januar 2027 in Kraft. Zuständige Trägerorganisation: Proviande, die auch die Liste der zugelassenen QS-Programme in der Fleischproduktion führt."@de ;
+    schema:publisher organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
+    schema:version "6" ;
+    schema:datePublished "2023-11-17"^^xsd:date ;
+    schema:temporalCoverage "2024-01-01/2026-12-31" ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.proviande.ch/sites/proviande/files/2023-12/BR%20Fleisch_2023%20Version%206_d_InKraft_01.01.24.pdf> ;
+    schema:citation
+        document:6c7daa0a-870f-5115-9fd6-80923ce68b8c ,
+        <https://fedlex.data.admin.ch/eli/cc/2013/765/20260101> .
+
+# Schlüssel: document/ams-suisse-garantie-branchenreglement-fgk-v7
+document:508c4323-cec4-5ce3-b66e-0f3f0f941622 a schema:DigitalDocument ;
+    schema:name "Suisse Garantie Branchenreglement Früchte und Fruchtprodukte, Gemüse und Gemüseprodukte, Kartoffeln und Kartoffelprodukte (BR FGK)"@de ;
+    schema:description "Dok. Nr. 7.3d, Version 7 vom 4. März 2025, in Kraft ab 1. Januar 2026. Zuständige Trägerorganisation: Fachzentrum Suisse Garantie Früchte, Gemüse, Kartoffeln. Anhang 2c regelt reine Most- und Brennobstproduzenten ohne ÖLN."@de ;
+    schema:publisher organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
+    schema:version "7" ;
+    schema:datePublished "2025-03-04"^^xsd:date ;
+    schema:temporalCoverage "2026-01-01/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.gemuese.ch/media/nvqerctl/br-fgk-2026_d_def_webseitenversion.pdf> ;
+    schema:citation
+        document:6c7daa0a-870f-5115-9fd6-80923ce68b8c ,
+        <https://fedlex.data.admin.ch/eli/cc/2013/765/20260101> .
+
+# Schlüssel: document/ams-suisse-garantie-branchenreglement-speisepilze-v5
+document:31e38a32-85af-53fd-b45e-1cc2aa5a33f6 a schema:DigitalDocument ;
+    schema:name "Suisse Garantie Branchenreglement Speisepilze und Speisepilzprodukte"@de ;
+    schema:description "Dok. Nr. 7.5d, Version 5 vom 25. November 2020, in Kraft ab 1. Januar 2021; die Version 6 tritt am 1. Januar 2027 in Kraft. Zuständige Trägerorganisation: Verband Schweizer Pilzproduzenten VSP."@de ;
+    schema:publisher organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
+    schema:version "5" ;
+    schema:datePublished "2020-11-25"^^xsd:date ;
+    schema:temporalCoverage "2021-01-01/2026-12-31" ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.schweizer-pilze.ch/documents/20/BR_Speisepilze_ab_01_01_2021_DEF_unterzeichnet.pdf> ;
+    schema:citation
+        document:6c7daa0a-870f-5115-9fd6-80923ce68b8c ,
+        <https://fedlex.data.admin.ch/eli/cc/2013/765/20260101> .
+
+# Schlüssel: document/ams-suisse-garantie-branchenreglement-zucker-v7
+document:d15737f4-fad0-5d48-9707-38deefe45612 a schema:DigitalDocument ;
+    schema:name "Suisse Garantie Branchenreglement für die Produktgruppe Zucker und Zuckerprodukte"@de ;
+    schema:description "Dok. Nr. 7.8d, Version 7 vom 24. Januar 2020, in Kraft ab 1. Mai 2020."@de ;
+    schema:publisher organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
+    schema:version "7" ;
+    schema:datePublished "2020-01-24"^^xsd:date ;
+    schema:temporalCoverage "2020-05-01/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.zucker.ch/assets/documents/zertifikate/Branchenreglement_Zucker_2020_unterzeichnet.pdf> ;
+    schema:citation
+        document:6c7daa0a-870f-5115-9fd6-80923ce68b8c ,
+        <https://fedlex.data.admin.ch/eli/cc/2013/765/20260101> .
+
+# Schlüssel: document/ams-suisse-garantie-branchenreglement-honig-v7
+document:5639efee-e235-544d-a523-aa9a56490151 a schema:DigitalDocument ;
+    schema:name "Suisse Garantie Branchenreglement Honig und andere Bienenprodukte"@de ;
+    schema:description "Dok. Nr. 7.9d, Version 7 vom 1. September 2021, in Kraft ab 1. Januar 2022. Zuständige Trägerorganisation: VSWI Verein Schweizer Wanderimker."@de ;
+    schema:publisher organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
+    schema:version "7" ;
+    schema:datePublished "2021-09-01"^^xsd:date ;
+    schema:temporalCoverage "2022-01-01/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.wanderimker.ch/onewebmedia/Branchenreglement_2BHonig_2B2022_mit_2BUnterschriften.pdf> ;
+    schema:citation
+        document:6c7daa0a-870f-5115-9fd6-80923ce68b8c .
+
+# Schlüssel: document/ams-suisse-garantie-branchenreglement-druschfruechte-v11
+document:dfed9ba1-1f89-5b8d-b7a1-609169253285 a schema:DigitalDocument ;
+    schema:name "Suisse Garantie Branchenreglement Druschfrüchte sowie ihre Produkte"@de ;
+    schema:description "Dok. Nr. 7.10d, Version 11 vom 25. Januar 2023, in Kraft ab 1. April 2023. Gilt für Getreide, weitere stärkehaltige Körnerfrüchte, Hülsenfrüchte und Ölsaaten. Zuständige Trägerorganisation: swiss granum."@de ;
+    schema:publisher organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
+    schema:version "11" ;
+    schema:datePublished "2023-01-25"^^xsd:date ;
+    schema:temporalCoverage "2023-04-01/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.swissgranum.ch/fileadmin/user_upload/swiss-granum/dokumente/Richtlinien/SwissGarantie/2023-01-25_BR_SUISSEGARANTIE_Druschfruechte_D.pdf> ;
+    schema:citation
+        document:6c7daa0a-870f-5115-9fd6-80923ce68b8c ,
+        <https://fedlex.data.admin.ch/eli/cc/2013/765/20260101> .
+
+# Schlüssel: document/ams-suisse-garantie-branchenreglement-fisch-v4
+document:4f68f1bf-4010-53fd-8518-9c02be96b4f0 a schema:DigitalDocument ;
+    schema:name "Suisse Garantie Branchenreglement Wildfische und Wildkrebse, Fische und Krebstiere aus Zucht"@de ;
+    schema:description "Dok. Nr. 7.13d, Version 4 vom 23. September 2021, in Kraft ab 1. Januar 2022. Massgebend ist die französische Fassung."@de ;
+    schema:publisher organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
+    schema:version "4" ;
+    schema:datePublished "2021-09-23"^^xsd:date ;
+    schema:temporalCoverage "2022-01-01/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.association-aquaculture.ch/assets/private/downloadFile/Suisse_Garantie_Branchenreglement_Fische_Krebstiere_DE_2022_2022-02-08-114852_wdme.pdf> ;
+    schema:citation
+        document:6c7daa0a-870f-5115-9fd6-80923ce68b8c .
 
 # ==============================================================================
 # SWISSGAP
@@ -717,3 +1153,131 @@ document:d589644b-d832-52eb-a5de-5a872d037b70 a schema:DigitalDocument ;
     schema:url <https://jardinsuisse.ch/documents/5655/Inspektions_und_Zertifizierungskonzept_SwissGAP_Hortikultur_2024_V10_d.pdf> ;
     schema:citation
         document:3156f62d-fdd9-5636-a203-e8d95ae29f19 .
+
+# Schlüssel: document/swissgap-kontrollpunkte-fgk-2026-v1.0
+document:39980db8-e6ff-5c75-b316-041f76ac9612 a schema:DigitalDocument ;
+    schema:name "Übersicht über die Kontrollpunkte in der SwissGAP Version 2026-V1.0 (Früchte, Gemüse, Kartoffeln)"@de ;
+    schema:description "Alle Kontrollpunkte der SwissGAP-Anforderungen für Früchte, Gemüse und Kartoffeln, Version 2026-V1.0, gültig ab 1. Januar 2026: je Punkt Sektor (F, G, K), Stufe (Produktion, Vermarktung), Niveau und Geltung (sektoriell oder gesamtbetrieblich)."@de ;
+    schema:publisher organization:f74498d5-7a3a-5486-9e79-e36ab0ca080a ;
+    schema:version "2026-V1.0" ;
+    schema:temporalCoverage "2026-01-01/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://agrosolution.ch/wp-content/uploads/2025/12/A_3_DEU_Uebersicht-Kontrollpunkte_SGAP_Version-2026-V1.0_Definitiv.pdf> .
+
+# Schlüssel: document/swissgap-inspektions-zertifizierungskonzept-fgk-2026-v1.0
+document:f0908f6c-5907-55a2-8a60-9a5ba4a1021d a schema:DigitalDocument ;
+    schema:name "Inspektions- und Zertifizierungskonzept SwissGAP Früchte, Gemüse und Kartoffeln"@de ;
+    schema:description "Version 2026-V1.0, gültig ab 1. Januar 2026. Definiert Produzent und Vermarkter, die sektorielle Umsetzung, Anerkennung, Inspektion und Zertifizierung."@de ;
+    schema:publisher organization:f74498d5-7a3a-5486-9e79-e36ab0ca080a ;
+    schema:version "2026-V1.0" ;
+    schema:temporalCoverage "2026-01-01/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://agrosolution.ch/wp-content/uploads/2026/04/C_2_DEU_2026_Inspektions-und_Zertifizierungskonzept.pdf> ;
+    schema:citation
+        document:39980db8-e6ff-5c75-b316-041f76ac9612 .
+
+# ==============================================================================
+# DEMETER SCHWEIZ
+# ==============================================================================
+
+# Schlüssel: document/demeter-richtlinien-2026
+document:1bddb2d5-f8c7-56c4-9ec4-d3538689c67a a schema:DigitalDocument ;
+    schema:name "Richtlinien 2026: Erzeugung und Verarbeitung. Schweizer Richtlinie für die Zertifizierung von Demeter, Biodynamisch und damit in Verbindung stehenden Marken"@de ;
+    schema:alternateName "Demeter-Richtlinien 2026"@de ;
+    schema:description "Gültig ab 1. Januar 2026; die Richtlinien 2027 sind publiziert und gelten ab 1. Januar 2027. Den Richtlinien vorgelagert sind die internationalen Demeter-Richtlinien, die Richtlinien der Bio Suisse und die Bio-Verordnung."@de ;
+    schema:publisher organization:592db31e-1035-5c14-8b1b-16f8e793c5e4 ;
+    schema:version "2026" ;
+    schema:datePublished "2026-01-01"^^xsd:date ;
+    schema:temporalCoverage "2026-01-01/2026-12-31" ;
+    schema:inLanguage "de" ;
+    schema:url <https://demeter.ch/wp-content/uploads/2026/02/Richtlinien_Richtliniendok_DemeterCH_2026_DE.pdf> ;
+    schema:citation
+        document:8dda233a-5739-5841-a5e9-1625c3827f5c ,
+        <https://fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20250101> .
+
+# ==============================================================================
+# KAGFREILAND
+# ==============================================================================
+
+# Schlüssel: document/kagfreiland-tierhaltungsrichtlinien-2026
+document:e9991445-d674-56de-8ab5-f78c2c1a6ccf a schema:DigitalDocument ;
+    schema:name "KAGfreiland Tierhaltungsrichtlinien 2026"@de ;
+    schema:description "Ausgabe Dezember 2025 für das Jahr 2026. Setzt die Einhaltung der Tierschutzgesetzgebung, der Tierwohlprogramme BTS und RAUS des Bundes und der Richtlinien von Bio Suisse voraus."@de ;
+    schema:publisher organization:ca4805e6-b23a-5696-95ed-148da444905d ;
+    schema:version "2026" ;
+    schema:datePublished "2025-12-01"^^xsd:date ;
+    schema:temporalCoverage "2026-01-01/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.kagfreiland.ch/media/kag_richtlinien_2026.pdf> ;
+    schema:citation
+        <https://fedlex.data.admin.ch/eli/cc/2008/414/20230901> ,
+        <https://fedlex.data.admin.ch/eli/cc/2008/416/20260201> ,
+        <https://fedlex.data.admin.ch/eli/cc/2013/765/20260101> ,
+        document:8dda233a-5739-5841-a5e9-1625c3827f5c .
+
+# ==============================================================================
+# BRANCHENORGANISATION MILCH
+# ==============================================================================
+
+# Schlüssel: document/bo-milch-bnsm-reglement-v3
+document:d3bac6cf-3820-5a6e-a07e-f9513e9017b7 a schema:DigitalDocument ;
+    schema:name "Branchenstandard Nachhaltige Schweizer Milch: Reglement"@de ;
+    schema:description "Version 3, von der Delegiertenversammlung der BO Milch am 14. April 2023 verabschiedet und sofort in Kraft gesetzt; ersetzt die Version 2 vom 11. Mai 2020. Anhang 3 enthält die Grund- und Zusatzanforderungen an die Milchproduktion."@de ;
+    schema:publisher organization:a710f9a4-3185-5628-98a4-b8fa2ad9e26f ;
+    schema:version "3" ;
+    schema:datePublished "2023-04-14"^^xsd:date ;
+    schema:temporalCoverage "2023-04-14/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.ip-lait.ch/230414_Reglement_BNSM_V3.pdf> ;
+    schema:citation
+        <https://fedlex.data.admin.ch/eli/cc/2013/765/20260101> .
+
+# Schlüssel: document/bo-milch-bnsm-weisungen-produktion-v3
+document:4f33693c-c9a7-58eb-825c-bb5c2ccf527b a schema:DigitalDocument ;
+    schema:name "Branchenstandard Nachhaltige Schweizer Milch: Weisungen und Sanktionen Produktion"@de ;
+    schema:description "Version 3, vom Vorstand der BO Milch am 17. November 2023 genehmigt, in Kraft ab 1. Januar 2024. Präzisiert Nachweis, Kontrolle, Kompensationsmöglichkeiten und Sanktionen zu den Anforderungen des Reglements."@de ;
+    schema:publisher organization:a710f9a4-3185-5628-98a4-b8fa2ad9e26f ;
+    schema:version "3" ;
+    schema:datePublished "2023-11-17"^^xsd:date ;
+    schema:temporalCoverage "2024-01-01/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.ip-lait.ch/231117_Weisungen_Produktion.pdf> ;
+    schema:citation
+        document:d3bac6cf-3820-5a6e-a07e-f9513e9017b7 .
+
+# ==============================================================================
+# HOCHSTAMM SUISSE
+# ==============================================================================
+
+# Schlüssel: document/hochstamm-suisse-richtlinien-2024
+document:c7bfa7f4-fdef-59a7-8275-d04269626cd8 a schema:DigitalDocument ;
+    schema:name "Hochstamm Suisse Richtlinien für die Erzeugung, die Verarbeitung und den Handel von Produkten aus Hochstammobstgärten mit dem Label Hochstamm Suisse"@de ;
+    schema:description "Stand 27. März 2024. Verlangt als Grundanforderung die technischen Mindestanforderungen des ÖLN oder der Richtlinien Suisse Garantie im Obstbau."@de ;
+    schema:publisher organization:6272c5dc-8502-53d6-8fe1-ae6b899ed59a ;
+    schema:version "2024-03-27" ;
+    schema:datePublished "2024-03-27"^^xsd:date ;
+    schema:temporalCoverage "2024-03-27/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.hochstammsuisse.ch/_files/ugd/a98648_a799f7fe89e64ef5becad86fa4407441.pdf> ;
+    schema:citation
+        <https://fedlex.data.admin.ch/eli/cc/2013/765/20260101> ,
+        document:508c4323-cec4-5ce3-b66e-0f3f0f941622 .
+
+# ==============================================================================
+# IG DINKEL
+# ==============================================================================
+
+# Schlüssel: document/ig-dinkel-pflichtenheft-urdinkel-2025-1
+# Das PDF ist ein Bild ohne Textebene.
+document:2cf01b77-22bd-5dfd-8a00-c2862109c813 a schema:DigitalDocument ;
+    schema:name "Pflichtenheft für UrDinkel"@de ;
+    schema:description "Version 2025 I vom 14. August 2025. Mindestanforderung für den Anbau sind die Richtlinien der IP-SUISSE für Getreide; für biologisch angebauten UrDinkel gelten übergeordnet die Richtlinien von Bio Suisse."@de ;
+    schema:publisher organization:dcd85e69-aee6-50b1-bf60-a0a53279ba9a ;
+    schema:version "2025 I" ;
+    schema:datePublished "2025-08-14"^^xsd:date ;
+    schema:temporalCoverage "2025-08-14/.." ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.urdinkel.ch/documents/12834/80863/Pflichtenheft+f%C3%BCr+UrDinkel/5eba2c2d-0cdd-4bd4-a6a0-d0c503af87ae> ;
+    schema:citation
+        document:db85c607-7e51-56c7-b14f-48bfe508fb9d ,
+        document:8dda233a-5739-5841-a5e9-1625c3827f5c .

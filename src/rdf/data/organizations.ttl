@@ -2,15 +2,16 @@
 # ORGANISATIONEN
 # ==============================================================================
 #
-# Herausgeberinnen von Kontrollpunkten im landwirtschaftlichen Kontrollwesen:
-# die drei Bundesämter, deren Kontrollrubriken in Acontrol geführt werden, und
-# die Label-Organisationen, deren Kontrollpunkte auf Agricheck/LINDAS
-# publiziert sind (Bereich «Labels»).
+# Herausgeberinnen von Kontrollpunkten und Trägerinnen von Programmen im
+# landwirtschaftlichen Kontrollwesen: die drei Bundesämter, deren
+# Kontrollrubriken in Acontrol geführt werden, die Label-Organisationen, deren
+# Kontrollpunkte auf Agricheck/LINDAS publiziert sind (Bereich «Labels»), und
+# weitere Trägerinnen der Programme in programs.ttl.
 #
 # Identität: Jede Organisation hat eine UID (Unternehmens-Identifikationsnummer,
 # UIDG SR 431.03). Das UID-Register des BFS (https://www.uid.admin.ch) ist die
 # Single Source of Truth für Name, Adresse und Rechtsform; die Angaben sind von
-# dort übernommen (Stand 10.11.2026). Mehrsprachige Namen, Kurznamen und
+# dort übernommen (Stand 10.11.2026; weitere Trägerinnen: Stand 3.12.2026). Mehrsprachige Namen, Kurznamen und
 # Verweise auf andere Register kommen hinzu.
 #
 # IRI: https://agriculture.ld.admin.ch/inspections/organization/{uuid}
@@ -222,3 +223,94 @@ organization:f74498d5-7a3a-5486-9e79-e36ab0ca080a a schema:Organization ;
         schema:addressCountry "CH"
     ] ;
     schema:url <https://www.swissgap.ch/> .
+
+# ==============================================================================
+# WEITERE TRÄGERINNEN VON PROGRAMMEN
+# ==============================================================================
+
+organization:592db31e-1035-5c14-8b1b-16f8e793c5e4 a schema:Organization ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "UID" ;
+        schema:value "CHE-104.366.481"
+    ] ;
+    schema:legalName "Demeter Schweiz - Verein für biologisch-dynamische Landwirtschaft, assoziatives Wirtschaftsleben und menschengerechte Ernährungskultur"@de ;
+    schema:name "Demeter Schweiz"@de ;
+    schema:address [
+        a schema:PostalAddress ;
+        schema:streetAddress "Krummackerweg 9" ;
+        schema:postalCode "4600" ;
+        schema:addressLocality "Olten" ;
+        schema:addressCountry "CH"
+    ] ;
+    schema:url <https://demeter.ch/> .
+
+organization:ca4805e6-b23a-5696-95ed-148da444905d a schema:Organization ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "UID" ;
+        schema:value "CHE-364.288.472"
+    ] ;
+    schema:legalName "KAGfreiland"@de ;
+    schema:name "KAGfreiland"@de, "KAGfreiland"@fr, "KAGfreiland"@it ;
+    schema:address [
+        a schema:PostalAddress ;
+        schema:streetAddress "Bachmattweg 18" ;
+        schema:postalCode "5000" ;
+        schema:addressLocality "Aarau" ;
+        schema:addressCountry "CH"
+    ] ;
+    schema:url <https://www.kagfreiland.ch/> .
+
+organization:a710f9a4-3185-5628-98a4-b8fa2ad9e26f a schema:Organization ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "UID" ;
+        schema:value "CHE-173.828.314"
+    ] ;
+    schema:legalName "Branchenorganisation Milch (BO Milch)"@de,
+        "Interprofession du lait (IP lait)"@fr ;
+    schema:name "Branchenorganisation Milch"@de, "Interprofession du lait"@fr ;
+    schema:alternateName "BO Milch"@de, "IP Lait"@fr ;
+    schema:address [
+        a schema:PostalAddress ;
+        schema:streetAddress "Laubeggstrasse 68" ;
+        schema:postalCode "3006" ;
+        schema:addressLocality "Bern" ;
+        schema:addressCountry "CH"
+    ] ;
+    schema:url <https://www.ip-lait.ch/> .
+
+organization:6272c5dc-8502-53d6-8fe1-ae6b899ed59a a schema:Organization ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "UID" ;
+        schema:value "CHE-381.304.942"
+    ] ;
+    schema:legalName "Verein Hochstamm Suisse"@de ;
+    schema:name "Hochstamm Suisse"@de, "Hochstamm Suisse"@fr, "Hochstamm Suisse"@it ;
+    schema:address [
+        a schema:PostalAddress ;
+        schema:streetAddress "Dornacherstrasse 192" ;
+        schema:postalCode "4053" ;
+        schema:addressLocality "Basel" ;
+        schema:addressCountry "CH"
+    ] ;
+    schema:url <https://www.hochstammsuisse.ch/> .
+
+organization:dcd85e69-aee6-50b1-bf60-a0a53279ba9a a schema:Organization ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "UID" ;
+        schema:value "CHE-108.481.514"
+    ] ;
+    schema:legalName "Schweizerische Interessengemeinschaft zur Förderung des Dinkels aus den angestammten Gebieten"@de ;
+    schema:name "IG Dinkel"@de ;
+    schema:address [
+        a schema:PostalAddress ;
+        schema:streetAddress "Bäregg 830" ;
+        schema:postalCode "3552" ;
+        schema:addressLocality "Bärau" ;
+        schema:addressCountry "CH"
+    ] ;
+    schema:url <https://www.urdinkel.ch/> .
