@@ -9,17 +9,10 @@
 # IRI: UUIDv5 (namespace URL) of "<document IRI>#<section>". The text is quoted
 # from the PDF of 10 September 2024; omissions are marked with […].
 
-@prefix checklist:       <https://agriculture.ld.admin.ch/inspections/checklist/> .
-@prefix condition:       <https://agriculture.ld.admin.ch/inspections/condition/> .
 @prefix document:        <https://agriculture.ld.admin.ch/inspections/document/> .
-@prefix inspectionpoint: <https://agriculture.ld.admin.ch/inspections/inspection-point/> .
-@prefix organization:    <https://agriculture.ld.admin.ch/inspections/organization/> .
 @prefix passage:         <https://agriculture.ld.admin.ch/inspections/passage/> .
-@prefix program:         <https://agriculture.ld.admin.ch/inspections/program/> .
 @prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
-@prefix prov:            <http://www.w3.org/ns/prov#> .
 @prefix schema:          <http://schema.org/> .
-@prefix xsd:             <http://www.w3.org/2001/XMLSchema#> .
 
 passage:0ba0137a-92bf-53ea-b2c1-aebd1538efd5 a eCH-0264:Passage ;
     schema:name "Kap. 2.4 Bst. f Reglement Natura-Beef"@de ;
