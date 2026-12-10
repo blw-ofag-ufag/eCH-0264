@@ -1,6 +1,6 @@
 # Conditions
 
-This folder contains the conditions (German: *Auflagen*, class `eCH-0264:Condition`), bundled by program: one Turtle file per program, e.g. `gmf.ttl` for the grassland-based milk and meat production program (GMF).
+This folder contains the conditions (German: _Auflagen_, class `eCH-0264:Condition`).
 
 A condition is a single requirement a farm has to meet. It is derived from one or more passages of a source text (ordinance, directive, label guideline) and applies to one or more programs. Inspection points check conditions.
 
@@ -12,53 +12,55 @@ Inspection point ── checks ─┘
 
 ## How to phrase a condition
 
-A condition is a **verifiable statement about a target state**, like an acceptance criterion. During an inspection it is either **fulfilled or not fulfilled**, nothing in between. Conditions are written in German (`@de`); translations may be added later.
+A condition is a **verifiable statement about a target state**, like an acceptance criterion. If examined during an inspection, it is either **fulfilled or not fulfilled**, nothing in between.
 
-### 1. Statement, not instruction
+### Statement, not instruction
 
-The condition describes how things are when everything is in order. Use the **indicative present tense**, usually the stative passive (*Zustandspassiv*), with **no addressee**.
+The condition describes how things are when everything is in order. Use the **indicative present tense**, usually the stative passive (_Zustandspassiv_), with **no addressee**.
 
-| Good | Not like this |
-|---|---|
-| Die Futterbilanz ist für das Beitragsjahr erstellt. | Futterbilanz jährlich erstellen. |
+| Good                                                | Not like this                                        |
+|:----------------------------------------------------|:-----------------------------------------------------|
+| Die Futterbilanz ist für das Beitragsjahr erstellt. | Futterbilanz jährlich erstellen.                     |
 | Die Futterbilanz ist für das Beitragsjahr erstellt. | Der Bewirtschafter muss eine Futterbilanz erstellen. |
-| Die Futterbilanz ist für das Beitragsjahr erstellt. | Ist die Futterbilanz erstellt? |
+| Die Futterbilanz ist für das Beitragsjahr erstellt. | Ist die Futterbilanz erstellt?                       |
 
-### 2. One fact per condition
+### One fact per condition
 
-Each condition checks exactly one thing. Where the source text combines two duties, create two conditions. «Die Futterbilanz ist erstellt und sechs Jahre aufbewahrt» becomes:
+Each condition checks exactly one thing. Where the source text combines two duties, create two conditions. _"Die Futterbilanz ist erstellt und sechs Jahre aufbewahrt"_ becomes:
 
-- Die Futterbilanz ist für das Beitragsjahr erstellt.
-- Die abgeschlossenen Futterbilanzen der letzten sechs Jahre sind aufbewahrt.
+> - _"Die Futterbilanz ist für das Beitragsjahr erstellt."_
+> - _"Die abgeschlossenen Futterbilanzen der letzten sechs Jahre sind aufbewahrt."_
 
 Bundling happens at the level of inspection points, not conditions.
 
-### 3. Measurable
+### Measurable
 
-Thresholds, deadlines, quantities and reference values belong in the condition itself: «mindestens 90 Prozent der Trockensubstanz», «während sechs Jahren», «höchstens 25 Dezitonnen TS pro Hektare». Vague terms such as «angemessen» or «ausreichend» are only kept if the source text gives nothing more precise.
+Thresholds, deadlines, quantities and reference values belong in the condition itself: "mindestens 90 Prozent der Trockensubstanz", "während sechs Jahren", "höchstens 25 Dezitonnen TS pro Hektare". Vague terms such as "angemessen" or "ausreichend" are only kept if the source text gives nothing more precise.
 
-### 4. Understandable without context
+### Understandable without context
 
-The condition must be understandable without reading the passage. Resolve references such as «nach Absatz 1» or «gemäss Ziffer 1.1.3», or replace them with the term they refer to. Spell out abbreviations on first use within a condition, unless they are common in the domain (TS, GVE, ÖLN).
+The condition must be understandable without reading the passage. Resolve references such as "nach Absatz 1" or "gemäss Ziffer 1.1.3", or replace them with the term they refer to. Spell out abbreviations on first use within a condition, unless they are common in the domain (TS, GVE, ÖLN).
 
-### 5. Conditions first
+Conditions must be generally understandable for an average Swiss farmer.
+
+### Conditions first
 
 If a condition only applies in certain cases, state that case at the beginning of the sentence:
 
-- «Im Berggebiet besteht die Jahresration zu mindestens 85 Prozent der TS aus Wiesen- und Weidefutter.»
-- «Auf Betrieben, die nicht ausschliesslich betriebseigenes Wiesen- und Weidefutter verfüttern, ist die Futterbilanz für das Beitragsjahr erstellt.»
+> - _"Im Berggebiet besteht die Jahresration zu mindestens 85 Prozent der TS aus Wiesen- und Weidefutter."_
+> - _"Auf Betrieben, die nicht ausschliesslich betriebseigenes Wiesen- und Weidefutter verfüttern, ist die Futterbilanz für das Beitragsjahr erstellt."_
 
 If the case does not apply to a farm, the condition is "not applicable" in the inspection.
 
-### 6. Prohibitions as a state
+### Prohibitions as a state
 
-Prohibitions are also phrased as a state that can be fulfilled: «Es wird kein Soja verfüttert.», not «Soja verfüttern ist verboten.»
+Prohibitions are also phrased as a state that can be fulfilled: _"Es wird kein Soja verfüttert."_, not _"Soja verfüttern ist verboten."_
 
-### 7. What is not a condition
+### What is not a condition
 
-- **Definitions**, e.g. «Als Wiesen- und Weidefutter gilt …». They clarify terms and are listed as passages of the conditions that use the term.
-- **Rules addressed to authorities or inspection bodies**, e.g. «Die abgeschlossene Futterbilanz ist im Rahmen der Kontrolle der Suisse-Bilanz zu überprüfen.» A condition for the farm may follow from them, e.g. «Die Angaben in der Futterbilanz stimmen mit jenen in der Suisse-Bilanz überein.»
-- **Rules for calculating payments**, e.g. «Der Beitrag wird pro Hektare Grünfläche ausgerichtet.»
+- **Definitions**, e.g. "Als Wiesen- und Weidefutter gilt [...]". They clarify terms and are listed as passages of the conditions that use the term.
+- **Rules addressed to authorities or inspection bodies**, e.g. "Die abgeschlossene Futterbilanz ist im Rahmen der Kontrolle der Suisse-Bilanz zu überprüfen." A condition for the farm may follow from them, e.g. "Die Angaben in der Futterbilanz stimmen mit jenen in der Suisse-Bilanz überein."
+- **Rules for calculating payments**, e.g. "Der Beitrag wird pro Hektare Grünfläche ausgerichtet."
 
 ## How to record a condition
 
@@ -81,13 +83,13 @@ condition:2ec08e01-78bd-5197-8aa0-4f7488146d17 a eCH-0264:Condition ;
     schema:name "Auf Betrieben, die nicht ausschliesslich betriebseigenes Wiesen- und Weidefutter verfüttern, ist die Futterbilanz für das Beitragsjahr erstellt."@de ;
     prov:wasDerivedFrom passage:65e43834-f595-54d0-adaa-18a67bc484cc ,   # Anhang 5 Ziff. 3.1 DZV
         passage:7428bcfc-1321-5fc7-ae9b-63075f0f7486 ;                   # Anhang 5 Ziff. 3.4 DZV
-    eCH-0264:appliesTo program:2d53c282-a809-5af4-82db-f989aada3014 .   # GMF
+    eCH-0264:appliesTo program:2d53c282-a809-5af4-82db-f989aada3014 .    # GMF
 ```
 
 ## Review checklist
 
 - [ ] Can the condition be answered unambiguously with "fulfilled" or "not fulfilled" during an inspection?
-- [ ] Is it a statement in the present tense, without «muss», «soll» and without an addressee?
+- [ ] Is it a statement in the present tense, without _"muss"_, _"soll"_ and without an addressee?
 - [ ] Does it contain exactly one fact?
 - [ ] Are numbers, deadlines and reference values in the text?
 - [ ] Is it understandable without reading the passage?
