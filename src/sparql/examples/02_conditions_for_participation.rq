@@ -1,0 +1,17 @@
+# Which conditions and inspection points apply to a farm taking part in Natura-Beef?
+# Conditions are inherited from parent programs (dcterms:isPartOf) and required
+# programs (dcterms:requires), e.g. from the GMF.
+PREFIX eCH-0264: <https://agriculture.ld.admin.ch/eCH-0264/1/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX schema: <http://schema.org/>
+
+SELECT ?program ?condition ?inspectionPoint
+WHERE {
+  ?participation a eCH-0264:Program ; schema:name "Natura-Beef"@de .
+  ?participation (dcterms:isPartOf|dcterms:requires)* ?p .
+  ?c eCH-0264:appliesTo ?p ; schema:name ?condition .
+  ?p schema:name ?program .
+  OPTIONAL { ?ip eCH-0264:checks ?c ; schema:name ?inspectionPoint FILTER(lang(?inspectionPoint) = "de") }
+  FILTER(lang(?condition) = "de" && lang(?program) = "de")
+}
+ORDER BY ?program ?condition

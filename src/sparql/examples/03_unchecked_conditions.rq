@@ -1,0 +1,10 @@
+# Which conditions are not checked by any inspection point?
+PREFIX eCH-0264: <https://agriculture.ld.admin.ch/eCH-0264/1/>
+PREFIX schema: <http://schema.org/>
+
+SELECT ?condition
+WHERE {
+  ?c a eCH-0264:Condition ; schema:name ?condition .
+  FILTER NOT EXISTS { ?ip eCH-0264:checks ?c }
+  FILTER(lang(?condition) = "de")
+}

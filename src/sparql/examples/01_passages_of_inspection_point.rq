@@ -1,0 +1,15 @@
+# Which passages justify the inspection point «Ausgeglichene Futterbilanz»?
+PREFIX eCH-0264: <https://agriculture.ld.admin.ch/eCH-0264/1/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX schema: <http://schema.org/>
+
+SELECT ?condition ?citation ?wording
+WHERE {
+  ?point a eCH-0264:InspectionPoint ; schema:name "Ausgeglichene Futterbilanz"@de ;
+         eCH-0264:checks ?c .
+  ?c schema:name ?condition ; prov:wasDerivedFrom ?p .
+  ?p schema:name ?citation .
+  OPTIONAL { ?p schema:text ?wording FILTER(lang(?wording) = "de") }
+  FILTER(lang(?condition) = "de" && lang(?citation) = "de")
+}
+ORDER BY ?condition ?citation
