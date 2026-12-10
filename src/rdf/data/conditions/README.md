@@ -1,6 +1,6 @@
 # Conditions
 
-This folder contains the conditions (German: _Auflagen_, class `eCH-0264:Condition`).
+This folder contains the conditions (German: _Anforderungen_, class `eCH-0264:Condition`).
 
 A condition is a single requirement a farm has to meet. It is derived from one or more passages of a source text (ordinance, directive, label guideline) and applies to one or more programs. Inspection points check conditions.
 
