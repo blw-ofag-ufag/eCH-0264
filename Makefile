@@ -26,7 +26,7 @@ JAVA17             := $(VENV_JAVA_DIR)/jdk-17.0.2/bin/java
 
 # Inputs
 ONTO             := $(wildcard src/rdf/ontology/*.owl.ttl)
-DATA             := $(wildcard src/rdf/data/*.ttl)
+DATA             := $(wildcard src/rdf/data/*.ttl) $(wildcard src/rdf/data/*/*.ttl)
 SHAPES           := src/rdf/shapes/model.shacl.ttl
 METADATA         := src/rdf/metadata.ttl
 PREFIXES         := src/rdf/prefixes.ttl
@@ -144,6 +144,7 @@ $(RDF_DIR) $(LOG_DIR) $(IMG_DIR) $(BUILD_DIR):
 $(FETCHED_DATA): $(PIPELINE_SCRIPTS) $(PREFIXES) src/python/utils/turtle_serializer.py | $(RDF_DIR) $(LOG_DIR) $(VENV)/.requirements-installed.stamp
 	@printf "$(BOLD)[*] Running data integration pipelines...$(NC)\n"
 	@printf "$(GREY)"; \
+	rm -f $(FETCHED_DATA); \
 	if [ -n "$(PIPELINE_SCRIPTS)" ]; then \
 		for script in $(PIPELINE_SCRIPTS); do \
 			echo "Executing $$script..."; \

@@ -1,92 +1,91 @@
 # ==============================================================================
-# PROGRAMME
+# PROGRAMS
 # ==============================================================================
 #
-# Programme, an denen sich ein Landwirtschaftsbetrieb in der Schweiz beteiligen
-# kann: öffentlich-rechtliche Programme (Direktzahlungsarten und verwandte
-# Beiträge des Bundes) und privatrechtliche Programme (Labels und
-# Branchenstandards). Ein Programm ist der Geltungsbereich von Anforderungen
-# und Kontrollpunkten: Die Datei ist die Grundlage, um Anforderungen und
-# Kontrollpunkte später nach Programm zu filtern.
+# Programs a farm in Switzerland can take part in: public-law programs (types of
+# direct payments and related federal contributions) and private-law programs
+# (labels and industry standards). A program is the scope of conditions and
+# inspection points: this file is the basis for filtering conditions and
+# inspection points by program.
 #
-# NICHT enthalten: die gesetzlichen Mindestanforderungen (Tierschutz,
-# Gewässerschutz, Lebensmittelsicherheit usw.). Sie gelten ohne Teilnahme für
-# alle Betriebe und sind darum keine Programme.
+# NOT included: the statutory minimum requirements (animal welfare, water
+# protection, food safety etc.). They apply to all farms without participation
+# and are therefore not programs.
 #
-# Bewusst NICHT erfasst (Stand 3.12.2026):
-#   - kantonale Programme und die einzelnen kantonalen Projekte (Vernetzung,
-#     Landschaftsqualität, regionale Biodiversität, Ressourcen- und
-#     Gewässerschutzprojekte) sowie die einzelnen GUB/GGA-Pflichtenhefte;
-#     dafür stehen Sammelknoten.
-#   - Programme des Detailhandels und der Vermarkter ohne eigenes, öffentlich
-#     versioniertes Regelwerk oder mit Regelwerk nur als Webseite: Coop
-#     Naturafarm (Basisstandards, Poulet, Eier), Silvestri, Swiss Quality
-#     Veal, Fidelio, Agri Natura, Limousin Regional, SwissDexters, die
-#     Programme der Geflügelintegrationen, Lidl Terra Natura.
-#   - VITISWISS («Nachhaltiger Schweizer Wein»): Pflichtenheft vorhanden, aber
-#     keine UID der Trägerin im UID-Register gefunden.
-#   - einzelne Tierkategorien nach Art. 73 DZV (unterhalb der Tiergattungen).
+# Deliberately NOT recorded (as of 3.12.2026):
+#   - cantonal programs and individual cantonal projects (networking, landscape
+#     quality, regional biodiversity, resource and water protection projects)
+#     and the individual PDO/PGI specifications; collective nodes stand for them.
+#   - programs of retailers and marketers without their own publicly versioned
+#     rule set, or with rules only as a web page: Coop Naturafarm (base
+#     standards, chicken, eggs), Silvestri, Swiss Quality Veal, Fidelio, Agri
+#     Natura, Limousin Regional, SwissDexters, the programs of the poultry
+#     integrators, Lidl Terra Natura.
+#   - VITISWISS («Nachhaltiger Schweizer Wein»): specification available, but no
+#     UID of the provider found in the UID register.
+#   - individual animal categories under Art. 73 DZV (below the animal genera).
 #
-# Pflege: Die Programme zeigen auf die am Stichtag geltende Fassung ihres
-# Dokuments. Bei einer neuen Fassung (DZV jährlich, Label-Richtlinien meist
-# jährlich) sind rdfs:isDefinedBy und schema:citation nachzuführen; die IRI
-# des Programms bleibt.
+# Maintenance: programs point to the version of their document in force on the
+# reference date. When a new version is published (DZV yearly, label guidelines
+# mostly yearly), rdfs:isDefinedBy and schema:citation must be updated; the IRI
+# of the program stays.
 #
 # ------------------------------------------------------------------------------
-# MODELL
+# MODEL
 # ------------------------------------------------------------------------------
 #
-# Klasse eCH-0264:Program (Entwurf, siehe Issue #24; noch ohne Shape).
-# IRI: https://agriculture.ld.admin.ch/inspections/program/{uuid}. Die IRI
-# trägt keine Bedeutung: Ein Programm behält sie, wenn es umbenannt oder in
-# der Hierarchie umgehängt wird.
+# Class eCH-0264:Program (draft, see issue #24; no shape yet).
+# IRI: https://agriculture.ld.admin.ch/inspections/program/{uuid}. The IRI
+# carries no meaning: a program keeps it when it is renamed or moved in the
+# hierarchy.
 #
-#   schema:name               Offizielle Bezeichnung (de, fr, it gemäss Erlass oder Regelwerk)
-#   schema:alternateName      Kurzname oder Abkürzung
-#   schema:description        Was das Programm ist und was es besonders macht
-#   schema:identifier         Code in einer fremden Codeliste, heute: «Direktzahlungsprogramme»
-#                             des BLW auf i14y (BLW_CD_DZ_PROG, Version 1.0.1)
-#   dcterms:isPartOf          Übergeordnetes Programm (genau eines, ausser bei den zwei Wurzeln)
-#   schema:provider           Trägerin: Organisation aus organizations.ttl
-#   rdfs:isDefinedBy          Definierendes Dokument aus documents.ttl, in der geltenden Fassung
-#   schema:citation           Fundstelle im definierenden Dokument als Text, z. B. «Art. 75a DZV»; mit Angabe
-#                             der Fassung, wenn sie nicht im geltenden Recht steht
-#   dcterms:requires          Vorausgesetztes Programm (alle müssen erfüllt sein)
-#   eCH-0264:requiresOneOf    Liste von Programmen, von denen mindestens eines erfüllt sein muss;
-#                             pro Alternativengruppe ein Tripel mit einer RDF-Liste
-#   eCH-0264:fulfils          Programm, dessen Anforderungen mit der Teilnahme als erfüllt gelten (eingeschlossen
-#                             oder von dessen Trägerin als gleichwertig anerkannt). Wer ein Programm voraussetzt,
-#                             akzeptiert auch jedes Programm, das es erfüllt.
-#   eCH-0264:excludes         Programm, das nicht gleichzeitig für dasselbe Objekt (Fläche,
-#                             Tierkategorie, Massnahme) beansprucht werden kann; symmetrisch
-#   dcterms:replaces / dcterms:isReplacedBy   Ablösung eines Programms durch ein anderes
-#   schema:validFrom / schema:validThrough    Rechtliche Gültigkeit, nur wo aus dem Dokument belegt
-#   schema:url                Informationsseite der Trägerin
+#   schema:name               Official name (de, fr, it as in the act or rule set)
+#   schema:alternateName      Short name or abbreviation
+#   schema:description        What the program is and what is special about it
+#   schema:identifier         Code in an external code list, currently the FOAG list
+#                             «Direktzahlungsprogramme» on i14y (BLW_CD_DZ_PROG, version 1.0.1)
+#   dcterms:isPartOf          Parent program (exactly one, except for the two roots)
+#   schema:provider           Provider: organisation from organizations.ttl
+#   rdfs:isDefinedBy          Defining document from documents.ttl, in the version in force
+#   schema:citation           Location in the defining document as text, e.g. «Art. 75a DZV»;
+#                             with the version if it is not in the law currently in force
+#   dcterms:requires          Prerequisite program (all must be fulfilled)
+#   eCH-0264:requiresOneOf    List of programs of which at least one must be fulfilled;
+#                             one triple with an RDF list per group of alternatives
+#   eCH-0264:fulfils          Program whose requirements are deemed fulfilled by taking part
+#                             (included, or recognised as equivalent by its provider). Whoever
+#                             requires a program also accepts every program that fulfils it.
+#   eCH-0264:excludes         Program that cannot be claimed for the same object (area,
+#                             animal category, measure) at the same time; symmetric
+#   dcterms:replaces / dcterms:isReplacedBy   One program replaced by another
+#   schema:validFrom / schema:validThrough    Legal validity, only where documented
+#   schema:url                Information page of the provider
 #
-# eCH-0264:Program und die drei Properties requiresOneOf, fulfils und excludes sind Entwürfe und im
-# Datenmodell (model.shacl.ttl) noch nicht deklariert. Status der Teilnahme (z. B. Umstellung) gehört
-# zur Teilnahme eines Betriebs, nicht zu den Programmen. Stand der Daten: 3.12.2026.
+# eCH-0264:Program and the properties requiresOneOf, fulfils and excludes are drafts
+# and not yet declared in the data model (model.shacl.ttl). The status of participation
+# (e.g. conversion) belongs to a farm's participation, not to the programs.
+# Data as of 3.12.2026.
 #
-# Zwei Beziehungen sind auseinanderzuhalten:
+# Two relations must be kept apart:
 #
-#   dcterms:isPartOf  ordnet ein. «Tierwohlbeiträge» umfasst BTS, RAUS und Weide; ein Betrieb
-#                     meldet sich für die Blätter an, nicht für die Gruppe. Was für die Gruppe
-#                     gilt (Fundstelle, Voraussetzung), gilt für alle Programme darunter.
-#   dcterms:requires  setzt voraus. Wer am Programm teilnimmt, muss auch die Anforderungen des
-#                     vorausgesetzten Programms erfüllen, ohne dass dieses Teil davon ist.
+#   dcterms:isPartOf  classifies. «Tierwohlbeiträge» comprises BTS, RAUS and pasture; a farm
+#                     registers for the leaves, not the group. What applies to the group
+#                     (location, prerequisite) applies to all programs below it.
+#   dcterms:requires  presupposes. Whoever takes part in the program must also meet the
+#                     requirements of the required program, which is not part of it.
 #
-# Daraus folgen die zwei typischen Abfragen:
+# This leads to the two typical queries:
 #
-#   Alles UNTERHALB eines Programms (z. B. alle Kontrollpunkte der Tierwohlbeiträge):
+#   Everything BELOW a program (e.g. all inspection points of the animal welfare contributions):
 #       ?p dcterms:isPartOf* program:X .
-#   Alles, was bei der TEILNAHME an einem Programm gilt (eigene Anforderungen, jene der
-#   übergeordneten Gruppen und jene aller vorausgesetzten Programme):
+#   Everything that applies when TAKING PART in a program (own requirements, those of the
+#   parent groups and those of all required programs):
 #       program:X (dcterms:isPartOf|dcterms:requires)* ?p .
-#   Für eCH-0264:requiresOneOf entscheidet der Betrieb, welche Alternative gilt:
+#   For eCH-0264:requiresOneOf the farm decides which alternative applies:
 #       program:X eCH-0264:requiresOneOf/rdf:rest*/rdf:first ?alternative .
 #
 # ------------------------------------------------------------------------------
-# ÜBERSICHT (obere Stufen)
+# OVERVIEW (upper levels)
 # ------------------------------------------------------------------------------
 #
 #   Öffentlich-rechtliche Programme
@@ -94,20 +93,20 @@
 #       └ Ökologischer Leistungsnachweis
 #       └ Bewirtschaftungsanforderungen für die Sömmerung und das Sömmerungsgebiet
 #       └ Kulturlandschaftsbeiträge
-#         └ … (6 Unterprogramme)
+#         └ … (6 sub-programs)
 #       └ Versorgungssicherheitsbeiträge
-#         └ … (3 Unterprogramme)
+#         └ … (3 sub-programs)
 #       └ Biodiversitätsbeitrag
-#         └ … (4 Unterprogramme)
+#         └ … (4 sub-programs)
 #       └ Produktionssystembeiträge
-#         └ … (8 Unterprogramme)
+#         └ … (8 sub-programs)
 #       └ Beitrag für regionale Biodiversität und Landschaftsqualität
-#       └ Landschaftsqualitätsbeitrag [bis 2027]
-#       └ Beitrag für die stickstoffreduzierte Phasenfütterung von Schweinen [bis 2026]
+#       └ Landschaftsqualitätsbeitrag [until 2027]
+#       └ Beitrag für die stickstoffreduzierte Phasenfütterung von Schweinen [until 2026]
 #       └ Übergangsbeitrag
 #     └ Einzelkulturbeiträge und Getreidezulage
 #       └ Einzelkulturbeitrag
-#         └ … (6 Unterprogramme)
+#         └ … (6 sub-programs)
 #       └ Getreidezulage
 #     └ Beitrag für die In-situ-Erhaltung von Futterpflanzen
 #       └ In-situ-Erhaltung: Fromentalwiese
@@ -131,14 +130,14 @@
 #     └ IP-SUISSE
 #       └ IP-SUISSE Grundanforderungen (Stufe 1)
 #       └ IP-SUISSE Gesamtbetriebliche Labelanforderungen (Stufe 2a)
-#         └ … (2 Unterprogramme)
+#         └ … (2 sub-programs)
 #       └ IP-SUISSE Programmspezifische Labelanforderungen (Stufe 2b)
-#         └ … (2 Unterprogramme)
+#         └ … (2 sub-programs)
 #     └ Markenprogramme von Mutterkuh Schweiz
 #       └ Natura-Beef, Natura-Veal und Natura-Tiere
-#         └ … (3 Unterprogramme)
+#         └ … (3 sub-programs)
 #       └ Premium-Beef, Naturafarm Auslaufrind und SwissPrimBeef
-#         └ … (3 Unterprogramme)
+#         └ … (3 sub-programs)
 #       └ Naturafarm Weiderind
 #       └ Bio Weide-Beef
 #     └ QM-Schweizer Fleisch
@@ -159,7 +158,7 @@
 #       └ Suisse Garantie Fische und Krebstiere
 #     └ SwissGAP
 #       └ SwissGAP Früchte, Gemüse, Kartoffeln (Stufe Produktion)
-#         └ … (3 Unterprogramme)
+#         └ … (3 sub-programs)
 #       └ SwissGAP Hortikultur
 #     └ Branchenstandard Nachhaltige Schweizer Milch
 #     └ Hochstamm Suisse
@@ -178,7 +177,7 @@
 
 
 # ==============================================================================
-# ÖFFENTLICH-RECHTLICHE PROGRAMME
+# PUBLIC-LAW PROGRAMS
 # ==============================================================================
 
 program:e53abb2c-7d51-5672-b34f-fd041ea728a6 a eCH-0264:Program ;
@@ -189,7 +188,7 @@ program:e53abb2c-7d51-5672-b34f-fd041ea728a6 a eCH-0264:Program ;
 
 
 # ==============================================================================
-# DIREKTZAHLUNGEN (DZV, SR 910.13)
+# DIRECT PAYMENTS (DZV, SR 910.13)
 # ==============================================================================
 
 program:676c957e-d871-5f90-a85e-3eedda01910a a eCH-0264:Program ;
@@ -1255,7 +1254,7 @@ program:5d7ebab4-519f-5ad8-947d-acf7333f6f51 a eCH-0264:Program ;
 
 
 # ==============================================================================
-# EINZELKULTURBEITRÄGE (EKBV, SR 910.17)
+# INDIVIDUAL CROP CONTRIBUTIONS (EKBV, SR 910.17)
 # ==============================================================================
 
 program:64f06f42-ed80-53ab-af18-dccbba0fa686 a eCH-0264:Program ;
@@ -1369,7 +1368,7 @@ program:8b19a510-0fea-5ef7-8a4c-b1eb82a996d0 a eCH-0264:Program ;
 
 
 # ==============================================================================
-# IN-SITU-ERHALTUNG (PGRELV, SR 916.181)
+# IN-SITU CONSERVATION (PGRELV, SR 916.181)
 # ==============================================================================
 
 program:4ef49282-3864-5274-a33a-948e72002a3b a eCH-0264:Program ;
@@ -1490,7 +1489,7 @@ program:5584149d-11df-57c0-9d67-0ba9084cc657 a eCH-0264:Program ;
 
 
 # ==============================================================================
-# WEITERE ÖFFENTLICH-RECHTLICHE PROGRAMME
+# FURTHER PUBLIC-LAW PROGRAMS
 # ==============================================================================
 
 program:088cecef-7c9a-5a29-a126-df76c5cbe3fa a eCH-0264:Program ;
@@ -1560,7 +1559,7 @@ program:0d3dfb38-9016-5b81-9f4e-05999fbd14ae a eCH-0264:Program ;
 
 
 # ==============================================================================
-# PRIVATRECHTLICHE PROGRAMME
+# PRIVATE-LAW PROGRAMS
 # ==============================================================================
 
 program:629821b9-cc20-534f-8233-7ca2f41cb3b3 a eCH-0264:Program ;
@@ -2418,7 +2417,7 @@ program:9c9dc475-bb84-5783-a366-55b4083377a6 a eCH-0264:Program ;
 
 
 # ==============================================================================
-# WEITERE PRIVATRECHTLICHE PROGRAMME
+# FURTHER PRIVATE-LAW PROGRAMS
 # ==============================================================================
 
 program:26f89d9d-fb47-57e7-b0ce-0d374c69bef2 a eCH-0264:Program ;

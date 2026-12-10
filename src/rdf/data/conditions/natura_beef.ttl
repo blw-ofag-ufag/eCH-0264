@@ -1,0 +1,54 @@
+# ==============================================================================
+# CONDITIONS: NATURA-BEEF, NATURA-VEAL AND NATURA-TIERE (MUTTERKUH SCHWEIZ)
+# ==============================================================================
+#
+# Conditions of the production regulation of 10 September 2024 that go beyond
+# the programs required by Natura-Beef (ÖLN, BTS, RAUS, GMF). Those conditions
+# are inherited via dcterms:requires and are not repeated here; where the
+# regulation restates a public-law condition (e.g. the exercise journal), the
+# existing condition cites the regulation as an additional source.
+#
+# Pilot scope: exercise, drinking water and feeding (chapter 2.4 let. f, h, i).
+
+@prefix checklist:       <https://agriculture.ld.admin.ch/inspections/checklist/> .
+@prefix condition:       <https://agriculture.ld.admin.ch/inspections/condition/> .
+@prefix document:        <https://agriculture.ld.admin.ch/inspections/document/> .
+@prefix inspectionpoint: <https://agriculture.ld.admin.ch/inspections/inspection-point/> .
+@prefix organization:    <https://agriculture.ld.admin.ch/inspections/organization/> .
+@prefix passage:         <https://agriculture.ld.admin.ch/inspections/passage/> .
+@prefix program:         <https://agriculture.ld.admin.ch/inspections/program/> .
+@prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
+@prefix prov:            <http://www.w3.org/ns/prov#> .
+@prefix schema:          <http://schema.org/> .
+@prefix xsd:             <http://www.w3.org/2001/XMLSchema#> .
+
+condition:6853374c-3108-5516-84e7-6c857a28021d a eCH-0264:Condition ;
+    schema:name "Während der Vegetationszeit hat jedes Tier der Mutterkuhherde täglich mindestens einen Halbtagesweidegang."@de ;
+    schema:description "Ausnahmen nur bei witterungsbedingtem Weideunterbruch."@de ;
+    prov:wasDerivedFrom passage:0ba0137a-92bf-53ea-b2c1-aebd1538efd5 ;
+    eCH-0264:appliesTo program:2ca06fb2-9d46-5717-8fa7-8dd85bcfdd23 .
+
+condition:c72d2966-4bfe-5345-87ad-a86ca3806c7a a eCH-0264:Condition ;
+    schema:name "Während der Nichtvegetationszeit und bei witterungsbedingtem Weideunterbruch steht den Tieren der Mutterkuhherde täglich während mindestens einer Stunde ein Laufhof zur Verfügung."@de ;
+    prov:wasDerivedFrom passage:0ba0137a-92bf-53ea-b2c1-aebd1538efd5 ;
+    eCH-0264:appliesTo program:2ca06fb2-9d46-5717-8fa7-8dd85bcfdd23 .
+
+condition:d3781a83-f197-57b3-8f2d-73208394c202 a eCH-0264:Condition ;
+    schema:name "Den Tieren steht permanent sauberes Trinkwasser zur Verfügung."@de ;
+    prov:wasDerivedFrom passage:f4f5b9cc-98ea-5c6b-b3ae-92319b340d0c ;
+    eCH-0264:appliesTo program:2ca06fb2-9d46-5717-8fa7-8dd85bcfdd23 .
+
+condition:f7d14bba-d260-5395-a108-162b07f3a8f3 a eCH-0264:Condition ;
+    schema:name "Es werden keine Futtermittel mit Palmöl oder Palmfett verfüttert."@de ;
+    prov:wasDerivedFrom passage:e9ce0d97-36d1-508c-b0b0-a6fa35261a7a ;
+    eCH-0264:appliesTo program:2ca06fb2-9d46-5717-8fa7-8dd85bcfdd23 .
+
+condition:e30e403c-4947-5ffc-b68f-ba223930101a a eCH-0264:Condition ;
+    schema:name "An Mutterkühe ab der ersten Abkalbung und an Kälber bis zum Absetzen wird kein Soja verfüttert."@de ;
+    prov:wasDerivedFrom passage:e9ce0d97-36d1-508c-b0b0-a6fa35261a7a ;
+    eCH-0264:appliesTo program:2ca06fb2-9d46-5717-8fa7-8dd85bcfdd23 .
+
+condition:5255ec22-0645-5d11-83b3-9fdaa242cbb5 a eCH-0264:Condition ;
+    schema:name "Die Kälber erhalten ausser der Muttermilch keine Milch, kein Milchpulver und keine Milchaustauschfuttermittel."@de ;
+    prov:wasDerivedFrom passage:e9ce0d97-36d1-508c-b0b0-a6fa35261a7a ;
+    eCH-0264:appliesTo program:2ca06fb2-9d46-5717-8fa7-8dd85bcfdd23 .

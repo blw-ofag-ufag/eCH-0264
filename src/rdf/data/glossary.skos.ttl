@@ -23,7 +23,7 @@ eCH-0264:glossary a skos:ConceptScheme ;
     schema:dateModified "2026-09-23"^^xsd:date .
 
 # ==============================================================================
-# AKTEURE UND ROLLEN
+# ACTORS AND ROLES
 # ==============================================================================
 
 term:organisation a skos:Concept ;
@@ -154,7 +154,7 @@ term:bafu a skos:Concept ;
     schema:description "Bundesamt, für das das BLW seit 2020 eine Kontrollrubrik zum Gewässerschutz in Acontrol führt."@de .
 
 # ==============================================================================
-# KONTROLLOBJEKTE UND IDENTIFIKATOREN
+# INSPECTION OBJECTS AND IDENTIFIERS
 # ==============================================================================
 
 term:kontrollobjekt a skos:Concept ;
@@ -290,7 +290,7 @@ term:tvd-nummer a skos:Concept ;
     skos:related term:tierhaltung .
 
 # ==============================================================================
-# REGELWERKE, PROGRAMME UND ANFORDERUNGEN
+# RULE SETS, PROGRAMS AND REQUIREMENTS
 # ==============================================================================
 
 term:regelwerk a skos:Concept ;
@@ -441,7 +441,7 @@ term:islv a skos:Concept ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/733/de> .
 
 # ==============================================================================
-# KONTROLLPUNKTE
+# INSPECTION POINTS
 # ==============================================================================
 
 term:kontrollbereich a skos:Concept ;
@@ -536,7 +536,7 @@ term:kontrollpunkt-entsprechung a skos:Concept ;
     skos:related term:anforderung .
 
 # ==============================================================================
-# KONTROLLE UND KONTROLLERGEBNIS
+# INSPECTIONS AND RESULTS
 # ==============================================================================
 
 term:kontrolle a skos:Concept ;
@@ -767,7 +767,7 @@ term:kontrollgrunddaten a skos:Concept ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/733/de> .
 
 # ==============================================================================
-# MÄNGEL, MASSNAHMEN UND ZERTIFIZIERUNG
+# DEFECTS, MEASURES AND CERTIFICATION
 # ==============================================================================
 
 term:mangel a skos:Concept ;
@@ -857,7 +857,7 @@ term:rechtsnatur a skos:Concept ;
     skos:related term:oeffentlich-rechtliche-kontrolle, term:privatrechtliche-kontrolle .
 
 # ==============================================================================
-# DATENAUSTAUSCH UND SYSTEME
+# DATA EXCHANGE AND SYSTEMS
 # ==============================================================================
 
 term:interoperabilitaet a skos:Concept ;

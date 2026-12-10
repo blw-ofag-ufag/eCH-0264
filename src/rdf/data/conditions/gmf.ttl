@@ -1,0 +1,101 @@
+# ==============================================================================
+# CONDITIONS: GRASSLAND-BASED MILK AND MEAT PRODUCTION (GMF)
+# ==============================================================================
+#
+# Conditions from Art. 71g and Annex 5 of the Direct Payments Ordinance (DZV),
+# version of 24 November 2026. Phrasing rules: README.md in this folder.
+#
+# Deliberately not recorded as conditions:
+#   - Art. 71f, Art. 71g para. 3 DZV: calculation of the contribution (per
+#     hectare, proportional reduction if the stocking rate is too low).
+#   - Annex 5 no. 1.1–1.5 DZV: definitions; they are listed as passages of the
+#     conditions that use the terms.
+#   - Annex 5 no. 5 DZV: rules for the inspection; only the condition on
+#     consistency with the Suisse-Bilanz follows from them.
+
+@prefix condition:       <https://agriculture.ld.admin.ch/inspections/condition/> .
+@prefix passage:         <https://agriculture.ld.admin.ch/inspections/passage/> .
+@prefix program:         <https://agriculture.ld.admin.ch/inspections/program/> .
+@prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
+@prefix prov:            <http://www.w3.org/ns/prov#> .
+@prefix schema:          <http://schema.org/> .
+
+# ------------------------------------------------------------------------------
+# Composition of the annual ration
+# ------------------------------------------------------------------------------
+
+condition:fc31879e-90d1-526e-9a3f-d5c55f30b10b a eCH-0264:Condition ;
+    schema:name "Die Jahresration aller raufutterverzehrenden Nutztiere des Betriebs besteht zu mindestens 90 Prozent der Trockensubstanz (TS) aus Grundfutter."@de ;
+    schema:description "Als Grundfutter zählen die Futtermittel nach Anhang 5 Ziffer 1.1 DZV. Die Jahresration entspricht dem gesamten TS-Verzehr innerhalb eines Jahres. Futtermittel mit mehr als 20 Prozent Grundfutter werden mit ihrem Grundfutteranteil eingerechnet."@de ;
+    prov:wasDerivedFrom passage:ea88a68d-76e4-5f28-8a7e-71c9f91e4755 ,
+        passage:66e572d2-f126-5611-9dd7-007cf5443d67 ,
+        passage:3107b1da-ef0a-59d8-bddb-eccf0ec5ec53 ,
+        passage:9dc68476-44f3-5828-bb7d-c374120055de ;
+    eCH-0264:appliesTo program:2d53c282-a809-5af4-82db-f989aada3014 .
+
+condition:63108db4-b11d-5e2c-8f43-f0c0e550e2c0 a eCH-0264:Condition ;
+    schema:name "Im Talgebiet besteht die Jahresration aller raufutterverzehrenden Nutztiere des Betriebs zu mindestens 75 Prozent der TS aus frischem, siliertem oder getrocknetem Wiesen- und Weidefutter."@de ;
+    schema:description "Als Wiesen- und Weidefutter gilt das geweidete Futter und das Erntegut von Dauerwiesen, Kunstwiesen und Zwischenkulturen zu Fütterungszwecken."@de ;
+    prov:wasDerivedFrom passage:ea88a68d-76e4-5f28-8a7e-71c9f91e4755 ,
+        passage:044d8c0f-a738-5574-8bde-394bc546619f ,
+        passage:b0272a7c-c172-5d64-b346-2b36b497ad0a ;
+    eCH-0264:appliesTo program:2d53c282-a809-5af4-82db-f989aada3014 .
+
+condition:5f312c27-ca35-508e-8524-a65213066d4d a eCH-0264:Condition ;
+    schema:name "Im Berggebiet besteht die Jahresration aller raufutterverzehrenden Nutztiere des Betriebs zu mindestens 85 Prozent der TS aus frischem, siliertem oder getrocknetem Wiesen- und Weidefutter."@de ;
+    schema:description "Als Wiesen- und Weidefutter gilt das geweidete Futter und das Erntegut von Dauerwiesen, Kunstwiesen und Zwischenkulturen zu Fütterungszwecken."@de ;
+    prov:wasDerivedFrom passage:ea88a68d-76e4-5f28-8a7e-71c9f91e4755 ,
+        passage:ba6032ef-94c0-5a66-8047-93ff85892885 ,
+        passage:b0272a7c-c172-5d64-b346-2b36b497ad0a ;
+    eCH-0264:appliesTo program:2d53c282-a809-5af4-82db-f989aada3014 .
+
+condition:066e4786-9870-519c-8507-6477feafa9b8 a eCH-0264:Condition ;
+    schema:name "Grundfutter aus Zwischenkulturen ist in der Ration mit höchstens 25 Dezitonnen TS pro Hektare und Nutzung als Wiesenfutter angerechnet."@de ;
+    prov:wasDerivedFrom passage:80c0c858-1106-506e-a28c-8af18437a251 ;
+    eCH-0264:appliesTo program:2d53c282-a809-5af4-82db-f989aada3014 .
+
+condition:dc922350-dd7f-5068-9762-abe5a92d5208 a eCH-0264:Condition ;
+    schema:name "Nebenprodukte aus der Verarbeitung von Lebensmitteln (Biertreber, getrocknete Zuckerrübenschnitzel, Nebenprodukte der Trocken- und Schälmüllerei) sind mit insgesamt höchstens 5 Prozent der Gesamtration als Grundfutter angerechnet."@de ;
+    prov:wasDerivedFrom passage:fd354eba-a14e-5961-99eb-5515f6a89539 ,
+        passage:66e572d2-f126-5611-9dd7-007cf5443d67 ;
+    eCH-0264:appliesTo program:2d53c282-a809-5af4-82db-f989aada3014 .
+
+condition:37e0d69c-b5a9-528d-9684-5f62fd5b94f7 a eCH-0264:Condition ;
+    schema:name "Auf Betrieben mit verschiedenen Kategorien raufutterverzehrender Nutztiere sind die Fütterungsanforderungen für den Gesamtbestand an Raufutterverzehrern erfüllt."@de ;
+    prov:wasDerivedFrom passage:f03be0b7-1de5-508d-9975-1e7d09cdb8be ;
+    eCH-0264:appliesTo program:2d53c282-a809-5af4-82db-f989aada3014 .
+
+# ------------------------------------------------------------------------------
+# Feed balance
+# ------------------------------------------------------------------------------
+
+condition:2ec08e01-78bd-5197-8aa0-4f7488146d17 a eCH-0264:Condition ;
+    schema:name "Auf Betrieben, die nicht ausschliesslich betriebseigenes Wiesen- und Weidefutter verfüttern, ist die Futterbilanz für das Beitragsjahr erstellt."@de ;
+    prov:wasDerivedFrom passage:65e43834-f595-54d0-adaa-18a67bc484cc ,
+        passage:7428bcfc-1321-5fc7-ae9b-63075f0f7486 ;
+    eCH-0264:appliesTo program:2d53c282-a809-5af4-82db-f989aada3014 .
+
+condition:4c816760-5668-55f1-91ed-c2a86e006468 a eCH-0264:Condition ;
+    schema:name "Die Futterbilanz ist nach der Methode «GMF-Futterbilanz» des BLW erstellt, auf Grundlage der Wegleitung Suisse-Bilanz in der Version des laufenden oder des vorangehenden Jahres."@de ;
+    prov:wasDerivedFrom passage:65e43834-f595-54d0-adaa-18a67bc484cc ;
+    eCH-0264:appliesTo program:2d53c282-a809-5af4-82db-f989aada3014 .
+
+condition:8d3bf828-5ac5-547d-9161-cad1976d8adc a eCH-0264:Condition ;
+    schema:name "Die Futterbilanz umfasst alle raufutterverzehrenden Tiere des Betriebs nach Artikel 27 Absatz 2 LBV."@de ;
+    prov:wasDerivedFrom passage:4cdad56e-eada-5e0f-8778-605dcafb3a27 ;
+    eCH-0264:appliesTo program:2d53c282-a809-5af4-82db-f989aada3014 .
+
+condition:98469412-db0f-5a78-812d-26c6c8cd8a4a a eCH-0264:Condition ;
+    schema:name "Die in der Futterbilanz angegebenen TS-Erträge für Wiesen und Weiden überschreiten die Werte der Tabelle 3 der Wegleitung Suisse-Bilanz nicht, oder höhere Erträge sind mit einer Ertragsschätzung belegt."@de ;
+    prov:wasDerivedFrom passage:e6d3fa6f-a544-5ed7-94cd-8942a39c1689 ;
+    eCH-0264:appliesTo program:2d53c282-a809-5af4-82db-f989aada3014 .
+
+condition:ac1d5d42-2a07-54cd-a30b-0175ab72e2bd a eCH-0264:Condition ;
+    schema:name "Die Angaben in der Futterbilanz stimmen mit jenen in der Suisse-Bilanz überein."@de ;
+    prov:wasDerivedFrom passage:cdf10c18-d18c-5043-b260-7a4bf51c4cdf ;
+    eCH-0264:appliesTo program:2d53c282-a809-5af4-82db-f989aada3014 .
+
+condition:601de974-bd48-54d9-a636-70fb17df2bee a eCH-0264:Condition ;
+    schema:name "Die abgeschlossenen Futterbilanzen der letzten sechs Jahre sind aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:b0aa72d8-1f9a-5352-92b5-44700c559dbd ;
+    eCH-0264:appliesTo program:2d53c282-a809-5af4-82db-f989aada3014 .
