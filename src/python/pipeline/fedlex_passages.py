@@ -1,15 +1,18 @@
 """
 Passages (eCH-0264:Passage) from Fedlex.
 
-Reads the Akoma Ntoso XML of a consolidated version of a federal act from Fedlex
-and creates one node per structural unit (article, paragraph, letter, annex,
+Reads the Akoma Ntoso XML of every consolidated version of a federal act listed
+in src/rdf/data/documents.ttl (schema:Legislation) and creates one node per
+structural unit (title, chapter, section, article, paragraph, letter, annex,
 number) with its wording and a generated citation in German, French and Italian.
-Which acts and which parts of them are included is defined in SOURCES.
+Every version is represented completely. Downloaded XML files are cached in
+build/cache/fedlex.
 
 Usage: python fedlex_passages.py --output build/rdf/00-integrated.ttl
 """
 import argparse
 import re
+import sys
 import urllib.parse
 import urllib.request
 import uuid
@@ -21,25 +24,16 @@ from rdflib.namespace import RDF, XSD
 
 ECH = Namespace("https://agriculture.ld.admin.ch/eCH-0264/1/")
 SCHEMA = Namespace("http://schema.org/")
+JOLUX = "http://data.legilux.public.lu/resource/ontology/jolux#"
 PASSAGE_ROOT = "https://agriculture.ld.admin.ch/inspections/passage/"
 SPARQL = "https://fedlex.data.admin.ch/sparqlendpoint"
 AKN = "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}"
 LANGS = ("de", "fr", "it")
+DOCUMENTS = Path("src/rdf/data/documents.ttl")
+CACHE = Path("build/cache/fedlex")
 
-# Act (ELI without date), version (date), abbreviation per language, included parts (eId prefixes)
-SOURCES = [
-    {
-        "work": "https://fedlex.data.admin.ch/eli/cc/2013/765",
-        "version": "20261124",
-        "abbr": {"de": "DZV", "fr": "OPD", "it": "OPD"},
-        # subtrees to include (eId prefixes); ancestors of included units are added automatically
-        "include": [
-            "art_71_f", "art_71_g", "annex_5",                      # grassland-based milk and meat production (GMF)
-            "art_72", "art_73", "art_75",                           # animal welfare contributions, RAUS
-            "annex_6/lvl_u1/lvl_B/lvl_1", "annex_6/lvl_u1/lvl_B/lvl_2",
-        ],
-    },
-]
+# eIds that belong to the normative text (not to the preface or the metadata)
+CONTENT = re.compile(r"^(art_|annex_|tit_|chap_|sec_|disp_|part_|lvl_[IVX]+(_|/|$))")
 
 LABELS = {  # citation label of each structural level per language
     "art":   {"de": "Art. {}",    "fr": "art. {}",   "it": "art. {}"},
@@ -48,34 +42,62 @@ LABELS = {  # citation label of each structural level per language
     "annex": {"de": "Anhang {}",  "fr": "annexe {}", "it": "allegato {}"},
     "num":   {"de": "Ziff. {}",   "fr": "ch. {}",    "it": "n. {}"},
 }
+ANNEX_UNNUMBERED = {"de": "Anhang", "fr": "annexe", "it": "allegato"}
 SEPARATOR = {"de": " ", "fr": ", ", "it": " "}
 
 
-def manifestation_url(work, version, lang):
-    """URL of the XML file of a version, via jolux:isExemplifiedBy."""
-    query = f"""PREFIX jolux: <http://data.legilux.public.lu/resource/ontology/jolux#>
-SELECT ?f WHERE {{ <{work}/{version}/{lang}/xml> jolux:isExemplifiedBy ?f }}"""
+# ------------------------------------------------------------------ Fedlex access
+def sparql(query):
     request = urllib.request.Request(SPARQL, urllib.parse.urlencode({"query": query}).encode(),
                                      {"Accept": "text/csv"})
-    rows = urllib.request.urlopen(request, timeout=60).read().decode().splitlines()[1:]
-    if not rows:
-        raise RuntimeError(f"No XML manifestation for {work}/{version}/{lang}")
-    return rows[0].strip('"')
+    rows = urllib.request.urlopen(request, timeout=120).read().decode().splitlines()[1:]
+    return [[c.strip('"') for c in re.findall(r'"[^"]*"|[^,]+', row)] for row in rows]
 
 
+def manifestation_url(version, lang):
+    """URL of the XML file of a version, via jolux:isExemplifiedBy."""
+    rows = sparql(f"PREFIX jolux: <{JOLUX}> SELECT ?f WHERE {{ <{version}/{lang}/xml> jolux:isExemplifiedBy ?f }}")
+    return rows[0][0] if rows else None
+
+
+def short_titles(work):
+    """Abbreviation of an act per language (jolux:titleShort), e.g. DZV / OPD / OPD."""
+    rows = sparql(f"""PREFIX jolux: <{JOLUX}>
+SELECT ?lang ?t WHERE {{ <{work}> jolux:isRealizedBy ?e . ?e jolux:titleShort ?t ; jolux:language ?l .
+  BIND(LCASE(REPLACE(STR(?l), "^.*/", "")) AS ?lang) }}""")
+    codes = {"deu": "de", "fra": "fr", "ita": "it"}
+    return {codes.get(lang, lang): title for lang, title in rows if title}
+
+
+def load_xml(version, lang):
+    path = CACHE / (version.split("/eli/cc/")[1].replace("/", "_") + f"_{lang}.xml")
+    if not path.exists():
+        url = manifestation_url(version, lang)
+        if not url:
+            return None
+        CACHE.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(urllib.request.urlopen(url, timeout=180).read())
+    return ET.parse(path).getroot()
+
+
+# ------------------------------------------------------------------ text
 def text_of(element):
-    """Wording of an element without number, heading, footnotes and nested structural units."""
-    return _text(element)
-
-
-def _text(element):
+    """Wording of an element without number, heading, footnotes and nested structural units.
+    Bullet items stay part of the text; tables are rendered row by row («cell | cell»)."""
     parts = []
 
     def walk(node, top):
-        if node.tag == AKN + "authorialNote" or (not top and node.tag in (AKN + "num", AKN + "heading")):
+        tag, eid = node.tag, node.get("eId") or ""
+        bullet = eid.rsplit("/", 1)[-1].startswith("bull_")
+        if tag == AKN + "authorialNote" or (not top and tag in (AKN + "num", AKN + "heading")):
             return
-        if not top and node.get("eId") and node.tag != AKN + "listIntroduction":
+        if not top and eid and tag != AKN + "listIntroduction" and not bullet:
             return
+        if tag == AKN + "table":
+            parts.append("\n" + table_text(node) + "\n")
+            return
+        if bullet:
+            parts.append("\n– ")
         if node.text:
             parts.append(node.text)
         for child in node:
@@ -84,47 +106,188 @@ def _text(element):
                 parts.append(child.tail)
 
     walk(element, True)
-    return re.sub(r"\s+", " ", "".join(parts)).strip()
+    text = re.sub(r"[ \t\r\f\v]+", " ", "".join(parts))
+    text = re.sub(r" *\n *", "\n", text)
+    return re.sub(r"\n{2,}", "\n", text).strip()
 
 
-def segments(eid):
-    """Splits an eId into structural levels: [(level, number), ...]."""
+def table_text(table):
+    """A table row by row: «cell | cell»."""
+    rows = []
+    for row in table.iter(AKN + "tr"):
+        cells = [re.sub(r"\s+", " ", "".join(cell.itertext())).strip() for cell in row]
+        rows.append(" | ".join(c for c in cells if c))
+    return "\n".join(r for r in rows if r)
+
+
+def num_text(element):
+    num = element.find(AKN + "num")
+    return re.sub(r"\s+", " ", "".join(num.itertext())).strip().rstrip(":").strip() if num is not None else ""
+
+
+# ------------------------------------------------------------------ keys and citations
+def joined(tokens, dotted):
+    """eId tokens as a number: 71 f -> 71f, 24 a bis -> 24abis, 39 40 -> 39–40, c d -> c–d; dotted: 1 1 1 -> 1.1.1."""
+    groups, current = [], ""
+    for token in tokens:
+        if dotted and token.isdigit() and current:
+            current += "." + token
+        elif not dotted and current and (
+                (token.isdigit() and re.search(r"\d", current)) or
+                (len(token) == 1 and token.isalpha() and current[-1].isalpha())):
+            groups.append(current)
+            current = token
+        else:
+            current += token
+    groups.append(current)
+    return "–".join(g for g in groups if g)
+
+
+def is_container(part, first):
+    """Titles, chapters, sections, transitional provisions and Roman top-level divisions."""
+    return part.split("_")[0] in ("tit", "chap", "sec", "disp") or (first and re.fullmatch(r"lvl_[IVX]+(_[a-z]+)?", part))
+
+
+def segments(key):
+    """Splits a key into citable levels: [(level, number), ...]. Containers are left out."""
     out = []
-    for part in eid.split("/"):
-        if part.startswith("art_"):
-            out.append(("art", re.sub(r"_([a-z]+)$", r"\1", part[4:])))
-        elif part.startswith("annex_"):
-            out.append(("annex", re.sub(r"_([a-z]+)$", r"\1", part[6:])))
-        elif part == "para":
-            continue                                   # sole paragraph of an article
-        elif part.startswith("para_"):
-            out.append(("para", part[5:]))
-        elif re.fullmatch(r"lbl_[a-z]+", part):
-            out.append(("let", part[4:]))
-        elif re.fullmatch(r"lvl_[A-Z]", part):
-            out.append(("let", part[4:]))                      # annex letter, e.g. Anhang 6 Bst. B
-        elif part.startswith("list_"):
-            continue                                           # list container without own number
-        elif part.startswith(("lvl_", "lbl_")) and part != "lvl_u1":
-            number = part[4:].replace("_", ".")
+    for i, part in enumerate(key.split("/")):
+        tokens = part.split("_")
+        head = tokens[0]
+        if is_container(part, i == 0) or part == "para" or re.fullmatch(r"(lvl|list|bull)_u\d+", part):
+            continue
+        if head == "art":
+            out.append(("art", joined(tokens[1:], False)))
+        elif head == "annex":
+            out.append(("annex", "" if tokens[1].startswith("u") else joined(tokens[1:], False)))
+        elif head == "para":
+            out.append(("para", joined(tokens[1:], False)))
+        elif head == "part" or re.fullmatch(r"(lvl|lbl)_[A-Z]+", part):
+            out.append(("let", tokens[1]))
+        elif head == "lbl" and tokens[1].isalpha():
+            out.append(("let", joined(tokens[1:], False)))
+        elif head in ("lvl", "lbl"):
             if out and out[-1][0] == "num":
                 out.pop()                              # «Ziff. 1» and «Ziff. 1.1» -> only «Ziff. 1.1»
-            out.append(("num", number))
+            out.append(("num", joined(tokens[1:], True)))
     return out
 
 
-def citation(eid, abbr, lang):
-    return SEPARATOR[lang].join(LABELS[level][lang].format(n) for level, n in segments(eid)) + " " + abbr[lang]
+def citation(key, abbr, lang):
+    """Citation, e.g. «Art. 71g Abs. 1 Bst. a DZV»."""
+    labels = [ANNEX_UNNUMBERED[lang] if level == "annex" and not n else LABELS[level][lang].format(n)
+              for level, n in segments(key)]
+    return SEPARATOR[lang].join(labels) + " " + abbr[lang] if labels else ""
 
 
 def canonical(eid):
-    """Maps the eId of the annex body to the annex: annex_5/lvl_u1/x -> annex_5/x."""
-    return re.sub(r"/list_[^/]+", "", eid.replace("/lvl_u1", ""))
+    """Key of a structural unit: annex body and list containers removed, e.g. annex_5/lvl_u1/x -> annex_5/x."""
+    return re.sub(r"/(list|bull)_u\d+(?=/)", "", eid.replace("/lvl_u1", ""))
 
 
-def passage_iri(work, version, eid):
-    eid = re.sub(r"/list_[^/]+", "", eid)
-    return URIRef(PASSAGE_ROOT + str(uuid.uuid5(uuid.NAMESPACE_URL, f"{work}/{version}#{canonical(eid)}")))
+def passage_iri(version, key):
+    return URIRef(PASSAGE_ROOT + str(uuid.uuid5(uuid.NAMESPACE_URL, f"{version}#{key}")))
+
+
+# ------------------------------------------------------------------ one version
+def add_version(graph, version, abbr):
+    trees = {lang: load_xml(version, lang) for lang in LANGS}
+    if trees["de"] is None:
+        print(f"  no XML for {version}, skipped", file=sys.stderr)
+        return 0
+    index = {lang: {e.get("eId"): e for e in tree.iter() if e.get("eId")}
+             for lang, tree in trees.items() if tree is not None}
+    parent_of = {child: parent for parent in trees["de"].iter() for child in parent}
+    key_of, keys, last_numbered, position = {}, set(), {}, 0
+    tables = {lang: list(tree.iter(AKN + "table")) for lang, tree in trees.items() if tree is not None}
+    table_no, previous = -1, None                      # (node, element) of the passage created last
+    texts = {}                                         # node -> lang -> text
+
+    def inside(element, ancestor):
+        while element is not None:
+            if element is ancestor:
+                return True
+            element = parent_of.get(element)
+        return False
+
+    for element in trees["de"].iter():
+        if element.tag == AKN + "table":
+            # Fedlex often places a table after the list it belongs to; attach it to the preceding passage
+            table_no += 1
+            if previous is not None and not inside(element, previous[1]):
+                for lang, found in tables.items():
+                    if table_no < len(found):
+                        old = texts.setdefault(previous[0], {}).get(lang, "")
+                        texts[previous[0]][lang] = (old + "\n" + table_text(found[table_no])).strip()
+            continue
+        eid = element.get("eId")
+        if not eid or not CONTENT.match(eid) or element.tag == AKN + "listIntroduction":
+            continue
+        if eid.rsplit("/", 1)[-1].startswith(("list_", "bull_")):
+            continue                                   # list containers and bullets belong to the parent
+        if element.tag == AKN + "paragraph" and eid.endswith("/para"):
+            continue                                   # sole paragraph: its text belongs to the article
+        key = re.sub(r"^(art_[^/]+)/para/", r"\1/", canonical(eid))
+        upper, _, last = key.rpartition("/")
+        if re.fullmatch(r"lbl_[a-z]", last) and upper in last_numbered and re.search(r"/lvl_\d+$", upper):
+            key = last_numbered[upper] + "/" + last    # letters that Fedlex put into a separate list
+        elif re.fullmatch(r"lbl_\d+(_\d+)*", last):
+            last_numbered[upper] = key
+        if key in keys:
+            key = eid                                  # collision after simplification: keep the full eId
+            if key in keys:
+                continue
+        keys.add(key)
+        key_of[element] = key
+
+        # parent: nearest ancestor in the XML that is a passage; numbered siblings «1.1.1» go below «1.1»
+        ancestor, parent = parent_of.get(element), None
+        while ancestor is not None and parent is None:
+            parent, ancestor = key_of.get(ancestor), parent_of.get(ancestor)
+        number = re.fullmatch(r"lbl_(\d+(?:_\d+)+)", key.rsplit("/", 1)[-1])
+        if number:
+            sibling = f"{key.rsplit('/', 1)[0]}/lbl_{number.group(1).rsplit('_', 1)[0]}"
+            if sibling in keys and sibling != key:
+                parent = sibling
+
+        node = passage_iri(version, key)
+        previous = (node, element)
+        position += 1
+        graph.add((node, RDF.type, ECH.Passage))
+        graph.add((node, SCHEMA.identifier, Literal(key)))
+        graph.add((node, SCHEMA.position, Literal(position, datatype=XSD.integer)))
+        graph.add((node, SCHEMA.isPartOf, passage_iri(version, parent) if parent else URIRef(version)))
+        last_part = key.rsplit("/", 1)[-1]
+        container = is_container(last_part, "/" not in key) or last_part.startswith("part_") and not segments(key)
+        headed = element.find(AKN + "heading") is not None and element.tag != AKN + "article"
+        for lang in LANGS:
+            found = index.get(lang, {}).get(eid)
+            if container:
+                num = num_text(found) if found is not None else ""
+                if not num and found is not None and found.find(AKN + "heading") is not None:
+                    num = text_of(found.find(AKN + "heading"))   # e.g. transitional provisions without number
+                label = f"{num} {abbr[lang]}" if num else ""
+            else:
+                label = citation(key, abbr, lang)
+            if label:
+                graph.add((node, SCHEMA.name, Literal(label, lang=lang)))
+            if found is None:
+                continue
+            heading = found.find(AKN + "heading")
+            if heading is not None and text_of(heading):
+                graph.add((node, SCHEMA.headline, Literal(text_of(heading), lang=lang)))
+            if container or headed:
+                continue                               # headed levels only carry a headline
+            text = text_of(found)
+            if found.tag == AKN + "article":
+                single = found.find(f"{AKN}paragraph[@eId='{eid}/para']")
+                text = "\n".join(t for t in [text, text_of(single) if single is not None else ""] if t)
+            if text:
+                texts.setdefault(node, {})[lang] = text
+    for node, by_lang in texts.items():
+        for lang, text in by_lang.items():
+            graph.add((node, SCHEMA.text, Literal(text, lang=lang)))
+    return position
 
 
 def main():
@@ -137,61 +300,19 @@ def main():
     if output.exists() and output.stat().st_size:
         graph.parse(output, format="turtle")          # keep the output of earlier pipeline scripts
 
-    for source in SOURCES:
-        work, version, abbr = source["work"], source["version"], source["abbr"]
-        consolidation = URIRef(f"{work}/{version}")
-        trees = {lang: ET.fromstring(urllib.request.urlopen(manifestation_url(work, version, lang), timeout=120).read())
-                 for lang in LANGS}
-        position = 0
-        last_numbered = {}                             # parent key -> key of its last numbered item
-        seen_keys = set()
-        for element in trees["de"].iter():
-            eid = element.get("eId")
-            if not eid or element.tag == AKN + "listIntroduction":
-                continue
-            if not any(eid == p or eid.startswith(p + "/") or p.startswith(eid + "/") for p in source["include"]):
-                continue                               # neither inside nor an ancestor of an included subtree
-            if eid.rsplit("/", 1)[-1].startswith("list_"):
-                continue                               # list container: its items are attached to the parent
-            key = canonical(eid)
-            if key.endswith("/para") and "/" not in key[:-5]:
-                continue                               # sole paragraph: its text belongs to the article
-            key = re.sub(r"^(art_[^/]+)/para/", r"\1/", key)   # children of a sole paragraph belong to the article
-            parent, _, last = key.rpartition("/")
-            if re.fullmatch(r"lbl_[a-z]", last) and parent in last_numbered and re.search(r"/lvl_\d+$", parent):
-                # Fedlex puts some letters of a numbered item into a separate list; attach them to that item
-                key = last_numbered[parent] + "/" + last
-            elif re.fullmatch(r"lbl_\d+(_\d+)*", last):
-                last_numbered[parent] = key
-            node = passage_iri(work, version, key)
-            position += 1
-            parent_key = re.sub(r"/list_[^/]+", "", key).rsplit("/", 1)[0] if "/" in key else None
-            number = re.fullmatch(r"lbl_(\d+(?:_\d+)+)", last)
-            if number:
-                # Fedlex lists «1.1.1» as a sibling of «1.1»; make it a sub-passage of «1.1» if that exists
-                upper = f"{parent}/lbl_{number.group(1).rsplit('_', 1)[0]}"
-                if upper in seen_keys:
-                    parent_key = upper
-            seen_keys.add(key)
-            graph.add((node, RDF.type, ECH.Passage))
-            graph.add((node, SCHEMA.identifier, Literal(key)))
-            graph.add((node, SCHEMA.position, Literal(position, datatype=XSD.integer)))
-            graph.add((node, SCHEMA.isPartOf, passage_iri(work, version, parent_key) if parent_key else consolidation))
-            is_heading_level = element.tag == AKN + "level" and element.find(AKN + "heading") is not None
-            for lang in LANGS:
-                graph.add((node, SCHEMA.name, Literal(citation(key, abbr, lang), lang=lang)))
-                found = trees[lang].find(f".//*[@eId='{eid}']")
-                if found is None:
-                    continue
-                heading = found.find(AKN + "heading")
-                if heading is not None and text_of(heading):
-                    graph.add((node, SCHEMA.headline, Literal(text_of(heading), lang=lang)))
-                text = text_of(found)
-                if element.tag == AKN + "article":
-                    single = found.find(f"{AKN}paragraph[@eId='{eid}/para']")
-                    text = " ".join(t for t in [text, text_of(single) if single is not None else ""] if t)
-                if text and not is_heading_level:          # headed levels only carry a headline
-                    graph.add((node, SCHEMA.text, Literal(text, lang=lang)))
+    documents = Graph().parse(DOCUMENTS, format="turtle")
+    versions = sorted(str(s) for s in documents.subjects(RDF.type, SCHEMA.Legislation)
+                      if re.search(r"/eli/cc/.+/\d{8}$", str(s)))
+    abbreviations = {}
+    for version in versions:
+        work = version.rsplit("/", 1)[0]
+        if work not in abbreviations:
+            titles = short_titles(work)
+            own = str(documents.value(URIRef(version), SCHEMA.alternateName) or "")
+            sr = str(documents.value(URIRef(version), SCHEMA.legislationIdentifier) or "")
+            fallback = titles.get("de") or own or f"SR {sr}"
+            abbreviations[work] = {lang: titles.get(lang) or fallback for lang in LANGS}
+        print(f"  {version}: {add_version(graph, version, abbreviations[work])} passages")
 
     graph.serialize(output, format="turtle")
     print(f"Wrote {len(graph)} triples to {output}")
