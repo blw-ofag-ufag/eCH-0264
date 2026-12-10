@@ -20,6 +20,9 @@
 # legislationDateVersion/validFrom, dateEndApplicability → validThrough,
 # isMemberOf → legislationConsolidates).
 # The end date is missing if Fedlex does not yet know a subsequent version.
+# schema:url of an act is the undated Fedlex web page without language (it
+# always shows the version in force), even if the subject is a dated version:
+# dated web addresses do not resolve reliably.
 #
 # Other documents: IRI https://agriculture.ld.admin.ch/inspections/document/{uuid},
 # UUIDv5 (namespace URL) of the key given in the comment. schema:url points to
@@ -52,7 +55,7 @@
     schema:legislationDateVersion "2026-01-01"^^xsd:date ;
     schema:validFrom "2026-01-01"^^xsd:date ;
     schema:validThrough "2026-12-31"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/1998/3033_3033_3033/20260101/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/1998/3033_3033_3033> .
 
 <https://fedlex.data.admin.ch/eli/cc/2013/765/20260101> a schema:Legislation ;
     schema:name "Verordnung über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)"@de ;
@@ -65,7 +68,7 @@
     schema:legislationDateVersion "2026-01-01"^^xsd:date ;
     schema:validFrom "2026-01-01"^^xsd:date ;
     schema:validThrough "2026-11-23"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/2013/765/20260101/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2013/765> .
 
 # Version of the DZV in force since 24.11.2026 (as of 3.12.2026); compared with the version of 1.1.2026 only the footnotes changed.
 <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> a schema:Legislation ;
@@ -79,7 +82,7 @@
     schema:legislationDateVersion "2026-11-24"^^xsd:date ;
     schema:validFrom "2026-11-24"^^xsd:date ;
     schema:validThrough "2026-12-31"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/2013/765/20261124/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2013/765> .
 
 # Version in force from 1.1.2027 (amendment of 28.10.2026): among other things, «Brachen und Säume» as a new type of
 # biodiversity promotion area (Art. 55 para. 1 let. h) replacing Buntbrachen, Rotationsbrachen and Saum auf Ackerfläche.
@@ -94,7 +97,7 @@
     schema:legislationDateVersion "2027-01-01"^^xsd:date ;
     schema:validFrom "2027-01-01"^^xsd:date ;
     schema:validThrough "2027-12-31"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/2013/765/20270101/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2013/765> .
 
 # Last version of the previous law: contains the networking contribution (Art. 61–62), the landscape quality contribution
 # (Art. 63–64) and the resource efficiency contributions (Art. 82–82c), which continue to apply transitionally under Art. 115i DZV.
@@ -109,7 +112,7 @@
     schema:legislationDateVersion "2025-12-01"^^xsd:date ;
     schema:validFrom "2025-12-01"^^xsd:date ;
     schema:validThrough "2025-12-31"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/2013/765/20251201/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2013/765> .
 
 <https://fedlex.data.admin.ch/eli/cc/2018/673/20260101> a schema:Legislation ;
     schema:name "Verordnung über die Koordination der Kontrollen auf Landwirtschaftsbetrieben (VKKL)"@de ;
@@ -121,7 +124,7 @@
     schema:legislationDate "2018-10-31"^^xsd:date ;
     schema:legislationDateVersion "2026-01-01"^^xsd:date ;
     schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/2018/673/20260101/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2018/673> .
 
 <https://fedlex.data.admin.ch/eli/cc/2013/873/20260101> a schema:Legislation ;
     schema:name "Verordnung über Einzelkulturbeiträge im Pflanzenbau und die Zulage für Getreide (Einzelkulturbeitragsverordnung, EKBV)"@de ;
@@ -134,7 +137,7 @@
     schema:legislationDateVersion "2026-01-01"^^xsd:date ;
     schema:validFrom "2026-01-01"^^xsd:date ;
     schema:validThrough "2026-12-31"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/2013/873/20260101/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2013/873> .
 
 <https://fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20250101> a schema:Legislation ;
     schema:name "Verordnung über die biologische Landwirtschaft und die Kennzeichnung biologisch produzierter Erzeugnisse und Lebensmittel (Bio-Verordnung)"@de ;
@@ -146,7 +149,7 @@
     schema:legislationDate "1997-09-22"^^xsd:date ;
     schema:legislationDateVersion "2025-01-01"^^xsd:date ;
     schema:validFrom "2025-01-01"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/1997/2498_2498_2498/20250101/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/1997/2498_2498_2498> .
 
 <https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20260101> a schema:Legislation ;
     schema:name "Verordnung des WBF über die biologische Landwirtschaft"@de ;
@@ -157,7 +160,7 @@
     schema:legislationDate "1997-09-22"^^xsd:date ;
     schema:legislationDateVersion "2026-01-01"^^xsd:date ;
     schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/1997/2519_2519_2519/20260101/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/1997/2519_2519_2519> .
 
 <https://fedlex.data.admin.ch/eli/cc/1999/13/20260701> a schema:Legislation ;
     schema:name "Verordnung über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen (Landwirtschaftliche Begriffsverordnung, LBV)"@de ;
@@ -169,7 +172,7 @@
     schema:legislationDate "1998-12-07"^^xsd:date ;
     schema:legislationDateVersion "2026-07-01"^^xsd:date ;
     schema:validFrom "2026-07-01"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/1999/13/20260701/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/1999/13> .
 
 <https://fedlex.data.admin.ch/eli/cc/2013/733/20250101> a schema:Legislation ;
     schema:name "Verordnung über Informationssysteme im Bereich der Landwirtschaft (ISLV)"@de ;
@@ -182,7 +185,7 @@
     schema:legislationDateVersion "2025-01-01"^^xsd:date ;
     schema:validFrom "2025-01-01"^^xsd:date ;
     schema:validThrough "2026-12-31"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/2013/733/20250101/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2013/733> .
 
 <https://fedlex.data.admin.ch/eli/cc/2015/766/20180101> a schema:Legislation ;
     schema:name "Verordnung über die Erhaltung und die nachhaltige Nutzung von pflanzengenetischen Ressourcen für Ernährung und Landwirtschaft (PGRELV)"@de ;
@@ -194,7 +197,7 @@
     schema:legislationDate "2015-10-28"^^xsd:date ;
     schema:legislationDateVersion "2018-01-01"^^xsd:date ;
     schema:validFrom "2018-01-01"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/2015/766/20180101/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2015/766> .
 
 <https://fedlex.data.admin.ch/eli/cc/2005/752/20250101> a schema:Legislation ;
     schema:name "Verordnung über die Primärproduktion (VPrP)"@de ;
@@ -206,7 +209,7 @@
     schema:legislationDate "2005-11-23"^^xsd:date ;
     schema:legislationDateVersion "2025-01-01"^^xsd:date ;
     schema:validFrom "2025-01-01"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/2005/752/20250101/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2005/752> .
 
 <https://fedlex.data.admin.ch/eli/cc/2005/821/20250101> a schema:Legislation ;
     schema:name "Verordnung des WBF über die Hygiene bei der Primärproduktion (VHyPrP)"@de ;
@@ -217,7 +220,7 @@
     schema:legislationDate "2005-11-23"^^xsd:date ;
     schema:legislationDateVersion "2025-01-01"^^xsd:date ;
     schema:validFrom "2025-01-01"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/2005/821/20250101/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2005/821> .
 
 <https://fedlex.data.admin.ch/eli/cc/2005/824/20240201> a schema:Legislation ;
     schema:name "Verordnung des EDI über die Hygiene bei der Milchproduktion (VHyMP)"@de ;
@@ -228,7 +231,7 @@
     schema:legislationDate "2005-11-23"^^xsd:date ;
     schema:legislationDateVersion "2024-02-01"^^xsd:date ;
     schema:validFrom "2024-02-01"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/2005/824/20240201/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2005/824> .
 
 <https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20230901> a schema:Legislation ;
     schema:name "Tierseuchengesetz (TSG)"@de ;
@@ -240,7 +243,7 @@
     schema:legislationDate "1966-07-01"^^xsd:date ;
     schema:legislationDateVersion "2023-09-01"^^xsd:date ;
     schema:validFrom "2023-09-01"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/1966/1565_1621_1604/20230901/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/1966/1565_1621_1604> .
 
 <https://fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716/20261101> a schema:Legislation ;
     schema:name "Tierseuchenverordnung (TSV)"@de ;
@@ -253,7 +256,7 @@
     schema:legislationDateVersion "2026-11-01"^^xsd:date ;
     schema:validFrom "2026-11-01"^^xsd:date ;
     schema:validThrough "2026-11-14"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/1995/3716_3716_3716/20261101/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/1995/3716_3716_3716> .
 
 <https://fedlex.data.admin.ch/eli/cc/2021/751/20260101> a schema:Legislation ;
     schema:name "Verordnung über die Identitas AG und die Tierverkehrsdatenbank (IdTVD-V)"@de ;
@@ -266,7 +269,7 @@
     schema:legislationDateVersion "2026-01-01"^^xsd:date ;
     schema:validFrom "2026-01-01"^^xsd:date ;
     schema:validThrough "2026-12-31"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/2021/751/20260101/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2021/751> .
 
 <https://fedlex.data.admin.ch/eli/cc/2008/414/20230901> a schema:Legislation ;
     schema:name "Tierschutzgesetz (TSchG)"@de ;
@@ -278,7 +281,7 @@
     schema:legislationDate "2005-12-16"^^xsd:date ;
     schema:legislationDateVersion "2023-09-01"^^xsd:date ;
     schema:validFrom "2023-09-01"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/2008/414/20230901/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2008/414> .
 
 <https://fedlex.data.admin.ch/eli/cc/2008/416/20260201> a schema:Legislation ;
     schema:name "Tierschutzverordnung (TSchV)"@de ;
@@ -291,7 +294,7 @@
     schema:legislationDateVersion "2026-02-01"^^xsd:date ;
     schema:validFrom "2026-02-01"^^xsd:date ;
     schema:validThrough "2027-01-31"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/2008/416/20260201/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2008/416> .
 
 <https://fedlex.data.admin.ch/eli/cc/2008/610/20250201> a schema:Legislation ;
     schema:name "Verordnung des BLV über die Haltung von Nutztieren und Haustieren (Nutz- und Haustierverordnung)"@de ;
@@ -303,7 +306,7 @@
     schema:legislationDate "2008-08-27"^^xsd:date ;
     schema:legislationDateVersion "2025-02-01"^^xsd:date ;
     schema:validFrom "2025-02-01"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/2008/610/20250201/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2008/610> .
 
 <https://fedlex.data.admin.ch/eli/cc/2001/422/20250101> a schema:Legislation ;
     schema:name "Bundesgesetz über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG)"@de ;
@@ -315,7 +318,7 @@
     schema:legislationDateVersion "2025-01-01"^^xsd:date ;
     schema:validFrom "2025-01-01"^^xsd:date ;
     schema:validThrough "2026-12-31"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/2001/422/20250101/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2001/422> .
 
 <https://fedlex.data.admin.ch/eli/cc/2004/592/20251125> a schema:Legislation ;
     schema:name "Verordnung über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV)"@de ;
@@ -327,7 +330,7 @@
     schema:legislationDateVersion "2025-11-25"^^xsd:date ;
     schema:validFrom "2025-11-25"^^xsd:date ;
     schema:validThrough "2026-11-30"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/2004/592/20251125/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2004/592> .
 
 <https://fedlex.data.admin.ch/eli/cc/2017/62/20241001> a schema:Legislation ;
     schema:name "Bundesgesetz über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG)"@de ;
@@ -338,7 +341,7 @@
     schema:legislationDate "2014-06-20"^^xsd:date ;
     schema:legislationDateVersion "2024-10-01"^^xsd:date ;
     schema:validFrom "2024-10-01"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/2017/62/20241001/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2017/62> .
 
 <https://fedlex.data.admin.ch/eli/cc/2020/459/20260101> a schema:Legislation ;
     schema:name "Verordnung über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände (MNKPV)"@de ;
@@ -350,7 +353,7 @@
     schema:legislationDate "2020-05-27"^^xsd:date ;
     schema:legislationDateVersion "2026-01-01"^^xsd:date ;
     schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/2020/459/20260101/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2020/459> .
 
 <https://fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20250801> a schema:Legislation ;
     schema:name "Bundesgesetz über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG)"@de ;
@@ -362,7 +365,7 @@
     schema:legislationDate "1991-01-24"^^xsd:date ;
     schema:legislationDateVersion "2025-08-01"^^xsd:date ;
     schema:validFrom "2025-08-01"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/1992/1860_1860_1860/20250801/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/1992/1860_1860_1860> .
 
 <https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20251201> a schema:Legislation ;
     schema:name "Gewässerschutzverordnung (GSchV)"@de ;
@@ -375,7 +378,7 @@
     schema:legislationDateVersion "2025-12-01"^^xsd:date ;
     schema:validFrom "2025-12-01"^^xsd:date ;
     schema:validThrough "2027-12-31"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/1998/2863_2863_2863/20251201/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/1998/2863_2863_2863> .
 
 <https://fedlex.data.admin.ch/eli/cc/1986/208_208_208/20260801> a schema:Legislation ;
     schema:name "Luftreinhalte-Verordnung (LRV)"@de ;
@@ -387,7 +390,7 @@
     schema:legislationDate "1985-12-16"^^xsd:date ;
     schema:legislationDateVersion "2026-08-01"^^xsd:date ;
     schema:validFrom "2026-08-01"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/1986/208_208_208/20260801/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/1986/208_208_208> .
 
 <https://fedlex.data.admin.ch/eli/cc/2011/340/20240515> a schema:Legislation ;
     schema:name "Verordnung über die Verwendung der Bezeichnungen «Berg» und «Alp» für landwirtschaftliche Erzeugnisse und daraus hergestellte Lebensmittel (Berg- und Alp-Verordnung, BAlV)"@de ;
@@ -399,7 +402,7 @@
     schema:legislationDate "2011-05-25"^^xsd:date ;
     schema:legislationDateVersion "2024-05-15"^^xsd:date ;
     schema:validFrom "2024-05-15"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/2011/340/20240515/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2011/340> .
 
 <https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20240101> a schema:Legislation ;
     schema:name "Verordnung über den Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse, verarbeitete landwirtschaftliche Erzeugnisse, waldwirtschaftliche Erzeugnisse und verarbeitete waldwirtschaftliche Erzeugnisse (GUB/GGA-Verordnung)"@de ;
@@ -410,7 +413,7 @@
     schema:legislationDate "1997-05-28"^^xsd:date ;
     schema:legislationDateVersion "2024-01-01"^^xsd:date ;
     schema:validFrom "2024-01-01"^^xsd:date ;
-    schema:url <https://www.fedlex.admin.ch/eli/cc/1997/1198_1198_1198/20240101/de> .
+    schema:url <https://www.fedlex.admin.ch/eli/cc/1997/1198_1198_1198> .
 
 # ==============================================================================
 # FOAG AND FOEN: DIRECTIVES, INSPECTION SECTIONS, ACTION PLAN
