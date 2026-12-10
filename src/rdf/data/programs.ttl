@@ -60,7 +60,7 @@
 #   eCH-0264:excludes         Programm, das nicht gleichzeitig für dasselbe Objekt (Fläche,
 #                             Tierkategorie, Massnahme) beansprucht werden kann; symmetrisch
 #   dcterms:replaces / dcterms:isReplacedBy   Ablösung eines Programms durch ein anderes
-#   schema:startDate / schema:endDate         Gültigkeit, nur wo aus dem Dokument belegt
+#   schema:validFrom / schema:validThrough    Rechtliche Gültigkeit, nur wo aus dem Dokument belegt
 #   schema:url                Informationsseite der Trägerin
 #
 # eCH-0264:Program und die drei Properties requiresOneOf, fulfils und excludes sind Entwürfe und im
@@ -348,7 +348,7 @@ program:7086c8e8-d2c9-55f8-9089-49ebfeed6d84 a eCH-0264:Program ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
     schema:citation "Art. 47a DZV"@de ;
-    schema:startDate "2024-01-01"^^xsd:date .
+    schema:validFrom "2024-01-01"^^xsd:date .
 
 program:9d8ff6af-6368-5e37-9263-c38742880b4d a eCH-0264:Program ;
     schema:name "Zusatzbeitrag für die Umsetzung einzelbetrieblicher Herdenschutzmassnahmen"@de,
@@ -359,7 +359,7 @@ program:9d8ff6af-6368-5e37-9263-c38742880b4d a eCH-0264:Program ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
     schema:citation "Art. 47b DZV"@de ;
-    schema:startDate "2024-01-01"^^xsd:date .
+    schema:validFrom "2024-01-01"^^xsd:date .
 
 program:959bbc08-0d58-5faa-a9ed-1571864fee8b a eCH-0264:Program ;
     schema:name "Versorgungssicherheitsbeiträge"@de,
@@ -607,7 +607,7 @@ program:7f25dea6-b4cd-592a-9051-6ff1f664de32 a eCH-0264:Program ;
     schema:citation "Art. 55 DZV"@de,
         "Anhang 4 Bst. A Ziff. 8 DZV"@de ;
     dcterms:isReplacedBy program:23cb6384-b40d-5d20-a65e-012b944a15f0 ;
-    schema:endDate "2026-12-31"^^xsd:date .
+    schema:validThrough "2026-12-31"^^xsd:date .
 
 program:492f856c-e371-551a-8e4b-287004858b4a a eCH-0264:Program ;
     schema:name "Rotationsbrachen (Qualitätsstufe I)"@de,
@@ -620,7 +620,7 @@ program:492f856c-e371-551a-8e4b-287004858b4a a eCH-0264:Program ;
     schema:citation "Art. 55 DZV"@de,
         "Anhang 4 Bst. A Ziff. 9 DZV"@de ;
     dcterms:isReplacedBy program:23cb6384-b40d-5d20-a65e-012b944a15f0 ;
-    schema:endDate "2026-12-31"^^xsd:date .
+    schema:validThrough "2026-12-31"^^xsd:date .
 
 program:3a77ac2b-61ae-5b0d-8d9d-bd5e392602db a eCH-0264:Program ;
     schema:name "Ackerschonstreifen (Qualitätsstufe I)"@de,
@@ -645,7 +645,7 @@ program:849ee47e-2d35-59b7-8b1d-b92d306378e0 a eCH-0264:Program ;
     schema:citation "Art. 55 DZV"@de,
         "Anhang 4 Bst. A Ziff. 11 DZV"@de ;
     dcterms:isReplacedBy program:23cb6384-b40d-5d20-a65e-012b944a15f0 ;
-    schema:endDate "2026-12-31"^^xsd:date .
+    schema:validThrough "2026-12-31"^^xsd:date .
 
 program:309fae3e-a96e-55b2-9dcf-e301c5c10ecb a eCH-0264:Program ;
     schema:name "Hochstamm-Feldobstbäume (Qualitätsstufe I)"@de,
@@ -707,7 +707,7 @@ program:23cb6384-b40d-5d20-a65e-012b944a15f0 a eCH-0264:Program ;
     dcterms:replaces program:7f25dea6-b4cd-592a-9051-6ff1f664de32 ;
     dcterms:replaces program:492f856c-e371-551a-8e4b-287004858b4a ;
     dcterms:replaces program:849ee47e-2d35-59b7-8b1d-b92d306378e0 ;
-    schema:startDate "2027-01-01"^^xsd:date .
+    schema:validFrom "2027-01-01"^^xsd:date .
 
 program:b7df326e-fafb-5517-aacd-e25064b9c096 a eCH-0264:Program ;
     schema:name "Vernetzungsbeitrag"@de,
@@ -723,7 +723,7 @@ program:b7df326e-fafb-5517-aacd-e25064b9c096 a eCH-0264:Program ;
         "Art. 115i DZV"@de ;
     dcterms:requires program:487b57e5-bc47-508c-912b-3cbbbd0e2a4a ;
     dcterms:isReplacedBy program:1ed76bb2-86d4-51df-ac0c-c249cfe94f5a ;
-    schema:endDate "2027-12-31"^^xsd:date .
+    schema:validThrough "2027-12-31"^^xsd:date .
 
 program:afc15239-f781-5744-847a-61a02ab24bf6 a eCH-0264:Program ;
     schema:name "Regionsspezifische Biodiversitätsförderflächen"@de,
@@ -736,7 +736,7 @@ program:afc15239-f781-5744-847a-61a02ab24bf6 a eCH-0264:Program ;
     schema:citation "Art. 55 DZV (Fassung vom 1. Dezember 2025)"@de,
         "Art. 115i DZV"@de ;
     dcterms:isReplacedBy program:1ed76bb2-86d4-51df-ac0c-c249cfe94f5a ;
-    schema:endDate "2027-12-31"^^xsd:date .
+    schema:validThrough "2027-12-31"^^xsd:date .
 
 program:0f14f447-f7c4-5db4-99ee-e9b039db0905 a eCH-0264:Program ;
     schema:name "Getreide in weiter Reihe"@de,
@@ -748,7 +748,7 @@ program:0f14f447-f7c4-5db4-99ee-e9b039db0905 a eCH-0264:Program ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20251201> ;
     schema:citation "Art. 115i DZV"@de ;
-    schema:endDate "2027-12-31"^^xsd:date .
+    schema:validThrough "2027-12-31"^^xsd:date .
 
 program:5c23e13d-c61e-599f-b60b-6695a00f5a53 a eCH-0264:Program ;
     schema:name "Produktionssystembeiträge"@de,
@@ -858,7 +858,7 @@ program:a63f7da1-e8c4-5e84-9ca5-ff20f5236e58 a eCH-0264:Program ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
     schema:citation "Art. 71b DZV"@de,
         "Anhang 4a DZV"@de ;
-    schema:startDate "2023-01-01"^^xsd:date .
+    schema:validFrom "2023-01-01"^^xsd:date .
 
 program:87288a98-dd51-5bd3-8fb3-7ee8df8f95ca a eCH-0264:Program ;
     schema:name "Beiträge für die Verbesserung der Bodenfruchtbarkeit"@de,
@@ -869,7 +869,7 @@ program:87288a98-dd51-5bd3-8fb3-7ee8df8f95ca a eCH-0264:Program ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
     schema:citation "Art. 65 DZV"@de ;
-    schema:startDate "2023-01-01"^^xsd:date .
+    schema:validFrom "2023-01-01"^^xsd:date .
 
 program:6dc43c2d-ade0-5432-8a0b-5bd140dc4695 a eCH-0264:Program ;
     schema:name "Beitrag für eine angemessene Bedeckung des Bodens"@de,
@@ -880,7 +880,7 @@ program:6dc43c2d-ade0-5432-8a0b-5bd140dc4695 a eCH-0264:Program ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
     schema:citation "Art. 71c DZV"@de ;
-    schema:startDate "2023-01-01"^^xsd:date .
+    schema:validFrom "2023-01-01"^^xsd:date .
 
 program:f5241267-e8f4-5e1d-9cf8-985c3daed249 a eCH-0264:Program ;
     schema:name "Angemessene Bedeckung des Bodens: einjähriges Freilandgemüse, einjährige Beeren, Gewürz- und Medizinalpflanzen"@de,
@@ -925,7 +925,7 @@ program:4a5b82f2-1178-5ed5-bacb-bc914078b3f0 a eCH-0264:Program ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
     schema:citation "Art. 71d DZV"@de ;
-    schema:startDate "2023-01-01"^^xsd:date .
+    schema:validFrom "2023-01-01"^^xsd:date .
 
 program:2b4adfd3-60da-5b07-a422-d4ee43044169 a eCH-0264:Program ;
     schema:name "Beitrag für Klimamassnahmen in Form eines Beitrags für den effizienten Stickstoffeinsatz im Ackerbau"@de,
@@ -937,7 +937,7 @@ program:2b4adfd3-60da-5b07-a422-d4ee43044169 a eCH-0264:Program ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
     schema:citation "Art. 71e DZV"@de ;
-    schema:startDate "2023-01-01"^^xsd:date .
+    schema:validFrom "2023-01-01"^^xsd:date .
 
 program:2d53c282-a809-5af4-82db-f989aada3014 a eCH-0264:Program ;
     schema:name "Beitrag für die graslandbasierte Milch- und Fleischproduktion"@de,
@@ -1173,7 +1173,7 @@ program:33e18754-5703-57e9-85e6-7394662d2f17 a eCH-0264:Program ;
         "Art. 75a DZV"@de,
         "Anhang 6 Bst. C DZV"@de ;
     eCH-0264:excludes program:2d6c9fbd-56a6-5776-9e80-51a980e66895 ;
-    schema:startDate "2023-01-01"^^xsd:date .
+    schema:validFrom "2023-01-01"^^xsd:date .
 
 program:a1a5d11b-fbaf-5dc8-a96c-032fc7ea4c09 a eCH-0264:Program ;
     schema:name "Beitrag für die längere Nutzungsdauer von Kühen"@de,
@@ -1184,7 +1184,7 @@ program:a1a5d11b-fbaf-5dc8-a96c-032fc7ea4c09 a eCH-0264:Program ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
     schema:citation "Art. 77 DZV"@de ;
-    schema:startDate "2024-01-01"^^xsd:date .
+    schema:validFrom "2024-01-01"^^xsd:date .
 
 program:1ed76bb2-86d4-51df-ac0c-c249cfe94f5a a eCH-0264:Program ;
     schema:name "Beitrag für regionale Biodiversität und Landschaftsqualität"@de,
@@ -1206,7 +1206,7 @@ program:1ed76bb2-86d4-51df-ac0c-c249cfe94f5a a eCH-0264:Program ;
     dcterms:replaces program:afc15239-f781-5744-847a-61a02ab24bf6 ;
     dcterms:replaces program:b7df326e-fafb-5517-aacd-e25064b9c096 ;
     dcterms:replaces program:887461b8-0232-54da-a1c0-11d17daeb8ba ;
-    schema:startDate "2026-01-01"^^xsd:date ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
     schema:url <https://www.blw.admin.ch/de/beitraege-fuer-regionale-biodiversitaet-und-landschaftsqualitaet> .
 
 program:887461b8-0232-54da-a1c0-11d17daeb8ba a eCH-0264:Program ;
@@ -1223,7 +1223,7 @@ program:887461b8-0232-54da-a1c0-11d17daeb8ba a eCH-0264:Program ;
         "Art. 64 DZV (Fassung vom 1. Dezember 2025)"@de,
         "Art. 115i DZV"@de ;
     dcterms:isReplacedBy program:1ed76bb2-86d4-51df-ac0c-c249cfe94f5a ;
-    schema:endDate "2027-12-31"^^xsd:date ;
+    schema:validThrough "2027-12-31"^^xsd:date ;
     schema:url <https://www.blw.admin.ch/de/landschaftsqualitaet> .
 
 program:4cff822d-a660-5601-b7a4-fb879d685a06 a eCH-0264:Program ;
@@ -1238,7 +1238,7 @@ program:4cff822d-a660-5601-b7a4-fb879d685a06 a eCH-0264:Program ;
         "Art. 82c DZV (Fassung vom 1. Dezember 2025)"@de,
         "Anhang 6a DZV (Fassung vom 1. Dezember 2025)"@de,
         "Art. 115i DZV"@de ;
-    schema:endDate "2026-12-31"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
     schema:url <https://www.blw.admin.ch/de/ressourceneffizienzbeitraege> .
 
 program:5d7ebab4-519f-5ad8-947d-acf7333f6f51 a eCH-0264:Program ;
@@ -1353,7 +1353,7 @@ program:9d3075f3-be3a-5ff0-94c2-587ea8a99a76 a eCH-0264:Program ;
     schema:citation "Art. 1 EKBV"@de,
         "Art. 2 EKBV"@de ;
     eCH-0264:requiresOneOf ( program:be176b18-f1ed-5328-a267-027d01158645 program:d059f94d-a7df-5dc2-9a38-f4c6a0e8afc0 ) ;
-    schema:endDate "2026-12-31"^^xsd:date .
+    schema:validThrough "2026-12-31"^^xsd:date .
 
 program:8b19a510-0fea-5ef7-8a4c-b1eb82a996d0 a eCH-0264:Program ;
     schema:name "Getreidezulage"@de,
@@ -1386,7 +1386,7 @@ program:4ef49282-3864-5274-a33a-948e72002a3b a eCH-0264:Program ;
         document:fba9a6d1-a2ce-5bcf-8261-19f828c1b282 ;
     schema:citation "Art. 6a PGRELV"@de ;
     dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;
-    schema:startDate "2018-01-01"^^xsd:date ;
+    schema:validFrom "2018-01-01"^^xsd:date ;
     schema:url <https://www.blw.admin.ch/de/in-situ-beitrag> .
 
 program:bff8e708-137d-57b8-b54a-ca3ad7d29df1 a eCH-0264:Program ;
@@ -1901,7 +1901,7 @@ program:5211dfc6-7189-5fe8-9d8f-427ba89e2e72 a eCH-0264:Program ;
     schema:provider organization:9575d36f-42f0-56c0-819f-61e9c73f5108 ;
     rdfs:isDefinedBy document:b2f65a67-4891-54f2-b705-426dd536360f ;
     dcterms:requires program:867f3168-13b3-54e9-930a-43be60bdc4d6 ;
-    schema:startDate "2027-07-01"^^xsd:date .
+    schema:validFrom "2027-07-01"^^xsd:date .
 
 program:0fb2a923-4c08-54b8-9536-3f2d6f07e505 a eCH-0264:Program ;
     schema:name "IP-SUISSE Pflanzenbau"@de ;
