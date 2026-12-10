@@ -19,6 +19,7 @@
 @prefix condition:       <https://agriculture.ld.admin.ch/inspections/condition/> .
 @prefix document:        <https://agriculture.ld.admin.ch/inspections/document/> .
 @prefix organization:    <https://agriculture.ld.admin.ch/inspections/organization/> .
+@prefix program:         <https://agriculture.ld.admin.ch/inspections/program/> .
 @prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
 @prefix schema:          <http://schema.org/> .
 @prefix xsd:             <http://www.w3.org/2001/XMLSchema#> .
@@ -38,6 +39,7 @@ checklist:945b84fb-996c-5814-aa07-e0b2139ea825 a eCH-0264:Checklist ;
     ] ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
+    eCH-0264:appliesTo program:2d53c282-a809-5af4-82db-f989aada3014 ;
     schema:validFrom "2026-01-01"^^xsd:date ;
     schema:validThrough "2026-12-31"^^xsd:date .
 

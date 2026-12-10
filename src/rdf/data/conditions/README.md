@@ -63,6 +63,18 @@ Prohibitions are also phrased as a state that can be fulfilled: _"Es wird kein S
 - **Rules addressed to authorities or inspection bodies**, e.g. "Die abgeschlossene Futterbilanz ist im Rahmen der Kontrolle der Suisse-Bilanz zu überprüfen." A condition for the farm may follow from them, e.g. "Die Angaben in der Futterbilanz stimmen mit jenen in der Suisse-Bilanz überein."
 - **Rules for calculating payments**, e.g. "Der Beitrag wird pro Hektare Grünfläche ausgerichtet."
 
+## Reuse conditions
+
+A fact is recorded as a condition exactly once, however many programs, animal categories, source texts and inspection points refer to it. Before adding a condition, search the existing files for the same fact.
+
+- **Several programs**: one condition lists all programs in `eCH-0264:appliesTo`. Example: the summer pasture days of RAUS apply to cattle, horses, goats and sheep alike, so the condition applies to all four RAUS programs.
+- **Inherited programs**: a program that requires another program (`dcterms:requires`) inherits its conditions. Natura-Beef requires RAUS and GMF, so their conditions are not repeated for Natura-Beef.
+- **Several source texts**: if a label regulation restates a legal requirement, the existing condition gets the label passage as an additional `prov:wasDerivedFrom`. A new condition is only created if the label is stricter, e.g. a daily half-day pasture instead of 26 pasture days per month.
+- **Animal categories**: do not create one condition per animal category. If a condition only applies to some categories, say so at the beginning of the sentence (rule "Conditions first"); if it applies to all animals of the program, write "jedes Tier".
+- **Wording**: phrase conditions so that they hold outside the program they were first written for. Avoid program names and program-specific terms where the fact is general ("Den Tieren steht permanent sauberes Trinkwasser zur Verfügung", not "Natura-Beef-Tiere haben Trinkwasser").
+
+Alternatives between conditions ("either pasture days or permanent access to an exercise area") are not modelled yet. Until then, the alternative is named in `schema:description` of both conditions.
+
 ## How to record a condition
 
 | Property | Required | Content |

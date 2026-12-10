@@ -1,0 +1,16 @@
+# Which conditions are checked by inspection points of more than one publisher?
+# These are candidates for reusing inspection results, e.g. between the FOAG and a label.
+PREFIX eCH-0264: <https://agriculture.ld.admin.ch/eCH-0264/1/>
+PREFIX schema: <http://schema.org/>
+
+SELECT ?condition (GROUP_CONCAT(DISTINCT ?publisherName; separator = ", ") AS ?publishers) (COUNT(DISTINCT ?point) AS ?points)
+WHERE {
+  ?point eCH-0264:checks ?c ;
+         schema:isPartOf/schema:publisher ?publisher .
+  ?publisher schema:name ?publisherName .
+  ?c schema:name ?condition .
+  FILTER(lang(?publisherName) = "de" && lang(?condition) = "de")
+}
+GROUP BY ?condition
+HAVING (COUNT(DISTINCT ?publisher) > 1)
+ORDER BY ?condition

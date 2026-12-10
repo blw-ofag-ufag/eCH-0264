@@ -1,0 +1,90 @@
+# ==============================================================================
+# CONDITIONS: REGULAR OUTDOOR EXERCISE (RAUS)
+# ==============================================================================
+#
+# Conditions from Annex 6 letter B no. 1–2 of the Direct Payments Ordinance
+# (DZV), version of 24 November 2026. Scope of this pilot: cattle and water
+# buffalo; conditions that the DZV states once for several animal genera are
+# recorded once and apply to all of them (eCH-0264:appliesTo).
+#
+# Deliberately not recorded yet: specific conditions for horses, goats and sheep
+# (no. 2.4 let. b–c, 2.8–2.10), pigs and poultry (no. 3–5), and permissions
+# (no. 1.4, 1.5, 1.7, 2.6), which do not create a condition for the farm.
+
+@prefix checklist:       <https://agriculture.ld.admin.ch/inspections/checklist/> .
+@prefix condition:       <https://agriculture.ld.admin.ch/inspections/condition/> .
+@prefix document:        <https://agriculture.ld.admin.ch/inspections/document/> .
+@prefix inspectionpoint: <https://agriculture.ld.admin.ch/inspections/inspection-point/> .
+@prefix organization:    <https://agriculture.ld.admin.ch/inspections/organization/> .
+@prefix passage:         <https://agriculture.ld.admin.ch/inspections/passage/> .
+@prefix program:         <https://agriculture.ld.admin.ch/inspections/program/> .
+@prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
+@prefix prov:            <http://www.w3.org/ns/prov#> .
+@prefix schema:          <http://schema.org/> .
+@prefix xsd:             <http://www.w3.org/2001/XMLSchema#> .
+
+condition:d81428e3-88fe-5766-8239-a338db1c5d4e a eCH-0264:Condition ;
+    schema:name "Morastige Stellen auf Weiden sind ausgezäunt; ausgenommen sind Suhlen für Yaks, Wasserbüffel und Schweine."@de ;
+    prov:wasDerivedFrom passage:46bd926a-c533-5d9a-b583-1768a4b549d6 ,
+        passage:c7fd400a-16b5-5739-8968-c4c6ea2fe8d3 ;
+    eCH-0264:appliesTo program:a79761f7-36c1-5c98-a57f-2e72c583d9bb .
+
+condition:e812a13b-33e8-5e42-8cc4-2f3c069c1ce6 a eCH-0264:Condition ;
+    schema:name "Die Auslauffläche ist befestigt oder mit geeignetem Material ausreichend bedeckt."@de ;
+    prov:wasDerivedFrom passage:632fa872-e345-5e28-9a30-d308f104816b ;
+    eCH-0264:appliesTo program:a79761f7-36c1-5c98-a57f-2e72c583d9bb .
+
+condition:af3ce23f-9031-5781-86ce-c42257e72377 a eCH-0264:Condition ;
+    schema:name "Auf Betrieben, deren Haltungssystem die Einhaltung der Auslaufvorgaben nicht gewährleistet, ist jeder Auslauf spätestens drei Tage danach im Auslaufjournal eingetragen, pro Gruppe von Tieren mit gemeinsamem Auslauf oder pro Einzeltier."@de ;
+    schema:description "Haben Tiere der Rinder-, Pferde-, Ziegen- und Schafgattung oder Wasserbüffel während einer Zeitspanne täglich Zugang zu einem Auslauf, genügen Einträge am ersten und am letzten Tag dieser Zeitspanne."@de ;
+    prov:wasDerivedFrom passage:1676a461-bc06-5abc-842c-d612e0bc4211 ,
+        passage:0ba0137a-92bf-53ea-b2c1-aebd1538efd5 ;
+    eCH-0264:appliesTo program:a79761f7-36c1-5c98-a57f-2e72c583d9bb .
+
+condition:e1c96f15-03bf-5cac-b38b-45ebea41df42 a eCH-0264:Condition ;
+    schema:name "Vom 1. Mai bis zum 31. Oktober hatte jedes Tier an mindestens 26 Tagen pro Monat Auslauf auf einer Weide."@de ;
+    schema:description "Zulässige Abweichungen: bei kranken oder verletzten Tieren, rund um die Geburt, bei Eingriffen, vor Transporten, während Fütterung, Melken und Reinigung; Auslauffläche statt Weide bei starkem Niederschlag, im Frühjahr vor Vegetationsbeginn und in den ersten zehn Tagen der Galtzeit. Für bestimmte Tiere der Rindergattung gilt alternativ der dauernde Zugang zu einer Auslauffläche."@de ;
+    prov:wasDerivedFrom passage:fa7f6e59-576e-5658-b3e5-c0763a3f5e7f ,
+        passage:653659b3-6422-5e43-920f-64a33ccb9ef0 ,
+        passage:c7fd400a-16b5-5739-8968-c4c6ea2fe8d3 ,
+        passage:608c522e-2861-5bb5-ba25-a63ae90cabf5 ,
+        passage:2d72ce16-801c-5d87-8422-ff898cfd1e98 ,
+        passage:68a2ea41-840c-5b3f-97ad-0cc6ff0b13f3 ;
+    eCH-0264:appliesTo program:2d6c9fbd-56a6-5776-9e80-51a980e66895 ,
+        program:7817acc4-1b7c-5c1b-ac40-7d067cf62a55 ,
+        program:f8c47138-b1c5-5966-b073-de5c53856c2d ,
+        program:0072075f-f8b5-51e2-addf-e5da723d83ae .
+
+condition:f38989d6-b642-5bed-90f6-88d8f5422e3f a eCH-0264:Condition ;
+    schema:name "Vom 1. November bis zum 30. April hatte jedes Tier an mindestens 13 Tagen pro Monat Auslauf auf einer Auslauffläche oder einer Weide."@de ;
+    schema:description "Zulässige Abweichungen: bei kranken oder verletzten Tieren, rund um die Geburt, bei Eingriffen, vor Transporten, während Fütterung, Melken und Reinigung. Für bestimmte Tiere der Rindergattung gilt alternativ der dauernde Zugang zu einer Auslauffläche."@de ;
+    prov:wasDerivedFrom passage:fa7f6e59-576e-5658-b3e5-c0763a3f5e7f ,
+        passage:f60ea495-49b5-5c0b-8ddc-07ba3a542dc2 ,
+        passage:608c522e-2861-5bb5-ba25-a63ae90cabf5 ,
+        passage:2d72ce16-801c-5d87-8422-ff898cfd1e98 ;
+    eCH-0264:appliesTo program:2d6c9fbd-56a6-5776-9e80-51a980e66895 ,
+        program:7817acc4-1b7c-5c1b-ac40-7d067cf62a55 ,
+        program:f8c47138-b1c5-5966-b073-de5c53856c2d ,
+        program:0072075f-f8b5-51e2-addf-e5da723d83ae .
+
+condition:85d85840-17f4-5b81-a54d-5cb8f78c46ae a eCH-0264:Condition ;
+    schema:name "Tiere der Rindergattung und Wasserbüffel, die nicht nach den Weide- und Auslauftagen gehalten werden, haben während des ganzen Jahres dauernd Zugang zu einer Auslauffläche."@de ;
+    schema:description "Alternative zu den Weidetagen im Sommer und den Auslauftagen im Winter. Zulässig für alle Kategorien ausser Milchkühen, anderen Kühen und über 160 Tage alten weiblichen Nachzuchttieren."@de ;
+    prov:wasDerivedFrom passage:a25db1be-46fd-5d99-a204-3e87a22522ab ;
+    eCH-0264:appliesTo program:2d6c9fbd-56a6-5776-9e80-51a980e66895 .
+
+condition:59e60022-f999-5ca7-9b35-860ceb2958bf a eCH-0264:Condition ;
+    schema:name "Pro GVE der Tiere der Rindergattung und Wasserbüffel steht eine Weidefläche von mindestens vier Aren zur Verfügung."@de ;
+    prov:wasDerivedFrom passage:bb45466a-8a82-55b5-9bb7-a72a14f22439 ,
+        passage:4fc67823-9d2c-594a-b931-75fc5ae7c2b0 ;
+    eCH-0264:appliesTo program:2d6c9fbd-56a6-5776-9e80-51a980e66895 .
+
+condition:303b8cfc-dc35-575e-a36d-af17078bbe0b a eCH-0264:Condition ;
+    schema:name "Die Auslauffläche für Tiere der Rindergattung und Wasserbüffel erreicht pro Tier die Mindestmasse für die Gesamtfläche und für die ungedeckte Fläche."@de ;
+    schema:description "Die Mindestmasse hängen von Haltungsform (dauernd zugänglich, Laufstall, Anbindestall), Tierkategorie und Hornstatus ab, z. B. bei dauernd zugänglicher Auslauffläche für Kühe 10 m² Gesamtfläche, davon 2,5 m² ungedeckt."@de ;
+    prov:wasDerivedFrom passage:9185d88d-938a-5130-9abc-73959e1af563 ,
+        passage:f8c9d0a2-fbe6-54da-ad99-6b2c168bb0f0 ,
+        passage:637dadb6-d42d-5fdd-a648-fec0547bcc0e ,
+        passage:3e7b6278-898f-506b-9ad5-a19d7b8ea047 ,
+        passage:632fa872-e345-5e28-9a30-d308f104816b ;
+    eCH-0264:appliesTo program:2d6c9fbd-56a6-5776-9e80-51a980e66895 .
