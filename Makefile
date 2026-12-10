@@ -26,7 +26,7 @@ JAVA17             := $(VENV_JAVA_DIR)/jdk-17.0.2/bin/java
 
 # Inputs
 ONTO             := $(wildcard src/rdf/ontology/*.owl.ttl)
-DATA             := $(wildcard src/rdf/data/*.ttl)
+DATA             := $(wildcard src/rdf/data/*.ttl) $(wildcard src/rdf/data/*/*.ttl)
 SHAPES           := src/rdf/shapes/model.shacl.ttl
 METADATA         := src/rdf/metadata.ttl
 PREFIXES         := src/rdf/prefixes.ttl

@@ -1,23 +1,23 @@
 # ==============================================================================
-# ORGANISATIONEN
+# ORGANISATIONS
 # ==============================================================================
 #
-# Herausgeberinnen von Kontrollpunkten und Trägerinnen von Programmen im
-# landwirtschaftlichen Kontrollwesen: die drei Bundesämter, deren
-# Kontrollrubriken in Acontrol geführt werden, die Label-Organisationen, deren
-# Kontrollpunkte auf Agricheck/LINDAS publiziert sind (Bereich «Labels»), und
-# weitere Trägerinnen der Programme in programs.ttl.
+# Publishers of inspection points and providers of programs in agricultural
+# inspections: the three federal offices whose inspection sections are managed
+# in Acontrol, the label organisations whose inspection points are published on
+# Agricheck/LINDAS (area «Labels»), and further providers of the programs in
+# programs.ttl.
 #
-# Identität: Jede Organisation hat eine UID (Unternehmens-Identifikationsnummer,
-# UIDG SR 431.03). Das UID-Register des BFS (https://www.uid.admin.ch) ist die
-# Single Source of Truth für Name, Adresse und Rechtsform; die Angaben sind von
-# dort übernommen (Stand 10.11.2026; weitere Trägerinnen: Stand 3.12.2026). Mehrsprachige Namen, Kurznamen und
-# Verweise auf andere Register kommen hinzu.
+# Identity: every organisation has a UID (enterprise identification number,
+# UIDG SR 431.03). The UID register of the FSO (https://www.uid.admin.ch) is the
+# single source of truth for name, address and legal form; the data are taken
+# from there (as of 10.11.2026; further providers: as of 3.12.2026).
+# Multilingual names, short names and references to other registers are added.
 #
 # IRI: https://agriculture.ld.admin.ch/inspections/organization/{uuid}
-# Die UUID ist eine UUIDv5 (Namespace URL) über
-# "https://agriculture.ld.admin.ch/inspections/organization/{UID}", also aus
-# der UID reproduzierbar, ohne dass die UID Teil der IRI ist.
+# The UUID is a UUIDv5 (namespace URL) of
+# "https://agriculture.ld.admin.ch/inspections/organization/{UID}", so it can be
+# reproduced from the UID without the UID being part of the IRI.
 
 @prefix organization:    <https://agriculture.ld.admin.ch/inspections/organization/> .
 @prefix org:             <https://register.ld.admin.ch/opendataswiss/org/> .
@@ -26,7 +26,7 @@
 @prefix xsd:             <http://www.w3.org/2001/XMLSchema#> .
 
 # ==============================================================================
-# BUND
+# CONFEDERATION
 # ==============================================================================
 
 organization:abd289cb-3c63-57a9-b502-7458df457e04 a schema:GovernmentOrganization ;
@@ -103,7 +103,7 @@ organization:f86a274a-ba0b-580a-ac7f-46c672a1f390 a schema:GovernmentOrganizatio
     schema:url <https://www.bafu.admin.ch/> .
 
 # ==============================================================================
-# LABEL-ORGANISATIONEN
+# LABEL ORGANISATIONS
 # ==============================================================================
 
 organization:8d6e24cd-5bf9-5824-a080-874c13d9723f a schema:Organization ;
@@ -225,7 +225,7 @@ organization:f74498d5-7a3a-5486-9e79-e36ab0ca080a a schema:Organization ;
     schema:url <https://www.swissgap.ch/> .
 
 # ==============================================================================
-# WEITERE TRÄGERINNEN VON PROGRAMMEN
+# FURTHER PROGRAM PROVIDERS
 # ==============================================================================
 
 organization:592db31e-1035-5c14-8b1b-16f8e793c5e4 a schema:Organization ;
