@@ -2,13 +2,17 @@
 # CHECKLISTS AND INSPECTION POINTS
 # ==============================================================================
 #
-# Pilot: inspection section 11.01 «Graslandbasierte Milch- und Fleischproduktion»
-# of the FOAG Acontrol master list 2026. Name, focus point flag and possible
-# defects are taken from the master list (Masterliste 2026.xml); the master list
-# key (versionStableId) is stored in schema:identifier.
+# Inspection section 11.01 «Graslandbasierte Milch- und Fleischproduktion» of the
+# FOAG Acontrol master list 2026. Name, focus point flag and possible defects are
+# taken from the master list (Masterliste 2026.xml).
 #
-# An inspection point checks one or more conditions (eCH-0264:checks) and belongs
-# to a checklist for one inspection year.
+# One file per inspection section (rubric), named after its Acontrol elementId.
+# The section is modelled as a checklist for one inspection year; each inspection
+# point checks one or more conditions (eCH-0264:checks).
+#
+# Identifiers (schema:identifier, schema:PropertyValue), as in the master list:
+#   «Acontrol conjunctElementId»  human-readable code, e.g. «11.01_2021, 01»
+#   «Acontrol versionStableId»    machine-generated key, stable across years
 
 @prefix checklist:       <https://agriculture.ld.admin.ch/inspections/checklist/> .
 @prefix inspectionpoint: <https://agriculture.ld.admin.ch/inspections/inspection-point/> .
@@ -23,7 +27,15 @@ checklist:945b84fb-996c-5814-aa07-e0b2139ea825 a eCH-0264:Checklist ;
     schema:name "Graslandbasierte Milch- und Fleischproduktion"@de,
         "Production de lait et de viande basée sur les herbages"@fr,
         "Produzione di latte e carne basata sulla superficie inerbita"@it ;
-    schema:identifier "11.01_2021" ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol conjunctElementId" ;
+        schema:value "11.01_2021"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEC0C61D05E0532D0E870A0EAF"
+    ] ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;
@@ -33,14 +45,17 @@ inspectionpoint:5478b37e-749b-5b90-ac78-02967183a258 a eCH-0264:InspectionPoint 
     schema:name "Futterbilanz vorhanden und vollständig"@de,
         "Bilan fourrager disponible et complet"@fr,
         "Bilancio foraggero disponibile e completo"@it ;
-    schema:identifier "72B8BDC711044E47B3522775630E4BF9" ;
-    schema:alternateName "11.01_2021, 01" ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "acontrolConjunctElementId" ;
+        schema:value "11.01_2021, 01"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "acontrolVersionStableId" ;
+        schema:value "72B8BDC711044E47B3522775630E4BF9"
+    ] ;
     schema:position 1 ;
     schema:isPartOf checklist:945b84fb-996c-5814-aa07-e0b2139ea825 ;
-    eCH-0264:focusPoint true ;
-    eCH-0264:possibleDefect "Futterbilanz unvollständig, fehlend, falsch oder unbrauchbar"@de,
-        "Bilan fourrager incomplet, manquant, erroné ou inutilisable"@fr,
-        "Bilancio foraggero incompleto, mancante, sbagliato o inutilizzabile"@it ;
     eCH-0264:checks condition:2ec08e01-78bd-5197-8aa0-4f7488146d17 ,
         condition:4c816760-5668-55f1-91ed-c2a86e006468 ,
         condition:8d3bf828-5ac5-547d-9161-cad1976d8adc ,
@@ -50,14 +65,17 @@ inspectionpoint:86402a79-aa8e-54ac-87a5-38d50d3d5b30 a eCH-0264:InspectionPoint 
     schema:name "Ausgeglichene Futterbilanz"@de,
         "Bilan fourrager équilibré"@fr,
         "Bilancio foraggero equilibrato"@it ;
-    schema:identifier "ECC66C78CD2D47419520015449561BCD" ;
-    schema:alternateName "11.01_2021, 02" ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol conjunctElementId" ;
+        schema:value "11.01_2021, 02"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "ECC66C78CD2D47419520015449561BCD"
+    ] ;
     schema:position 2 ;
     schema:isPartOf checklist:945b84fb-996c-5814-aa07-e0b2139ea825 ;
-    eCH-0264:focusPoint true ;
-    eCH-0264:possibleDefect "Überschrittene Futterbilanz"@de,
-        "Dépassement dans le bilan fourrager"@fr,
-        "Superamento del bilancio foraggero"@it ;
     eCH-0264:checks condition:fc31879e-90d1-526e-9a3f-d5c55f30b10b ,
         condition:63108db4-b11d-5e2c-8f43-f0c0e550e2c0 ,
         condition:5f312c27-ca35-508e-8524-a65213066d4d ,
