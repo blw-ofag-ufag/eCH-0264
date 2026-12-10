@@ -144,6 +144,7 @@ def main():
                  for lang in LANGS}
         position = 0
         last_numbered = {}                             # parent key -> key of its last numbered item
+        seen_keys = set()
         for element in trees["de"].iter():
             eid = element.get("eId")
             if not eid or element.tag == AKN + "listIntroduction":
@@ -165,6 +166,13 @@ def main():
             node = passage_iri(work, version, key)
             position += 1
             parent_key = re.sub(r"/list_[^/]+", "", key).rsplit("/", 1)[0] if "/" in key else None
+            number = re.fullmatch(r"lbl_(\d+(?:_\d+)+)", last)
+            if number:
+                # Fedlex lists «1.1.1» as a sibling of «1.1»; make it a sub-passage of «1.1» if that exists
+                upper = f"{parent}/lbl_{number.group(1).rsplit('_', 1)[0]}"
+                if upper in seen_keys:
+                    parent_key = upper
+            seen_keys.add(key)
             graph.add((node, RDF.type, ECH.Passage))
             graph.add((node, SCHEMA.identifier, Literal(key)))
             graph.add((node, SCHEMA.position, Literal(position, datatype=XSD.integer)))
