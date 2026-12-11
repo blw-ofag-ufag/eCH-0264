@@ -26,6 +26,7 @@ checklist:8e0bdcac-71de-5ca0-bfee-941ab03b8255 a eCH-0264:Checklist ;
         schema:value "C3AC1DC7CB4A4CBCA428AB4C0446C4B5"
     ] ;
     schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
+    schema:position 5 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;

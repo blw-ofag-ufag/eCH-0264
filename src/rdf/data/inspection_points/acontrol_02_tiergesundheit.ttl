@@ -16,6 +16,7 @@ checklist:86fb2c35-1460-5875-9b35-5997df589712 a eCH-0264:Checklist ;
     schema:name "Tiergesundheit, Tierverkehr und Tierarzneimittel"@de,
         "Santé animale, trafic des animaux et médicaments vétérinaires"@fr,
         "Salute degli animali, traffico di animali e medicamenti veterinari"@it ;
+    schema:position 3 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;
@@ -35,6 +36,7 @@ checklist:3cec2064-7051-595c-9b7e-7b0c13193c92 a eCH-0264:Checklist ;
         schema:value "45DFDCDB687747CB8ACA3B575287DEFD"
     ] ;
     schema:isPartOf checklist:86fb2c35-1460-5875-9b35-5997df589712 ;
+    schema:position 18 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;
@@ -54,6 +56,7 @@ checklist:63c6e2f9-8df1-5ffe-a869-d6b732237051 a eCH-0264:Checklist ;
         schema:value "57A74BCEB0A91D05E0532D0E870A0EAF"
     ] ;
     schema:isPartOf checklist:86fb2c35-1460-5875-9b35-5997df589712 ;
+    schema:position 7 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;
@@ -73,6 +76,7 @@ checklist:f547dd2a-ba82-52de-866e-3fe2b9e9d3fe a eCH-0264:Checklist ;
         schema:value "57A74BCEB1001D05E0532D0E870A0EAF"
     ] ;
     schema:isPartOf checklist:86fb2c35-1460-5875-9b35-5997df589712 ;
+    schema:position 8 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;
@@ -92,6 +96,7 @@ checklist:686c6630-56f1-52bb-a9a0-ec2ef0c94d28 a eCH-0264:Checklist ;
         schema:value "52DC821592B2498586EC8ACB0677DC3B"
     ] ;
     schema:isPartOf checklist:86fb2c35-1460-5875-9b35-5997df589712 ;
+    schema:position 9 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;
@@ -111,6 +116,7 @@ checklist:e5e1661c-3cfc-5753-a3c1-1a096362a35a a eCH-0264:Checklist ;
         schema:value "57A74BCEB0D71D05E0532D0E870A0EAF"
     ] ;
     schema:isPartOf checklist:86fb2c35-1460-5875-9b35-5997df589712 ;
+    schema:position 10 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;
@@ -130,6 +136,7 @@ checklist:3a157245-b3e8-5b4d-8ff8-1de2a87f0812 a eCH-0264:Checklist ;
         schema:value "57A74BCEB0391D05E0532D0E870A0EAF"
     ] ;
     schema:isPartOf checklist:86fb2c35-1460-5875-9b35-5997df589712 ;
+    schema:position 11 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;
@@ -149,6 +156,7 @@ checklist:e991e4f6-5fef-55ed-8b60-18bbc04d5b42 a eCH-0264:Checklist ;
         schema:value "57A74BCEB1581D05E0532D0E870A0EAF"
     ] ;
     schema:isPartOf checklist:86fb2c35-1460-5875-9b35-5997df589712 ;
+    schema:position 12 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;
@@ -168,6 +176,7 @@ checklist:f1b62f3f-04c4-52ae-b035-7f9886fd457b a eCH-0264:Checklist ;
         schema:value "57A74BCEB4991D05E0532D0E870A0EAF"
     ] ;
     schema:isPartOf checklist:86fb2c35-1460-5875-9b35-5997df589712 ;
+    schema:position 13 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;
@@ -187,6 +196,7 @@ checklist:6eb4c0ee-06e4-5255-867c-fbe7aa80b945 a eCH-0264:Checklist ;
         schema:value "57A74BCEB06A1D05E0532D0E870A0EAF"
     ] ;
     schema:isPartOf checklist:86fb2c35-1460-5875-9b35-5997df589712 ;
+    schema:position 14 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;
@@ -206,6 +216,7 @@ checklist:717a1116-7364-595e-bd6f-8d3544d82b02 a eCH-0264:Checklist ;
         schema:value "C8F4B68654354A44867D9DC2E372236A"
     ] ;
     schema:isPartOf checklist:86fb2c35-1460-5875-9b35-5997df589712 ;
+    schema:position 15 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;
@@ -225,6 +236,7 @@ checklist:ec7ed546-d78e-567c-aca0-2552b25181dc a eCH-0264:Checklist ;
         schema:value "B2A7469BF80347B180AE69F801040025"
     ] ;
     schema:isPartOf checklist:86fb2c35-1460-5875-9b35-5997df589712 ;
+    schema:position 16 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;
@@ -244,6 +256,7 @@ checklist:01936f1b-d4a9-56f4-804c-7c79c8972d03 a eCH-0264:Checklist ;
         schema:value "69186F6ECF984CF79B567FC343EBE531"
     ] ;
     schema:isPartOf checklist:86fb2c35-1460-5875-9b35-5997df589712 ;
+    schema:position 17 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;

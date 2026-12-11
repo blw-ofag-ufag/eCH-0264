@@ -16,6 +16,7 @@ checklist:d2a86b5c-2506-541c-968f-ecb438597cb7 a eCH-0264:Checklist ;
     schema:name "Bodenfruchtbarkeit"@de,
         "Fertilité du sol"@fr,
         "Fertilità del suolo"@it ;
+    schema:position 22 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:87288a98-dd51-5bd3-8fb3-7ee8df8f95ca ;
@@ -36,6 +37,7 @@ checklist:442a5ca5-ea68-5981-89eb-1e80666bd61c a eCH-0264:Checklist ;
         schema:value "1F44218E7A46479B8A982149FD01B279"
     ] ;
     schema:isPartOf checklist:d2a86b5c-2506-541c-968f-ecb438597cb7 ;
+    schema:position 1 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:6dc43c2d-ade0-5432-8a0b-5bd140dc4695 ;
@@ -56,6 +58,7 @@ checklist:874a0325-44cd-59a8-a469-16acab50779a a eCH-0264:Checklist ;
         schema:value "D14116474BB345F5A176DB200E40A8DD"
     ] ;
     schema:isPartOf checklist:d2a86b5c-2506-541c-968f-ecb438597cb7 ;
+    schema:position 2 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:4a5b82f2-1178-5ed5-bacb-bc914078b3f0 ;

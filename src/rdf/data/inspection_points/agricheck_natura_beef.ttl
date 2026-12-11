@@ -31,6 +31,7 @@ checklist:39ce49fe-b015-5137-ac7d-d98e92fd1fe0 a eCH-0264:Checklist ;
         schema:propertyID "Agricheck key" ;
         schema:value "84EA1092A8794BB0AFD2B7A486619C7G"
     ] ;
+    schema:position 24 ;
     schema:publisher organization:44bc823f-d365-5659-84b8-50ecdd093924 ;
     schema:isBasedOn document:a63de0be-0aa0-553a-9d12-bfc39c3c1279 ;
     eCH-0264:appliesTo program:2ca06fb2-9d46-5717-8fa7-8dd85bcfdd23 .

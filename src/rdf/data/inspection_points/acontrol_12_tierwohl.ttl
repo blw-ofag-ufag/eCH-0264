@@ -16,6 +16,7 @@ checklist:0172fb78-a2ce-5f57-8596-e6f9d628fd8b a eCH-0264:Checklist ;
     schema:name "Weidebeitrag"@de,
         "Contribution à la mise au pâturage"@fr,
         "Contributo per il pascolo"@it ;
+    schema:position 17 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:33e18754-5703-57e9-85e6-7394662d2f17 ;
@@ -26,6 +27,7 @@ checklist:e0ddbcc3-6456-56c0-9f05-685c9922b49b a eCH-0264:Checklist ;
     schema:name "RAUS"@de,
         "SRPA"@fr,
         "URA"@it ;
+    schema:position 16 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:a79761f7-36c1-5c98-a57f-2e72c583d9bb ;
@@ -36,6 +38,7 @@ checklist:d3260e07-d65f-5fc7-8438-e4d7496ac42d a eCH-0264:Checklist ;
     schema:name "BTS"@de,
         "SST"@fr,
         "SSRA"@it ;
+    schema:position 15 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:6333494f-5b34-5b09-a531-29a908876901 ;
@@ -56,6 +59,7 @@ checklist:a71b0b6d-2dc7-5f76-a5cb-f0894a939579 a eCH-0264:Checklist ;
         schema:value "57A74BCEC0D11D05E0532D0E870A0EAF"
     ] ;
     schema:isPartOf checklist:d3260e07-d65f-5fc7-8438-e4d7496ac42d ;
+    schema:position 1 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:c710958c-c06e-5a94-b084-9f6217b46305 ;
@@ -76,6 +80,7 @@ checklist:b64ee49c-e6a5-5577-a56d-73d9994fb61a a eCH-0264:Checklist ;
         schema:value "57A74BCEBDC31D05E0532D0E870A0EAF"
     ] ;
     schema:isPartOf checklist:d3260e07-d65f-5fc7-8438-e4d7496ac42d ;
+    schema:position 2 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:57784514-8bf0-5de2-919b-230bb36edfe0 ;
@@ -96,6 +101,7 @@ checklist:da58332f-7fc1-565e-a75b-4cdefa59fbe1 a eCH-0264:Checklist ;
         schema:value "57A74BCEC1A71D05E0532D0E870A0EAF"
     ] ;
     schema:isPartOf checklist:d3260e07-d65f-5fc7-8438-e4d7496ac42d ;
+    schema:position 3 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:8a765e73-013e-53c7-a462-5ae9670ddee8 ;
@@ -116,6 +122,7 @@ checklist:aa9bcbef-fb5c-5a1c-88c9-8013f9936516 a eCH-0264:Checklist ;
         schema:value "57A74BCEBE681D05E0532D0E870A0EAF"
     ] ;
     schema:isPartOf checklist:d3260e07-d65f-5fc7-8438-e4d7496ac42d ;
+    schema:position 4 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:640376e4-2c2d-5efb-9466-477360447888 ;
@@ -136,6 +143,7 @@ checklist:7887d7ef-8faf-5cee-8e66-67f6ceb1118f a eCH-0264:Checklist ;
         schema:value "57A74BCEC2421D05E0532D0E870A0EAF"
     ] ;
     schema:isPartOf checklist:d3260e07-d65f-5fc7-8438-e4d7496ac42d ;
+    schema:position 5 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:62135bcc-fd82-5aca-a9f2-8197f87b2fc7 ;
@@ -156,6 +164,7 @@ checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c a eCH-0264:Checklist ;
         schema:value "57A74BCEBF251D05E0532D0E870A0EAF"
     ] ;
     schema:isPartOf checklist:d3260e07-d65f-5fc7-8438-e4d7496ac42d ;
+    schema:position 6 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:4c72683c-9aaa-5e6f-9078-a24625c065e6 ;
@@ -176,6 +185,7 @@ checklist:ebee3a90-c11b-5592-a022-f713cf070557 a eCH-0264:Checklist ;
         schema:value "72E3C035DA944D22A3A8612824602E3A"
     ] ;
     schema:isPartOf checklist:e0ddbcc3-6456-56c0-9f05-685c9922b49b ;
+    schema:position 1 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:2d6c9fbd-56a6-5776-9e80-51a980e66895 ;
@@ -196,6 +206,7 @@ checklist:70366bb0-eeb1-5d11-9688-e0109a9e1f4f a eCH-0264:Checklist ;
         schema:value "A8249C889C964BA1B97B0633AD25B9B8"
     ] ;
     schema:isPartOf checklist:e0ddbcc3-6456-56c0-9f05-685c9922b49b ;
+    schema:position 2 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:7817acc4-1b7c-5c1b-ac40-7d067cf62a55 ;
@@ -216,6 +227,7 @@ checklist:e6f4d65f-f713-5d95-947a-49e21a07e722 a eCH-0264:Checklist ;
         schema:value "B30B90DFC2CE4DA9B6B2E9CBEC8BA383"
     ] ;
     schema:isPartOf checklist:e0ddbcc3-6456-56c0-9f05-685c9922b49b ;
+    schema:position 3 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:f8c47138-b1c5-5966-b073-de5c53856c2d ;
@@ -236,6 +248,7 @@ checklist:326db06a-b3b6-5227-a3ec-8700e23bad42 a eCH-0264:Checklist ;
         schema:value "A8D4945497524A4A9871B2BF6FECFA06"
     ] ;
     schema:isPartOf checklist:e0ddbcc3-6456-56c0-9f05-685c9922b49b ;
+    schema:position 4 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:0072075f-f8b5-51e2-addf-e5da723d83ae ;
@@ -256,6 +269,7 @@ checklist:846a71fd-ad23-5934-9345-cd623180b9b4 a eCH-0264:Checklist ;
         schema:value "57A74BCEBF2C1D05E0532D0E870A0EAF"
     ] ;
     schema:isPartOf checklist:e0ddbcc3-6456-56c0-9f05-685c9922b49b ;
+    schema:position 5 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:6e320c42-f6da-5da0-a134-2c7ca34bec97 ;
@@ -276,6 +290,7 @@ checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 a eCH-0264:Checklist ;
         schema:value "57A74BCEC3B11D05E0532D0E870A0EAF"
     ] ;
     schema:isPartOf checklist:e0ddbcc3-6456-56c0-9f05-685c9922b49b ;
+    schema:position 6 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:e7020962-9603-52d3-bf17-ed609b65cecd ;
@@ -296,6 +311,7 @@ checklist:b7d9fdf0-13ba-5618-92d1-9d6b687b2c7a a eCH-0264:Checklist ;
         schema:value "5DC18C61EA4041BB9ED77DA045C42BD0"
     ] ;
     schema:isPartOf checklist:e0ddbcc3-6456-56c0-9f05-685c9922b49b ;
+    schema:position 7 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:01512a53-681f-5db0-8462-859d3402826a ;
@@ -316,6 +332,7 @@ checklist:08d4e8a7-c938-52b3-a5fd-ce264e145708 a eCH-0264:Checklist ;
         schema:value "42322B5300474C3D944CC1033F7653B6"
     ] ;
     schema:isPartOf checklist:0172fb78-a2ce-5f57-8596-e6f9d628fd8b ;
+    schema:position 1 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;
@@ -335,6 +352,7 @@ checklist:11c3e7a9-6802-516d-8f6f-cce210b248b2 a eCH-0264:Checklist ;
         schema:value "ABF667644332451BA425C81187877E8C"
     ] ;
     schema:isPartOf checklist:0172fb78-a2ce-5f57-8596-e6f9d628fd8b ;
+    schema:position 2 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;

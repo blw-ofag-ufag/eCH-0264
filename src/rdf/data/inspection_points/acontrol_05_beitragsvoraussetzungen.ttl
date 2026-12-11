@@ -25,6 +25,7 @@ checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD7A1D05E0532D0E870A0EAF"
     ] ;
+    schema:position 9 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ;

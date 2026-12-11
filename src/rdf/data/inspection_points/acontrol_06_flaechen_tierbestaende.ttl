@@ -16,6 +16,7 @@ checklist:c74926f0-f190-50da-88f6-d5aa7678a152 a eCH-0264:Checklist ;
     schema:name "Strukturdaten"@de,
         "Données structurelles"@fr,
         "Dati strutturali"@it ;
+    schema:position 10 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;
@@ -35,6 +36,7 @@ checklist:c8670650-782f-56cd-b740-0cccc281b4fa a eCH-0264:Checklist ;
         schema:value "57A74BCEBD821D05E0532D0E870A0EAF"
     ] ;
     schema:isPartOf checklist:c74926f0-f190-50da-88f6-d5aa7678a152 ;
+    schema:position 1 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ;
@@ -55,6 +57,7 @@ checklist:f9f65115-ea09-56c5-bee3-222095fde48d a eCH-0264:Checklist ;
         schema:value "57A74BCEB8251D05E0532D0E870A0EAF"
     ] ;
     schema:isPartOf checklist:c74926f0-f190-50da-88f6-d5aa7678a152 ;
+    schema:position 2 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:64f06f42-ed80-53ab-af18-dccbba0fa686 ;
@@ -75,6 +78,7 @@ checklist:1b495b9a-d602-5e9f-af36-0847ff8f150b a eCH-0264:Checklist ;
         schema:value "57A74BCEB82A1D05E0532D0E870A0EAF"
     ] ;
     schema:isPartOf checklist:c74926f0-f190-50da-88f6-d5aa7678a152 ;
+    schema:position 3 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ;
@@ -95,6 +99,7 @@ checklist:36c09eaa-2d06-58ab-9b77-a058574b287d a eCH-0264:Checklist ;
         schema:value "57A74BCEB82D1D05E0532D0E870A0EAF"
     ] ;
     schema:isPartOf checklist:c74926f0-f190-50da-88f6-d5aa7678a152 ;
+    schema:position 4 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ;
