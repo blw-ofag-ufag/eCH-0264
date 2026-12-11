@@ -1,0 +1,429 @@
+# ==============================================================================
+# CONDITIONS: BIOLOGISCHE LANDWIRTSCHAFT (BIO-VERORDNUNG)
+# ==============================================================================
+#
+# Conditions for farms from the Organic Farming Ordinance (Bio-Verordnung,
+# SR 910.18), version of 1 January 2025: principles (Art. 3), production
+# (chapter 2, Art. 6–16h) and duties of producers (Art. 24abis, 25).
+# Conditions shared with the ÖLN (nutrient balance, sprayer test, animal
+# welfare legislation) are recorded once in oeln.ttl and apply to both programs.
+#
+# Deliberately not recorded: processing, labelling and imports (chapters 2a–4),
+# rules for certification bodies and authorities (chapters 5–8), delegations to
+# the WBF and permissions granted by the certification body. The detailed lists
+# of the WBF-Bio-Verordnung (permitted fertilisers, plant protection products,
+# feed) are referred to, not repeated.
+
+@prefix condition:       <https://agriculture.ld.admin.ch/inspections/condition/> .
+@prefix passage:         <https://agriculture.ld.admin.ch/inspections/passage/> .
+@prefix program:         <https://agriculture.ld.admin.ch/inspections/program/> .
+@prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
+@prefix prov:            <http://www.w3.org/ns/prov#> .
+@prefix schema:          <http://schema.org/> .
+
+condition:112ae9ce-6515-5979-8277-4a6e3d54f503 a eCH-0264:Condition ;
+    schema:name "Es werden keine gentechnisch veränderten Organismen und keine aus oder durch solche Organismen hergestellten Erzeugnisse verwendet."@de ;
+    prov:wasDerivedFrom passage:340954f2-9ab4-568c-85c3-f4ffd04d2446 ,
+        passage:dc46e560-866b-5450-8cd9-90f6ac8c904d ,
+        passage:d9110ce1-8daa-5105-a0c7-3aae44078d02 ,
+        passage:09df2156-42fb-5515-92cc-effb004980ee ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:0195dec2-92bd-5238-9e4f-729909879a2c a eCH-0264:Condition ;
+    schema:name "Der gesamte Betrieb wird biologisch bewirtschaftet."@de ;
+    schema:description "Ausnahmen für Dauerkulturen nach Art. 7 Bio-Verordnung."@de ;
+    prov:wasDerivedFrom passage:11063851-111c-52f8-abe6-b5f50f994216 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:5d290578-9587-538b-906a-3ca32c50550e a eCH-0264:Condition ;
+    schema:name "Nicht biologisch bewirtschaftete Flächen mit Dauerkulturen innerhalb des Biobetriebs erfüllen den ÖLN."@de ;
+    prov:wasDerivedFrom passage:0f6bf43b-832c-5849-908c-a57a06d6b6b0 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:99026a51-3940-5215-9553-1a1812375c78 a eCH-0264:Condition ;
+    schema:name "Nicht biologisch bewirtschaftete Flächen mit Dauerkulturen sind seit mindestens fünf Jahren dieselben."@de ;
+    prov:wasDerivedFrom passage:e306fc26-2f87-598d-90ea-2cc9a010ba7b ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:10314c4c-7fe9-5f38-895a-3e5c98f9507a a eCH-0264:Condition ;
+    schema:name "Jede Dauerkultur ist innerhalb des Betriebs entweder gesamthaft biologisch oder gesamthaft nicht biologisch bewirtschaftet."@de ;
+    prov:wasDerivedFrom passage:2d03878d-62f3-5c9d-91d8-a057c655bee1 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:8619459b-e407-51fc-9d9a-9fc38e12f13e a eCH-0264:Condition ;
+    schema:name "Während der Umstellung sind die Anforderungen der Bio-Verordnung eingehalten."@de ;
+    schema:description "Die Umstellungsdauer beträgt zwei Jahre, auch für neu hinzukommende Flächen; Umstelldatum ist jeweils der 1. Januar."@de ;
+    prov:wasDerivedFrom passage:9401909d-e7dc-5e57-b68d-ac81d7bf96ea ,
+        passage:40a65648-33a7-5c5d-8eb9-74614ea17b16 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:45662ea8-ce0c-5fa6-b620-23d942ee68a2 a eCH-0264:Condition ;
+    schema:name "Die zu Beginn der Umstellung mit der Zertifizierungsstelle festgelegten Massnahmen sind umgesetzt."@de ;
+    prov:wasDerivedFrom passage:ec3121a7-0fbb-596b-b4af-7dce5d0fe65b ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:6a5547df-ab20-58a4-b23c-110baa072344 a eCH-0264:Condition ;
+    schema:name "Bei schrittweiser Umstellung liegt ein verbindlicher Umstellungsplan mit den Umstellungsschritten und einem Zeitplan vor."@de ;
+    prov:wasDerivedFrom passage:f9b1f5a1-70cd-57a4-9fca-6242795ea930 ,
+        passage:9edc0af0-c57b-5bb4-be45-eb1cd71e3bfe ,
+        passage:b78d9ea5-c6d8-55d4-835a-5e088e713063 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:b1878e47-48e7-557e-b94f-4f886646782f a eCH-0264:Condition ;
+    schema:name "Bei schrittweiser Umstellung ist der gesamte Betrieb innert fünf Jahren vollständig umgestellt."@de ;
+    prov:wasDerivedFrom passage:f9b1f5a1-70cd-57a4-9fca-6242795ea930 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:a2075457-8e68-5c10-aec6-92019c739170 a eCH-0264:Condition ;
+    schema:name "Bei schrittweiser Umstellung sind die unterschiedlich bewirtschafteten Flächen eindeutig abgegrenzt."@de ;
+    prov:wasDerivedFrom passage:0e9dec48-caad-5e45-91cd-4624301b891c ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:c8e3571d-c24a-58c4-b2b3-1c761a8a715e a eCH-0264:Condition ;
+    schema:name "Bei schrittweiser Umstellung gelangen keine unerlaubten Hilfsstoffe durch Abdrift auf die biologisch bewirtschafteten Flächen."@de ;
+    prov:wasDerivedFrom passage:a1bb02c9-ab34-5cf0-ad08-dbba29623710 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:2b3e820b-08a2-506a-82b6-499a7eec8035 a eCH-0264:Condition ;
+    schema:name "Bei schrittweiser Umstellung werden die unterschiedlich produzierten Erzeugnisse getrennt geerntet und gelagert."@de ;
+    prov:wasDerivedFrom passage:e9fe6a5a-d8f8-52fa-b35e-43744402961f ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:958ff19e-7730-5ce2-a986-2b537af06d25 a eCH-0264:Condition ;
+    schema:name "Bei schrittweiser Umstellung erfüllen die nicht biologisch bewirtschafteten Flächen den ÖLN."@de ;
+    prov:wasDerivedFrom passage:ad1b7f6c-10c8-588b-8846-ba953f9da39d ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:8fab229b-0bea-5abf-a922-c8cdc04cf859 a eCH-0264:Condition ;
+    schema:name "Bei schrittweiser Umstellung ist von den biologisch produzierten Erzeugnissen jährlich eine Stichprobe zur Rückstandsanalyse entnommen."@de ;
+    prov:wasDerivedFrom passage:92fe0ced-b757-5bd8-9cf8-d94eef3702ca ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:aa2d98f6-0f68-5107-9a2b-de59b839871a a eCH-0264:Condition ;
+    schema:name "Es werden keine nicht eindeutig unterscheidbaren Sorten parallel biologisch und nicht biologisch produziert."@de ;
+    prov:wasDerivedFrom passage:760434b5-7dca-5723-a6ba-2b8a8c5e898e ,
+        passage:494200b1-2771-5fd4-8597-aca410e7025d ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:ed4e9faf-bee0-5105-9bbe-60cb848fd405 a eCH-0264:Condition ;
+    schema:name "Es werden keine Tiere der gleichen Nutztierkategorie parallel biologisch und nicht biologisch gehalten."@de ;
+    prov:wasDerivedFrom passage:760434b5-7dca-5723-a6ba-2b8a8c5e898e ,
+        passage:f43b872d-c315-54ee-85ed-31066a923230 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:28efb9f5-8e32-589d-94ae-74cfebdf23fc a eCH-0264:Condition ;
+    schema:name "Fruchtfolge und Bewirtschaftung verursachen keine Fruchtfolgeprobleme, keine Bodenerosion und keine Abschwemmung oder Auswaschung von Nährstoffen und Pflanzenschutzmitteln."@de ;
+    prov:wasDerivedFrom passage:0386b475-abdd-56f5-88c7-c1c31176dd9a ,
+        passage:1dfe9826-ab12-5de3-b15e-0a3fbd820acc ,
+        passage:71cb6732-ef00-5147-9c0e-2303d2e45249 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:0951fd3c-6571-5244-b31a-d1350f023bc1 a eCH-0264:Condition ;
+    schema:name "Es werden keine Pflanzen in Hydrokultur angebaut."@de ;
+    schema:description "Zulässig sind Topfpflanzen und Kräuter, die im Topf verkauft werden, Sämlinge und Setzlinge in Behältnissen, Sprossen sowie Treibzichorien."@de ;
+    prov:wasDerivedFrom passage:00dbd729-6aa7-5089-b730-d6ebbec05f72 ,
+        passage:a7837830-0b66-5b3b-90b2-53c33da7fdbb ,
+        passage:e39b30c6-e96f-5210-b99c-1122ad88f142 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:01606e57-9016-525a-8f4d-e0c5e0691d9e a eCH-0264:Condition ;
+    schema:name "Es werden nur die für die biologische Landwirtschaft zugelassenen Pflanzenschutzmittel verwendet."@de ;
+    prov:wasDerivedFrom passage:f7bb1b71-5040-5239-aca9-3a0c12434dce ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:a1b12c16-2bc9-56a1-bd3c-4985f1fc37c0 a eCH-0264:Condition ;
+    schema:name "Pflanzenschutzmittel werden nur bei unmittelbarer Bedrohung der Kulturen verwendet."@de ;
+    prov:wasDerivedFrom passage:6e360d1f-752a-5748-b93a-4e9b25492a93 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:a2243a5a-3810-55a0-8f6d-de0696877794 a eCH-0264:Condition ;
+    schema:name "Es werden keine Herbizide, Wachstumsregulatoren und Welkemittel eingesetzt."@de ;
+    prov:wasDerivedFrom passage:3f73c9be-3441-50bb-bf60-b1778d498f6b ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:8d3e30d9-d203-5198-b548-b36e52b31b99 a eCH-0264:Condition ;
+    schema:name "Das Dämpfen der Erde ist auf den gedeckten Gemüseanbau und die Setzlingsanzucht beschränkt."@de ;
+    prov:wasDerivedFrom passage:7fc6474d-9301-548f-86d5-f7a3e5c7cf0c ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:c1c7518b-6135-5c2a-8f4f-6945e41211fc a eCH-0264:Condition ;
+    schema:name "Organische Dünger wie Hofdünger und Komposte stammen nach Möglichkeit aus dem eigenen Betrieb."@de ;
+    prov:wasDerivedFrom passage:e697a1bf-e1df-5e34-81b6-28dd8fded242 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:3299d0d0-520f-5aab-bf64-2036a437cae6 a eCH-0264:Condition ;
+    schema:name "Es werden nur die für die biologische Landwirtschaft zugelassenen Dünger verwendet."@de ;
+    prov:wasDerivedFrom passage:8a16179a-a269-568c-994d-a7394fce21b8 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:52437b36-d3d1-59b1-a916-488a7aee4c39 a eCH-0264:Condition ;
+    schema:name "Es werden keine mineralischen Stickstoffdünger verwendet."@de ;
+    prov:wasDerivedFrom passage:8a16179a-a269-568c-994d-a7394fce21b8 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:d8df71ef-bcf8-56c0-95ea-deb462314356 a eCH-0264:Condition ;
+    schema:name "Die ausgebrachte Nährstoffmenge entspricht höchstens 2,5 Düngergrossvieheinheiten pro Hektare, abgestuft nach Bodenbelastbarkeit, Höhenlage und Topografie, oder den tieferen kantonalen Grenzwerten."@de ;
+    prov:wasDerivedFrom passage:1a3c76a3-e5d4-5904-86d2-b56a771d665a ,
+        passage:c41d3959-1b2a-51c5-ad97-77ff00f5c706 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:f1d2acdf-026f-5e8e-9b59-5a0a23d2fd54 a eCH-0264:Condition ;
+    schema:name "Hofdünger werden nur an Betriebe abgegeben und nur von Betrieben übernommen, die den ÖLN erfüllen."@de ;
+    prov:wasDerivedFrom passage:42546ae4-8aab-540d-8a46-178656d62eeb ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:d765b1f4-0a1c-52c3-b7ea-606b6b1e2b5e a eCH-0264:Condition ;
+    schema:name "Saat- und Pflanzgut sowie vegetatives Vermehrungsmaterial stammen aus Biobetrieben."@de ;
+    schema:description "Zulässig ist in-vitro vermehrtes, zertifiziertes Pflanzmaterial sowie nicht biologisches Material unter den Voraussetzungen von Art. 13a Bio-Verordnung."@de ;
+    prov:wasDerivedFrom passage:360d5d94-649d-5159-9e2f-6668d5d4baee ,
+        passage:cc4acd1e-b75f-598a-b683-c055309b3901 ,
+        passage:75498553-bda5-5865-8864-54bc61678a61 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:c27c4e61-7f24-58ae-90ba-c76a9e07a649 a eCH-0264:Condition ;
+    schema:name "Für verwendetes nicht biologisches Saatgut oder Vermehrungsmaterial ist anhand des Informationssystems nach Art. 33a Bio-Verordnung nachgewiesen, dass kein geeignetes biologisches Material verfügbar war."@de ;
+    prov:wasDerivedFrom passage:e2a98698-d937-54e5-a859-f68fb1d91001 ,
+        passage:c32bb4ae-e867-59c3-88e9-de1f1f857be4 ,
+        passage:9a94ee02-46e4-5707-ad39-3b8e615950a3 ,
+        passage:87cfb653-79dc-553e-939f-08fb60de7781 ,
+        passage:69540c76-efbb-54ba-ace5-6161d50b1489 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:08e953ae-8d5b-5669-a852-75db731421f8 a eCH-0264:Condition ;
+    schema:name "Die Verwendung von nicht biologischem Saatgut oder Vermehrungsmaterial ist mit Menge und Sorte dem Informationssystem gemeldet."@de ;
+    prov:wasDerivedFrom passage:278fcc3f-a7b3-536f-9b28-619467f1df92 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:56b19b4b-b03f-5f77-af3a-48a7606c1296 a eCH-0264:Condition ;
+    schema:name "Verwendetes nicht biologisches Pflanzenvermehrungsmaterial ist nicht mit Pflanzenschutzmitteln behandelt, ausser mit in der biologischen Produktion zulässigen oder phytosanitär vorgeschriebenen Behandlungen."@de ;
+    prov:wasDerivedFrom passage:9f55c34c-4614-50a2-94cd-3116d1ab3826 ,
+        passage:539bf074-25d4-5c08-98c9-d9c7f3570bd0 ,
+        passage:aaac5f7e-569d-5108-a154-64c5290355b5 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:6dae6517-3528-5f2b-88d8-0db767fbca04 a eCH-0264:Condition ;
+    schema:name "Die Flächen, auf denen Wildpflanzen gesammelt werden, sind in den drei Jahren vor dem Sammeln nicht mit unzulässigen Mitteln behandelt worden."@de ;
+    prov:wasDerivedFrom passage:c3cebcbc-7fde-5d63-bd17-3fdf139aa4d1 ,
+        passage:c9d3949c-d765-584d-8d7c-bf39b45d70b1 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:d05fca9a-d497-5648-9434-1c6dcf578d89 a eCH-0264:Condition ;
+    schema:name "Das Sammelgebiet für Wildpflanzen ist geografisch abgegrenzt."@de ;
+    prov:wasDerivedFrom passage:0c2a4a6a-5da1-527c-8ecb-63beedb12478 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:1bf688e7-2117-527b-9d27-befc7d47f374 a eCH-0264:Condition ;
+    schema:name "Die Sammeltätigkeit ist ausführlich dokumentiert."@de ;
+    prov:wasDerivedFrom passage:719732f0-4238-5573-b13d-b43e7dfa7158 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:06884560-c419-52ba-84c0-332b2d5ff65a a eCH-0264:Condition ;
+    schema:name "Tiere der Rinder- und Pferdegattung, Schafe, Ziegen, Schweine und Geflügel werden nach den Bestimmungen über den regelmässigen Auslauf im Freien (RAUS) gehalten."@de ;
+    schema:description "Massgebend sind Art. 75 und Anhang 6 DZV; die Bedingungen sind in den Auflagen der RAUS-Beiträge beschrieben."@de ;
+    prov:wasDerivedFrom passage:b36eab90-3e7e-5258-a7af-6ddeaf48b623 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:1883d94d-94f2-5d6b-ba95-9f5890b960fe a eCH-0264:Condition ;
+    schema:name "Kaninchen werden nach den Bestimmungen über besonders tierfreundliche Stallhaltungssysteme (BTS) gehalten."@de ;
+    prov:wasDerivedFrom passage:b36eab90-3e7e-5258-a7af-6ddeaf48b623 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:490fb8f9-f8d8-5f1e-bde0-92b831d905f0 a eCH-0264:Condition ;
+    schema:name "Tiere werden nicht angebunden gehalten."@de ;
+    schema:description "In Absprache mit der Zertifizierungsstelle zulässig: einzelne Tiere befristet aus Sicherheits- oder Tierschutzgründen sowie Tiere der Rindergattung, die nach RAUS gehalten werden."@de ;
+    prov:wasDerivedFrom passage:0ab2271e-960e-59ff-9aaf-18493aa62140 ,
+        passage:c923669a-9b94-51a4-91f1-f060b9a5db17 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:30a14a94-abd6-5a52-a4b4-9a794b380862 a eCH-0264:Condition ;
+    schema:name "Gesömmerte Tiere werden nach den Anforderungen an die Sömmerung nach Art. 26–33 DZV gehalten."@de ;
+    prov:wasDerivedFrom passage:36e8c4e8-f391-5de7-abbf-df333f8178d9 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:7c525798-4e4d-59e7-b633-5272d159849e a eCH-0264:Condition ;
+    schema:name "Erzeugnisse von Tieren, die nicht auf Biobetrieben gesömmert werden, sind nur bei nachgewiesenem getrenntem Warenfluss als biologisch gekennzeichnet."@de ;
+    prov:wasDerivedFrom passage:1e6ee9f3-c476-5d82-990c-eebf7d11d053 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:dc87d974-f804-5ea4-98d8-1f56df2eb1d3 a eCH-0264:Condition ;
+    schema:name "Es wird keine Mast mit Zwangsfütterung betrieben."@de ;
+    prov:wasDerivedFrom passage:3ea1b05a-1aa1-554b-bcce-0ada1fc256bc ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:6339f96d-f1e5-5a84-859d-196d8b51072a a eCH-0264:Condition ;
+    schema:name "Es werden keine Tiere unter Bedingungen gehalten, die zu Anämie führen können."@de ;
+    prov:wasDerivedFrom passage:3ea1b05a-1aa1-554b-bcce-0ada1fc256bc ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:3ea5632b-01d5-58dc-ae5f-189c64737f4d a eCH-0264:Condition ;
+    schema:name "Es werden nur die für die biologische Landwirtschaft zugelassenen Futtermittel verwendet."@de ;
+    prov:wasDerivedFrom passage:58217789-2166-5d09-8854-fdca7aeca006 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:506d6b00-9f2b-58bb-9db3-c0501af99348 a eCH-0264:Condition ;
+    schema:name "Zugekaufte Futtermittel stammen aus biologischem Landbau."@de ;
+    schema:description "Ausnahmen bei nachgewiesenen Ertragsverlusten mit vorgängiger schriftlicher Zustimmung der Zertifizierungsstelle (Art. 16a Abs. 6 Bio-Verordnung)."@de ;
+    prov:wasDerivedFrom passage:d2627c12-325e-51ce-a047-6b2ecc1cdbd7 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:f373e335-8259-52a2-bd61-a0e24f9eb3fd a eCH-0264:Condition ;
+    schema:name "Futtermittel aus Umstellungsbetrieben machen im Durchschnitt höchstens 30 Prozent der Ration der einzelnen Nutztierkategorie (bezogen auf die Trockensubstanz) aus, bei Futter aus dem eigenen Betrieb höchstens 60 Prozent."@de ;
+    schema:description "Ist der eigene Betrieb ein Umstellungsbetrieb, dürfen es 100 Prozent sein."@de ;
+    prov:wasDerivedFrom passage:14421bb3-e7cf-5b87-b017-42383b017a61 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:ffb1bfe7-776c-5404-881c-a9d879c90793 a eCH-0264:Condition ;
+    schema:name "Die Futtermittel enthalten keine Spuren von gentechnisch veränderten Organismen über den futtermittelrechtlichen Höchstschwellen."@de ;
+    prov:wasDerivedFrom passage:b7ff94ce-aa6e-53dd-846c-18453fabdfbc ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:be845da2-1dc4-5ea3-bdd1-7c4209dd840c a eCH-0264:Condition ;
+    schema:name "Schafe in Wanderherden nehmen auf nicht biologisch bewirtschafteten Flächen höchstens 10 Prozent der jährlichen Gesamtfuttermenge (bezogen auf die Trockensubstanz) auf."@de ;
+    prov:wasDerivedFrom passage:a2dca8ad-115b-507b-9461-c83cf6592727 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:7d541fc8-fe9d-58cb-bb47-6fa9d45b0d66 a eCH-0264:Condition ;
+    schema:name "Bei Pensionspferden beträgt der Futtermittelanteil aus nicht biologischem Anbau höchstens 10 Prozent des gesamten Futterverzehrs."@de ;
+    prov:wasDerivedFrom passage:423bdbc6-8f7c-5388-a1e4-a4ec0adda004 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:2bf834f0-70d4-5a5a-8179-6ff27ae9736a a eCH-0264:Condition ;
+    schema:name "Wiederkäuer erhalten mindestens 60 Prozent der Futter-Trockensubstanz als frisches, getrocknetes oder siliertes Raufutter."@de ;
+    prov:wasDerivedFrom passage:c11cc1b1-582e-5a0d-b7db-00cc25f082a2 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:6d4f39ef-7e5f-5078-9377-5b2db0a358ba a eCH-0264:Condition ;
+    schema:name "Junge Säugetiere werden mit unveränderter Milch ernährt, Rinder und Pferde mindestens drei Monate, Schafe und Ziegen mindestens 35 Tage und Schweine mindestens 40 Tage."@de ;
+    prov:wasDerivedFrom passage:a2ddb790-27db-5a69-a04d-079c0af5a28f ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:bb56cf53-f98f-53b6-9283-6a6ed2096b35 a eCH-0264:Condition ;
+    schema:name "Im Maststadium besteht das Futter für Geflügel zu mindestens 65 Prozent aus Getreidekörnern, Körnerleguminosen und Ölsaaten sowie deren Produkten und Nebenprodukten."@de ;
+    prov:wasDerivedFrom passage:44f2e76a-5cac-5e89-b2be-6b2b1657ae8f ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:23049d88-f57d-5858-ba86-e3529b2ba26a a eCH-0264:Condition ;
+    schema:name "Ausser der künstlichen Besamung werden keine Formen künstlicher oder anderweitig beeinflusster Reproduktion angewendet."@de ;
+    schema:description "Zur Erhaltung gefährdeter genetischer Ressourcen mit vorgängiger schriftlicher Zustimmung der Zertifizierungsstelle zulässig; diese Tiere und ihre Produkte werden nicht als biologisch vermarktet."@de ;
+    prov:wasDerivedFrom passage:5a5baec2-0c94-5edf-8869-82de253e45ee ,
+        passage:0f7638f4-4fd2-549e-8dc0-09ee7ef540c0 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:dde3cf2a-9668-53c2-bfa2-8045463e8b55 a eCH-0264:Condition ;
+    schema:name "Es sind keine aus Embryotransfer stammenden Tiere eingestallt."@de ;
+    schema:description "Ausgenommen sind Tiere der Rindergattung im Aufzuchtvertrag mit einem nicht biologischen Betrieb und Tiere, die bereits vor der Umstellung auf dem Betrieb waren."@de ;
+    prov:wasDerivedFrom passage:75a24d17-11eb-53f3-a25c-63d2999597ac ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:a6046b8e-e0a8-58e3-8c98-0e6b5ac01a8e a eCH-0264:Condition ;
+    schema:name "Kranke oder verletzte Tiere werden unverzüglich behandelt, wenn nötig in getrennten, geeigneten Räumlichkeiten."@de ;
+    prov:wasDerivedFrom passage:d7f714e1-8cd2-5fb6-8a58-95ec97a8eeba ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:af5ff047-924b-5cf5-9267-ed0e79f8f8d0 a eCH-0264:Condition ;
+    schema:name "Chemisch-synthetische allopathische Tierarzneimittel und Antibiotika werden nicht präventiv verabreicht."@de ;
+    prov:wasDerivedFrom passage:03146d5f-ace8-5e18-ba2c-fde1859e6429 ,
+        passage:aca7c286-7aa0-5852-b84f-fd8a3ee26cf9 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:4637dd97-3265-5cfb-80a7-ae9d16071269 a eCH-0264:Condition ;
+    schema:name "Es werden keine Kokzidiostatika verwendet."@de ;
+    prov:wasDerivedFrom passage:0a15dbcc-c8c5-5d51-b50f-fad7844787db ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:ad409fd3-c7bd-58e1-85d2-a05f2300f2cb a eCH-0264:Condition ;
+    schema:name "Hormone oder ähnliche Stoffe werden nur zur therapeutischen tierärztlichen Behandlung einzelner Tiere verwendet, nicht zur Kontrolle der Fortpflanzung."@de ;
+    prov:wasDerivedFrom passage:0a15dbcc-c8c5-5d51-b50f-fad7844787db ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:47042f32-f63c-5b8e-b762-5b9a88e4a40e a eCH-0264:Condition ;
+    schema:name "Jede Behandlung ist im Behandlungsjournal eindeutig, schriftlich und unlöschbar eingetragen, mit Mittel und Wirkstoffen, Diagnose, Art der Verabreichung, Behandlungsdauer und Wartezeit."@de ;
+    prov:wasDerivedFrom passage:24071661-98e1-5bec-baa0-e940116fad64 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:b39b074f-9682-5a29-b8c3-97aec8fa47e4 a eCH-0264:Condition ;
+    schema:name "Behandelte Tiere sind jederzeit eindeutig identifizierbar, grosse Tiere einzeln, Geflügel und Kleinvieh einzeln oder herdenweise."@de ;
+    prov:wasDerivedFrom passage:a73885a3-23e3-51fa-858d-b4f076706c37 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:a4cc4171-ab4d-5108-9b29-093cf3c46995 a eCH-0264:Condition ;
+    schema:name "Nach chemisch-synthetischen allopathischen Tierarzneimitteln ist eine doppelt so lange Wartezeit wie die gesetzlich vorgeschriebene eingehalten."@de ;
+    schema:description "Nicht für Mittel zur Trockenstellung von Kühen mit Euterproblemen."@de ;
+    prov:wasDerivedFrom passage:8424be5e-0295-506a-9694-ac63993b6919 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:9301506a-6bcd-5325-8d08-ae5a7327f342 a eCH-0264:Condition ;
+    schema:name "Tiere mit mehr als drei Behandlungen pro Jahr mit chemisch-synthetischen allopathischen Tierarzneimitteln oder Antibiotika, bei einem produktiven Lebenszyklus unter einem Jahr mit mehr als einer, und ihre Erzeugnisse werden nicht als biologisch verkauft."@de ;
+    schema:description "Nicht mitgezählt werden Impfungen, Parasitenbehandlungen, Narkose- und Schmerzmittel sowie Behandlungen in staatlichen Tierseuchenprogrammen."@de ;
+    prov:wasDerivedFrom passage:a8ad5f5b-56a3-551e-a43f-859e8a4d5aed ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:2fad9d73-ef2a-5df7-8149-e4abbdcb7344 a eCH-0264:Condition ;
+    schema:name "Es werden keine Schwänze und Zähne beschnitten, beim Geflügel keine Schnäbel, Zehen und Flügel gekürzt, keine Tiere kapaunisiert und bei Schweinen keine Nasenringe, Klammern oder Drähte in die Rüsselscheibe eingesetzt."@de ;
+    schema:description "Bei einzelnen Schafen ist das Anbringen von Gummibändern am Schwanz zulässig, wenn es für Gesundheit, Wohlbefinden oder Hygiene erforderlich ist."@de ;
+    prov:wasDerivedFrom passage:e802ae44-c09d-580d-9b95-f49f9fb36c65 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:566fb75a-0afe-5c83-af37-6877baa76184 a eCH-0264:Condition ;
+    schema:name "Adulte Tiere werden nur in begründeten Fällen aus Sicherheitsgründen enthornt, durch den Tierarzt unter Anästhesie und nicht in den Monaten Mai bis August."@de ;
+    prov:wasDerivedFrom passage:e802ae44-c09d-580d-9b95-f49f9fb36c65 ,
+        passage:694d039f-b335-5b7b-8aeb-a0b7e74642e4 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:b700e7f5-9ea5-5133-ac03-12c97e0d1dbe a eCH-0264:Condition ;
+    schema:name "Jungtiere werden nur unter Betäubung und nur aus Sicherheitsgründen enthornt, Yaks, Wasserbüffel und Bisons nicht."@de ;
+    prov:wasDerivedFrom passage:931e5ef2-a9db-54e7-bd14-b22573125bd3 ,
+        passage:6b6f89d1-478f-5eba-aa75-d63107f5551d ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:2cd800a7-bf70-55e4-ab70-be738a0912d5 a eCH-0264:Condition ;
+    schema:name "Die gehaltenen Nutztiere stammen aus Biobetrieben."@de ;
+    schema:description "Ausgenommen sind Reit- und Zugpferde, Hobbytiere, Rinder im Aufzuchtvertrag sowie Zukäufe nach Art. 16f Abs. 4–8 Bio-Verordnung."@de ;
+    prov:wasDerivedFrom passage:37bdd822-8fd5-58ae-aedd-1d24cfdc3b66 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:3f48498a-0897-5751-a111-0076253f32be a eCH-0264:Condition ;
+    schema:name "Nicht biologisch zugekaufte Nutztiere werden vor der Vermarktung ihrer Erzeugnisse als biologisch während der Fristen nach Art. 16f Abs. 2 Bio-Verordnung nach den Regeln der Bio-Verordnung gehalten."@de ;
+    schema:description "Zum Beispiel Rinder für die Fleischerzeugung 12 Monate und mindestens drei Viertel ihres Lebens, Milchtiere 6 Monate, Legehennen 6 Wochen."@de ;
+    prov:wasDerivedFrom passage:5009b5fc-90b1-5f6c-8856-9a01ba81cb7f ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:45e52e9f-5ef5-5aba-af65-91bd439ce3fa a eCH-0264:Condition ;
+    schema:name "Zugekaufte nicht biologische nullipare weibliche Jungtiere machen jährlich höchstens 10 Prozent des Bestands an ausgewachsenen Rindern oder Pferden und höchstens 20 Prozent des Bestands an ausgewachsenen Schweinen, Schafen oder Ziegen aus."@de ;
+    schema:description "Bei weniger als 10 Rindern oder Pferden bzw. weniger als fünf Schweinen, Schafen oder Ziegen ist es ein Tier pro Jahr."@de ;
+    prov:wasDerivedFrom passage:ca385538-3848-5f32-90b7-7588964c9a33 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:f165bf3a-20db-549a-864c-2ef72c8e4509 a eCH-0264:Condition ;
+    schema:name "Geflügel wird nicht vor dem Mindestschlachtalter nach Art. 16g Bio-Verordnung geschlachtet, ausser es handelt sich um langsam wachsende Rassen."@de ;
+    schema:description "Zum Beispiel Mastpoulets 81 Tage, Truten und Gänse 140 Tage."@de ;
+    prov:wasDerivedFrom passage:264740bd-fc1a-507d-a5a9-c7bad7eb8d00 ,
+        passage:fa3f8563-b744-5a5a-a03a-f756f0500067 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:7dbb244d-aae6-56dd-a27b-b9508c2474fb a eCH-0264:Condition ;
+    schema:name "Eine Buchhaltung wird geführt."@de ;
+    prov:wasDerivedFrom passage:cc7bf679-72ce-5d63-b6c4-d0ee7cab44b5 ,
+        passage:f291aeef-87a2-5c91-afc3-f27c47de4c2a ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:4abfbd02-8a77-5055-a0f4-f7553b91be07 a eCH-0264:Condition ;
+    schema:name "Detaillierte Aufzeichnungen über den Pflanzenbau, die Nutztierhaltung und den Futter- und Hilfsstoffeinsatz liegen vor."@de ;
+    prov:wasDerivedFrom passage:5674a878-29eb-5067-8784-ce125dc6ab35 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:f93e1942-86ae-597c-9bd5-88a9cd4965ae a eCH-0264:Condition ;
+    schema:name "Auf dem Biobetrieb werden nur Betriebsmittel aufbewahrt, die in der biologischen Landwirtschaft zulässig sind."@de ;
+    prov:wasDerivedFrom passage:3d445b09-6538-5fe7-a89e-5c5628ae8e4f ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:602d0fa3-c598-52e1-9c88-b2fabb329112 a eCH-0264:Condition ;
+    schema:name "Die Zertifizierungsstelle erhält Zugang zu allen Wirtschaftsräumen und Parzellen sowie Einsicht in die Buchhaltung und die Belege."@de ;
+    prov:wasDerivedFrom passage:0d77b5d6-2042-5048-93d3-60ac43f6612d ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:d06308fa-1b4c-5628-9c58-2b8e27820ba0 a eCH-0264:Condition ;
+    schema:name "Eine schriftliche Erklärung, dass die allgemeinen Pflichten nach Art. 24abis Bio-Verordnung eingehalten werden, liegt vor."@de ;
+    prov:wasDerivedFrom passage:d8be438a-10e0-595d-af5f-6b1c5f42b251 ,
+        passage:5c3f4560-a380-551f-ad08-56f7bbcd07e4 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .

@@ -408,7 +408,8 @@ inspectionpoint:1514f40d-6b9c-55b4-b65d-8d0b055ca88a a eCH-0264:InspectionPoint 
         schema:name "12.01_2023, A8, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:a71b0b6d-2dc7-5f76-a5cb-f0894a939579 .
+    schema:isPartOf checklist:a71b0b6d-2dc7-5f76-a5cb-f0894a939579 ;
+    eCH-0264:checks condition:93f7dcec-48f5-541d-a562-9646fdac0aca .
 
 inspectionpoint:46b8ee8d-47f7-5b99-bf70-ebd67fd6e4cb a eCH-0264:InspectionPoint ;
     schema:name "Mind. 15 Lux natürliches Tageslicht im Stall"@de,
@@ -503,7 +504,8 @@ inspectionpoint:46b8ee8d-47f7-5b99-bf70-ebd67fd6e4cb a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:a71b0b6d-2dc7-5f76-a5cb-f0894a939579 ,
         checklist:b64ee49c-e6a5-5577-a56d-73d9994fb61a ,
         checklist:aa9bcbef-fb5c-5a1c-88c9-8013f9936516 ,
-        checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c .
+        checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c ;
+    eCH-0264:checks condition:8af7bf4b-9627-56d6-b5ab-c1c19916b67f .
 
 inspectionpoint:d2fb346d-3d39-5dc4-98a7-109b1d8e76c2 a eCH-0264:InspectionPoint ;
     schema:name "Fress- und Tränkebereich: befestigter Boden"@de,
@@ -555,7 +557,8 @@ inspectionpoint:d2fb346d-3d39-5dc4-98a7-109b1d8e76c2 a eCH-0264:InspectionPoint 
         schema:name "12.01_2023, A8, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:a71b0b6d-2dc7-5f76-a5cb-f0894a939579 .
+    schema:isPartOf checklist:a71b0b6d-2dc7-5f76-a5cb-f0894a939579 ;
+    eCH-0264:checks condition:c170001e-8376-5c72-bb0d-8df9132c45ca .
 
 inspectionpoint:f01f93d3-93a2-529b-991f-d98a27b45ebc a eCH-0264:InspectionPoint ;
     schema:name "Alle Tiere haben dauernd (jeden Tag /24h) Zugang zu BTS-Liegebereich und nicht eingestreutem Bereich"@de,
@@ -607,7 +610,10 @@ inspectionpoint:f01f93d3-93a2-529b-991f-d98a27b45ebc a eCH-0264:InspectionPoint 
         schema:name "12.01_2023, A8, 04"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:a71b0b6d-2dc7-5f76-a5cb-f0894a939579 .
+    schema:isPartOf checklist:a71b0b6d-2dc7-5f76-a5cb-f0894a939579 ;
+    eCH-0264:checks condition:5c345c94-cf3a-51af-afd0-acd6d5bbc3d4 ,
+        condition:ad362f2d-5140-584c-a561-63092e5aace6 ,
+        condition:8e6fee30-d8a8-56eb-9acd-67cf137c25d6 .
 
 inspectionpoint:b6749411-9941-5bf8-b8f0-68407c52869d a eCH-0264:InspectionPoint ;
     schema:name "Liegebereich: Strohmatratze oder gleichwertige Unterlage"@de,
@@ -659,7 +665,11 @@ inspectionpoint:b6749411-9941-5bf8-b8f0-68407c52869d a eCH-0264:InspectionPoint 
         schema:name "12.01_2023, A8, 05"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:a71b0b6d-2dc7-5f76-a5cb-f0894a939579 .
+    schema:isPartOf checklist:a71b0b6d-2dc7-5f76-a5cb-f0894a939579 ;
+    eCH-0264:checks condition:ad362f2d-5140-584c-a561-63092e5aace6 ,
+        condition:b72c9846-58a1-563c-bd8a-2232a885e3ab ,
+        condition:7ccd6c01-cc6e-5ff2-afcb-a0cdcba288a5 ,
+        condition:14906760-5bac-5c41-8820-13326a7cf3ee .
 
 inspectionpoint:d7d68013-7444-5357-a1a2-1b8825f996f4 a eCH-0264:InspectionPoint ;
     schema:name "Alle Tiere ohne Fixierung in Gruppen gehalten"@de,
@@ -675,7 +685,8 @@ inspectionpoint:d7d68013-7444-5357-a1a2-1b8825f996f4 a eCH-0264:InspectionPoint 
         schema:name "12.02_2021, B1, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:b64ee49c-e6a5-5577-a56d-73d9994fb61a .
+    schema:isPartOf checklist:b64ee49c-e6a5-5577-a56d-73d9994fb61a ;
+    eCH-0264:checks condition:93f7dcec-48f5-541d-a562-9646fdac0aca .
 
 inspectionpoint:27114ab1-e582-5e40-8913-267d4398e815 a eCH-0264:InspectionPoint ;
     schema:name "Liegebereich: Sägemehlbett oder gleichwertige Unterlage"@de,
@@ -691,7 +702,8 @@ inspectionpoint:27114ab1-e582-5e40-8913-267d4398e815 a eCH-0264:InspectionPoint 
         schema:name "12.02_2021, B1, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:b64ee49c-e6a5-5577-a56d-73d9994fb61a .
+    schema:isPartOf checklist:b64ee49c-e6a5-5577-a56d-73d9994fb61a ;
+    eCH-0264:checks condition:b7ffbaac-7a17-539c-8b1c-5dfd6d57cba9 .
 
 inspectionpoint:85983eed-e816-5974-80c7-ba05005f80f7 a eCH-0264:InspectionPoint ;
     schema:name "Fress- und Tränkebereich: befestigter Boden und alle Tiere können ungestört fressen"@de,
@@ -707,7 +719,9 @@ inspectionpoint:85983eed-e816-5974-80c7-ba05005f80f7 a eCH-0264:InspectionPoint 
         schema:name "12.02_2021, B1, 06"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:b64ee49c-e6a5-5577-a56d-73d9994fb61a .
+    schema:isPartOf checklist:b64ee49c-e6a5-5577-a56d-73d9994fb61a ;
+    eCH-0264:checks condition:c170001e-8376-5c72-bb0d-8df9132c45ca ,
+        condition:0f51a900-6fe0-59a0-bfa8-628d06a1747f .
 
 inspectionpoint:69ebdcd8-a6c8-53f0-899d-6990848f4fd7 a eCH-0264:InspectionPoint ;
     schema:name "Alle Tiere haben dauernd (jeden Tag / 24 h) Zugang zu BTS-Liegebereich und nicht eingestreutem Bereich"@de,
@@ -728,7 +742,12 @@ inspectionpoint:69ebdcd8-a6c8-53f0-899d-6990848f4fd7 a eCH-0264:InspectionPoint 
     ] ;
     schema:position 5 ;
     schema:isPartOf checklist:b64ee49c-e6a5-5577-a56d-73d9994fb61a ,
-        checklist:da58332f-7fc1-565e-a75b-4cdefa59fbe1 .
+        checklist:da58332f-7fc1-565e-a75b-4cdefa59fbe1 ;
+    eCH-0264:checks condition:5c345c94-cf3a-51af-afd0-acd6d5bbc3d4 ,
+        condition:b7ffbaac-7a17-539c-8b1c-5dfd6d57cba9 ,
+        condition:224de38d-dc86-5238-8ae9-188990393663 ,
+        condition:8e6fee30-d8a8-56eb-9acd-67cf137c25d6 ,
+        condition:2d69070c-17fc-568d-b7ac-df09cf7dfa00 .
 
 inspectionpoint:016dd29c-b64a-57e3-855c-ad69a1e48a47 a eCH-0264:InspectionPoint ;
     schema:name "Alle Tiere ohne Fixierung in Gruppen gehalten"@de,
@@ -744,7 +763,8 @@ inspectionpoint:016dd29c-b64a-57e3-855c-ad69a1e48a47 a eCH-0264:InspectionPoint 
         schema:name "12.03_2021, C1, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:da58332f-7fc1-565e-a75b-4cdefa59fbe1 .
+    schema:isPartOf checklist:da58332f-7fc1-565e-a75b-4cdefa59fbe1 ;
+    eCH-0264:checks condition:93f7dcec-48f5-541d-a562-9646fdac0aca .
 
 inspectionpoint:2e6b8945-70a2-5619-87eb-f512d7df0156 a eCH-0264:InspectionPoint ;
     schema:name "Mind. 15 Lux natürliches Tageslicht im Stall"@de,
@@ -773,7 +793,8 @@ inspectionpoint:2e6b8945-70a2-5619-87eb-f512d7df0156 a eCH-0264:InspectionPoint 
     ] ;
     schema:position 2 ;
     schema:isPartOf checklist:da58332f-7fc1-565e-a75b-4cdefa59fbe1 ,
-        checklist:7887d7ef-8faf-5cee-8e66-67f6ceb1118f .
+        checklist:7887d7ef-8faf-5cee-8e66-67f6ceb1118f ;
+    eCH-0264:checks condition:8af7bf4b-9627-56d6-b5ab-c1c19916b67f .
 
 inspectionpoint:7913ae61-0c70-502c-aba4-1b5e88b799e8 a eCH-0264:InspectionPoint ;
     schema:name "Liegebereich: Fläche und Qualität entspricht Anforderungen"@de,
@@ -789,7 +810,8 @@ inspectionpoint:7913ae61-0c70-502c-aba4-1b5e88b799e8 a eCH-0264:InspectionPoint 
         schema:name "12.03_2021, C1, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:da58332f-7fc1-565e-a75b-4cdefa59fbe1 .
+    schema:isPartOf checklist:da58332f-7fc1-565e-a75b-4cdefa59fbe1 ;
+    eCH-0264:checks condition:224de38d-dc86-5238-8ae9-188990393663 .
 
 inspectionpoint:fcbc62c6-bd02-5ec4-9f16-eebec36bd8f0 a eCH-0264:InspectionPoint ;
     schema:name "Nicht eingestreuter, gedeckter Bereich pro Tier: mind. 0.8 m2"@de,
@@ -805,7 +827,8 @@ inspectionpoint:fcbc62c6-bd02-5ec4-9f16-eebec36bd8f0 a eCH-0264:InspectionPoint 
         schema:name "12.03_2021, C1, 04"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:da58332f-7fc1-565e-a75b-4cdefa59fbe1 .
+    schema:isPartOf checklist:da58332f-7fc1-565e-a75b-4cdefa59fbe1 ;
+    eCH-0264:checks condition:2d69070c-17fc-568d-b7ac-df09cf7dfa00 .
 
 inspectionpoint:2e5c78bd-f5dd-552f-834b-ab7bda020fde a eCH-0264:InspectionPoint ;
     schema:name "Tränkebereich: befestigter Boden"@de,
@@ -821,7 +844,8 @@ inspectionpoint:2e5c78bd-f5dd-552f-834b-ab7bda020fde a eCH-0264:InspectionPoint 
         schema:name "12.03_2021, C1, 05"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:da58332f-7fc1-565e-a75b-4cdefa59fbe1 .
+    schema:isPartOf checklist:da58332f-7fc1-565e-a75b-4cdefa59fbe1 ;
+    eCH-0264:checks condition:cca0251b-03c3-56d2-984c-89ffdb1f4ac0 .
 
 inspectionpoint:7c92b751-5b89-5ec5-800d-b954ed7163d1 a eCH-0264:InspectionPoint ;
     schema:name "Alle Tiere ohne Fixierung in Gruppen gehalten"@de,
@@ -855,7 +879,10 @@ inspectionpoint:7c92b751-5b89-5ec5-800d-b954ed7163d1 a eCH-0264:InspectionPoint 
         schema:name "12.04_2023, E5, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:aa9bcbef-fb5c-5a1c-88c9-8013f9936516 .
+    schema:isPartOf checklist:aa9bcbef-fb5c-5a1c-88c9-8013f9936516 ;
+    eCH-0264:checks condition:93f7dcec-48f5-541d-a562-9646fdac0aca ,
+        condition:b6f2cbe2-7d83-5d56-92b9-d4043299334e ,
+        condition:c2abb840-9fa2-5984-b94f-6fc857920047 .
 
 inspectionpoint:4ca86000-d820-5e5b-ae50-3ec02c0bde02 a eCH-0264:InspectionPoint ;
     schema:name "Liegebereich: ganze Fläche ohne Perforation und ausreichend BTS-konformem Einstreumaterial"@de,
@@ -877,7 +904,9 @@ inspectionpoint:4ca86000-d820-5e5b-ae50-3ec02c0bde02 a eCH-0264:InspectionPoint 
         schema:name "12.04_2023, E3, 04"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:aa9bcbef-fb5c-5a1c-88c9-8013f9936516 .
+    schema:isPartOf checklist:aa9bcbef-fb5c-5a1c-88c9-8013f9936516 ;
+    eCH-0264:checks condition:fc219f8e-2458-5887-a143-3ef9316e644f ,
+        condition:06196a5e-7412-56a1-bd9b-a2a33f9779e6 .
 
 inspectionpoint:75c7611c-f4e0-5212-a311-82fc48b1ca59 a eCH-0264:InspectionPoint ;
     schema:name "Liegebereich wird nicht als Fressbereich genutzt: Tränke- und Fressbereich befestigt"@de,
@@ -911,7 +940,9 @@ inspectionpoint:75c7611c-f4e0-5212-a311-82fc48b1ca59 a eCH-0264:InspectionPoint 
         schema:name "12.04_2023, E5, 08"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:aa9bcbef-fb5c-5a1c-88c9-8013f9936516 .
+    schema:isPartOf checklist:aa9bcbef-fb5c-5a1c-88c9-8013f9936516 ;
+    eCH-0264:checks condition:8521c135-4313-5bc9-9235-be2615a7daa3 ,
+        condition:c170001e-8376-5c72-bb0d-8df9132c45ca .
 
 inspectionpoint:b8f793b7-78e1-548b-b73d-d52517866f95 a eCH-0264:InspectionPoint ;
     schema:name "Alle Tiere haben dauernd (jeden Tag /24 h) Zugang zu BTS-Liegebereich und nicht eingestreutem Bereich"@de,
@@ -945,7 +976,10 @@ inspectionpoint:b8f793b7-78e1-548b-b73d-d52517866f95 a eCH-0264:InspectionPoint 
         schema:name "12.04_2023, E5, 09"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:aa9bcbef-fb5c-5a1c-88c9-8013f9936516 .
+    schema:isPartOf checklist:aa9bcbef-fb5c-5a1c-88c9-8013f9936516 ;
+    eCH-0264:checks condition:5c345c94-cf3a-51af-afd0-acd6d5bbc3d4 ,
+        condition:fc219f8e-2458-5887-a143-3ef9316e644f ,
+        condition:8e6fee30-d8a8-56eb-9acd-67cf137c25d6 .
 
 inspectionpoint:c6d3aac7-edc0-5c8b-973a-baec8c12c0ab a eCH-0264:InspectionPoint ;
     schema:name "Liegebereich: ganze Fläche ohne Perforation und ausreichend BTS-konformem Einstreumaterial"@de,
@@ -961,7 +995,9 @@ inspectionpoint:c6d3aac7-edc0-5c8b-973a-baec8c12c0ab a eCH-0264:InspectionPoint 
         schema:name "12.04_2023, E4, 04"
     ] ;
     schema:position 13 ;
-    schema:isPartOf checklist:aa9bcbef-fb5c-5a1c-88c9-8013f9936516 .
+    schema:isPartOf checklist:aa9bcbef-fb5c-5a1c-88c9-8013f9936516 ;
+    eCH-0264:checks condition:fc219f8e-2458-5887-a143-3ef9316e644f ,
+        condition:06196a5e-7412-56a1-bd9b-a2a33f9779e6 .
 
 inspectionpoint:50fc04cb-2dea-567d-914c-269725c7e0bc a eCH-0264:InspectionPoint ;
     schema:name "Liegebereich: ganze Fläche ohne Perforation und ausreichend BTS-konformem Einstreumaterial"@de,
@@ -977,7 +1013,9 @@ inspectionpoint:50fc04cb-2dea-567d-914c-269725c7e0bc a eCH-0264:InspectionPoint 
         schema:name "12.04_2023, E5, 04"
     ] ;
     schema:position 18 ;
-    schema:isPartOf checklist:aa9bcbef-fb5c-5a1c-88c9-8013f9936516 .
+    schema:isPartOf checklist:aa9bcbef-fb5c-5a1c-88c9-8013f9936516 ;
+    eCH-0264:checks condition:fc219f8e-2458-5887-a143-3ef9316e644f ,
+        condition:06196a5e-7412-56a1-bd9b-a2a33f9779e6 .
 
 inspectionpoint:2fd03c89-b79d-545c-975d-65888bae3636 a eCH-0264:InspectionPoint ;
     schema:name "Alle Tiere in Gruppen gehalten"@de,
@@ -993,7 +1031,8 @@ inspectionpoint:2fd03c89-b79d-545c-975d-65888bae3636 a eCH-0264:InspectionPoint 
         schema:name "12.05_2023, F1, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:7887d7ef-8faf-5cee-8e66-67f6ceb1118f .
+    schema:isPartOf checklist:7887d7ef-8faf-5cee-8e66-67f6ceb1118f ;
+    eCH-0264:checks condition:93f7dcec-48f5-541d-a562-9646fdac0aca .
 
 inspectionpoint:64379153-8884-5191-bbec-8efcb3cc54a0 a eCH-0264:InspectionPoint ;
     schema:name "Alle Tiere haben dauernd Zugang zu eingestreutem Bereich und erhöhtem Bereich"@de,
@@ -1012,7 +1051,9 @@ inspectionpoint:64379153-8884-5191-bbec-8efcb3cc54a0 a eCH-0264:InspectionPoint 
         schema:name "12.05_2023, F2, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:7887d7ef-8faf-5cee-8e66-67f6ceb1118f .
+    schema:isPartOf checklist:7887d7ef-8faf-5cee-8e66-67f6ceb1118f ;
+    eCH-0264:checks condition:c21b4460-4e17-5596-aa80-b21c678cef74 ,
+        condition:bef5814a-ca3e-5451-be52-0cbc27464962 .
 
 inspectionpoint:a225bea3-5fbb-5d1b-8a16-5c93381a8440 a eCH-0264:InspectionPoint ;
     schema:name "Stall entspricht den Anforderungen"@de,
@@ -1028,7 +1069,10 @@ inspectionpoint:a225bea3-5fbb-5d1b-8a16-5c93381a8440 a eCH-0264:InspectionPoint 
         schema:name "12.05_2023, F1, 04"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:7887d7ef-8faf-5cee-8e66-67f6ceb1118f .
+    schema:isPartOf checklist:7887d7ef-8faf-5cee-8e66-67f6ceb1118f ;
+    eCH-0264:checks condition:295f8bb3-8757-5beb-b7b6-79cd3435367b ,
+        condition:d3927788-a96b-5508-8b91-9783908a303a ,
+        condition:ce166004-390e-5fcb-8ee6-43f48dbce59f .
 
 inspectionpoint:b9175dbe-b8b4-5c21-9230-3aee1e646f54 a eCH-0264:InspectionPoint ;
     schema:name "Einstreu"@de,
@@ -1050,7 +1094,9 @@ inspectionpoint:b9175dbe-b8b4-5c21-9230-3aee1e646f54 a eCH-0264:InspectionPoint 
         schema:name "12.05_2023, F2, 08"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:7887d7ef-8faf-5cee-8e66-67f6ceb1118f .
+    schema:isPartOf checklist:7887d7ef-8faf-5cee-8e66-67f6ceb1118f ;
+    eCH-0264:checks condition:c21b4460-4e17-5596-aa80-b21c678cef74 ,
+        condition:d469a1a4-8cd7-59ce-8900-2ed5885147cc .
 
 inspectionpoint:63a4853b-c006-5b55-a5b6-e60a17f86118 a eCH-0264:InspectionPoint ;
     schema:name "Alle Tiere in Gruppen gehalten"@de,
@@ -1066,7 +1112,8 @@ inspectionpoint:63a4853b-c006-5b55-a5b6-e60a17f86118 a eCH-0264:InspectionPoint 
         schema:name "12.05_2023, F2, 01"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:7887d7ef-8faf-5cee-8e66-67f6ceb1118f .
+    schema:isPartOf checklist:7887d7ef-8faf-5cee-8e66-67f6ceb1118f ;
+    eCH-0264:checks condition:93f7dcec-48f5-541d-a562-9646fdac0aca .
 
 inspectionpoint:fef567ae-1a84-5ab1-84a8-9c8dfa8df835 a eCH-0264:InspectionPoint ;
     schema:name "Stall entspricht den Anforderungen"@de,
@@ -1082,7 +1129,10 @@ inspectionpoint:fef567ae-1a84-5ab1-84a8-9c8dfa8df835 a eCH-0264:InspectionPoint 
         schema:name "12.05_2023, F2, 04"
     ] ;
     schema:position 9 ;
-    schema:isPartOf checklist:7887d7ef-8faf-5cee-8e66-67f6ceb1118f .
+    schema:isPartOf checklist:7887d7ef-8faf-5cee-8e66-67f6ceb1118f ;
+    eCH-0264:checks condition:295f8bb3-8757-5beb-b7b6-79cd3435367b ,
+        condition:d3927788-a96b-5508-8b91-9783908a303a ,
+        condition:45b38534-915f-5c4a-9952-1eefa820ea0b .
 
 inspectionpoint:71c3c720-2ca2-5173-a3f3-7b03cef9ecee a eCH-0264:InspectionPoint ;
     schema:name "Alle Tiere haben dauernd Zugang zu einem ganzflächig eingestreuten Stall mit erhöhten Sitzgelegenheiten"@de,
@@ -1119,7 +1169,8 @@ inspectionpoint:71c3c720-2ca2-5173-a3f3-7b03cef9ecee a eCH-0264:InspectionPoint 
         schema:name "12.06_2021, G5, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c .
+    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c ;
+    eCH-0264:checks condition:24150745-21a8-5afe-a885-1c939f84d400 .
 
 inspectionpoint:1037e700-dee7-5958-a75f-1f34910d3655 a eCH-0264:InspectionPoint ;
     schema:name "Mind. 15 Lux natürliches Tageslicht im Stall"@de,
@@ -1147,7 +1198,9 @@ inspectionpoint:1037e700-dee7-5958-a75f-1f34910d3655 a eCH-0264:InspectionPoint 
         schema:name "12.06_2021, G3, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c .
+    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c ;
+    eCH-0264:checks condition:8af7bf4b-9627-56d6-b5ab-c1c19916b67f ,
+        condition:dc29433c-faf9-5600-9ec5-d58ecaba33de .
 
 inspectionpoint:81610b7d-2a1d-5fce-b8de-09525c6036e8 a eCH-0264:InspectionPoint ;
     schema:name "Auslauf-Dokumentation entspricht den Anforderungen"@de,
@@ -1216,7 +1269,8 @@ inspectionpoint:81610b7d-2a1d-5fce-b8de-09525c6036e8 a eCH-0264:InspectionPoint 
     ] ;
     schema:position 2 ;
     schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c ,
-        checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 .
+        checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 ;
+    eCH-0264:checks condition:f056634e-d0f3-5f4d-b12d-ffdd9cba92f0 .
 
 inspectionpoint:d02e6710-03e5-587c-a516-1d594789a2b8 a eCH-0264:InspectionPoint ;
     schema:name "Genügend Auslauf"@de,
@@ -1238,7 +1292,8 @@ inspectionpoint:d02e6710-03e5-587c-a516-1d594789a2b8 a eCH-0264:InspectionPoint 
         schema:name "12.06_2021, G2, 11"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c .
+    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c ;
+    eCH-0264:checks condition:5576cafc-e698-527e-bcc9-1e13bdbae7fa .
 
 inspectionpoint:01bbce2c-8aa8-5595-b75e-813ca543389e a eCH-0264:InspectionPoint ;
     schema:name "Tagsüber Zugang zum AKB"@de,
@@ -1258,7 +1313,8 @@ inspectionpoint:01bbce2c-8aa8-5595-b75e-813ca543389e a eCH-0264:InspectionPoint 
         schema:name "12.06_2021, G2, 12"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c .
+    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c ;
+    eCH-0264:checks condition:5576cafc-e698-527e-bcc9-1e13bdbae7fa .
 
 inspectionpoint:f31c7d7e-996b-50bc-972f-87bdc6429942 a eCH-0264:InspectionPoint ;
     schema:name "AKB gedeckt und Bodenfläche, Seitenfläche oder Breite der Öffnungen des AKB entsprechen den Anforderungen"@de,
@@ -1291,7 +1347,9 @@ inspectionpoint:f31c7d7e-996b-50bc-972f-87bdc6429942 a eCH-0264:InspectionPoint 
     ] ;
     schema:position 5 ;
     schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c ,
-        checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 .
+        checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 ;
+    eCH-0264:checks condition:ce52f6ca-f26d-5587-97ee-d94ac8ca97fe ,
+        condition:d9530579-2602-5412-8562-6ebf28e1499a .
 
 inspectionpoint:cb85c0e5-2bdb-5071-813c-2b77da926155 a eCH-0264:InspectionPoint ;
     schema:name "Ganze Bodenfläche im AKB ausreichend mit Einstreue bedeckt; Stall ganzflächig eingestreut"@de,
@@ -1331,7 +1389,9 @@ inspectionpoint:cb85c0e5-2bdb-5071-813c-2b77da926155 a eCH-0264:InspectionPoint 
         schema:name "12.06_2021, G5, 14"
     ] ;
     schema:position 7 ;
-    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c .
+    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c ;
+    eCH-0264:checks condition:a946a084-b550-5025-ab9c-e8756eb6c632 ,
+        condition:24150745-21a8-5afe-a885-1c939f84d400 .
 
 inspectionpoint:c68a13c8-776a-5fa5-abe8-e8808be7939d a eCH-0264:InspectionPoint ;
     schema:name "Genügend Auslauf"@de,
@@ -1347,7 +1407,8 @@ inspectionpoint:c68a13c8-776a-5fa5-abe8-e8808be7939d a eCH-0264:InspectionPoint 
         schema:name "12.06_2021, G3, 11"
     ] ;
     schema:position 18 ;
-    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c .
+    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c ;
+    eCH-0264:checks condition:5576cafc-e698-527e-bcc9-1e13bdbae7fa .
 
 inspectionpoint:6b48b1f6-efbe-5250-8e0e-7d92a01f00f4 a eCH-0264:InspectionPoint ;
     schema:name "Tagsüber Zugang zum AKB"@de,
@@ -1363,7 +1424,8 @@ inspectionpoint:6b48b1f6-efbe-5250-8e0e-7d92a01f00f4 a eCH-0264:InspectionPoint 
         schema:name "12.06_2021, G3, 12"
     ] ;
     schema:position 19 ;
-    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c .
+    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c ;
+    eCH-0264:checks condition:5576cafc-e698-527e-bcc9-1e13bdbae7fa .
 
 inspectionpoint:0e9d4b5e-ee60-5f4c-8764-6b2d16f247ec a eCH-0264:InspectionPoint ;
     schema:name "AKB gedeckt und Bodenfläche, Seitenfläche oder Breite der Öffnungen des AKB entsprechen den Anforderungen"@de,
@@ -1379,7 +1441,9 @@ inspectionpoint:0e9d4b5e-ee60-5f4c-8764-6b2d16f247ec a eCH-0264:InspectionPoint 
         schema:name "12.06_2021, G3, 13.1"
     ] ;
     schema:position 20 ;
-    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c .
+    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c ;
+    eCH-0264:checks condition:ce52f6ca-f26d-5587-97ee-d94ac8ca97fe ,
+        condition:d9530579-2602-5412-8562-6ebf28e1499a .
 
 inspectionpoint:cba2deeb-4a23-585e-bc15-c9220116a9ed a eCH-0264:InspectionPoint ;
     schema:name "Anzahl vorhandene Sitzgelegenheiten ausreichend"@de,
@@ -1399,7 +1463,9 @@ inspectionpoint:cba2deeb-4a23-585e-bc15-c9220116a9ed a eCH-0264:InspectionPoint 
         schema:name "12.06_2021, G5, 03"
     ] ;
     schema:position 24 ;
-    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c .
+    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c ;
+    eCH-0264:checks condition:5cd3c75a-2ea3-520d-aaa7-9581fda506b4 ,
+        condition:fa115d30-616b-50dd-898b-9b91a0a1fb7d .
 
 inspectionpoint:a700066f-4700-51ce-bda3-4fb763b3801d a eCH-0264:InspectionPoint ;
     schema:name "Mastdauer mindestens 30 Tage"@de,
@@ -1415,7 +1481,8 @@ inspectionpoint:a700066f-4700-51ce-bda3-4fb763b3801d a eCH-0264:InspectionPoint 
         schema:name "12.06_2021, G4, 05"
     ] ;
     schema:position 25 ;
-    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c .
+    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c ;
+    eCH-0264:checks condition:d9b5e1f5-db39-5cdf-8e9e-e657ba883932 .
 
 inspectionpoint:722c04d5-3567-5d47-95e0-50bf8d8386f4 a eCH-0264:InspectionPoint ;
     schema:name "Genügend Auslauf"@de,
@@ -1431,7 +1498,8 @@ inspectionpoint:722c04d5-3567-5d47-95e0-50bf8d8386f4 a eCH-0264:InspectionPoint 
         schema:name "12.06_2021, G4, 11"
     ] ;
     schema:position 27 ;
-    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c .
+    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c ;
+    eCH-0264:checks condition:5576cafc-e698-527e-bcc9-1e13bdbae7fa .
 
 inspectionpoint:c0568043-0cd6-58c1-bc16-c4133cfc6d77 a eCH-0264:InspectionPoint ;
     schema:name "Tagsüber Zugang zum AKB"@de,
@@ -1447,7 +1515,8 @@ inspectionpoint:c0568043-0cd6-58c1-bc16-c4133cfc6d77 a eCH-0264:InspectionPoint 
         schema:name "12.06_2021, G4, 12"
     ] ;
     schema:position 28 ;
-    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c .
+    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c ;
+    eCH-0264:checks condition:5576cafc-e698-527e-bcc9-1e13bdbae7fa .
 
 inspectionpoint:3c40aea1-0aaa-5f25-a656-9065198e24e8 a eCH-0264:InspectionPoint ;
     schema:name "AKB gedeckt und Bodenfläche, Seitenfläche oder Breite der Öffnungen des AKB entsprechen den Anforderungen"@de,
@@ -1469,7 +1538,9 @@ inspectionpoint:3c40aea1-0aaa-5f25-a656-9065198e24e8 a eCH-0264:InspectionPoint 
         schema:name "12.06_2021, G5, 13.2"
     ] ;
     schema:position 29 ;
-    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c .
+    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c ;
+    eCH-0264:checks condition:ce52f6ca-f26d-5587-97ee-d94ac8ca97fe ,
+        condition:d9530579-2602-5412-8562-6ebf28e1499a .
 
 inspectionpoint:4bc90a91-3472-5c5f-9d08-da5fd8ac15de a eCH-0264:InspectionPoint ;
     schema:name "Lage der Öffnungen des AKB entsprechen den Anforderungen"@de,
@@ -1485,7 +1556,8 @@ inspectionpoint:4bc90a91-3472-5c5f-9d08-da5fd8ac15de a eCH-0264:InspectionPoint 
         schema:name "12.06_2021, G4, 15"
     ] ;
     schema:position 31 ;
-    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c .
+    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c ;
+    eCH-0264:checks condition:fffa1e38-b5de-502d-a68f-201f56094a45 .
 
 inspectionpoint:5507bac2-b3d4-518f-9550-2188a8c3e980 a eCH-0264:InspectionPoint ;
     schema:name "Genügend Rückzugsmöglichkeiten vorhanden"@de,
@@ -1501,7 +1573,8 @@ inspectionpoint:5507bac2-b3d4-518f-9550-2188a8c3e980 a eCH-0264:InspectionPoint 
         schema:name "12.06_2021, G5, 04"
     ] ;
     schema:position 35 ;
-    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c .
+    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c ;
+    eCH-0264:checks condition:fa115d30-616b-50dd-898b-9b91a0a1fb7d .
 
 inspectionpoint:191ee312-dba9-53c6-8f09-70e263f2779b a eCH-0264:InspectionPoint ;
     schema:name "Genügend Auslauf"@de,
@@ -1517,7 +1590,8 @@ inspectionpoint:191ee312-dba9-53c6-8f09-70e263f2779b a eCH-0264:InspectionPoint 
         schema:name "12.06_2021, G5, 11"
     ] ;
     schema:position 37 ;
-    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c .
+    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c ;
+    eCH-0264:checks condition:5576cafc-e698-527e-bcc9-1e13bdbae7fa .
 
 inspectionpoint:96d3d8dd-b541-5e16-9970-c263f0c950f6 a eCH-0264:InspectionPoint ;
     schema:name "Tagsüber Zugang zum AKB"@de,
@@ -1533,7 +1607,8 @@ inspectionpoint:96d3d8dd-b541-5e16-9970-c263f0c950f6 a eCH-0264:InspectionPoint 
         schema:name "12.06_2021, G5, 12"
     ] ;
     schema:position 38 ;
-    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c .
+    schema:isPartOf checklist:10a75b79-b5f6-5b09-a1ac-50624e797c8c ;
+    eCH-0264:checks condition:5576cafc-e698-527e-bcc9-1e13bdbae7fa .
 
 inspectionpoint:67641ebd-949e-5e8b-be9a-eaf7ae9e59b6 a eCH-0264:InspectionPoint ;
     schema:name "Auslauffläche entspricht den allgemeinen Anforderungen und den Mindestmassen"@de,
@@ -1675,7 +1750,11 @@ inspectionpoint:67641ebd-949e-5e8b-be9a-eaf7ae9e59b6 a eCH-0264:InspectionPoint 
         checklist:326db06a-b3b6-5227-a3ec-8700e23bad42 ,
         checklist:846a71fd-ad23-5934-9345-cd623180b9b4 ;
     eCH-0264:checks condition:303b8cfc-dc35-575e-a36d-af17078bbe0b ,
-        condition:e812a13b-33e8-5e42-8cc4-2f3c069c1ce6 .
+        condition:e812a13b-33e8-5e42-8cc4-2f3c069c1ce6 ,
+        condition:2e3c8106-a308-5978-8cc5-70b6687d3a6f ,
+        condition:d5f2f3f9-6c2f-5db1-bcfb-5d9ae34ad599 ,
+        condition:155aa2a3-cb88-5d2f-af4d-09d718df33a1 ,
+        condition:5c480295-e9cf-56f4-b43d-1a0744af311e .
 
 inspectionpoint:b1620c5e-fb76-543d-b24c-1453de073908 a eCH-0264:InspectionPoint ;
     schema:name "Weiden: alle morastigen Stellen ausgezäunt"@de,
@@ -2287,7 +2366,9 @@ inspectionpoint:213d794f-c4ca-5bee-833f-7465984c0dc5 a eCH-0264:InspectionPoint 
         schema:name "12.21_2025, B1, 04"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:70366bb0-eeb1-5d11-9688-e0109a9e1f4f .
+    schema:isPartOf checklist:70366bb0-eeb1-5d11-9688-e0109a9e1f4f ;
+    eCH-0264:checks condition:e1c96f15-03bf-5cac-b38b-45ebea41df42 ,
+        condition:f38989d6-b642-5bed-90f6-88d8f5422e3f .
 
 inspectionpoint:a54f8008-1a26-5055-84ed-cccd4ea55fd7 a eCH-0264:InspectionPoint ;
     schema:name "Anforderungen an die Weidefläche sind erfüllt"@de,
@@ -2315,7 +2396,8 @@ inspectionpoint:a54f8008-1a26-5055-84ed-cccd4ea55fd7 a eCH-0264:InspectionPoint 
         schema:name "12.21_2025, B3, 05"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:70366bb0-eeb1-5d11-9688-e0109a9e1f4f .
+    schema:isPartOf checklist:70366bb0-eeb1-5d11-9688-e0109a9e1f4f ;
+    eCH-0264:checks condition:9d53792b-6b1b-57c6-a991-1e8d3fd3f064 .
 
 inspectionpoint:551d5a46-554a-5aa3-89dd-65688e04970a a eCH-0264:InspectionPoint ;
     schema:name "genügend Weide- bzw. Auslauftage"@de,
@@ -2337,7 +2419,9 @@ inspectionpoint:551d5a46-554a-5aa3-89dd-65688e04970a a eCH-0264:InspectionPoint 
         schema:name "12.21_2025, B3, 04"
     ] ;
     schema:position 9 ;
-    schema:isPartOf checklist:70366bb0-eeb1-5d11-9688-e0109a9e1f4f .
+    schema:isPartOf checklist:70366bb0-eeb1-5d11-9688-e0109a9e1f4f ;
+    eCH-0264:checks condition:e1c96f15-03bf-5cac-b38b-45ebea41df42 ,
+        condition:f38989d6-b642-5bed-90f6-88d8f5422e3f .
 
 inspectionpoint:e18b8a04-ff0f-5082-a64e-5a0bd9552a6a a eCH-0264:InspectionPoint ;
     schema:name "Anforderungen an die Weidefläche sind erfüllt"@de,
@@ -2372,7 +2456,8 @@ inspectionpoint:e18b8a04-ff0f-5082-a64e-5a0bd9552a6a a eCH-0264:InspectionPoint 
     ] ;
     schema:position 5 ;
     schema:isPartOf checklist:e6f4d65f-f713-5d95-947a-49e21a07e722 ,
-        checklist:326db06a-b3b6-5227-a3ec-8700e23bad42 .
+        checklist:326db06a-b3b6-5227-a3ec-8700e23bad42 ;
+    eCH-0264:checks condition:fb1dfd1b-a7ef-5d26-bb44-69c50e42b957 .
 
 inspectionpoint:3ae651e7-9609-5db0-be33-67340d6f6b4e a eCH-0264:InspectionPoint ;
     schema:name "Falls Auslauffläche unbefestigt: - alle morastigen Stellen ausgezäunt; und - Fress- und Tränkebereiche befestigt"@de,
@@ -2412,7 +2497,9 @@ inspectionpoint:3ae651e7-9609-5db0-be33-67340d6f6b4e a eCH-0264:InspectionPoint 
         schema:name "12.24_2025, E5, 06"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:846a71fd-ad23-5934-9345-cd623180b9b4 .
+    schema:isPartOf checklist:846a71fd-ad23-5934-9345-cd623180b9b4 ;
+    eCH-0264:checks condition:d81428e3-88fe-5766-8239-a338db1c5d4e ,
+        condition:c170001e-8376-5c72-bb0d-8df9132c45ca .
 
 inspectionpoint:003e796a-1ea9-5196-a812-7c8efaeedce9 a eCH-0264:InspectionPoint ;
     schema:name "Genügend Auslauf"@de,
@@ -2428,7 +2515,8 @@ inspectionpoint:003e796a-1ea9-5196-a812-7c8efaeedce9 a eCH-0264:InspectionPoint 
         schema:name "12.24_2025, E1, 08"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:846a71fd-ad23-5934-9345-cd623180b9b4 .
+    schema:isPartOf checklist:846a71fd-ad23-5934-9345-cd623180b9b4 ;
+    eCH-0264:checks condition:24932efb-abdd-577e-809f-59daf01344f8 .
 
 inspectionpoint:ddbca704-640b-5bc4-b2af-175b90b7d0fa a eCH-0264:InspectionPoint ;
     schema:name "Genügend Auslauf"@de,
@@ -2450,7 +2538,9 @@ inspectionpoint:ddbca704-640b-5bc4-b2af-175b90b7d0fa a eCH-0264:InspectionPoint 
         schema:name "12.24_2025, E5, 08"
     ] ;
     schema:position 8 ;
-    schema:isPartOf checklist:846a71fd-ad23-5934-9345-cd623180b9b4 .
+    schema:isPartOf checklist:846a71fd-ad23-5934-9345-cd623180b9b4 ;
+    eCH-0264:checks condition:24932efb-abdd-577e-809f-59daf01344f8 ,
+        condition:c2abb840-9fa2-5984-b94f-6fc857920047 .
 
 inspectionpoint:c38d0889-c49f-5e7d-9498-a0d25f2b2e81 a eCH-0264:InspectionPoint ;
     schema:name "Genügend Auslauf"@de,
@@ -2466,7 +2556,8 @@ inspectionpoint:c38d0889-c49f-5e7d-9498-a0d25f2b2e81 a eCH-0264:InspectionPoint 
         schema:name "12.24_2025, E3, 08"
     ] ;
     schema:position 12 ;
-    schema:isPartOf checklist:846a71fd-ad23-5934-9345-cd623180b9b4 .
+    schema:isPartOf checklist:846a71fd-ad23-5934-9345-cd623180b9b4 ;
+    eCH-0264:checks condition:c9e9911b-0712-5c82-bcaf-f58ee91b14ff .
 
 inspectionpoint:d3d1b3bc-ed5a-5941-99a0-a878222d15cb a eCH-0264:InspectionPoint ;
     schema:name "Genügend Auslauf"@de,
@@ -2482,7 +2573,8 @@ inspectionpoint:d3d1b3bc-ed5a-5941-99a0-a878222d15cb a eCH-0264:InspectionPoint 
         schema:name "12.24_2025, E4, 08"
     ] ;
     schema:position 16 ;
-    schema:isPartOf checklist:846a71fd-ad23-5934-9345-cd623180b9b4 .
+    schema:isPartOf checklist:846a71fd-ad23-5934-9345-cd623180b9b4 ;
+    eCH-0264:checks condition:24932efb-abdd-577e-809f-59daf01344f8 .
 
 inspectionpoint:3b5cc06c-d7ae-5215-b9e2-ce111f8a528f a eCH-0264:InspectionPoint ;
     schema:name "Weiden: alle morastigen Stellen ausgezäunt; genügend Zufluchtsmöglichkeiten vorhanden"@de,
@@ -2510,7 +2602,9 @@ inspectionpoint:3b5cc06c-d7ae-5215-b9e2-ce111f8a528f a eCH-0264:InspectionPoint 
         schema:name "12.25_2025, G4, 02"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 .
+    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 ;
+    eCH-0264:checks condition:d81428e3-88fe-5766-8239-a338db1c5d4e ,
+        condition:496c1d10-e7ff-585f-a43b-3474939ff38f .
 
 inspectionpoint:dae5d95d-40d7-5665-9c61-def0f311d8bb a eCH-0264:InspectionPoint ;
     schema:name "Genügend Auslauf"@de,
@@ -2532,7 +2626,9 @@ inspectionpoint:dae5d95d-40d7-5665-9c61-def0f311d8bb a eCH-0264:InspectionPoint 
         schema:name "12.25_2025, G2, 05"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 .
+    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 ;
+    eCH-0264:checks condition:5576cafc-e698-527e-bcc9-1e13bdbae7fa ,
+        condition:e721d2e9-e06f-5856-be1b-ad80300193d1 .
 
 inspectionpoint:1aa51cfa-fe3a-5ebb-b041-740d9c21d7f0 a eCH-0264:InspectionPoint ;
     schema:name "Tagsüber Zugang zum AKB und jeweils von 13 bis 16 Uhr + 2 weitere Stunden Zugang zur Weide"@de,
@@ -2560,7 +2656,9 @@ inspectionpoint:1aa51cfa-fe3a-5ebb-b041-740d9c21d7f0 a eCH-0264:InspectionPoint 
         schema:name "12.25_2025, G3, 07"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 .
+    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 ;
+    eCH-0264:checks condition:5576cafc-e698-527e-bcc9-1e13bdbae7fa ,
+        condition:e721d2e9-e06f-5856-be1b-ad80300193d1 .
 
 inspectionpoint:f798fcfd-52f5-50cb-aeeb-1c7f0b57ef40 a eCH-0264:InspectionPoint ;
     schema:name "Ganze Bodenfläche im AKB ausreichend mit Einstreue bedeckt"@de,
@@ -2600,7 +2698,8 @@ inspectionpoint:f798fcfd-52f5-50cb-aeeb-1c7f0b57ef40 a eCH-0264:InspectionPoint 
         schema:name "12.25_2025, G5, 11"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 .
+    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 ;
+    eCH-0264:checks condition:a946a084-b550-5025-ab9c-e8756eb6c632 .
 
 inspectionpoint:907125cd-11cc-579c-8d8d-a5431d284a93 a eCH-0264:InspectionPoint ;
     schema:name "Weiden: alle morastigen Stellen ausgezäunt; genügend Zufluchtsmöglichkeiten vorhanden"@de,
@@ -2616,7 +2715,9 @@ inspectionpoint:907125cd-11cc-579c-8d8d-a5431d284a93 a eCH-0264:InspectionPoint 
         schema:name "12.25_2025, G3, 02"
     ] ;
     schema:position 13 ;
-    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 .
+    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 ;
+    eCH-0264:checks condition:d81428e3-88fe-5766-8239-a338db1c5d4e ,
+        condition:496c1d10-e7ff-585f-a43b-3474939ff38f .
 
 inspectionpoint:45bb391b-31d1-596f-b2be-a9fc45a8985d a eCH-0264:InspectionPoint ;
     schema:name "Genügend Auslauf"@de,
@@ -2632,7 +2733,10 @@ inspectionpoint:45bb391b-31d1-596f-b2be-a9fc45a8985d a eCH-0264:InspectionPoint 
         schema:name "12.25_2025, G3, 05"
     ] ;
     schema:position 15 ;
-    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 .
+    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 ;
+    eCH-0264:checks condition:5576cafc-e698-527e-bcc9-1e13bdbae7fa ,
+        condition:e721d2e9-e06f-5856-be1b-ad80300193d1 ,
+        condition:168e861c-e563-5cfe-9280-8bd18cbe0508 .
 
 inspectionpoint:00e31c85-f9fb-5569-ac0f-920ba95f8ecc a eCH-0264:InspectionPoint ;
     schema:name "AKB gedeckt und Bodenfläche, Seitenfläche oder Breite der Öffnungen des AKB entsprechen den Anforderungen"@de,
@@ -2648,7 +2752,9 @@ inspectionpoint:00e31c85-f9fb-5569-ac0f-920ba95f8ecc a eCH-0264:InspectionPoint 
         schema:name "12.25_2025, G3, 10"
     ] ;
     schema:position 17 ;
-    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 .
+    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 ;
+    eCH-0264:checks condition:ce52f6ca-f26d-5587-97ee-d94ac8ca97fe ,
+        condition:d9530579-2602-5412-8562-6ebf28e1499a .
 
 inspectionpoint:f0c6fdd4-7f29-54d6-8943-fcbba2e6faa6 a eCH-0264:InspectionPoint ;
     schema:name "Genügend Auslauf"@de,
@@ -2664,7 +2770,9 @@ inspectionpoint:f0c6fdd4-7f29-54d6-8943-fcbba2e6faa6 a eCH-0264:InspectionPoint 
         schema:name "12.25_2025, G4, 05"
     ] ;
     schema:position 21 ;
-    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 .
+    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 ;
+    eCH-0264:checks condition:5576cafc-e698-527e-bcc9-1e13bdbae7fa ,
+        condition:e721d2e9-e06f-5856-be1b-ad80300193d1 .
 
 inspectionpoint:26b8fd94-b302-5a7a-88a1-89ba457fee0b a eCH-0264:InspectionPoint ;
     schema:name "Tagsüber Zugang zum AKB und jeweils von 13 bis 16 Uhr + 2 weitere Stunden Zugang zur Weide"@de,
@@ -2680,7 +2788,9 @@ inspectionpoint:26b8fd94-b302-5a7a-88a1-89ba457fee0b a eCH-0264:InspectionPoint 
         schema:name "12.25_2025, G4, 07"
     ] ;
     schema:position 22 ;
-    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 .
+    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 ;
+    eCH-0264:checks condition:5576cafc-e698-527e-bcc9-1e13bdbae7fa ,
+        condition:e721d2e9-e06f-5856-be1b-ad80300193d1 .
 
 inspectionpoint:578d8b4d-30da-51c9-8bc0-9d47aa3ac120 a eCH-0264:InspectionPoint ;
     schema:name "Mastdauer mindestens 56 Tage"@de,
@@ -2696,7 +2806,8 @@ inspectionpoint:578d8b4d-30da-51c9-8bc0-9d47aa3ac120 a eCH-0264:InspectionPoint 
         schema:name "12.25_2025, G4, 09"
     ] ;
     schema:position 23 ;
-    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 .
+    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 ;
+    eCH-0264:checks condition:98a902fe-f834-5c72-832b-58f0a609d7cf .
 
 inspectionpoint:9e1a5662-f777-5210-995b-26cd88e07f64 a eCH-0264:InspectionPoint ;
     schema:name "AKB gedeckt und Bodenfläche, Seitenfläche oder Breite der Öffnungen des AKB entsprechen den Anforderungen"@de,
@@ -2718,7 +2829,9 @@ inspectionpoint:9e1a5662-f777-5210-995b-26cd88e07f64 a eCH-0264:InspectionPoint 
         schema:name "12.25_2025, G5, 10"
     ] ;
     schema:position 24 ;
-    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 .
+    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 ;
+    eCH-0264:checks condition:ce52f6ca-f26d-5587-97ee-d94ac8ca97fe ,
+        condition:d9530579-2602-5412-8562-6ebf28e1499a .
 
 inspectionpoint:a248a983-f844-554f-9cf4-1b7108f5dd57 a eCH-0264:InspectionPoint ;
     schema:name "Weiden: alle morastigen Stellen ausgezäunt; genügend Zufluchtsmöglichkeiten vorhanden"@de,
@@ -2734,7 +2847,9 @@ inspectionpoint:a248a983-f844-554f-9cf4-1b7108f5dd57 a eCH-0264:InspectionPoint 
         schema:name "12.25_2025, G5, 02"
     ] ;
     schema:position 26 ;
-    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 .
+    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 ;
+    eCH-0264:checks condition:d81428e3-88fe-5766-8239-a338db1c5d4e ,
+        condition:496c1d10-e7ff-585f-a43b-3474939ff38f .
 
 inspectionpoint:f4b71fbc-0d97-509c-b139-2fb5b2b80046 a eCH-0264:InspectionPoint ;
     schema:name "Genügend Auslauf"@de,
@@ -2750,7 +2865,9 @@ inspectionpoint:f4b71fbc-0d97-509c-b139-2fb5b2b80046 a eCH-0264:InspectionPoint 
         schema:name "12.25_2025, G5, 05"
     ] ;
     schema:position 28 ;
-    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 .
+    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 ;
+    eCH-0264:checks condition:5576cafc-e698-527e-bcc9-1e13bdbae7fa ,
+        condition:e721d2e9-e06f-5856-be1b-ad80300193d1 .
 
 inspectionpoint:3f7a495d-006c-500e-89ff-463669efdd6c a eCH-0264:InspectionPoint ;
     schema:name "Tagsüber Zugang zum AKB und jeweils von 13 bis 16 Uhr + 2 weitere Stunden Zugang zur Weide"@de,
@@ -2766,7 +2883,9 @@ inspectionpoint:3f7a495d-006c-500e-89ff-463669efdd6c a eCH-0264:InspectionPoint 
         schema:name "12.25_2025, G5, 07"
     ] ;
     schema:position 29 ;
-    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 .
+    schema:isPartOf checklist:cb978be9-dbf3-5c97-b73a-5e1ca5365316 ;
+    eCH-0264:checks condition:5576cafc-e698-527e-bcc9-1e13bdbae7fa ,
+        condition:e721d2e9-e06f-5856-be1b-ad80300193d1 .
 
 inspectionpoint:df4f8330-48ff-5318-92dd-438308acb895 a eCH-0264:InspectionPoint ;
     schema:name "Weide für Hirsche entspricht den Anforderungen, ganzjährige Haltung auf der Weide"@de,
@@ -2782,7 +2901,9 @@ inspectionpoint:df4f8330-48ff-5318-92dd-438308acb895 a eCH-0264:InspectionPoint 
         schema:name "12.26_2025, H1, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:b7d9fdf0-13ba-5618-92d1-9d6b687b2c7a .
+    schema:isPartOf checklist:b7d9fdf0-13ba-5618-92d1-9d6b687b2c7a ;
+    eCH-0264:checks condition:332bb6f2-a7cb-5302-9ce0-d55aeb3d0064 ,
+        condition:34b74626-5eef-5b12-8e59-52f6be23e659 .
 
 inspectionpoint:adf1307c-da7c-5404-b166-5875a85b3605 a eCH-0264:InspectionPoint ;
     schema:name "Weide für Bisons entspricht den Anforderungen, ganzjährige Haltung auf der Weide"@de,
@@ -2798,7 +2919,9 @@ inspectionpoint:adf1307c-da7c-5404-b166-5875a85b3605 a eCH-0264:InspectionPoint 
         schema:name "12.26_2025, H2, 01"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:b7d9fdf0-13ba-5618-92d1-9d6b687b2c7a .
+    schema:isPartOf checklist:b7d9fdf0-13ba-5618-92d1-9d6b687b2c7a ;
+    eCH-0264:checks condition:332bb6f2-a7cb-5302-9ce0-d55aeb3d0064 ,
+        condition:9ea2a239-dcfe-55bb-8b36-8544e7c807db .
 
 inspectionpoint:1cafc6a6-9b83-592e-8d46-d96459d6b0bd a eCH-0264:InspectionPoint ;
     schema:name "Alle Rinder und Wasserbüffel erhalten Auslauf gemäss RAUS"@de,
@@ -2862,7 +2985,8 @@ inspectionpoint:1cafc6a6-9b83-592e-8d46-d96459d6b0bd a eCH-0264:InspectionPoint 
         schema:name "12.30_2023, A9, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:08d4e8a7-c938-52b3-a5fd-ce264e145708 .
+    schema:isPartOf checklist:08d4e8a7-c938-52b3-a5fd-ce264e145708 ;
+    eCH-0264:checks condition:e04545c1-154d-532b-b072-c4249e194f7b .
 
 inspectionpoint:b89dc569-eac8-543c-bd39-7d47408b56e6 a eCH-0264:InspectionPoint ;
     schema:name "Auslauffläche entspricht den allgemeinen Anforderungen und Mindestmassen"@de,
@@ -2926,7 +3050,9 @@ inspectionpoint:b89dc569-eac8-543c-bd39-7d47408b56e6 a eCH-0264:InspectionPoint 
         schema:name "12.30_2023, A9, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:08d4e8a7-c938-52b3-a5fd-ce264e145708 .
+    schema:isPartOf checklist:08d4e8a7-c938-52b3-a5fd-ce264e145708 ;
+    eCH-0264:checks condition:e812a13b-33e8-5e42-8cc4-2f3c069c1ce6 ,
+        condition:303b8cfc-dc35-575e-a36d-af17078bbe0b .
 
 inspectionpoint:1f4d8281-ad13-572b-b776-74286bc82882 a eCH-0264:InspectionPoint ;
     schema:name "genügend Weide- bzw. Auslauftage"@de,
@@ -2990,7 +3116,9 @@ inspectionpoint:1f4d8281-ad13-572b-b776-74286bc82882 a eCH-0264:InspectionPoint 
         schema:name "12.30_2023, A9, 05"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:08d4e8a7-c938-52b3-a5fd-ce264e145708 .
+    schema:isPartOf checklist:08d4e8a7-c938-52b3-a5fd-ce264e145708 ;
+    eCH-0264:checks condition:e1c96f15-03bf-5cac-b38b-45ebea41df42 ,
+        condition:a95db6f5-a925-5bb8-8e90-46eeb2d6931c .
 
 inspectionpoint:f9b846c5-38a5-5c29-858a-24948735fb56 a eCH-0264:InspectionPoint ;
     schema:name "An Weidetagen werden mind. 70% des TS-Verzehrs mit Weidefutter gedeckt"@de,
@@ -3042,4 +3170,5 @@ inspectionpoint:f9b846c5-38a5-5c29-858a-24948735fb56 a eCH-0264:InspectionPoint 
         schema:name "12.31_2023, A8, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:11c3e7a9-6802-516d-8f6f-cce210b248b2 .
+    schema:isPartOf checklist:11c3e7a9-6802-516d-8f6f-cce210b248b2 ;
+    eCH-0264:checks condition:10e7d1bc-3e3d-5121-b904-a2a28e597fec .

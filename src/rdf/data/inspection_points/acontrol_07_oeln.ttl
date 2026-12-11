@@ -297,7 +297,8 @@ inspectionpoint:22dc2e18-f80f-5a0a-9d60-e7cc7e9ed25c a eCH-0264:InspectionPoint 
         schema:name "07.01_2023, 07.1.1, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:7cfbf07e-5234-5b36-a9d6-87ee2bfb703b .
+    schema:isPartOf checklist:7cfbf07e-5234-5b36-a9d6-87ee2bfb703b ;
+    eCH-0264:checks condition:f1d4a4e7-84c4-5a35-b7b7-3e9192c94ad9 .
 
 inspectionpoint:32becae7-0ba9-55fe-85b7-3baf4b6606cd a eCH-0264:InspectionPoint ;
     schema:name "Ausgeglichene Nährstoffbilanz"@de,
@@ -313,7 +314,9 @@ inspectionpoint:32becae7-0ba9-55fe-85b7-3baf4b6606cd a eCH-0264:InspectionPoint 
         schema:name "07.01_2023, 07.1.2, 01"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:7cfbf07e-5234-5b36-a9d6-87ee2bfb703b .
+    schema:isPartOf checklist:7cfbf07e-5234-5b36-a9d6-87ee2bfb703b ;
+    eCH-0264:checks condition:f9fdcae8-234d-5067-a252-3c2b4b87b8b2 ,
+        condition:18e1fae1-806d-5410-a314-87caf871dcb0 .
 
 inspectionpoint:bd36df46-2a72-5f5b-9d1d-da4adc4514ae a eCH-0264:InspectionPoint ;
     schema:name "Bodenanalysen vorhanden"@de,
@@ -329,7 +332,10 @@ inspectionpoint:bd36df46-2a72-5f5b-9d1d-da4adc4514ae a eCH-0264:InspectionPoint 
         schema:name "07.01_2023, 07.1.2, 02"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:7cfbf07e-5234-5b36-a9d6-87ee2bfb703b .
+    schema:isPartOf checklist:7cfbf07e-5234-5b36-a9d6-87ee2bfb703b ;
+    eCH-0264:checks condition:118dfd4d-fa8a-5ae6-b15a-0312e8e8e6a2 ,
+        condition:2108dc3a-144c-5d79-a071-54e113f64043 ,
+        condition:0f74c467-0ca2-51e8-aa8f-febe5dfd32c1 .
 
 inspectionpoint:974f6d8c-b74a-516e-8529-cc81e04342b2 a eCH-0264:InspectionPoint ;
     schema:name "Betriebsplan und Parzellenverzeichnis vorhanden und vollständig (BFF eingezeichnet)"@de,
@@ -345,7 +351,8 @@ inspectionpoint:974f6d8c-b74a-516e-8529-cc81e04342b2 a eCH-0264:InspectionPoint 
         schema:name "07.02_2024, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:6a37ac1b-640c-55be-8d13-33c7dac9a386 .
+    schema:isPartOf checklist:6a37ac1b-640c-55be-8d13-33c7dac9a386 ;
+    eCH-0264:checks condition:71d5e949-795b-535b-9926-f5838a7c4f3a .
 
 inspectionpoint:0961419f-b2a7-524b-bde9-d6fbdccc9e77 a eCH-0264:InspectionPoint ;
     schema:name "Feldkalender oder Kulturblätter, Wiesenkalender oder Wiesenjournal vorhanden und vollständig"@de,
@@ -361,7 +368,11 @@ inspectionpoint:0961419f-b2a7-524b-bde9-d6fbdccc9e77 a eCH-0264:InspectionPoint 
         schema:name "07.02_2024, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:6a37ac1b-640c-55be-8d13-33c7dac9a386 .
+    schema:isPartOf checklist:6a37ac1b-640c-55be-8d13-33c7dac9a386 ;
+    eCH-0264:checks condition:e3349ab5-0265-5494-a274-eb077ccaeb03 ,
+        condition:891a9e1a-b17b-5a6f-8a3e-b9296b9c37c4 ,
+        condition:f0d5b425-58da-5f1d-b141-e99345fbf2e2 ,
+        condition:9f047433-117f-5e83-8585-2ab3ce32baa0 .
 
 inspectionpoint:2d065772-6c04-5870-9f0d-265102e54244 a eCH-0264:InspectionPoint ;
     schema:name "Nährstoffbilanz vorhanden und vollständig"@de,
@@ -377,7 +388,10 @@ inspectionpoint:2d065772-6c04-5870-9f0d-265102e54244 a eCH-0264:InspectionPoint 
         schema:name "07.02_2024, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:6a37ac1b-640c-55be-8d13-33c7dac9a386 .
+    schema:isPartOf checklist:6a37ac1b-640c-55be-8d13-33c7dac9a386 ;
+    eCH-0264:checks condition:574a5010-62b5-5700-90f0-07e7bbfbeea4 ,
+        condition:44e33988-b709-5d99-baf0-4e50ee260b0c ,
+        condition:1791b4e3-33cc-55dd-9b4e-8d38ffc31af0 .
 
 inspectionpoint:dc4d6438-4ccc-5036-89be-9d62a77f4b85 a eCH-0264:InspectionPoint ;
     schema:name "Vereinfachte Nährstoffbilanzierung vorhanden und vollständig"@de,
@@ -393,7 +407,8 @@ inspectionpoint:dc4d6438-4ccc-5036-89be-9d62a77f4b85 a eCH-0264:InspectionPoint 
         schema:name "07.02_2024, 04"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:6a37ac1b-640c-55be-8d13-33c7dac9a386 .
+    schema:isPartOf checklist:6a37ac1b-640c-55be-8d13-33c7dac9a386 ;
+    eCH-0264:checks condition:574a5010-62b5-5700-90f0-07e7bbfbeea4 .
 
 inspectionpoint:d0c83c9d-d0c4-59e1-a5a8-ec24df1f5f1e a eCH-0264:InspectionPoint ;
     schema:name "Fruchtfolgerapport oder Formular der Kulturanteile vorhanden und vollständig"@de,
@@ -409,7 +424,8 @@ inspectionpoint:d0c83c9d-d0c4-59e1-a5a8-ec24df1f5f1e a eCH-0264:InspectionPoint 
         schema:name "07.02_2024, 05"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:6a37ac1b-640c-55be-8d13-33c7dac9a386 .
+    schema:isPartOf checklist:6a37ac1b-640c-55be-8d13-33c7dac9a386 ;
+    eCH-0264:checks condition:9f047433-117f-5e83-8585-2ab3ce32baa0 .
 
 inspectionpoint:ee0b56ab-161a-533d-984b-8d2aa7e0ac4d a eCH-0264:InspectionPoint ;
     schema:name "Übrige Formulare vorhanden und vollständig"@de,
@@ -425,7 +441,8 @@ inspectionpoint:ee0b56ab-161a-533d-984b-8d2aa7e0ac4d a eCH-0264:InspectionPoint 
         schema:name "07.02_2024, 06"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:6a37ac1b-640c-55be-8d13-33c7dac9a386 .
+    schema:isPartOf checklist:6a37ac1b-640c-55be-8d13-33c7dac9a386 ;
+    eCH-0264:checks condition:44e33988-b709-5d99-baf0-4e50ee260b0c .
 
 inspectionpoint:8be4de45-f9ed-5536-a53f-a64b670b5c27 a eCH-0264:InspectionPoint ;
     schema:name "Angemessener Anteil Biodiversitätsförderflächen"@de,
@@ -441,7 +458,9 @@ inspectionpoint:8be4de45-f9ed-5536-a53f-a64b670b5c27 a eCH-0264:InspectionPoint 
         schema:name "07.03_2025, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:d871e564-706c-5126-a26d-8e4f625ce7bf .
+    schema:isPartOf checklist:d871e564-706c-5126-a26d-8e4f625ce7bf ;
+    eCH-0264:checks condition:06412d9a-53c3-5796-9221-d8a2c1e8df24 ,
+        condition:eb95f2d4-a750-52af-b9f5-41609c856b7c .
 
 inspectionpoint:f3b60756-a05a-5f9a-b087-00bab7803907 a eCH-0264:InspectionPoint ;
     schema:name "Wiesenstreifen entlang Wegen und Strassen"@de,
@@ -457,7 +476,8 @@ inspectionpoint:f3b60756-a05a-5f9a-b087-00bab7803907 a eCH-0264:InspectionPoint 
         schema:name "07.04_2021, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:e9a85ded-9bb6-5326-b791-031a05db61b6 .
+    schema:isPartOf checklist:e9a85ded-9bb6-5326-b791-031a05db61b6 ;
+    eCH-0264:checks condition:53d2a88e-c3a6-50db-bdfc-9f15200a6040 .
 
 inspectionpoint:2ac15346-66e8-5f25-9340-1b111ab56519 a eCH-0264:InspectionPoint ;
     schema:name "Pufferstreifen an Wäldern, Hecken, Feld- und Ufergehölzen und an Gewässern"@de,
@@ -473,7 +493,11 @@ inspectionpoint:2ac15346-66e8-5f25-9340-1b111ab56519 a eCH-0264:InspectionPoint 
         schema:name "07.04_2021, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:e9a85ded-9bb6-5326-b791-031a05db61b6 .
+    schema:isPartOf checklist:e9a85ded-9bb6-5326-b791-031a05db61b6 ;
+    eCH-0264:checks condition:df5a2dfc-158c-5209-bb79-a169c920c392 ,
+        condition:1c8c4fe5-5ea9-5931-b72d-809a5d2cf7a4 ,
+        condition:2b82d5f7-98e0-5711-b6db-19cfb4d6610b ,
+        condition:7c49f650-03e4-5090-92ac-ed627b1af9fb .
 
 inspectionpoint:9a75036a-e73c-54b8-a723-524a4bae89bb a eCH-0264:InspectionPoint ;
     schema:name "Keine Lagerung nicht zugelassener Materialien auf Pufferstreifen"@de,
@@ -502,7 +526,9 @@ inspectionpoint:12822a22-ffc0-5aa6-be1e-854e8566b35d a eCH-0264:InspectionPoint 
         schema:name "07.05_2016, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:2f2974f2-9feb-54a2-8547-df1a9a6764bb .
+    schema:isPartOf checklist:2f2974f2-9feb-54a2-8547-df1a9a6764bb ;
+    eCH-0264:checks condition:c0344f2d-d696-570e-b0f3-1d0174a17682 ,
+        condition:da6145a1-2e85-5ceb-b314-5d48ab92ef0d .
 
 inspectionpoint:b9f21855-8184-5415-bf6a-54e504c5525e a eCH-0264:InspectionPoint ;
     schema:name "Variante 1: Anbaupausen eingehalten"@de,
@@ -518,7 +544,8 @@ inspectionpoint:b9f21855-8184-5415-bf6a-54e504c5525e a eCH-0264:InspectionPoint 
         schema:name "07.06_2021, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:7388bb1d-3096-5d63-bbfc-de3a67cbf6a1 .
+    schema:isPartOf checklist:7388bb1d-3096-5d63-bbfc-de3a67cbf6a1 ;
+    eCH-0264:checks condition:19caefc0-d6e7-5139-95ae-b36a5fc3d868 .
 
 inspectionpoint:6c1090c8-cad8-5563-9ca5-c264c84fad50 a eCH-0264:InspectionPoint ;
     schema:name "Variante 2: Mindestens 4 Kulturen auf der Ackerfläche"@de,
@@ -534,7 +561,8 @@ inspectionpoint:6c1090c8-cad8-5563-9ca5-c264c84fad50 a eCH-0264:InspectionPoint 
         schema:name "07.06_2021, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:7388bb1d-3096-5d63-bbfc-de3a67cbf6a1 .
+    schema:isPartOf checklist:7388bb1d-3096-5d63-bbfc-de3a67cbf6a1 ;
+    eCH-0264:checks condition:9993b9a4-579d-558a-88d5-9b79c49d725e .
 
 inspectionpoint:294f39c1-b171-5efc-a1bf-f19cde835b18 a eCH-0264:InspectionPoint ;
     schema:name "Variante 2: Kulturanteile eingehalten"@de,
@@ -550,7 +578,9 @@ inspectionpoint:294f39c1-b171-5efc-a1bf-f19cde835b18 a eCH-0264:InspectionPoint 
         schema:name "07.06_2021, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:7388bb1d-3096-5d63-bbfc-de3a67cbf6a1 .
+    schema:isPartOf checklist:7388bb1d-3096-5d63-bbfc-de3a67cbf6a1 ;
+    eCH-0264:checks condition:6192693d-20d3-5aad-b244-be8e560ba3eb ,
+        condition:15cf5d44-1c3e-5046-8e7e-7bf71ef74eec .
 
 inspectionpoint:c42d05b4-1c4f-557c-9b03-0b954afb2ded a eCH-0264:InspectionPoint ;
     schema:name "Gemüsebau: Anforderungen bezüglich Belegungen bzw. Anbaupausen eingehalten"@de,
@@ -614,7 +644,8 @@ inspectionpoint:ba5b4b63-dbbe-5d07-be52-485896b85fe4 a eCH-0264:InspectionPoint 
         schema:name "07.07_2021, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:27f78490-0508-528a-b00c-afcffefd3ebc .
+    schema:isPartOf checklist:27f78490-0508-528a-b00c-afcffefd3ebc ;
+    eCH-0264:checks condition:fb552f3a-6ba9-5aad-a856-640230012d94 .
 
 inspectionpoint:b66886ab-ccf5-53ce-a576-8e799d4ccb73 a eCH-0264:InspectionPoint ;
     schema:name "Anforderungen bezüglich Erosionsschutz eingehalten"@de,
@@ -630,7 +661,9 @@ inspectionpoint:b66886ab-ccf5-53ce-a576-8e799d4ccb73 a eCH-0264:InspectionPoint 
         schema:name "07.07_2021, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:27f78490-0508-528a-b00c-afcffefd3ebc .
+    schema:isPartOf checklist:27f78490-0508-528a-b00c-afcffefd3ebc ;
+    eCH-0264:checks condition:16ef95d6-019b-5004-b5cd-6bb52ecf1e13 ,
+        condition:4f6578cd-9fd4-5fa0-b72e-13f15a4cfc79 .
 
 inspectionpoint:33658996-2116-5440-bbe5-9982c20215bc a eCH-0264:InspectionPoint ;
     schema:name "Korrekter Einsatz von Pflanzenschutzmitteln (Getreide, Mais, Kartoffeln, Rüben)"@de,
@@ -664,7 +697,14 @@ inspectionpoint:33658996-2116-5440-bbe5-9982c20215bc a eCH-0264:InspectionPoint 
         schema:name "07.08_2025, E, 02"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:32c18e1c-d69a-5b2b-bba7-baf3f3cac312 .
+    schema:isPartOf checklist:32c18e1c-d69a-5b2b-bba7-baf3f3cac312 ;
+    eCH-0264:checks condition:8778ccaf-35a3-518b-bf40-b85d6d1bc67f ,
+        condition:c5303072-647a-5c23-a4e0-a3f39c1d575c ,
+        condition:b1a54d53-befe-5e4b-bbc8-96a59f99e067 ,
+        condition:154c579f-3599-524c-b155-0c55b2dd6bd8 ,
+        condition:c81a33b2-80b1-5933-93c3-63ce791f9d2f ,
+        condition:8ce28d44-d7a1-511e-a37f-266f8b94f9f6 ,
+        condition:321a84a6-e9b9-5781-8998-2cacbc524684 .
 
 inspectionpoint:1d6360bb-138c-5040-af7a-1834f479015e a eCH-0264:InspectionPoint ;
     schema:name "Korrekter Einsatz von Pflanzenschutzmitteln (Raps)"@de,
@@ -680,7 +720,14 @@ inspectionpoint:1d6360bb-138c-5040-af7a-1834f479015e a eCH-0264:InspectionPoint 
         schema:name "07.08_2025, B, 03"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:32c18e1c-d69a-5b2b-bba7-baf3f3cac312 .
+    schema:isPartOf checklist:32c18e1c-d69a-5b2b-bba7-baf3f3cac312 ;
+    eCH-0264:checks condition:8778ccaf-35a3-518b-bf40-b85d6d1bc67f ,
+        condition:c5303072-647a-5c23-a4e0-a3f39c1d575c ,
+        condition:b1a54d53-befe-5e4b-bbc8-96a59f99e067 ,
+        condition:154c579f-3599-524c-b155-0c55b2dd6bd8 ,
+        condition:c81a33b2-80b1-5933-93c3-63ce791f9d2f ,
+        condition:8ce28d44-d7a1-511e-a37f-266f8b94f9f6 ,
+        condition:321a84a6-e9b9-5781-8998-2cacbc524684 .
 
 inspectionpoint:3db7653e-51ee-55c9-a70e-fe22da166b16 a eCH-0264:InspectionPoint ;
     schema:name "Korrekter Einsatz von Pflanzenschutzmitteln (Eiweisserbsen, Ackerbohnen, Soja, Sonnenblumen, Tabak)"@de,
@@ -696,7 +743,14 @@ inspectionpoint:3db7653e-51ee-55c9-a70e-fe22da166b16 a eCH-0264:InspectionPoint 
         schema:name "07.08_2025, F, 04"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:32c18e1c-d69a-5b2b-bba7-baf3f3cac312 .
+    schema:isPartOf checklist:32c18e1c-d69a-5b2b-bba7-baf3f3cac312 ;
+    eCH-0264:checks condition:8778ccaf-35a3-518b-bf40-b85d6d1bc67f ,
+        condition:c5303072-647a-5c23-a4e0-a3f39c1d575c ,
+        condition:b1a54d53-befe-5e4b-bbc8-96a59f99e067 ,
+        condition:154c579f-3599-524c-b155-0c55b2dd6bd8 ,
+        condition:c81a33b2-80b1-5933-93c3-63ce791f9d2f ,
+        condition:8ce28d44-d7a1-511e-a37f-266f8b94f9f6 ,
+        condition:321a84a6-e9b9-5781-8998-2cacbc524684 .
 
 inspectionpoint:0336e901-cf63-528c-ad28-1316b78c2a93 a eCH-0264:InspectionPoint ;
     schema:name "Korrekter Einsatz von Pflanzenschutzmitteln (Grünfläche)"@de,
@@ -712,7 +766,11 @@ inspectionpoint:0336e901-cf63-528c-ad28-1316b78c2a93 a eCH-0264:InspectionPoint 
         schema:name "07.08_2025, G, 05"
     ] ;
     schema:position 7 ;
-    schema:isPartOf checklist:32c18e1c-d69a-5b2b-bba7-baf3f3cac312 .
+    schema:isPartOf checklist:32c18e1c-d69a-5b2b-bba7-baf3f3cac312 ;
+    eCH-0264:checks condition:8778ccaf-35a3-518b-bf40-b85d6d1bc67f ,
+        condition:0c9ffefa-0b05-5594-8459-896aff3f1126 ,
+        condition:8ce28d44-d7a1-511e-a37f-266f8b94f9f6 ,
+        condition:321a84a6-e9b9-5781-8998-2cacbc524684 .
 
 inspectionpoint:b227bc1a-23a5-5222-be31-4f223cb2e44d a eCH-0264:InspectionPoint ;
     schema:name "Korrekter Einsatz von Pflanzenschutzmitteln (Gemüsebau)"@de,
@@ -728,7 +786,11 @@ inspectionpoint:b227bc1a-23a5-5222-be31-4f223cb2e44d a eCH-0264:InspectionPoint 
         schema:name "07.08_2025, H, 06"
     ] ;
     schema:position 8 ;
-    schema:isPartOf checklist:32c18e1c-d69a-5b2b-bba7-baf3f3cac312 .
+    schema:isPartOf checklist:32c18e1c-d69a-5b2b-bba7-baf3f3cac312 ;
+    eCH-0264:checks condition:8778ccaf-35a3-518b-bf40-b85d6d1bc67f ,
+        condition:b1a54d53-befe-5e4b-bbc8-96a59f99e067 ,
+        condition:8ce28d44-d7a1-511e-a37f-266f8b94f9f6 ,
+        condition:321a84a6-e9b9-5781-8998-2cacbc524684 .
 
 inspectionpoint:d696316a-07a5-5e89-9eec-49f8e5cf763d a eCH-0264:InspectionPoint ;
     schema:name "Spezielle Düngervorschriften der Branche: Auflagen des Fachzentrums Anbau und Schutz der Kulturen im Obstbau eingehalten"@de,
@@ -760,7 +822,8 @@ inspectionpoint:e07324fa-a6f6-5885-bf37-8eccb7e35b44 a eCH-0264:InspectionPoint 
         schema:name "07.09_2021, 07.9.1, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:8f106bfb-8474-5e81-81c0-1712337b454d .
+    schema:isPartOf checklist:8f106bfb-8474-5e81-81c0-1712337b454d ;
+    eCH-0264:checks condition:118dfd4d-fa8a-5ae6-b15a-0312e8e8e6a2 .
 
 inspectionpoint:aa6ec14f-464f-5011-9da1-86d83ca6e61e a eCH-0264:InspectionPoint ;
     schema:name "Korrekter Einsatz von Pflanzenschutzmitteln und ÖLN-Auflagen gemäss dem Fachzentrum Anbau und Schutz der Kulturen im Obstbau eingehalten"@de,
@@ -776,7 +839,9 @@ inspectionpoint:aa6ec14f-464f-5011-9da1-86d83ca6e61e a eCH-0264:InspectionPoint 
         schema:name "07.09_2021, 07.9.2, 01"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:8f106bfb-8474-5e81-81c0-1712337b454d .
+    schema:isPartOf checklist:8f106bfb-8474-5e81-81c0-1712337b454d ;
+    eCH-0264:checks condition:8778ccaf-35a3-518b-bf40-b85d6d1bc67f ,
+        condition:8ce28d44-d7a1-511e-a37f-266f8b94f9f6 .
 
 inspectionpoint:5b574031-a77d-515f-8e8a-ee745945cfd8 a eCH-0264:InspectionPoint ;
     schema:name "Erdbeeren: Fruchtfolge-Regelung eingehalten"@de,
@@ -856,7 +921,9 @@ inspectionpoint:2b4836f9-bd9b-5e18-ac06-6d86f2924d92 a eCH-0264:InspectionPoint 
         schema:name "07.10_2021, 07.10.3, 01"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:a426dc7b-57b8-5280-8688-e25c51b66650 .
+    schema:isPartOf checklist:a426dc7b-57b8-5280-8688-e25c51b66650 ;
+    eCH-0264:checks condition:8778ccaf-35a3-518b-bf40-b85d6d1bc67f ,
+        condition:8ce28d44-d7a1-511e-a37f-266f8b94f9f6 .
 
 inspectionpoint:743510f3-e77f-500d-b444-38aa63854753 a eCH-0264:InspectionPoint ;
     schema:name "Jede 2. Reihe begrünt"@de,
@@ -904,7 +971,9 @@ inspectionpoint:c7dfb023-a688-56b6-9cc8-4a4bdb4875b0 a eCH-0264:InspectionPoint 
         schema:name "07.11_2021, 07.11.2, 01"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:ba7fa376-c74e-5373-b6b8-60606de778a1 .
+    schema:isPartOf checklist:ba7fa376-c74e-5373-b6b8-60606de778a1 ;
+    eCH-0264:checks condition:8778ccaf-35a3-518b-bf40-b85d6d1bc67f ,
+        condition:8ce28d44-d7a1-511e-a37f-266f8b94f9f6 .
 
 inspectionpoint:71bdd77c-cd95-554d-a4a1-6c4d19003422 a eCH-0264:InspectionPoint ;
     schema:name "Pflanzenschutz: Spritzentest vorhanden"@de,
@@ -920,7 +989,8 @@ inspectionpoint:71bdd77c-cd95-554d-a4a1-6c4d19003422 a eCH-0264:InspectionPoint 
         schema:name "07.12_2023, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:a188c983-0ead-5afe-b23a-f76500c8e670 .
+    schema:isPartOf checklist:a188c983-0ead-5afe-b23a-f76500c8e670 ;
+    eCH-0264:checks condition:5569036c-96b9-5c1f-ad46-69a3df2268e3 .
 
 inspectionpoint:aa2d8a08-436a-5829-bb64-bd0b92e38f56 a eCH-0264:InspectionPoint ;
     schema:name "Massnahmen zur Reduktion der Abdrift"@de,
@@ -936,7 +1006,8 @@ inspectionpoint:aa2d8a08-436a-5829-bb64-bd0b92e38f56 a eCH-0264:InspectionPoint 
         schema:name "07.13_2025, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:7be94505-ddde-5ecd-b455-da449465a834 .
+    schema:isPartOf checklist:7be94505-ddde-5ecd-b455-da449465a834 ;
+    eCH-0264:checks condition:1457abd3-bd44-50ce-8e09-7cc3b7164b6d .
 
 inspectionpoint:5d123eb5-ff38-5755-8c3b-316ed73804e7 a eCH-0264:InspectionPoint ;
     schema:name "Massnahmen zur Reduktion der Abschwemmung"@de,
@@ -952,4 +1023,5 @@ inspectionpoint:5d123eb5-ff38-5755-8c3b-316ed73804e7 a eCH-0264:InspectionPoint 
         schema:name "07.13_2025, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:7be94505-ddde-5ecd-b455-da449465a834 .
+    schema:isPartOf checklist:7be94505-ddde-5ecd-b455-da449465a834 ;
+    eCH-0264:checks condition:d417bc3c-2bab-5a49-8118-786d62c1f03f .

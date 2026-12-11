@@ -1,0 +1,426 @@
+# ==============================================================================
+# CONDITIONS: ÖKOLOGISCHER LEISTUNGSNACHWEIS (ÖLN)
+# ==============================================================================
+#
+# Conditions from Art. 12–25 and Annex 1 of the Direct Payments Ordinance (DZV),
+# version of 24 November 2026. Some conditions also apply to organic farming
+# (Bio-Verordnung), e.g. the nutrient balance and the sprayer test.
+#
+# Deliberately not recorded as conditions: principles and definitions
+# (Art. 11, Art. 16 Abs. 1, Annex 1 no. 9.1), exceptions and permissions
+# (Art. 24, Annex 1 no. 7), rules for authorities and specialist organisations
+# (Annex 1 no. 2.2.4–2.2.5, 5.1.6–5.1.7, 6.3.1–6.3.2, 8).
+
+@prefix condition:       <https://agriculture.ld.admin.ch/inspections/condition/> .
+@prefix passage:         <https://agriculture.ld.admin.ch/inspections/passage/> .
+@prefix program:         <https://agriculture.ld.admin.ch/inspections/program/> .
+@prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
+@prefix prov:            <http://www.w3.org/ns/prov#> .
+@prefix schema:          <http://schema.org/> .
+
+condition:5d9204c7-a418-5609-a077-5beb104baa71 a eCH-0264:Condition ;
+    schema:name "Die für die landwirtschaftliche Produktion massgebenden Vorschriften der Tierschutzgesetzgebung sind eingehalten."@de ;
+    prov:wasDerivedFrom passage:fa218485-6ceb-525c-8d22-5644d96735f6 ,
+        passage:e5ac89c6-0bc6-56b7-9dbd-9126b8f6a81d ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ,
+        program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:71d5e949-795b-535b-9926-f5838a7c4f3a a eCH-0264:Condition ;
+    schema:name "Parzellenverzeichnis und Parzellenplan mit Bewirtschaftungsparzellen und Biodiversitätsförderflächen liegen vor, mit Betriebsfläche, landwirtschaftlicher Nutzfläche und übrigen Flächen."@de ;
+    schema:description "Entfällt, wenn der Kanton für die Kontrolle aktuelle GIS-Darstellungen und Datenlisten elektronisch zur Verfügung stellt."@de ;
+    prov:wasDerivedFrom passage:f92a4518-1639-5990-87cb-30c08054f924 ,
+        passage:690b54c3-d0b9-5eab-8c12-0c5c205cf883 ,
+        passage:9d36be83-4761-5d8d-bed3-589e906404ce ,
+        passage:58bb443b-ff44-544b-838f-92a165b85d33 ,
+        passage:b74d922d-5f26-5d8a-b757-310f35d4cffc ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:e3349ab5-0265-5494-a274-eb077ccaeb03 a eCH-0264:Condition ;
+    schema:name "Die Düngung ist aufgezeichnet."@de ;
+    prov:wasDerivedFrom passage:690b54c3-d0b9-5eab-8c12-0c5c205cf883 ,
+        passage:4621503a-d39e-53db-9d9d-ff18daaf5a94 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:891a9e1a-b17b-5a6f-8a3e-b9296b9c37c4 a eCH-0264:Condition ;
+    schema:name "Jede Pflanzenschutzmassnahme ist mit Produkt, Zulassungsnummer, Einsatzdatum und Einsatzmenge aufgezeichnet."@de ;
+    prov:wasDerivedFrom passage:690b54c3-d0b9-5eab-8c12-0c5c205cf883 ,
+        passage:4621503a-d39e-53db-9d9d-ff18daaf5a94 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:f0d5b425-58da-5f1d-b141-e99345fbf2e2 a eCH-0264:Condition ;
+    schema:name "Erntedaten und Erträge sind aufgezeichnet."@de ;
+    prov:wasDerivedFrom passage:690b54c3-d0b9-5eab-8c12-0c5c205cf883 ,
+        passage:4621503a-d39e-53db-9d9d-ff18daaf5a94 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:9f047433-117f-5e83-8585-2ab3ce32baa0 a eCH-0264:Condition ;
+    schema:name "Bei den Ackerkulturen sind Sorten, Fruchtfolge und Bodenbearbeitung aufgezeichnet."@de ;
+    prov:wasDerivedFrom passage:690b54c3-d0b9-5eab-8c12-0c5c205cf883 ,
+        passage:4621503a-d39e-53db-9d9d-ff18daaf5a94 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:85cf795a-b5fe-537d-b60c-57ea161668f3 a eCH-0264:Condition ;
+    schema:name "Die Aufzeichnungen über die Bewirtschaftung der letzten sechs Jahre sind aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:690b54c3-d0b9-5eab-8c12-0c5c205cf883 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:574a5010-62b5-5700-90f0-07e7bbfbeea4 a eCH-0264:Condition ;
+    schema:name "Die Nährstoffbilanz nach der Methode «Suisse-Bilanz» ist für das Vorjahr berechnet und abgeschlossen."@de ;
+    schema:description "Befreit sind Betriebe, die keine stickstoff- oder phosphorhaltigen Dünger zuführen und die Grenzwerte für den Viehbesatz pro Hektare düngbare Fläche nach Anhang 1 Ziffer 2.1.9 DZV nicht überschreiten, sowie Betriebe, die der Kanton nach Ziffer 2.1.9a befreit."@de ;
+    prov:wasDerivedFrom passage:086ee736-c5b4-5f22-9f97-9d531a0ab7a0 ,
+        passage:decd4d85-7d80-5a1b-9164-9d79547d76b2 ,
+        passage:32d39d58-1728-5a01-8a44-8b0e40906958 ,
+        passage:578670bb-b1cd-5a76-950f-3c957f46e89d ,
+        passage:73934d67-b686-5f9e-81d0-5c1e542633a2 ,
+        passage:7ef61c25-15f7-5ef5-8efa-9f1fbbe2211c ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ,
+        program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:f9fdcae8-234d-5067-a252-3c2b4b87b8b2 a eCH-0264:Condition ;
+    schema:name "Die Phosphorbilanz der abgeschlossenen Nährstoffbilanz überschreitet den Bedarf der Kulturen gesamtbetrieblich nicht."@de ;
+    schema:description "Ein höherer Bedarf ist nur zulässig, wenn Bodenanalysen eine Unterversorgung belegen und ein gesamtbetrieblicher Düngungsplan vorliegt. Die Kantone können strengere Regeln vorsehen."@de ;
+    prov:wasDerivedFrom passage:8c3c7d62-232d-5207-8c35-7cd373c8629e ,
+        passage:443238a6-fb56-5dc9-a3e8-6e66f9281377 ,
+        passage:12c51272-2c10-58b9-bd86-71d82fb04182 ,
+        passage:7ef61c25-15f7-5ef5-8efa-9f1fbbe2211c ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ,
+        program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:2482bd51-8a5c-5ab2-8510-2f8a69c0e4fe a eCH-0264:Condition ;
+    schema:name "In einem vom Kanton wegen der Phosphorproblematik ausgeschiedenen Zuströmbereich (Zo) werden bei einem Phosphoreigenversorgungsgrad über 100 Prozent höchstens 80 Prozent des Phosphorbedarfs ausgebracht."@de ;
+    prov:wasDerivedFrom passage:d03f9aee-62ed-5509-b414-2729cfb4717d ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:18e1fae1-806d-5410-a314-87caf871dcb0 a eCH-0264:Condition ;
+    schema:name "Die Stickstoffbilanz der abgeschlossenen Nährstoffbilanz überschreitet den Bedarf der Kulturen gesamtbetrieblich nicht."@de ;
+    prov:wasDerivedFrom passage:8c3c7d62-232d-5207-8c35-7cd373c8629e ,
+        passage:e6e3c192-102d-51a5-957a-9ae10f2d26d9 ,
+        passage:12c51272-2c10-58b9-bd86-71d82fb04182 ,
+        passage:7ef61c25-15f7-5ef5-8efa-9f1fbbe2211c ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ,
+        program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:44e33988-b709-5d99-baf0-4e50ee260b0c a eCH-0264:Condition ;
+    schema:name "Alle Verschiebungen von Hof- und Recyclingdüngern in und aus der Landwirtschaft sowie zwischen Betrieben sind in HODUFLU erfasst."@de ;
+    prov:wasDerivedFrom passage:694bf385-2b7c-531c-a1dc-7a3f96e81222 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:1791b4e3-33cc-55dd-9b4e-8d38ffc31af0 a eCH-0264:Condition ;
+    schema:name "Die in der Nährstoffbilanz angegebenen TS-Erträge für Wiesen und Weiden überschreiten die Werte der Tabelle 3 der Wegleitung Suisse-Bilanz nicht, oder höhere Erträge sind mit einer Ertragsschätzung belegt."@de ;
+    prov:wasDerivedFrom passage:e08bb415-70df-5e7c-86d6-8825dcb51089 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:c65953a7-85d4-5409-a58c-4fd95726278b a eCH-0264:Condition ;
+    schema:name "Auf Betrieben mit linearer Korrektur oder Import/Export-Bilanz ist diese zwischen dem 1. April und dem 31. August des Beitragsjahres abgeschlossen, mit einer Berechnungsperiode von mindestens zehn Monaten."@de ;
+    prov:wasDerivedFrom passage:36c0f304-de5d-58da-a3bf-e48a6546cb24 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:7acdedfa-a080-5aee-b81f-ed8c6667de3d a eCH-0264:Condition ;
+    schema:name "Auf Betrieben mit linearer Korrektur oder Import/Export-Bilanz ist diese bis zum 30. September des Beitragsjahres bei der kantonalen Vollzugsstelle eingereicht."@de ;
+    prov:wasDerivedFrom passage:36c0f304-de5d-58da-a3bf-e48a6546cb24 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:87905a18-a921-53e2-8005-0fbae53f0664 a eCH-0264:Condition ;
+    schema:name "Auf Betrieben mit linearer Korrektur oder Import/Export-Bilanz sind für die in HODUFLU erfassten Hofdüngerverschiebungen betriebsspezifische Nährstoffgehalte verwendet."@de ;
+    prov:wasDerivedFrom passage:cdfd85cc-386e-5975-98b5-40b01aafd435 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:118dfd4d-fa8a-5ae6-b15a-0312e8e8e6a2 a eCH-0264:Condition ;
+    schema:name "Für alle Parzellen liegen Bodenuntersuchungen vor, die höchstens zehn Jahre alt sind."@de ;
+    schema:description "Ausgenommen sind Flächen mit Düngeverbot, wenig intensiv genutzte Wiesen und Dauerweiden. Befreit sind Betriebe unter den Grenzwerten nach Anhang 1 Ziffer 2.1.9 oder 2.1.9a DZV, sofern seit 1999 keine Parzelle in der Versorgungsklasse «Vorrat» (D) oder «angereichert» lag."@de ;
+    prov:wasDerivedFrom passage:8bd7cf44-5f95-51e0-8f41-298d97ccf196 ,
+        passage:eb066e67-7ffb-5ddd-9c72-c86c65e1bc7d ,
+        passage:c7e20f75-57df-56ac-a508-d8c74d75bcbd ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:2108dc3a-144c-5d79-a071-54e113f64043 a eCH-0264:Condition ;
+    schema:name "Die Bodenuntersuchungen sind von einem zugelassenen Labor nach anerkannten Methoden durchgeführt."@de ;
+    prov:wasDerivedFrom passage:cd981d18-55ec-51c5-b0ae-c1b7035e06c7 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:0f74c467-0ca2-51e8-aa8f-febe5dfd32c1 a eCH-0264:Condition ;
+    schema:name "Die Bodenuntersuchungen im Feldbau umfassen mindestens pH-Wert, Phosphor und Kalium, auf Ackerflächen zusätzlich die organische Substanz."@de ;
+    prov:wasDerivedFrom passage:cd981d18-55ec-51c5-b0ae-c1b7035e06c7 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:34c4f299-ddaf-5916-ba9a-9fd4cad06295 a eCH-0264:Condition ;
+    schema:name "Luftverunreinigungen beim Lagern und Ausbringen flüssiger Hofdünger sind nach den Vorgaben der Luftreinhalte-Verordnung begrenzt."@de ;
+    prov:wasDerivedFrom passage:e7672053-cd0d-5ed6-a7c0-b8d1bf18cb16 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:06412d9a-53c3-5796-9221-d8a2c1e8df24 a eCH-0264:Condition ;
+    schema:name "Der Anteil an Biodiversitätsförderflächen beträgt mindestens 3,5 Prozent der mit Spezialkulturen belegten und 7 Prozent der übrigen landwirtschaftlichen Nutzfläche im Inland."@de ;
+    schema:description "Anrechenbar sind Flächen nach Art. 14 Abs. 2 DZV auf der Betriebsfläche, innerhalb von 15 km Fahrdistanz zum Betriebszentrum oder zu einer Produktionsstätte, im Eigentum oder auf dem Pachtland des Bewirtschafters. Pro Baum wird eine Are angerechnet."@de ;
+    prov:wasDerivedFrom passage:325eede6-2e26-55fc-a4e9-7f1ce78cd935 ,
+        passage:c8893bd0-6e36-58ed-aba5-40fafbe71d72 ,
+        passage:813c46f9-6268-5c5b-a4ac-2242a0dd0bc6 ,
+        passage:6c32cc48-5a37-5297-bcc8-a6af6205f5f8 ,
+        passage:a42b51d3-7bbc-5d71-a6e3-672e0c0514c5 ,
+        passage:8fe143e7-c928-5457-a197-d044367c8145 ,
+        passage:be307c6e-4032-553e-a7d7-9bd916509802 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:eb95f2d4-a750-52af-b9f5-41609c856b7c a eCH-0264:Condition ;
+    schema:name "Höchstens die Hälfte des erforderlichen Anteils an Biodiversitätsförderflächen ist durch angerechnete Bäume erfüllt, mit höchstens 100 Bäumen pro Hektare und Bewirtschaftungsparzelle."@de ;
+    prov:wasDerivedFrom passage:a42b51d3-7bbc-5d71-a6e3-672e0c0514c5 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:963ae376-65fb-50ca-9922-6ba917b58841 a eCH-0264:Condition ;
+    schema:name "Auf angerechneten Wassergräben, Tümpeln, Teichen, Ruderalflächen, Steinhaufen und -wällen sowie Trockenmauern werden weder Dünger noch Pflanzenschutzmittel ausgebracht."@de ;
+    schema:description "Einzelstockbehandlungen sind nur auf den Pufferstreifen zulässig, entlang von Gewässern ab dem vierten Meter."@de ;
+    prov:wasDerivedFrom passage:5a8858b9-75c0-5b4e-916e-6b0c154782a4 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:41fb9a8b-6260-55bd-81ef-572510f4c190 a eCH-0264:Condition ;
+    schema:name "Angerechnete Wassergräben, Tümpel und Teiche werden nicht landwirtschaftlich oder fischwirtschaftlich genutzt."@de ;
+    prov:wasDerivedFrom passage:ec918994-734e-5f0f-a098-bdcdb06aa24c ,
+        passage:175acff5-485f-5bba-950e-5d442cd125e8 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:5995a634-4674-51cb-970e-596bfd761028 a eCH-0264:Condition ;
+    schema:name "Angerechnete Wassergräben, Tümpel und Teiche haben einen Pufferstreifen von mindestens 6 m."@de ;
+    prov:wasDerivedFrom passage:49fec785-2c52-5275-89e8-95eaf7d3cf83 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:6f338f85-ce0b-59b0-9d86-a510d230af6a a eCH-0264:Condition ;
+    schema:name "Angerechnete Ruderalflächen, Steinhaufen und -wälle werden nicht landwirtschaftlich genutzt."@de ;
+    prov:wasDerivedFrom passage:07f7798a-68ec-517b-9d15-91a80e40d3b1 ,
+        passage:f63490da-a265-5383-a03c-9e30c1601821 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:4b8d27fd-8a18-5baf-b521-a81e1165dd51 a eCH-0264:Condition ;
+    schema:name "Angerechnete Ruderalflächen, Steinhaufen und -wälle werden alle zwei bis drei Jahre ausserhalb der Vegetationszeit gepflegt."@de ;
+    prov:wasDerivedFrom passage:f63490da-a265-5383-a03c-9e30c1601821 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:b740eb18-63eb-564b-b9ad-32aedef86afd a eCH-0264:Condition ;
+    schema:name "Angerechnete Ruderalflächen, Steinhaufen und -wälle haben einen Pufferstreifen von mindestens 3 m."@de ;
+    prov:wasDerivedFrom passage:20542702-ea9e-5c32-a187-0b51d40ee5b3 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:cffaa294-a830-56ed-a7fe-e68ea4351da0 a eCH-0264:Condition ;
+    schema:name "Angerechnete Trockenmauern sind mindestens 50 cm hoch."@de ;
+    prov:wasDerivedFrom passage:1b277dfd-f968-52f3-8482-7bca23664cae ,
+        passage:d8c8f5a3-46de-5491-a9c5-f9fb2c1e23cc ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:9be5bbff-4325-564f-b939-c5bb8c2ef39a a eCH-0264:Condition ;
+    schema:name "Angerechnete Trockenmauern haben einen Pufferstreifen von mindestens 50 cm."@de ;
+    prov:wasDerivedFrom passage:743cd922-c0fe-536e-9cd7-9f2c9c55f70c ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:c0344f2d-d696-570e-b0f3-1d0174a17682 a eCH-0264:Condition ;
+    schema:name "Auf verbindlich ausgeschiedenen Flachmooren, Trockenwiesen und -weiden und Amphibienlaichgebieten von nationaler Bedeutung sind die Bewirtschaftungsvorgaben eingehalten."@de ;
+    schema:description "Verbindlich ausgeschieden sind Flächen mit schriftlicher Nutzungs- und Schutzvereinbarung, rechtskräftiger Verfügung oder Ausscheidung in einem rechtskräftigen Nutzungsplan."@de ;
+    prov:wasDerivedFrom passage:03b4e9a8-7961-58b2-8739-c0b84ca1de48 ,
+        passage:18fcd333-7b06-5883-b050-c5f131514161 ,
+        passage:a2226ed1-dcea-5969-9dbf-20481372a25a ,
+        passage:84724792-e83a-5b70-9fd2-fafa159edd09 ,
+        passage:dae44d63-985b-5cad-98d7-261658a07c56 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:9993b9a4-579d-558a-88d5-9b79c49d725e a eCH-0264:Condition ;
+    schema:name "Auf Betrieben mit mehr als 3 ha offener Ackerfläche sind jährlich mindestens vier verschiedene Ackerkulturen angebaut."@de ;
+    schema:description "Eine Kultur zählt, wenn sie mindestens 10 Prozent der Ackerfläche bedeckt; Kunstwiesen ab 20 bzw. 30 Prozent zählen als zwei bzw. drei Kulturen. Auf der Alpensüdseite genügen drei Kulturen. Nicht anwendbar auf Betriebe, die die Regelung mit Anbaupausen nach Anhang 1 Ziffer 4.3 DZV gewählt haben."@de ;
+    prov:wasDerivedFrom passage:a8f6fe84-6f83-5eb3-89c3-9cb14c70ea65 ,
+        passage:1fa6b176-5a63-59ce-84e4-c228fd28027b ,
+        passage:b564ae32-12ee-55cc-a939-ab2b42e66c00 ,
+        passage:6f8109fa-3883-5f73-8667-8b10676b5e2c ,
+        passage:49672fcf-22c1-5eaf-8e75-bfefecf45664 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:6192693d-20d3-5aad-b244-be8e560ba3eb a eCH-0264:Condition ;
+    schema:name "Auf Betrieben mit mehr als 3 ha offener Ackerfläche überschreiten die Anteile der Hauptkulturen an der Ackerfläche die Höchstwerte nach Anhang 1 Ziffer 4.2.1 DZV nicht."@de ;
+    schema:description "Zum Beispiel Getreide gesamthaft (ohne Mais und Hafer) 66 Prozent, Weizen und Korn 50 Prozent, Mais 40 Prozent, Hafer, Rüben, Kartoffeln und Raps je 25 Prozent."@de ;
+    prov:wasDerivedFrom passage:a8f6fe84-6f83-5eb3-89c3-9cb14c70ea65 ,
+        passage:7d4879f7-a08e-52e8-8dfe-8431e3676bb6 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:15cf5d44-1c3e-5046-8e7e-7bf71ef74eec a eCH-0264:Condition ;
+    schema:name "Bei den übrigen Ackerkulturen liegt zwischen zwei Hauptkulturen der gleichen Familie eine Anbaupause von mindestens zwei Jahren."@de ;
+    prov:wasDerivedFrom passage:8f1395c3-02a1-5a0b-85bd-1441396fd4b8 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:19caefc0-d6e7-5139-95ae-b36a5fc3d868 a eCH-0264:Condition ;
+    schema:name "Auf Betrieben mit der Regelung nach Anbaupausen halten die Anbaupausen pro Parzelle die maximalen Anteile der Kulturen nach Anhang 1 Ziffer 4.2 DZV ein."@de ;
+    prov:wasDerivedFrom passage:49672fcf-22c1-5eaf-8e75-bfefecf45664 ,
+        passage:b32b4cb5-859e-5abd-b63a-854a1254655c ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:6da22bd4-0fbc-550d-973f-12d63bd7979a a eCH-0264:Condition ;
+    schema:name "Ein Wechsel zwischen der Regelung nach Anzahl Kulturen und der Regelung nach Anbaupausen erfolgt frühestens fünf Jahre nach dem letzten Wechsel."@de ;
+    prov:wasDerivedFrom passage:3d295ec8-8253-5d61-9d78-a93605d1c2f3 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:fb552f3a-6ba9-5aad-a856-640230012d94 a eCH-0264:Condition ;
+    schema:name "Auf Betrieben mit mehr als 3 ha offener Ackerfläche ist auf jeder Parzelle mit vor dem 31. August geernteten Kulturen im laufenden Jahr eine Winterkultur, Zwischenfutter oder Gründüngung angesät."@de ;
+    prov:wasDerivedFrom passage:fb010957-683b-598a-9466-2afd9ecd206c ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:16ef95d6-019b-5004-b5cd-6bb52ecf1e13 a eCH-0264:Condition ;
+    schema:name "Auf der Ackerfläche treten keine relevanten erosions- und bewirtschaftungsbedingten Bodenabträge auf."@de ;
+    schema:description "Relevant ist ein Abtrag ab etwa 2 bis 4 t/ha (Merkblatt «Wie viel Erde geht verloren?», Agridea 2007). Bewirtschaftungsbedingt ist er, wenn er nicht primär natur- oder infrastrukturbedingt ist."@de ;
+    prov:wasDerivedFrom passage:66932682-e93b-5232-9d1e-c01bd14a30fe ,
+        passage:f64fd8e5-4dd9-5b39-88eb-36b66b8a735e ,
+        passage:e3466df6-73d3-5df9-a2b8-d63dc8afb8de ,
+        passage:95c9bb03-a171-5801-a861-d4ddf5ef3050 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:4f6578cd-9fd4-5fa0-b72e-13f15a4cfc79 a eCH-0264:Condition ;
+    schema:name "Auf Parzellen mit relevanten bewirtschaftungsbedingten Bodenabträgen ist während mindestens sechs Jahren ein kantonal anerkannter Massnahmenplan umgesetzt, oder es sind eigenverantwortlich Massnahmen zur Erosionsprävention getroffen."@de ;
+    schema:description "Die Massnahmen sind an die Bewirtschaftungsparzelle gebunden und gelten auch bei Flächen im jährlichen Abtausch."@de ;
+    prov:wasDerivedFrom passage:4925d65c-7cb6-567d-918b-8757d8c2adac ,
+        passage:fefbf3cc-2c30-5950-bc1f-cfcc585a2b41 ,
+        passage:3080b6b6-b0ca-555a-a56b-75f974899aad ,
+        passage:9ac2a2dd-7091-57c7-8620-ce0df0f86104 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:2d2a2da5-ac4c-532a-948c-6a7dfe383a02 a eCH-0264:Condition ;
+    schema:name "Beim Schutz der Kulturen werden primär präventive Massnahmen, natürliche Regulationsmechanismen sowie biologische und mechanische Verfahren angewendet."@de ;
+    prov:wasDerivedFrom passage:5fdf264a-83e9-5d51-bee7-d9a0c7445d13 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:b1a54d53-befe-5e4b-bbc8-96a59f99e067 a eCH-0264:Condition ;
+    schema:name "Pflanzenschutzmittel werden nur unter Berücksichtigung der Schadschwellen und der Empfehlungen offizieller Prognose- und Warndienste angewendet."@de ;
+    prov:wasDerivedFrom passage:a2c70183-7617-50a5-99f3-d2e192ef342c ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:8778ccaf-35a3-518b-bf40-b85d6d1bc67f a eCH-0264:Condition ;
+    schema:name "Es werden nur nach der Pflanzenschutzmittelverordnung in Verkehr gebrachte Pflanzenschutzmittel angewendet."@de ;
+    prov:wasDerivedFrom passage:d1895b0d-ca69-5a99-8a65-42ba1fcd7ab0 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:8ce28d44-d7a1-511e-a37f-266f8b94f9f6 a eCH-0264:Condition ;
+    schema:name "Es werden keine Pflanzenschutzmittel mit Wirkstoffen nach Anhang 1 Ziffer 6.1.1 DZV angewendet, ausser für die Indikationen nach Ziffer 6.1.2 oder mit einer Sonderbewilligung."@de ;
+    schema:description "Betroffen sind alpha-Cypermethrin, Cypermethrin, Deltamethrin, Dimethachlor, Etofenprox, lambda-Cyhalothrin, Metazachlor, Nicosulfuron und Terbuthylazin."@de ;
+    prov:wasDerivedFrom passage:4fc8166c-963f-54fc-90fe-6a2f8ce4106a ,
+        passage:d0523775-cdff-5152-ac06-9b98578ab915 ,
+        passage:22b92d4e-6ded-5820-a722-cf4460a067aa ,
+        passage:9bd6bfa5-9132-51bb-b250-959c39721be5 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:321a84a6-e9b9-5781-8998-2cacbc524684 a eCH-0264:Condition ;
+    schema:name "Für Pflanzenschutzmassnahmen, die eine Sonderbewilligung erfordern, liegt die Sonderbewilligung vor der Behandlung vor."@de ;
+    prov:wasDerivedFrom passage:b00472c0-4851-53ce-8ba6-2a36d1cf657f ,
+        passage:fce16eff-7b15-53a3-ba6a-be3b20bf2279 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:5569036c-96b9-5c1f-ad46-69a3df2268e3 a eCH-0264:Condition ;
+    schema:name "Die eingesetzten zapfwellenangetriebenen oder selbstfahrenden Pflanzenschutzgeräte sind in den letzten drei Kalenderjahren von einer anerkannten Stelle getestet worden."@de ;
+    schema:description "Für Biobetriebe ausgenommen sind Demeter-Betriebe, die mit ihren Geräten ausschliesslich biologisch-dynamische Präparate ausbringen."@de ;
+    prov:wasDerivedFrom passage:10c90941-a0ac-5742-a629-450ccc773756 ,
+        passage:cb176cd7-078b-5400-ae32-ef021cf10d04 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ,
+        program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:f12c19f2-b169-51ac-949f-2f049fc013ed a eCH-0264:Condition ;
+    schema:name "Pflanzenschutzgeräte mit einem Behälter von mehr als 400 Litern sind mit einem Spülwassertank ausgerüstet."@de ;
+    prov:wasDerivedFrom passage:d49fc67a-02a7-5835-a7bf-79fdf27f56dd ,
+        passage:bf289b2b-f813-52b0-8df2-ffd7e141bbad ,
+        passage:cb176cd7-078b-5400-ae32-ef021cf10d04 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ,
+        program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:ad807624-02a3-5ac6-84ab-8415347a83a9 a eCH-0264:Condition ;
+    schema:name "Pflanzenschutzgeräte mit einem Behälter von mehr als 400 Litern sind mit einer automatischen Spritzeninnenreinigung ausgerüstet."@de ;
+    prov:wasDerivedFrom passage:d49fc67a-02a7-5835-a7bf-79fdf27f56dd ,
+        passage:5fd04ede-7f2e-5e7c-b818-415fb26ae32b ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:dd9f2592-5abb-544e-8619-cceff666fe32 a eCH-0264:Condition ;
+    schema:name "Pumpe, Filter, Leitungen und Düsen der Pflanzenschutzgeräte werden auf dem Feld gespült."@de ;
+    prov:wasDerivedFrom passage:4827bcde-ea31-5f5e-a02a-e106b662435c ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:1457abd3-bd44-50ce-8e09-7cc3b7164b6d a eCH-0264:Condition ;
+    schema:name "Bei Anwendungen von Pflanzenschutzmitteln mit chemischen Stoffen sind Massnahmen zur Reduktion der Abdrift im Umfang von mindestens 1 Punkt getroffen."@de ;
+    schema:description "Nach den Weisungen der Zulassungsstelle Pflanzenschutzmittel vom 4. Juni 2024. Ausgenommen sind Einzelstockbehandlungen, Anwendungen in geschlossenen Gewächshäusern und Stoffe mit geringem Risiko."@de ;
+    prov:wasDerivedFrom passage:f5a79a49-90d5-541a-9771-d5a112508c5a ,
+        passage:3267566a-10f6-5abf-befc-2fa23d18740a ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:d417bc3c-2bab-5a49-8118-786d62c1f03f a eCH-0264:Condition ;
+    schema:name "Auf Flächen mit mehr als 2 Prozent Neigung, die in Richtung Gefälle an Oberflächengewässer, entwässerte Strassen oder Wege angrenzen, sind bei Pflanzenschutzmittelanwendungen Massnahmen zur Reduktion der Abschwemmung im Umfang von mindestens 1 Punkt getroffen."@de ;
+    prov:wasDerivedFrom passage:f5a79a49-90d5-541a-9771-d5a112508c5a ,
+        passage:0d11371f-24c1-59d8-b6a1-7f073061a79b ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:c5303072-647a-5c23-a4e0-a3f39c1d575c a eCH-0264:Condition ;
+    schema:name "Im Acker- und Futterbau werden zwischen dem 15. November und dem 15. Februar keine Pflanzenschutzmittel angewendet."@de ;
+    prov:wasDerivedFrom passage:495e4331-d197-537c-b34a-76a0d00ce72a ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:154c579f-3599-524c-b155-0c55b2dd6bd8 a eCH-0264:Condition ;
+    schema:name "Im Acker- und Futterbau werden Vorauflauf-Herbizide nur in den Kulturen und Verfahren nach Anhang 1 Ziffer 6.2.2 Buchstabe b DZV eingesetzt."@de ;
+    schema:description "Zum Beispiel bei Mais nur als Bandbehandlung, bei Rüben als Bandbehandlung oder breitflächig nur nach Auflaufen der Unkräuter."@de ;
+    prov:wasDerivedFrom passage:61c7b864-2c7e-5c10-9104-13bc39dd94a7 ,
+        passage:a8d3af75-ebb7-5cb8-bba7-2cf3c0f23cbb ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:0c9ffefa-0b05-5594-8459-896aff3f1126 a eCH-0264:Condition ;
+    schema:name "Im Dauergrünland werden selektive Herbizide flächig auf höchstens 20 Prozent der Dauergrünfläche pro Jahr eingesetzt, ohne Biodiversitätsförderflächen."@de ;
+    prov:wasDerivedFrom passage:61c7b864-2c7e-5c10-9104-13bc39dd94a7 ,
+        passage:a8d3af75-ebb7-5cb8-bba7-2cf3c0f23cbb ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:c81a33b2-80b1-5933-93c3-63ce791f9d2f a eCH-0264:Condition ;
+    schema:name "Im Acker- und Futterbau werden Insektizide erst nach Erreichen der Schadschwelle und nur mit den Wirkstoffen nach Anhang 1 Ziffer 6.2.3 DZV eingesetzt."@de ;
+    prov:wasDerivedFrom passage:a2c70183-7617-50a5-99f3-d2e192ef342c ,
+        passage:dabeec8f-58c9-5e1a-af94-27bf13ec53a1 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:df5a2dfc-158c-5209-bb79-a169c920c392 a eCH-0264:Condition ;
+    schema:name "Entlang von Waldrändern ist ein Pufferstreifen von mindestens 3 m Breite vorhanden."@de ;
+    prov:wasDerivedFrom passage:31ef7b14-b64c-516c-bd99-bb7229da5943 ,
+        passage:890b2a18-4ccb-5c36-bd45-652d4521312d ,
+        passage:c36e8ec6-f466-52eb-8c8e-44a3087ba65f ,
+        passage:d211034a-97a2-5c07-acb7-f2ce657ac39b ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:53d2a88e-c3a6-50db-bdfc-9f15200a6040 a eCH-0264:Condition ;
+    schema:name "Entlang von Wegen ist ein Pufferstreifen von mindestens 0,5 m Breite vorhanden."@de ;
+    schema:description "Einzelstockbehandlungen sind nur entlang von National- und Kantonsstrassen zulässig."@de ;
+    prov:wasDerivedFrom passage:31ef7b14-b64c-516c-bd99-bb7229da5943 ,
+        passage:c36e8ec6-f466-52eb-8c8e-44a3087ba65f ,
+        passage:64e8174c-626c-5726-a8b3-8b798146b7c1 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:1c8c4fe5-5ea9-5931-b72d-809a5d2cf7a4 a eCH-0264:Condition ;
+    schema:name "Entlang von Hecken, Feld- und Ufergehölzen ist beidseitig ein Pufferstreifen von mindestens 3 m und höchstens 6 m Breite vorhanden."@de ;
+    schema:description "Ein einseitiger Streifen genügt, wenn das Gehölz an eine Strasse, einen Weg, eine Mauer oder einen Wasserlauf grenzt. Der Kanton kann Ausnahmen bewilligen."@de ;
+    prov:wasDerivedFrom passage:31ef7b14-b64c-516c-bd99-bb7229da5943 ,
+        passage:c36e8ec6-f466-52eb-8c8e-44a3087ba65f ,
+        passage:ae3fc1de-6c32-518a-a9a8-b302ef85417d ,
+        passage:6afed330-b276-59d8-b0fd-4c8e40ba674d ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:2b82d5f7-98e0-5711-b6db-19cfb4d6610b a eCH-0264:Condition ;
+    schema:name "Entlang von oberirdischen Gewässern ist ein Pufferstreifen von mindestens 6 m Breite vorhanden."@de ;
+    schema:description "Einzelstockbehandlungen von Problempflanzen und Düngung sind ab dem vierten Meter zulässig."@de ;
+    prov:wasDerivedFrom passage:31ef7b14-b64c-516c-bd99-bb7229da5943 ,
+        passage:46c0eb00-a47d-5a5f-bb23-d0229696f00d ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:7c49f650-03e4-5090-92ac-ed627b1af9fb a eCH-0264:Condition ;
+    schema:name "Auf Pufferstreifen werden weder Dünger noch Pflanzenschutzmittel ausgebracht."@de ;
+    schema:description "Einzelstockbehandlungen von Problempflanzen sind zulässig, wenn sie mechanisch nicht mit angemessenem Aufwand bekämpft werden können; entlang von Gewässern ab dem vierten Meter."@de ;
+    prov:wasDerivedFrom passage:c93b0223-44fe-5dc2-a261-d298130c3b01 ,
+        passage:89917cfa-b1e1-5d9c-bcae-3bddefb03cc7 ,
+        passage:46c0eb00-a47d-5a5f-bb23-d0229696f00d ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:da6145a1-2e85-5ceb-b314-5d48ab92ef0d a eCH-0264:Condition ;
+    schema:name "Entlang von Flachmooren, Trockenwiesen und -weiden sowie Amphibienlaichgebieten sind die Bewirtschaftungsvorschriften und Ausmasse der Pufferzonen nach dem Natur- und Heimatschutzgesetz eingehalten."@de ;
+    prov:wasDerivedFrom passage:39a151d0-4a30-5793-8211-fbad94f81212 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:c026b639-ac71-53a5-9028-a1f02fc8ddba a eCH-0264:Condition ;
+    schema:name "Wird der ÖLN überbetrieblich erfüllt, ist die Vereinbarung vom Kanton genehmigt."@de ;
+    prov:wasDerivedFrom passage:c9bda9e8-aed2-542f-b5d4-de149075e67f ,
+        passage:071ad228-8486-5643-a825-449bf27b6d8c ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:f1d4a4e7-84c4-5a35-b7b7-3e9192c94ad9 a eCH-0264:Condition ;
+    schema:name "Flächen werden nur mit Betrieben abgetauscht, die den ÖLN erfüllen."@de ;
+    prov:wasDerivedFrom passage:c02d7aac-e6f5-5839-8a91-5c83ed90202c ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .

@@ -257,7 +257,11 @@ inspectionpoint:dbda263c-a616-5499-945c-94f91e3b4090 a eCH-0264:InspectionPoint 
         schema:name "09.01_2017, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 .
+    schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 ;
+    eCH-0264:checks condition:0195dec2-92bd-5238-9e4f-729909879a2c ,
+        condition:5d290578-9587-538b-906a-3ca32c50550e ,
+        condition:99026a51-3940-5215-9553-1a1812375c78 ,
+        condition:10314c4c-7fe9-5f38-895a-3e5c98f9507a .
 
 inspectionpoint:7ac73f55-64aa-5d9d-b691-9fdaeab98295 a eCH-0264:InspectionPoint ;
     schema:name "Flächenabtausch nur mit Biobetrieb"@de,
@@ -305,7 +309,14 @@ inspectionpoint:11cc694c-87ce-5efb-a2aa-d750da851f52 a eCH-0264:InspectionPoint 
         schema:name "09.01_2017, 04"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 .
+    schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 ;
+    eCH-0264:checks condition:6a5547df-ab20-58a4-b23c-110baa072344 ,
+        condition:b1878e47-48e7-557e-b94f-4f886646782f ,
+        condition:a2075457-8e68-5c10-aec6-92019c739170 ,
+        condition:c8e3571d-c24a-58c4-b2b3-1c761a8a715e ,
+        condition:2b3e820b-08a2-506a-82b6-499a7eec8035 ,
+        condition:958ff19e-7730-5ce2-a986-2b537af06d25 ,
+        condition:8fab229b-0bea-5abf-a922-c8cdc04cf859 .
 
 inspectionpoint:044d0715-e0a6-54f3-96b6-870fd38ab683 a eCH-0264:InspectionPoint ;
     schema:name "Verarbeitung / Handelstätigkeit: getrennter Warenfluss"@de,
@@ -337,7 +348,8 @@ inspectionpoint:ad6e40a3-8c58-5ac3-85e4-aba4a91eb466 a eCH-0264:InspectionPoint 
         schema:name "09.01_2017, 06"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 .
+    schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 ;
+    eCH-0264:checks condition:c8e3571d-c24a-58c4-b2b3-1c761a8a715e .
 
 inspectionpoint:b13c24b4-7911-5439-af37-e1bd0645867a a eCH-0264:InspectionPoint ;
     schema:name "Neue Umstellungs-Flächen gemeldet"@de,
@@ -369,7 +381,8 @@ inspectionpoint:1ba06c1a-0c66-5684-9a35-1d57ccaa0536 a eCH-0264:InspectionPoint 
         schema:name "09.02_2018, 09.02.1, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 .
+    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
+    eCH-0264:checks condition:f1d2acdf-026f-5e8e-9b59-5a0a23d2fd54 .
 
 inspectionpoint:877f9a3f-0b36-57e0-887d-6147d0314aa6 a eCH-0264:InspectionPoint ;
     schema:name "Max. Menge ausgebrachter Nährstoffe eingehalten (2,5 DGVE/ha düngbare Fläche)"@de,
@@ -382,7 +395,8 @@ inspectionpoint:877f9a3f-0b36-57e0-887d-6147d0314aa6 a eCH-0264:InspectionPoint 
         schema:name "09.02_2018, 09.02.1, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 .
+    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
+    eCH-0264:checks condition:d8df71ef-bcf8-56c0-95ea-deb462314356 .
 
 inspectionpoint:114b08f0-05ff-5215-8d0a-e9a828ef1caa a eCH-0264:InspectionPoint ;
     schema:name "Nur zugelassene N-Dünger eingesetzt"@de,
@@ -395,7 +409,9 @@ inspectionpoint:114b08f0-05ff-5215-8d0a-e9a828ef1caa a eCH-0264:InspectionPoint 
         schema:name "09.02_2018, 09.02.1, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 .
+    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
+    eCH-0264:checks condition:52437b36-d3d1-59b1-a916-488a7aee4c39 ,
+        condition:3299d0d0-520f-5aab-bf64-2036a437cae6 .
 
 inspectionpoint:ccaad456-0c8a-5125-b73c-78c51d698ddd a eCH-0264:InspectionPoint ;
     schema:name "Nur zugelassene Dünger (andere als N) eingesetzt"@de,
@@ -408,7 +424,8 @@ inspectionpoint:ccaad456-0c8a-5125-b73c-78c51d698ddd a eCH-0264:InspectionPoint 
         schema:name "09.02_2018, 09.02.1, 04"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 .
+    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
+    eCH-0264:checks condition:3299d0d0-520f-5aab-bf64-2036a437cae6 .
 
 inspectionpoint:18d7dd15-33d8-5f79-aef5-f030ca03203b a eCH-0264:InspectionPoint ;
     schema:name "Nur zugelassene Dünger gelagert"@de,
@@ -421,7 +438,8 @@ inspectionpoint:18d7dd15-33d8-5f79-aef5-f030ca03203b a eCH-0264:InspectionPoint 
         schema:name "09.02_2018, 09.02.1, 05"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 .
+    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
+    eCH-0264:checks condition:f93e1942-86ae-597c-9bd5-88a9cd4965ae .
 
 inspectionpoint:7345a9de-8814-5fe9-86c0-1fca70826ca3 a eCH-0264:InspectionPoint ;
     schema:name "Dünger anwendungskonform eingesetzt"@de,
@@ -437,7 +455,9 @@ inspectionpoint:7345a9de-8814-5fe9-86c0-1fca70826ca3 a eCH-0264:InspectionPoint 
         schema:name "09.02_2018, 09.02.1, 06"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 .
+    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
+    eCH-0264:checks condition:3299d0d0-520f-5aab-bf64-2036a437cae6 ,
+        condition:574a5010-62b5-5700-90f0-07e7bbfbeea4 .
 
 inspectionpoint:0293497b-c7f2-575c-a4d9-54384a713af9 a eCH-0264:InspectionPoint ;
     schema:name "Zugeführtes Gärgut ist Verordnungskonform"@de,
@@ -466,7 +486,8 @@ inspectionpoint:52deef1a-36fd-51bd-aa96-2d49487f7f82 a eCH-0264:InspectionPoint 
         schema:name "09.02_2018, 09.02.1, 08"
     ] ;
     schema:position 8 ;
-    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 .
+    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
+    eCH-0264:checks condition:3299d0d0-520f-5aab-bf64-2036a437cae6 .
 
 inspectionpoint:6a9e9cb7-7fd0-541f-80cb-fbf674a86d5a a eCH-0264:InspectionPoint ;
     schema:name "Nur zugelassene Bodenverbesserungsmittel oder Kompost gelagert"@de,
@@ -479,7 +500,8 @@ inspectionpoint:6a9e9cb7-7fd0-541f-80cb-fbf674a86d5a a eCH-0264:InspectionPoint 
         schema:name "09.02_2018, 09.02.1, 09"
     ] ;
     schema:position 9 ;
-    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 .
+    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
+    eCH-0264:checks condition:f93e1942-86ae-597c-9bd5-88a9cd4965ae .
 
 inspectionpoint:55b1868c-78ec-594c-884a-13a9560f7000 a eCH-0264:InspectionPoint ;
     schema:name "Nur PSM eingesetzt, die gemäss Anhang 1 WBF-Bio-V zugelassen sind"@de,
@@ -492,7 +514,8 @@ inspectionpoint:55b1868c-78ec-594c-884a-13a9560f7000 a eCH-0264:InspectionPoint 
         schema:name "09.02_2018, 09.02.2, 01"
     ] ;
     schema:position 10 ;
-    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 .
+    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
+    eCH-0264:checks condition:01606e57-9016-525a-8f4d-e0c5e0691d9e .
 
 inspectionpoint:d55d8043-2f89-53a6-9894-1f73b3f873b2 a eCH-0264:InspectionPoint ;
     schema:name "Gemäss Anhang 1 WBF-Bio-V zugelassene PSM richtig angewendet"@de,
@@ -508,7 +531,8 @@ inspectionpoint:d55d8043-2f89-53a6-9894-1f73b3f873b2 a eCH-0264:InspectionPoint 
         schema:name "09.02_2018, 09.02.2, 02"
     ] ;
     schema:position 11 ;
-    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 .
+    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
+    eCH-0264:checks condition:a1b12c16-2bc9-56a1-bd3c-4985f1fc37c0 .
 
 inspectionpoint:62ffa9f5-6214-5422-9b23-0838e2ae1e1c a eCH-0264:InspectionPoint ;
     schema:name "Nur gemäss Anhang 1 BioV-WBF zugelassene PSM gelagert"@de,
@@ -524,7 +548,8 @@ inspectionpoint:62ffa9f5-6214-5422-9b23-0838e2ae1e1c a eCH-0264:InspectionPoint 
         schema:name "09.02_2018, 09.02.2, 03"
     ] ;
     schema:position 12 ;
-    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 .
+    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
+    eCH-0264:checks condition:f93e1942-86ae-597c-9bd5-88a9cd4965ae .
 
 inspectionpoint:570061de-d068-534c-8aaa-5704fa98e5a2 a eCH-0264:InspectionPoint ;
     schema:name "Keine Herbizide, Wachstumsregulatoren und Welkemittel eingesetzt"@de,
@@ -537,7 +562,8 @@ inspectionpoint:570061de-d068-534c-8aaa-5704fa98e5a2 a eCH-0264:InspectionPoint 
         schema:name "09.02_2018, 09.02.2, 04"
     ] ;
     schema:position 13 ;
-    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 .
+    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
+    eCH-0264:checks condition:a2243a5a-3810-55a0-8f6d-de0696877794 .
 
 inspectionpoint:ac973f3e-269a-5fad-ba63-14fea6827604 a eCH-0264:InspectionPoint ;
     schema:name "Angaben zur Ausbringungsmethode der PSM sowie Inventar Zukauf von PSM und Dünger vorhanden und vollständig"@de,
@@ -550,7 +576,8 @@ inspectionpoint:ac973f3e-269a-5fad-ba63-14fea6827604 a eCH-0264:InspectionPoint 
         schema:name "09.02_2018, 09.02.2, 05"
     ] ;
     schema:position 14 ;
-    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 .
+    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
+    eCH-0264:checks condition:4abfbd02-8a77-5055-a0f4-f7553b91be07 .
 
 inspectionpoint:9731aeb6-19bf-56d5-bedd-59865c01d42c a eCH-0264:InspectionPoint ;
     schema:name "Saat- und Pflanzgutjournal vorhanden und nachgeführt"@de,
@@ -563,7 +590,8 @@ inspectionpoint:9731aeb6-19bf-56d5-bedd-59865c01d42c a eCH-0264:InspectionPoint 
         schema:name "09.03_2017, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:67c4a81c-dc06-5093-bf73-bb5ca9e33510 .
+    schema:isPartOf checklist:67c4a81c-dc06-5093-bf73-bb5ca9e33510 ;
+    eCH-0264:checks condition:4abfbd02-8a77-5055-a0f4-f7553b91be07 .
 
 inspectionpoint:d1b4e7fc-d6da-50cf-bd30-9fbc886c3f36 a eCH-0264:InspectionPoint ;
     schema:name "Verwendung von biologischem Saat- oder Pflanzgut sowie vegetativem Vermehrungsmaterial"@de,
@@ -579,7 +607,10 @@ inspectionpoint:d1b4e7fc-d6da-50cf-bd30-9fbc886c3f36 a eCH-0264:InspectionPoint 
         schema:name "09.03_2017, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:67c4a81c-dc06-5093-bf73-bb5ca9e33510 .
+    schema:isPartOf checklist:67c4a81c-dc06-5093-bf73-bb5ca9e33510 ;
+    eCH-0264:checks condition:d765b1f4-0a1c-52c3-b7ea-606b6b1e2b5e ,
+        condition:c27c4e61-7f24-58ae-90ba-c76a9e07a649 ,
+        condition:56b19b4b-b03f-5f77-af3a-48a7606c1296 .
 
 inspectionpoint:8bccc4ba-e8c2-5036-be19-10485fec40c8 a eCH-0264:InspectionPoint ;
     schema:name "Pflanzenproduktion nur in lebendigem Boden"@de,
@@ -592,7 +623,8 @@ inspectionpoint:8bccc4ba-e8c2-5036-be19-10485fec40c8 a eCH-0264:InspectionPoint 
         schema:name "09.04_2017, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:06cf392b-f641-5f7f-8f73-882b74ac2c81 .
+    schema:isPartOf checklist:06cf392b-f641-5f7f-8f73-882b74ac2c81 ;
+    eCH-0264:checks condition:0951fd3c-6571-5244-b31a-d1350f023bc1 .
 
 inspectionpoint:735a5145-2ba4-568e-98fe-817a32a2b961 a eCH-0264:InspectionPoint ;
     schema:name "Erde nur im gedeckten Gemüseanbau und in der Setzlingsanzucht gedämpft"@de,
@@ -605,7 +637,8 @@ inspectionpoint:735a5145-2ba4-568e-98fe-817a32a2b961 a eCH-0264:InspectionPoint 
         schema:name "09.04_2017, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:06cf392b-f641-5f7f-8f73-882b74ac2c81 .
+    schema:isPartOf checklist:06cf392b-f641-5f7f-8f73-882b74ac2c81 ;
+    eCH-0264:checks condition:8d3e30d9-d203-5198-b548-b36e52b31b99 .
 
 inspectionpoint:6299de7f-2cc1-5005-90fc-433099fadaee a eCH-0264:InspectionPoint ;
     schema:name "Pilze: Korrekte Rezeptur des Substrates und nachvollziehbarer Warenfluss"@de,
@@ -637,7 +670,10 @@ inspectionpoint:88197738-71f8-5050-8a75-0958ae2977df a eCH-0264:InspectionPoint 
         schema:name "09.06_2017, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:3015b351-df87-569c-8fd5-2cf1f0943bc8 .
+    schema:isPartOf checklist:3015b351-df87-569c-8fd5-2cf1f0943bc8 ;
+    eCH-0264:checks condition:6dae6517-3528-5f2b-88d8-0db767fbca04 ,
+        condition:d05fca9a-d497-5648-9434-1c6dcf578d89 ,
+        condition:1bf688e7-2117-527b-9d27-befc7d47f374 .
 
 inspectionpoint:eacfed75-1c2b-563d-bc28-a446ca89095b a eCH-0264:InspectionPoint ;
     schema:name "Tierbestandesverzeichnis vorhanden"@de,
@@ -653,7 +689,8 @@ inspectionpoint:eacfed75-1c2b-563d-bc28-a446ca89095b a eCH-0264:InspectionPoint 
         schema:name "09.07_2017, 09.7.1, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 .
+    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
+    eCH-0264:checks condition:4abfbd02-8a77-5055-a0f4-f7553b91be07 .
 
 inspectionpoint:af0bdf36-d9c9-5097-9025-9d21563c5243 a eCH-0264:InspectionPoint ;
     schema:name "Behandlungsjournal vorhanden"@de,
@@ -669,7 +706,9 @@ inspectionpoint:af0bdf36-d9c9-5097-9025-9d21563c5243 a eCH-0264:InspectionPoint 
         schema:name "09.07_2017, 09.7.1, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 .
+    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
+    eCH-0264:checks condition:47042f32-f63c-5b8e-b762-5b9a88e4a40e ,
+        condition:a4cc4171-ab4d-5108-9b29-093cf3c46995 .
 
 inspectionpoint:3b67dfd9-1cf8-5305-9ff2-5d485ed8e291 a eCH-0264:InspectionPoint ;
     schema:name "Nur erlaubte zootechnischen Massnahmen (Bio-VO)"@de,
@@ -685,7 +724,10 @@ inspectionpoint:3b67dfd9-1cf8-5305-9ff2-5d485ed8e291 a eCH-0264:InspectionPoint 
         schema:name "09.07_2017, 09.7.2, 01"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 .
+    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
+    eCH-0264:checks condition:2fad9d73-ef2a-5df7-8149-e4abbdcb7344 ,
+        condition:566fb75a-0afe-5c83-af37-6877baa76184 ,
+        condition:b700e7f5-9ea5-5133-ac03-12c97e0d1dbe .
 
 inspectionpoint:6e7c9b1b-620e-590b-ae29-352f13c824c3 a eCH-0264:InspectionPoint ;
     schema:name "Medikamente nicht präventiv eingesetzt"@de,
@@ -701,7 +743,8 @@ inspectionpoint:6e7c9b1b-620e-590b-ae29-352f13c824c3 a eCH-0264:InspectionPoint 
         schema:name "09.07_2017, 09.7.2, 02"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 .
+    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
+    eCH-0264:checks condition:af5ff047-924b-5cf5-9267-ed0e79f8f8d0 .
 
 inspectionpoint:cccccc58-8443-546b-97b0-1604200c3c7e a eCH-0264:InspectionPoint ;
     schema:name "Doppelte Wartefristen eingehalten"@de,
@@ -717,7 +760,8 @@ inspectionpoint:cccccc58-8443-546b-97b0-1604200c3c7e a eCH-0264:InspectionPoint 
         schema:name "09.07_2017, 09.7.2, 04"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 .
+    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
+    eCH-0264:checks condition:a4cc4171-ab4d-5108-9b29-093cf3c46995 .
 
 inspectionpoint:00f426eb-dc5e-5eaa-ac0f-0e2d0bf7325f a eCH-0264:InspectionPoint ;
     schema:name "Umstellungszeiträume nach Medikamenteneinsatz eingehalten"@de,
@@ -733,7 +777,8 @@ inspectionpoint:00f426eb-dc5e-5eaa-ac0f-0e2d0bf7325f a eCH-0264:InspectionPoint 
         schema:name "09.07_2017, 09.7.2, 05"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 .
+    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
+    eCH-0264:checks condition:9301506a-6bcd-5325-8d08-ae5a7327f342 .
 
 inspectionpoint:1c9c6e9e-8a69-59bf-bf63-d8a00d63150c a eCH-0264:InspectionPoint ;
     schema:name "Hilfsstoffe gemäss WBF-Bio-VO"@de,
@@ -765,7 +810,8 @@ inspectionpoint:7dab9f31-ad7b-5033-b123-543f19893cf0 a eCH-0264:InspectionPoint 
         schema:name "09.07_2017, 09.7.2, 07"
     ] ;
     schema:position 8 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 .
+    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
+    eCH-0264:checks condition:3f48498a-0897-5751-a111-0076253f32be .
 
 inspectionpoint:ffb76916-1a82-5216-89d1-a29c9723970e a eCH-0264:InspectionPoint ;
     schema:name "Kein Embryotransfer angewendet"@de,
@@ -781,7 +827,8 @@ inspectionpoint:ffb76916-1a82-5216-89d1-a29c9723970e a eCH-0264:InspectionPoint 
         schema:name "09.07_2017, 09.7.3, 01"
     ] ;
     schema:position 9 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 .
+    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
+    eCH-0264:checks condition:23049d88-f57d-5858-ba86-e3529b2ba26a .
 
 inspectionpoint:d84fb420-a3b2-5466-84e3-4a087367be51 a eCH-0264:InspectionPoint ;
     schema:name "Keine Embryotransfer-Tiere zugekauft"@de,
@@ -797,7 +844,8 @@ inspectionpoint:d84fb420-a3b2-5466-84e3-4a087367be51 a eCH-0264:InspectionPoint 
         schema:name "09.07_2017, 09.7.3, 02"
     ] ;
     schema:position 10 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 .
+    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
+    eCH-0264:checks condition:dde3cf2a-9668-53c2-bfa2-8045463e8b55 .
 
 inspectionpoint:d13a0812-45a5-5859-acb4-4f4295ab298d a eCH-0264:InspectionPoint ;
     schema:name "Brunst nicht hormonell synchronisiert"@de,
@@ -810,7 +858,8 @@ inspectionpoint:d13a0812-45a5-5859-acb4-4f4295ab298d a eCH-0264:InspectionPoint 
         schema:name "09.07_2017, 09.7.3, 03"
     ] ;
     schema:position 11 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 .
+    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
+    eCH-0264:checks condition:ad409fd3-c7bd-58e1-85d2-a05f2300f2cb .
 
 inspectionpoint:f63fc3da-50bc-5309-b8f7-bb29b4753445 a eCH-0264:InspectionPoint ;
     schema:name "Herkunft der Tiere gemäss Bio-VO"@de,
@@ -823,7 +872,9 @@ inspectionpoint:f63fc3da-50bc-5309-b8f7-bb29b4753445 a eCH-0264:InspectionPoint 
         schema:name "09.07_2017, 09.7.3, 04"
     ] ;
     schema:position 12 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 .
+    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
+    eCH-0264:checks condition:2cd800a7-bf70-55e4-ab70-be738a0912d5 ,
+        condition:45e52e9f-5ef5-5aba-af65-91bd439ce3fa .
 
 inspectionpoint:6c116cec-06ad-5d3d-b6ee-29bf00078cd9 a eCH-0264:InspectionPoint ;
     schema:name "Futtermittelqualität gemäss WBF Bio-V eingesetzt"@de,
@@ -839,7 +890,8 @@ inspectionpoint:6c116cec-06ad-5d3d-b6ee-29bf00078cd9 a eCH-0264:InspectionPoint 
         schema:name "09.07_2017, 09.7.4, 01"
     ] ;
     schema:position 13 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 .
+    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
+    eCH-0264:checks condition:3ea5632b-01d5-58dc-ae5f-189c64737f4d .
 
 inspectionpoint:f482a980-a313-5861-8f67-3c0b39eae550 a eCH-0264:InspectionPoint ;
     schema:name "Futtermittelqualität gemäss WBF Bio-V gelagert"@de,
@@ -855,7 +907,8 @@ inspectionpoint:f482a980-a313-5861-8f67-3c0b39eae550 a eCH-0264:InspectionPoint 
         schema:name "09.07_2017, 09.7.4, 02"
     ] ;
     schema:position 14 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 .
+    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
+    eCH-0264:checks condition:f93e1942-86ae-597c-9bd5-88a9cd4965ae .
 
 inspectionpoint:fa102030-274d-5667-bd50-2cf208eb6578 a eCH-0264:InspectionPoint ;
     schema:name "Maximaler Futteranteil aus nicht biologischem Anbau eingehalten"@de,
@@ -871,7 +924,9 @@ inspectionpoint:fa102030-274d-5667-bd50-2cf208eb6578 a eCH-0264:InspectionPoint 
         schema:name "09.07_2017, 09.7.4, 03"
     ] ;
     schema:position 15 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 .
+    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
+    eCH-0264:checks condition:506d6b00-9f2b-58bb-9db3-c0501af99348 ,
+        condition:7d541fc8-fe9d-58cb-bb47-6fa9d45b0d66 .
 
 inspectionpoint:c714fb65-9a79-5899-b877-30a9b52d9c1a a eCH-0264:InspectionPoint ;
     schema:name "Max. Anteil Umstellfutter eingehalten"@de,
@@ -887,7 +942,8 @@ inspectionpoint:c714fb65-9a79-5899-b877-30a9b52d9c1a a eCH-0264:InspectionPoint 
         schema:name "09.07_2017, 09.7.4, 04"
     ] ;
     schema:position 16 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 .
+    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
+    eCH-0264:checks condition:f373e335-8259-52a2-bd61-a0e24f9eb3fd .
 
 inspectionpoint:f2386a56-7799-510b-84bb-4cffced6cfb8 a eCH-0264:InspectionPoint ;
     schema:name "Raufutteranteil bei Wiederkäuern über 60%"@de,
@@ -900,7 +956,8 @@ inspectionpoint:f2386a56-7799-510b-84bb-4cffced6cfb8 a eCH-0264:InspectionPoint 
         schema:name "09.07_2017, 09.7.4, 05"
     ] ;
     schema:position 17 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 .
+    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
+    eCH-0264:checks condition:2bf834f0-70d4-5a5a-8179-6ff27ae9736a .
 
 inspectionpoint:4bb51f18-1f11-54df-ba06-b9965c560fd3 a eCH-0264:InspectionPoint ;
     schema:name "Minimale Fütterungsdauer mit unveränderter Milch eingehalten"@de,
@@ -916,7 +973,8 @@ inspectionpoint:4bb51f18-1f11-54df-ba06-b9965c560fd3 a eCH-0264:InspectionPoint 
         schema:name "09.07_2017, 09.7.4, 06"
     ] ;
     schema:position 18 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 .
+    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
+    eCH-0264:checks condition:6d4f39ef-7e5f-5078-9377-5b2db0a358ba .
 
 inspectionpoint:c5846d5a-045b-5b9a-9b36-1716afbe8be4 a eCH-0264:InspectionPoint ;
     schema:name "Getreide- und Körnerleguminosenanteil über 65% im Geflügelfutter"@de,
@@ -929,7 +987,8 @@ inspectionpoint:c5846d5a-045b-5b9a-9b36-1716afbe8be4 a eCH-0264:InspectionPoint 
         schema:name "09.07_2017, 09.7.4, 07"
     ] ;
     schema:position 19 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 .
+    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
+    eCH-0264:checks condition:bb56cf53-f98f-53b6-9283-6a6ed2096b35 .
 
 inspectionpoint:30204a0d-8d12-5b99-9144-a229c1b2ee0a a eCH-0264:InspectionPoint ;
     schema:name "Keine GVO-haltigen Futtermittel eingesetzt; keine gentechnisch veränderter Organismen und deren Folgeprodukte auf dem gesamten Hof eingesetzt"@de,
@@ -945,7 +1004,9 @@ inspectionpoint:30204a0d-8d12-5b99-9144-a229c1b2ee0a a eCH-0264:InspectionPoint 
         schema:name "09.07_2017, 09.7.4, 08"
     ] ;
     schema:position 20 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 .
+    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
+    eCH-0264:checks condition:ffb1bfe7-776c-5404-881c-a9d879c90793 ,
+        condition:112ae9ce-6515-5979-8277-4a6e3d54f503 .
 
 inspectionpoint:83ad724d-223d-5549-b3db-395de80b184b a eCH-0264:InspectionPoint ;
     schema:name "Tiere sind nicht angebunden"@de,
@@ -961,7 +1022,8 @@ inspectionpoint:83ad724d-223d-5549-b3db-395de80b184b a eCH-0264:InspectionPoint 
         schema:name "09.07_2017, 09.7.5, 01"
     ] ;
     schema:position 21 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 .
+    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
+    eCH-0264:checks condition:490fb8f9-f8d8-5f1e-bde0-92b831d905f0 .
 
 inspectionpoint:4664a317-68b9-513b-98f7-815ef9d2e1e3 a eCH-0264:InspectionPoint ;
     schema:name "Jungtiere max. 1 Woche in Einzelboxen"@de,
@@ -1099,7 +1161,8 @@ inspectionpoint:afa3fd43-842f-5aab-b7a7-a3468b1eea3d a eCH-0264:InspectionPoint 
         schema:name "09.09_2017, 04"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:ea05e1f0-e803-5200-8932-b69b54d39848 .
+    schema:isPartOf checklist:ea05e1f0-e803-5200-8932-b69b54d39848 ;
+    eCH-0264:checks condition:f165bf3a-20db-549a-864c-2ef72c8e4509 .
 
 inspectionpoint:92e8f1ff-db4e-591a-a1c4-65c0eac02f66 a eCH-0264:InspectionPoint ;
     schema:name "Übrige Tierarten: Anforderungen erfüllt"@de,
@@ -1128,7 +1191,8 @@ inspectionpoint:8587804d-bc52-5c8f-81d2-ccc01f19578a a eCH-0264:InspectionPoint 
         schema:name "09.10_2017, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:24a063c9-9054-5c84-aaaa-89a132db24c5 .
+    schema:isPartOf checklist:24a063c9-9054-5c84-aaaa-89a132db24c5 ;
+    eCH-0264:checks condition:06884560-c419-52ba-84c0-332b2d5ff65a .
 
 inspectionpoint:0313f597-027a-5fb5-8ec5-d3b2c0d97687 a eCH-0264:InspectionPoint ;
     schema:name "Freilandhaltung bei Dam-, Rothirschen und Bisons eingehalten"@de,
@@ -1186,7 +1250,8 @@ inspectionpoint:dd4bc5e3-950b-52f8-8b94-50e6abc37b48 a eCH-0264:InspectionPoint 
         schema:name "09.11_2017, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:0158c646-22cc-5046-a026-34b0337cec42 .
+    schema:isPartOf checklist:0158c646-22cc-5046-a026-34b0337cec42 ;
+    eCH-0264:checks condition:30a14a94-abd6-5a52-a4b4-9a794b380862 .
 
 inspectionpoint:996b2f55-ba99-5371-8c42-48106c01b0d6 a eCH-0264:InspectionPoint ;
     schema:name "Gemeinschaftsweide: abgetrennte \"Bio\"-Weide oder Vertrag Hilfsstoffeinsatz vorhanden"@de,

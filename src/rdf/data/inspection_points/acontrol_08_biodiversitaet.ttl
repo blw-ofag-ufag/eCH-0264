@@ -891,7 +891,8 @@ inspectionpoint:1ab6f895-ee65-5610-91fd-90750456826c a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:dcc61665-f57e-51f4-8298-90736033ff54 ,
         checklist:8b3bf8c3-023b-574c-95b1-732a20119c70 ,
         checklist:67fa885e-d0dc-5d51-8bb8-f5a70339f7fb ,
-        checklist:c10c74fa-27e2-543a-aaf5-84d28cfc9864 .
+        checklist:c10c74fa-27e2-543a-aaf5-84d28cfc9864 ;
+    eCH-0264:checks condition:963ae376-65fb-50ca-9922-6ba917b58841 .
 
 inspectionpoint:442d12af-8465-5bfb-a707-00da5a554cb9 a eCH-0264:InspectionPoint ;
     schema:name "Voraussetzungen und Auflagen"@de,
@@ -1663,7 +1664,8 @@ inspectionpoint:af3ded94-20a0-5f60-ae35-49c1f3c03084 a eCH-0264:InspectionPoint 
         schema:name "08.26_2017, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:8b3bf8c3-023b-574c-95b1-732a20119c70 .
+    schema:isPartOf checklist:8b3bf8c3-023b-574c-95b1-732a20119c70 ;
+    eCH-0264:checks condition:41fb9a8b-6260-55bd-81ef-572510f4c190 .
 
 inspectionpoint:5bd712b4-feb1-5220-86cf-5a83c4cc772e a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung mit schwachen Konsequenzen"@de,
@@ -1679,7 +1681,8 @@ inspectionpoint:5bd712b4-feb1-5220-86cf-5a83c4cc772e a eCH-0264:InspectionPoint 
         schema:name "08.26_2017, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:8b3bf8c3-023b-574c-95b1-732a20119c70 .
+    schema:isPartOf checklist:8b3bf8c3-023b-574c-95b1-732a20119c70 ;
+    eCH-0264:checks condition:5995a634-4674-51cb-970e-596bfd761028 .
 
 inspectionpoint:36d6a29e-edd2-5747-9f30-1e00876c7a9e a eCH-0264:InspectionPoint ;
     schema:name "Automatische Ausschlusskriterien"@de,
@@ -1711,7 +1714,8 @@ inspectionpoint:8ea289db-3db0-53a1-9152-58c9e2d3c28e a eCH-0264:InspectionPoint 
         schema:name "08.27_2017, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:67fa885e-d0dc-5d51-8bb8-f5a70339f7fb .
+    schema:isPartOf checklist:67fa885e-d0dc-5d51-8bb8-f5a70339f7fb ;
+    eCH-0264:checks condition:6f338f85-ce0b-59b0-9d86-a510d230af6a .
 
 inspectionpoint:4bbdcffb-b33d-56cf-92f2-7ceb1445b3ee a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung mit schwachen Konsequenzen"@de,
@@ -1727,7 +1731,9 @@ inspectionpoint:4bbdcffb-b33d-56cf-92f2-7ceb1445b3ee a eCH-0264:InspectionPoint 
         schema:name "08.27_2017, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:67fa885e-d0dc-5d51-8bb8-f5a70339f7fb .
+    schema:isPartOf checklist:67fa885e-d0dc-5d51-8bb8-f5a70339f7fb ;
+    eCH-0264:checks condition:b740eb18-63eb-564b-b9ad-32aedef86afd ,
+        condition:4b8d27fd-8a18-5baf-b521-a81e1165dd51 .
 
 inspectionpoint:69ef0883-eba9-505e-a33e-09346cfe8be9 a eCH-0264:InspectionPoint ;
     schema:name "Voraussetzungen und Auflagen"@de,
@@ -1743,7 +1749,8 @@ inspectionpoint:69ef0883-eba9-505e-a33e-09346cfe8be9 a eCH-0264:InspectionPoint 
         schema:name "08.28_2017, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:c10c74fa-27e2-543a-aaf5-84d28cfc9864 .
+    schema:isPartOf checklist:c10c74fa-27e2-543a-aaf5-84d28cfc9864 ;
+    eCH-0264:checks condition:cffaa294-a830-56ed-a7fe-e68ea4351da0 .
 
 inspectionpoint:5470b234-bab3-5cd4-9ffb-e06b41cf5dfc a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung mit schwachen Konsequenzen"@de,
@@ -1759,7 +1766,8 @@ inspectionpoint:5470b234-bab3-5cd4-9ffb-e06b41cf5dfc a eCH-0264:InspectionPoint 
         schema:name "08.28_2017, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:c10c74fa-27e2-543a-aaf5-84d28cfc9864 .
+    schema:isPartOf checklist:c10c74fa-27e2-543a-aaf5-84d28cfc9864 ;
+    eCH-0264:checks condition:9be5bbff-4325-564f-b939-c5bb8c2ef39a .
 
 inspectionpoint:739a1110-f80f-5f29-926a-6924237db2ef a eCH-0264:InspectionPoint ;
     schema:name "Fläche wird nicht als Wendestreifen genutzt"@de,
