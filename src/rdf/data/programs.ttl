@@ -239,6 +239,7 @@ program:fffd8896-69f8-5e34-937a-71820caca128 a eCH-0264:Program ;
     dcterms:isPartOf program:676c957e-d871-5f90-a85e-3eedda01910a ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
+    dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;
     schema:citation "Art. 2 DZV"@de ;
     schema:url <https://www.blw.admin.ch/de/kulturlandschaftsbeitraege> .
 
