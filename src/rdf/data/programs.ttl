@@ -815,7 +815,7 @@ program:a7c2b9fc-2dbb-5cd3-be77-e9181a35bd7f a eCH-0264:Program ;
     schema:name "Beitrag für den Verzicht auf Insektizide, Akarizide und Fungizide nach der Blüte bei Dauerkulturen"@de,
         "Contribution pour le non-recours aux insecticides, aux acaricides et aux fongicides dans les cultures pérennes après la floraison"@fr,
         "Contributo per la rinuncia a insetticidi, acaricidi e fungicidi dopo la fioritura nelle colture perenni"@it ;
-    schema:description "Beitrag pro Hektare im Obstbau (Obstanlagen), im Rebbau und im Beerenanbau."@de ;
+    schema:description "Beitrag pro Hektare im Obstbau (Obstanlagen), im Rebbau und im mehrjährigen Beerenanbau."@de ;
     schema:identifier [ a schema:PropertyValue ; schema:propertyID "BLW_CD_DZ_PROG" ; schema:value "psmPerennialCulture" ] ;
     dcterms:isPartOf program:83c3f332-6027-5ce5-9ba0-6f4f61887301 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
@@ -826,7 +826,7 @@ program:9905125a-3d8c-5df3-8687-b87682b2872b a eCH-0264:Program ;
     schema:name "Beitrag für die Bewirtschaftung von Flächen mit Dauerkulturen mit Hilfsmitteln nach der biologischen Landwirtschaft"@de,
         "Contribution pour l’exploitation de surfaces de cultures pérennes à l’aide d’intrants conformes à l’agriculture biologique"@fr,
         "Contributo per la gestione di superfici con colture perenni con mezzi ausiliari conformi all’agricoltura biologica"@it ;
-    schema:description "Beitrag pro Hektare im Obstbau, im Rebbau, im Beerenanbau und für Permakultur. Wird nicht für Flächen ausgerichtet, die den Beitrag für die biologische Landwirtschaft erhalten (Art. 71 Abs. 2)."@de ;
+    schema:description "Beitrag pro Hektare im Obstbau, im Rebbau, im mehrjährigen Beerenanbau und für Permakultur. Wird nicht für Flächen ausgerichtet, die den Beitrag für die biologische Landwirtschaft erhalten (Art. 71 Abs. 2)."@de ;
     schema:identifier [ a schema:PropertyValue ; schema:propertyID "BLW_CD_DZ_PROG" ; schema:value "psmBioAids" ] ;
     dcterms:isPartOf program:83c3f332-6027-5ce5-9ba0-6f4f61887301 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
