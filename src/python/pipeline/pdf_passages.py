@@ -2,7 +2,7 @@
 Passages (eCH-0264:Passage) from PDF documents of private organisations.
 
 Reads every schema:DigitalDocument in src/rdf/data/documents.ttl whose schema:url
-is a PDF and whose publisher is not a government organisation, extracts the text
+is a PDF and that has a normative character (see NOT_NORMATIVE), extracts the text
 and splits it into passages along the numbering of the document («2.4», «2.4.1»,
 letters «a.»/«a)», parts «Teil II»). Each passage gets its number, heading, wording,
 citation, first page and a link to that page of the PDF. Downloads are cached in
@@ -27,13 +27,26 @@ ECH = Namespace("https://agriculture.ld.admin.ch/eCH-0264/1/")
 SCHEMA = Namespace("http://schema.org/")
 PASSAGE_ROOT = "https://agriculture.ld.admin.ch/inspections/passage/"
 DOCUMENTS = Path("src/rdf/data/documents.ttl")
-ORGANIZATIONS = Path("src/rdf/data/organizations.ttl")
 CACHE = Path("build/cache/pdf")
+
+# Documents that are not transcribed because they are not a source of requirements for farms:
+# collections of inspection points or texts optimised for inspectors, and directives that only
+# regulate the inspection procedure or the data exchange of the authorities.
+NOT_NORMATIVE = {
+    "c23a8f59-5fb8-5431-9039-7530bac90b35": "BLW, Weisungen Acontrol: data exchange of the authorities",
+    "25680cbf-80c4-5829-ba3b-6fb9ee0dcd49": "BLW, Weisungen VKKL: coordination of inspections, lists of inspection points",
+    "ee251b1d-5f21-5dea-8001-59b1173d37c0": "BLW/BLV, Kontrollhandbuch Hygiene pflanzliche Primärproduktion: inspection manual",
+    "140b22c8-d256-5772-9cb1-fc7dc14d03b9": "BLV, Technische Weisungen amtliche Kontrollen Primärproduktion: inspection points",
+    "e20b9756-deda-5cca-872e-87d1f7e4d90b": "BLV, Tierschutz-Kontrollhandbuch Schweine: inspection manual",
+    "6cae1f1d-a2c7-5fe4-89c4-e3a35c5896de": "BLV, Tierschutz-Kontrollhandbuch Rinder: inspection manual",
+    "39980db8-e6ff-5c75-b316-041f76ac9612": "SwissGAP, Übersicht über die Kontrollpunkte FGK: inspection points",
+}
 
 BULLET = re.compile(r"^[■•▪●◦\-–—]\s+")
 NUMBERED = re.compile(r"^(\d{1,2}(?:\.\d{1,3}){0,4})\.?\s+(\S.*)$")      # «2.4.1 Heading» or «2.4. Heading»
 LETTER = re.compile(r"^([a-z])[.)]\s+(\S.*)$")                           # «a. text» or «a) text»
 PART = re.compile(r"^Teil\s+([IVX]+)\s*(?:[:–-]\s*(.*))?$")              # «Teil II: Pflanzenbau»
+ANNEX = re.compile(r"^Anhang\s+(\d{1,2})\s*[:–-]\s*(.*)$")                 # «Anhang 9: Sanktionsreglement»
 ROMAN = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5, "VI": 6, "VII": 7, "VIII": 8, "IX": 9, "X": 10}
 TOC_LINE = re.compile(r"(\.{4,}|…{2,})\s*\d{0,3}\s*$|\s{2,}\d{1,3}\s*$")
 FOOTER = re.compile(r"(Seite|Page)\s+\d+\s+(von|/|de)\s+\d+\s*$")
@@ -47,7 +60,23 @@ def pages_of(document, url):
         request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (prototype data pipeline)"})
         path.write_bytes(urllib.request.urlopen(request, timeout=180).read())
     reader = pypdf.PdfReader(path)
-    return [[line.rstrip() for line in (page.extract_text() or "").split("\n")] for page in reader.pages]
+    # text chunks with their font size; footnotes, headers and footers are set in a clearly smaller size
+    chunks = []
+    for page in reader.pages:
+        found = []
+        page.extract_text(visitor_text=lambda text, cm, tm, font, size: found.append(
+            (text, abs(size * (tm[3] or tm[0] or 1) * (cm[3] or 1)))))
+        chunks.append(found)
+    sizes = collections.Counter()
+    for found in chunks:
+        for text, size in found:
+            sizes[round(size, 1)] += len(text.strip())
+    body = sizes.most_common(1)[0][0] if sizes else 0
+    pages = []
+    for found in chunks:
+        text = "".join(t for t, size in found if size >= 0.85 * body or not t.strip())
+        pages.append([line.rstrip() for line in text.split("\n")])
+    return pages
 
 
 def strip_furniture(pages):
@@ -114,56 +143,137 @@ def join_lines(lines):
 def successor(previous, candidate):
     """Is the numbering «candidate» a plausible next section after «previous»?"""
     if not previous:
-        return candidate[0] in (0, 1, 2) and all(n in (0, 1) for n in candidate[1:])
+        return candidate[0] in (0, 1, 2) and all(n in (0, 1) for n in candidate[1:])   # start of a numbering
     if candidate[:len(previous)] == previous and len(candidate) == len(previous) + 1:
-        return candidate[-1] in (0, 1)                  # first child
+        return candidate[-1] in (0, 1, 2)               # first child (one may be missing)
     for k in range(len(previous)):
         if candidate[:k] == previous[:k] and len(candidate) >= k + 1 and 1 <= candidate[k] - previous[k] <= 3:
             return all(n in (0, 1) for n in candidate[k + 1:])   # next sibling, possibly with first children
     return False
 
 
+def drop_contents(pages):
+    """Removes table-of-contents lines: in the first pages, pages on which many lines end with a
+    page number are tables of contents; their numbered or page-referencing lines are dropped."""
+    limit = max(4, len(pages) // 6)
+    out = []
+    for number, page in enumerate(pages, 1):
+        refs = [l for l in page if re.search(r"\s\d{1,3}$", l)]
+        if number <= limit and page and (len(refs) >= 0.3 * len(page) or any(
+                re.fullmatch(r"(Inhaltsverzeichnis|Inhalt)", l.strip()) for l in page)):
+            page = [l for l in page if not re.search(r"\s\d{1,3}$", l) and not re.fullmatch(r"(Inhaltsverzeichnis|Inhalt)", l.strip())]
+        out.append(page)
+    return out
+
+
+def best_chain(candidates):
+    """Chooses the numbered lines that are section headings: the longest chain in which every number
+    is a plausible successor of the previous one (successor()). A new numbering block may start at
+    a plausible first number, at a cost. Returns {line index: block number}."""
+    RESTART, WINDOW = 3, 400
+    score, back, starts = [], [], []
+    for j, (_, number) in enumerate(candidates):
+        best, prev = (1 - (RESTART if j else 0), None) if successor(None, number) else (float("-inf"), None)
+        for i in range(max(0, j - WINDOW), j):
+            if score[i] + 1 > best and successor(candidates[i][1], number):
+                best, prev = score[i] + 1, i
+        score.append(best)
+        back.append(prev)
+    if not candidates or max(score) == float("-inf"):
+        return {}
+    j = max(range(len(score)), key=lambda k: (score[k], k))
+    chain = []
+    while j is not None:
+        chain.append(j)
+        j = back[j]
+    chain.reverse()
+    blocks, block = {}, 0
+    for position, j in enumerate(chain):
+        if back[j] is None:
+            block += 1
+        blocks[candidates[j][0]] = block
+    return blocks
+
+
 def sections(pages):
-    """Yields (key, number label, heading, lines, first page) in document order."""
-    part, numbering, letter, current, out = None, None, None, None, []
-    for page_no, page in enumerate(pages, 1):
+    """Sections in document order: dicts with key, number label, heading, lines and first page.
+    Containers («Teil II», «Anhang 9») restart the numbering. Within a container, best_chain()
+    decides which numbered lines are headings. A block of nearly empty sections is discarded as
+    a table of contents."""
+    flat = []
+    for n, page in enumerate(drop_contents(pages), 1):
         for line in page:
             if re.search(r"(\.{4,}|…{2,})\s*\d{0,3}\s*$", line) or (
                     TOC_LINE.search(line) and (NUMBERED.match(line) or PART.match(line))):
                 continue                                # table of contents
             if FOOTER.search(line) and len(line) < 140:
                 continue                                # footer «… Seite 2 von 8»
-            m = PART.match(line)
-            if m and len(line) < 120 and ROMAN.get(m.group(1), 0) > ROMAN.get(part, 0) \
-                    and not re.search(r"\d{2}\.\d{2}\.\d{4}", line):   # parts only increase; headers carry dates
-                part, numbering, letter = m.group(1), None, None
-                current = {"key": f"Teil {part}", "label": f"Teil {part}", "head": (m.group(2) or "").strip(), "lines": [], "page": page_no}
-                out.append(current)
-                continue
+            flat.append((n, line))
+
+    # containers: «Teil II», «Anhang 9»; they only increase, running headers repeat them
+    containers, rank = {}, {}
+    for at, (_, line) in enumerate(flat):
+        m = PART.match(line) or ANNEX.match(line)
+        if m and len(line) < 120 and not re.search(r"\d{2}\.\d{2}\.\d{4}|\s\d{1,3}$", line):
+            kind = "Teil" if line.startswith("Teil") else "Anhang"
+            value = ROMAN.get(m.group(1), 0) if kind == "Teil" else int(m.group(1))
+            if value > rank.get(kind, 0):
+                rank[kind] = value
+                containers[at] = (f"{kind} {m.group(1)}", (m.group(2) or "").strip())
+
+    # headings: best chain of numbers within each container
+    headings, bounds = {}, sorted(containers) + [len(flat)]
+    for start, end in zip([0] + bounds[:-1], bounds):
+        candidates = []
+        for at in range(start, end):
+            m = NUMBERED.match(flat[at][1])
+            if m and at not in containers:
+                candidates.append((at, [int(n) for n in m.group(1).split(".")]))
+        headings.update(best_chain(candidates))
+
+    container, numbering, letter, current, out, block_start, last_block = None, None, None, None, [], 0, 0
+    for at, (page_no, line) in enumerate(flat):
+        if at in containers:
+            container, head = containers[at]
+            numbering, letter, last_block = None, None, 0
+            current = {"key": container, "label": "", "head": head, "lines": [], "page": page_no}
+            out.append(current)
+            block_start = len(out)
+            continue
+        if at in headings:
+            block = headings[at]
+            if block != last_block:
+                found = out[block_start:]
+                if last_block and found and sum(len(s["lines"]) for s in found) <= 1.5 * len(found):
+                    del out[block_start:]               # nearly empty block: a table of contents
+                block_start, last_block = len(out), block
             m = NUMBERED.match(line)
-            if m:
-                number = [int(n) for n in m.group(1).split(".")]
-                if successor(numbering, number):
-                    numbering, letter = number, None
-                    rest = m.group(2).strip()
-                    label = ".".join(map(str, number))
-                    heading = rest if len(rest) <= 100 and not rest.endswith((".", ";", ",")) else ""
-                    current = {"key": (f"Teil {part}/" if part else "") + label, "label": label,
-                               "head": heading, "lines": [] if heading else [rest], "page": page_no}
-                    out.append(current)
-                    continue
-            m = LETTER.match(line)
-            if m and numbering and current and ord(m.group(1)) == (ord(letter) + 1 if letter else ord("a")):
-                letter = m.group(1)
-                base = (f"Teil {part}/" if part else "") + ".".join(map(str, numbering))
-                rest = m.group(2).strip()
-                head = re.match(r"^([A-ZÄÖÜ][^:.]{1,40}):\s+(.*)$", rest)
-                current = {"key": f"{base}.{letter}", "label": ".".join(map(str, numbering)), "letter": letter,
-                           "head": head.group(1) if head else "", "lines": [head.group(2) if head else rest], "page": page_no}
-                out.append(current)
+            numbering, letter = [int(n) for n in m.group(1).split(".")], None
+            rest = m.group(2).strip()
+            label = ".".join(map(str, numbering))
+            heading = rest if len(rest) <= 100 and not rest.endswith((".", ";", ",")) else ""
+            prefix = (f"{container}/" if container else "") + (f"Block {block}/" if block > 1 else "")
+            current = {"key": prefix + label, "label": label, "block": block,
+                       "head": heading, "lines": [] if heading else [rest], "page": page_no}
+            out.append(current)
+            continue
+        m = LETTER.match(line)
+        if m and numbering and current and ord(m.group(1)) == (ord(letter) + 1 if letter else ord("a")):
+            letter = m.group(1)
+            base = current["key"].rsplit(".", 1)[0] if current.get("letter") else current["key"]
+            rest = m.group(2).strip()
+            head = re.match(r"^([A-ZÄÖÜ][^:.]{1,40}):\s+(.*)$", rest)
+            current = {"key": f"{base}.{letter}", "label": current["label"], "letter": letter,
+                       "head": head.group(1) if head else "", "lines": [head.group(2) if head else rest], "page": page_no}
+            out.append(current)
+            continue
+        if current is not None:
+            if current["head"] and not current["lines"] and len(line) < 80 and (
+                    re.search(r"(\b(und|oder|sowie|für|von|der|die|das|des|mit|zu|in|an|auf|bei)|[-,–])$", current["head"])
+                    or (line[:1].islower() and not line.endswith("."))):
+                current["head"] += ("" if current["head"].endswith("-") else " ") + line   # heading on two lines
                 continue
-            if current is not None:
-                current["lines"].append(line)
+            current["lines"].append(line)
     return out
 
 
@@ -178,11 +288,12 @@ def parent_key(key):
 
 
 def citation(section, abbr):
+    """E.g. «Kap. 2.4 Bst. f Reglement Natura-Beef», «Teil II Kap. 1.2.7 Bio Suisse Richtlinien 2026»."""
     parts = []
-    key = section["key"]
-    if key.startswith("Teil "):
-        parts.append(key.split("/")[0])
-    if section["label"] and not section["label"].startswith("Teil"):
+    head = section["key"].split("/")[0]
+    if head.startswith(("Teil ", "Anhang ")):
+        parts.append(head)
+    if section["label"]:
         parts.append(f"Kap. {section['label']}")
     if section.get("letter"):
         parts.append(f"Bst. {section['letter']}")
@@ -201,11 +312,9 @@ def main():
         graph.parse(output, format="turtle")          # keep the output of earlier pipeline scripts
 
     documents = Graph().parse(DOCUMENTS, format="turtle")
-    organizations = Graph().parse(ORGANIZATIONS, format="turtle")
     for document in sorted(documents.subjects(RDF.type, SCHEMA.DigitalDocument)):
         url = str(documents.value(document, SCHEMA.url) or "")
-        publisher = documents.value(document, SCHEMA.publisher)
-        if not url.lower().endswith(".pdf") or (publisher, RDF.type, SCHEMA.GovernmentOrganization) in organizations:
+        if not url.lower().endswith(".pdf") or str(document).rsplit("/", 1)[1] in NOT_NORMATIVE:
             continue
         abbr = str(documents.value(document, SCHEMA.alternateName) or documents.value(document, SCHEMA.name))
         try:

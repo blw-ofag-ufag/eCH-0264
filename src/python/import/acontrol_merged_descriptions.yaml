@@ -1,0 +1,230 @@
+# Hand-written descriptions for Acontrol inspection points whose source descriptions are nearly,
+# but not exactly the same (used by acontrol_masterlist.py). Key: smallest versionStableId of the
+# merged source points. «merged»: the description of the merged inspection point (German).
+# «split: true»: the descriptions differ in content; keep one inspection point per description.
+0079EC9943CB44B79ECED15E656FF448:
+  merged: Erfüllt wenn - bei extremer Witterung a) ein geeigneter natürlicher oder künstlicher Schutz zur Verfügung
+    steht, sofern die Tiere bei diesen Bedingungen nicht eingestallt werden; - der Witterungsschutz allen Tieren
+    gleichzeitig Platz und Schutz vor Nässe und Wind sowie starker Sonneneinstrahlung bietet und ein ausreichend
+    trockener Liegeplatz vorhanden ist; - in einem Unterstand zum Schutz gegen Nässe und Kälte, der die Mindestabmessungen
+    nach Anhang Mindestabmessungen aufweist, nicht gefüttert wird; - geeignetes Futter zugefüttert wird, falls das
+    Futterangebot der Weide nicht ausreicht; Das zugefütterte Futter muss den üblichen Qualitäts- und Hygieneanforderungen
+    genügen. Nötigenfalls sind geeignete Fütterungseinrichtungen (z.B. eine gedeckte Raufe) einzusetzen; - Böden
+    in Bereichen, in denen sich Tiere vorwiegend aufhalten, nicht morastig und nicht erheblich mit Kot oder Harn
+    verunreinigt sind; - der Gesundheitszustand und das Wohlergehen der Tiere in der Regel täglich kontrolliert
+    wird, insbesondere der Allgemeinzustand und das Auftreten von Verletzungen, Lahmheiten, Durchfall und anderen
+    Krankheitsanzeichen, wobei im Sömmerungsgebiet die Häufigkeit der Kontrollen angemessen reduziert werden kann;
+    - nur unter besonderen Umständen ausnahmsweise auf den Kontrollgang verzichtet wird und die Versorgung der Tiere
+    mit Futter und Wasser sichergestellt ist; - die Tiere mindestens zweimal täglich kontrolliert werden, falls
+    Geburten anstehen oder Neugeborene vorhanden sind; - Schafe und Ziegen in der Winterfütterungsperiode vor der
+    Geburt eingestallt werden und in den ersten beiden Wochen nach der Geburt jederzeit Zugang zu einer Unterkunft
+    haben; - durch geeignete Massnahmen sichergestellt ist, dass dem Ruhe- und Schutzbedarf der Tiere entsprochen
+    wird, falls im Sömmerungsgebiet bei extremer Witterung kein geeigneter Schutz vorhanden ist. Hinweise a) Mit
+    extremer Witterung werden Wetterperioden bezeichnet, die sich entweder durch Hitze und starke Sonneneinstrahlung
+    oder Kälte in Verbindung mit Nässe und Wind auszeichnen.
+  name: Dauernde Haltung im Freien
+007CFF4C12E44306BB533F176A7A9D0C:
+  merged: 'Erfüllt wenn - schmerzverursachende Eingriffe grundsätzlich nur mit Schmerzausschaltung und von einer
+    fachkundigen Person 1) vorgenommen werden; - nur fachkundige Personen 1) ausschliesslich folgende Eingriffe
+    ohne Schmerzausschaltung vornehmen: - das Touchieren der Schnäbel a); - das Kürzen der Sporen und Zehen bei
+    männlichen Küken, die für die Zucht von Mastpoulets und Legehennen vorgesehen sind. Verboten sind - das Kürzen
+    der Schnäbel auf eine Art und Weise, dass normales Picken nicht mehr möglich ist; - das Anbringen von Brillen
+    mit oder ohne Befestigung durch die Nasentrennwand hindurch; - das Einsetzen von Gegenständen zwischen den Ober-
+    und Unterschnabel, um den Schnabelschluss zu verhindern; - das Kupieren der Kämme und Flügel; - das Stopfen;
+    - das Rupfen am lebenden Tier; - das Entziehen von Wasser zum Herbeiführen der Mauser. Anmerkung 1) Als fachkundig
+    gelten Personen, die sich unter kundiger Anleitung und Aufsicht die notwendigen Kenntnisse und die praktische
+    Erfahrung mit einem Eingriff aneignen konnten und diesen regelmässig vornehmen. Hinweise a) In der Pouletmast
+    erfolgen in der Regel routinemässig keine schmerzverursachenden Eingriffe. In der Trutenmast kommt das Touchieren
+    der Schnäbel vor'
+  name: Eingriffe am Tier
+01093B7862A840DC8BC53EE6E4E9FE2F:
+  merged: 'Erfüllt wenn: - die entsprechenden Mindestabmessungen von Stallungen und Stalleinrichtungen für alle
+    auf dem Betrieb befindlichen Tiere nach Anhang Mindestabmessungen eingehalten sind. Hinweise - Die Kontrolle
+    stützt sich auf die Selbstdeklaration des/der Betriebsleiters/leiterin ab: Bauliche Anpassungen an der Stalleinrichtung
+    seit der letzten Tierschutzkontrolle, bei denen Mindestabmessungen betroffen sind, müssen überprüft werden.
+    Hat der Betrieb keine relevanten baulichen Anpassungen vorgenommen, werden die Mindestabmessungen nur kontrolliert,
+    wenn sich beim Besuch auf dem Betrieb Hinweise auf Mängel (z.B. aufgrund einer Stichprobe) ergeben'
+  name: Mindestabmessungen
+05B3DA2C13E84548A1D4C68251BF91FD:
+  merged: 'Erfüllt wenn: - die Beleuchtungsstärke im Bereich der Tiere (bei einzelnen Tierarten: im Bereich der
+    Fütterungs- und Tränkeeinrichtungen und im Zentrum des übrigen Aktivitätsbereiches) tagsüber mindestens 15 Lux
+    a) erreicht; Ausgenommen sind Ruhe- und Rückzugsbereiche, sofern die Tiere permanent einen anderen, ausreichend
+    hellen Standort aufsuchen können; - die Beleuchtungsstärke durch Tageslicht erreicht wird b); In am 1. September
+    2008 bestehenden Räumen sind vorhandene oder mit verhältnismässigem Aufwand zu schaffende Möglichkeiten für
+    eine ausreichende natürliche Beleuchtung zu nutzen. Sofern noch nicht erfolgt, müssen Stallungen, die nicht
+    ausreichend mit natürlichem Tageslicht beleuchtet sind, der kantonalen Tierschutzvollzugsstelle zur Abklärung
+    gemeldet werden. - bei unzureichender natürlicher Beleuchtung diese während mindestens 8 Stunden und höchstens
+    16 Stunden pro Tag mit Kunstlicht ergänzt wird. UVLampen bieten keinen Ersatz für Tageslicht; - beim Einsatz
+    von Beleuchtungsprogrammen nicht mehr als eine Dunkelphase pro 24h erfolgt. Hinweise a) Faustregel: Bei 15 Lux
+    ist das Ausfüllen des Kontrollberichtes an einem durchschnittlich hellen Tag auf Tierhöhe möglich. b) Als Faustregel
+    gilt eine für Tageslicht durchlässige Gesamtfläche in Wänden oder Decken von mindestens einem Zwanzigstel der
+    Bodenfläche.'
+  name: Beleuchtung
+063F562FEE294CA399B1B07CA1E5229C:
+  merged: Erfüllt wenn - keine elektrisierenden Drähte oder Vorrichtungen im Bereich der Tiere vorhanden sind 1);
+    - keine scharfkantigen oder spitzen Vorrichtungen im Bereich der Tiere vorhanden sind. Anmerkung 1) Auslaufflächen
+    dürfen mit stromführenden Zäunen begrenzt werden, wenn die Fläche ausreichend gross und so gestaltet ist, dass
+    die Tiere genügend Distanz zum Zaun halten und einander ausweichen können.
+  name: Steuervorrichtungen in Ställen und auf Auslaufflächen
+0BE1BC1371264184AFB8A9A924267D39:
+  merged: 'Erfüllt wenn: - keine Zugluft im Tierbereich vorhanden ist; - keine stickige Luft (Beissen in den Augen,
+    Brennen der Atemwege) vorhanden ist; - gutes Atmen möglich ist; - bei Räumen mit ausschliesslich künstlicher
+    Lüftung vorhanden sind: - funktionstüchtige Alarmanlage oder - selbstöffnende Fenster (z. B. mit Magnetschaltern)
+    oder - Notstromaggregat; - die Tiere nicht über längere Zeit übermässigem Lärm 1) ausgesetzt sind. Anmerkung
+    1) Lärm gilt als übermässig, wenn er beim Tier Flucht, Meide, Aggressionsverhalten oder Erstarren hervorruft
+    und sich das Tier der Lärmquelle nicht entziehen kann.'
+  name: Luftqualität, Sicherstellung der Frischluftzufuhr und Lärm im Stall
+10268930A9B54324B6F012A7606306B6:
+  merged: Alle Tiere haben tagsüber Zugang zum AKB. Der Zugang zum AKB ist für Hennen und Hähne bis 10 Uhr sowie
+    nach dem Einstallen in den Legestall bis zum Ende der 23. Alterswoche fakultativ.
+  name: Tagsüber Zugang zum AKB
+130B111F1D794B1188146E1F5E29AAD7:
+  merged: Es herrscht eine adaequate Temperatur, genügend Platz und die notwendige Hygiene im abgetrennten Bereich.
+    Kranke, stark geschwächte Tiere werden nicht kastriert oder enthornt. Es wird eine zusätzliche Gabe von Entzündungshemmern
+    (Schmerzmittel) vor (ca. 15 Minuten) und nach dem Eingriff verabreicht. Bei Lämmern wird eine Tetanusprophylaxe
+    durchgeführt. Die Wartezeit von 10 Minuten bis Eintritt der Wirkung der Lokalanästhesie wird eingehalten.
+  name: Vorbereitung der Tiere
+184228EC8F764B9D9A17F01BF82B4CA9:
+  merged: 'Erfüllt wenn folgende Ausbildung durch die für die Haltung und Betreuung der Tiere verantwortliche Person
+    nachgewiesen werden kann: Für seit dem 1. September 2008 als Bewirtschafterin oder Bewirtschafter eines Landwirtschaftsbetriebs
+    bzw. als Halterin oder Halter von Lamas, Alpakas oder Rindern erfasste Personen - bei der Haltung von mehr als
+    10 Grossvieheinheiten Nutztiere: landwirtschaftlicher Beruf 1); - im Berggebiet, falls für die Betreuung ihrer
+    Tiere weniger als 0,5 Standardarbeitskräfte benötigt wird: Sachkundenachweis 2); - auf dem Sömmerungsbetrieb:
+    landwirtschaftlicher Beruf 3); - bei der Haltung von höchstens 10 Grossvieheinheiten Nutztiere: Sachkundenachweis
+    2). Anmerkungen 1) Landwirtschaftlicher Beruf wie Landwirt/in, Bauer/Bäuerin, Agronom/in, gleichwertige Ausbildung
+    in einem landwirtschaftlichen Spezialberuf. Oder anderer Beruf ergänzt durch eine landwirtschaftliche Weiterbildung
+    innerhalb von zwei Jahren nach Betriebsübernahme oder durch eine während mindestens drei Jahren ausgewiesene
+    praktische Tätigkeit auf einem Landwirtschaftsbetrieb. 2) Der Sachkundenachweis kann durch einen Kurs, ein Praktikum
+    oder eine amtliche Bestätigung einer mindestens dreijährigen Erfahrung im Umgang mit der betreffenden Tierart
+    erbracht werden. 3) Falls die Person, welche die Tiere auf einem Sömmerungsbetrieb betreut, keine landwirtschaftliche
+    Ausbildung hat, ist die Bewirtschafterin oder der Bewirtschafter eines Sömmerungsbetriebes dafür verantwortlich,
+    dass das Betreuungspersonal durch eine Person mit einem landwirtschaftlichen Beruf nach Ziffer 1 der Anmerkungen
+    beaufsichtigt wird. Für bereits am 1. September 2008 als Bewirtschafterin oder Bewirtschafter eines Landwirtschaftsbetriebs
+    bzw. als Halterin oder Halter von Lamas, Alpakas oder Rindern erfasste Personen - die erforderliche Ausbildung
+    (Landwirtschaftsberuf, Sachkundenachweis für das Halten von Haustieren in einer bestimmten Anzahl) muss nicht
+    nachgeholt werden. Hinweise - Die Anforderungen werden überprüft, wenn die Bewirtschafterin oder der Bewirtschafter
+    eines Landwirtschaftsbetriebs bzw. die Halterin oder der Halter der Tiere seit der letzten Tierschutzkontrolle
+    gewechselt haben.'
+  name: Ausbildung
+1908553A8D3E4B65B21D64953DC654C4:
+  merged: 'Erfüllt wenn: - die entsprechenden Mindestabmessungen von Stallungen für alle auf dem Betrieb befindlichen
+    Tiere nach Anhang Mindestabmessungen eingehalten sind. Hinweise - Die Kontrolle stützt sich auf die Selbstdeklaration
+    des/der Betriebsleiters/leiterin ab: Bauliche Anpassungen an den Stallungen seit der letzten Tierschutzkontrolle,
+    bei denen Mindestabmessungen betroffen sind, müssen überprüft werden. Hat der Betrieb keine relevanten baulichen
+    Anpassungen vorgenommen, werden die Mindestabmessungen nur kontrolliert, wenn sich beim Besuch auf dem Betrieb
+    Hinweise auf Mängel (z.B. aufgrund einer Stichprobe) ergeben'
+  name: Mindestabmessungen
+21515DDA2BCD4487A9B62F2FFE894FCE:
+  merged: 'Qualitätssicherungssystem Anforderungen: 1) Organisation, Verantwortlichkeiten sowie Zuständigkeiten
+    und Ablauf im Umgang mit Tierarzneimitteln sind geregelt und allen Mitarbeitenden bekannt. 2) Die Art (schriftlich/mündlich)
+    und der Umfang des Qualitätssicherungssystems (QS) sind an die Grösse und Struktur der Praxis bzw. des Geschäfts
+    angepasst.'
+  name: Qualitätssicherungssystem
+2BDFD00DD0D8426C98E37C4CB9810B16:
+  merged: Die Zicklein, Lämmer und Ferkel sind bei der Durchführung der Kastration max. 2 Wochen alt.
+  name: Korrektes Alter beim Eingriff
+388C60C7371A42D0AC31A66C91E8C908:
+  merged: 'Erfüllt wenn: - schmerzverursachende Eingriffe grundsätzlich nur mit Schmerzausschaltung und von einer
+    fachkundigen Person 1) vorgenommen werden; - nur fachkundige Personen 1) ausschliesslich folgenden Eingriff
+    ohne Schmerzausschaltung vornehmen: - das Touchieren der Schnäbel a). Verboten sind: - das Kürzen der Schnäbel
+    auf eine Art und Weise, dass eine normale Futteraufnahme nicht mehr möglich ist; - das Anbringen von Brillen
+    mit oder ohne Befestigung durch die Nasenscheidewand hindurch; - das Einsetzen von Gegenständen zwischen den
+    Ober- und Unterschnabel, um den Schnabelschluss zu verhindern; - das Coupieren von Flügeln b); - das Stopfen;
+    - das Rupfen am lebenden Tier bzw. das Gewinnen von Federn am lebenden Tier durch Ausreissen oder Abschneiden;
+    - das Verwenden von Brillen und Kontaktlinsen. Anmerkung 1) Als fachkundig gelten Personen, die sich unter kundiger
+    Anleitung und Aufsicht die notwendigen Kenntnisse und die praktische Erfahrung mit einem Eingriff aneignen konnten
+    und diesen regelmässig vornehmen.'
+  name: Eingriffe am Tier
+494CBBB970584D29BD2BCAB7FEAD610B:
+  merged: 'Der AKB ist vollständig gedeckt und alle Masse des AKB entsprechen den Anforderungen: Bodenfläche mind.
+    0,043 m2 mal die maximale Tierzahl; Länge der offenen Seitenfläche: mind. wie AKB-Längsseite; Höhe der offenen
+    Seitenfläche: im Mittel mind. 70% der Gesamthöhe; Breite der Öffnungen mind. 1.5 m pro 1000 Tiere, jede Öffnung
+    mind. 0.7 m Zur Bestimmung der Höhe der offenen Seitenfläche des AKB wird vom Boden bis unter die Pfette (Dachträger)
+    gemessen (gilt als 100% der Höhe der offenen Seitenfläche). Die für die Konstruktion notwendigen Elemente wie
+    z. B. Balken, Träger, Stützen, Dachlatten werden bei der Messung ignoriert und von der offenen Seitenfläche
+    nicht subtrahiert. Die für die Konstruktion unnötigen Elemente wie Blachen, Bretter etc. werden ausgemessen
+    und von der offenen Seitenfläche subtrahiert. Die Sockelhöhe wird gemessen und ist Bestandteil der maximal zu
+    30% geschlossenen Höhe der Seitenfläche. Fehlende offene Seitenflächen können mit offenen Flächen auf der Stirnfläche
+    kompensiert werden.'
+  name: AKB gedeckt und Bodenfläche, Seitenfläche oder Breite der Öffnungen des AKB entsprechen den Anforderungen
+509210DF8B1C417FA601BCAA5293813A:
+  merged: Zugang zum AKB und gegebenenfalls zur Weide nach spätestens 3 Tagen eingetragen. Begründung bei allen
+    Einschränkungen des Zugangs der Tiere zum AKB bzw. zur Weide dokumentiert.
+  name: Auslauf-Dokumentation entspricht den Anforderungen
+57A74BCEB3B01D05E0532D0E870A0EAF:
+  name: Bewirtschaftung mit starken Konsequenzen
+  reason: Descriptions differ in content (requirements of different types).
+  split: true
+57A74BCEB5371D05E0532D0E870A0EAF:
+  name: Voraussetzungen und Auflagen
+  reason: Descriptions differ in content (requirements of different types).
+  split: true
+57A74BCEB5391D05E0532D0E870A0EAF:
+  merged: Keine Düngung; keine PSM.
+  name: Bewirtschaftung mit starken Konsequenzen
+57A74BCEB5461D05E0532D0E870A0EAF:
+  merged: Alle Ställe, in denen sich die Tiere überwiegend aufhalten, verfügen über Tageslicht von mindestens 15
+    Lux Stärke (Kunstlicht zur Beurteilung ausschalten!). In Ruhe- und Rückzugsbereichen ist eine geringere Beleuchtung
+    zulässig.
+  name: Mind. 15 Lux natürliches Tageslicht im Stall
+57A74BCEB5481D05E0532D0E870A0EAF:
+  merged: Spätestens ab dem 10. Lebenstag steht den Tieren eine ausreichende Anzahl erhöhter Sitzgelegenheiten (je
+    nach Kategorie auf verschiedenen Höhen) zur Verfügung.
+  name: Anzahl vorhandene Sitzgelegenheiten ausreichend
+57A74BCEB5881D05E0532D0E870A0EAF:
+  merged: 'Anforderungen: - Ordnung gewährleistet reibungslose Arbeitsabläufe; - LM bzw. TNP werden durch die Lagerbedingungen
+    nicht negativ beeinflusst.'
+  name: Ordnung und Sauberkeit gewährleistet
+57A74BCEBDCC1D05E0532D0E870A0EAF:
+  merged: 'Alle Tiere der Kategorie haben dauernd (jeden Tag* / während 24 h**) Zugang zu einem BTS-konformen Liegebereich
+    und einem nicht eingestreuten Bereich * Alternative zwischen 1.4. und 30.11.: 24 h am Tag auf Weide **Abweichungen
+    sind in den folgenden Situationen zulässig: a. während der Fütterung; b. während des Auslaufs in Gruppen bzw.
+    des Weidens; c. während der Nutzung bzw. des Melkens; d. im Zusammenhang mit einem Eingriff am Tier, beispielsweise
+    Huf- oder Klauenpflege.'
+  name: Alle Tiere haben dauernd (jeden Tag / 24 h) Zugang zu BTS-Liegebereich und nicht eingestreutem Bereich
+667D37B87D224D949C05FAD3891898CE:
+  merged: 'Erfüllt wenn folgende Ausbildung durch die für die Haltung und Betreuung der Tiere verantwortliche Person
+    nachgewiesen werden kann: Für seit dem 1. September 2008 als Bewirtschafterin oder Bewirtschafter eines Landwirtschaftsbetriebs
+    bzw. als Halterin oder Halter von Kaninchen oder Hausgeflügel erfasste Personen - bei der Haltung von mehr als
+    10 Grossvieheinheiten Nutztiere: landwirtschaftliche Ausbildung 1); - im Berggebiet, falls für die Betreuung
+    ihrer Tiere weniger als 0,5 Standardarbeitskräfte benötigt wird: Sachkundenachweis 2); - auf dem Sömmerungsbetrieb:
+    landwirtschaftliche Ausbildung 3); - bei der Produktion von mehr als 500 Jungtieren (Kaninchen) bzw. 500 Mastpoulets
+    (Hausgeflügel) pro Jahr und der Haltung von höchstens 10 Grossvieheinheiten Nutztiere: Sachkundenachweis 2).
+    Anmerkungen 1) Landwirtschaftlicher Beruf wie Landwirt/in, Bauer/Bäuerin, Agronom/in, gleichwertige Ausbildung
+    in einem landwirtschaftlichen Spezialberuf. Oder anderer Beruf ergänzt durch eine landwirtschaftliche Weiterbildung
+    innerhalb von zwei Jahren nach Betriebsübernahme oder durch eine während mindestens drei Jahren ausgewiesene
+    praktische Tätigkeit auf einem Landwirtschaftsbetrieb. 2) Der Sachkundenachweis kann durch einen Kurs, ein Praktikum
+    oder eine amtliche Bestätigung einer mindestens dreijährigen Erfahrung im Umgang mit der betreffenden Tierart
+    erbracht werden. 3) Falls die Person, welche die Tiere auf einem Sömmerungsbetrieb betreut, keine landwirtschaftliche
+    Ausbildung hat, ist die Bewirtschafterin oder der Bewirtschafter eines Sömmerungsbetriebes dafür verantwortlich,
+    dass das Betreuungspersonal durch eine Person mit einem landwirtschaftlichen Beruf nach Ziffer 1 der Anmerkungen
+    beaufsichtigt wird. Für bereits am 1. September 2008 als Bewirtschafterin oder Bewirtschafter eines Landwirtschaftsbetriebs
+    bzw. als Halterin oder Halter von Kaninchen oder Hausgeflügel erfasste Personen - die erforderliche Ausbildung
+    (Landwirtschaftsberuf, Sachkundenachweis für das Halten von Haustieren in einer bestimmten Anzahl) muss nicht
+    nachgeholt werden. Hinweise - Die Anforderungen werden überprüft, wenn die Bewirtschafterin oder der Bewirtschafter
+    eines Landwirtschaftsbetriebs bzw. die Halterin oder der Halter der Tiere seit der letzten Tierschutzkontrolle
+    gewechselt haben.'
+  name: Ausbildung
+7FC61BE7D3A347B0B07B71406DE57ADE:
+  merged: 'Erfüllt wenn: - die entsprechenden Mindestabmessungen von Stallungen oder Unterständen (sofern vorhanden)
+    und Gehegen für alle auf dem Betrieb befindlichen Strausse bzw. Hirsche nach Anhang Mindestabmessungen eingehalten
+    sind a) b) c).'
+  name: Mindestabmessungen
+889B61D7211848D18E976DF8B649E5AC:
+  merged: 'Erfüllt wenn: - eine Bewilligung des zuständigen kantonalen Veterinärdienstes für Wildtierhaltung vorliegt
+    1) a); - die für die Haltung und Betreuung der Tiere verantwortliche Person den Nachweis einer fachspezifischen
+    Berufs- oder Hochschulausbildung oder einer fachspezifischen berufsunabhängigen Ausbildung FBA 2) 3) nachweisen
+    kann b); - bei Wildtierhaltungen mit mehreren Tierarten sowie bei gewerbsmässigem Handel eine Ausbildung zum
+    Tierpfleger 4) absolviert wurde; - die Tierhaltung bei der Tierverkehrsdatenbank (Hirsche) bzw. beim Kanton
+    (Strausse) registriert ist d); - eine Tierbestandeskontrolle bzw. ein Tierverzeichnis geführt wird 5). - in
+    gewerbsmässigen Haltungen, die öffentlich zugänglich sind, - eine Tierärztin oder ein Tierarzt mit Fachkenntnissen
+    über Wildtiererkrankungen den Tierbestand betreut und - eine Fachperson mit Kenntnissen in Tiergartenbiologie
+    die Betriebsleitung berät. Anmerkungen 1) Die maximale Dauer der Bewilligung beträgt zwei Jahre für private
+    Tierhaltungen und zehn Jahre für gewerbsmässige Tierhaltungen. 2) Im Falle einer fachspezifischen berufsunabhängigen
+    Ausbildung FBA muss diese vom BLV anerkannt sein (FBA für Hirsch- bzw. Straussenhalter) c). 3) Landwirtschaftliche
+    Berufe nach Art. 194 TSchV gelten bezüglich der Haltung von Hirschen, Straussen und anderen Wildtieren nicht
+    als fachspezifisch. 4) Als Tierpflegerinnen und Tierpfleger gelten Personen mit einem eidgenössischen Fähigkeitszeugnis;
+    einem Fähigkeitsausweis für Tierpfleger oder einem Fähigkeitsausweis des BLV, der vor 1998 ausgestellt wurde.
+    5) Hirsche müssen spätestens dann mit der offiziellen Ohrmarke gekennzeichnet werden, wenn sie lebend den Bestand
+    verlassen, respektive nach der Weidetötung in einen Schlachtbetrieb verbracht werden.'
+  name: Ausbildung, Bewilligungen und Meldepflicht

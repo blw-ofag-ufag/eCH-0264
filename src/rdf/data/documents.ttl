@@ -536,6 +536,7 @@ document:ee251b1d-5f21-5dea-8001-59b1173d37c0 a schema:DigitalDocument ;
 # Key: document/blw-richtlinie-brbl-v1.31
 document:6c1dceec-db19-55e5-8157-99f2db359c0f a schema:DigitalDocument ;
     schema:name "Richtlinie Beitrag für regionale Biodiversität und Landschaftsqualität (BrBL)"@de ;
+    schema:alternateName "Richtlinie BrBL"@de ;
     schema:description "Version 1.31 vom 3. Juli 2026. Konkretisiert die Artikel 78–80 DZV: Rahmenbedingungen für die Erarbeitung, Umsetzung und Evaluation der kantonalen Projekte für regionale Biodiversität und Landschaftsqualität, mit der Liste der Bundesmassnahmen."@de ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:version "1.31" ;
@@ -549,6 +550,7 @@ document:6c1dceec-db19-55e5-8157-99f2db359c0f a schema:DigitalDocument ;
 # Key: document/blw-richtlinie-in-situ-v2.2
 document:fba9a6d1-a2ce-5bcf-8261-19f828c1b282 a schema:DigitalDocument ;
     schema:name "Richtlinie In-situ-Erhaltung der genetischen Vielfalt von Futterpflanzen (In-situ-Richtlinie)"@de ;
+    schema:alternateName "In-situ-Richtlinie"@de ;
     schema:description "Version 2.2 vom November 2023. Konkretisiert als Weisung Artikel 6a PGRELV: Flächenkriterien der In-situ-Flächen mit den Wiesen- und Weidetypen, Bewirtschaftungskriterien, Anmeldung, Anerkennung und Kontrolle."@de ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:version "2.2" ;
@@ -1241,6 +1243,45 @@ document:f0908f6c-5907-55a2-8a60-9a5ba4a1021d a schema:DigitalDocument ;
     schema:url <https://agrosolution.ch/wp-content/uploads/2026/04/C_2_DEU_2026_Inspektions-und_Zertifizierungskonzept.pdf> ;
     schema:citation
         document:39980db8-e6ff-5c75-b316-041f76ac9612 .
+
+# Key: document/swissgap-allgemeine-anforderungen-fgk-2026-v1.0
+document:e65c8972-64e1-5981-beed-d59cee4dc1d6 a schema:DigitalDocument ;
+    schema:name "Allgemeine Anforderungen SwissGAP Früchte, Gemüse und Kartoffeln"@de ;
+    schema:alternateName "SwissGAP Allgemeine Anforderungen FGK"@de ;
+    schema:description "Version 2026-V1.0, gültig ab 1. Januar 2026. Ergänzt das Inspektions- und Zertifizierungskonzept um die Inhalte der GLOBALG.A.P. General Regulations, insbesondere Erstkontrollen und Anforderungen an Zertifizierungsstellen."@de ;
+    schema:publisher organization:f74498d5-7a3a-5486-9e79-e36ab0ca080a ;
+    schema:version "2026-V1.0" ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:inLanguage "de" ;
+    schema:url <https://agrosolution.ch/wp-content/uploads/2026/01/C_1_DEU_2026_Allgemeine_Anforderungen.pdf> ;
+    schema:citation
+        document:f0908f6c-5907-55a2-8a60-9a5ba4a1021d .
+
+# Key: document/swissgap-sanktionsreglement-fgk-2026-v1.0
+document:3ddee487-8b4e-5a5b-b7a3-882a9540a03b a schema:DigitalDocument ;
+    schema:name "Sanktionsreglement SwissGAP Früchte, Gemüse und Kartoffeln"@de ;
+    schema:alternateName "SwissGAP Sanktionsreglement FGK"@de ;
+    schema:description "Version 2026-V1.0, gültig ab 1. Januar 2026. Sanktionen bei Nicht-Konformitäten gegen die SwissGAP-Anforderungen."@de ;
+    schema:publisher organization:f74498d5-7a3a-5486-9e79-e36ab0ca080a ;
+    schema:version "2026-V1.0" ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:inLanguage "de" ;
+    schema:url <https://agrosolution.ch/wp-content/uploads/2026/01/C_4_DEU_2026_Sanktionsreglement.pdf> ;
+    schema:citation
+        document:f0908f6c-5907-55a2-8a60-9a5ba4a1021d .
+
+# Key: document/swissgap-logoreglement-fgk-2026-v1.0
+document:80fc4d0d-9e1d-534f-8462-9295fda43216 a schema:DigitalDocument ;
+    schema:name "Logoreglement SwissGAP"@de ;
+    schema:alternateName "SwissGAP Logoreglement"@de ;
+    schema:description "Version 2026-V1.0, gültig ab 1. Januar 2026. Regelt die Verwendung des SwissGAP-Logos."@de ;
+    schema:publisher organization:f74498d5-7a3a-5486-9e79-e36ab0ca080a ;
+    schema:version "2026-V1.0" ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:inLanguage "de" ;
+    schema:url <https://agrosolution.ch/wp-content/uploads/2026/04/C_3_DEU_2026_Logoreglement.pdf> ;
+    schema:citation
+        document:f0908f6c-5907-55a2-8a60-9a5ba4a1021d .
 
 # ==============================================================================
 # DEMETER SCHWEIZ
