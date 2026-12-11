@@ -513,7 +513,8 @@ inspectionpoint:9a75036a-e73c-54b8-a723-524a4bae89bb a eCH-0264:InspectionPoint 
         schema:name "07.04_2021, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:e9a85ded-9bb6-5326-b791-031a05db61b6 .
+    schema:isPartOf checklist:e9a85ded-9bb6-5326-b791-031a05db61b6 ;
+    eCH-0264:checks condition:cb77097e-aeeb-5cf2-8e90-a7d4c8631ce8 .
 
 inspectionpoint:12822a22-ffc0-5aa6-be1e-854e8566b35d a eCH-0264:InspectionPoint ;
     schema:name "Vorschriftsgemässe Bewirtschaftung von Objekten in Inventaren nationaler Bedeutung, inklusive der dazugehörigen Pufferzonen, bei vorliegendem rechtskräftigen Entscheid"@de,
@@ -596,7 +597,8 @@ inspectionpoint:c42d05b4-1c4f-557c-9b03-0b954afb2ded a eCH-0264:InspectionPoint 
         schema:name "07.06_2021, 04"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:7388bb1d-3096-5d63-bbfc-de3a67cbf6a1 .
+    schema:isPartOf checklist:7388bb1d-3096-5d63-bbfc-de3a67cbf6a1 ;
+    eCH-0264:checks condition:8b263ef4-d004-5926-b6f7-16e0a11dbf7d .
 
 inspectionpoint:292dd5fc-cc02-5bb2-beaf-e61bd8a93235 a eCH-0264:InspectionPoint ;
     schema:name "Bio-Betriebe: Anforderungen bezüglich Begrünung der offenen Ackerfläche eingehalten"@de,
@@ -612,7 +614,9 @@ inspectionpoint:292dd5fc-cc02-5bb2-beaf-e61bd8a93235 a eCH-0264:InspectionPoint 
         schema:name "07.06_2021, 05"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:7388bb1d-3096-5d63-bbfc-de3a67cbf6a1 .
+    schema:isPartOf checklist:7388bb1d-3096-5d63-bbfc-de3a67cbf6a1 ;
+    eCH-0264:checks condition:709cede9-1620-515d-bc05-11686ebc9f94 ,
+        condition:06a89769-2fd1-5a07-b3e9-44df20d504b7 .
 
 inspectionpoint:b055e3e7-5ef7-5c07-a53b-bad32fd1dcb0 a eCH-0264:InspectionPoint ;
     schema:name "Bio-Betriebe: Anbaupausen eingehalten"@de,
@@ -628,7 +632,8 @@ inspectionpoint:b055e3e7-5ef7-5c07-a53b-bad32fd1dcb0 a eCH-0264:InspectionPoint 
         schema:name "07.06_2021, 06"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:7388bb1d-3096-5d63-bbfc-de3a67cbf6a1 .
+    schema:isPartOf checklist:7388bb1d-3096-5d63-bbfc-de3a67cbf6a1 ;
+    eCH-0264:checks condition:45fe0633-e59b-57bf-9803-6fb1f263a6e9 .
 
 inspectionpoint:ba5b4b63-dbbe-5d07-be52-485896b85fe4 a eCH-0264:InspectionPoint ;
     schema:name "Anforderungen bezüglich Bodenbedeckung eingehalten"@de,
@@ -806,7 +811,8 @@ inspectionpoint:d696316a-07a5-5e89-9eec-49f8e5cf763d a eCH-0264:InspectionPoint 
         schema:name "07.09_2021, 07.9.1, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:8f106bfb-8474-5e81-81c0-1712337b454d .
+    schema:isPartOf checklist:8f106bfb-8474-5e81-81c0-1712337b454d ;
+    eCH-0264:checks condition:ef80106c-b545-56c6-a372-a93b43187d55 .
 
 inspectionpoint:e07324fa-a6f6-5885-bf37-8eccb7e35b44 a eCH-0264:InspectionPoint ;
     schema:name "Bodenanalysen"@de,
@@ -857,7 +863,8 @@ inspectionpoint:5b574031-a77d-515f-8e8a-ee745945cfd8 a eCH-0264:InspectionPoint 
         schema:name "07.10_2021, 07.10.1, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:a426dc7b-57b8-5280-8688-e25c51b66650 .
+    schema:isPartOf checklist:a426dc7b-57b8-5280-8688-e25c51b66650 ;
+    eCH-0264:checks condition:c8a5e8b6-f037-54fc-bbec-025df32dd38b .
 
 inspectionpoint:337d0010-1bc5-545d-a94d-88ff09347097 a eCH-0264:InspectionPoint ;
     schema:name "Spezielle Düngungsvorschriften der Branche: Auflagen des Fachzentrums Anbau und Schutz der Kulturen im Obstbau eingehalten"@de,
@@ -873,7 +880,8 @@ inspectionpoint:337d0010-1bc5-545d-a94d-88ff09347097 a eCH-0264:InspectionPoint 
         schema:name "07.10_2021, 07.10.2, 01"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:a426dc7b-57b8-5280-8688-e25c51b66650 .
+    schema:isPartOf checklist:a426dc7b-57b8-5280-8688-e25c51b66650 ;
+    eCH-0264:checks condition:ef80106c-b545-56c6-a372-a93b43187d55 .
 
 inspectionpoint:4deebd90-fd10-5458-99bd-8870528ade74 a eCH-0264:InspectionPoint ;
     schema:name "Erdbeeren: Nährlösungsrecycling in Hors-sol-Kulturen"@de,
@@ -889,7 +897,8 @@ inspectionpoint:4deebd90-fd10-5458-99bd-8870528ade74 a eCH-0264:InspectionPoint 
         schema:name "07.10_2021, 07.10.2, 02"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:a426dc7b-57b8-5280-8688-e25c51b66650 .
+    schema:isPartOf checklist:a426dc7b-57b8-5280-8688-e25c51b66650 ;
+    eCH-0264:checks condition:aedbff39-0085-54dc-93a4-dc957df1d7ea .
 
 inspectionpoint:4595e7e0-15f9-57d4-9ea5-a7609360dfb2 a eCH-0264:InspectionPoint ;
     schema:name "Strauchbeeren: Nährlösungsrecycling"@de,
@@ -905,7 +914,8 @@ inspectionpoint:4595e7e0-15f9-57d4-9ea5-a7609360dfb2 a eCH-0264:InspectionPoint 
         schema:name "07.10_2021, 07.10.2, 03"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:a426dc7b-57b8-5280-8688-e25c51b66650 .
+    schema:isPartOf checklist:a426dc7b-57b8-5280-8688-e25c51b66650 ;
+    eCH-0264:checks condition:aedbff39-0085-54dc-93a4-dc957df1d7ea .
 
 inspectionpoint:2b4836f9-bd9b-5e18-ac06-6d86f2924d92 a eCH-0264:InspectionPoint ;
     schema:name "Korrekter Einsatz von Pflanzenschutzmitteln und ÖLN-Auflagen gemäss Fachzentrum Anbau und Schutz der Kulturen im Obstbau eingehalten"@de,
@@ -939,7 +949,8 @@ inspectionpoint:743510f3-e77f-500d-b444-38aa63854753 a eCH-0264:InspectionPoint 
         schema:name "07.11_2021, 07.11.1, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:ba7fa376-c74e-5373-b6b8-60606de778a1 .
+    schema:isPartOf checklist:ba7fa376-c74e-5373-b6b8-60606de778a1 ;
+    eCH-0264:checks condition:0bab410d-a50b-57fb-8813-055ef9daee4b .
 
 inspectionpoint:0ab3cc43-b14c-516d-b130-9fe12b5aa09e a eCH-0264:InspectionPoint ;
     schema:name "Schnittholz ist nicht verbrannt"@de,
@@ -955,7 +966,8 @@ inspectionpoint:0ab3cc43-b14c-516d-b130-9fe12b5aa09e a eCH-0264:InspectionPoint 
         schema:name "07.11_2021, 07.11.1, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:ba7fa376-c74e-5373-b6b8-60606de778a1 .
+    schema:isPartOf checklist:ba7fa376-c74e-5373-b6b8-60606de778a1 ;
+    eCH-0264:checks condition:ef6afd2b-0ec9-5447-a2d5-fc1311d3b2c4 .
 
 inspectionpoint:c7dfb023-a688-56b6-9cc8-4a4bdb4875b0 a eCH-0264:InspectionPoint ;
     schema:name "Korrekter Einsatz von Pflanzenschutzmitteln und ÖLN-Auflagen gemäss VITISWISS eingehalten"@de,

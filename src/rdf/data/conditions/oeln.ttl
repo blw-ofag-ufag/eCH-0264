@@ -424,3 +424,89 @@ condition:f1d4a4e7-84c4-5a35-b7b7-3e9192c94ad9 a eCH-0264:Condition ;
     schema:name "Flächen werden nur mit Betrieben abgetauscht, die den ÖLN erfüllen."@de ;
     prov:wasDerivedFrom passage:c02d7aac-e6f5-5839-8a91-5c83ed90202c ;
     eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+# --- special crops (Annex 1 no. 8 DZV), organic farms (Art. 16 para. 4 DZV)
+
+condition:45fe0633-e59b-57bf-9803-6fb1f263a6e9 a eCH-0264:Condition ;
+    schema:name "Auf Biobetrieben liegt im Ackerbau zwischen zwei Hauptkulturen der gleichen Art auf derselben Parzelle eine Anbaupause von mindestens einem Jahr."@de ;
+    schema:description "Auf Betrieben mit mindestens 30 Prozent ganzjährig begrünter Fruchtfolgefläche darf in einer 5-Jahresperiode einmal dieselbe Kultur in zwei aufeinanderfolgenden Jahren angebaut werden."@de ;
+    prov:wasDerivedFrom passage:7ee9095d-448c-5923-a8b1-ca864d59d433 ,
+        passage:0ccb929e-6707-578e-9f33-da92e258f3e0 ,
+        passage:ccc4dbac-639f-514c-ae62-2b10ae92687e ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:709cede9-1620-515d-bc05-11686ebc9f94 a eCH-0264:Condition ;
+    schema:name "Auf Biobetrieben mit mindestens 1 ha offener Ackerfläche sind mindestens 20 Prozent der Fruchtfolgefläche mit Kunstwiese, Saum auf Ackerfläche, Rotations- oder Buntbrache ganzjährig begrünt."@de ;
+    schema:description "Ganzjährig heisst mindestens 12 Monate zwischen Aussaat und Umbruch. Alternativ genügen 10 Prozent, wenn weitere 10 Prozent über Gründüngungen oder Körnerleguminosen angerechnet werden können. Für Betriebe unter 1 ha und in den Bergzonen II–IV unter 3 ha gelten die Ziele im Grundsatz."@de ;
+    prov:wasDerivedFrom passage:7ee9095d-448c-5923-a8b1-ca864d59d433 ,
+        passage:4d59db83-97f6-5302-ba93-aa6ddc4a5d81 ,
+        passage:1b78c99f-07f3-534e-9a28-5e8d6055fa74 ,
+        passage:80494e8e-13a3-55cb-94b6-baccf42c7eea ,
+        passage:ccc4dbac-639f-514c-ae62-2b10ae92687e ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:06a89769-2fd1-5a07-b3e9-44df20d504b7 a eCH-0264:Condition ;
+    schema:name "Auf Biobetrieben sind mindestens 50 Prozent der offenen Ackerfläche ohne Bunt- und Rotationsbrachen zwischen dem 15. November und dem 15. Februar mit einer Pflanzendecke belegt."@de ;
+    prov:wasDerivedFrom passage:7ee9095d-448c-5923-a8b1-ca864d59d433 ,
+        passage:ab3239c9-8aef-5a27-b6ec-c9e8269c37cf ,
+        passage:ccc4dbac-639f-514c-ae62-2b10ae92687e ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:8b263ef4-d004-5926-b6f7-16e0a11dbf7d a eCH-0264:Condition ;
+    schema:name "Im Gemüsebau sind Anzahl Belegungen und Anbaupausen nach der vom BLW genehmigten ÖLN-Regelung der Kommission Anbautechnik und Labels im Gemüsebau eingehalten."@de ;
+    prov:wasDerivedFrom passage:42981dbb-656b-56a2-9e80-f41e51a9510d ,
+        passage:dd3bb374-41db-5856-bb71-45e114162b3a ,
+        passage:78c23263-727a-5f2c-a64b-3194b492f0cb ,
+        passage:ccc4dbac-639f-514c-ae62-2b10ae92687e ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:c8a5e8b6-f037-54fc-bbec-025df32dd38b a eCH-0264:Condition ;
+    schema:name "Bei Erdbeeren ist die Fruchtfolgeregelung der vom BLW genehmigten ÖLN-Regelung des Fachzentrums Anbau und Schutz der Kulturen im Obstbau eingehalten."@de ;
+    prov:wasDerivedFrom passage:42981dbb-656b-56a2-9e80-f41e51a9510d ,
+        passage:a0c94669-6ec5-57b6-bfe3-87957fa5a2e8 ,
+        passage:78c23263-727a-5f2c-a64b-3194b492f0cb ,
+        passage:dde1d604-5b6a-588d-bfae-1f4e60ea844f ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:aedbff39-0085-54dc-93a4-dc957df1d7ea a eCH-0264:Condition ;
+    schema:name "In Hors-sol-Kulturen von Beeren sind die Vorschriften zum Nährlösungsrecycling der ÖLN-Regelung des Fachzentrums Anbau und Schutz der Kulturen im Obstbau eingehalten."@de ;
+    prov:wasDerivedFrom passage:42981dbb-656b-56a2-9e80-f41e51a9510d ,
+        passage:a0c94669-6ec5-57b6-bfe3-87957fa5a2e8 ,
+        passage:dde1d604-5b6a-588d-bfae-1f4e60ea844f ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:ef80106c-b545-56c6-a372-a93b43187d55 a eCH-0264:Condition ;
+    schema:name "Im Obst- und Beerenbau sind die speziellen Düngervorschriften der ÖLN-Regelung des Fachzentrums Anbau und Schutz der Kulturen im Obstbau eingehalten."@de ;
+    prov:wasDerivedFrom passage:42981dbb-656b-56a2-9e80-f41e51a9510d ,
+        passage:a0c94669-6ec5-57b6-bfe3-87957fa5a2e8 ,
+        passage:8d97e075-dcc2-5df3-a39f-518dc12c432d ,
+        passage:dde1d604-5b6a-588d-bfae-1f4e60ea844f ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:0bab410d-a50b-57fb-8813-055ef9daee4b a eCH-0264:Condition ;
+    schema:name "Im Rebbau ist jede zweite Rebzeile begrünt, ausser in den von der ÖLN-Regelung von Vitiswiss ausgenommenen Situationen."@de ;
+    prov:wasDerivedFrom passage:42981dbb-656b-56a2-9e80-f41e51a9510d ,
+        passage:a0099e65-c21c-59ce-b1fc-3d122a3b3772 ,
+        passage:bef535ad-f1da-5c4e-a7e5-594f6888de2b ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:ef6afd2b-0ec9-5447-a2d5-fc1311d3b2c4 a eCH-0264:Condition ;
+    schema:name "Im Rebbau wird Schnittholz nicht im Freien verbrannt, ausser mit einer Ausnahmebewilligung des Kantons."@de ;
+    prov:wasDerivedFrom passage:42981dbb-656b-56a2-9e80-f41e51a9510d ,
+        passage:a0099e65-c21c-59ce-b1fc-3d122a3b3772 ,
+        passage:bef535ad-f1da-5c4e-a7e5-594f6888de2b ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:cb77097e-aeeb-5cf2-8e90-a7d4c8631ce8 a eCH-0264:Condition ;
+    schema:name "Auf Pufferstreifen sind keine nicht zugelassenen Materialien wie Siloballen oder Misthaufen gelagert."@de ;
+    prov:wasDerivedFrom passage:890b2a18-4ccb-5c36-bd45-652d4521312d ,
+        passage:c93b0223-44fe-5dc2-a261-d298130c3b01 ,
+        passage:32c6fc39-a549-506d-addb-cafc51870c6d ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+
+condition:9b2b73de-a841-55df-855f-9272c16c50ed a eCH-0264:Condition ;
+    schema:name "Angerechnete Biodiversitätsförderflächen liegen auf der Betriebsfläche, in höchstens 15 km Fahrdistanz zum Betriebszentrum oder zu einer Produktionsstätte, und sind im Eigentum oder Pachtland des Bewirtschafters."@de ;
+    prov:wasDerivedFrom passage:c8893bd0-6e36-58ed-aba5-40fafbe71d72 ,
+        passage:813c46f9-6268-5c5b-a4ac-2242a0dd0bc6 ,
+        passage:6c32cc48-5a37-5297-bcc8-a6af6205f5f8 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .

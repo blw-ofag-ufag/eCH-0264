@@ -170,10 +170,10 @@ def segments(key, numbers=None):
         elif head == "lbl" and tokens[1].isalpha():
             out.append(("let", joined(tokens[1:], False)))
         elif head in ("lvl", "lbl"):
-            if out and out[-1][0] == "num":
-                out.pop()                              # «Ziff. 1» and «Ziff. 1.1» -> only «Ziff. 1.1»
-            printed = (numbers or {}).get("/".join(parts[:i + 1]))
-            out.append(("num", printed or joined(tokens[1:], True)))
+            number = (numbers or {}).get("/".join(parts[:i + 1])) or joined(tokens[1:], True)
+            if out and out[-1][0] == "num" and re.match(re.escape(out[-1][1]) + r"(\.?\d|[a-z])", number):
+                out.pop()                              # «Ziff. 1» and «Ziff. 1.1» or «Ziff. 11» -> only the latter
+            out.append(("num", number))                # relative numbers stay: «Ziff. 13 Ziff. 1»
     return out
 
 
@@ -225,7 +225,8 @@ def add_version(graph, version, abbr):
         if element.tag == AKN + "table":
             # Fedlex often places a table after the list it belongs to; attach it to the preceding passage
             table_no += 1
-            if previous is not None and not inside(element, previous[1]):
+            # tables inside a passage are part of its text, except in headed passages, which carry no text
+            if previous is not None and (not inside(element, previous[1]) or previous[0] not in texts):
                 for lang, found in tables.items():
                     if table_no < len(found):
                         old = texts.setdefault(previous[0], {}).get(lang, "")

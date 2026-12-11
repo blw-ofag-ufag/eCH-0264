@@ -427,3 +427,213 @@ condition:d06308fa-1b4c-5628-9c58-2b8e27820ba0 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:d8be438a-10e0-595d-af5f-6b1c5f42b251 ,
         passage:5c3f4560-a380-551f-ad08-56f7bbcd07e4 ;
     eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+# --- WBF Bio Ordinance and remaining Bio-V provisions
+
+condition:093fa4dc-5004-5da3-b221-101b3fb56320 a eCH-0264:Condition ;
+    schema:name "Der Biobetrieb ist von einer Zertifizierungsstelle anerkannt."@de ;
+    prov:wasDerivedFrom passage:a46afc3e-ea73-5d2f-99cc-c9485c498202 ,
+        passage:d9d0cc58-afac-507a-9312-0e2f8f4fc0ae ,
+        passage:ea5a8f0a-be52-5f8f-9318-ab5094845913 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:5f66a6fe-0d78-5a98-bbf9-2b096f33352b a eCH-0264:Condition ;
+    schema:name "Flächen werden nur mit Biobetrieben abgetauscht."@de ;
+    prov:wasDerivedFrom passage:11063851-111c-52f8-abe6-b5f50f994216 ,
+        passage:ea5a8f0a-be52-5f8f-9318-ab5094845913 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:84cf12d7-6c0f-5441-8950-07d58722df92 a eCH-0264:Condition ;
+    schema:name "Neu zum Betrieb hinzukommende Flächen sind der Zertifizierungsstelle als Umstellungsflächen gemeldet."@de ;
+    schema:description "Für neu hinzukommende Flächen gilt eine Umstellungsdauer von zwei Jahren."@de ;
+    prov:wasDerivedFrom passage:9401909d-e7dc-5e57-b68d-ac81d7bf96ea ,
+        passage:15059764-09f8-54bb-8051-26bc6a0bdb4f ,
+        passage:ea5a8f0a-be52-5f8f-9318-ab5094845913 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:06911a46-71d8-5bea-b057-4d9c62bd479c a eCH-0264:Condition ;
+    schema:name "Dem Kontrollverfahren unterstellte Tätigkeiten sind von anderen Tätigkeiten durch einen getrennten Warenfluss und eine separate Buchhaltung abgegrenzt."@de ;
+    prov:wasDerivedFrom passage:3aa626ad-d61e-5467-92b5-e52de2ab24fa ,
+        passage:f98e21f6-db30-5104-b5e8-c06c13e1dc8e ,
+        passage:4ce428cb-82d6-5c43-9a3f-e7e883dc2f9c ,
+        passage:ea5a8f0a-be52-5f8f-9318-ab5094845913 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:52eda960-7dc9-55c2-bf02-d80e536242fb a eCH-0264:Condition ;
+    schema:name "Zugeführter Kompost und zugeführtes Gärgut aus Bioabfällen halten die Schwermetall-Höchstgehalte nach Anhang 2 WBF-Bio-Verordnung ein."@de ;
+    schema:description "Höchstgehalte in mg/kg Trockenmasse: Cadmium 0,7; Kupfer 70; Nickel 25; Blei 45; Zink 200; Quecksilber 0,4; Chrom 70."@de ;
+    prov:wasDerivedFrom passage:8a16179a-a269-568c-994d-a7394fce21b8 ,
+        passage:82771847-544d-5ba8-b168-b0521efb929b ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:39f18894-c3ef-5b32-8d30-ec1878b67921 a eCH-0264:Condition ;
+    schema:name "Substrate für die Pilzproduktion bestehen ausschliesslich aus den Bestandteilen nach Anhang 2 Ziffer 5 WBF-Bio-Verordnung."@de ;
+    schema:description "Nicht biologische Substrate sind bis zu 25 Gewichtsprozent zulässig, wenn biologische nicht verfügbar sind und die Zertifizierungsstelle den Bedarf anerkannt hat."@de ;
+    prov:wasDerivedFrom passage:8a16179a-a269-568c-994d-a7394fce21b8 ,
+        passage:82771847-544d-5ba8-b168-b0521efb929b ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:08319427-7c11-54b4-be70-0b5326fb68db a eCH-0264:Condition ;
+    schema:name "Zur Reinigung und Desinfektion von Stallungen und Einrichtungen sowie zur Beseitigung von Insekten und Parasiten werden nur die Produkte nach Anhang 8 WBF-Bio-Verordnung verwendet."@de ;
+    prov:wasDerivedFrom passage:24af31de-3d7b-5f59-b2a0-d291ccad2a13 ,
+        passage:a7309ef4-6d42-5622-ad75-db34e34cb249 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:c07c3bbd-ff48-5f15-a30b-7e5f5e680570 a eCH-0264:Condition ;
+    schema:name "Kälber, Lämmer und Gitzi werden höchstens bis zum Alter von einer Woche in Einzelboxen gehalten."@de ;
+    prov:wasDerivedFrom passage:efe8384e-87a0-5190-b28b-099a3e4bba05 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:d0d1a65c-61eb-511d-9940-407f6159670f a eCH-0264:Condition ;
+    schema:name "Schweine werden in Gruppen gehalten, ausser während der Deckzeit (höchstens 10 Tage), wenige Tage vor dem Abferkeln und während der Säugeperiode."@de ;
+    prov:wasDerivedFrom passage:174e85bc-c61c-50d3-a676-ee6417dcdc90 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:c1ad1c33-c242-5fac-8e8c-26343370a1b4 a eCH-0264:Condition ;
+    schema:name "Ferkel werden nicht in Flatdecks oder Ferkelkäfigen gehalten."@de ;
+    prov:wasDerivedFrom passage:174e85bc-c61c-50d3-a676-ee6417dcdc90 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:7b5bf2e6-361e-5532-bb4b-aed72bfc21c8 a eCH-0264:Condition ;
+    schema:name "Schweinen stehen Auslaufflächen zum Misten und zum Wühlen zur Verfügung."@de ;
+    prov:wasDerivedFrom passage:174e85bc-c61c-50d3-a676-ee6417dcdc90 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:0754078d-dd60-5f49-9345-d2c088535d5b a eCH-0264:Condition ;
+    schema:name "Schweinen steht pro Tier mindestens die Gesamtfläche aus Stall und Auslauf nach Anhang 6 WBF-Bio-Verordnung zur Verfügung."@de ;
+    schema:description "Mindestens 2,8 m² pro nicht säugende Zuchtsau, 10 m² pro Zuchteber, 1,65 m² pro Mastschwein oder Remonte über 60 kg, 1,10 m² unter 60 kg und 0,80 m² pro abgesetztes Ferkel."@de ;
+    prov:wasDerivedFrom passage:d6cefe2e-5b4c-5f12-9aea-3f44383df889 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:11dd066a-0237-54b4-bd5b-fa769376c22c a eCH-0264:Condition ;
+    schema:name "Die Tagesration der Schweine enthält frisches, getrocknetes oder siliertes Raufutter."@de ;
+    prov:wasDerivedFrom passage:f6823d9c-1b95-58dd-b237-5a4f76be9f10 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:4e0d6844-faf8-5fcc-bf27-6422f02c7c8f a eCH-0264:Condition ;
+    schema:name "Ferkel erhalten während der Säugeperiode täglich Wühlerde oder gleichwertige Produkte."@de ;
+    prov:wasDerivedFrom passage:52ccefca-2e0a-571a-aee0-8f0e4c50cb36 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:b7e72320-3fb4-562a-80e0-436334a2d9a0 a eCH-0264:Condition ;
+    schema:name "Mindestens ein Drittel der begehbaren Bodenfläche im Geflügelstall ist eine feste Konstruktion ohne Spalten oder Gitter und ausreichend mit Streumaterial bedeckt."@de ;
+    prov:wasDerivedFrom passage:3239eee3-8aa6-5134-9aa9-1003363ff353 ,
+        passage:c31f36ce-4b9c-5cf3-8898-3287cd6de843 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:cd4da591-ab51-5e29-953f-ebeb28558d12 a eCH-0264:Condition ;
+    schema:name "Perlhühnern stehen mindestens 20 cm Sitzstangen pro Tier zur Verfügung."@de ;
+    prov:wasDerivedFrom passage:1546cf09-e867-52da-b28c-5caabf9c7e79 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:700435ba-d74e-5ec4-9f0c-935f48f10a26 a eCH-0264:Condition ;
+    schema:name "Jeder Geflügelstall beherbergt höchstens die Tierzahl nach Anhang 5 WBF-Bio-Verordnung, und die Gesamtnutzfläche der Geflügelhäuser für die Fleischerzeugung beträgt je Produktionseinheit höchstens 1600 m²."@de ;
+    schema:description "Zum Beispiel höchstens 2500 Gänse oder Truten pro Stall."@de ;
+    prov:wasDerivedFrom passage:3e40e2f8-39f4-5e0e-ba3c-16eb063e52cb ,
+        passage:80778b30-0050-5651-b30a-6ea9a2ce97fe ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:5456dfd0-34b9-5417-b5de-8827668dc31f a eCH-0264:Condition ;
+    schema:name "Die Besatzdichte im Stall beträgt bei Legehennen höchstens 5 Tiere pro m² und bei Mastgeflügel in festen Ställen höchstens 20 kg Lebendgewicht pro m²."@de ;
+    schema:description "Bei Truten höchstens 30 kg in der 1. bis 6. Lebenswoche und danach 36,5 kg Lebendgewicht pro m²."@de ;
+    prov:wasDerivedFrom passage:5cbb91fd-e448-5929-98bd-5fe40bde6a3e ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:5c03214f-cfec-5432-a932-4fcb0e0a126e a eCH-0264:Condition ;
+    schema:name "Die Weidefläche beträgt mindestens 5 m² pro Legehenne, 10 m² pro Trute und 2 m² pro Mastgeflügel."@de ;
+    schema:description "Bei Truten einschliesslich eines Schattenplatzes von mindestens 1/3 m²."@de ;
+    prov:wasDerivedFrom passage:f6df69e1-0b38-5102-93e4-47c9fd4f11be ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:34f36474-013e-5cff-aed0-9891c4695090 a eCH-0264:Condition ;
+    schema:name "Pro 5 Legehennen steht ein Einzelnest oder pro Tier 100 cm² Nestfläche in Gruppennestern zur Verfügung."@de ;
+    prov:wasDerivedFrom passage:3530fbd3-0017-594a-9fdc-1f9a9a829fca ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:1374b036-eb79-5b2a-b9d5-8acc73c62049 a eCH-0264:Condition ;
+    schema:name "Ab 50 Tieren wird eine Bestandeskontrolle für das Geflügel geführt."@de ;
+    prov:wasDerivedFrom passage:235bef7e-b487-5ebd-ba46-ae41fa6cc006 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:8f6ad38a-efae-51ba-9cc5-7656668ff4d6 a eCH-0264:Condition ;
+    schema:name "Legehennen haben höchstens 16 Stunden Beleuchtung pro Tag und eine ununterbrochene Nachtruhe ohne Kunstlicht von mindestens 8 Stunden."@de ;
+    prov:wasDerivedFrom passage:97be2d6f-f9f3-54ea-a969-5727b5009bf6 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:a88509cb-afd2-587a-9a75-0229be700589 a eCH-0264:Condition ;
+    schema:name "Truten haben im Stall und im Auslauf die Möglichkeit, sich mit Zupfen zu beschäftigen."@de ;
+    prov:wasDerivedFrom passage:fbda4d86-cd14-5315-bfda-db25cace3acd ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:29edd0b6-7816-53de-af3e-0330d134b416 a eCH-0264:Condition ;
+    schema:name "Wassergeflügel hat, wenn es die klimatischen Bedingungen gestatten, stets Zugang zu einem fliessenden Gewässer, einem Teich oder einem See."@de ;
+    prov:wasDerivedFrom passage:f1914f09-e809-5a08-b705-dfe632246caa ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:d54d4e62-efc0-5081-a62c-5de324788d5d a eCH-0264:Condition ;
+    schema:name "Geflügel hat während mindestens eines Drittels seines Lebens Zugang zu Auslaufflächen, soweit die Witterung es erlaubt."@de ;
+    prov:wasDerivedFrom passage:50f9c3db-4d91-5f69-8962-fb87fe758523 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:af27de91-c5e1-5ee2-9993-ebfed092d633 a eCH-0264:Condition ;
+    schema:name "Im Umkreis von 3 km um den Bienenstock besteht die Bienenweide im Wesentlichen aus biologisch oder nach ÖLN bewirtschafteten Kulturen und Wildpflanzen."@de ;
+    prov:wasDerivedFrom passage:f05eb42a-e7b2-56a2-b4de-b1909954e108 ,
+        passage:9dd4a9f6-cee3-54e3-805c-462a1ed1a99a ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:73b746e3-07f0-5fb1-b72f-4f90ec84ea64 a eCH-0264:Condition ;
+    schema:name "Der Zertifizierungsstelle liegt eine Karte mit den Standorten der Bienenstöcke vor."@de ;
+    prov:wasDerivedFrom passage:2b4639a9-1188-5ed1-a56c-42b141f09c16 ,
+        passage:ed722ecf-c031-544e-9df4-adde36864068 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:b10bc8e7-2292-5d00-8459-3a83f97cbfa3 a eCH-0264:Condition ;
+    schema:name "Zu jedem Bienenvolk wird ein Verzeichnis mit Standort, Identifizierung, künstlicher Fütterung und Honigentnahme geführt."@de ;
+    prov:wasDerivedFrom passage:7ff24054-5b4d-56b9-ab8c-64e6bbc69fed ,
+        passage:0e0d998c-627b-57e9-bc96-5d580ed62a54 ,
+        passage:179d04dd-e3f8-5ba5-98cb-423d8da95a76 ,
+        passage:852b430d-2a9b-58c6-a786-bd86c4cb3402 ,
+        passage:495194fc-d851-5931-88f3-c1891c833312 ,
+        passage:307a6fdc-a366-5324-9a62-6079b6e74d36 ,
+        passage:bd669052-59b2-5eab-ab26-67707dd2d482 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:051d67e5-1224-5a11-a544-c9eb19824bb1 a eCH-0264:Condition ;
+    schema:name "Für die künstliche Fütterung wird biologisch erzeugter Honig, oder mit Zustimmung der Zertifizierungsstelle biologischer Zuckersirup oder Futterteig, verwendet."@de ;
+    prov:wasDerivedFrom passage:a014bd13-de45-5a97-a883-6d8215eea150 ,
+        passage:6bb09b26-7a94-502d-9067-623a7f96d21a ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:686f85f9-69d7-5966-ba74-9df81085de03 a eCH-0264:Condition ;
+    schema:name "Künstlich gefüttert wird nur zwischen der letzten Honigernte und 15 Tage vor Beginn der nächsten Tracht."@de ;
+    prov:wasDerivedFrom passage:f44d16d0-5814-5311-baf3-9158b14fe447 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:814ff43a-520f-5059-8786-f21ab65d78ec a eCH-0264:Condition ;
+    schema:name "Bienenvölker werden nur mit zugelassenen Tierarzneimitteln oder mit Ameisen-, Milch-, Essig- oder Oxalsäure, Menthol, Thymol, Eukalyptol und Kampfer behandelt, nicht präventiv mit chemisch-synthetischen allopathischen Mitteln."@de ;
+    prov:wasDerivedFrom passage:440f7920-9aba-56d0-946f-64d68a9e8958 ,
+        passage:c8c9674e-7998-5471-985b-a311ea64800b ,
+        passage:2fff5b40-e57e-5322-9e3d-657b9be45191 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:025f12e7-2376-550a-b09e-cbe6964e2b36 a eCH-0264:Condition ;
+    schema:name "Den Königinnen werden die Flügel nicht beschnitten, ausser für Leistungsprüfungen."@de ;
+    prov:wasDerivedFrom passage:a4dd0de0-02d5-5186-936f-15f61467801e ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:77e6d274-4aac-5f31-afcb-fd7fc5263dde a eCH-0264:Condition ;
+    schema:name "Bienenwachs für neue Rahmen stammt aus biologischen Einheiten."@de ;
+    schema:description "In Absprache mit der Zertifizierungsstelle ist nicht biologisches Wachs zulässig, wenn kein biologisches erhältlich ist."@de ;
+    prov:wasDerivedFrom passage:3d9e0a79-fce9-5c11-b137-e1e65305f627 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:763b57af-ec62-5c9e-8dc9-f651f717a143 a eCH-0264:Condition ;
+    schema:name "Zum Schutz von Rahmen, Bienenstöcken und Waben sowie zur Reinigung und Desinfektion werden nur die Stoffe nach Anhang 1 und 8 WBF-Bio-Verordnung verwendet."@de ;
+    prov:wasDerivedFrom passage:d6374c95-ae80-5027-8018-c823eeac3794 ,
+        passage:9406fc52-b217-5dd2-b254-03045ea93c18 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .
+
+condition:15fa1544-3cae-5224-a9f0-5e59bf6e70d1 a eCH-0264:Condition ;
+    schema:name "Waben mit Brut werden nicht zur Honiggewinnung verwendet."@de ;
+    prov:wasDerivedFrom passage:76afe187-14bb-5b10-86bf-66f7b1c1b3c5 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa .

@@ -645,7 +645,14 @@ inspectionpoint:a24d8f69-684c-5627-807c-d76a2a98f0fb a eCH-0264:InspectionPoint 
         schema:name "08.01_2021, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:dddae68f-5fef-56b1-9931-30098cadcafe .
+    schema:isPartOf checklist:dddae68f-5fef-56b1-9931-30098cadcafe ;
+    eCH-0264:checks condition:e3835f0e-3756-5d35-8d5b-54f95de411a2 ,
+        condition:d634a612-fb14-5053-ac1b-5e6683099c1d ,
+        condition:6460861c-c0ea-59b7-aedb-1b71625bfd3c ,
+        condition:ed54f59b-4b03-57d3-b6e6-e465ea718d8e ,
+        condition:d2a2c3c9-429c-568e-b58a-0a0df2483037 ,
+        condition:0ec4a9b3-7d33-562c-b945-f6c37e232b27 ,
+        condition:cc6b9e83-e3d6-5e54-8999-3e539ce7eddf .
 
 inspectionpoint:da8fadc2-4adb-50ca-b50c-b2488b040b17 a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung mit schwachen Konsequenzen"@de,
@@ -668,7 +675,10 @@ inspectionpoint:da8fadc2-4adb-50ca-b50c-b2488b040b17 a eCH-0264:InspectionPoint 
     ] ;
     schema:position 2 ;
     schema:isPartOf checklist:dddae68f-5fef-56b1-9931-30098cadcafe ,
-        checklist:d0760b1f-acfe-547d-b5ea-67edf0821b17 .
+        checklist:d0760b1f-acfe-547d-b5ea-67edf0821b17 ;
+    eCH-0264:checks condition:ce4dc4d2-c01e-5b92-b8d5-29c149c6e03f ,
+        condition:d19b19af-c2dc-5231-88e5-3c7b07d82ae7 ,
+        condition:e57065be-bdc9-52e4-9b74-a4a50f366044 .
 
 inspectionpoint:c0d9dd40-eb41-5377-873a-a5474f030176 a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung mit starken Konsequenzen"@de,
@@ -705,7 +715,9 @@ inspectionpoint:c0d9dd40-eb41-5377-873a-a5474f030176 a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:dddae68f-5fef-56b1-9931-30098cadcafe ,
         checklist:1043b602-1c20-574d-8641-73733a5c5456 ,
         checklist:e3a9fbd3-76d6-5487-9bc4-a6d04833098b ,
-        checklist:49366caf-39e3-5042-b684-90b402c8f698 .
+        checklist:49366caf-39e3-5042-b684-90b402c8f698 ;
+    eCH-0264:checks condition:aa91a75e-e109-5076-baf9-a504c2d4fe37 ,
+        condition:476149d9-6302-55d0-bb21-d5238c54b858 .
 
 inspectionpoint:1a22be2b-9f9f-5781-a6cc-f9e41857c390 a eCH-0264:InspectionPoint ;
     schema:name "Voraussetzungen und Auflagen"@de,
@@ -721,7 +733,13 @@ inspectionpoint:1a22be2b-9f9f-5781-a6cc-f9e41857c390 a eCH-0264:InspectionPoint 
         schema:name "08.02_2021, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:d0760b1f-acfe-547d-b5ea-67edf0821b17 .
+    schema:isPartOf checklist:d0760b1f-acfe-547d-b5ea-67edf0821b17 ;
+    eCH-0264:checks condition:e3835f0e-3756-5d35-8d5b-54f95de411a2 ,
+        condition:d634a612-fb14-5053-ac1b-5e6683099c1d ,
+        condition:6460861c-c0ea-59b7-aedb-1b71625bfd3c ,
+        condition:ed54f59b-4b03-57d3-b6e6-e465ea718d8e ,
+        condition:d2a2c3c9-429c-568e-b58a-0a0df2483037 ,
+        condition:0ec4a9b3-7d33-562c-b945-f6c37e232b27 .
 
 inspectionpoint:3ce041fb-ea15-56d7-ba8e-77135d2fe013 a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung mit starken Konsequenzen"@de,
@@ -737,7 +755,9 @@ inspectionpoint:3ce041fb-ea15-56d7-ba8e-77135d2fe013 a eCH-0264:InspectionPoint 
         schema:name "08.02_2021, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:d0760b1f-acfe-547d-b5ea-67edf0821b17 .
+    schema:isPartOf checklist:d0760b1f-acfe-547d-b5ea-67edf0821b17 ;
+    eCH-0264:checks condition:ca7b39f5-9cf0-556f-9993-79ba2140820a ,
+        condition:476149d9-6302-55d0-bb21-d5238c54b858 .
 
 inspectionpoint:bce222f8-0cc6-5687-9511-fc6d24422b14 a eCH-0264:InspectionPoint ;
     schema:name "Voraussetzungen und Auflagen"@de,
@@ -753,7 +773,13 @@ inspectionpoint:bce222f8-0cc6-5687-9511-fc6d24422b14 a eCH-0264:InspectionPoint 
         schema:name "08.03_2021, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:a20ab313-c98a-59ae-b63f-b8d8be216c61 .
+    schema:isPartOf checklist:a20ab313-c98a-59ae-b63f-b8d8be216c61 ;
+    eCH-0264:checks condition:e3835f0e-3756-5d35-8d5b-54f95de411a2 ,
+        condition:d634a612-fb14-5053-ac1b-5e6683099c1d ,
+        condition:6460861c-c0ea-59b7-aedb-1b71625bfd3c ,
+        condition:ed54f59b-4b03-57d3-b6e6-e465ea718d8e ,
+        condition:d2a2c3c9-429c-568e-b58a-0a0df2483037 ,
+        condition:75a1a076-d67d-5a7f-98a1-8604f9b5b39a .
 
 inspectionpoint:c6bc87bc-cdcf-5154-ad8e-178582b6ecf6 a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung mit schwachen Konsequenzen"@de,
@@ -776,7 +802,9 @@ inspectionpoint:c6bc87bc-cdcf-5154-ad8e-178582b6ecf6 a eCH-0264:InspectionPoint 
     ] ;
     schema:position 2 ;
     schema:isPartOf checklist:a20ab313-c98a-59ae-b63f-b8d8be216c61 ,
-        checklist:628b4fbf-dfc8-5c61-953a-e8957f8af0dc .
+        checklist:628b4fbf-dfc8-5c61-953a-e8957f8af0dc ;
+    eCH-0264:checks condition:f4fface2-ddff-5f2e-a372-0d45aff8dfe1 ,
+        condition:bce6e61c-d8cb-5add-a5ef-1aca6a5ef2e7 .
 
 inspectionpoint:e2635233-5444-5800-b96a-8584d5a8a5af a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung mit starken Konsequenzen"@de,
@@ -792,7 +820,9 @@ inspectionpoint:e2635233-5444-5800-b96a-8584d5a8a5af a eCH-0264:InspectionPoint 
         schema:name "08.03_2021, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:a20ab313-c98a-59ae-b63f-b8d8be216c61 .
+    schema:isPartOf checklist:a20ab313-c98a-59ae-b63f-b8d8be216c61 ;
+    eCH-0264:checks condition:407ed44c-a80a-5406-af5a-2d048a461647 ,
+        condition:476149d9-6302-55d0-bb21-d5238c54b858 .
 
 inspectionpoint:8fc041cd-ebd1-567d-8073-5bd88dab29c2 a eCH-0264:InspectionPoint ;
     schema:name "Voraussetzungen und Auflagen"@de,
@@ -808,7 +838,14 @@ inspectionpoint:8fc041cd-ebd1-567d-8073-5bd88dab29c2 a eCH-0264:InspectionPoint 
         schema:name "08.04_2021, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:628b4fbf-dfc8-5c61-953a-e8957f8af0dc .
+    schema:isPartOf checklist:628b4fbf-dfc8-5c61-953a-e8957f8af0dc ;
+    eCH-0264:checks condition:e3835f0e-3756-5d35-8d5b-54f95de411a2 ,
+        condition:d634a612-fb14-5053-ac1b-5e6683099c1d ,
+        condition:6460861c-c0ea-59b7-aedb-1b71625bfd3c ,
+        condition:ed54f59b-4b03-57d3-b6e6-e465ea718d8e ,
+        condition:d2a2c3c9-429c-568e-b58a-0a0df2483037 ,
+        condition:cb2d5e08-6d4a-52f1-a8aa-cec07a983324 ,
+        condition:75a1a076-d67d-5a7f-98a1-8604f9b5b39a .
 
 inspectionpoint:87d3d334-004d-597f-94d8-bc07316b6cdb a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung mit starken Konsequenzen"@de,
@@ -824,7 +861,9 @@ inspectionpoint:87d3d334-004d-597f-94d8-bc07316b6cdb a eCH-0264:InspectionPoint 
         schema:name "08.04_2021, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:628b4fbf-dfc8-5c61-953a-e8957f8af0dc .
+    schema:isPartOf checklist:628b4fbf-dfc8-5c61-953a-e8957f8af0dc ;
+    eCH-0264:checks condition:ee2b6acd-de7c-5749-992c-ec81693e3f63 ,
+        condition:476149d9-6302-55d0-bb21-d5238c54b858 .
 
 inspectionpoint:d375240d-f2bf-5fd5-82a5-421e52da0c36 a eCH-0264:InspectionPoint ;
     schema:name "Voraussetzungen und Auflagen"@de,
@@ -840,7 +879,12 @@ inspectionpoint:d375240d-f2bf-5fd5-82a5-421e52da0c36 a eCH-0264:InspectionPoint 
         schema:name "08.05_2021, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:dcc61665-f57e-51f4-8298-90736033ff54 .
+    schema:isPartOf checklist:dcc61665-f57e-51f4-8298-90736033ff54 ;
+    eCH-0264:checks condition:e3835f0e-3756-5d35-8d5b-54f95de411a2 ,
+        condition:d634a612-fb14-5053-ac1b-5e6683099c1d ,
+        condition:6460861c-c0ea-59b7-aedb-1b71625bfd3c ,
+        condition:ed54f59b-4b03-57d3-b6e6-e465ea718d8e ,
+        condition:d2a2c3c9-429c-568e-b58a-0a0df2483037 .
 
 inspectionpoint:118460b1-b1fa-5401-994f-f4a2864d6e4d a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung mit schwachen Konsequenzen"@de,
@@ -856,7 +900,8 @@ inspectionpoint:118460b1-b1fa-5401-994f-f4a2864d6e4d a eCH-0264:InspectionPoint 
         schema:name "08.05_2021, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:dcc61665-f57e-51f4-8298-90736033ff54 .
+    schema:isPartOf checklist:dcc61665-f57e-51f4-8298-90736033ff54 ;
+    eCH-0264:checks condition:c8007657-b867-562d-92b5-74e716dede81 .
 
 inspectionpoint:1ab6f895-ee65-5610-91fd-90750456826c a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung mit starken Konsequenzen"@de,
@@ -908,7 +953,13 @@ inspectionpoint:442d12af-8465-5bfb-a707-00da5a554cb9 a eCH-0264:InspectionPoint 
         schema:name "08.06_2021, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:80f7b26f-d485-594b-bc50-301361adb3b8 .
+    schema:isPartOf checklist:80f7b26f-d485-594b-bc50-301361adb3b8 ;
+    eCH-0264:checks condition:e3835f0e-3756-5d35-8d5b-54f95de411a2 ,
+        condition:d634a612-fb14-5053-ac1b-5e6683099c1d ,
+        condition:6460861c-c0ea-59b7-aedb-1b71625bfd3c ,
+        condition:ed54f59b-4b03-57d3-b6e6-e465ea718d8e ,
+        condition:d2a2c3c9-429c-568e-b58a-0a0df2483037 ,
+        condition:9e47c237-9f89-5da9-8e76-ed0ac82d4060 .
 
 inspectionpoint:47893f66-e0b6-5be3-bc48-15179b2e0cbd a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung mit schwachen Konsequenzen"@de,
@@ -924,7 +975,11 @@ inspectionpoint:47893f66-e0b6-5be3-bc48-15179b2e0cbd a eCH-0264:InspectionPoint 
         schema:name "08.06_2021, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:80f7b26f-d485-594b-bc50-301361adb3b8 .
+    schema:isPartOf checklist:80f7b26f-d485-594b-bc50-301361adb3b8 ;
+    eCH-0264:checks condition:8248ccb9-5fbf-51a2-a638-b552fc51f532 ,
+        condition:96e130b6-aabf-538f-8816-4f76f1b15aca ,
+        condition:d19b19af-c2dc-5231-88e5-3c7b07d82ae7 ,
+        condition:e57065be-bdc9-52e4-9b74-a4a50f366044 .
 
 inspectionpoint:1acb80c0-9752-5dca-abf7-bbc2ea6201ef a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung mit starken Konsequenzen"@de,
@@ -940,7 +995,9 @@ inspectionpoint:1acb80c0-9752-5dca-abf7-bbc2ea6201ef a eCH-0264:InspectionPoint 
         schema:name "08.06_2021, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:80f7b26f-d485-594b-bc50-301361adb3b8 .
+    schema:isPartOf checklist:80f7b26f-d485-594b-bc50-301361adb3b8 ;
+    eCH-0264:checks condition:aa91a75e-e109-5076-baf9-a504c2d4fe37 ,
+        condition:476149d9-6302-55d0-bb21-d5238c54b858 .
 
 inspectionpoint:0ea350c1-6929-5157-9eaa-86d3f662af11 a eCH-0264:InspectionPoint ;
     schema:name "Voraussetzungen und Auflagen"@de,
@@ -956,7 +1013,13 @@ inspectionpoint:0ea350c1-6929-5157-9eaa-86d3f662af11 a eCH-0264:InspectionPoint 
         schema:name "08.07_2021, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:e6a3fa97-f380-5b11-b4e6-a960725dae7f .
+    schema:isPartOf checklist:e6a3fa97-f380-5b11-b4e6-a960725dae7f ;
+    eCH-0264:checks condition:e3835f0e-3756-5d35-8d5b-54f95de411a2 ,
+        condition:d634a612-fb14-5053-ac1b-5e6683099c1d ,
+        condition:6460861c-c0ea-59b7-aedb-1b71625bfd3c ,
+        condition:ed54f59b-4b03-57d3-b6e6-e465ea718d8e ,
+        condition:d2a2c3c9-429c-568e-b58a-0a0df2483037 ,
+        condition:1344d6d5-df53-5597-8cbd-5061ed066e9d .
 
 inspectionpoint:330b64a9-44e9-51ff-8645-61fd10753694 a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung mit schwachen Konsequenzen"@de,
@@ -972,7 +1035,10 @@ inspectionpoint:330b64a9-44e9-51ff-8645-61fd10753694 a eCH-0264:InspectionPoint 
         schema:name "08.07_2021, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:e6a3fa97-f380-5b11-b4e6-a960725dae7f .
+    schema:isPartOf checklist:e6a3fa97-f380-5b11-b4e6-a960725dae7f ;
+    eCH-0264:checks condition:ce4dc4d2-c01e-5b92-b8d5-29c149c6e03f ,
+        condition:f15648c3-4ca5-5f54-8e39-497cceb78de7 ,
+        condition:bce6e61c-d8cb-5add-a5ef-1aca6a5ef2e7 .
 
 inspectionpoint:f68b2640-6d96-5b34-802d-1d6a059e09e6 a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung mit starken Konsequenzen"@de,
@@ -988,7 +1054,9 @@ inspectionpoint:f68b2640-6d96-5b34-802d-1d6a059e09e6 a eCH-0264:InspectionPoint 
         schema:name "08.07_2021, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:e6a3fa97-f380-5b11-b4e6-a960725dae7f .
+    schema:isPartOf checklist:e6a3fa97-f380-5b11-b4e6-a960725dae7f ;
+    eCH-0264:checks condition:407ed44c-a80a-5406-af5a-2d048a461647 ,
+        condition:476149d9-6302-55d0-bb21-d5238c54b858 .
 
 inspectionpoint:7b5c654f-307e-586e-9520-0be8e970eafb a eCH-0264:InspectionPoint ;
     schema:name "Voraussetzungen und Auflagen"@de,
@@ -1004,7 +1072,12 @@ inspectionpoint:7b5c654f-307e-586e-9520-0be8e970eafb a eCH-0264:InspectionPoint 
         schema:name "08.08_2021, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:1043b602-1c20-574d-8641-73733a5c5456 .
+    schema:isPartOf checklist:1043b602-1c20-574d-8641-73733a5c5456 ;
+    eCH-0264:checks condition:6460861c-c0ea-59b7-aedb-1b71625bfd3c ,
+        condition:ed54f59b-4b03-57d3-b6e6-e465ea718d8e ,
+        condition:d2a2c3c9-429c-568e-b58a-0a0df2483037 ,
+        condition:d1ddaf56-1d51-5d10-8a54-ec3dcbfa011d ,
+        condition:ee845486-40f2-5f2e-974e-c6f5bc4f19f4 .
 
 inspectionpoint:2cccff24-f99e-5e1f-a1ef-c189171e1857 a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung mit schwachen Konsequenzen"@de,
@@ -1020,7 +1093,8 @@ inspectionpoint:2cccff24-f99e-5e1f-a1ef-c189171e1857 a eCH-0264:InspectionPoint 
         schema:name "08.08_2021, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:1043b602-1c20-574d-8641-73733a5c5456 .
+    schema:isPartOf checklist:1043b602-1c20-574d-8641-73733a5c5456 ;
+    eCH-0264:checks condition:85f11ab5-53eb-50d4-84e7-188ba8d8b750 .
 
 inspectionpoint:81ab12c0-b432-58dc-bd64-d3728c64f152 a eCH-0264:InspectionPoint ;
     schema:name "Voraussetzungen und Auflagen"@de,
@@ -1036,7 +1110,13 @@ inspectionpoint:81ab12c0-b432-58dc-bd64-d3728c64f152 a eCH-0264:InspectionPoint 
         schema:name "08.09_2021, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:e3a9fbd3-76d6-5487-9bc4-a6d04833098b .
+    schema:isPartOf checklist:e3a9fbd3-76d6-5487-9bc4-a6d04833098b ;
+    eCH-0264:checks condition:6460861c-c0ea-59b7-aedb-1b71625bfd3c ,
+        condition:ed54f59b-4b03-57d3-b6e6-e465ea718d8e ,
+        condition:d2a2c3c9-429c-568e-b58a-0a0df2483037 ,
+        condition:d1ddaf56-1d51-5d10-8a54-ec3dcbfa011d ,
+        condition:42fa183b-1e57-586d-8789-0b1f6f5f505a ,
+        condition:b2491c8d-6403-51ae-ad84-5200b3eafc4b .
 
 inspectionpoint:6d2451ce-e71f-5891-90f5-dda1a12fe310 a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung mit schwachen Konsequenzen"@de,
@@ -1052,7 +1132,8 @@ inspectionpoint:6d2451ce-e71f-5891-90f5-dda1a12fe310 a eCH-0264:InspectionPoint 
         schema:name "08.09_2021, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:e3a9fbd3-76d6-5487-9bc4-a6d04833098b .
+    schema:isPartOf checklist:e3a9fbd3-76d6-5487-9bc4-a6d04833098b ;
+    eCH-0264:checks condition:4b719346-64ec-5a24-8937-3f715095252a .
 
 inspectionpoint:31942e67-a41b-5abb-9066-f624c69d3525 a eCH-0264:InspectionPoint ;
     schema:name "Voraussetzungen und Auflagen"@de,
@@ -1068,7 +1149,12 @@ inspectionpoint:31942e67-a41b-5abb-9066-f624c69d3525 a eCH-0264:InspectionPoint 
         schema:name "08.10_2021, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:331b7b3e-e39b-5e16-8711-4197a8195da6 .
+    schema:isPartOf checklist:331b7b3e-e39b-5e16-8711-4197a8195da6 ;
+    eCH-0264:checks condition:6460861c-c0ea-59b7-aedb-1b71625bfd3c ,
+        condition:ed54f59b-4b03-57d3-b6e6-e465ea718d8e ,
+        condition:d2a2c3c9-429c-568e-b58a-0a0df2483037 ,
+        condition:4c6cec50-5567-5cf5-85b7-2ef406b0160d ,
+        condition:c9b6e08f-4f78-59d1-b626-e364f15b238c .
 
 inspectionpoint:e5e147f9-ffc9-5fde-b6bf-cf4b3ebd66d4 a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung mit schwachen Konsequenzen"@de,
@@ -1084,7 +1170,8 @@ inspectionpoint:e5e147f9-ffc9-5fde-b6bf-cf4b3ebd66d4 a eCH-0264:InspectionPoint 
         schema:name "08.10_2021, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:331b7b3e-e39b-5e16-8711-4197a8195da6 .
+    schema:isPartOf checklist:331b7b3e-e39b-5e16-8711-4197a8195da6 ;
+    eCH-0264:checks condition:e0510dee-a805-5f98-9d33-065b4bec5d40 .
 
 inspectionpoint:c3ba2917-be4a-50c1-a964-e6a9a0c2336a a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung mit starken Konsequenzen"@de,
@@ -1100,7 +1187,9 @@ inspectionpoint:c3ba2917-be4a-50c1-a964-e6a9a0c2336a a eCH-0264:InspectionPoint 
         schema:name "08.10_2021, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:331b7b3e-e39b-5e16-8711-4197a8195da6 .
+    schema:isPartOf checklist:331b7b3e-e39b-5e16-8711-4197a8195da6 ;
+    eCH-0264:checks condition:5c93d897-ae39-58ad-9510-c060a994e7f5 ,
+        condition:476149d9-6302-55d0-bb21-d5238c54b858 .
 
 inspectionpoint:29528794-39e0-5c69-8954-0d73fa607523 a eCH-0264:InspectionPoint ;
     schema:name "Voraussetzungen und Auflagen"@de,
@@ -1116,7 +1205,13 @@ inspectionpoint:29528794-39e0-5c69-8954-0d73fa607523 a eCH-0264:InspectionPoint 
         schema:name "08.11_2021, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:49366caf-39e3-5042-b684-90b402c8f698 .
+    schema:isPartOf checklist:49366caf-39e3-5042-b684-90b402c8f698 ;
+    eCH-0264:checks condition:6460861c-c0ea-59b7-aedb-1b71625bfd3c ,
+        condition:ed54f59b-4b03-57d3-b6e6-e465ea718d8e ,
+        condition:d2a2c3c9-429c-568e-b58a-0a0df2483037 ,
+        condition:d1c0e615-34f5-51b5-b212-64b7d82e6332 ,
+        condition:1f30bb1d-d7b7-5a9c-8b94-1225d8c6ccd2 ,
+        condition:d1ddaf56-1d51-5d10-8a54-ec3dcbfa011d .
 
 inspectionpoint:da30eafb-0ffc-5aca-a579-2e441e987039 a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung mit schwachen Konsequenzen"@de,
@@ -1132,7 +1227,8 @@ inspectionpoint:da30eafb-0ffc-5aca-a579-2e441e987039 a eCH-0264:InspectionPoint 
         schema:name "08.11_2021, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:49366caf-39e3-5042-b684-90b402c8f698 .
+    schema:isPartOf checklist:49366caf-39e3-5042-b684-90b402c8f698 ;
+    eCH-0264:checks condition:62a8488b-7edc-542c-947c-985b896536fd .
 
 inspectionpoint:64080176-b26f-5253-b4fd-0acfdc334c29 a eCH-0264:InspectionPoint ;
     schema:name "Voraussetzungen und Auflagen"@de,
@@ -1148,7 +1244,14 @@ inspectionpoint:64080176-b26f-5253-b4fd-0acfdc334c29 a eCH-0264:InspectionPoint 
         schema:name "08.12_2021, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:1f0043a6-beb6-56b6-a275-c7e76dd4c69a .
+    schema:isPartOf checklist:1f0043a6-beb6-56b6-a275-c7e76dd4c69a ;
+    eCH-0264:checks condition:60412f9d-6fec-59ec-bc44-d23ac4e8cb94 ,
+        condition:214d0be1-ea98-5550-bab1-007b2c59fbba ,
+        condition:db7b66d4-51e7-59ad-9102-9380bc7e6728 ,
+        condition:84884f00-bccf-5f4d-91de-ce7cc22a4561 ,
+        condition:3c14f46a-38c2-5fab-b765-9d6bc1d495d2 ,
+        condition:fa9496b3-204f-580a-83c4-5c8492f04b36 ,
+        condition:fafa246b-4372-5f5e-8868-e3d9d5a3e634 .
 
 inspectionpoint:f71ab5cf-91ec-5bd3-9662-cf829f851d00 a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung mit schwachen Konsequenzen"@de,
@@ -1164,7 +1267,8 @@ inspectionpoint:f71ab5cf-91ec-5bd3-9662-cf829f851d00 a eCH-0264:InspectionPoint 
         schema:name "08.12_2021, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:1f0043a6-beb6-56b6-a275-c7e76dd4c69a .
+    schema:isPartOf checklist:1f0043a6-beb6-56b6-a275-c7e76dd4c69a ;
+    eCH-0264:checks condition:f6d788e8-4582-5949-981a-d2ea8edd7e0d .
 
 inspectionpoint:e7079018-f642-5508-88de-61a049046819 a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung mit starken Konsequenzen"@de,
@@ -1180,7 +1284,9 @@ inspectionpoint:e7079018-f642-5508-88de-61a049046819 a eCH-0264:InspectionPoint 
         schema:name "08.12_2021, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:1f0043a6-beb6-56b6-a275-c7e76dd4c69a .
+    schema:isPartOf checklist:1f0043a6-beb6-56b6-a275-c7e76dd4c69a ;
+    eCH-0264:checks condition:3f1ef096-dada-5f51-8bcc-db6c6134229c ,
+        condition:c1a30081-c028-58c6-ae54-df226065d1dc .
 
 inspectionpoint:66fcd9d0-d585-57ad-bb59-5102e74b1a42 a eCH-0264:InspectionPoint ;
     schema:name "Voraussetzungen und Auflagen"@de,
@@ -1196,7 +1302,8 @@ inspectionpoint:66fcd9d0-d585-57ad-bb59-5102e74b1a42 a eCH-0264:InspectionPoint 
         schema:name "08.13_2021, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:3e487087-9bbe-52f5-b668-6f46ae2899fb .
+    schema:isPartOf checklist:3e487087-9bbe-52f5-b668-6f46ae2899fb ;
+    eCH-0264:checks condition:fc67f076-cfed-555d-a3b6-ec127b75ca2f .
 
 inspectionpoint:f2e1ee9a-01d6-5224-b558-098ca762e57e a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung mit starken Konsequenzen"@de,
@@ -1212,7 +1319,8 @@ inspectionpoint:f2e1ee9a-01d6-5224-b558-098ca762e57e a eCH-0264:InspectionPoint 
         schema:name "08.13_2021, 03"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:3e487087-9bbe-52f5-b668-6f46ae2899fb .
+    schema:isPartOf checklist:3e487087-9bbe-52f5-b668-6f46ae2899fb ;
+    eCH-0264:checks condition:aa51e8bc-0b3e-5de4-8aa7-2c2166fb303a .
 
 inspectionpoint:f24f1351-bb98-566a-b882-d96bd694ecfd a eCH-0264:InspectionPoint ;
     schema:name "Voraussetzungen und Auflagen"@de,
@@ -1228,7 +1336,12 @@ inspectionpoint:f24f1351-bb98-566a-b882-d96bd694ecfd a eCH-0264:InspectionPoint 
         schema:name "08.14_2021, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:7c079d15-112a-5da2-aa53-02922e8ad038 .
+    schema:isPartOf checklist:7c079d15-112a-5da2-aa53-02922e8ad038 ;
+    eCH-0264:checks condition:ed54f59b-4b03-57d3-b6e6-e465ea718d8e ,
+        condition:6460861c-c0ea-59b7-aedb-1b71625bfd3c ,
+        condition:d2a2c3c9-429c-568e-b58a-0a0df2483037 ,
+        condition:62508f9d-d878-51f3-a1ba-471f1496d287 ,
+        condition:83332d46-62ea-5b66-8bd1-e5e2c1e5d136 .
 
 inspectionpoint:7b2b2d6c-a669-57cd-9ff9-95b5e63123b3 a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung mit schwachen Konsequenzen"@de,
@@ -1244,7 +1357,9 @@ inspectionpoint:7b2b2d6c-a669-57cd-9ff9-95b5e63123b3 a eCH-0264:InspectionPoint 
         schema:name "08.14_2021, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:7c079d15-112a-5da2-aa53-02922e8ad038 .
+    schema:isPartOf checklist:7c079d15-112a-5da2-aa53-02922e8ad038 ;
+    eCH-0264:checks condition:c8a53ab2-5407-5445-b6f4-76ba0be40888 ,
+        condition:bc9aa85b-23ca-5056-a127-643f7f150749 .
 
 inspectionpoint:08a4f206-5c85-5395-8ba1-0263b29abf9a a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung mit starken Konsequenzen"@de,
@@ -1260,7 +1375,9 @@ inspectionpoint:08a4f206-5c85-5395-8ba1-0263b29abf9a a eCH-0264:InspectionPoint 
         schema:name "08.14_2021, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:7c079d15-112a-5da2-aa53-02922e8ad038 .
+    schema:isPartOf checklist:7c079d15-112a-5da2-aa53-02922e8ad038 ;
+    eCH-0264:checks condition:96c77e51-ab2e-5a63-98f5-38497f028c66 ,
+        condition:3f835a50-2dc6-575f-8252-2f47c23edf11 .
 
 inspectionpoint:a97e8800-09da-571f-b74e-223725a1d2d9 a eCH-0264:InspectionPoint ;
     schema:name "Auflagen und Bewirtschaftung gemäss spezifischen Anforderungen"@de,
@@ -1276,7 +1393,8 @@ inspectionpoint:a97e8800-09da-571f-b74e-223725a1d2d9 a eCH-0264:InspectionPoint 
         schema:name "08.15_2021, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:20f5de51-0715-5cc7-9cb9-1f13d4d0dbfe .
+    schema:isPartOf checklist:20f5de51-0715-5cc7-9cb9-1f13d4d0dbfe ;
+    eCH-0264:checks condition:717f61ca-f0fb-5181-aefc-c440e9cb6d08 .
 
 inspectionpoint:5ce7b3f4-ad3a-5c01-aa89-5cc4fa18eafb a eCH-0264:InspectionPoint ;
     schema:name "Anforderungen Qualitätsstufe I eingehalten"@de,
@@ -1341,7 +1459,14 @@ inspectionpoint:5ce7b3f4-ad3a-5c01-aa89-5cc4fa18eafb a eCH-0264:InspectionPoint 
         checklist:adb0ddc1-c9e3-5c2d-9800-ce7cf19cea2c ,
         checklist:28f75ee5-6a3b-5d0c-b8b3-3026c5a40dee ,
         checklist:1a6d3108-b094-5a64-9aa4-439e5e1cd60b ,
-        checklist:951a5bdb-3174-5472-a41e-57a5d74cf27d .
+        checklist:951a5bdb-3174-5472-a41e-57a5d74cf27d ;
+    eCH-0264:checks condition:aa91a75e-e109-5076-baf9-a504c2d4fe37 ,
+        condition:476149d9-6302-55d0-bb21-d5238c54b858 ,
+        condition:ed54f59b-4b03-57d3-b6e6-e465ea718d8e ,
+        condition:e3835f0e-3756-5d35-8d5b-54f95de411a2 ,
+        condition:d634a612-fb14-5053-ac1b-5e6683099c1d ,
+        condition:6460861c-c0ea-59b7-aedb-1b71625bfd3c ,
+        condition:d2a2c3c9-429c-568e-b58a-0a0df2483037 .
 
 inspectionpoint:b60b9d08-e586-51d8-b9e1-a087cb23ee7e a eCH-0264:InspectionPoint ;
     schema:name "Mähaufbereiter"@de,
@@ -1385,7 +1510,8 @@ inspectionpoint:b60b9d08-e586-51d8-b9e1-a087cb23ee7e a eCH-0264:InspectionPoint 
         checklist:11e7f895-e49c-5be8-9386-b766377de264 ,
         checklist:91ebdd10-198f-50f8-9e6f-bf15e35aacb2 ,
         checklist:b0eccbde-a3a5-5def-b5bd-3dfc62ef02b1 ,
-        checklist:adb0ddc1-c9e3-5c2d-9800-ce7cf19cea2c .
+        checklist:adb0ddc1-c9e3-5c2d-9800-ce7cf19cea2c ;
+    eCH-0264:checks condition:d8523c6a-2895-50a6-a925-5ecde03e820e .
 
 inspectionpoint:87056011-b62d-57cc-b8b8-4d18ef82d68f a eCH-0264:InspectionPoint ;
     schema:name "Biodiversität fördernde Strukturen vorhanden"@de,
@@ -1408,7 +1534,8 @@ inspectionpoint:87056011-b62d-57cc-b8b8-4d18ef82d68f a eCH-0264:InspectionPoint 
     ] ;
     schema:position 2 ;
     schema:isPartOf checklist:91ebdd10-198f-50f8-9e6f-bf15e35aacb2 ,
-        checklist:b0eccbde-a3a5-5def-b5bd-3dfc62ef02b1 .
+        checklist:b0eccbde-a3a5-5def-b5bd-3dfc62ef02b1 ;
+    eCH-0264:checks condition:fae2e672-8800-5c99-be65-6188d0e40053 .
 
 inspectionpoint:2f67f918-cd1a-581e-95d3-9822e2484185 a eCH-0264:InspectionPoint ;
     schema:name "Nur einheimische Strauch- und Baumarten vorhanden"@de,
@@ -1424,7 +1551,8 @@ inspectionpoint:2f67f918-cd1a-581e-95d3-9822e2484185 a eCH-0264:InspectionPoint 
         schema:name "08.22_2017, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:28f75ee5-6a3b-5d0c-b8b3-3026c5a40dee .
+    schema:isPartOf checklist:28f75ee5-6a3b-5d0c-b8b3-3026c5a40dee ;
+    eCH-0264:checks condition:c90c7875-c58d-5d2d-a095-2fde83271499 .
 
 inspectionpoint:28d90ae2-d41e-5d2e-b661-fab61e153b74 a eCH-0264:InspectionPoint ;
     schema:name "Min. 5 versch. einheimische Strauch- und Baumarten pro 10 Laufmeter"@de,
@@ -1440,7 +1568,8 @@ inspectionpoint:28d90ae2-d41e-5d2e-b661-fab61e153b74 a eCH-0264:InspectionPoint 
         schema:name "08.22_2017, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:28f75ee5-6a3b-5d0c-b8b3-3026c5a40dee .
+    schema:isPartOf checklist:28f75ee5-6a3b-5d0c-b8b3-3026c5a40dee ;
+    eCH-0264:checks condition:360c1035-5958-5f89-98a2-ea48f7fe9d71 .
 
 inspectionpoint:cbdbcb64-03a4-55cb-ac3a-26565eb60a9f a eCH-0264:InspectionPoint ;
     schema:name "Min. 20% Dornenarten in Strauchschicht oder 1 Baum pro 30 Laufmeter"@de,
@@ -1456,7 +1585,8 @@ inspectionpoint:cbdbcb64-03a4-55cb-ac3a-26565eb60a9f a eCH-0264:InspectionPoint 
         schema:name "08.22_2017, 04"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:28f75ee5-6a3b-5d0c-b8b3-3026c5a40dee .
+    schema:isPartOf checklist:28f75ee5-6a3b-5d0c-b8b3-3026c5a40dee ;
+    eCH-0264:checks condition:53bcdcc6-9c2e-597a-b9f2-375c781d5817 .
 
 inspectionpoint:6b576fb0-e4d0-5f22-83fa-b63d7898c565 a eCH-0264:InspectionPoint ;
     schema:name "Breite exkl. Krautsaum min. 2m"@de,
@@ -1472,7 +1602,8 @@ inspectionpoint:6b576fb0-e4d0-5f22-83fa-b63d7898c565 a eCH-0264:InspectionPoint 
         schema:name "08.22_2017, 05"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:28f75ee5-6a3b-5d0c-b8b3-3026c5a40dee .
+    schema:isPartOf checklist:28f75ee5-6a3b-5d0c-b8b3-3026c5a40dee ;
+    eCH-0264:checks condition:b69cbfd1-3332-52d6-bf49-1518e62ad842 .
 
 inspectionpoint:12771a4d-d374-5dc7-9c34-423f584b3fa5 a eCH-0264:InspectionPoint ;
     schema:name "Max. 2 Schnitte im Krautsaum."@de,
@@ -1488,7 +1619,8 @@ inspectionpoint:12771a4d-d374-5dc7-9c34-423f584b3fa5 a eCH-0264:InspectionPoint 
         schema:name "08.22_2017, 06"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:28f75ee5-6a3b-5d0c-b8b3-3026c5a40dee .
+    schema:isPartOf checklist:28f75ee5-6a3b-5d0c-b8b3-3026c5a40dee ;
+    eCH-0264:checks condition:8626c124-cdca-52d3-bd8a-865038b799f7 .
 
 inspectionpoint:0712a455-d8f7-5f4f-9868-bbe5c7abde4a a eCH-0264:InspectionPoint ;
     schema:name "Mähaufbereiter"@de,
@@ -1504,7 +1636,8 @@ inspectionpoint:0712a455-d8f7-5f4f-9868-bbe5c7abde4a a eCH-0264:InspectionPoint 
         schema:name "08.22_2017, 07"
     ] ;
     schema:position 7 ;
-    schema:isPartOf checklist:28f75ee5-6a3b-5d0c-b8b3-3026c5a40dee .
+    schema:isPartOf checklist:28f75ee5-6a3b-5d0c-b8b3-3026c5a40dee ;
+    eCH-0264:checks condition:d8523c6a-2895-50a6-a925-5ecde03e820e .
 
 inspectionpoint:de74834e-b2b8-58ad-becc-ad097ab1c40f a eCH-0264:InspectionPoint ;
     schema:name "Min. 3 unterschiedliche Strukturelementtypen und Mindestanzahl an Biodiversität fördernde Strukturen vorhanden"@de,
@@ -1520,7 +1653,8 @@ inspectionpoint:de74834e-b2b8-58ad-becc-ad097ab1c40f a eCH-0264:InspectionPoint 
         schema:name "08.23_2019, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:1a6d3108-b094-5a64-9aa4-439e5e1cd60b .
+    schema:isPartOf checklist:1a6d3108-b094-5a64-9aa4-439e5e1cd60b ;
+    eCH-0264:checks condition:fae2e672-8800-5c99-be65-6188d0e40053 .
 
 inspectionpoint:9468633a-3dae-594a-8770-3133d672e165 a eCH-0264:InspectionPoint ;
     schema:name "Min 10 Bäume in min. 20 Aren"@de,
@@ -1536,7 +1670,8 @@ inspectionpoint:9468633a-3dae-594a-8770-3133d672e165 a eCH-0264:InspectionPoint 
         schema:name "08.23_2019, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:1a6d3108-b094-5a64-9aa4-439e5e1cd60b .
+    schema:isPartOf checklist:1a6d3108-b094-5a64-9aa4-439e5e1cd60b ;
+    eCH-0264:checks condition:0d08a567-c9c6-5ecf-a83a-fa8927551ab9 .
 
 inspectionpoint:9413cb84-5cfc-5f5a-915d-d9e682844ab5 a eCH-0264:InspectionPoint ;
     schema:name "Min. 30 Bäume/ha und maximale Distanz zwischen Bäumen von 30 m"@de,
@@ -1552,7 +1687,10 @@ inspectionpoint:9413cb84-5cfc-5f5a-915d-d9e682844ab5 a eCH-0264:InspectionPoint 
         schema:name "08.23_2019, 04"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:1a6d3108-b094-5a64-9aa4-439e5e1cd60b .
+    schema:isPartOf checklist:1a6d3108-b094-5a64-9aa4-439e5e1cd60b ;
+    eCH-0264:checks condition:a9fd09bd-dfb7-5784-88cf-70a4666794b6 ,
+        condition:db7b66d4-51e7-59ad-9102-9380bc7e6728 ,
+        condition:59bb779c-7ec2-520d-95e1-3c44d1e4477f .
 
 inspectionpoint:1bafafb4-d8dc-54a6-88f9-639f2789b88c a eCH-0264:InspectionPoint ;
     schema:name "Fachgerechte Schnitte durchgeführt"@de,
@@ -1568,7 +1706,8 @@ inspectionpoint:1bafafb4-d8dc-54a6-88f9-639f2789b88c a eCH-0264:InspectionPoint 
         schema:name "08.23_2019, 05"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:1a6d3108-b094-5a64-9aa4-439e5e1cd60b .
+    schema:isPartOf checklist:1a6d3108-b094-5a64-9aa4-439e5e1cd60b ;
+    eCH-0264:checks condition:baffa237-a7e3-52e1-98cc-fadef3aca831 .
 
 inspectionpoint:65dd2385-2ba3-5478-8708-761410ca3642 a eCH-0264:InspectionPoint ;
     schema:name "Anzahl Bäume bleibt min. konstant"@de,
@@ -1584,7 +1723,8 @@ inspectionpoint:65dd2385-2ba3-5478-8708-761410ca3642 a eCH-0264:InspectionPoint 
         schema:name "08.23_2019, 06"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:1a6d3108-b094-5a64-9aa4-439e5e1cd60b .
+    schema:isPartOf checklist:1a6d3108-b094-5a64-9aa4-439e5e1cd60b ;
+    eCH-0264:checks condition:7ca44011-7193-506a-8624-b06394da8162 .
 
 inspectionpoint:8d2227d3-fa05-54b1-b8c1-5283420f4f7e a eCH-0264:InspectionPoint ;
     schema:name "Zurechnungsflächen in max. Distanz von 50 m örtlich kombiniert"@de,
@@ -1600,7 +1740,8 @@ inspectionpoint:8d2227d3-fa05-54b1-b8c1-5283420f4f7e a eCH-0264:InspectionPoint 
         schema:name "08.23_2019, 08"
     ] ;
     schema:position 7 ;
-    schema:isPartOf checklist:1a6d3108-b094-5a64-9aa4-439e5e1cd60b .
+    schema:isPartOf checklist:1a6d3108-b094-5a64-9aa4-439e5e1cd60b ;
+    eCH-0264:checks condition:15daa6f3-cb4e-534b-ab04-c3abd961dc0a .
 
 inspectionpoint:0bbd3086-9dde-5fc5-8b3d-88eeb7fa0757 a eCH-0264:InspectionPoint ;
     schema:name "1 Nisthöhle pro 10 Bäume"@de,
@@ -1616,7 +1757,8 @@ inspectionpoint:0bbd3086-9dde-5fc5-8b3d-88eeb7fa0757 a eCH-0264:InspectionPoint 
         schema:name "08.23_2019, 09"
     ] ;
     schema:position 8 ;
-    schema:isPartOf checklist:1a6d3108-b094-5a64-9aa4-439e5e1cd60b .
+    schema:isPartOf checklist:1a6d3108-b094-5a64-9aa4-439e5e1cd60b ;
+    eCH-0264:checks condition:fae2e672-8800-5c99-be65-6188d0e40053 .
 
 inspectionpoint:dcd70eef-9f9e-512f-8202-3334a7c11358 a eCH-0264:InspectionPoint ;
     schema:name "Biodiversitätsfördernde Strukturen kommen regelmässig vor"@de,
@@ -1632,7 +1774,9 @@ inspectionpoint:dcd70eef-9f9e-512f-8202-3334a7c11358 a eCH-0264:InspectionPoint 
         schema:name "08.24_2023, 03"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:951a5bdb-3174-5472-a41e-57a5d74cf27d .
+    schema:isPartOf checklist:951a5bdb-3174-5472-a41e-57a5d74cf27d ;
+    eCH-0264:checks condition:fae2e672-8800-5c99-be65-6188d0e40053 ,
+        condition:e9dd6bfb-18d8-51a0-9f35-2f06c80aaaff .
 
 inspectionpoint:c5837998-cac3-5a79-8c62-ac7b2036dd12 a eCH-0264:InspectionPoint ;
     schema:name "Mindestdauer"@de,
@@ -1648,7 +1792,9 @@ inspectionpoint:c5837998-cac3-5a79-8c62-ac7b2036dd12 a eCH-0264:InspectionPoint 
         schema:name "08.25_2023, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:6ac7acf1-334d-5851-85e2-392b2e864994 .
+    schema:isPartOf checklist:6ac7acf1-334d-5851-85e2-392b2e864994 ;
+    eCH-0264:checks condition:98f50aaf-f3f4-5046-a56d-80c339a97f98 ,
+        condition:d2a2c3c9-429c-568e-b58a-0a0df2483037 .
 
 inspectionpoint:af3ded94-20a0-5f60-ae35-49c1f3c03084 a eCH-0264:InspectionPoint ;
     schema:name "Voraussetzungen und Auflagen"@de,
@@ -1698,7 +1844,8 @@ inspectionpoint:36d6a29e-edd2-5747-9f30-1e00876c7a9e a eCH-0264:InspectionPoint 
         schema:name "08.26_2017, 04"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:8b3bf8c3-023b-574c-95b1-732a20119c70 .
+    schema:isPartOf checklist:8b3bf8c3-023b-574c-95b1-732a20119c70 ;
+    eCH-0264:checks condition:9b2b73de-a841-55df-855f-9272c16c50ed .
 
 inspectionpoint:8ea289db-3db0-53a1-9152-58c9e2d3c28e a eCH-0264:InspectionPoint ;
     schema:name "Voraussetzungen und Auflagen"@de,
@@ -1783,7 +1930,8 @@ inspectionpoint:739a1110-f80f-5f29-926a-6924237db2ef a eCH-0264:InspectionPoint 
         schema:name "08.29_2017, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:ce319280-1007-5e55-a7dd-4c164851135d .
+    schema:isPartOf checklist:ce319280-1007-5e55-a7dd-4c164851135d ;
+    eCH-0264:checks condition:110f68db-26d1-519b-b297-18f46aed58fc .
 
 inspectionpoint:da147e48-5f73-5c4a-ad82-5187f04028f2 a eCH-0264:InspectionPoint ;
     schema:name "Für NHG-Flächen wurde eine Vereinbarung über die Abgeltung naturschützerischer Auflagen abgeschlossen"@de,
@@ -1799,7 +1947,8 @@ inspectionpoint:da147e48-5f73-5c4a-ad82-5187f04028f2 a eCH-0264:InspectionPoint 
         schema:name "08.29_2017, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:ce319280-1007-5e55-a7dd-4c164851135d .
+    schema:isPartOf checklist:ce319280-1007-5e55-a7dd-4c164851135d ;
+    eCH-0264:checks condition:b300edae-a4de-5573-a02e-670d1b6ab74b .
 
 inspectionpoint:91b568b2-ae04-5168-a705-46c953f3e62b a eCH-0264:InspectionPoint ;
     schema:name "Voraussetzungen und Auflagen für Nützlingsstreifen auf der offenen Ackerfläche eingehalten"@de,
@@ -1815,7 +1964,15 @@ inspectionpoint:91b568b2-ae04-5168-a705-46c953f3e62b a eCH-0264:InspectionPoint 
         schema:name "08.40_2023, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:fe4d633f-6eee-53fd-a3d6-0458cb421db7 .
+    schema:isPartOf checklist:fe4d633f-6eee-53fd-a3d6-0458cb421db7 ;
+    eCH-0264:checks condition:9a7b4089-edb7-5f2b-b794-9e36a190cfaf ,
+        condition:8835221b-b6a1-53fc-ab52-16bcf718bc67 ,
+        condition:32a67c15-330f-5cac-9150-86bbbec74bba ,
+        condition:c1aedf04-a2a7-548e-8dcf-958690702874 ,
+        condition:cdd4b459-1f29-5292-a5e5-0c9520be106e ,
+        condition:a8075ca4-0755-505b-8e9a-2b6c4e9df797 ,
+        condition:e0f7cb39-0898-57d9-9342-10e7bd123b99 ,
+        condition:52fc91f4-163f-5ec2-abb5-2627dc457384 .
 
 inspectionpoint:a1e576bd-1390-52c2-99ec-64cf79473ea2 a eCH-0264:InspectionPoint ;
     schema:name "Voraussetzungen und Auflagen für Nützlingsstreifen in Dauerkulturen eingehalten"@de,
@@ -1831,4 +1988,12 @@ inspectionpoint:a1e576bd-1390-52c2-99ec-64cf79473ea2 a eCH-0264:InspectionPoint 
         schema:name "08.40_2023, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:fe4d633f-6eee-53fd-a3d6-0458cb421db7 .
+    schema:isPartOf checklist:fe4d633f-6eee-53fd-a3d6-0458cb421db7 ;
+    eCH-0264:checks condition:9a7b4089-edb7-5f2b-b794-9e36a190cfaf ,
+        condition:8835221b-b6a1-53fc-ab52-16bcf718bc67 ,
+        condition:aeecf426-edd2-5609-ab17-601aad842cb4 ,
+        condition:c1aedf04-a2a7-548e-8dcf-958690702874 ,
+        condition:b3f4cb7e-648f-5d9a-a4c8-b567455f2d2b ,
+        condition:e0f7cb39-0898-57d9-9342-10e7bd123b99 ,
+        condition:b38e18cc-d222-5492-8fe2-53236c0dc810 ,
+        condition:5177c7e5-9316-57f1-be63-6851eacefd53 .
