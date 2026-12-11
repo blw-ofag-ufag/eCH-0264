@@ -239,7 +239,6 @@ program:fffd8896-69f8-5e34-937a-71820caca128 a eCH-0264:Program ;
     dcterms:isPartOf program:676c957e-d871-5f90-a85e-3eedda01910a ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;
     schema:citation "Art. 2 DZV"@de ;
     schema:url <https://www.blw.admin.ch/de/kulturlandschaftsbeitraege> .
 
@@ -381,7 +380,6 @@ program:d6d7884d-4b0a-514b-9ce1-76f6caa713e2 a eCH-0264:Program ;
     dcterms:isPartOf program:959bbc08-0d58-5faa-a9ed-1571864fee8b ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;
     schema:citation "Art. 50 DZV"@de,
         "Art. 51 DZV"@de .
 
@@ -738,6 +736,7 @@ program:afc15239-f781-5744-847a-61a02ab24bf6 a eCH-0264:Program ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20251201> ;
     schema:citation "Art. 55 DZV (Fassung vom 1. Dezember 2025)"@de,
         "Art. 115i DZV"@de ;
+    dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;
     dcterms:isReplacedBy program:1ed76bb2-86d4-51df-ac0c-c249cfe94f5a ;
     schema:validThrough "2027-12-31"^^xsd:date .
 
@@ -1205,7 +1204,7 @@ program:1ed76bb2-86d4-51df-ac0c-c249cfe94f5a a eCH-0264:Program ;
         "Art. 79 DZV"@de,
         "Art. 80 DZV"@de,
         "Art. 115i DZV"@de ;
-    dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;
+    eCH-0264:requiresOneOf ( program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c program:c9073425-0c0e-54b0-9979-20798d3cefa0 ) ;
     dcterms:replaces program:afc15239-f781-5744-847a-61a02ab24bf6 ;
     dcterms:replaces program:b7df326e-fafb-5517-aacd-e25064b9c096 ;
     dcterms:replaces program:887461b8-0232-54da-a1c0-11d17daeb8ba ;
@@ -1225,6 +1224,7 @@ program:887461b8-0232-54da-a1c0-11d17daeb8ba a eCH-0264:Program ;
     schema:citation "Art. 63 DZV (Fassung vom 1. Dezember 2025)"@de,
         "Art. 64 DZV (Fassung vom 1. Dezember 2025)"@de,
         "Art. 115i DZV"@de ;
+    eCH-0264:requiresOneOf ( program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c program:c9073425-0c0e-54b0-9979-20798d3cefa0 ) ;
     dcterms:isReplacedBy program:1ed76bb2-86d4-51df-ac0c-c249cfe94f5a ;
     schema:validThrough "2027-12-31"^^xsd:date ;
     schema:url <https://www.blw.admin.ch/de/landschaftsqualitaet> .
@@ -1241,6 +1241,7 @@ program:4cff822d-a660-5601-b7a4-fb879d685a06 a eCH-0264:Program ;
         "Art. 82c DZV (Fassung vom 1. Dezember 2025)"@de,
         "Anhang 6a DZV (Fassung vom 1. Dezember 2025)"@de,
         "Art. 115i DZV"@de ;
+    dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;
     schema:validThrough "2026-12-31"^^xsd:date ;
     schema:url <https://www.blw.admin.ch/de/ressourceneffizienzbeitraege> .
 
