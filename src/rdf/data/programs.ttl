@@ -380,6 +380,7 @@ program:d6d7884d-4b0a-514b-9ce1-76f6caa713e2 a eCH-0264:Program ;
     dcterms:isPartOf program:959bbc08-0d58-5faa-a9ed-1571864fee8b ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
+    dcterms:requires program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;
     schema:citation "Art. 50 DZV"@de,
         "Art. 51 DZV"@de .
 
