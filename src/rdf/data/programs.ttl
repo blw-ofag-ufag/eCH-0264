@@ -629,7 +629,7 @@ program:3a77ac2b-61ae-5b0d-8d9d-bd5e392602db a eCH-0264:Program ;
     schema:identifier [ a schema:PropertyValue ; schema:propertyID "BLW_CD_DZ_PROG" ; schema:value "extensiveArableStrips" ] ;
     dcterms:isPartOf program:487b57e5-bc47-508c-912b-3cbbbd0e2a4a ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    eCH-0264:excludes program:e850fc52-a3c2-5460-a568-9bf18225ad8,
+    eCH-0264:excludes program:e850fc52-a3c2-5460-a568-9bf18225ad83,
         program:d059f94d-a7df-5dc2-9a38-f4c6a0e8afc0 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
     schema:citation "Art. 55 DZV"@de,
@@ -801,7 +801,8 @@ program:d059f94d-a7df-5dc2-9a38-f4c6a0e8afc0 a eCH-0264:Program ;
     dcterms:isPartOf program:83c3f332-6027-5ce5-9ba0-6f4f61887301 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation "Art. 68 DZV"@de .
+    schema:citation "Art. 68 DZV"@de ;
+    eCH-0264:excludes program:3a77ac2b-61ae-5b0d-8d9d-bd5e392602db .
 
 program:511cfc8e-ceba-5894-b997-dc2ecf3ae225 a eCH-0264:Program ;
     schema:name "Beitrag für den Verzicht auf Insektizide und Akarizide im Gemüse- und Beerenanbau"@de,
@@ -846,7 +847,8 @@ program:e850fc52-a3c2-5460-a568-9bf18225ad83 a eCH-0264:Program ;
     dcterms:isPartOf program:83c3f332-6027-5ce5-9ba0-6f4f61887301 ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
-    schema:citation "Art. 71a DZV"@de .
+    schema:citation "Art. 71a DZV"@de ;
+    eCH-0264:excludes program:3a77ac2b-61ae-5b0d-8d9d-bd5e392602db .
 
 program:a63f7da1-e8c4-5e84-9ca5-ff20f5236e58 a eCH-0264:Program ;
     schema:name "Beitrag für die funktionale Biodiversität in Form eines Beitrags für Nützlingsstreifen"@de,
