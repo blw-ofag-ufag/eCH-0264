@@ -148,10 +148,13 @@ def is_container(part, first):
     return part.split("_")[0] in ("tit", "chap", "sec", "disp") or (first and re.fullmatch(r"lvl_[IVX]+(_[a-z]+)?", part))
 
 
-def segments(key):
-    """Splits a key into citable levels: [(level, number), ...]. Containers are left out."""
-    out = []
-    for i, part in enumerate(key.split("/")):
+def segments(key, numbers=None):
+    """Splits a key into citable levels: [(level, number), ...]. Containers are left out.
+
+    numbers maps keys of numbered levels to the number printed in the XML (e.g. «3.1a»);
+    the eId alone is ambiguous (lbl_31_a may be «3.1a» or «31a»)."""
+    out, parts = [], key.split("/")
+    for i, part in enumerate(parts):
         tokens = part.split("_")
         head = tokens[0]
         if is_container(part, i == 0) or part == "para" or re.fullmatch(r"(lvl|list|bull)_u\d+", part):
@@ -169,14 +172,21 @@ def segments(key):
         elif head in ("lvl", "lbl"):
             if out and out[-1][0] == "num":
                 out.pop()                              # «Ziff. 1» and «Ziff. 1.1» -> only «Ziff. 1.1»
-            out.append(("num", joined(tokens[1:], True)))
+            printed = (numbers or {}).get("/".join(parts[:i + 1]))
+            out.append(("num", printed or joined(tokens[1:], True)))
     return out
 
 
-def citation(key, abbr, lang):
+def printed_number(element):
+    """Number of a numbered level as printed, e.g. «3.1a» or «6.1a.1»; None if it is no plain number."""
+    num = num_text(element).rstrip(".").strip() if element is not None else ""
+    return num if re.fullmatch(r"\d+[a-z]*(\.\d+[a-z]*)*", num) else None
+
+
+def citation(key, abbr, lang, numbers=None):
     """Citation, e.g. «Art. 71g Abs. 1 Bst. a DZV»."""
     labels = [ANNEX_UNNUMBERED[lang] if level == "annex" and not n else LABELS[level][lang].format(n)
-              for level, n in segments(key)]
+              for level, n in segments(key, numbers)]
     return SEPARATOR[lang].join(labels) + " " + abbr[lang] if labels else ""
 
 
@@ -199,6 +209,7 @@ def add_version(graph, version, abbr):
              for lang, tree in trees.items() if tree is not None}
     parent_of = {child: parent for parent in trees["de"].iter() for child in parent}
     key_of, keys, last_numbered, position = {}, set(), {}, 0
+    numbers = {}                                       # key -> number as printed in the XML
     tables = {lang: list(tree.iter(AKN + "table")) for lang, tree in trees.items() if tree is not None}
     table_no, previous = -1, None                      # (node, element) of the passage created last
     texts = {}                                         # node -> lang -> text
@@ -239,6 +250,8 @@ def add_version(graph, version, abbr):
                 continue
         keys.add(key)
         key_of[element] = key
+        if re.fullmatch(r"(lvl|lbl)_\d+(_[0-9a-z]+)*", key.rsplit("/", 1)[-1]) and printed_number(element):
+            numbers[key] = printed_number(element)
 
         # parent: nearest ancestor in the XML that is a passage; numbered siblings «1.1.1» go below «1.1»
         ancestor, parent = parent_of.get(element), None
@@ -268,7 +281,7 @@ def add_version(graph, version, abbr):
                     num = text_of(found.find(AKN + "heading"))   # e.g. transitional provisions without number
                 label = f"{num} {abbr[lang]}" if num else ""
             else:
-                label = citation(key, abbr, lang)
+                label = citation(key, abbr, lang, numbers)
             if label:
                 graph.add((node, SCHEMA.name, Literal(label, lang=lang)))
             if found is None:
