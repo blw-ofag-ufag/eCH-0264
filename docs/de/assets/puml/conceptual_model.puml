@@ -1,0 +1,69 @@
+' Konzeptionelles Datenmodell von eCH-0264 (handgezeichnet, wird via Makefile nach docs/de/assets/img/ gerendert (SVG))
+' Quelle: data_dump/2026-12-02_datenmodell_eCH-0264.pptx (Referenzdaten und Transaktionsdaten)
+' Wie bei eCH-0265 nur Klassen und benannte Beziehungen, keine Attribute.
+' Layout: externe Stammdaten oben, Referenzdaten links, Transaktionsdaten rechts.
+@startuml
+!pragma layout smetana
+skinparam shadowing false
+skinparam roundCorner 10
+skinparam packageStyle rectangle
+skinparam defaultFontSize 12
+skinparam Padding 3
+skinparam ArrowColor #444444
+skinparam ArrowThickness 1.2
+skinparam classBorderColor #444444
+skinparam classBackgroundColor #FFFFFF
+skinparam packageBorderColor #999999
+skinparam packageBackgroundColor #F4F4F4
+hide circle
+hide empty members
+
+package "Externe Stammdaten (eCH-0261)" as STA {
+  class "Person" as PER #line.dashed
+  class "Organisation" as ORG #line.dashed
+  class "Örtliche Einheit" as OE #line.dashed
+  class "Rechtliche Einheit" as RE #line.dashed
+
+  OE -right-> RE : gehört zu
+}
+
+package "Referenzdaten" as REF {
+  class "Dokument" as DOK
+  class "Textstelle" as TXT
+  class "Anforderung" as ANF
+  class "Programm" as PRG
+  class "Kontrollpunktekatalog" as KAT
+  class "Kontrollpunkt" as KP
+
+  DOK --> DOK : zitiert
+  DOK *-- TXT : enthält
+  TXT --> TXT : teil von
+  ANF -up-> TXT : abgeleitet aus
+  ANF --> PRG : gilt für
+  KAT o-- KP : umfasst
+  KAT --> KAT : umfasst
+  KP -left-> ANF : prüft
+}
+
+package "Transaktionsdaten" as TRA {
+  class "Qualifikation" as QUA
+  class "Kontrolle" as KON
+  class "Beobachtung" as BEO
+  class "Mangel" as MAN
+  class "Massnahme" as MAS
+
+  KON *-- BEO : enthält
+  BEO <|-- MAN : ist spezieller\nFall von
+  MAN -up-> MAS : führt zu
+  MAS -up-> KON : löst Nach-\nkontrolle aus
+}
+
+ORG -down-> DOK : gibt heraus
+ORG -down-> KAT : verantwortet
+PER o-down- QUA : besitzt
+KON -up-> ORG : durchgeführt von
+KON -up-> PER : durchgeführt von
+KON -up-> OE : betrifft
+MAS -up-> RE : richtet sich an
+BEO -left-> KP : prüft
+@enduml
