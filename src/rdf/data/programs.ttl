@@ -629,6 +629,8 @@ program:3a77ac2b-61ae-5b0d-8d9d-bd5e392602db a eCH-0264:Program ;
     schema:identifier [ a schema:PropertyValue ; schema:propertyID "BLW_CD_DZ_PROG" ; schema:value "extensiveArableStrips" ] ;
     dcterms:isPartOf program:487b57e5-bc47-508c-912b-3cbbbd0e2a4a ;
     schema:provider organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
+    eCH-0264:excludes program:e850fc52-a3c2-5460-a568-9bf18225ad8,
+        program:d059f94d-a7df-5dc2-9a38-f4c6a0e8afc0 ;
     rdfs:isDefinedBy <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> ;
     schema:citation "Art. 55 DZV"@de,
         "Anhang 4 Bst. A Ziff. 10 DZV"@de .
