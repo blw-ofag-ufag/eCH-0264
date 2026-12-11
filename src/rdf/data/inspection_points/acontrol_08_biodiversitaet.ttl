@@ -12,6 +12,15 @@
 @prefix schema:          <http://schema.org/> .
 @prefix xsd:             <http://www.w3.org/2001/XMLSchema#> .
 
+checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c a eCH-0264:Checklist ;
+    schema:name "Biodiversitätsförderflächen (BFF)"@de,
+        "Surfaces de promotion de la biodiversité (SPB)"@fr,
+        "Superfici per la promozione della biodiversità (SPB)"@it ;
+    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
+    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date .
+
 checklist:dddae68f-5fef-56b1-9931-30098cadcafe a eCH-0264:Checklist ;
     schema:name "QI A - Extensiv genutzte Wiesen"@de,
         "QI A - Prairies extensives"@fr,
@@ -25,6 +34,7 @@ checklist:dddae68f-5fef-56b1-9931-30098cadcafe a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBC5F1D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:1c18554f-d1c0-523c-83da-aa80b25c3dfb ;
@@ -44,6 +54,7 @@ checklist:d0760b1f-acfe-547d-b5ea-67edf0821b17 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBC631D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:4e9eeea4-e5c2-5cb2-8dcc-d151a3996553 ;
@@ -63,6 +74,7 @@ checklist:a20ab313-c98a-59ae-b63f-b8d8be216c61 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC6E71D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:596a0609-8f63-5092-9b79-53101c2f0d30 ;
@@ -82,6 +94,7 @@ checklist:628b4fbf-dfc8-5c61-953a-e8957f8af0dc a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB5321D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:7ff96d3b-595c-5c32-9cd4-4e48a3e8b584 ;
@@ -101,6 +114,7 @@ checklist:dcc61665-f57e-51f4-8298-90736033ff54 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB5361D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:8cdf314f-2a3d-574d-9309-1e9b3d2f4e0d ;
@@ -120,6 +134,7 @@ checklist:80f7b26f-d485-594b-bc50-301361adb3b8 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB3AD1D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:792a4fc7-30f9-5ef2-bb0c-6a83eb19f1cf ;
@@ -139,6 +154,7 @@ checklist:e6a3fa97-f380-5b11-b4e6-a960725dae7f a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB3B11D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:0e93d145-72fa-5d6b-b91e-b0033d71129b ;
@@ -158,6 +174,7 @@ checklist:1043b602-1c20-574d-8641-73733a5c5456 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBC671D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:7f25dea6-b4cd-592a-9051-6ff1f664de32 ;
@@ -177,6 +194,7 @@ checklist:e3a9fbd3-76d6-5487-9bc4-a6d04833098b a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC6EB1D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:492f856c-e371-551a-8e4b-287004858b4a ;
@@ -196,6 +214,7 @@ checklist:331b7b3e-e39b-5e16-8711-4197a8195da6 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB3B51D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:3a77ac2b-61ae-5b0d-8d9d-bd5e392602db ;
@@ -215,6 +234,7 @@ checklist:49366caf-39e3-5042-b684-90b402c8f698 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD101D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:849ee47e-2d35-59b7-8b1d-b92d306378e0 ;
@@ -234,6 +254,7 @@ checklist:1f0043a6-beb6-56b6-a275-c7e76dd4c69a a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB3B91D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:309fae3e-a96e-55b2-9dcf-e301c5c10ecb ;
@@ -253,6 +274,7 @@ checklist:3e487087-9bbe-52f5-b668-6f46ae2899fb a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB3BD1D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:487b57e5-bc47-508c-912b-3cbbbd0e2a4a ;
@@ -272,6 +294,7 @@ checklist:7c079d15-112a-5da2-aa53-02922e8ad038 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC6EF1D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:487b57e5-bc47-508c-912b-3cbbbd0e2a4a ;
@@ -291,6 +314,7 @@ checklist:20f5de51-0715-5cc7-9cb9-1f13d4d0dbfe a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC6F31D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:afc15239-f781-5744-847a-61a02ab24bf6 ;
@@ -310,6 +334,7 @@ checklist:edb281a9-34c2-5399-a7c7-31f21fd1d802 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC6F81D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:882655a0-5ccc-5f3d-acf4-5c7a2f5e78d4 ;
@@ -329,6 +354,7 @@ checklist:11e7f895-e49c-5be8-9386-b766377de264 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD931D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:db1c0d1a-b168-5652-ba4e-95834c1214a5 ;
@@ -348,6 +374,7 @@ checklist:91ebdd10-198f-50f8-9e6f-bf15e35aacb2 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD971D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:209b4314-becb-5776-afbc-4ed1c8510066 ;
@@ -367,6 +394,7 @@ checklist:b0eccbde-a3a5-5def-b5bd-3dfc62ef02b1 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD141D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:af986fd4-2e30-5df1-abbd-d1dc246096ec ;
@@ -386,6 +414,7 @@ checklist:adb0ddc1-c9e3-5c2d-9800-ce7cf19cea2c a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD191D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:96d9233d-e852-5e97-90a9-0c7def66b9cb ;
@@ -405,6 +434,7 @@ checklist:28f75ee5-6a3b-5d0c-b8b3-3026c5a40dee a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD9C1D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:9a417a00-6523-5229-963e-5cb862fef8bb ;
@@ -424,6 +454,7 @@ checklist:1a6d3108-b094-5a64-9aa4-439e5e1cd60b a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC6FC1D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:745b5db0-a350-54d0-91c3-fb2e2b8a7dec ;
@@ -443,6 +474,7 @@ checklist:951a5bdb-3174-5472-a41e-57a5d74cf27d a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC7051D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:23272f57-ecb2-5076-86fb-a7a84bab9cd2 ;
@@ -462,6 +494,7 @@ checklist:6ac7acf1-334d-5851-85e2-392b2e864994 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC3F01D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:ae057ae0-e832-5d21-a110-3cc65f0fde70 ;
@@ -481,6 +514,7 @@ checklist:8b3bf8c3-023b-574c-95b1-732a20119c70 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBCDD1D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;
@@ -500,6 +534,7 @@ checklist:67fa885e-d0dc-5d51-8bb8-f5a70339f7fb a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC7091D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;
@@ -519,6 +554,7 @@ checklist:c10c74fa-27e2-543a-aaf5-84d28cfc9864 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC70D1D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;
@@ -538,6 +574,7 @@ checklist:ce319280-1007-5e55-a7dd-4c164851135d a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBCE21D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:10a9d79e-dc30-5d84-87a1-3f8ade6b24af ;
@@ -557,6 +594,7 @@ checklist:fe4d633f-6eee-53fd-a3d6-0458cb421db7 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "03CBA0CCC0334AA497E94B0613BC4976"
     ] ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:a63f7da1-e8c4-5e84-9ca5-ff20f5236e58 ;

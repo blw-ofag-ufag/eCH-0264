@@ -12,6 +12,16 @@
 @prefix schema:          <http://schema.org/> .
 @prefix xsd:             <http://www.w3.org/2001/XMLSchema#> .
 
+checklist:1297e2d4-103f-5cfb-8e6a-cffdf2f8ad2d a eCH-0264:Checklist ;
+    schema:name "Verzicht auf Pflanzenschutzmittel"@de,
+        "Renonciation aux produits phytosanitaires"@fr,
+        "Rinuncia ai prodotti fitosanitari"@it ;
+    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
+    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
+    eCH-0264:appliesTo program:83c3f332-6027-5ce5-9ba0-6f4f61887301 ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date .
+
 checklist:dbe36d56-92d3-515c-a6fa-784c49d27392 a eCH-0264:Checklist ;
     schema:name "Verzicht auf PSM im Ackerbau"@de,
         "Non-recours aux PPh dans les grandes cultures"@fr,
@@ -25,6 +35,7 @@ checklist:dbe36d56-92d3-515c-a6fa-784c49d27392 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "B8752E0F955A4D979A3DA906C5F346A4"
     ] ;
+    schema:isPartOf checklist:1297e2d4-103f-5cfb-8e6a-cffdf2f8ad2d ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:d059f94d-a7df-5dc2-9a38-f4c6a0e8afc0 ;
@@ -44,6 +55,7 @@ checklist:e500ac9f-4c9d-58dd-a34a-9470f80acc93 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "5DA9BCDCEA7A4445A9C0C66132ACCEE9"
     ] ;
+    schema:isPartOf checklist:1297e2d4-103f-5cfb-8e6a-cffdf2f8ad2d ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:511cfc8e-ceba-5894-b997-dc2ecf3ae225 ;
@@ -63,6 +75,7 @@ checklist:68acec7c-d402-5756-84e0-82043b6833c8 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "B1B0ED7A3BCE4EF4A49E90BDE3CDEB69"
     ] ;
+    schema:isPartOf checklist:1297e2d4-103f-5cfb-8e6a-cffdf2f8ad2d ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:a7c2b9fc-2dbb-5cd3-be77-e9181a35bd7f ;
@@ -82,6 +95,7 @@ checklist:e7e51b6d-7953-5bee-96e8-ae849114bd54 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "B58ACD9163A64A3C8ABD18580BFFE780"
     ] ;
+    schema:isPartOf checklist:1297e2d4-103f-5cfb-8e6a-cffdf2f8ad2d ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:9905125a-3d8c-5df3-8687-b87682b2872b ;
@@ -101,6 +115,7 @@ checklist:8d521a15-75a2-5353-8228-c1f5af3c13bf a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "AC65422D5D9143E3B974E4782451FE70"
     ] ;
+    schema:isPartOf checklist:1297e2d4-103f-5cfb-8e6a-cffdf2f8ad2d ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:e850fc52-a3c2-5460-a568-9bf18225ad83 ;

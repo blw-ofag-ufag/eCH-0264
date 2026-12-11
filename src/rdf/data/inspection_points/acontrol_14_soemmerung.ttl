@@ -12,6 +12,15 @@
 @prefix schema:          <http://schema.org/> .
 @prefix xsd:             <http://www.w3.org/2001/XMLSchema#> .
 
+checklist:32744430-653a-589d-a4e7-766e7393f96c a eCH-0264:Checklist ;
+    schema:name "Sömmerung"@de,
+        "Estivage"@fr,
+        "Estivazione"@it ;
+    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
+    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date .
+
 checklist:8b498eb5-b24f-5e26-aa1d-e5438ae7a09d a eCH-0264:Checklist ;
     schema:name "Sömmerung_Angaben"@de,
         "Estivage_Données"@fr,
@@ -25,6 +34,7 @@ checklist:8b498eb5-b24f-5e26-aa1d-e5438ae7a09d a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBE031D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 ;
@@ -44,6 +54,7 @@ checklist:a644d9cb-cb73-5218-8b57-a85319a88171 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBE951D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 ;
@@ -63,6 +74,7 @@ checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBE9C1D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 ;
@@ -82,6 +94,7 @@ checklist:a7ac7721-821e-5887-817d-bb06ab8dab13 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBEAE1D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:5211fc74-749f-572f-b70d-10f596fa342a ;
@@ -101,6 +114,7 @@ checklist:bd40e25c-b828-5e61-8ebe-44a23cc6e1bf a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBEBC1D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:052a61d0-4694-5a51-a8a5-d4d15eda9404 ;
@@ -120,6 +134,7 @@ checklist:35ecfe42-ce4b-5717-9ada-56997585eb2e a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC3EC1D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 ;
@@ -139,6 +154,7 @@ checklist:bc3582bf-7567-5d58-9098-dd45ffdf8f59 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "D21C9F2A93694CB48564CE922D20643F"
     ] ;
+    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:9d8ff6af-6368-5e37-9263-c38742880b4d ;

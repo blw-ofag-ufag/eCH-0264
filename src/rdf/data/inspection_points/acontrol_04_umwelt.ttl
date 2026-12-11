@@ -12,6 +12,15 @@
 @prefix schema:          <http://schema.org/> .
 @prefix xsd:             <http://www.w3.org/2001/XMLSchema#> .
 
+checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a a eCH-0264:Checklist ;
+    schema:name "Umwelt"@de,
+        "Environnement"@fr,
+        "Ambiente"@it ;
+    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
+    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date .
+
 checklist:f6fb67ac-f252-54be-8ea5-05983c185942 a eCH-0264:Checklist ;
     schema:name "Gewässerschutz"@de,
         "Protection des eaux"@fr,
@@ -25,6 +34,7 @@ checklist:f6fb67ac-f252-54be-8ea5-05983c185942 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB4BF1D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;
@@ -43,6 +53,7 @@ checklist:b3372a84-1242-5e94-a2e5-360bc8f7e1d8 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB5A41D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;
@@ -61,6 +72,7 @@ checklist:f84057e5-b119-5a62-8fe7-8c2c91a3d10b a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB4C11D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;

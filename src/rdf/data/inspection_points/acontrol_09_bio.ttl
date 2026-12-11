@@ -12,6 +12,16 @@
 @prefix schema:          <http://schema.org/> .
 @prefix xsd:             <http://www.w3.org/2001/XMLSchema#> .
 
+checklist:c6f55ba7-3f4e-5ad8-86cd-4d4234a5175a a eCH-0264:Checklist ;
+    schema:name "Biologische Landwirtschaft"@de,
+        "Agriculture biologique"@fr,
+        "Agricoltura biologica"@it ;
+    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
+    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
+    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date .
+
 checklist:392edace-8805-5fc3-a411-d3f2669711b3 a eCH-0264:Checklist ;
     schema:name "Bio Allgemeines"@de,
         "Généralités concernant l'agriculture biologique"@fr,
@@ -25,9 +35,9 @@ checklist:392edace-8805-5fc3-a411-d3f2669711b3 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBCE51D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:c6f55ba7-3f4e-5ad8-86cd-4d4234a5175a ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa ;
     schema:validFrom "2026-01-01"^^xsd:date ;
     schema:validThrough "2026-12-31"^^xsd:date .
 
@@ -44,9 +54,9 @@ checklist:16b99529-87a1-5cb5-983e-3158ed4df455 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBCED1D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:c6f55ba7-3f4e-5ad8-86cd-4d4234a5175a ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa ;
     schema:validFrom "2026-01-01"^^xsd:date ;
     schema:validThrough "2026-12-31"^^xsd:date .
 
@@ -63,9 +73,9 @@ checklist:67c4a81c-dc06-5093-bf73-bb5ca9e33510 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBCFE1D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:c6f55ba7-3f4e-5ad8-86cd-4d4234a5175a ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa ;
     schema:validFrom "2026-01-01"^^xsd:date ;
     schema:validThrough "2026-12-31"^^xsd:date .
 
@@ -82,9 +92,9 @@ checklist:06cf392b-f641-5f7f-8f73-882b74ac2c81 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD011D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:c6f55ba7-3f4e-5ad8-86cd-4d4234a5175a ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa ;
     schema:validFrom "2026-01-01"^^xsd:date ;
     schema:validThrough "2026-12-31"^^xsd:date .
 
@@ -101,9 +111,9 @@ checklist:cbcc88a7-4088-5841-8e3b-f02171bc16ce a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC7111D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:c6f55ba7-3f4e-5ad8-86cd-4d4234a5175a ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa ;
     schema:validFrom "2026-01-01"^^xsd:date ;
     schema:validThrough "2026-12-31"^^xsd:date .
 
@@ -120,9 +130,9 @@ checklist:3015b351-df87-569c-8fd5-2cf1f0943bc8 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD041D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:c6f55ba7-3f4e-5ad8-86cd-4d4234a5175a ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa ;
     schema:validFrom "2026-01-01"^^xsd:date ;
     schema:validThrough "2026-12-31"^^xsd:date .
 
@@ -139,9 +149,9 @@ checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD061D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:c6f55ba7-3f4e-5ad8-86cd-4d4234a5175a ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa ;
     schema:validFrom "2026-01-01"^^xsd:date ;
     schema:validThrough "2026-12-31"^^xsd:date .
 
@@ -158,9 +168,9 @@ checklist:2a5c1175-bd56-5f52-86d2-5d97d7905a38 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBDB51D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:c6f55ba7-3f4e-5ad8-86cd-4d4234a5175a ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa ;
     schema:validFrom "2026-01-01"^^xsd:date ;
     schema:validThrough "2026-12-31"^^xsd:date .
 
@@ -177,9 +187,9 @@ checklist:ea05e1f0-e803-5200-8932-b69b54d39848 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBDBA1D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:c6f55ba7-3f4e-5ad8-86cd-4d4234a5175a ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa ;
     schema:validFrom "2026-01-01"^^xsd:date ;
     schema:validThrough "2026-12-31"^^xsd:date .
 
@@ -196,9 +206,9 @@ checklist:24a063c9-9054-5c84-aaaa-89a132db24c5 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC7131D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:c6f55ba7-3f4e-5ad8-86cd-4d4234a5175a ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa ;
     schema:validFrom "2026-01-01"^^xsd:date ;
     schema:validThrough "2026-12-31"^^xsd:date .
 
@@ -215,9 +225,9 @@ checklist:0158c646-22cc-5046-a026-34b0337cec42 a eCH-0264:Checklist ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC0C31D05E0532D0E870A0EAF"
     ] ;
+    schema:isPartOf checklist:c6f55ba7-3f4e-5ad8-86cd-4d4234a5175a ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:088cecef-7c9a-5a29-a126-df76c5cbe3fa ;
     schema:validFrom "2026-01-01"^^xsd:date ;
     schema:validThrough "2026-12-31"^^xsd:date .
 

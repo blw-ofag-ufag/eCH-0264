@@ -31,6 +31,13 @@ Source systems repeat inspection points for technical reasons. The Acontrol mast
 
 Inspection points of different publishers that check the same facts are not merged: they belong to different checklists. They point to the **same conditions** instead. Natura-Beef point 003 «Letzte RAUS-Kontrolle», for instance, checks the same conditions as the FOAG section 12.20. Query `src/sparql/examples/04_conditions_checked_by_several_publishers.rq` lists these overlaps.
 
+## Hierarchy of checklists
+
+Checklists can be part of a broader checklist (`schema:isPartOf`), similar to the structure on Agricheck. There is one level of broader checklists above the Acontrol rubrics, for topics that belong together: e.g. «Ökologischer Leistungsnachweis (ÖLN)» above the 13 ÖLN rubrics, «Biologische Landwirtschaft», «BTS», «RAUS», «Biodiversitätsförderflächen (BFF)», «Sömmerung», «Tierschutz». There is deliberately no level above that (no «Direktzahlungen», no «Gesetzliche Minimalanforderungen»), and no level below the rubrics (the animal categories of a rubric are kept in the identifiers of the inspection points).
+
+- Inspection points belong to the rubric only, not to the broader checklist; all inspection points of a broader checklist are found with `?point schema:isPartOf+ ?broader`.
+- A program (`eCH-0264:appliesTo`) is stated once, on the broadest checklist it applies to as a whole, and holds for all checklists below it. A rubric states its own program only if it is narrower, e.g. «RAUS Rindvieh» under «RAUS».
+
 ## Identifiers
 
 `schema:identifier` holds one `schema:PropertyValue` per identifier, with the source field as `schema:propertyID`:
