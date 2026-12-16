@@ -1,0 +1,173 @@
+# ==============================================================================
+# CONDITIONS: UMWELT
+# ==============================================================================
+#
+# Environmental law relevant to agriculture: water protection and air pollution control (no appliesTo:
+# applies to every farm). Sources: GSchG (Art. 6, 14, 15, 22, 27), GSchV (Art. 3, 28), LRV Anhang 2 Ziff. 55, DZV Art. 13 Abs. 2bis.
+# The texts of LRV Anhang 2 Ziff. 551 and 552 (intro) are missing in the passage set; the conditions follow the
+# current LRV wording. Not recorded: details of the federal enforcement guide (Baulicher Umweltschutz in der Landwirtschaft)
+# without a basis in the acts, chemical storage rules (ChemRRV/ChemV, not available). Program-level compliance with
+# water, environment and nature protection law is in direktzahlungen.ttl.
+
+@prefix condition:       <https://agriculture.ld.admin.ch/inspections/condition/> .
+@prefix passage:         <https://agriculture.ld.admin.ch/inspections/passage/> .
+@prefix program:         <https://agriculture.ld.admin.ch/inspections/program/> .
+@prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
+@prefix prov:            <http://www.w3.org/ns/prov#> .
+@prefix schema:          <http://schema.org/> .
+
+condition:93655723-7ccc-51e2-a8b2-8536c42558b4 a eCH-0264:Condition ;
+    schema:name "Auf Weiden bestehen keine grossflächigen vegetationsfreien oder morastigen Stellen, oder solche Stellen sind ausgezäunt, neu angesät oder die Weide wird regelmässig verlegt."@de ;
+    schema:description "Im Sömmerungsgebiet gilt dies nur rund um erschlossene Alpgebäude."@de ;
+    prov:wasDerivedFrom passage:92ee065f-eba8-5e64-9e84-d56064592e5c ,
+        passage:a1f63fd0-3eb7-58e3-a143-cd24642fcf2b .
+
+condition:e8ab105c-f43c-5786-928a-10bd360505c3 a eCH-0264:Condition ;
+    schema:name "Stationäre Fress- und Tränkebereiche auf Weiden sind befestigt."@de ;
+    schema:description "Im Sömmerungsgebiet gilt dies nur rund um erschlossene Alpgebäude."@de ;
+    prov:wasDerivedFrom passage:92ee065f-eba8-5e64-9e84-d56064592e5c ,
+        passage:a1f63fd0-3eb7-58e3-a143-cd24642fcf2b .
+
+condition:fc2a7d88-b9c6-5ff0-bd0f-b4635ba7329b a eCH-0264:Condition ;
+    schema:name "Auf Weiden kommt es zu keiner übermässigen lokalen Anhäufung von Exkrementen."@de ;
+    prov:wasDerivedFrom passage:92ee065f-eba8-5e64-9e84-d56064592e5c ,
+        passage:a1f63fd0-3eb7-58e3-a143-cd24642fcf2b .
+
+condition:19783bb6-c3bd-567f-881f-64efc2067a09 a eCH-0264:Condition ;
+    schema:name "Plätze zum Betanken an stationären Pumpen sind dicht und weisen keine Löcher oder Risse auf."@de ;
+    prov:wasDerivedFrom passage:446cd8fd-2b2f-58cc-a75e-0f60ba1b3310 ,
+        passage:0aa82b05-d354-5092-a424-547f5bdc4502 .
+
+condition:1a10f0b3-56ab-57bd-93e2-f29b5f2aa7c4 a eCH-0264:Condition ;
+    schema:name "Nicht überdachte Betankungsplätze entwässern in eine Güllegrube, einen Sammelschacht oder über einen Ölabscheider in die Schmutzwasserkanalisation."@de ;
+    prov:wasDerivedFrom passage:e7fcf55d-a450-5800-ad1b-889dfc15a74b ,
+        passage:0aa82b05-d354-5092-a424-547f5bdc4502 .
+
+condition:2a4f81b1-0034-5cc4-9688-e00c1121abd0 a eCH-0264:Condition ;
+    schema:name "Pflanzenschutzmittel sind auf einem dichten Boden oder in einer dichten Auffangwanne ohne Bodenablauf und ohne Abfluss in die Kanalisation gelagert."@de ;
+    prov:wasDerivedFrom passage:e7fcf55d-a450-5800-ad1b-889dfc15a74b ,
+        passage:92ee065f-eba8-5e64-9e84-d56064592e5c ,
+        passage:0aa82b05-d354-5092-a424-547f5bdc4502 .
+
+condition:f1553e6a-5645-5692-92ff-10433236ec05 a eCH-0264:Condition ;
+    schema:name "Pflanzenschutzmittel sind überdacht gelagert."@de ;
+    prov:wasDerivedFrom passage:92ee065f-eba8-5e64-9e84-d56064592e5c .
+
+condition:221b5ebe-0891-5eef-8c2e-3ac9c00e9b55 a eCH-0264:Condition ;
+    schema:name "Bei den Lagern für Pflanzenschutzmittel, Treibstoffe und Öle ist absorbierendes Material (z. B. Sägemehl, Ölbinder) vorhanden."@de ;
+    prov:wasDerivedFrom passage:0aa82b05-d354-5092-a424-547f5bdc4502 ,
+        passage:cc28822b-0f92-5346-8683-177fa6d64ac4 .
+
+condition:6b784081-1d35-5485-8c87-57680b7f6455 a eCH-0264:Condition ;
+    schema:name "Treibstoffe, Motoren- und Hydrauliköle, Fette, Heizöl und AdBlue sind in einer Auffangwanne oder hinter einer baulichen Massnahme gelagert, die das Auslaufen verhindert, und aus der Auffangwanne tritt keine Flüssigkeit aus."@de ;
+    schema:description "Nach der Vollzugspraxis gilt dies für Einzelgebinde über 20 Liter; die Auffangwanne fasst mindestens das Volumen des grössten Gebindes."@de ;
+    prov:wasDerivedFrom passage:446cd8fd-2b2f-58cc-a75e-0f60ba1b3310 ,
+        passage:0aa82b05-d354-5092-a424-547f5bdc4502 .
+
+condition:7914f350-00dc-5ccb-8e8d-5b002dae40ea a eCH-0264:Condition ;
+    schema:name "Von Umschlagplätzen für Hofdünger, Silage und Dünger sowie von Gülleentnahmeplätzen kann kein Abwasser in Oberflächengewässer, Regenabwasserleitungen oder Sickerschächte gelangen."@de ;
+    prov:wasDerivedFrom passage:e7fcf55d-a450-5800-ad1b-889dfc15a74b ,
+        passage:0aa82b05-d354-5092-a424-547f5bdc4502 ,
+        passage:76d3f142-7882-5bf6-9004-82bfb20572c7 .
+
+condition:036c5976-7e12-5211-83e2-f9b72fd0921c a eCH-0264:Condition ;
+    schema:name "Waschplätze auf dem Hof sind dicht und entwässern in ein Güllelager."@de ;
+    prov:wasDerivedFrom passage:e7fcf55d-a450-5800-ad1b-889dfc15a74b .
+
+condition:d480ea6f-acaf-54a4-9617-abbeb636ede7 a eCH-0264:Condition ;
+    schema:name "Neben der Mistlagerfläche ist kein Mist abgelagert."@de ;
+    prov:wasDerivedFrom passage:92ee065f-eba8-5e64-9e84-d56064592e5c ,
+        passage:5c830e30-d12b-5d31-b200-d82286ae57b6 .
+
+condition:5eac7dfa-a8dd-5bd2-aa61-3c8a2f58451a a eCH-0264:Condition ;
+    schema:name "Aus der Mistlagerung tritt kein Mistsaft aus."@de ;
+    prov:wasDerivedFrom passage:e7fcf55d-a450-5800-ad1b-889dfc15a74b ,
+        passage:2f822337-af9c-5339-b080-a568995cf1bc ,
+        passage:9fc688ac-b4c1-543d-be1e-bbf59a2da1cc .
+
+condition:2da5b71f-6f5c-5346-9cfe-aa2131e313aa a eCH-0264:Condition ;
+    schema:name "Die Lagereinrichtungen für Gülle einschliesslich Leitungen und Schieber sind dicht, und es tritt keine Gülle aus."@de ;
+    schema:description "Hinweise auf Undichtheit sind z. B. Rost an Stahlbändern von Holzgüllesilos oder Güllespuren bei Elementsilos."@de ;
+    prov:wasDerivedFrom passage:e7fcf55d-a450-5800-ad1b-889dfc15a74b ,
+        passage:2f822337-af9c-5339-b080-a568995cf1bc ,
+        passage:9fc688ac-b4c1-543d-be1e-bbf59a2da1cc ,
+        passage:80280052-be1c-5dc7-8163-88c1980afc14 .
+
+condition:2388faef-9699-5270-a9cd-d7bc2d3cbbad a eCH-0264:Condition ;
+    schema:name "Permanent zugängliche Laufhöfe für Rinder und Schweine haben einen dichten Belag ohne Risse und Löcher und entwässern in ein Güllelager."@de ;
+    prov:wasDerivedFrom passage:e7fcf55d-a450-5800-ad1b-889dfc15a74b ,
+        passage:2f822337-af9c-5339-b080-a568995cf1bc .
+
+condition:af73e9ef-6818-57a1-873b-e6e1e2c06ddd a eCH-0264:Condition ;
+    schema:name "Von Laufhöfen fliesst weder verschmutztes Abwasser noch Gülle oder Harn punktuell ins Gelände, in Oberflächengewässer oder in Regenabwasserleitungen ab."@de ;
+    schema:description "Übrige Laufhöfe ohne Belag weisen keinen Morast und keine Kotansammlungen auf und entwässern breitflächig über die bewachsene Bodenschicht oder in ein Güllelager."@de ;
+    prov:wasDerivedFrom passage:e7fcf55d-a450-5800-ad1b-889dfc15a74b ,
+        passage:92ee065f-eba8-5e64-9e84-d56064592e5c .
+
+condition:ac6e8bb4-68e3-512e-96db-25f2a71dc5f1 a eCH-0264:Condition ;
+    schema:name "Siloanlagen einschliesslich Leitungen und Betonwerk sind dicht und ohne sichtbare Schäden."@de ;
+    prov:wasDerivedFrom passage:2f822337-af9c-5339-b080-a568995cf1bc .
+
+condition:a867d4d1-b94d-511f-bd34-b1826394bed2 a eCH-0264:Condition ;
+    schema:name "Aus Siloanlagen, Siloballen und Silowürsten tritt kein Silosaft aus."@de ;
+    prov:wasDerivedFrom passage:e7fcf55d-a450-5800-ad1b-889dfc15a74b ,
+        passage:92ee065f-eba8-5e64-9e84-d56064592e5c .
+
+condition:d76cd424-4640-5113-a963-f7dba4fe9aa5 a eCH-0264:Condition ;
+    schema:name "Auf befestigten Flächen gelagerte Siloballen und Silowürste entwässern nicht in Oberflächengewässer oder Sickerschächte."@de ;
+    prov:wasDerivedFrom passage:e7fcf55d-a450-5800-ad1b-889dfc15a74b .
+
+condition:6aefe9c6-16a1-50c4-a40a-68e88fbbfb5a a eCH-0264:Condition ;
+    schema:name "Pflanzenschutzgeräte werden bei Niederschlägen in einem Unterstand, unter Dach oder mit einer Abdeckung abgestellt."@de ;
+    prov:wasDerivedFrom passage:92ee065f-eba8-5e64-9e84-d56064592e5c .
+
+condition:2be47476-fde2-57ba-9808-dbafe21c9d05 a eCH-0264:Condition ;
+    schema:name "Pflanzenschutzgeräte werden auf dem Hof nur auf einem dichten Platz befüllt und gereinigt, auf dem verschüttete Brühe und Reinigungswasser zurückgehalten werden."@de ;
+    schema:description "Zulässig sind fixe oder mobile Plätze (Blache, Auffangwanne) oder eine Gemeinschaftsanlage."@de ;
+    prov:wasDerivedFrom passage:e7fcf55d-a450-5800-ad1b-889dfc15a74b ,
+        passage:92ee065f-eba8-5e64-9e84-d56064592e5c .
+
+condition:4f0365b3-38f4-5ca8-b2d7-7969147f57d5 a eCH-0264:Condition ;
+    schema:name "Reinigungswasser von Pflanzenschutzgeräten wird ins Hofdüngerlager geleitet, in einem Sammelbehälter gesammelt oder in einem Behandlungssystem behandelt."@de ;
+    prov:wasDerivedFrom passage:e7fcf55d-a450-5800-ad1b-889dfc15a74b ,
+        passage:92ee065f-eba8-5e64-9e84-d56064592e5c .
+
+condition:50d49742-e8ca-511e-b0d3-01f23c298f2c a eCH-0264:Condition ;
+    schema:name "Aus auf dem Feld zwischengelagertem Mist tritt kein Mistwasser aus."@de ;
+    prov:wasDerivedFrom passage:e7fcf55d-a450-5800-ad1b-889dfc15a74b ,
+        passage:92ee065f-eba8-5e64-9e84-d56064592e5c .
+
+condition:c57bbd08-4b0c-577b-afb3-6d610271fab0 a eCH-0264:Condition ;
+    schema:name "Mist wird nicht auf drainierten Flächen zwischengelagert."@de ;
+    prov:wasDerivedFrom passage:e7fcf55d-a450-5800-ad1b-889dfc15a74b ,
+        passage:18b84e03-bbce-5a58-94b4-97d2a0d75961 .
+
+condition:5e7d7da0-7e3b-5747-aead-f7e9a250d916 a eCH-0264:Condition ;
+    schema:name "Entwässerungs-, Einlauf- und Kontrollschächte zu eingedolten Gewässern auf der landwirtschaftlichen Nutzfläche sind so angelegt oder geschützt, dass keine Dünger und Pflanzenschutzmittel in die Gewässer gelangen."@de ;
+    prov:wasDerivedFrom passage:e7fcf55d-a450-5800-ad1b-889dfc15a74b ,
+        passage:a1f63fd0-3eb7-58e3-a143-cd24642fcf2b .
+
+condition:e80c5071-fd15-5532-abe8-242faefd281c a eCH-0264:Condition ;
+    schema:name "Lagereinrichtungen für Gülle und flüssige Vergärungsprodukte sind mit einer dauerhaft wirksamen Abdeckung (feste Konstruktion oder Schwimmfolie) ausgestattet."@de ;
+    schema:description "Natürliche Schwimmdecken und Strohhäckselaufschichtungen gelten nicht als dauerhaft wirksame Abdeckung; Öffnungen in der Abdeckung sind auf ein Minimum reduziert."@de ;
+    prov:wasDerivedFrom passage:15f47038-0ca2-5a79-a4aa-10feaffb090b ,
+        passage:db3669f1-cac2-517c-b7ef-debb833dd105 ,
+        passage:e7672053-cd0d-5ed6-a7c0-b8d1bf18cb16 .
+
+condition:2a74ec8f-7401-531f-b434-009564abed22 a eCH-0264:Condition ;
+    schema:name "Auf Flächen mit Pflicht zur emissionsarmen Ausbringung werden Gülle und flüssige Vergärungsprodukte mit Schleppschlauch-, Schleppschuh- oder Schlitzdrillverfahren ausgebracht oder bei Breitverteilung im Ackerbau innerhalb weniger Stunden in den Boden eingearbeitet."@de ;
+    prov:wasDerivedFrom passage:402281bd-04e8-5299-8abe-bb5a3674b5bc ,
+        passage:2291058d-418a-56ac-8eb5-66ad4297b47d ,
+        passage:92cc4fda-c4be-58ac-b4e5-f2597927708a ,
+        passage:60c5fb65-a3ca-5a07-8a2c-63a1bc45e257 ,
+        passage:e7672053-cd0d-5ed6-a7c0-b8d1bf18cb16 .
+
+condition:53792b66-45a4-5667-ad3d-67d2f20667c1 a eCH-0264:Condition ;
+    schema:name "Bei der bandförmigen Ausbringung werden Gülle und flüssige Vergärungsprodukte direkt auf die Bodenoberfläche abgelegt."@de ;
+    prov:wasDerivedFrom passage:402281bd-04e8-5299-8abe-bb5a3674b5bc ,
+        passage:2291058d-418a-56ac-8eb5-66ad4297b47d .
+
+condition:16f6d08b-4694-55fb-9162-5219c994c0b6 a eCH-0264:Condition ;
+    schema:name "Die Schläuche der eingesetzten Schleppschlauch- und Schleppschuhverteiler sind funktionstüchtig und genügend lang, und die Ausflussöffnungen überdecken höchstens 20 Prozent der Ausbringbreite."@de ;
+    prov:wasDerivedFrom passage:402281bd-04e8-5299-8abe-bb5a3674b5bc ,
+        passage:2291058d-418a-56ac-8eb5-66ad4297b47d .

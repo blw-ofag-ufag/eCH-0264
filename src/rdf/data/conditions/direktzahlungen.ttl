@@ -1,0 +1,898 @@
+# ==============================================================================
+# CONDITIONS: DIREKTZAHLUNGEN: SÖMMERUNG, STRUKTURDATEN UND WEITERE PROGRAMME
+# ==============================================================================
+#
+# Direct payments: general contribution requirements, structural data, summering, production system
+# contributions (non-use of plant protection products, soil fertility, efficient nitrogen use), the 2026 transitional
+# contribution for nitrogen-reduced phase feeding of pigs, single crop contributions and in-situ conservation.
+# Sources: DZV 2013/765/20261124 (Art. 3-11, 26-49, 68-71e, 97-106, Anhang 2, Anhang 8), DZV 2013/765/20251201
+# (Art. 82c, Anhang 6a; applicable in 2026 per Art. 115i Abs. 2), LwG Art. 70a and 183, LBV, EKBV, PGRELV, In-situ-Richtlinie.
+# Not recorded: rules for authorities, contribution amounts and calculation, payment exclusions per crop, sanctions
+# (Anhang 8 is cited only as evidence of the checked requirement). Tierschutz compliance reuses the existing ÖLN condition;
+# accompanying documents and animal registers reuse the conditions in tiergesundheit.ttl.
+
+@prefix condition:       <https://agriculture.ld.admin.ch/inspections/condition/> .
+@prefix passage:         <https://agriculture.ld.admin.ch/inspections/passage/> .
+@prefix program:         <https://agriculture.ld.admin.ch/inspections/program/> .
+@prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
+@prefix prov:            <http://www.w3.org/ns/prov#> .
+@prefix schema:          <http://schema.org/> .
+
+condition:84c90f8f-a0c5-52bd-8151-ddf579c3742c a eCH-0264:Condition ;
+    schema:name "Auf Ganzjahresbetrieben ist das Gesuch zwischen dem 15. Januar und dem 15. März bei der vom Kanton bezeichneten Behörde eingereicht."@de ;
+    schema:description "Der Kanton kann die Frist bei Anpassungen der Informatiksysteme oder in anderen besonderen Situationen bis zum 1. Mai verlängern oder innerhalb der Frist einen Gesuchstermin festlegen; massgebend ist dann dieser Termin."@de ;
+    prov:wasDerivedFrom passage:94d44c33-5a85-578a-9c9a-a31762a06829 ,
+        passage:e3f59daf-29a3-5991-abf9-7282f673672e ,
+        passage:86405f03-09a6-5986-b098-6bf98e72a90c ,
+        passage:1b003003-87e4-53ff-b464-447f415babcf ,
+        passage:ff31f3a3-7342-507a-af74-65b472eba342 ,
+        passage:2ce957c5-dbbe-50e2-9541-a5313e0a0788 ,
+        passage:0e386245-c183-535e-92a2-74f978fb9b99 ,
+        passage:c24f9af9-4b0e-5e6d-bf22-d3d3c32636dd ,
+        passage:80b499da-e8e0-5511-b8e4-61d98943766b ,
+        passage:8cf9bd3e-af18-584a-8246-86995ef83451 ,
+        passage:90cd2867-2033-50e7-82da-c9cff7dd3384 ,
+        passage:ef478b2f-43e8-5e0d-91d2-e7132d80f105 ;
+    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ,
+        program:64f06f42-ed80-53ab-af18-dccbba0fa686 ,
+        program:4ef49282-3864-5274-a33a-948e72002a3b .
+
+condition:00f1d8e2-15c8-5462-93a0-5cc8e7b2d8ba a eCH-0264:Condition ;
+    schema:name "Auf Sömmerungs- und Gemeinschaftsweidebetrieben ist das Gesuch für die Beiträge im Sömmerungsgebiet zwischen dem 1. August und dem 30. September bei der vom Kanton bezeichneten Behörde eingereicht."@de ;
+    prov:wasDerivedFrom passage:5eca338d-f095-5698-a7c3-c1e8390862f9 ,
+        passage:b586275c-a690-5cf6-b5ff-8f94dd785fa5 ,
+        passage:1b003003-87e4-53ff-b464-447f415babcf ,
+        passage:1e8aa1de-fb3f-5121-b5e5-49a2b1d52cee ;
+    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a .
+
+condition:a397112b-4c77-5b16-8ee9-c050bc73ad01 a eCH-0264:Condition ;
+    schema:name "Das Gesuch und die Erhebungsformulare sind vollständig ausgefüllt und die Angaben darin sind korrekt."@de ;
+    schema:description "Nachträgliche Veränderungen der Tierbestände, der Flächen, der Anzahl Bäume und der Hauptkulturen sowie Bewirtschafterwechsel sind bis zum 1. Mai gemeldet."@de ;
+    prov:wasDerivedFrom passage:84c84991-fb7d-5b5c-9bca-52800dce8211 ,
+        passage:4d36d52d-3af4-5584-ab87-ca53959587b8 ,
+        passage:2da7e99f-d6b3-51ac-b135-52f967735631 ,
+        passage:b49d6fe4-3af3-516e-b688-885edee651a3 ,
+        passage:ff31f3a3-7342-507a-af74-65b472eba342 ,
+        passage:1e8aa1de-fb3f-5121-b5e5-49a2b1d52cee ,
+        passage:2db5460f-6756-5411-a4da-587475e8356a ,
+        passage:e198c7ab-e1df-5c1b-845e-e8e5b650bf7e ,
+        passage:fbdf95c9-ce6d-5e9e-9c55-f928c7a53b07 ,
+        passage:474030d9-f77f-5b27-9214-1c8548a7f8b3 ,
+        passage:8cf9bd3e-af18-584a-8246-86995ef83451 ;
+    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ,
+        program:64f06f42-ed80-53ab-af18-dccbba0fa686 ,
+        program:4ef49282-3864-5274-a33a-948e72002a3b .
+
+condition:552fd5be-9087-515e-a534-1b3953aa75d3 a eCH-0264:Condition ;
+    schema:name "Die Anmeldung für den ÖLN, den Biodiversitätsbeitrag und die Produktionssystembeiträge ist bis zum 31. August vor dem Beitragsjahr bei der vom Kanton bezeichneten Behörde eingereicht."@de ;
+    schema:description "Der Kanton kann einen späteren Anmeldetermin festlegen; massgebend ist dann dieser Termin."@de ;
+    prov:wasDerivedFrom passage:ecae006c-5518-5725-9a7a-07dc0cd6e419 ,
+        passage:7d82d91f-0c5e-5d90-bc4c-6739a06d720a ,
+        passage:74fa54f6-09a7-54e2-826d-1fef716516aa ,
+        passage:a21a8279-b874-57cb-850f-e401867455dd ,
+        passage:b4ef646b-93c6-50f9-91cd-1c58ef9e643e ,
+        passage:2de0bc9e-6aea-50e8-a38f-57c75ef24b46 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ,
+        program:10a9d79e-dc30-5d84-87a1-3f8ade6b24af ,
+        program:5c23e13d-c61e-599f-b60b-6695a00f5a53 .
+
+condition:0734eb6e-e4b2-5067-908f-bd49a5e836c7 a eCH-0264:Condition ;
+    schema:name "Die Anmeldung ist vollständig und korrekt ausgefüllt und bezeichnet eine Kontrollstelle für die Kontrolle des ÖLN."@de ;
+    prov:wasDerivedFrom passage:ecae006c-5518-5725-9a7a-07dc0cd6e419 ,
+        passage:1d324657-bcf1-5ae8-8154-51fca611e351 ,
+        passage:2de0bc9e-6aea-50e8-a38f-57c75ef24b46 ;
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ,
+        program:10a9d79e-dc30-5d84-87a1-3f8ade6b24af ,
+        program:5c23e13d-c61e-599f-b60b-6695a00f5a53 .
+
+condition:6cbcf1b7-7ec4-53f9-8da7-907eefc9ec27 a eCH-0264:Condition ;
+    schema:name "Den Kontrollpersonen werden die verlangten Auskünfte erteilt, Belege vorgewiesen und Einsicht in Bücher und Korrespondenz gewährt."@de ;
+    prov:wasDerivedFrom passage:25775aab-0b6e-5687-9bd2-176ae2e4876a ,
+        passage:05db4c8e-0cf7-5476-bdaf-840fbdb64120 ,
+        passage:2fa316b8-b43b-50d0-84b8-03ca5222039f ,
+        passage:b6155129-60b5-5855-a26f-bb91f6f53287 ,
+        passage:9d0fe22a-65a2-5543-92c4-4d1bc32b743d ,
+        passage:90cd2867-2033-50e7-82da-c9cff7dd3384 ;
+    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ,
+        program:64f06f42-ed80-53ab-af18-dccbba0fa686 ,
+        program:4ef49282-3864-5274-a33a-948e72002a3b .
+
+condition:57d763f7-fb9a-54e5-926c-bb02f6c6695a a eCH-0264:Condition ;
+    schema:name "Den Kontrollpersonen wird Zutritt zum Betrieb sowie zu den Geschäfts- und Lagerräumen gewährt."@de ;
+    prov:wasDerivedFrom passage:25775aab-0b6e-5687-9bd2-176ae2e4876a ,
+        passage:05db4c8e-0cf7-5476-bdaf-840fbdb64120 ,
+        passage:2fa316b8-b43b-50d0-84b8-03ca5222039f ,
+        passage:b6155129-60b5-5855-a26f-bb91f6f53287 ,
+        passage:9d0fe22a-65a2-5543-92c4-4d1bc32b743d ,
+        passage:90cd2867-2033-50e7-82da-c9cff7dd3384 ;
+    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ,
+        program:64f06f42-ed80-53ab-af18-dccbba0fa686 ,
+        program:4ef49282-3864-5274-a33a-948e72002a3b .
+
+condition:bb1c0b15-c073-5465-81df-4e4dc7c64234 a eCH-0264:Condition ;
+    schema:name "Auf Ganzjahresbetrieben sind die Anforderungen des ökologischen Leistungsnachweises (ÖLN) auf dem gesamten Betrieb erfüllt."@de ;
+    schema:description "Sömmerungs- und Gemeinschaftsweidebetriebe erfüllen an Stelle des ÖLN die Bewirtschaftungsanforderungen nach den Artikeln 26–34 DZV."@de ;
+    prov:wasDerivedFrom passage:79afef9e-5524-5d72-a51a-dae6923becb5 ,
+        passage:c9cedd32-bbd4-5fb4-a012-2ace43efd89f ,
+        passage:39cb6e5a-22f3-5272-904c-af721eec933d ,
+        passage:72bb15c9-584f-5670-9217-c52369bb009b ,
+        passage:62f485b4-be39-54dc-be0f-7c9167ab10d2 ;
+    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ,
+        program:64f06f42-ed80-53ab-af18-dccbba0fa686 ,
+        program:4ef49282-3864-5274-a33a-948e72002a3b .
+
+condition:915c624e-3f18-5865-84ad-b3afec2d6006 a eCH-0264:Condition ;
+    schema:name "Auf Ganzjahresbetrieben werden mindestens 50 Prozent der für die Bewirtschaftung des Betriebs erforderlichen Arbeiten mit betriebseigenen Arbeitskräften ausgeführt."@de ;
+    schema:description "Der Arbeitsaufwand berechnet sich nach dem «ART-Arbeitsvoranschlag 2009» von Agroscope, Version 2013. Arbeiten im Auftragsverhältnis zählen nicht als betriebseigene Arbeit."@de ;
+    prov:wasDerivedFrom passage:11da444b-b2ad-5900-a2cf-e9ec1a0a295c ,
+        passage:3347c345-5755-5c19-b9ed-aadd29882762 ,
+        passage:071227f0-8b9e-5c9f-a18c-eac054fd90e5 ,
+        passage:3edea34a-4ada-5a85-980a-edca56b3a705 ,
+        passage:14497090-017f-5705-a2c8-a46073e97d1a ,
+        passage:62f485b4-be39-54dc-be0f-7c9167ab10d2 ;
+    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ,
+        program:64f06f42-ed80-53ab-af18-dccbba0fa686 ,
+        program:4ef49282-3864-5274-a33a-948e72002a3b .
+
+condition:4ce37391-2b61-547c-bde5-b85ecf7eea13 a eCH-0264:Condition ;
+    schema:name "Die angemeldeten Flächen werden vom Betrieb auf eigene Rechnung und Gefahr bewirtschaftet und sind keinem anderen Bewirtschafter zur Verfügung gestellt."@de ;
+    prov:wasDerivedFrom passage:7528023f-4b79-538e-8d11-6f8d33b29e7c ,
+        passage:20b92eb0-dd2b-5d2a-b16f-733719304798 ,
+        passage:4ab026c7-7f59-5eaa-98df-f832e81e2040 ,
+        passage:f6299295-9570-531f-8b11-029b1a7c75ba ;
+    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ,
+        program:64f06f42-ed80-53ab-af18-dccbba0fa686 ,
+        program:4ef49282-3864-5274-a33a-948e72002a3b .
+
+condition:1dfddcbc-948d-510d-ad4d-257daa320c4b a eCH-0264:Condition ;
+    schema:name "Die für die landwirtschaftliche Produktion massgebenden Vorschriften der Gewässerschutzgesetzgebung sind eingehalten."@de ;
+    schema:description "Ein Verstoss führt zu einer Kürzung, wenn er mit der Bewirtschaftung des Betriebs zusammenhängt und mit einem rechtskräftigen Entscheid, mindestens einer Verfügung der zuständigen Vollzugsbehörde, festgestellt ist. Einzelne Anforderungen siehe umwelt.ttl."@de ;
+    prov:wasDerivedFrom passage:8c5bb381-9b41-5116-b889-882b1c1a61b7 ,
+        passage:287bab33-9755-5f70-9bcc-1682c65a7ce0 ,
+        passage:45898fec-a6b2-514f-b22b-0f98eb37a901 ,
+        passage:07ad827e-29fe-571f-aab2-d564f366c3a5 ,
+        passage:b55a68d2-4e6a-5412-88b4-e0c8eb1fd45b ;
+    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ,
+        program:64f06f42-ed80-53ab-af18-dccbba0fa686 .
+
+condition:0958ee2d-0d03-5be3-b7b4-aede635be82f a eCH-0264:Condition ;
+    schema:name "Die für die landwirtschaftliche Produktion massgebenden Vorschriften der Umweltschutzgesetzgebung sind eingehalten."@de ;
+    schema:description "Ein Verstoss führt zu einer Kürzung, wenn er mit der Bewirtschaftung des Betriebs zusammenhängt und mit einem rechtskräftigen Entscheid, mindestens einer Verfügung der zuständigen Vollzugsbehörde, festgestellt ist."@de ;
+    prov:wasDerivedFrom passage:8c5bb381-9b41-5116-b889-882b1c1a61b7 ,
+        passage:287bab33-9755-5f70-9bcc-1682c65a7ce0 ,
+        passage:45898fec-a6b2-514f-b22b-0f98eb37a901 ,
+        passage:07ad827e-29fe-571f-aab2-d564f366c3a5 ,
+        passage:b55a68d2-4e6a-5412-88b4-e0c8eb1fd45b ;
+    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ,
+        program:64f06f42-ed80-53ab-af18-dccbba0fa686 .
+
+condition:e5a900ef-10fa-5c25-9289-4833133fc909 a eCH-0264:Condition ;
+    schema:name "Die für die landwirtschaftliche Produktion massgebenden Vorschriften der Natur- und Heimatschutzgesetzgebung sind eingehalten."@de ;
+    schema:description "Ein Verstoss führt zu einer Kürzung, wenn er mit der Bewirtschaftung des Betriebs zusammenhängt und mit einem rechtskräftigen Entscheid, mindestens einer Verfügung der zuständigen Vollzugsbehörde, festgestellt ist."@de ;
+    prov:wasDerivedFrom passage:fc8d2c80-5cae-5a60-8d5e-e0a212f358b0 ,
+        passage:287bab33-9755-5f70-9bcc-1682c65a7ce0 ,
+        passage:45898fec-a6b2-514f-b22b-0f98eb37a901 ,
+        passage:07ad827e-29fe-571f-aab2-d564f366c3a5 ,
+        passage:b55a68d2-4e6a-5412-88b4-e0c8eb1fd45b ;
+    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ,
+        program:64f06f42-ed80-53ab-af18-dccbba0fa686 .
+
+condition:45e8d379-489e-5bcf-b697-9f865036a43a a eCH-0264:Condition ;
+    schema:name "Für Zuckerrüben liegt ein schriftlicher Vertrag mit der Zuckerfabrik über eine bestimmte Liefermenge vor."@de ;
+    schema:description "Weicht die deklarierte von der vertraglichen Liefermenge ab, wird auf die richtige Angabe korrigiert."@de ;
+    prov:wasDerivedFrom passage:b51b6498-f38f-5619-b048-fa7a18c37496 ,
+        passage:c8b8300c-d1c9-51ca-9402-b14cc41f2639 ;
+    eCH-0264:appliesTo program:37756a5c-05e4-5fe8-bc23-0d6493d7fb39 .
+
+condition:f8577973-d050-5852-9704-759206436287 a eCH-0264:Condition ;
+    schema:name "Die deklarierte Fläche für Saatgut von Kartoffeln, Mais, Futtergräsern und Futterleguminosen entspricht der mit einer zugelassenen Saatgutvermehrungsorganisation schriftlich festgelegten Vertragsfläche."@de ;
+    prov:wasDerivedFrom passage:97d48664-a238-564f-87b1-9620ffa7795a ,
+        passage:c8b8300c-d1c9-51ca-9402-b14cc41f2639 ;
+    eCH-0264:appliesTo program:15e63e0e-f5f6-5d6a-a09c-a60631ad9631 ,
+        program:06ef5438-2a5d-57c3-acfb-2109a38779ec .
+
+condition:6ac783f3-53f7-5cdf-b1b3-aeae5ed0e384 a eCH-0264:Condition ;
+    schema:name "Kulturen mit Einzelkulturbeiträgen oder Getreidezulage werden im ordentlichen Reifezustand geerntet, Ölsaaten, Körnerleguminosen und Getreide im druschreifen Zustand zur Körnergewinnung."@de ;
+    prov:wasDerivedFrom passage:d680715a-9c4b-51d0-a5a4-c7c074b88a99 ,
+        passage:7c12cfeb-314c-5b6b-819c-bdbb3740357d ,
+        passage:aa698968-68b4-57cf-ac8d-ab6f299de9a7 ,
+        passage:c8b8300c-d1c9-51ca-9402-b14cc41f2639 ;
+    eCH-0264:appliesTo program:64f06f42-ed80-53ab-af18-dccbba0fa686 .
+
+condition:d220f6f9-a8f5-5eb7-ab6e-ce358215b4b7 a eCH-0264:Condition ;
+    schema:name "Die Ernte von Kulturen mit Einzelkulturbeiträgen oder Getreidezulage wird landwirtschaftlich, technisch oder industriell verwertet."@de ;
+    prov:wasDerivedFrom passage:c8b8300c-d1c9-51ca-9402-b14cc41f2639 ;
+    eCH-0264:appliesTo program:64f06f42-ed80-53ab-af18-dccbba0fa686 .
+
+condition:99996efe-e898-55b5-bc5e-ada49ea37c7b a eCH-0264:Condition ;
+    schema:name "Die deklarierten Flächenmasse der Bewirtschaftungsparzellen oder Bewirtschaftungseinheiten entsprechen den tatsächlichen Flächen."@de ;
+    prov:wasDerivedFrom passage:cd514ccd-1966-5c42-a207-6a03f2fbc8d6 ,
+        passage:4d36d52d-3af4-5584-ab87-ca53959587b8 ,
+        passage:b49d6fe4-3af3-516e-b688-885edee651a3 ,
+        passage:21c493ad-3f52-5fc9-9b52-ad3c9edc170c ,
+        passage:e198c7ab-e1df-5c1b-845e-e8e5b650bf7e ,
+        passage:71092bc5-ccc9-588f-a6cd-a21169003d44 ;
+    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ,
+        program:64f06f42-ed80-53ab-af18-dccbba0fa686 ,
+        program:4ef49282-3864-5274-a33a-948e72002a3b .
+
+condition:e5870a8d-dc3b-5138-b3e2-2071f0d2fa07 a eCH-0264:Condition ;
+    schema:name "Die deklarierten Kulturen und Sorten sind auf den Flächen vorhanden."@de ;
+    prov:wasDerivedFrom passage:a17b3130-3334-5ab6-92ca-c08a48f45383 ,
+        passage:4d36d52d-3af4-5584-ab87-ca53959587b8 ,
+        passage:b49d6fe4-3af3-516e-b688-885edee651a3 ,
+        passage:d31de5c5-1634-52a2-9a6a-95fb03d2a6cb ,
+        passage:684b0295-e189-52a1-9945-0e425e62efc2 ,
+        passage:c8b8300c-d1c9-51ca-9402-b14cc41f2639 ;
+    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ,
+        program:64f06f42-ed80-53ab-af18-dccbba0fa686 .
+
+condition:2353e674-2e40-5448-b2bf-ea6845829c48 a eCH-0264:Condition ;
+    schema:name "Die Flächen in Hanglagen sind mit der richtigen Nutzung und der richtigen Neigungsstufe deklariert."@de ;
+    prov:wasDerivedFrom passage:dded0f37-c490-52be-8b8b-10aac61b366b ,
+        passage:be27f85c-29b3-507b-80d5-8dea1224388b ,
+        passage:8ca37655-19d1-5b75-bbfe-c3eac20f0c5c ,
+        passage:840db246-f322-552d-9b57-6a6fe7610e43 ,
+        passage:4d36d52d-3af4-5584-ab87-ca53959587b8 ,
+        passage:21c493ad-3f52-5fc9-9b52-ad3c9edc170c ;
+    eCH-0264:appliesTo program:2fe9ce06-fa18-5f9d-824a-e5cea08eab2d ,
+        program:52f5eddd-1a47-5a31-8bc1-73ffdb1e2826 ,
+        program:7caa1eb0-d388-547f-a5b0-ec564d1bf060 .
+
+condition:3b5a94b1-6252-5c5c-bdd0-d38e58dcc09d a eCH-0264:Condition ;
+    schema:name "Die Flächen sind mit der richtigen landwirtschaftlichen Zone deklariert."@de ;
+    prov:wasDerivedFrom passage:4d36d52d-3af4-5584-ab87-ca53959587b8 ,
+        passage:21c493ad-3f52-5fc9-9b52-ad3c9edc170c ;
+    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a .
+
+condition:b1ca90c3-7a96-551f-8c46-6929b10003ea a eCH-0264:Condition ;
+    schema:name "Die deklarierten Hochstamm-Feldobstbäume und Einzelbäume sind der richtigen Kategorie, Qualitätsstufe und Vernetzung zugeordnet und in der richtigen Anzahl angegeben."@de ;
+    prov:wasDerivedFrom passage:4d36d52d-3af4-5584-ab87-ca53959587b8 ,
+        passage:b49d6fe4-3af3-516e-b688-885edee651a3 ,
+        passage:21c493ad-3f52-5fc9-9b52-ad3c9edc170c ;
+    eCH-0264:appliesTo program:10a9d79e-dc30-5d84-87a1-3f8ade6b24af .
+
+condition:62278881-f83e-5131-84d0-2adc0b469176 a eCH-0264:Condition ;
+    schema:name "Gepflegte Selven von Edelkastanien werden sachgerecht bewirtschaftet: Die Fläche wird genügend geschnitten und aufgelichtet, Kastanienigel und Laub sind auf mindestens 50 Prozent der Fläche entfernt, Totholz und Wurzelschösslinge sind entfernt."@de ;
+    schema:description "Die Pläne der Fläche liegen vor (Anhang 8 Ziff. 2.1.7 Bst. c DZV)."@de ;
+    prov:wasDerivedFrom passage:f4e52f78-fa0a-5975-af19-86c08629b640 ,
+        passage:d3515509-54e1-523f-8a6d-8e77c7bbfe42 ,
+        passage:4ab026c7-7f59-5eaa-98df-f832e81e2040 ;
+    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a .
+
+condition:a50542a9-d273-595e-b747-0ea8cd137ee6 a eCH-0264:Condition ;
+    schema:name "Die angemeldeten Flächen werden bewirtschaftet und sind nicht vergandet oder verbuscht."@de ;
+    prov:wasDerivedFrom passage:20b92eb0-dd2b-5d2a-b16f-733719304798 ,
+        passage:79185b0e-068b-5855-87da-ab379d4273df ,
+        passage:4ab026c7-7f59-5eaa-98df-f832e81e2040 ;
+    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ,
+        program:64f06f42-ed80-53ab-af18-dccbba0fa686 ,
+        program:4ef49282-3864-5274-a33a-948e72002a3b .
+
+condition:b079ddfe-d662-5f76-b458-87e4dee1f6cc a eCH-0264:Condition ;
+    schema:name "Die angemeldeten Flächen weisen keinen hohen Besatz an Problempflanzen wie Blacken, Ackerkratzdisteln, Flughafer, Quecken, Jakobs-Kreuzkraut oder invasiven Neophyten auf."@de ;
+    prov:wasDerivedFrom passage:7560c95e-2ab2-534e-904a-543c700d94c4 ,
+        passage:4ab026c7-7f59-5eaa-98df-f832e81e2040 ,
+        passage:dcc421a5-c66e-5520-b06a-4c1ef84fd9df ,
+        passage:cf5093fa-4a09-56b5-9a31-4bcad0b085ec ;
+    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ,
+        program:64f06f42-ed80-53ab-af18-dccbba0fa686 ,
+        program:4ef49282-3864-5274-a33a-948e72002a3b .
+
+condition:bb2095ca-93fb-5830-958b-fbd79752bece a eCH-0264:Condition ;
+    schema:name "Der deklarierte Durchschnittsbestand der Nutztiere, die nicht in der Tierverkehrsdatenbank (TVD) erfasst werden, entspricht dem in der Bemessungsperiode tatsächlich auf dem Betrieb gehaltenen Bestand."@de ;
+    schema:description "Betrifft alle Nutztiere ausser Tieren der Rindergattung, Wasserbüffeln, Bisons sowie Tieren der Pferde-, Schaf- und Ziegengattung. Bemessungsperiode ist das Vorjahr (1. Januar bis 31. Dezember)."@de ;
+    prov:wasDerivedFrom passage:6fdc564d-c963-50a7-8335-6d4cb6b80bbf ,
+        passage:959e634a-d8d7-57dc-94bb-0642dba358ee ,
+        passage:1183c664-48bb-58ea-8e65-66b41ebb11fc ,
+        passage:956e0391-a84c-5ec0-877c-b3bbdc819dd8 ;
+    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a .
+
+condition:fbc37aa0-15c8-5504-a372-17ffad3586a7 a eCH-0264:Condition ;
+    schema:name "Der in der Tierverkehrsdatenbank (TVD) für den Betrieb erfasste Bestand an Tieren der Rindergattung, Wasserbüffeln, Bisons sowie Tieren der Pferde-, Schaf- und Ziegengattung stimmt mit dem auf dem Betrieb gehaltenen Bestand überein."@de ;
+    prov:wasDerivedFrom passage:a1092810-fe18-50f0-a17a-103bafa2975e ,
+        passage:ec47855c-b64c-55fc-8f1b-eb6c1738082e ,
+        passage:956e0391-a84c-5ec0-877c-b3bbdc819dd8 ,
+        passage:6463f520-1d7d-540e-911c-a2c4226da8ec ;
+    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a .
+
+condition:33bdda05-8dce-5620-ab15-b9ffb3f3a8a7 a eCH-0264:Condition ;
+    schema:name "Die Zugangsmeldung in der TVD oder die Selbstdeklaration von Tieren, die zur Sömmerung verstellt werden, erfolgt gemäss der Absicht des abgebenden Betriebs."@de ;
+    schema:description "Zur Sömmerung auf anerkannte Sömmerungs- und Gemeinschaftsweidebetriebe verstellte raufutterverzehrende Nutztiere werden an den Bestand des abgebenden Betriebs angerechnet, höchstens während 180 Tagen."@de ;
+    prov:wasDerivedFrom passage:0d4163d3-f0f4-5984-8034-edf7856d45e4 ,
+        passage:7651bd8b-ffc9-5395-bbd3-69884022faff ,
+        passage:956e0391-a84c-5ec0-877c-b3bbdc819dd8 ;
+    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a .
+
+condition:be340830-94d0-5cc6-9577-d46ad9d546e4 a eCH-0264:Condition ;
+    schema:name "Die deklarierte Zahl der gesömmerten Tiere und der Sömmerungstage ist korrekt, plausibel und nachvollziehbar."@de ;
+    prov:wasDerivedFrom passage:0d4163d3-f0f4-5984-8034-edf7856d45e4 ,
+        passage:7651bd8b-ffc9-5395-bbd3-69884022faff ,
+        passage:4d36d52d-3af4-5584-ab87-ca53959587b8 ,
+        passage:956e0391-a84c-5ec0-877c-b3bbdc819dd8 ;
+    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a .
+
+condition:8925930e-04ad-513c-a27f-e8383307babc a eCH-0264:Condition ;
+    schema:name "Die deklarierten Auffuhr- und Abfahrtsdaten der gesömmerten Tiere sind korrekt."@de ;
+    prov:wasDerivedFrom passage:52a0d4ce-1fac-5764-9f19-372527fcf709 ,
+        passage:8ae59a91-4e41-5f4c-8e1b-fdac8089fe92 ,
+        passage:28bc0d43-e322-54de-98f9-a5e4a25d68ff ,
+        passage:40a808eb-0cfa-544f-964f-c4e296930b02 ;
+    eCH-0264:appliesTo program:69bfa67e-c44d-5704-a635-239e1d1e2d6f .
+
+condition:c807e2cd-4528-5756-9a82-ef159caa3943 a eCH-0264:Condition ;
+    schema:name "Auf Sömmerungs- und Gemeinschaftsweidebetrieben stimmt die deklarierte Anzahl der nicht in der TVD erfassten Tiere je Kategorie mit den gesömmerten Tieren überein."@de ;
+    prov:wasDerivedFrom passage:959e634a-d8d7-57dc-94bb-0642dba358ee ,
+        passage:55d77fcf-9e1e-58ed-b5a1-4fdcd3bb071f ,
+        passage:6463f520-1d7d-540e-911c-a2c4226da8ec ;
+    eCH-0264:appliesTo program:69bfa67e-c44d-5704-a635-239e1d1e2d6f .
+
+condition:e21ae4ef-6cb6-5e86-a6ee-d2c701e83042 a eCH-0264:Condition ;
+    schema:name "Die deklarierte Gesamtfläche und Nettoweidefläche des Sömmerungs- oder Gemeinschaftsweidebetriebs stimmen mit der effektiven Fläche überein."@de ;
+    prov:wasDerivedFrom passage:7b8383fe-8f73-5fae-b683-2ab1129e0e94 ,
+        passage:d2478d35-b951-5129-bfb8-a26be069e276 ,
+        passage:a362398e-c7eb-5e33-aa8e-d34acf7fa8c0 ,
+        passage:5fbcdcf9-fe03-54cd-8950-30537bf987ae ;
+    eCH-0264:appliesTo program:69bfa67e-c44d-5704-a635-239e1d1e2d6f .
+
+condition:fbe809d5-5909-5cf0-a521-2ac7604fe9d1 a eCH-0264:Condition ;
+    schema:name "Der Sömmerungs- oder Gemeinschaftsweidebetrieb wird sachgerecht und umweltschonend bewirtschaftet."@de ;
+    prov:wasDerivedFrom passage:6d78a884-94ba-550c-8483-26335b3e52b3 ,
+        passage:33f23d6f-e53d-52c7-b21b-011c5393fd92 ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:7cedb895-bd24-5ec1-b1e3-9530b292848a a eCH-0264:Condition ;
+    schema:name "Auf dem Sömmerungs- oder Gemeinschaftsweidebetrieb tritt keine weidebedingte Erosion auf."@de ;
+    prov:wasDerivedFrom passage:6d78a884-94ba-550c-8483-26335b3e52b3 ,
+        passage:0e2dd6e2-bad0-5ccc-a8c1-38358509e94b ,
+        passage:33f23d6f-e53d-52c7-b21b-011c5393fd92 ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:a3878354-6c8e-5462-9ef0-56bdae943b1d a eCH-0264:Condition ;
+    schema:name "Gebäude, Anlagen (einschliesslich Wasserversorgung und Zäune) und Zufahrten sind in ordnungsgemässem Zustand."@de ;
+    prov:wasDerivedFrom passage:736a61f3-b88f-5553-90f1-767e9540df4a ,
+        passage:33f23d6f-e53d-52c7-b21b-011c5393fd92 ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:e368f32e-57d6-5b65-9b62-dc49ff0a36ab a eCH-0264:Condition ;
+    schema:name "Die Sömmerungstiere werden überwacht und mindestens einmal pro Woche kontrolliert."@de ;
+    prov:wasDerivedFrom passage:12ebb137-99d5-59b1-8ee4-504368cfcee3 ,
+        passage:33f23d6f-e53d-52c7-b21b-011c5393fd92 ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:1d093700-53cb-58a0-af14-ae2678075ac3 a eCH-0264:Condition ;
+    schema:name "Die Weiden sind mit geeigneten Massnahmen vor Verbuschung und Vergandung geschützt."@de ;
+    prov:wasDerivedFrom passage:48dca7aa-78d5-514a-adbf-d63f5c05fe47 ,
+        passage:33f23d6f-e53d-52c7-b21b-011c5393fd92 ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:8f2cf443-1241-5d87-9913-d43aa07975b2 a eCH-0264:Condition ;
+    schema:name "Flächen, die nicht beweidet werden dürfen, sind vor Tritt und Verbiss durch Weidetiere geschützt: Wälder (ausser traditionell beweidete Waldformen), Flächen mit empfindlichen Pflanzenbeständen oder Pioniervegetation, steile felsige Gebiete, Schutthalden und junge Moränen, durch Beweidung erosionsgefährdete Flächen sowie Naturschutzflächen mit Weideverbot."@de ;
+    schema:description "Naturschutzflächen mit Weideverbot sind ausgezäunt."@de ;
+    prov:wasDerivedFrom passage:75826ac3-4056-5149-b2ad-fe859f9b32d6 ,
+        passage:4cebe025-141f-5bf9-9002-147bccefaad0 ,
+        passage:2fad2c31-57af-5b24-a9ec-7b879217939d ,
+        passage:9e858274-5d35-5b52-88df-ecc823b67151 ,
+        passage:fd239987-ba95-585d-b135-01f37a0ffd7c ,
+        passage:dec46146-ef3b-520f-9133-9c29e4cb3b1b ,
+        passage:0e2dd6e2-bad0-5ccc-a8c1-38358509e94b ,
+        passage:e3994ad1-fef1-54b8-84ff-1920b2f764a6 ,
+        passage:33f23d6f-e53d-52c7-b21b-011c5393fd92 ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:00842806-b34c-5434-8f01-282b5b99895f a eCH-0264:Condition ;
+    schema:name "Naturschutzflächen werden nach den für sie geltenden Vorschriften bewirtschaftet."@de ;
+    prov:wasDerivedFrom passage:5b9194fd-8f3e-5dcd-8af4-9d94cca9166f ,
+        passage:33f23d6f-e53d-52c7-b21b-011c5393fd92 ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:f0ec5b69-c43c-5f91-9d24-05a546b390eb a eCH-0264:Condition ;
+    schema:name "Beim Mulchen zur Weidepflege und zur Bekämpfung krautiger Problempflanzen bleibt die Gras- und Krautnarbe intakt, und es werden keine nach dem Natur- und Heimatschutzgesetz geschützten Flächen gemulcht."@de ;
+    prov:wasDerivedFrom passage:3e55f5f6-eba2-537e-914b-cef0026e8d0b ,
+        passage:86625fb6-fcfe-5dea-ab41-562b9b1f34b6 ,
+        passage:723b7e40-245b-5e5a-b344-89bd524eced2 ,
+        passage:33f23d6f-e53d-52c7-b21b-011c5393fd92 ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:c0cc8690-fe17-5948-aea8-0b0561217adc a eCH-0264:Condition ;
+    schema:name "Mulchen zur Entbuschung erfolgt nur mit einer vorgängigen Bewilligung des Kantons."@de ;
+    prov:wasDerivedFrom passage:0ae64c1a-1f61-5fdd-be0a-982c3308cd35 ,
+        passage:33f23d6f-e53d-52c7-b21b-011c5393fd92 ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:a19561be-b81f-5086-aef6-e33eddf238d2 a eCH-0264:Condition ;
+    schema:name "Beim Mulchen zur Entbuschung sind die Auflagen der kantonalen Bewilligung eingehalten."@de ;
+    schema:description "Die Bewilligung enthält, sofern der Kanton nicht begründet abweicht: Eingriff frühestens ab dem 15. August; höchstens 10 Prozent der bearbeiteten Bodenoberfläche nach dem Eingriff beschädigt; Mosaik von offenen Weideflächen und Sträuchern mit Sträuchern auf mindestens 1 Are pro 10 Aren."@de ;
+    prov:wasDerivedFrom passage:aa869a51-ac46-538b-bf43-2907488b2668 ,
+        passage:9a7dd841-ba38-5653-9298-5ca4722d7515 ,
+        passage:9b45e48f-8113-58cc-9d14-7a668c578121 ,
+        passage:47175ebf-689b-57ed-988c-f590fb87eae1 ,
+        passage:f0c57807-7eac-5472-a82e-163d8391339d ,
+        passage:33f23d6f-e53d-52c7-b21b-011c5393fd92 ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:d5982468-3d6e-5c68-9639-93a3ec6b07fb a eCH-0264:Condition ;
+    schema:name "Mulchen zur Entbuschung erfolgt auf derselben Fläche höchstens zwei Jahre in Folge und danach frühestens wieder nach acht Jahren."@de ;
+    prov:wasDerivedFrom passage:dffc110c-b19d-5f81-9a01-c4d7cffb50c2 ,
+        passage:33f23d6f-e53d-52c7-b21b-011c5393fd92 ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:a93dbeb3-bf51-5967-97ae-0c73f290481c a eCH-0264:Condition ;
+    schema:name "Die Weideflächen werden mit alpeigenem Dünger gedüngt; alpfremde Dünger werden nur mit Bewilligung der zuständigen kantonalen Fachstelle zugeführt."@de ;
+    prov:wasDerivedFrom passage:cb1fdff4-8ddb-5ae0-983c-d5da7a245c6e ,
+        passage:e6d5483c-9ecc-51ef-8ba0-b243ecc695ca ,
+        passage:33f23d6f-e53d-52c7-b21b-011c5393fd92 ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:a1ecc800-7772-52c1-a716-0441466a6d73 a eCH-0264:Condition ;
+    schema:name "Es werden keine stickstoffhaltigen Mineraldünger und keine alpfremden flüssigen Dünger ausgebracht."@de ;
+    prov:wasDerivedFrom passage:de019eef-3f8b-536d-b00b-691e09a832be ,
+        passage:33f23d6f-e53d-52c7-b21b-011c5393fd92 ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:68267352-f56f-58f0-af86-f8efb7e27e55 a eCH-0264:Condition ;
+    schema:name "Für jede Düngerzufuhr sind Zeitpunkt, Art, Menge und Herkunft des Düngers in einem Journal festgehalten."@de ;
+    prov:wasDerivedFrom passage:42da8123-f037-5d06-8db4-8dd66a9bac88 ,
+        passage:b1aadd74-a374-5d5d-8260-f831cc8586be ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:111a5b24-1630-5177-9654-6fd9db5770a9 a eCH-0264:Condition ;
+    schema:name "Zur Überbrückung witterungsbedingter Ausnahmesituationen werden höchstens 50 kg Dürrfutter oder 140 kg Silage pro Normalstoss (NST) und Sömmerungsperiode zugeführt."@de ;
+    prov:wasDerivedFrom passage:8692bd56-cce4-5fc0-bc1d-e7ae8606a4d3 ,
+        passage:e7f9b0cf-55b8-5a03-a971-52b8477ca127 ,
+        passage:33f23d6f-e53d-52c7-b21b-011c5393fd92 ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:b47452c6-c955-58fe-af80-937f7f655deb a eCH-0264:Condition ;
+    schema:name "Für Milchkühe, Milchziegen und Milchschafe werden zusätzlich höchstens 100 kg Dürrfutter pro NST und Sömmerungsperiode zugeführt."@de ;
+    prov:wasDerivedFrom passage:58500f1a-cc13-53ed-89ef-2eb15dbb5523 ,
+        passage:33f23d6f-e53d-52c7-b21b-011c5393fd92 ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:f51c816f-d2e2-5a9f-b470-5691431179c9 a eCH-0264:Condition ;
+    schema:name "Für Milchkühe, Milchziegen und Milchschafe werden zusätzlich höchstens insgesamt 100 kg Kraftfutter (ohne Mineralsalze), Trockengras oder Trockenmais pro NST und Sömmerungsperiode zugeführt."@de ;
+    prov:wasDerivedFrom passage:58500f1a-cc13-53ed-89ef-2eb15dbb5523 ,
+        passage:33f23d6f-e53d-52c7-b21b-011c5393fd92 ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:388681cf-d9b1-5a48-9ee1-971300320b85 a eCH-0264:Condition ;
+    schema:name "Schweinen wird Kraftfutter nur als Ergänzung zu den alpeigenen Milchnebenprodukten verfüttert."@de ;
+    prov:wasDerivedFrom passage:afcefff1-460f-5f38-967c-54f4a2d64699 ,
+        passage:33f23d6f-e53d-52c7-b21b-011c5393fd92 ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:8e6e0320-a250-5017-bf97-d6bbfd9a1b01 a eCH-0264:Condition ;
+    schema:name "Für jede Zufuhr von Futter (Dürrfutter, Silage, Kraftfutter) sind Zeitpunkt, Art, Menge und Herkunft des Futters in einem Journal festgehalten."@de ;
+    prov:wasDerivedFrom passage:be2a2a9d-8d75-5660-b6bd-821589c7c78d ,
+        passage:b1aadd74-a374-5d5d-8260-f831cc8586be ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:006adb25-57ee-53e6-b8d2-e8f997db8249 a eCH-0264:Condition ;
+    schema:name "Problempflanzen wie Blacken, Ackerkratzdisteln, Weisser Germer, Jakobs- und Alpenkreuzkraut werden bekämpft, sodass sie sich nicht ausbreiten."@de ;
+    prov:wasDerivedFrom passage:0443f820-805f-5231-8392-7cdc264c80c3 ,
+        passage:33f23d6f-e53d-52c7-b21b-011c5393fd92 ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:022d5b7f-d78c-593d-9682-5005e1f16bbe a eCH-0264:Condition ;
+    schema:name "Herbizide werden nur zur Einzelstockbehandlung eingesetzt, ausser bei Flächenbehandlungen mit Bewilligung der zuständigen kantonalen Fachstelle im Rahmen eines Sanierungsplans."@de ;
+    prov:wasDerivedFrom passage:585c546c-d42f-5b50-9718-bc297dbb753b ,
+        passage:33f23d6f-e53d-52c7-b21b-011c5393fd92 ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:00604ae3-4de0-5732-816e-86153cef27b5 a eCH-0264:Condition ;
+    schema:name "Die weitergehenden Anforderungen und Vorgaben eines allfälligen Bewirtschaftungsplans sind eingehalten."@de ;
+    prov:wasDerivedFrom passage:52c06b13-d77c-5359-952f-e658ccb495cd ,
+        passage:7a807f15-e283-5e3c-9e63-e49053365595 ,
+        passage:33f23d6f-e53d-52c7-b21b-011c5393fd92 ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:d6e4a9d9-794f-506b-8199-ed30b4f65bdf a eCH-0264:Condition ;
+    schema:name "Die Weiden werden weder zu intensiv noch zu extensiv genutzt."@de ;
+    schema:description "Bei Schafweiden mit ständiger Behirtung oder Umtriebsweide ist die Nutzung angepasst und die Beweidung gleichmässig ohne Übernutzung."@de ;
+    prov:wasDerivedFrom passage:d7f471ac-7240-5ae7-bd25-6c17923fef71 ,
+        passage:27649c3d-b9ec-5bbe-b561-572243190507 ,
+        passage:845e2909-bac6-5d60-b555-9123f3d2cb59 ,
+        passage:33f23d6f-e53d-52c7-b21b-011c5393fd92 ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:61740cc3-453d-5a36-a7aa-4fe2f7431271 a eCH-0264:Condition ;
+    schema:name "Die Bewirtschaftung verursacht keine ökologischen Schäden."@de ;
+    prov:wasDerivedFrom passage:6d78a884-94ba-550c-8483-26335b3e52b3 ,
+        passage:b3d4da7e-ba0f-554d-bede-b188c4a98763 ,
+        passage:33f23d6f-e53d-52c7-b21b-011c5393fd92 ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:300a8630-dc16-5537-9907-f3ea770bcfe6 a eCH-0264:Condition ;
+    schema:name "Ein für den Betrieb erstellter Bewirtschaftungsplan liegt bei der Kontrolle vor."@de ;
+    prov:wasDerivedFrom passage:52c06b13-d77c-5359-952f-e658ccb495cd ,
+        passage:ca8fecb5-747a-5a97-b665-a098eab93bd2 ,
+        passage:6a99360e-a265-55b4-845a-04a8853f6dc7 ,
+        passage:7a807f15-e283-5e3c-9e63-e49053365595 ,
+        passage:b1aadd74-a374-5d5d-8260-f831cc8586be ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:844a56cc-0248-5ba0-a801-fc008a0fac9a a eCH-0264:Condition ;
+    schema:name "Verlangt der Bewirtschaftungsplan Aufzeichnungen über Bestossung, Düngung, Zufütterung oder Bekämpfung von Problempflanzen, so sind diese vorhanden und vollständig."@de ;
+    prov:wasDerivedFrom passage:7d7cc8b1-150e-51ea-9569-e8e7269507f9 ,
+        passage:b1aadd74-a374-5d5d-8260-f831cc8586be ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:2e748fda-6491-54a0-a068-d194774fd23f a eCH-0264:Condition ;
+    schema:name "Verlangen kantonale Auflagen Aufzeichnungen über Weideführung, Düngung oder Futterzufuhr, so sind diese vorhanden und vollständig."@de ;
+    prov:wasDerivedFrom passage:b3d4da7e-ba0f-554d-bede-b188c4a98763 ,
+        passage:b1aadd74-a374-5d5d-8260-f831cc8586be ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:e06d7eb5-29b6-5510-9b06-3446e22cf325 a eCH-0264:Condition ;
+    schema:name "Die beweidbaren Flächen und die Flächen, die nicht beweidet werden dürfen, sind auf einer Karte eingetragen."@de ;
+    prov:wasDerivedFrom passage:1fa68c81-9d03-58d8-ba67-daf8242c204f ,
+        passage:b1aadd74-a374-5d5d-8260-f831cc8586be ;
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+
+condition:176419f3-3599-5a57-9ead-6d980b05faee a eCH-0264:Condition ;
+    schema:name "Ein vom Kanton bewilligtes einzelbetriebliches Herdenschutzkonzept liegt vor."@de ;
+    prov:wasDerivedFrom passage:2f807338-0dd4-565d-9562-b449efaa4561 ,
+        passage:1f9aff9d-aa00-52d7-8986-a7d881dcbdcc ,
+        passage:b1aadd74-a374-5d5d-8260-f831cc8586be ;
+    eCH-0264:appliesTo program:9d8ff6af-6368-5e37-9263-c38742880b4d .
+
+condition:896bb7e0-3602-5a95-b07d-6f17cd81ce9d a eCH-0264:Condition ;
+    schema:name "Die Anforderungen und Auflagen des bewilligten einzelbetrieblichen Herdenschutzkonzepts sind eingehalten."@de ;
+    prov:wasDerivedFrom passage:ee854c5e-bb3f-5cca-acf9-9bbc80e53848 ,
+        passage:2f807338-0dd4-565d-9562-b449efaa4561 ,
+        passage:8bf29f6b-d75b-563f-a169-70e2910a39c4 ;
+    eCH-0264:appliesTo program:9d8ff6af-6368-5e37-9263-c38742880b4d .
+
+condition:1916964d-48b1-5e92-a3e5-309d8435c351 a eCH-0264:Condition ;
+    schema:name "Alle Tiere einer Tierkategorie, für die der Zusatzbeitrag beantragt ist, werden nach dem Herdenschutzkonzept geschützt."@de ;
+    prov:wasDerivedFrom passage:c189e940-2d6e-5c59-b79c-918028f0550c ,
+        passage:733447a8-d26d-51ae-a6d1-3bd85bc01a46 ,
+        passage:8bf29f6b-d75b-563f-a169-70e2910a39c4 ;
+    eCH-0264:appliesTo program:9d8ff6af-6368-5e37-9263-c38742880b4d .
+
+condition:22077b14-bd71-5bf9-887c-6a8e68f2984d a eCH-0264:Condition ;
+    schema:name "Die Schafherde wird von einem Hirten oder einer Hirtin mit Hunden geführt."@de ;
+    prov:wasDerivedFrom passage:3039f970-fbc6-5c01-98fb-6fdb284927ec ,
+        passage:a9531d65-ea21-51b9-bcb5-fed44e83b54f ;
+    eCH-0264:appliesTo program:5211fc74-749f-572f-b70d-10f596fa342a .
+
+condition:f9fd71f6-e6bb-5f61-86ce-ad1a0831b205 a eCH-0264:Condition ;
+    schema:name "Die Schafherde wird täglich auf einen vom Hirten oder von der Hirtin ausgewählten Weideplatz geführt."@de ;
+    prov:wasDerivedFrom passage:3039f970-fbc6-5c01-98fb-6fdb284927ec ,
+        passage:a9531d65-ea21-51b9-bcb5-fed44e83b54f ;
+    eCH-0264:appliesTo program:5211fc74-749f-572f-b70d-10f596fa342a .
+
+condition:1dd5c8cb-abbe-5d1a-b848-bd8f7a9f9ca3 a eCH-0264:Condition ;
+    schema:name "Die Weidefläche der Schafe ist in Sektoren aufgeteilt."@de ;
+    prov:wasDerivedFrom passage:4637d873-9975-5131-844f-5fe48a433be8 ,
+        passage:a9531d65-ea21-51b9-bcb5-fed44e83b54f ;
+    eCH-0264:appliesTo program:5211fc74-749f-572f-b70d-10f596fa342a .
+
+condition:eeb0f49c-78e3-55ef-8c88-7910a67fdf0a a eCH-0264:Condition ;
+    schema:name "Bei Schafen mit ständiger Behirtung sind die Weidesektoren, bei Umtriebsweide die Koppeln auf einem Plan festgehalten."@de ;
+    prov:wasDerivedFrom passage:4637d873-9975-5131-844f-5fe48a433be8 ,
+        passage:54f3b7de-0199-5b62-88a0-560fc3263278 ,
+        passage:b1aadd74-a374-5d5d-8260-f831cc8586be ;
+    eCH-0264:appliesTo program:5211fc74-749f-572f-b70d-10f596fa342a ,
+        program:052a61d0-4694-5a51-a8a5-d4d15eda9404 .
+
+condition:dfd03d13-d17e-5299-8248-72c8573c0299 a eCH-0264:Condition ;
+    schema:name "Bei Schafen mit ständiger Behirtung oder auf Umtriebsweide wird ein Weidejournal geführt."@de ;
+    prov:wasDerivedFrom passage:dbfdfdcb-af86-577a-a95d-0a62f7ac9e9b ,
+        passage:9d521a45-0abd-5331-8b1f-046d6b241350 ,
+        passage:b1aadd74-a374-5d5d-8260-f831cc8586be ;
+    eCH-0264:appliesTo program:5211fc74-749f-572f-b70d-10f596fa342a ,
+        program:052a61d0-4694-5a51-a8a5-d4d15eda9404 .
+
+condition:b461cd15-08e8-5b16-a317-2271c0d1e1ff a eCH-0264:Condition ;
+    schema:name "Bei Schafen mit ständiger Behirtung oder auf Umtriebsweide wird derselbe Sektor, dieselbe Weidefläche oder dieselbe Koppel während höchstens zwei Wochen beweidet."@de ;
+    schema:description "Im Rahmen eines einzelbetrieblichen Herdenschutzkonzepts kann der Kanton Abweichungen bewilligen. Bei Bestossung nach dem 1. August in abgeschlossenen, hoch gelegenen Geländekammern kann der Kanton auf die Einschränkung der Weidedauer verzichten."@de ;
+    prov:wasDerivedFrom passage:d302370d-480b-5ea8-b6b7-14c8ac97fa93 ,
+        passage:bcbd2ed1-ef32-5a4f-8865-2f0d0473ae26 ,
+        passage:585cd1a3-238d-5578-a25c-e24a363bac4c ,
+        passage:82cc824f-ec01-559a-abba-d98c37fe794e ,
+        passage:e1761e32-f08a-556e-a290-10fba552673c ,
+        passage:a9531d65-ea21-51b9-bcb5-fed44e83b54f ,
+        passage:2ae01ed6-bf72-53cd-839a-b689193b2aff ;
+    eCH-0264:appliesTo program:5211fc74-749f-572f-b70d-10f596fa342a ,
+        program:052a61d0-4694-5a51-a8a5-d4d15eda9404 .
+
+condition:f45af18d-c3af-5c3f-8c2e-9b88eac0dd35 a eCH-0264:Condition ;
+    schema:name "Bei Schafen mit ständiger Behirtung oder auf Umtriebsweide wird dieselbe Fläche oder Koppel frühestens nach vier Wochen wieder beweidet."@de ;
+    schema:description "Im Rahmen eines einzelbetrieblichen Herdenschutzkonzepts kann der Kanton Abweichungen bewilligen."@de ;
+    prov:wasDerivedFrom passage:d302370d-480b-5ea8-b6b7-14c8ac97fa93 ,
+        passage:bcbd2ed1-ef32-5a4f-8865-2f0d0473ae26 ,
+        passage:585cd1a3-238d-5578-a25c-e24a363bac4c ,
+        passage:82cc824f-ec01-559a-abba-d98c37fe794e ,
+        passage:a9531d65-ea21-51b9-bcb5-fed44e83b54f ,
+        passage:2ae01ed6-bf72-53cd-839a-b689193b2aff ;
+    eCH-0264:appliesTo program:5211fc74-749f-572f-b70d-10f596fa342a ,
+        program:052a61d0-4694-5a51-a8a5-d4d15eda9404 .
+
+condition:e25fdca4-d538-590a-8eb2-141aadf6ce93 a eCH-0264:Condition ;
+    schema:name "Bei Schafen mit ständiger Behirtung oder auf Umtriebsweide erfolgt die Beweidung frühestens 20 Tage nach der Schneeschmelze."@de ;
+    prov:wasDerivedFrom passage:7f93e3c5-bcdb-5a37-a869-aa29c4e50f10 ,
+        passage:a0ea305a-42c3-589c-a07d-d2a78b4243ec ,
+        passage:a9531d65-ea21-51b9-bcb5-fed44e83b54f ,
+        passage:2ae01ed6-bf72-53cd-839a-b689193b2aff ;
+    eCH-0264:appliesTo program:5211fc74-749f-572f-b70d-10f596fa342a ,
+        program:052a61d0-4694-5a51-a8a5-d4d15eda9404 .
+
+condition:025ac485-4897-5258-bddb-08d4953b45fb a eCH-0264:Condition ;
+    schema:name "Kunststoffweidenetze werden nur während der Beweidung eingesetzt und nach dem Wechsel der Koppel oder der Weidefläche umgehend entfernt."@de ;
+    schema:description "Der Kanton kann Auflagen für die Einzäunung verfügen und im Rahmen eines Herdenschutzkonzepts bewilligen, dass Netze über die Aufenthaltsdauer hinaus stehen bleiben."@de ;
+    prov:wasDerivedFrom passage:ecbb487a-637a-5f4f-ad53-f8bbdbb93143 ,
+        passage:5c687f0a-e868-5b75-8832-6d3806a439de ,
+        passage:585cd1a3-238d-5578-a25c-e24a363bac4c ,
+        passage:82cc824f-ec01-559a-abba-d98c37fe794e ,
+        passage:a9531d65-ea21-51b9-bcb5-fed44e83b54f ,
+        passage:2ae01ed6-bf72-53cd-839a-b689193b2aff ;
+    eCH-0264:appliesTo program:5211fc74-749f-572f-b70d-10f596fa342a ,
+        program:052a61d0-4694-5a51-a8a5-d4d15eda9404 .
+
+condition:96d22037-5e86-5fe2-8b9b-5e25b304d153 a eCH-0264:Condition ;
+    schema:name "Die Übernachtungsplätze der Schafe werden so ausgewählt und genutzt, dass ökologische Schäden vermieden werden."@de ;
+    prov:wasDerivedFrom passage:3fb1b229-fbae-5d11-9dbf-48a7b1a95ca1 ,
+        passage:585cd1a3-238d-5578-a25c-e24a363bac4c ,
+        passage:a9531d65-ea21-51b9-bcb5-fed44e83b54f ;
+    eCH-0264:appliesTo program:5211fc74-749f-572f-b70d-10f596fa342a .
+
+condition:01e19d20-887b-5038-805a-2c9a9ac2596e a eCH-0264:Condition ;
+    schema:name "Die Schafe weiden während der gesamten Sömmerungsdauer in Koppeln, die eingezäunt oder natürlich klar abgegrenzt sind."@de ;
+    prov:wasDerivedFrom passage:32a1827f-182a-56b4-a1ba-34a7592fd62d ,
+        passage:2ae01ed6-bf72-53cd-839a-b689193b2aff ;
+    eCH-0264:appliesTo program:052a61d0-4694-5a51-a8a5-d4d15eda9404 .
+
+condition:5474d804-94ce-595a-9a3c-57021533aeca a eCH-0264:Condition ;
+    schema:name "Der Umtrieb der Schafe erfolgt regelmässig unter Berücksichtigung von Koppelfläche, Bestossung und Standortbedingungen."@de ;
+    prov:wasDerivedFrom passage:f0fcc580-cf3a-590e-a57d-a1fc0b8639bd ,
+        passage:2ae01ed6-bf72-53cd-839a-b689193b2aff ;
+    eCH-0264:appliesTo program:052a61d0-4694-5a51-a8a5-d4d15eda9404 .
+
+condition:f6292bd1-af28-50ee-9276-f022aa296751 a eCH-0264:Condition ;
+    schema:name "Von der Saat bis zur Ernte der Hauptkultur werden keine Pflanzenschutzmittel mit chemischen Stoffen der Wirkungsarten Phytoregulator, Fungizid, Stimulator der natürlichen Abwehrkräfte oder Insektizid eingesetzt."@de ;
+    schema:description "Erlaubt sind Stoffe mit der Wirkungsart «Stoff mit geringem Risiko», die Saatgutbeizung, im Raps Insektizide auf Basis von Kaolin gegen den Rapsglanzkäfer, im Kartoffelanbau Fungizide und bei Pflanzkartoffeln Paraffinöl. Getreide für die zugelassene Saatgutproduktion kann auf Gesuch hin ausgenommen werden."@de ;
+    prov:wasDerivedFrom passage:07077a20-185b-5e3d-8af8-4f3956c8c15a ,
+        passage:b3aab6df-7fa1-526a-a27a-2a9330dd0d1c ,
+        passage:9ebf495a-8c9e-556f-9efb-0fee4ff97e33 ,
+        passage:a2c024d6-80fd-529e-b15a-65f77a112590 ,
+        passage:d51771b0-7aa7-5dc3-ab19-fe7e5f1f71d6 ,
+        passage:8f3d8af9-deb8-5afc-b561-1b4ae14e4d90 ,
+        passage:560ac466-2fca-56d2-8ef0-80ebf2fb75cb ,
+        passage:48e5597a-08cb-55f2-b8ac-1b9d8f8dbd35 ,
+        passage:5777f36c-62b0-5f5f-8eea-f52f204a81b7 ,
+        passage:ccedd112-f7ea-5917-9f22-acd6aee7f8f0 ,
+        passage:d3ec4dd7-e866-51c0-87d9-5e14930b0dcb ,
+        passage:6d74b339-23c2-5834-b27b-820185c53683 ;
+    eCH-0264:appliesTo program:d059f94d-a7df-5dc2-9a38-f4c6a0e8afc0 .
+
+condition:8459c463-fe13-53ec-83b7-665d22029eef a eCH-0264:Condition ;
+    schema:name "Der Verzicht auf Pflanzenschutzmittel ist pro Hauptkultur auf dem gesamten Betrieb eingehalten."@de ;
+    prov:wasDerivedFrom passage:68069874-aeb5-58ac-b618-3ca09429e39e ;
+    eCH-0264:appliesTo program:d059f94d-a7df-5dc2-9a38-f4c6a0e8afc0 .
+
+condition:b3121a38-b08d-5fcb-9258-97e0ae5e35ea a eCH-0264:Condition ;
+    schema:name "Auf Flächen mit einjährigem Freilandgemüse und einjährigen Beerenkulturen werden während eines Jahres keine Insektizide und Akarizide mit chemischen Stoffen dieser Wirkungsarten eingesetzt."@de ;
+    prov:wasDerivedFrom passage:9440e6a0-0857-51e2-981f-8b6fed391085 ,
+        passage:ecd47c94-acd4-5541-beb0-34395208211e ,
+        passage:56d9634d-8111-5340-90dc-3738241cce14 ;
+    eCH-0264:appliesTo program:511cfc8e-ceba-5894-b997-dc2ecf3ae225 .
+
+condition:da3a22b4-1de5-558a-bf55-54eaf77a647e a eCH-0264:Condition ;
+    schema:name "In Obstanlagen, Reben und Beerenkulturen werden nach der Blüte nur Insektizide, Akarizide und Fungizide eingesetzt, die nach der Bio-Verordnung erlaubt sind."@de ;
+    schema:description "«Nach der Blüte» nach BBCH: Kernobst Code 71 (Fruchtdurchmesser bis 10 mm), Steinobst Code 71 (Fruchtknoten vergrössert sich), anderes Obst und Beeren Code 71 (beginnendes Fruchtwachstum), Reben Code 73 (Beeren schrotkorngross)."@de ;
+    prov:wasDerivedFrom passage:8efdd0b2-7881-5842-8ac7-9edd18c65e0b ,
+        passage:bcf3d12f-1652-5234-8e5d-b6e171ff1440 ,
+        passage:41bcadcb-9fc2-5f28-b421-a0bd88e260ed ,
+        passage:e4584cc2-7550-5c75-8bf5-1484d98107f5 ,
+        passage:7ec8d898-d1f3-55ef-b054-b1c7344af80f ,
+        passage:1d5880b5-4d3b-5941-abea-3ad338ecf0a3 ;
+    eCH-0264:appliesTo program:a7c2b9fc-2dbb-5cd3-be77-e9181a35bd7f .
+
+condition:40b078cf-0e5b-53f1-8742-0f5ffc9d19e5 a eCH-0264:Condition ;
+    schema:name "Der Kupfereinsatz beträgt pro Hektare und Jahr im Reb- und Kernobstbau höchstens 1,5 kg und im Steinobst-, Beeren- und übrigen Obstanbau höchstens 3 kg."@de ;
+    prov:wasDerivedFrom passage:2f752635-a321-5459-bb41-87395195d876 ,
+        passage:4112b871-91b8-5486-adcd-12625b58de76 ,
+        passage:32d2b9ae-7136-5b15-a137-cb8fa6ead218 ;
+    eCH-0264:appliesTo program:a7c2b9fc-2dbb-5cd3-be77-e9181a35bd7f .
+
+condition:a5873fad-c191-5e5a-9880-8bd0594fd6c0 a eCH-0264:Condition ;
+    schema:name "Bei Dauerkulturen sind die Verzichtsanforderungen auf derselben Fläche während vier aufeinanderfolgenden Jahren eingehalten."@de ;
+    schema:description "Beim Beitrag für Dauerkulturen mit Hilfsmitteln nach der biologischen Landwirtschaft endet die Verpflichtung vorzeitig, wenn der Betrieb auf die biologische Landwirtschaft umstellt."@de ;
+    prov:wasDerivedFrom passage:8087b584-6904-557c-aa3d-1a8c3a6d106f ,
+        passage:974bdb39-e8be-5896-acb3-f192965995ee ,
+        passage:b805e64d-a176-50ac-849d-387ea9304252 ;
+    eCH-0264:appliesTo program:a7c2b9fc-2dbb-5cd3-be77-e9181a35bd7f ,
+        program:9905125a-3d8c-5df3-8687-b87682b2872b ,
+        program:e850fc52-a3c2-5460-a568-9bf18225ad83 .
+
+condition:eb7c7042-e305-5d0b-a8e9-efe6e6cf9db0 a eCH-0264:Condition ;
+    schema:name "In den angemeldeten Dauerkulturen werden nur Pflanzenschutzmittel und Dünger eingesetzt, die nach der Bio-Verordnung erlaubt sind."@de ;
+    prov:wasDerivedFrom passage:52122744-7a9f-5531-bbe6-2dcb6461671b ,
+        passage:0264ad72-7068-533d-bd0f-374376078704 ;
+    eCH-0264:appliesTo program:9905125a-3d8c-5df3-8687-b87682b2872b .
+
+condition:b37c3aaa-f6f0-56e4-9520-0fa645175d6c a eCH-0264:Condition ;
+    schema:name "Bei Hauptkulturen der offenen Ackerfläche werden von der Ernte der vorangehenden Hauptkultur bis zur Ernte der beitragsberechtigten Kultur keine Herbizide eingesetzt, ausser zur Einzelstockbehandlung oder zur Bandbehandlung ab der Saat auf höchstens 50 Prozent der Fläche."@de ;
+    schema:description "Der Verzicht ist pro Hauptkultur auf dem gesamten Betrieb einzuhalten. Bei Zuckerrüben ist zusätzlich eine Behandlung ab der Saat bis zum 4-Blatt-Stadium erlaubt, bei Kartoffeln eine Behandlung zur Eliminierung der Stauden."@de ;
+    prov:wasDerivedFrom passage:3890995b-c518-590d-a640-7ee4ffd9fb49 ,
+        passage:b27ae303-aa91-57ac-969e-3d0f1f7852e0 ,
+        passage:56e90ce8-f281-55ea-a946-3525bf7318c3 ,
+        passage:34bdced4-e567-576c-bf54-91dfd1a5b856 ,
+        passage:02eb630b-46a2-5a3d-8bb1-496f375faf27 ,
+        passage:b26bad5d-a2b1-5bd3-8aa7-a4a4ee371326 ,
+        passage:10474764-00bb-561a-ad39-0805eda6128e ,
+        passage:e080a726-80eb-5d50-8fd0-ea3c773a8b86 ,
+        passage:7b5de07e-5f28-52e7-9a29-0aa0e147f45c ,
+        passage:3f3761b2-63ac-5c83-b2d4-ad054083c486 ,
+        passage:3db992d7-7c14-52d5-8813-e2c488813d2c ,
+        passage:79d947c3-0ce5-50ab-b39a-182e0573991e ,
+        passage:5628c96e-8058-5570-a9d8-d2c76935ab8e ;
+    eCH-0264:appliesTo program:e850fc52-a3c2-5460-a568-9bf18225ad83 .
+
+condition:d361675f-4464-5c92-ac54-52435ae77a7f a eCH-0264:Condition ;
+    schema:name "Bei einjährigem Freilandgemüse, einjährigen Beerenkulturen sowie einjährigen Gewürz- und Medizinalpflanzen werden auf der Fläche während eines Jahres keine Herbizide eingesetzt, ausser zur Einzelstockbehandlung oder zur Bandbehandlung ab der Saat auf höchstens 50 Prozent der Fläche."@de ;
+    prov:wasDerivedFrom passage:edb05ce4-c1dd-54b6-bd3f-447ffc98950b ,
+        passage:9a63a31a-cf03-551b-afd9-fe006aa9ef96 ,
+        passage:10474764-00bb-561a-ad39-0805eda6128e ,
+        passage:e080a726-80eb-5d50-8fd0-ea3c773a8b86 ,
+        passage:7b5de07e-5f28-52e7-9a29-0aa0e147f45c ;
+    eCH-0264:appliesTo program:e850fc52-a3c2-5460-a568-9bf18225ad83 .
+
+condition:0f80f0e9-508c-57ae-b5f2-08c14b97388c a eCH-0264:Condition ;
+    schema:name "In Dauerkulturen werden keine Herbizide eingesetzt, ausser bei gezielter Behandlung mit Blattherbiziden direkt um den Stock beziehungsweise den Stamm."@de ;
+    prov:wasDerivedFrom passage:edb05ce4-c1dd-54b6-bd3f-447ffc98950b ,
+        passage:b805e64d-a176-50ac-849d-387ea9304252 ,
+        passage:3ba05398-8978-5296-ab5e-9bb1fd9f386f ;
+    eCH-0264:appliesTo program:e850fc52-a3c2-5460-a568-9bf18225ad83 .
+
+condition:22d8fd94-ad90-5b5b-939e-946f0166fea1 a eCH-0264:Condition ;
+    schema:name "Gesamtbetrieblich sind immer mindestens 70 Prozent der Flächen mit einjährigem Freilandgemüse (ohne Freiland-Konservengemüse), einjährigen Beeren sowie einjährigen Gewürz- und Medizinalpflanzen mit einer Kultur oder einer Zwischenkultur bedeckt."@de ;
+    prov:wasDerivedFrom passage:1767a3fe-f5d3-58ee-8194-0f6c68548183 ,
+        passage:abfd3588-64f6-5bd6-a315-54f6512787a4 ;
+    eCH-0264:appliesTo program:f5241267-e8f4-5e1d-9cf8-985c3daed249 .
+
+condition:63d7eba8-93c8-5a84-ab52-c7ec18e6672c a eCH-0264:Condition ;
+    schema:name "Bei den übrigen Hauptkulturen der offenen Ackerfläche mit Ernte vor dem 1. Oktober wird auf mindestens 80 Prozent der entsprechenden Fläche innerhalb von sieben Wochen nach der Ernte eine weitere Kultur, eine Winterkultur, eine Zwischenkultur oder eine Gründüngung angelegt."@de ;
+    schema:description "Untersaaten zählen als Kulturen. Flächen mit Ernte nach dem 30. September sind ausgenommen."@de ;
+    prov:wasDerivedFrom passage:3bf3a91a-f942-594c-b533-b8c88d9fbcd3 ,
+        passage:c4bdd540-11b0-53be-8d5a-a2c469ee7892 ,
+        passage:5b2b3cb8-f13f-5ca7-95cd-529d722753e1 ;
+    eCH-0264:appliesTo program:fd2654df-b823-5511-8cfb-9455432f9be3 .
+
+condition:77863222-f7f3-53ce-89e6-02507f54fd2a a eCH-0264:Condition ;
+    schema:name "Auf den Flächen, auf denen nach der Ernte der Hauptkultur eine Folgekultur, Zwischenkultur oder Gründüngung angelegt wurde, erfolgt bis zum 15. Februar des Folgejahres keine Bodenbearbeitung."@de ;
+    schema:description "Ausgenommen sind Flächen, auf denen noch eine Winterkultur angelegt wird, und Flächen, die mit Streifenfrässaat oder Streifensaat für die schonende Bodenbearbeitung angemeldet sind."@de ;
+    prov:wasDerivedFrom passage:c4bdd540-11b0-53be-8d5a-a2c469ee7892 ,
+        passage:e6d02b0b-d501-5f3b-bc10-b684a94b77c2 ;
+    eCH-0264:appliesTo program:fd2654df-b823-5511-8cfb-9455432f9be3 .
+
+condition:a605d70c-15a7-50e3-b995-b9b6776e33c8 a eCH-0264:Condition ;
+    schema:name "Alle Rebflächen des Betriebs, ohne Junganlagen bis zum dritten Standjahr, sind immer zu mindestens 70 Prozent begrünt."@de ;
+    prov:wasDerivedFrom passage:619b58d8-d3e9-5bb7-a720-981081fc847b ,
+        passage:598291df-3de7-50ff-b650-28f704346099 ;
+    eCH-0264:appliesTo program:39fc62df-e4d2-5ceb-9ea4-05855c307431 .
+
+condition:a4ec7931-9614-5a82-8b17-e748b0fd874b a eCH-0264:Condition ;
+    schema:name "Bei Direktsaat wird höchstens 25 Prozent der Bodenoberfläche während der Saat bewegt."@de ;
+    prov:wasDerivedFrom passage:b3c9136d-f9e1-5d44-a6c8-57d73578db95 ,
+        passage:dd9e4487-64f0-580a-9392-3894c2963733 ;
+    eCH-0264:appliesTo program:4a5b82f2-1178-5ed5-bacb-bc914078b3f0 .
+
+condition:0d1a2192-4ec3-5e53-a8f9-79ebe72ebe46 a eCH-0264:Condition ;
+    schema:name "Bei Streifenfrässaat oder Streifensaat werden höchstens 50 Prozent der Bodenoberfläche vor oder während der Saat bearbeitet."@de ;
+    prov:wasDerivedFrom passage:b3c9136d-f9e1-5d44-a6c8-57d73578db95 ,
+        passage:c9a4d3e3-f333-5c0b-b343-fa0d9dd87336 ;
+    eCH-0264:appliesTo program:4a5b82f2-1178-5ed5-bacb-bc914078b3f0 .
+
+condition:55d0e668-201c-534b-b1a4-0774c5a993ba a eCH-0264:Condition ;
+    schema:name "Bei Mulchsaat wird der Boden pfluglos bearbeitet."@de ;
+    schema:description "Für die Saatbeetbereitung der Mulchsaat ist ein Pflug zur Unkrautregulierung zulässig, wenn die Bearbeitungstiefe 10 cm nicht übersteigt und von der Ernte der vorangehenden Hauptkultur bis zur Ernte der beitragsberechtigten Kultur auf Herbizide verzichtet wird."@de ;
+    prov:wasDerivedFrom passage:b3c9136d-f9e1-5d44-a6c8-57d73578db95 ,
+        passage:c6052959-84ba-5c3b-887e-1ee42b8a8a92 ,
+        passage:7473e784-0605-5e26-aed3-43a4c43bcd13 ,
+        passage:915b4853-fb5e-5e61-b464-a1e638732171 ,
+        passage:50dbc9d9-d6fc-5fba-867e-1fbb463d091f ;
+    eCH-0264:appliesTo program:4a5b82f2-1178-5ed5-bacb-bc914078b3f0 .
+
+condition:b2933bea-93c7-5633-bb0b-2c384a9a4ff0 a eCH-0264:Condition ;
+    schema:name "Von der Ernte der vorangehenden Hauptkultur bis zur Ernte der beitragsberechtigten Kultur wird kein Pflug eingesetzt."@de ;
+    schema:description "Ausnahme: Pflug bis 10 cm Tiefe zur Unkrautregulierung bei der Saatbeetbereitung der Mulchsaat, sofern auf Herbizide verzichtet wird."@de ;
+    prov:wasDerivedFrom passage:8c7aec97-8b0d-559b-ba96-d1149893b278 ,
+        passage:7473e784-0605-5e26-aed3-43a4c43bcd13 ;
+    eCH-0264:appliesTo program:4a5b82f2-1178-5ed5-bacb-bc914078b3f0 .
+
+condition:8b967764-3098-5c38-98a8-6ed07840d562 a eCH-0264:Condition ;
+    schema:name "Beim Einsatz von Glyphosat werden höchstens 1,5 kg Wirkstoff pro Hektare ausgebracht."@de ;
+    prov:wasDerivedFrom passage:ce89c6c8-d92e-5a11-986d-2358cdab9014 ;
+    eCH-0264:appliesTo program:4a5b82f2-1178-5ed5-bacb-bc914078b3f0 .
+
+condition:212f4087-fce2-5687-b9bb-c4a6f5198866 a eCH-0264:Condition ;
+    schema:name "Die Flächen mit schonender Bodenbearbeitung umfassen mindestens 60 Prozent der offenen Ackerfläche des Betriebs ohne Buntbrachen, Rotationsbrachen und Säume auf Ackerfläche."@de ;
+    prov:wasDerivedFrom passage:0c70d2c1-0670-5360-9904-62f9ddd26f38 ,
+        passage:87251b2b-7ce8-527a-9a52-9d6028bedb4f ,
+        passage:f052f193-2386-531d-8e9d-48ddc3a0107f ,
+        passage:8fbd3d51-6606-5531-b897-d8ce1fdece44 ,
+        passage:813b05b7-f56c-532b-b51f-e7e51a393b8c ;
+    eCH-0264:appliesTo program:4a5b82f2-1178-5ed5-bacb-bc914078b3f0 .
+
+condition:d9ce2f48-b7db-5b71-833e-1e0410115c62 a eCH-0264:Condition ;
+    schema:name "Die Stickstoffzufuhr übersteigt gemäss Suisse-Bilanz gesamtbetrieblich 90 Prozent des Bedarfs der Kulturen nicht."@de ;
+    schema:description "Die Voraussetzung gilt auch als erfüllt, wenn der Betrieb von der Nährstoffbilanz befreit ist oder die vereinfachte Nährstoffbilanzierung höchstens 90 Prozent der Grenzwerte ergibt. Bei überbetrieblicher Erfüllung der ausgeglichenen Düngerbilanz kann die Voraussetzung überbetrieblich erfüllt werden."@de ;
+    prov:wasDerivedFrom passage:531d3ee9-f8e4-574f-8d66-c409ed88b2eb ,
+        passage:858675dc-a608-5c0e-9b32-11d88d9e4874 ,
+        passage:5f7544f0-27b4-51af-be3e-8e0f0b97a6cf ,
+        passage:5ecae94c-ca4d-53ee-af47-76ba51a43a55 ,
+        passage:45a9257d-8ca1-5731-a2e8-44ef1115d299 ,
+        passage:b31c99fa-4b21-5a11-9728-6412abf6f56b ;
+    eCH-0264:appliesTo program:2b4adfd3-60da-5b07-a422-d4ee43044169 .
+
+condition:da647778-2a06-529c-a362-66aafec6d380 a eCH-0264:Condition ;
+    schema:name "Die Futterrationen der Schweine weisen einen an den Bedarf der Tiere angepassten Nährwert auf."@de ;
+    prov:wasDerivedFrom passage:65fab871-7a3e-51a0-8a4c-c383d4e9fb18 ,
+        passage:0149ff02-fe30-5c93-b6ec-54592042b474 ;
+    eCH-0264:appliesTo program:4cff822d-a660-5601-b7a4-fb879d685a06 .
+
+condition:52ca52b0-2e2c-523a-bc3d-3e14e6364c5b a eCH-0264:Condition ;
+    schema:name "Die gesamten Futterrationen aller auf dem Betrieb gehaltenen Schweine überschreiten den betriebsspezifischen Grenzwert an Rohprotein in Gramm pro Megajoule verdauliche Energie Schwein (g/MJ VES) nicht."@de ;
+    schema:description "Der Grenzwert wird aus den Grenzwerten pro Tierkategorie (z. B. Remonten und Mastschweine 10,50 g/MJ VES, auf Biobetrieben 12,70 g/MJ VES) und dem Tierbestand in GVE gewichtet berechnet. Massgebend ist der Rohproteingehalt der in der abgeschlossenen linearen Korrektur oder Import/Export-Bilanz enthaltenen Futtermittel."@de ;
+    prov:wasDerivedFrom passage:65fab871-7a3e-51a0-8a4c-c383d4e9fb18 ,
+        passage:7ea6f533-f783-56fe-97ed-230921b04ed1 ,
+        passage:916a319f-2f47-50ce-abe0-b95822e131d0 ,
+        passage:90a9943e-bde4-53d8-9a9a-247abd43ae7e ,
+        passage:5ae3749d-90fe-5117-ad96-02e3a6f9d8ff ,
+        passage:8dc1b31d-2a6d-5b09-928c-c628ed310575 ,
+        passage:25764a57-3999-549d-915e-4c34a5eb205d ,
+        passage:1f869e86-2b5f-576f-964f-b9bf308cce2e ,
+        passage:cc65316f-8e72-59db-b271-c4d81cd9ad0c ,
+        passage:7d6c9e87-8e68-5823-aa12-dbe8e3024a23 ,
+        passage:a91ee9d0-834b-5825-9afe-ffeb9efab34f ,
+        passage:0149ff02-fe30-5c93-b6ec-54592042b474 ;
+    eCH-0264:appliesTo program:4cff822d-a660-5601-b7a4-fb879d685a06 .
+
+condition:f4b51e02-7a8a-5fb7-bc25-b3b40b715115 a eCH-0264:Condition ;
+    schema:name "In der Schweinemast werden während der Mastdauer mindestens zwei Futterrationen mit unterschiedlichem Gehalt an Rohprotein in g/MJ VES eingesetzt."@de ;
+    prov:wasDerivedFrom passage:41521c57-133e-547f-a044-aa21b4362000 ,
+        passage:0149ff02-fe30-5c93-b6ec-54592042b474 ;
+    eCH-0264:appliesTo program:4cff822d-a660-5601-b7a4-fb879d685a06 .
+
+condition:8b536671-0ac0-5807-95c5-11c28a7b5c7f a eCH-0264:Condition ;
+    schema:name "In der Schweinemast macht die in der Endmastphase eingesetzte Futterration mindestens 30 Prozent der während der Mastdauer eingesetzten Futtermittel aus, bezogen auf die Trockensubstanz."@de ;
+    prov:wasDerivedFrom passage:41521c57-133e-547f-a044-aa21b4362000 ,
+        passage:0149ff02-fe30-5c93-b6ec-54592042b474 ;
+    eCH-0264:appliesTo program:4cff822d-a660-5601-b7a4-fb879d685a06 .
+
+condition:f1ea84e8-e210-58d2-a788-5da033060078 a eCH-0264:Condition ;
+    schema:name "Die Aufzeichnungen zur Fütterung sind nach den Weisungen zur Berücksichtigung von nährstoffreduziertem Futter in der Suisse-Bilanz (lineare Korrektur nach Futtergehalten oder Import/Export-Bilanz) korrekt und vollständig geführt."@de ;
+    schema:description "Anwendbar ist die Wegleitung Suisse-Bilanz mit Geltung ab dem 1. Januar des laufenden oder des vorangehenden Jahres."@de ;
+    prov:wasDerivedFrom passage:7eca6dff-2c78-5682-ab10-717f3b0a89c2 ,
+        passage:39038fc9-1b20-50f5-a5d4-495323835e6d ,
+        passage:7d6c9e87-8e68-5823-aa12-dbe8e3024a23 ,
+        passage:0149ff02-fe30-5c93-b6ec-54592042b474 ;
+    eCH-0264:appliesTo program:4cff822d-a660-5601-b7a4-fb879d685a06 .
+
+condition:7e716c93-f5dd-508e-a225-a114838a7153 a eCH-0264:Condition ;
+    schema:name "Bestand und Deckung des Pflanzenbestands stimmen mit der Vegetationsaufnahme bei der Anerkennung der Fläche überein, und der Deckungsgrad der prioritären Arten hat sich um höchstens eine Stufe verändert."@de ;
+    schema:description "Stufen des Deckungsgrads: 0 = 0 %; 1 = unter 5 %; 2 = 5–10 %; 3 = 10–25 %; 4 = 25–50 %; 5 = 50–75 %; 6 = 75–100 %."@de ;
+    prov:wasDerivedFrom passage:182d730a-c291-54d2-bb6f-547734512d04 ,
+        passage:27bc25c5-d271-5e6d-9051-010ef3d88ff8 ,
+        passage:f181fb66-2b45-5b16-a5bc-7ba5ec191623 ,
+        passage:e9c36679-8e58-5156-b988-a01cc3a5c52a ,
+        passage:689dc4b3-84ad-5a42-a93b-3e8ea75cb8b3 ;
+    eCH-0264:appliesTo program:4ef49282-3864-5274-a33a-948e72002a3b .
+
+condition:af9f52d5-113d-5582-9587-c59d4cfff255 a eCH-0264:Condition ;
+    schema:name "Der Pflanzenbestand der In-situ-Fläche ist geschlossen und nicht degeneriert."@de ;
+    prov:wasDerivedFrom passage:27bc25c5-d271-5e6d-9051-010ef3d88ff8 ,
+        passage:f181fb66-2b45-5b16-a5bc-7ba5ec191623 ,
+        passage:e9c36679-8e58-5156-b988-a01cc3a5c52a ,
+        passage:689dc4b3-84ad-5a42-a93b-3e8ea75cb8b3 ;
+    eCH-0264:appliesTo program:4ef49282-3864-5274-a33a-948e72002a3b .
+
+condition:95fe2946-1d41-5bfd-a67e-0d1a5bb53340 a eCH-0264:Condition ;
+    schema:name "Auf der In-situ-Fläche wird kein Zuchtsaatgut eingesetzt; lückige Stellen werden nur durch natürliches Versamen oder mit Saatgut aus derselben Fläche nachgesät."@de ;
+    prov:wasDerivedFrom passage:42df0f16-77f2-5293-8724-07414854d594 ,
+        passage:f181fb66-2b45-5b16-a5bc-7ba5ec191623 ,
+        passage:e9c36679-8e58-5156-b988-a01cc3a5c52a ,
+        passage:689dc4b3-84ad-5a42-a93b-3e8ea75cb8b3 ;
+    eCH-0264:appliesTo program:4ef49282-3864-5274-a33a-948e72002a3b .

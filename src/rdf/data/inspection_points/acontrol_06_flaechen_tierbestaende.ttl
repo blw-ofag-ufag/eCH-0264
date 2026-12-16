@@ -120,7 +120,8 @@ inspectionpoint:d05769a6-7d96-5212-bfd6-1baa533976f1 a eCH-0264:InspectionPoint 
         schema:name "06.01_2021, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa .
+    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa ;
+    eCH-0264:checks condition:99996efe-e898-55b5-bc5e-ada49ea37c7b .
 
 inspectionpoint:62d0fdcd-097b-5711-8799-0289d1490cdf a eCH-0264:InspectionPoint ;
     schema:name "Deklaration Flächenmasse korrekt Einzelkulturbeiträge, Getreidezulage"@de,
@@ -136,7 +137,8 @@ inspectionpoint:62d0fdcd-097b-5711-8799-0289d1490cdf a eCH-0264:InspectionPoint 
         schema:name "06.01_2021, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa .
+    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa ;
+    eCH-0264:checks condition:99996efe-e898-55b5-bc5e-ada49ea37c7b .
 
 inspectionpoint:987ae445-d28c-5bd7-9446-86a6bf3da756 a eCH-0264:InspectionPoint ;
     schema:name "Deklaration Kultur oder Sorten korrekt"@de,
@@ -152,7 +154,8 @@ inspectionpoint:987ae445-d28c-5bd7-9446-86a6bf3da756 a eCH-0264:InspectionPoint 
         schema:name "06.01_2021, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa .
+    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa ;
+    eCH-0264:checks condition:e5870a8d-dc3b-5138-b3e2-2071f0d2fa07 .
 
 inspectionpoint:5e0502f6-e238-5fab-b2ac-be1f410e2b1f a eCH-0264:InspectionPoint ;
     schema:name "Deklaration Einzelbäume / Hochstamm-Obstbäume korrekt"@de,
@@ -168,7 +171,8 @@ inspectionpoint:5e0502f6-e238-5fab-b2ac-be1f410e2b1f a eCH-0264:InspectionPoint 
         schema:name "06.01_2021, 04"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa .
+    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa ;
+    eCH-0264:checks condition:b1ca90c3-7a96-551f-8c46-6929b10003ea .
 
 inspectionpoint:03519da1-d4e5-55aa-a08f-7676b8b2af42 a eCH-0264:InspectionPoint ;
     schema:name "Deklaration Daten Flächen in Hanglagen sind korrekt"@de,
@@ -181,7 +185,8 @@ inspectionpoint:03519da1-d4e5-55aa-a08f-7676b8b2af42 a eCH-0264:InspectionPoint 
         schema:name "06.01_2021, 05"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa .
+    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa ;
+    eCH-0264:checks condition:2353e674-2e40-5448-b2bf-ea6845829c48 .
 
 inspectionpoint:f5ddfdc0-cb4b-50a4-8a72-330d3ee158ee a eCH-0264:InspectionPoint ;
     schema:name "Deklaration Daten Flächen nach Zonen ist korrekt"@de,
@@ -194,7 +199,8 @@ inspectionpoint:f5ddfdc0-cb4b-50a4-8a72-330d3ee158ee a eCH-0264:InspectionPoint 
         schema:name "06.01_2021, 06"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa .
+    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa ;
+    eCH-0264:checks condition:3b5a94b1-6252-5c5c-bdd0-d38e58dcc09d .
 
 inspectionpoint:d4f71dbe-f130-5d0c-9ed5-1a7c3d24f6df a eCH-0264:InspectionPoint ;
     schema:name "Flächen sind sachgemäss bewirtschaftet Direktzahlungen, Einzelkulturbeiträge, Getreidezulage, in-situ-Beiträge"@de,
@@ -210,7 +216,9 @@ inspectionpoint:d4f71dbe-f130-5d0c-9ed5-1a7c3d24f6df a eCH-0264:InspectionPoint 
         schema:name "06.01_2021, 07"
     ] ;
     schema:position 7 ;
-    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa .
+    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa ;
+    eCH-0264:checks condition:a50542a9-d273-595e-b747-0ea8cd137ee6 ,
+        condition:b079ddfe-d662-5f76-b458-87e4dee1f6cc .
 
 inspectionpoint:a2fdd388-0c91-56e7-8af3-358aadce96f0 a eCH-0264:InspectionPoint ;
     schema:name "Fläche wird vom Betrieb bewirtschaftet Direktzahlungen, in-situ-Beiträge"@de,
@@ -226,7 +234,9 @@ inspectionpoint:a2fdd388-0c91-56e7-8af3-358aadce96f0 a eCH-0264:InspectionPoint 
         schema:name "06.01_2021, 08"
     ] ;
     schema:position 8 ;
-    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa .
+    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa ;
+    eCH-0264:checks condition:4ce37391-2b61-547c-bde5-b85ecf7eea13 ,
+        condition:915c624e-3f18-5865-84ad-b3afec2d6006 .
 
 inspectionpoint:c487c2f5-ba13-5771-b5e7-55f49fa2c7eb a eCH-0264:InspectionPoint ;
     schema:name "Fläche wird vom Betrieb bewirtschaftet Einzelkulturbeiträge, Getreidezulage"@de,
@@ -242,7 +252,9 @@ inspectionpoint:c487c2f5-ba13-5771-b5e7-55f49fa2c7eb a eCH-0264:InspectionPoint 
         schema:name "06.01_2021, 09"
     ] ;
     schema:position 9 ;
-    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa .
+    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa ;
+    eCH-0264:checks condition:4ce37391-2b61-547c-bde5-b85ecf7eea13 ,
+        condition:915c624e-3f18-5865-84ad-b3afec2d6006 .
 
 inspectionpoint:0a72f37e-44ea-5646-b2da-e91242ab98e3 a eCH-0264:InspectionPoint ;
     schema:name "Gepflegte Selven von Edelkastanien sind sachgerecht bewirtschaftet"@de,
@@ -258,7 +270,8 @@ inspectionpoint:0a72f37e-44ea-5646-b2da-e91242ab98e3 a eCH-0264:InspectionPoint 
         schema:name "06.01_2021, 10"
     ] ;
     schema:position 10 ;
-    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa .
+    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa ;
+    eCH-0264:checks condition:62278881-f83e-5131-84d0-2adc0b469176 .
 
 inspectionpoint:4334b9cb-5427-5b68-9a3a-45fa0290cd98 a eCH-0264:InspectionPoint ;
     schema:name "Ernte und Verwertung der Kulturen erfolgt Einzelkulturbeiträge, Getreidezulage"@de,
@@ -274,7 +287,9 @@ inspectionpoint:4334b9cb-5427-5b68-9a3a-45fa0290cd98 a eCH-0264:InspectionPoint 
         schema:name "06.02_2023, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:f9f65115-ea09-56c5-bee3-222095fde48d .
+    schema:isPartOf checklist:f9f65115-ea09-56c5-bee3-222095fde48d ;
+    eCH-0264:checks condition:6ac783f3-53f7-5cdf-b1b3-aeae5ed0e384 ,
+        condition:d220f6f9-a8f5-5eb7-ab6e-ce358215b4b7 .
 
 inspectionpoint:06ecb41b-e7e2-528c-a9f3-c86c234c7bb9 a eCH-0264:InspectionPoint ;
     schema:name "Tiere ohne Rindvieh, Wasserbüffel, Bisons, Equiden, Schafe und Ziegen: Deklaration des Durchschnittsbestandes ist korrekt"@de,
@@ -290,7 +305,8 @@ inspectionpoint:06ecb41b-e7e2-528c-a9f3-c86c234c7bb9 a eCH-0264:InspectionPoint 
         schema:name "06.03_2018, 02"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:1b495b9a-d602-5e9f-af36-0847ff8f150b .
+    schema:isPartOf checklist:1b495b9a-d602-5e9f-af36-0847ff8f150b ;
+    eCH-0264:checks condition:bb2095ca-93fb-5830-958b-fbd79752bece .
 
 inspectionpoint:0306183e-b532-5909-bdaf-5c16338f0f00 a eCH-0264:InspectionPoint ;
     schema:name "Anrechnung der gesömmerten Tiere am Bestand des Betriebs ist rechtmässig"@de,
@@ -306,7 +322,8 @@ inspectionpoint:0306183e-b532-5909-bdaf-5c16338f0f00 a eCH-0264:InspectionPoint 
         schema:name "06.03_2018, 03"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:1b495b9a-d602-5e9f-af36-0847ff8f150b .
+    schema:isPartOf checklist:1b495b9a-d602-5e9f-af36-0847ff8f150b ;
+    eCH-0264:checks condition:33bdda05-8dce-5620-ab15-b9ffb3f3a8a7 .
 
 inspectionpoint:9bd67fb2-ef14-5cfd-97a2-0dfc6756e591 a eCH-0264:InspectionPoint ;
     schema:name "Deklaration der Zahl der gesömmerten Tiere und Tage ist korrekt"@de,
@@ -329,7 +346,8 @@ inspectionpoint:9bd67fb2-ef14-5cfd-97a2-0dfc6756e591 a eCH-0264:InspectionPoint 
     ] ;
     schema:position 3 ;
     schema:isPartOf checklist:1b495b9a-d602-5e9f-af36-0847ff8f150b ,
-        checklist:36c09eaa-2d06-58ab-9b77-a058574b287d .
+        checklist:36c09eaa-2d06-58ab-9b77-a058574b287d ;
+    eCH-0264:checks condition:be340830-94d0-5cc6-9577-d46ad9d546e4 .
 
 inspectionpoint:f6c8a44c-e03f-52bd-88d5-255daeed7a81 a eCH-0264:InspectionPoint ;
     schema:name "Bestand an Rindvieh, Wasserbüffeln, Bisons , Equiden, Schafen und Ziegen wird auf dem Betrieb gehalten"@de,
@@ -345,7 +363,8 @@ inspectionpoint:f6c8a44c-e03f-52bd-88d5-255daeed7a81 a eCH-0264:InspectionPoint 
         schema:name "06.04_2019, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:36c09eaa-2d06-58ab-9b77-a058574b287d .
+    schema:isPartOf checklist:36c09eaa-2d06-58ab-9b77-a058574b287d ;
+    eCH-0264:checks condition:fbc37aa0-15c8-5504-a372-17ffad3586a7 .
 
 inspectionpoint:edaac79e-52f0-556c-b3cf-a1bd8bd5ff28 a eCH-0264:InspectionPoint ;
     schema:name "Anrechnu ng der gesömmerten Tiere am Bestand des Betriebs ist rechtmässig"@de,
@@ -361,4 +380,5 @@ inspectionpoint:edaac79e-52f0-556c-b3cf-a1bd8bd5ff28 a eCH-0264:InspectionPoint 
         schema:name "06.04_2019, 03"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:36c09eaa-2d06-58ab-9b77-a058574b287d .
+    schema:isPartOf checklist:36c09eaa-2d06-58ab-9b77-a058574b287d ;
+    eCH-0264:checks condition:33bdda05-8dce-5620-ab15-b9ffb3f3a8a7 .

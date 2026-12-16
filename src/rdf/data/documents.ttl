@@ -415,6 +415,136 @@
     schema:validFrom "2024-01-01"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/1997/1198_1198_1198> .
 
+
+# --- acts added for the remaining Acontrol areas (animal protection, slaughter, by-products, environment)
+
+<https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20250801> a schema:Legislation ;
+    schema:name "Bundesgesetz über den Natur- und Heimatschutz (NHG)"@de ;
+    schema:alternateName "NHG"@de ;
+    schema:legislationIdentifier "451" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679> ;
+    schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S1> ;   # Federal Assembly
+    schema:legislationResponsible organization:f86a274a-ba0b-580a-ac7f-46c672a1f390 ;
+    schema:legislationDate "1966-07-01"^^xsd:date ;
+    schema:legislationDateVersion "2025-08-01"^^xsd:date ;
+    schema:validFrom "2025-08-01"^^xsd:date ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/1966/1637_1694_1679> .
+
+<https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20261201> a schema:Legislation ;
+    schema:name "Bundesgesetz über den Umweltschutz (Umweltschutzgesetz, USG)"@de ;
+    schema:alternateName "USG"@de ;
+    schema:legislationIdentifier "814.01" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122> ;
+    schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S1> ;   # Federal Assembly
+    schema:legislationResponsible organization:f86a274a-ba0b-580a-ac7f-46c672a1f390 ;
+    schema:legislationDate "1983-10-07"^^xsd:date ;
+    schema:legislationDateVersion "2026-12-01"^^xsd:date ;
+    schema:validFrom "2026-12-01"^^xsd:date ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/1984/1122_1122_1122> .
+
+<https://fedlex.data.admin.ch/eli/cc/2008/609/20250201> a schema:Legislation ;
+    schema:name "Verordnung des EDI über Ausbildungen in der Tierhaltung und im Umgang mit Tieren (Tierschutz-Ausbildungsverordnung, TSchAV)"@de ;
+    schema:alternateName "TSchAV"@de ;
+    schema:legislationIdentifier "455.109.1" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/2008/609> ;
+    schema:legislationResponsible organization:da9950a8-bece-50d0-a702-ce529326e218 ;
+    schema:legislationDate "2008-09-05"^^xsd:date ;
+    schema:legislationDateVersion "2025-02-01"^^xsd:date ;
+    schema:validFrom "2025-02-01"^^xsd:date ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2008/609> .
+
+<https://fedlex.data.admin.ch/eli/cc/2021/694/20250201> a schema:Legislation ;
+    schema:name "Verordnung des BLV über den Tierschutz beim Schlachten (VTSchS)"@de ;
+    schema:alternateName "VTSchS"@de ;
+    schema:legislationIdentifier "455.110.2" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/2021/694> ;
+    schema:legislationResponsible organization:da9950a8-bece-50d0-a702-ce529326e218 ;
+    schema:legislationDate "2021-11-08"^^xsd:date ;
+    schema:legislationDateVersion "2025-02-01"^^xsd:date ;
+    schema:validFrom "2025-02-01"^^xsd:date ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2021/694> .
+
+<https://fedlex.data.admin.ch/eli/cc/2018/786/20250315> a schema:Legislation ;
+    schema:name "Verordnung über die Bewilligungen im Arzneimittelbereich (Arzneimittel-Bewilligungsverordnung, AMBV)"@de ;
+    schema:alternateName "AMBV"@de ;
+    schema:legislationIdentifier "812.212.1" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/2018/786> ;
+    schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S0> ;   # Federal Council
+    schema:legislationDate "2018-11-14"^^xsd:date ;
+    schema:legislationDateVersion "2025-03-15"^^xsd:date ;
+    schema:validFrom "2025-03-15"^^xsd:date ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2018/786> .
+
+<https://fedlex.data.admin.ch/eli/cc/2001/519/20200101> a schema:Legislation ;
+    schema:name "Verordnung über die Arzneimittelwerbung (Arzneimittel-Werbeverordnung, AWV)"@de ;
+    schema:alternateName "AWV"@de ;
+    schema:legislationIdentifier "812.212.5" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/2001/519> ;
+    schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S0> ;   # Federal Council
+    schema:legislationDate "2001-10-17"^^xsd:date ;
+    schema:legislationDateVersion "2020-01-01"^^xsd:date ;
+    schema:validFrom "2020-01-01"^^xsd:date ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2001/519> .
+
+<https://fedlex.data.admin.ch/eli/cc/2017/63/20250701> a schema:Legislation ;
+    schema:name "Lebensmittel- und Gebrauchsgegenständeverordnung (LGV)"@de ;
+    schema:alternateName "LGV"@de ;
+    schema:legislationIdentifier "817.02" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/2017/63> ;
+    schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S0> ;   # Federal Council
+    schema:legislationResponsible organization:da9950a8-bece-50d0-a702-ce529326e218 ;
+    schema:legislationDate "2016-12-16"^^xsd:date ;
+    schema:legislationDateVersion "2025-07-01"^^xsd:date ;
+    schema:validFrom "2025-07-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2017/63> .
+
+<https://fedlex.data.admin.ch/eli/cc/2017/183/20250701> a schema:Legislation ;
+    schema:name "Verordnung des EDI über die Hygiene beim Umgang mit Lebensmitteln (Hygieneverordnung EDI, HyV)"@de ;
+    schema:alternateName "HyV"@de ;
+    schema:legislationIdentifier "817.024.1" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/2017/183> ;
+    schema:legislationResponsible organization:da9950a8-bece-50d0-a702-ce529326e218 ;
+    schema:legislationDate "2016-12-16"^^xsd:date ;
+    schema:legislationDateVersion "2025-07-01"^^xsd:date ;
+    schema:validFrom "2025-07-01"^^xsd:date ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2017/183> .
+
+<https://fedlex.data.admin.ch/eli/cc/2017/66/20260101> a schema:Legislation ;
+    schema:name "Verordnung über das Schlachten und die Fleischkontrolle (VSFK)"@de ;
+    schema:alternateName "VSFK"@de ;
+    schema:legislationIdentifier "817.190" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/2017/66> ;
+    schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S0> ;   # Federal Council
+    schema:legislationResponsible organization:da9950a8-bece-50d0-a702-ce529326e218 ;
+    schema:legislationDate "2016-12-16"^^xsd:date ;
+    schema:legislationDateVersion "2026-01-01"^^xsd:date ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2017/66> .
+
+<https://fedlex.data.admin.ch/eli/cc/2005/816/20240201> a schema:Legislation ;
+    schema:name "Verordnung des EDI über die Hygiene beim Schlachten (VHyS)"@de ;
+    schema:alternateName "VHyS"@de ;
+    schema:legislationIdentifier "817.190.1" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/2005/816> ;
+    schema:legislationResponsible organization:da9950a8-bece-50d0-a702-ce529326e218 ;
+    schema:legislationDate "2005-11-23"^^xsd:date ;
+    schema:legislationDateVersion "2024-02-01"^^xsd:date ;
+    schema:validFrom "2024-02-01"^^xsd:date ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2005/816> .
+
+<https://fedlex.data.admin.ch/eli/cc/2011/372/20260101> a schema:Legislation ;
+    schema:name "Verordnung über tierische Nebenprodukte (VTNP)"@de ;
+    schema:alternateName "VTNP"@de ;
+    schema:legislationIdentifier "916.441.22" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/2011/372> ;
+    schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S0> ;   # Federal Council
+    schema:legislationResponsible organization:da9950a8-bece-50d0-a702-ce529326e218 ;
+    schema:legislationDate "2011-05-25"^^xsd:date ;
+    schema:legislationDateVersion "2026-01-01"^^xsd:date ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2011/372> .
+
 # ==============================================================================
 # FOAG AND FOEN: DIRECTIVES, INSPECTION SECTIONS, ACTION PLAN
 # ==============================================================================

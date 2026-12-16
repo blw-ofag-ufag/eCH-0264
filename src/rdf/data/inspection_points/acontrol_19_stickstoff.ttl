@@ -46,4 +46,5 @@ inspectionpoint:c88a1f6a-05c7-51ec-a003-d044ec075116 a eCH-0264:InspectionPoint 
         schema:name "19.01_2023, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:56486355-e35b-5afa-95b2-f148154fe5c3 .
+    schema:isPartOf checklist:56486355-e35b-5afa-95b2-f148154fe5c3 ;
+    eCH-0264:checks condition:d9ce2f48-b7db-5b71-833e-1e0410115c62 .

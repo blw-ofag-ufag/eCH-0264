@@ -1,0 +1,1343 @@
+# ==============================================================================
+# CONDITIONS: SCHLACHTBETRIEBE
+# ==============================================================================
+#
+# Conditions for slaughterhouses and game-handling plants (Acontrol checklists
+# "Schlachtbetrieb - Infrastruktur / Prozesse / Selbstkontrolle"). Sources: VSFK, VHyS
+# (annexes 1, 3, 5), HyV, LGV (self-monitoring, traceability, notifications), VTSchS and
+# TSchV Art. 160, 177-182 (animal protection at slaughter), VTNP (animal by-products),
+# TSV (specified risk material, accompanying documents, epizootic reporting) and IdTVD-V.
+# Deliberately not recorded: rules addressed to the official veterinarian (meat
+# inspection procedure, decisions), fish, crustaceans and frogs, occasional slaughter
+# on farm (VHyS annex 2/3a), and Acontrol details without a legal basis.
+
+@prefix condition:       <https://agriculture.ld.admin.ch/inspections/condition/> .
+@prefix passage:         <https://agriculture.ld.admin.ch/inspections/passage/> .
+@prefix program:         <https://agriculture.ld.admin.ch/inspections/program/> .
+@prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
+@prefix prov:            <http://www.w3.org/ns/prov#> .
+@prefix schema:          <http://schema.org/> .
+
+condition:52c908cb-69b4-5360-9238-9b220de125a0 a eCH-0264:Condition ;
+    schema:name "In Räumen zum Schlachten und für unverpackte Schlachttierkörper und Schlachterzeugnisse bestehen die Fussböden aus wasserundurchlässigem, nicht verrottendem, leicht zu reinigendem und zu desinfizierendem Material, auf dem das Wasser zu den Abläufen abfliesst."@de ;
+    prov:wasDerivedFrom passage:6bf8214c-a8f9-5b1f-aa7a-0d31e0693d77 ,
+        passage:9519808c-fb79-565e-b41e-402b32451c06 ,
+        passage:6d3669c3-9da9-5441-a855-60c4caf17b6b .
+
+condition:f209a15a-c719-52ce-b776-98ca332b8671 a eCH-0264:Condition ;
+    schema:name "In Räumen zum Schlachten und für unverpackte Schlachttierkörper und Schlachterzeugnisse haben die Wände eine helle, harte, glatte, wasserundurchlässige und leicht zu reinigende Oberfläche, in Schlachträumen bis zur maximalen Arbeitshöhe, mindestens bis 3 m, in Kühlräumen bis zur maximalen Lagerungshöhe und in den übrigen Räumen bis zur maximalen Arbeitshöhe, mindestens bis 2 m."@de ;
+    prov:wasDerivedFrom passage:6bf8214c-a8f9-5b1f-aa7a-0d31e0693d77 ,
+        passage:22514760-7441-5e67-83dc-4b3d819189f1 ,
+        passage:59e8eb7c-fb81-575e-82b4-118f4b959ebc ,
+        passage:f119c986-307b-5480-b5a9-0f9b7dce6187 ,
+        passage:11b4ac44-cf71-5ad2-b089-7753ddcf39d8 ,
+        passage:30e41139-8ee9-5815-9ee9-3a18b0d7f013 .
+
+condition:e762e262-d360-55ae-a266-59c07172a703 a eCH-0264:Condition ;
+    schema:name "In Räumen zum Schlachten und für unverpackte Schlachttierkörper und Schlachterzeugnisse sind Ecken und Kanten auf Bodenhöhe abgerundet oder so gestaltet, dass sich Schmutz nicht festsetzen kann."@de ;
+    prov:wasDerivedFrom passage:48a7807a-4391-5d98-ba67-b3954c5bf2fa .
+
+condition:0a77345e-bdfe-5b26-84ec-4bccb499d232 a eCH-0264:Condition ;
+    schema:name "In Schlachtbetrieben haben Decken, Türen, Fensterbänke, Fensterrahmen, Leitungen und andere Baukonstruktionen eine helle, glatte, wasserundurchlässige Oberfläche, die leicht gereinigt und desinfiziert werden kann."@de ;
+    prov:wasDerivedFrom passage:6bf8214c-a8f9-5b1f-aa7a-0d31e0693d77 ,
+        passage:6f3a8fd0-1429-5992-bab2-a2d6acea6882 ,
+        passage:1593780e-a10b-5be8-acad-e6d68a7df58c .
+
+condition:05ce982b-3b1a-509d-935f-db2d5478c96f a eCH-0264:Condition ;
+    schema:name "Räume und Einrichtungen sind sauber und in einwandfreiem Zustand; es gibt keine Schmutzansammlungen, keinen Schimmel und keine Oberflächenschäden, die die Reinigung behindern."@de ;
+    prov:wasDerivedFrom passage:1e6e2276-afe5-5173-be5f-708350263738 ,
+        passage:5b852c2f-e412-5d02-906d-a5d677e587d8 ,
+        passage:6d3669c3-9da9-5441-a855-60c4caf17b6b ,
+        passage:30e41139-8ee9-5815-9ee9-3a18b0d7f013 .
+
+condition:eae8f2f3-617f-544a-9a56-37cd3d1b1388 a eCH-0264:Condition ;
+    schema:name "In Schlachtbetrieben bestehen Gebäudeisolierungen aus nicht verrottendem, geruchlosem Material und sind so geschützt, dass sie bei der Reinigung nicht beschädigt werden."@de ;
+    prov:wasDerivedFrom passage:6bf8214c-a8f9-5b1f-aa7a-0d31e0693d77 .
+
+condition:1237b684-5a24-5e94-aebd-83e04f865bda a eCH-0264:Condition ;
+    schema:name "In Schlachtbetrieben wird Holz nur in Räumen verwendet, in denen die Schlachttierkörper und Schlachterzeugnisse verpackt sind."@de ;
+    prov:wasDerivedFrom passage:cefc5c18-9047-5765-ab47-f7f7a3fffb86 .
+
+condition:ab9de4dd-d99a-5f24-8301-a0e2dcc043f5 a eCH-0264:Condition ;
+    schema:name "In Betrieben mit geringer Kapazität beträgt die Bodenfläche neu errichteter Schlachträume mindestens 25 m2 und der Abstand zwischen gegenüberstehenden Wänden mindestens 3,5 m."@de ;
+    schema:description "Nicht für Räume, in denen ausschliesslich Hausgeflügel und Hauskaninchen geschlachtet oder Jagd- und Gehegewild bearbeitet werden, und nicht für mobile Schlachtanlagen."@de ;
+    prov:wasDerivedFrom passage:50e8fac7-7822-5605-83f4-7e01ceee5d5e ,
+        passage:6b7385c7-7533-51ec-8911-686485b32820 ,
+        passage:ffa0f2ef-0114-591e-acc9-c6a86fcaa02c .
+
+condition:54ad3f92-5d7b-5aca-83a8-5cc00999f588 a eCH-0264:Condition ;
+    schema:name "Der Schlachtbetrieb ist so gebaut und eingerichtet, dass die unreinen von den reinen Arbeitsgängen getrennt sind."@de ;
+    prov:wasDerivedFrom passage:46757a43-c293-552e-930f-ed3ab4ba4184 .
+
+condition:11989c5c-d600-501f-bbc7-e17de86b34ea a eCH-0264:Condition ;
+    schema:name "Waren- und Personalflüsse sind so angelegt, dass sie keine Kontaminationsquelle für Lebensmittel sind."@de ;
+    prov:wasDerivedFrom passage:40a5b5e8-e2e1-590b-a094-1d6ff8b6d0c7 ,
+        passage:46757a43-c293-552e-930f-ed3ab4ba4184 ,
+        passage:1ee7131f-a341-59ed-9b11-39997de3a8a5 .
+
+condition:42e0a427-fc2e-5d37-b5bd-0e97ee238d38 a eCH-0264:Condition ;
+    schema:name "Einrichtungen und Arbeitsgeräte, die mit Schlachttierkörpern oder Schlachterzeugnissen in Berührung kommen, haben glatte Flächen und sind leicht zu reinigen und zu desinfizieren."@de ;
+    prov:wasDerivedFrom passage:cefc5c18-9047-5765-ab47-f7f7a3fffb86 ,
+        passage:a7699fff-a3d4-5192-97ab-2720d25ffe91 .
+
+condition:e86b1b59-fe86-58ed-83d0-cbaeac112a97 a eCH-0264:Condition ;
+    schema:name "Arbeitsgeräte und Einrichtungen sind so beschaffen und instand gehalten, dass das Risiko einer Kontamination von Lebensmitteln so gering wie möglich ist."@de ;
+    prov:wasDerivedFrom passage:426e2c3d-f361-5f83-a394-163932add0bb ,
+        passage:a7520742-ef70-5eff-8b8e-d726b993d364 .
+
+condition:bcb368c0-ab9e-5f1f-8203-fdec3397be3e a eCH-0264:Condition ;
+    schema:name "Schlachttierkörper und Schlachterzeugnisse kommen nicht mit Böden, Wänden, Türen, Arbeitsbühnen oder Baukonstruktionen in Berührung."@de ;
+    prov:wasDerivedFrom passage:cefc5c18-9047-5765-ab47-f7f7a3fffb86 ,
+        passage:5695382d-2d24-5b2d-bff1-a180e09cebdb .
+
+condition:78bbb963-339a-53df-a4a0-8d9438115eef a eCH-0264:Condition ;
+    schema:name "Behälter mit Schlachttierkörpern oder Schlachterzeugnissen kommen nicht mit dem Boden in Berührung."@de ;
+    prov:wasDerivedFrom passage:5695382d-2d24-5b2d-bff1-a180e09cebdb .
+
+condition:cca8de01-2e12-5734-8fee-2f42140c3f9e a eCH-0264:Condition ;
+    schema:name "Einrichtungen und Arbeitsgeräte werden nur für Tätigkeiten im Zusammenhang mit dem Schlachten und Bearbeiten von Schlachttierkörpern und Schlachterzeugnissen verwendet."@de ;
+    prov:wasDerivedFrom passage:5695382d-2d24-5b2d-bff1-a180e09cebdb .
+
+condition:07548526-5845-5faa-9104-ff38188b9102 a eCH-0264:Condition ;
+    schema:name "Arbeitsgeräte, namentlich Messer, werden an einem sauberen Platz aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:5695382d-2d24-5b2d-bff1-a180e09cebdb .
+
+condition:ddb1687e-4a69-561d-aaa1-6a11f2385e8d a eCH-0264:Condition ;
+    schema:name "Messer werden in einem besonderen Bereich geschliffen."@de ;
+    prov:wasDerivedFrom passage:5695382d-2d24-5b2d-bff1-a180e09cebdb .
+
+condition:44f729f5-97ae-581e-8471-c68634dadb63 a eCH-0264:Condition ;
+    schema:name "In der Nähe der Arbeitsplätze sind Einrichtungen zur Reinigung der Arbeitsgeräte und zu deren Desinfektion Wasser von mindestens 82 °C oder ein gleich wirksames System vorhanden."@de ;
+    prov:wasDerivedFrom passage:e5e76e25-cb84-5bd8-836b-12b2b7f7bad3 ,
+        passage:f3c2a70f-5241-5352-9c4b-a10b326d338c .
+
+condition:b8a1b19b-ed8d-59af-ae4a-b33827d2be52 a eCH-0264:Condition ;
+    schema:name "In Grossbetrieben ist zur Reinigung von Schürzen und Stiefeln ein besonderer Raum oder Bereich vorhanden."@de ;
+    prov:wasDerivedFrom passage:da84e17f-c1b3-512f-b1f6-30902a54090b .
+
+condition:fd9d2d3e-412a-57c1-b3c5-de1988f18b4b a eCH-0264:Condition ;
+    schema:name "Reinigungs- und Desinfektionsmittel, Verpackungsmaterial und Verarbeitungshilfsstoffe sowie Ersatzteile, Werkzeuge und technische Hilfsmittel werden je gesondert gelagert, in Grossbetrieben in eigenen Räumen, in Betrieben mit geringer Kapazität in eigenen Räumen oder Schränken."@de ;
+    prov:wasDerivedFrom passage:96e8cd3c-8aae-579b-a8dc-7d8d134798c9 ,
+        passage:767b6e2e-9ec0-53b6-923c-cf3e186944d2 ,
+        passage:08248bae-b8b1-5c73-9588-6d9dfbe658d8 ,
+        passage:a49119c6-a58a-5d4e-8aa1-d51654e7f7d8 ,
+        passage:0e97a948-037d-56a5-a40d-71225ca09a47 ,
+        passage:b5c968a3-195c-55a0-ae56-af63698941b9 .
+
+condition:61799941-1c22-57c0-b705-6583d9e385ca a eCH-0264:Condition ;
+    schema:name "In Räumen, in denen mit Schlachttierkörpern und Schlachterzeugnissen gearbeitet wird, ist kaltes und heisses Wasser oder Dampf in Trinkwasserqualität vorhanden."@de ;
+    prov:wasDerivedFrom passage:4ddc18a4-0b3d-566c-b305-86f226e7e675 ,
+        passage:e0f6040c-c513-5e18-a2a7-673706c1a126 .
+
+condition:d39a558f-5b23-59c7-bdce-e1b0500b8ad7 a eCH-0264:Condition ;
+    schema:name "Überall dort, wo Lebensmittel kontaminiert werden könnten, wird Trinkwasser verwendet."@de ;
+    prov:wasDerivedFrom passage:a355bd63-36dd-5da2-b3e7-8e159ca6088f ,
+        passage:4ddc18a4-0b3d-566c-b305-86f226e7e675 .
+
+condition:6f082c7c-ef2e-5326-b600-f3c0359aa49d a eCH-0264:Condition ;
+    schema:name "Die Trinkwasserqualität des verwendeten Wassers wird im Rahmen der Selbstkontrolle überprüft und ist belegt."@de ;
+    prov:wasDerivedFrom passage:e0f6040c-c513-5e18-a2a7-673706c1a126 ,
+        passage:3c3e75b4-0981-5d9c-94bc-9a7095b22956 ,
+        passage:95b02614-a7d8-5904-979d-a1f39428de7a .
+
+condition:9c0f095e-a302-56a1-a3bc-a105b7d05666 a eCH-0264:Condition ;
+    schema:name "Die Wasserabläufe sind geruchsicher abgeschlossen."@de ;
+    prov:wasDerivedFrom passage:34ef8db7-47ec-5eff-ac40-e51919ca5981 .
+
+condition:7d127f75-cd3b-5a0b-aa4d-c57ca3fde88a a eCH-0264:Condition ;
+    schema:name "Schlachtbetriebe verfügen über eine Einrichtung zum Vorklären des Abwassers (Flotations- oder Filteranlage) oder über Bodenabläufe, die mit Gittern mit einer Durchlassgrösse von höchstens 1 cm2 abgedeckt sind."@de ;
+    prov:wasDerivedFrom passage:04879626-3881-5490-8275-c54ac00b47be .
+
+condition:694821a6-ed4e-5442-9037-fca463f50bf7 a eCH-0264:Condition ;
+    schema:name "Abwasser kontaminiert keine Lebensmittel und fliesst nicht aus einem kontaminierten in einen reinen Bereich."@de ;
+    prov:wasDerivedFrom passage:ec2221bc-b59c-5d57-8312-815c48d6dfee ,
+        passage:b3d70650-8ce7-5be3-a08d-6d5168e732ed .
+
+condition:59d14ca1-0a11-5b9b-826c-4eb0bbda21f8 a eCH-0264:Condition ;
+    schema:name "In Arbeitsräumen von Schlachtbetrieben beträgt die Beleuchtungsstärke mindestens 220 Lux."@de ;
+    prov:wasDerivedFrom passage:5d24a87e-43fc-5a65-891d-d3fce5412245 .
+
+condition:fbc3a568-5e0e-588b-a9d5-c3f755b961db a eCH-0264:Condition ;
+    schema:name "In Kühl- und Tiefkühlräumen von Schlachtbetrieben beträgt die Beleuchtungsstärke mindestens 110 Lux."@de ;
+    prov:wasDerivedFrom passage:5d24a87e-43fc-5a65-891d-d3fce5412245 .
+
+condition:2de57650-0947-57da-a1ac-c2cd12b56429 a eCH-0264:Condition ;
+    schema:name "In Ställen von Schlachtbetrieben beträgt die Beleuchtungsstärke mindestens 110 Lux."@de ;
+    prov:wasDerivedFrom passage:5d24a87e-43fc-5a65-891d-d3fce5412245 .
+
+condition:fcc3df2f-ea6c-5a83-9525-74f4bb8fadec a eCH-0264:Condition ;
+    schema:name "An Plätzen für die Fleischuntersuchung beträgt die Beleuchtungsstärke mindestens 540 Lux."@de ;
+    prov:wasDerivedFrom passage:5d24a87e-43fc-5a65-891d-d3fce5412245 .
+
+condition:68457062-cbb3-5813-bed6-978e1159a630 a eCH-0264:Condition ;
+    schema:name "An Plätzen für die Schlachttieruntersuchung, im Sanitätsstall und im Sanitätskühlraum oder in entsprechenden Bereichen beträgt die Beleuchtungsstärke mindestens 220 Lux."@de ;
+    prov:wasDerivedFrom passage:5d24a87e-43fc-5a65-891d-d3fce5412245 .
+
+condition:772eeb65-5c41-556d-91c5-f7d57cf196bb a eCH-0264:Condition ;
+    schema:name "Die Räume des Schlachtbetriebs werden be- und entlüftet; wo nötig ist ein Dampfabzug vorhanden."@de ;
+    prov:wasDerivedFrom passage:b671d7de-d341-5962-a538-f546056a5f06 ,
+        passage:dc99e35e-3285-5156-8444-9592ca7c9296 .
+
+condition:a5a4d371-b1ed-5fd2-96dd-8882a7a30ab9 a eCH-0264:Condition ;
+    schema:name "In den Räumen wird die Bildung von Kondenswasser verhindert, und Oberflächen trocknen nach der Reinigung ab."@de ;
+    prov:wasDerivedFrom passage:5b852c2f-e412-5d02-906d-a5d677e587d8 ,
+        passage:6f3a8fd0-1429-5992-bab2-a2d6acea6882 ,
+        passage:b671d7de-d341-5962-a538-f546056a5f06 .
+
+condition:2ec02a0a-0e3a-5044-aa21-55820c047dce a eCH-0264:Condition ;
+    schema:name "Die Kühlmaschinen der Kühl- und Tiefkühlräume sind so leistungsfähig, dass die vorgeschriebenen Fleischtemperaturen erreicht und eingehalten werden."@de ;
+    prov:wasDerivedFrom passage:ba62538e-dc0b-5c77-9eff-3d302d87ff03 ,
+        passage:818701d1-cd0b-5b20-aa27-49a2f8bd6202 ,
+        passage:6d1c790c-2408-5b84-aeda-cb615a8498dc .
+
+condition:d3200246-d3af-5be1-9c27-a30d9a2ee47e a eCH-0264:Condition ;
+    schema:name "Kühl- und Tiefkühlräume sind mit einem Thermometer ausgestattet, Räume mit über 200 m3 Inhalt mit einem Registrierthermometer."@de ;
+    prov:wasDerivedFrom passage:fd4b3058-9517-5139-843d-57531c765206 .
+
+condition:be2a317c-9c85-5b13-95bc-5da76cdd0ef3 a eCH-0264:Condition ;
+    schema:name "In Räumen mit mehr als 200 m3 Inhalt, in denen gekühltes oder tiefgekühltes Fleisch gelagert wird, wird die Temperatur ununterbrochen aufgezeichnet."@de ;
+    prov:wasDerivedFrom passage:b15848a1-fc95-5a10-9f0e-cdc9f249f025 .
+
+condition:32300fbd-1a6b-55e0-8288-3dd224aae12d a eCH-0264:Condition ;
+    schema:name "Die Temperaturen der Kühl- und Tiefkühlräume werden im Rahmen der Selbstkontrolle überwacht und dokumentiert."@de ;
+    prov:wasDerivedFrom passage:3f94105d-0d1f-5fc0-ad8f-ed1774f30686 ,
+        passage:6d1c790c-2408-5b84-aeda-cb615a8498dc ,
+        passage:95b02614-a7d8-5904-979d-a1f39428de7a .
+
+condition:b1a9fc94-30e1-5071-91e6-bb41238ffc86 a eCH-0264:Condition ;
+    schema:name "In der Nähe jedes Arbeitsplatzes ist eine Handwaschgelegenheit angebracht."@de ;
+    prov:wasDerivedFrom passage:61df09c3-2e22-5b1f-a032-903d5bff1b3a ,
+        passage:9fc21759-e1e7-5ff4-8424-fe369b5c9d29 .
+
+condition:d05acdee-f0ac-5014-a343-69a7b10139be a eCH-0264:Condition ;
+    schema:name "Die Armaturen der Handwaschgelegenheiten lassen sich weder von Hand noch mit dem Arm betätigen und spenden fliessendes kaltes und heisses oder temperiertes Wasser."@de ;
+    prov:wasDerivedFrom passage:b8be3d76-86cc-5403-b06f-73edb562abd6 ,
+        passage:02a7e9e0-f4d5-574c-a5e1-53cac51a883f ,
+        passage:2167446a-d41f-50fe-9b04-45af45e1c9d3 .
+
+condition:de773c21-3816-5105-9895-a02cc98a0147 a eCH-0264:Condition ;
+    schema:name "Bei den Handwaschgelegenheiten sind Vorrichtungen zur Entnahme von Reinigungs- und Desinfektionsmitteln, Wegwerfhandtücher in einem Spender und ein Behälter für gebrauchte Tücher vorhanden."@de ;
+    prov:wasDerivedFrom passage:ba9cd5d7-434c-5b1c-aec9-2911299d9d65 ,
+        passage:0732638b-ac48-558d-a528-2d2705cec5a7 ,
+        passage:9fc21759-e1e7-5ff4-8424-fe369b5c9d29 .
+
+condition:942fef9d-1c30-575d-9210-31ab18454efb a eCH-0264:Condition ;
+    schema:name "Für das Personal sind ein Umkleideraum und Toiletten vorhanden, in Grossbetrieben zudem Wasch- und Duschgelegenheiten."@de ;
+    prov:wasDerivedFrom passage:da84e17f-c1b3-512f-b1f6-30902a54090b ,
+        passage:e3cf425a-2c6f-5349-89cc-65d1fd4f3d4c ,
+        passage:aaca288f-4055-55c2-aab2-605fdf4f5ead ,
+        passage:183bb62e-5363-515c-9a1f-cd11f5afde9d .
+
+condition:b57bddd7-69ba-5a7d-bb42-d11592af4e7f a eCH-0264:Condition ;
+    schema:name "Umkleideräume, Wasch- und Duschräume und Toiletten haben wasserundurchlässige Fussböden und glatte, abwaschbare Wände."@de ;
+    prov:wasDerivedFrom passage:86549149-4a96-5dff-bd73-ff9d838f0e39 .
+
+condition:0193325a-5d32-54b9-a932-d061ea68b090 a eCH-0264:Condition ;
+    schema:name "Für private Kleider und Arbeitskleider sind getrennte Unterbringungsmöglichkeiten oder eine zentrale Ausgabestelle vorhanden."@de ;
+    prov:wasDerivedFrom passage:452ba7b0-1947-5253-8c05-08eec1fee551 .
+
+condition:7e7004cb-4fc9-5048-ba6d-61c475a74f0e a eCH-0264:Condition ;
+    schema:name "Die Toiletten haben keinen direkten Zugang zu Arbeits- und Lagerräumen."@de ;
+    prov:wasDerivedFrom passage:da84e17f-c1b3-512f-b1f6-30902a54090b ,
+        passage:aaca288f-4055-55c2-aab2-605fdf4f5ead ,
+        passage:183bb62e-5363-515c-9a1f-cd11f5afde9d .
+
+condition:bba9cd8d-b15f-5bf3-bff1-d516edd51dbb a eCH-0264:Condition ;
+    schema:name "Die sanitären Einrichtungen sind natürlich oder künstlich belüftet."@de ;
+    prov:wasDerivedFrom passage:33118d66-e8f6-53e5-bb5e-0f34dd6879fd .
+
+condition:1a7e060f-f9a6-5b18-9000-e6e24df51331 a eCH-0264:Condition ;
+    schema:name "In Grossbetrieben stellen bauliche Massnahmen wie Mauern, Zäune oder Tore sicher, dass unbefugte Personen keinen Zutritt zum Areal haben."@de ;
+    prov:wasDerivedFrom passage:cada62b8-2a01-5cc4-ba86-7d97d2593429 .
+
+condition:d1dec9c5-2e4a-5ac2-99b1-b81e2d427877 a eCH-0264:Condition ;
+    schema:name "Betriebsfremde Personen haben nicht ohne Erlaubnis Zutritt zu Ställen, Arbeitsräumen und Lagerräumen, und der Zutritt von Besucherinnen und Besuchern ist mit den nötigen Hygienemassnahmen geregelt."@de ;
+    prov:wasDerivedFrom passage:c777f652-d4c7-5ffd-8ee3-977d6f120627 ,
+        passage:f7bb5260-9afd-5732-9d5a-912fc4c506bf ,
+        passage:5dbcaea5-7963-5fe5-bc6f-6f81e14a582a .
+
+condition:9a05a0de-5c31-5221-b8e8-f08c9815ec78 a eCH-0264:Condition ;
+    schema:name "In Grossbetrieben ist auf dem Areal oder in leicht erreichbarer Nähe je eine Einrichtung zum Reinigen und Desinfizieren der Tiertransportfahrzeuge und der Fleischtransportfahrzeuge vorhanden."@de ;
+    prov:wasDerivedFrom passage:cada62b8-2a01-5cc4-ba86-7d97d2593429 ,
+        passage:393fe2d5-486c-5841-983e-f0cb389c2e2a ,
+        passage:e8b99c6b-d803-5e8e-ae5d-7ecfe272bee9 .
+
+condition:a4305327-7ca3-5d04-a4bf-611f505d00e0 a eCH-0264:Condition ;
+    schema:name "In Grossbetrieben sind für den Umschlag von Tieren und Fleisch getrennte Einrichtungen vorhanden: Rampen oder eine Hebebühne für die Anlieferung der Tiere und eine davon abgetrennte Andockstelle für die Auslieferung von Fleisch."@de ;
+    prov:wasDerivedFrom passage:cada62b8-2a01-5cc4-ba86-7d97d2593429 ,
+        passage:a88943d5-70a7-5914-a2c1-76c3052a74a8 ,
+        passage:f98ea06f-41dd-5f57-8724-989b54d830ae .
+
+condition:76a32e1c-7e32-5f17-b991-23876e37e7ac a eCH-0264:Condition ;
+    schema:name "In Grossbetrieben verhindert die Andockstelle für die Auslieferung von Fleisch eine Beeinträchtigung durch Staub, Hitze und ähnliche Einflüsse."@de ;
+    prov:wasDerivedFrom passage:f98ea06f-41dd-5f57-8724-989b54d830ae .
+
+condition:4a041c4e-a624-5136-a6c3-e00c472f02b5 a eCH-0264:Condition ;
+    schema:name "In Grossbetrieben ist der Bereich für das Betäuben und Entbluten räumlich vom Bereich für das Ausnehmen und die weiteren Schlachtarbeiten getrennt."@de ;
+    prov:wasDerivedFrom passage:53cc107e-c2dc-5231-8889-109693683642 ,
+        passage:461ff330-72e9-594f-ba41-3951578fb10e ,
+        passage:5fa518ab-207b-5004-8b29-004240267151 .
+
+condition:b21023fb-6011-505c-ba55-1cf4da49abac a eCH-0264:Condition ;
+    schema:name "In Grossbetrieben für Schlachtvieh haben Rampen, Warteräume, Ställe und Treibgänge rutschfeste Böden aus widerstandsfähigem, wasserundurchlässigem Material, das leicht gereinigt und desinfiziert werden kann."@de ;
+    prov:wasDerivedFrom passage:ea94f04a-8016-54a7-b3b1-ab9f52f9131e ,
+        passage:916dd5e9-506a-50e7-a3c5-8224a9ba9a11 .
+
+condition:0cd097c8-6268-5c6b-ba09-b73822dac781 a eCH-0264:Condition ;
+    schema:name "In Grossbetrieben für Schlachtvieh haben Rampen, Warteräume, Ställe und Treibgänge glatte Wände mit einem widerstandsfähigen, wasserundurchlässigen Belag, der leicht gereinigt und desinfiziert werden kann."@de ;
+    prov:wasDerivedFrom passage:7046a27e-d92b-51b2-9d97-3bf89ba6a3a9 .
+
+condition:83e08d25-d4ce-5872-af59-4100c4f39293 a eCH-0264:Condition ;
+    schema:name "In Grossbetrieben für Schlachtvieh haben die Ställe Abflussrinnen für die Stoffwechselprodukte."@de ;
+    prov:wasDerivedFrom passage:e5dbb1a7-d8ca-5cc4-9a60-967d787a62ad .
+
+condition:46dabb8f-9ca8-5f3a-abaa-6af078b4e233 a eCH-0264:Condition ;
+    schema:name "In Grossbetrieben für Schlachtvieh sind Einrichtungen vorhanden, die die Schlachttieruntersuchung und die Identifizierung von Tieren oder Tiergruppen erleichtern."@de ;
+    prov:wasDerivedFrom passage:f05291ae-56a1-5e11-860e-e049ae20c422 .
+
+condition:e5314a57-16bf-5625-b299-206cb8d0b7a9 a eCH-0264:Condition ;
+    schema:name "In Grossbetrieben für Schlachtvieh ist je ein Raum oder ein mit einer Wand abgetrennter Bereich vorhanden für das Bearbeiten der Köpfe, für das Leeren und Reinigen der Mägen und Därme und für das Bearbeiten der Mägen und Därme."@de ;
+    schema:description "Die kantonale Behörde kann erlauben, dass Mägen und Därme im Schlachtlokal zeitlich getrennt vom Schlachten geleert und gereinigt werden."@de ;
+    prov:wasDerivedFrom passage:d1d84d72-54d6-5056-a3b8-19e8704db98f ,
+        passage:18a4f39b-72cd-5f43-96f1-4e6d4bb9b5b2 ,
+        passage:7c71b2bd-54f0-5611-a6ba-608f32967b65 ,
+        passage:89e1b499-ecb1-5444-9f1b-939e69bb8e94 .
+
+condition:a75975b1-71cb-5272-b442-aa37900062da a eCH-0264:Condition ;
+    schema:name "In Betrieben mit geringer Kapazität für Schlachtvieh ist für das Entleeren der Mägen und Därme ein besonderer Raum oder Bereich vorhanden."@de ;
+    prov:wasDerivedFrom passage:4bd72175-ca4d-57f5-b4e9-e84370ff0e5f .
+
+condition:36da1529-071d-5033-9aec-fa4cc63e8c8c a eCH-0264:Condition ;
+    schema:name "Werden im selben Lokal mehrere Schlachtlinien betrieben, sind die Schlachtlinien so getrennt, dass keine Kreuzkontamination entsteht, und die Arbeitsgänge sind räumlich oder zeitlich getrennt."@de ;
+    prov:wasDerivedFrom passage:d1d84d72-54d6-5056-a3b8-19e8704db98f .
+
+condition:917f4b93-bcdc-5a66-8f37-2ef2d7f95aca a eCH-0264:Condition ;
+    schema:name "Werden im gleichen Raum, in dem Schweine gebrüht, entborstet, gekratzt oder gesengt werden, gleichzeitig andere Tierarten geschlachtet, ist dieser Bereich durch einen mindestens 5 m breiten freien Raum oder eine mindestens 3 m hohe Trennwand abgetrennt."@de ;
+    prov:wasDerivedFrom passage:d1d84d72-54d6-5056-a3b8-19e8704db98f ,
+        passage:4ba8257b-233c-5bea-bca1-ca990fb652db ,
+        passage:4d78d19d-1fd6-56d7-b60e-a9d0dd1a53f2 .
+
+condition:f6d34058-f2d0-5faa-805e-670d3b297132 a eCH-0264:Condition ;
+    schema:name "Verschiedene Tierarten werden in der gleichen Anlage räumlich oder zeitlich getrennt geschlachtet."@de ;
+    prov:wasDerivedFrom passage:8d0a28f5-1782-5619-bc6e-d3eb365fd661 .
+
+condition:297d119b-281d-5fc3-8aa3-962f5df12130 a eCH-0264:Condition ;
+    schema:name "In Grossbetrieben ist an der Stelle, wo erwachsene Rinder nach dem Betäuben hinfallen, ein Gitterrost vorhanden."@de ;
+    prov:wasDerivedFrom passage:a68c199a-5bf8-5683-8cfc-f6beb01d8b6b .
+
+condition:9cd3d3dc-68f7-50fd-8071-554360e22c43 a eCH-0264:Condition ;
+    schema:name "In Grossbetrieben für Schlachtvieh ist für das Absondern kranker oder krankheitsverdächtiger Tiere ein abschliessbarer Sanitätsstall oder ein abtrennbarer Stallbereich mit eigenen Wasserabläufen vorhanden."@de ;
+    prov:wasDerivedFrom passage:19cb54b0-1c34-5099-85e8-c0804f0159ec ,
+        passage:6e4f4318-f11c-5037-bff8-561372be2256 .
+
+condition:dc03df86-0186-5b57-880e-83b485e4dd81 a eCH-0264:Condition ;
+    schema:name "In Grossbetrieben für Schlachtvieh ist ein gedeckter Untersuchungsplatz für die Schlachttieruntersuchung vorhanden."@de ;
+    prov:wasDerivedFrom passage:c6ca38c2-ca10-52d1-994c-fb1bcc6a1c86 .
+
+condition:8e2d41e2-661d-55bd-8353-d33cf3a4a2be a eCH-0264:Condition ;
+    schema:name "In Grossbetrieben ist für beanstandete und beschlagnahmte Schlachttierkörper ein abschliessbarer Sanitätskühlraum oder ein abschliessbares Abteil vorhanden."@de ;
+    prov:wasDerivedFrom passage:bdc21fc6-0ccf-59a0-89da-8633b9ebc508 ,
+        passage:b729088a-6e88-5e3d-ad79-959690fd011e .
+
+condition:36c9e6a5-64f6-5ce8-8ffc-a06bbbb49481 a eCH-0264:Condition ;
+    schema:name "In Betrieben mit geringer Kapazität ist im Kühlraum eine Einrichtung zum gesonderten Aufbewahren beschlagnahmter Schlachttierkörper und Teile vorhanden."@de ;
+    prov:wasDerivedFrom passage:e7465050-d0e6-5773-8d36-23ff33d2e78f .
+
+condition:93afd7f0-7327-5364-aee7-f3c26dfe0610 a eCH-0264:Condition ;
+    schema:name "Beschlagnahmtes Fleisch und tierische Nebenprodukte kommen nicht mit Schlachttierkörpern und Schlachterzeugnissen in Berührung."@de ;
+    prov:wasDerivedFrom passage:f3608625-1123-5f25-8c3f-c948982cafed .
+
+condition:451fb12b-960d-5528-83d7-07097f4b24fe a eCH-0264:Condition ;
+    schema:name "In Grossbetrieben ist für die amtliche Fleischkontrolle ein ausgestatteter, abschliessbarer Büroraum oder ein Arbeitsplatz mit abschliessbarem Abteil für Untersuchungsmaterial und Unterlagen sowie ein Schrank für die Berufskleider vorhanden."@de ;
+    prov:wasDerivedFrom passage:816a640c-b5a0-5481-81fa-b9608e58c16e .
+
+condition:41369f63-8be5-5e4e-b158-dccc2f09f255 a eCH-0264:Condition ;
+    schema:name "In Grossbetrieben sind die Untersuchungsplätze für die Fleischuntersuchung mit einer Handwaschgelegenheit, einem Messerdesinfektionsgerät, bei automatischer Förderung mit einem Schalter zum Anhalten der Förderanlage und, wo es die Untersuchung erleichtert, mit einem Hubpodest ausgestattet."@de ;
+    prov:wasDerivedFrom passage:19cb54b0-1c34-5099-85e8-c0804f0159ec ,
+        passage:24a3e771-fb08-5cfa-ade0-0cc03e6128f8 ,
+        passage:de6a6afa-8cec-5c39-aeaa-440c088a1988 ,
+        passage:fde92772-bbbb-532b-96af-25a9b8ab1de7 ,
+        passage:77259253-6d41-528e-8a47-91b233327697 .
+
+condition:723db4e9-70a5-5a71-a23f-0ff4cc873676 a eCH-0264:Condition ;
+    schema:name "Die Untersuchungsplätze für die Schlachttier- und Fleischuntersuchung sind so eingerichtet, dass die Untersuchungen vorschriftsgemäss und unter hygienischen Bedingungen durchgeführt werden können."@de ;
+    prov:wasDerivedFrom passage:287cd9d7-f823-5709-b534-eada28baf34f ,
+        passage:f432a974-7828-52e9-8c38-83e7cda05d78 .
+
+condition:966eaedc-5396-5b4e-b6ed-d3cce639b106 a eCH-0264:Condition ;
+    schema:name "Grossbetriebe, in denen kranke oder krankheitsverdächtige Tiere nicht zeitlich getrennt von den übrigen Schlachtungen geschlachtet werden, verfügen über ein Notschlachtlokal."@de ;
+    prov:wasDerivedFrom passage:19cb54b0-1c34-5099-85e8-c0804f0159ec .
+
+condition:216d550a-6a6f-577e-a4b1-0b7fd8292845 a eCH-0264:Condition ;
+    schema:name "In Wildbearbeitungsbetrieben erfolgen die Annahme und Lagerung von nicht enthäutetem oder nicht entfedertem Wild sowie das Enthäuten und Entfedern räumlich oder zeitlich voneinander getrennt."@de ;
+    prov:wasDerivedFrom passage:e425876e-57ac-5dea-a802-331765bb31b6 .
+
+condition:73807af1-51e5-52ce-af2a-23605a1c4f35 a eCH-0264:Condition ;
+    schema:name "In Wildbearbeitungsbetrieben ist der Raum für die Lagerung von nicht enthäutetem oder nicht entfedertem Wild gekühlt."@de ;
+    prov:wasDerivedFrom passage:e425876e-57ac-5dea-a802-331765bb31b6 .
+
+condition:d18f933d-edaa-5dd9-ac55-08109fc4cf8f a eCH-0264:Condition ;
+    schema:name "Unverpacktes Fleisch wird räumlich oder zeitlich getrennt von Wild in der Decke oder im Federkleid und von verpacktem Fleisch gelagert."@de ;
+    prov:wasDerivedFrom passage:e425876e-57ac-5dea-a802-331765bb31b6 .
+
+condition:2ff49863-ca82-54a0-a9e5-a73b162fa4b8 a eCH-0264:Condition ;
+    schema:name "Fenster und andere Öffnungen, die sich nach aussen öffnen lassen, sind wo nötig mit leicht entfernbaren Insektengittern versehen."@de ;
+    prov:wasDerivedFrom passage:544c49c1-89d8-5919-9114-993df2b9c963 .
+
+condition:5e5a6509-c797-5091-9aa1-9ac852a34948 a eCH-0264:Condition ;
+    schema:name "Fenster, deren Öffnung die Kontamination begünstigt, sind während der Arbeitsprozesse geschlossen."@de ;
+    prov:wasDerivedFrom passage:544c49c1-89d8-5919-9114-993df2b9c963 .
+
+condition:0f2af228-9f02-579d-9566-26c191a27755 a eCH-0264:Condition ;
+    schema:name "Insekten, Nagetiere und anderes Ungeziefer werden mit geeigneten Massnahmen vom Schlachtbetrieb ferngehalten."@de ;
+    prov:wasDerivedFrom passage:f83efad0-e4d6-5096-9bb7-c18f1db48dbf ,
+        passage:e4e8698a-fb5e-5cb9-8a04-0619c47028cd .
+
+condition:1b4e6787-8115-5d67-a614-ccb9a4a5108d a eCH-0264:Condition ;
+    schema:name "Die Schädlingsbekämpfung ist im Selbstkontrollkonzept geregelt, und die durchgeführten Kontrollen und Massnahmen sind dokumentiert."@de ;
+    prov:wasDerivedFrom passage:302ddcde-238a-5bd7-bab1-3c4fb3b9aaa6 ,
+        passage:95b02614-a7d8-5904-979d-a1f39428de7a ,
+        passage:e4e8698a-fb5e-5cb9-8a04-0619c47028cd .
+
+condition:6967be40-552f-58f6-a844-807cf55b2af4 a eCH-0264:Condition ;
+    schema:name "Für die Aufnahme fester und flüssiger tierischer Nebenprodukte sind dichte Behälter aus korrosionsfestem, leicht zu reinigendem Material oder ein besonderer Raum vorhanden."@de ;
+    prov:wasDerivedFrom passage:df63f8aa-060b-528b-b828-bc64bc95e298 ,
+        passage:a53bebaf-56f0-58e1-a2fb-72e56018c81c ,
+        passage:d626585a-bd5b-5518-bd03-552ec164b7ff ,
+        passage:07b7130d-97f9-56be-958b-abb75a437409 .
+
+condition:f16b1b73-99b5-5fa3-9f09-3acfd5c4e2f8 a eCH-0264:Condition ;
+    schema:name "Räume, Behälter, Rohrleitungen und Abwurfschächte für tierische Nebenprodukte sind so angelegt, dass die Nebenprodukte die Schlachttierkörper und Schlachterzeugnisse nicht verunreinigen."@de ;
+    prov:wasDerivedFrom passage:df63f8aa-060b-528b-b828-bc64bc95e298 ,
+        passage:a98ea53a-1549-527f-9c6f-9876f9620fdd .
+
+condition:3d616425-5423-56d1-9d11-928ce8b9502f a eCH-0264:Condition ;
+    schema:name "Behälter und Räume für tierische Nebenprodukte lassen sich zum Schutz vor unbefugtem Zugriff verschliessen."@de ;
+    prov:wasDerivedFrom passage:df63f8aa-060b-528b-b828-bc64bc95e298 .
+
+condition:ec18dd7f-9e83-5765-b4a2-5ffd6b4d27c3 a eCH-0264:Condition ;
+    schema:name "Behälter und Räume für tierische Nebenprodukte werden gekühlt, wenn die Nebenprodukte nicht täglich abgeführt werden."@de ;
+    prov:wasDerivedFrom passage:df63f8aa-060b-528b-b828-bc64bc95e298 ,
+        passage:16679488-dffa-5506-988f-5b8210022a51 .
+
+condition:60e3de17-88c3-564f-9bb2-0dfa6e5e739b a eCH-0264:Condition ;
+    schema:name "Behälter für tierische Nebenprodukte sind mit der Kategorie der Nebenprodukte in der vorgeschriebenen Farbe und Bezeichnung gekennzeichnet."@de ;
+    prov:wasDerivedFrom passage:df63f8aa-060b-528b-b828-bc64bc95e298 ,
+        passage:659cd002-baa3-5856-beb5-08cb19d01a81 ,
+        passage:f5c7577b-3265-5083-8cd5-2a43a8bb9194 .
+
+condition:4b777dd2-8d16-58dd-8a4a-a4dd6794e163 a eCH-0264:Condition ;
+    schema:name "Werden Stoffwechselprodukte (Harn, Pansen-, Magen- und Darminhalt) und Mist nicht täglich abgeführt, ist für ihre Zwischenlagerung ein eingefasster Platz vorhanden, der die Schlachttierkörper und Schlachterzeugnisse nicht nachteilig beeinflusst."@de ;
+    prov:wasDerivedFrom passage:df63f8aa-060b-528b-b828-bc64bc95e298 .
+
+condition:210dbf5f-530e-5795-b08d-eb6c8fa8d3b3 a eCH-0264:Condition ;
+    schema:name "Der Platz oder Raum für die Zwischenlagerung von tierischen Nebenprodukten, Stoffwechselprodukten und Mist ist gegen Vögel und Ungeziefer geschützt und mit einem Abfluss versehen."@de ;
+    prov:wasDerivedFrom passage:df63f8aa-060b-528b-b828-bc64bc95e298 ,
+        passage:16679488-dffa-5506-988f-5b8210022a51 .
+
+condition:3d324bcb-56a2-57fb-975c-f8d4b1f3514f a eCH-0264:Condition ;
+    schema:name "Tierische Nebenprodukte der Kategorien 1, 2 und 3 bleiben identifizierbar und voneinander getrennt."@de ;
+    prov:wasDerivedFrom passage:a66e9448-95e7-51db-a832-e922f6ae3e35 ,
+        passage:20eab16e-7fa2-5108-89e2-151594c115eb .
+
+condition:f25fc9a5-6228-5e2d-bfc6-e6ea87613673 a eCH-0264:Condition ;
+    schema:name "Tierische Nebenprodukte werden über die für ihre Kategorie zulässigen Wege entsorgt."@de ;
+    prov:wasDerivedFrom passage:c5d65751-b98c-57ce-9e1d-443b5ce303b0 ,
+        passage:1b77bfcb-7e67-5a77-8247-69206c92793f ,
+        passage:ac964017-eeac-57c0-9987-b6eba4eec2ef ,
+        passage:ae1af917-e587-5cef-8118-190ffe8c5395 .
+
+condition:ce6a8581-92e6-5cd0-9fc7-829425a42c2a a eCH-0264:Condition ;
+    schema:name "Tierkörper und Teile davon, spezifiziertes Risikomaterial und Schlachttierkörper, von denen das spezifizierte Risikomaterial nicht entfernt wurde, werden als tierische Nebenprodukte der Kategorie 1 entsorgt."@de ;
+    prov:wasDerivedFrom passage:a6b148a2-dd8f-5032-b4ba-df6dc2cc2c55 ,
+        passage:f3b65a93-edbd-5421-8f25-fadc6bed655c ,
+        passage:9e107cb0-d559-5df2-8a55-502d4ee7f3e8 ,
+        passage:1b77bfcb-7e67-5a77-8247-69206c92793f .
+
+condition:184e4f89-460f-5277-b7d8-46564058e452 a eCH-0264:Condition ;
+    schema:name "Magen- und Darminhalt aus dem Schlachtbetrieb wird als tierisches Nebenprodukt der Kategorie 2 entsorgt."@de ;
+    prov:wasDerivedFrom passage:f98b1bec-2ebb-54e6-9478-b496a64fd501 ,
+        passage:f4c08be1-ecaf-5e68-a72c-9b5fed5d520f .
+
+condition:678db4f5-f416-50a2-9926-1115f74748cf a eCH-0264:Condition ;
+    schema:name "Blut, das nicht als Lebensmittel gewonnen wird, wird als tierisches Nebenprodukt seiner Kategorie entsorgt."@de ;
+    prov:wasDerivedFrom passage:90a71c63-dc47-569d-88bc-e5eb6d8fda56 ,
+        passage:c5d65751-b98c-57ce-9e1d-443b5ce303b0 .
+
+condition:6c37b546-f1c2-59d9-9c82-e89c5fa62f80 a eCH-0264:Condition ;
+    schema:name "Behälter, Räume und Geräte für tierische Nebenprodukte sind in gutem Zustand, genügend gross, für ihren Zweck geeignet und werden regelmässig gereinigt."@de ;
+    prov:wasDerivedFrom passage:7127be11-c088-58e7-b635-692ecf8d08d7 ,
+        passage:8abcd321-04cb-5e9a-874c-382b16d2df5c .
+
+condition:bdc50f97-3bfe-511b-9591-2c63dd8f2879 a eCH-0264:Condition ;
+    schema:name "Behälter für tierische Nebenprodukte werden nicht für Schlachttierkörper, Schlachterzeugnisse oder andere Lebensmittel verwendet."@de ;
+    prov:wasDerivedFrom passage:3b3ed8b3-b3a4-5ba0-a5b2-15c8451ae88b .
+
+condition:001ce6b3-5bd1-5030-868d-2a3d2a265220 a eCH-0264:Condition ;
+    schema:name "Beim Abtransport tierischer Nebenprodukte liegt ein vom Schlachtbetrieb ausgestelltes Begleitpapier bei."@de ;
+    prov:wasDerivedFrom passage:e836bef0-c548-5ccf-aae1-6e6052cab3d5 ,
+        passage:3fff5480-33a4-543d-b9c5-d25abae5e049 .
+
+condition:68062344-5aaa-52e5-9adc-e9176772f500 a eCH-0264:Condition ;
+    schema:name "Die Begleitpapiere für tierische Nebenprodukte werden drei Jahre aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:00fbd191-171a-53a6-832c-6d670998e122 .
+
+condition:7b8efcff-a83d-52ac-af5d-feed6a64402d a eCH-0264:Condition ;
+    schema:name "Ungeniessbare Nebenerzeugnisse und Abfälle werden so schnell wie möglich aus Räumen entfernt, in denen mit Lebensmitteln umgegangen wird."@de ;
+    prov:wasDerivedFrom passage:d14a074a-d7e9-5ae1-84b9-403bde03081d .
+
+condition:98ee500f-d45a-56d3-8bac-796b1eb0660e a eCH-0264:Condition ;
+    schema:name "Tierische Nebenprodukte und Abfälle kontaminieren Lebensmittel weder direkt noch indirekt."@de ;
+    prov:wasDerivedFrom passage:a98ea53a-1549-527f-9c6f-9876f9620fdd ,
+        passage:f3608625-1123-5f25-8c3f-c948982cafed .
+
+condition:89295971-d63e-5cd8-9412-8467c3edaa27 a eCH-0264:Condition ;
+    schema:name "Bei über 12 Monate alten Rindern werden der Schädel ohne Unterkiefer, das Hirn, die Augen und das Rückenmark als spezifiziertes Risikomaterial vollständig entfernt."@de ;
+    prov:wasDerivedFrom passage:88230694-c57b-54df-ba8d-2b4d6471aab0 ,
+        passage:d7c68465-19aa-5bbf-b6c0-69f15fbf3d73 .
+
+condition:8a2954bc-b35c-50f0-b9f6-219487676f87 a eCH-0264:Condition ;
+    schema:name "Bei Rindern aus Staaten mit kontrolliertem oder unbestimmtem BSE-Risiko werden zusätzlich die Tonsillen, die letzten vier Meter des Dünndarms, das Caecum und das Mesenterium sowie bei über 30 Monate alten Rindern die Wirbelsäule ohne Schwanzwirbel samt Spinalganglien als spezifiziertes Risikomaterial entfernt."@de ;
+    prov:wasDerivedFrom passage:222cb2c2-499f-52b3-b65a-2788ca34cb41 ,
+        passage:b972f104-25d4-5c9e-a210-f6f05f9f4e5a ,
+        passage:c7464bd5-0933-5340-a3af-c127bedbdce7 .
+
+condition:66041e28-1a77-53f6-b78e-484b5ce1b64b a eCH-0264:Condition ;
+    schema:name "Bei Schafen und Ziegen, die über 12 Monate alt sind oder bei denen ein bleibender Schneidezahn das Zahnfleisch durchbrochen hat, werden das Gehirn in der Gehirnschale, die Augen und das Rückenmark mit der harten Rückenmarkhaut als spezifiziertes Risikomaterial vollständig entfernt."@de ;
+    prov:wasDerivedFrom passage:32cc1a23-2277-530d-95fb-5e340d838fdd ,
+        passage:372e9c01-fbda-5185-91e3-8487bd98ac01 ,
+        passage:4623b8e2-e6b1-5c65-905f-7a320b401ab4 ,
+        passage:00bfc01a-b43c-5c6d-87f9-29a761bd14fb .
+
+condition:639180bf-762c-54c5-ad3a-6f06c780f8e6 a eCH-0264:Condition ;
+    schema:name "Bei Rindern, Schafen und Ziegen wird die Hirnbasis nach dem Betäuben nicht zerstört."@de ;
+    prov:wasDerivedFrom passage:ddc9c925-d216-57e6-b67f-79db1c8407a4 ,
+        passage:c1ee5102-d66a-5d6a-b1bb-2184d8a3f39e .
+
+condition:bffc5d97-d459-5463-9604-9eda93169fe6 a eCH-0264:Condition ;
+    schema:name "Spezifiziertes Risikomaterial wird direkt nach dem Schlachten als tierisches Nebenprodukt der Kategorie 1 entsorgt."@de ;
+    schema:description "Bei Schafen und Ziegen kann das Rückenmark ungespaltener Schlachttierkörper auch erst nach dem Zerlegen entsorgt werden, wenn die Wirbelsäule samt Rückenmark ungeöffnet wie spezifiziertes Risikomaterial entsorgt wird."@de ;
+    prov:wasDerivedFrom passage:991f3269-c45e-50ff-81ca-f2430046771f ,
+        passage:76ede855-dad0-5c06-bcb8-328fbb319686 ,
+        passage:9e107cb0-d559-5df2-8a55-502d4ee7f3e8 .
+
+condition:3642c03d-1b9c-5574-8e93-78209a6d5117 a eCH-0264:Condition ;
+    schema:name "Der Schlachtbetrieb verfügt über geeignete Einrichtungen zum Ausladen der Tiere aus den Transportmitteln."@de ;
+    prov:wasDerivedFrom passage:26c6d93e-ce94-5a2e-9d68-06dec8bc8b54 .
+
+condition:f73201f3-ade5-599e-8420-939b88f854fb a eCH-0264:Condition ;
+    schema:name "Laufstege und Rampen zum Ausladen der Tiere sind mit Schutzvorrichtungen versehen, damit die Tiere nicht stürzen oder entweichen."@de ;
+    prov:wasDerivedFrom passage:41e6d21e-ba1d-5419-88fe-236dd78cfbf5 .
+
+condition:8b26e463-16d3-584a-ad1c-619df62a59ea a eCH-0264:Condition ;
+    schema:name "Ausladerampen haben eine Neigung von höchstens 20 Grad."@de ;
+    prov:wasDerivedFrom passage:7229385a-f766-5f64-a26d-081b57972323 .
+
+condition:0121c442-3a47-5c1e-bfa7-72b0c4e1ff04 a eCH-0264:Condition ;
+    schema:name "Ausladerampen mit einem Gefälle von über 10 Grad haben eine Trittsicherung."@de ;
+    prov:wasDerivedFrom passage:7229385a-f766-5f64-a26d-081b57972323 .
+
+condition:e62b9b55-7ba8-5dce-bda3-5e1846d1738e a eCH-0264:Condition ;
+    schema:name "Schlachtvieh und Hausgeflügel steht im Schlachtbetrieb mindestens die Fläche zur Verfügung, die Anhang 4 TSchV für den Transport vorschreibt."@de ;
+    schema:description "Laufvögel und Hauskaninchen sind so untergebracht, dass sie ihre normale Körperhaltung einnehmen können."@de ;
+    prov:wasDerivedFrom passage:8d2d5650-cad6-5ece-9e19-cdfe96133fe6 .
+
+condition:f97f6614-c826-5fa5-b9cd-d556f92e4de3 a eCH-0264:Condition ;
+    schema:name "Tiere, die erst mehrere Stunden nach ihrer Ankunft geschlachtet werden, sind nach den Mindestanforderungen für die Tierhaltung nach Anhang 1 TSchV und geschützt vor extremer Witterung untergebracht."@de ;
+    prov:wasDerivedFrom passage:d02b1378-83e7-5a0d-9c60-61044cfeb8d0 ,
+        passage:33c76cca-8ae7-57fb-a26a-9736e33caace ,
+        passage:a5f7e1df-625c-5797-ad77-8dc9ec28ac9a .
+
+condition:29828dab-faaf-5906-9cb2-d86c6a03219b a eCH-0264:Condition ;
+    schema:name "Für die Stallungen liegt ein Belegungsplan vor, der je Tierart und Tierkategorie die maximal zulässige Belegdichte für eine Unterbringung bis zu vier Stunden und für eine Unterbringung von mehr als vier Stunden angibt."@de ;
+    prov:wasDerivedFrom passage:5521b13b-47b4-531a-9a63-01d98daa7e27 ,
+        passage:d8cedca5-9efc-5599-b728-00666db5c2d6 .
+
+condition:06a0093a-a8ae-53c2-978a-5d83c04412f7 a eCH-0264:Condition ;
+    schema:name "Stallungen und Wartebereiche für Tiere in Transportbehältern verfügen über ein wirkungsvolles Lüftungssystem."@de ;
+    prov:wasDerivedFrom passage:348e0bf4-86ab-516c-ba29-12c1b9880b46 .
+
+condition:02e20b24-2629-58ee-abda-f4c8d4046ccd a eCH-0264:Condition ;
+    schema:name "Bei aktiver Belüftung der Stallungen und Wartebereiche ist die Frischluftzufuhr auch bei einem Ausfall der Anlage gesichert."@de ;
+    prov:wasDerivedFrom passage:348e0bf4-86ab-516c-ba29-12c1b9880b46 .
+
+condition:ebe6f3ab-7d5c-50a7-8f84-d46da281484c a eCH-0264:Condition ;
+    schema:name "Können die Tiere nach der Ankunft nicht ohne Verzug ausgeladen werden, werden die Fahrzeuge bei hohen Temperaturen oder schwülem Wetter ausreichend belüftet."@de ;
+    prov:wasDerivedFrom passage:68b61592-c3ea-5a71-8d0a-2184bb7dadf5 ,
+        passage:378d32b5-e47c-5f1e-8de0-45cc58843d62 .
+
+condition:d0fec38a-e941-5046-ac7c-866b62f41ea7 a eCH-0264:Condition ;
+    schema:name "Der Boden im Wartebereich ist trittsicher und optisch gleichmässig, und die Tiere können sich daran nicht verletzen."@de ;
+    prov:wasDerivedFrom passage:f6dc0afa-1e93-59c5-a3fe-fe5481d3c73b .
+
+condition:49a48fae-b9d1-5f3d-9b46-ee96b01b5333 a eCH-0264:Condition ;
+    schema:name "Treibgänge werden nicht zur Unterbringung der Tiere genutzt."@de ;
+    prov:wasDerivedFrom passage:00486902-e7a6-5b11-a6d9-d2a19c9f0d59 .
+
+condition:cd6659be-7086-5dca-b576-4c14cc8c8b04 a eCH-0264:Condition ;
+    schema:name "Wartebereiche im Freien bieten angemessenen Schutz vor der Witterung."@de ;
+    prov:wasDerivedFrom passage:3b831abf-251e-5f66-b716-c6aa2aef6f5b ,
+        passage:fbcf0d2f-bd6d-5c25-80a4-ddcc824ec0f0 .
+
+condition:e2f9c18c-f0df-532d-b756-d9664aa57d4d a eCH-0264:Condition ;
+    schema:name "Bei hohen Temperaturen oder schwülem Wetter werden die Tiere abgekühlt, Schweine durch Besprühen mit Wasser."@de ;
+    prov:wasDerivedFrom passage:6e84a052-1114-530e-b854-cc90a15c05e1 ,
+        passage:f0031c33-0738-5bf2-8a7e-c061d2fd3375 .
+
+condition:37250ce9-bd38-53e7-b414-53815ffb7ef6 a eCH-0264:Condition ;
+    schema:name "Tiere, die nicht unmittelbar nach ihrer Ankunft geschlachtet werden, werden mit Wasser versorgt."@de ;
+    prov:wasDerivedFrom passage:fbcf0d2f-bd6d-5c25-80a4-ddcc824ec0f0 ,
+        passage:d02b1378-83e7-5a0d-9c60-61044cfeb8d0 .
+
+condition:cd90dd85-7cb8-5f8d-9f8b-613e24bd223b a eCH-0264:Condition ;
+    schema:name "Tiere, die erst mehrere Stunden nach ihrer Ankunft geschlachtet werden, werden bei Bedarf gefüttert."@de ;
+    prov:wasDerivedFrom passage:d02b1378-83e7-5a0d-9c60-61044cfeb8d0 ,
+        passage:fb8228a6-0b71-56f5-ace5-cbed62f38285 .
+
+condition:ae04aad2-1d11-5256-8c8b-eaaf539c164f a eCH-0264:Condition ;
+    schema:name "Kranke, verletzte und geschwächte Tiere sind getrennt von den anderen Tieren untergebracht."@de ;
+    prov:wasDerivedFrom passage:8278e310-b321-5d22-9380-9e63821e40a7 .
+
+condition:93e3eb0b-6574-5197-a9ff-78c5c22efe44 a eCH-0264:Condition ;
+    schema:name "Kranke, verletzte und geschwächte Tiere werden nach der Ankunft so schnell wie möglich geschlachtet oder getötet."@de ;
+    prov:wasDerivedFrom passage:8278e310-b321-5d22-9380-9e63821e40a7 .
+
+condition:55630917-ee4f-51bc-86fd-119b6f7f380c a eCH-0264:Condition ;
+    schema:name "Tiere, die sich aufgrund von Art, Geschlecht, Alter, Herkunft oder Sozialverhalten nicht vertragen, sind getrennt untergebracht."@de ;
+    prov:wasDerivedFrom passage:feac687b-ce22-5ccd-9841-1f3ef372ec84 ,
+        passage:785f4062-4aea-50ea-b5b1-f227a42cd4e1 .
+
+condition:5d3ac6dc-1a41-5180-bd36-c6f8a3e2942c a eCH-0264:Condition ;
+    schema:name "Tiere mit hochakuten oder hochgradig schmerzhaften Beeinträchtigungen werden unverzüglich geschlachtet oder getötet."@de ;
+    prov:wasDerivedFrom passage:0b589465-f5cf-5312-8b67-51fd1e51091e .
+
+condition:9c492906-ebcd-54a8-b16f-b7c41741b773 a eCH-0264:Condition ;
+    schema:name "Schlachtvieh, Hausgeflügel, Hauskaninchen, Laufvögel und Gehegewild werden innerhalb von vier Stunden nach der Ankunft geschlachtet, ausser Rinder, Schafe, Ziegen und Schweine, die nach Anhang 1 TSchV untergebracht sind."@de ;
+    prov:wasDerivedFrom passage:33c76cca-8ae7-57fb-a26a-9736e33caace .
+
+condition:7bf6d87c-3fbc-5937-b000-74173e44a489 a eCH-0264:Condition ;
+    schema:name "Tiere, die bis zur Schlachtung in Transportbehältern bleiben, werden spätestens zwei Stunden nach der Ankunft geschlachtet, bei aktiver Belüftung des Wartebereichs spätestens vier Stunden nach der Ankunft."@de ;
+    prov:wasDerivedFrom passage:33f9ff2c-4498-5a3a-af95-1b112f5da222 .
+
+condition:068e4798-93de-597f-a6c2-62ece4ccc030 a eCH-0264:Condition ;
+    schema:name "Milchabhängige Jungtiere werden am Tag ihrer Ankunft geschlachtet."@de ;
+    prov:wasDerivedFrom passage:ee4cf289-0f50-52e5-bd0f-6c4579f0f7dd .
+
+condition:5ff4d399-027d-5bc0-b704-5f9e443b143f a eCH-0264:Condition ;
+    schema:name "Laktierende Tiere werden am Tag der Anlieferung geschlachtet oder täglich mindestens zweimal gemolken."@de ;
+    prov:wasDerivedFrom passage:4480203c-7b2b-5005-a02d-7e54b7cf84fd .
+
+condition:9145c733-d4f8-5000-b9f3-195e04e9927b a eCH-0264:Condition ;
+    schema:name "Equiden werden unmittelbar nach der Anlieferung geschlachtet, wenn keine geeignete Infrastruktur für ihre schonende Unterbringung vorhanden ist."@de ;
+    prov:wasDerivedFrom passage:48256512-00ae-5722-86b9-ac9486dbc7e5 .
+
+condition:90bec761-5b3f-54c0-afa3-666b87643095 a eCH-0264:Condition ;
+    schema:name "Bei Tieren, die über Nacht im Schlachtbetrieb bleiben, überprüft eine vom Schlachtbetrieb bezeichnete Person Befinden und Gesundheitszustand am Abend des Anlieferungstages und danach im Abstand von höchstens zwölf Stunden."@de ;
+    prov:wasDerivedFrom passage:32ab4958-2f00-5b95-9141-b75d518ef874 ,
+        passage:fb8228a6-0b71-56f5-ace5-cbed62f38285 .
+
+condition:1c591826-c7d3-5cf9-835e-e70aa5c1e353 a eCH-0264:Condition ;
+    schema:name "Für jede Kontrolle der über Nacht untergebrachten Tiere sind Datum, Uhrzeit und Name der kontrollierenden Person festgehalten."@de ;
+    prov:wasDerivedFrom passage:9f913d38-a1c7-5b85-b974-c98b69a67381 .
+
+condition:a214a5e1-f33a-5602-bd56-6da304935e34 a eCH-0264:Condition ;
+    schema:name "Rinder sind nicht an den Hörnern, nicht am Nasenring und nicht mit Schnüren angebunden."@de ;
+    prov:wasDerivedFrom passage:aa8e790b-e37e-5d3c-be41-65b28031f2a6 .
+
+condition:1049a456-d826-526c-b583-e3bd50c5b0c2 a eCH-0264:Condition ;
+    schema:name "Tiere, die nicht gehfähig sind, werden an Ort und Stelle betäubt und entblutet."@de ;
+    prov:wasDerivedFrom passage:87a3d227-ae90-56a7-847b-36836018204d .
+
+condition:eca2a6d8-831e-5085-85ff-eaf80cb1ff00 a eCH-0264:Condition ;
+    schema:name "Die bauliche Gestaltung der Treibgänge und des Zutriebsbereichs unterstützt die selbstständige Vorwärtsbewegung der Tiere."@de ;
+    prov:wasDerivedFrom passage:9e88b277-2d36-5324-99ce-9fd03d928c64 ,
+        passage:93083e07-0c75-571c-bc6a-de18ae698be4 .
+
+condition:6f1a7352-cfd0-50bc-9d06-d7c5d7ff2bc2 a eCH-0264:Condition ;
+    schema:name "Treibgänge und Zutriebsbereich sind eben, trittsicher, verletzungssicher sowie blend- und schattenfrei ausgeleuchtet."@de ;
+    prov:wasDerivedFrom passage:5e5d2afc-1da9-5301-a694-c45017d07ec5 .
+
+condition:1ba349b8-8cb0-5c74-b608-2f0815101f46 a eCH-0264:Condition ;
+    schema:name "Treibgänge und Zutriebsbereich weisen keine keilförmigen Verengungen, keine Treibhindernisse, keine Engstellen in Kurven, keine ablenkenden Einflüsse aus der Umgebung, keine Richtungswechsel von weniger als 100 Grad und keine Kurvenradien von weniger als 3 m auf."@de ;
+    prov:wasDerivedFrom passage:5b9c87f8-c178-5347-a215-3d9360f6752c ,
+        passage:8f99e20b-c035-5cf4-b769-302264db7a82 ,
+        passage:bb7bb56d-a465-5dd4-89b9-0bfb217bd69c ,
+        passage:e896bd51-056a-5a3b-adcf-3c4dce3cb080 ,
+        passage:b3d9f806-2383-5a83-87b5-b1aa00f1b824 ,
+        passage:9f571fc7-bc5b-52e4-aec3-e7b29d2a28a5 .
+
+condition:06065afb-13a6-5792-ae2d-fcaf8b7ac054 a eCH-0264:Condition ;
+    schema:name "Treibgänge sind an allen Stellen so zugänglich, dass jederzeit direkt auf die Tiere eingewirkt werden kann."@de ;
+    prov:wasDerivedFrom passage:efac7b21-6e12-50f7-a396-bc4168f18b24 .
+
+condition:c720b089-9f8d-51c0-81cf-875649a1ac05 a eCH-0264:Condition ;
+    schema:name "Einzeltreibgänge für Rinder haben einen Aufsprungschutz."@de ;
+    prov:wasDerivedFrom passage:547d6bf5-5d62-5999-bcbe-698593d29245 .
+
+condition:bfb1466f-593b-513a-842e-0481d148bc06 a eCH-0264:Condition ;
+    schema:name "In Einzeltreibgängen für Rinder ist die lichte Höhe mindestens 20 cm grösser als die Widerristhöhe."@de ;
+    prov:wasDerivedFrom passage:9e7ff1c3-52e9-58ac-872e-bed3d5b77f73 .
+
+condition:417e8d48-c0eb-5673-9549-9e26562bb174 a eCH-0264:Condition ;
+    schema:name "Die Tiere werden unter Berücksichtigung ihres arttypischen Verhaltens schonend getrieben."@de ;
+    prov:wasDerivedFrom passage:1053ed1d-7105-5617-9322-1e7e00cdf969 .
+
+condition:5e5c5f77-d70c-5e63-8da3-a68e390e1ebc a eCH-0264:Condition ;
+    schema:name "Treibhilfen werden nur eingesetzt, wenn das getriebene Tier ausweichen kann."@de ;
+    prov:wasDerivedFrom passage:1053ed1d-7105-5617-9322-1e7e00cdf969 .
+
+condition:17874a70-9596-58ab-a197-bbd6812855cc a eCH-0264:Condition ;
+    schema:name "Es werden nur elektrische Treibhilfen verwendet, die die einzelnen Stromstösse auf höchstens eine Sekunde begrenzen."@de ;
+    prov:wasDerivedFrom passage:87fa57ec-788a-5bd4-93bc-92b01a757252 .
+
+condition:5549ea30-e2df-5ff8-8f50-3454e26db2fa a eCH-0264:Condition ;
+    schema:name "Elektrische Treibhilfen werden nur bei gesunden, unverletzten und gehfähigen Schweinen und Rindern eingesetzt."@de ;
+    prov:wasDerivedFrom passage:86bc9c1e-7a40-540a-9a5e-fae456b18b0d .
+
+condition:87973b32-7049-5709-833b-87c0d08ef75a a eCH-0264:Condition ;
+    schema:name "Elektrische Treibhilfen werden ausschliesslich an der Muskulatur der Hinterbeine angesetzt."@de ;
+    prov:wasDerivedFrom passage:86bc9c1e-7a40-540a-9a5e-fae456b18b0d .
+
+condition:80fd67e7-2edd-54d1-ae70-5a12910bd3b8 a eCH-0264:Condition ;
+    schema:name "Elektrische Treibhilfen werden nur eingesetzt, wenn ein Tier im Bereich der Vereinzelung oder vor und während des Eintriebs in die Fixationseinrichtung jede Fortbewegung verweigert."@de ;
+    prov:wasDerivedFrom passage:3b7277c2-5e00-59bb-bf41-96005718ec8e ,
+        passage:777fabf3-835b-56ff-a6a4-6e3d11ea088b .
+
+condition:4fb91635-567f-561f-a919-1b5459aa9575 a eCH-0264:Condition ;
+    schema:name "Eine elektrische Treibhilfe wird an einem Tier nur dann wiederholt eingesetzt, wenn das Tier reagiert und dem Stromstoss ausweichen kann."@de ;
+    prov:wasDerivedFrom passage:8739e734-6662-5144-9bd6-b3b9c39e7adf .
+
+condition:e8493470-67b6-51d4-8f19-805f5635389e a eCH-0264:Condition ;
+    schema:name "Elektrische Betäubungsgeräte werden weder als Treibhilfen noch zum Fixieren oder Ruhigstellen der Tiere eingesetzt."@de ;
+    prov:wasDerivedFrom passage:6ba69ad0-f57c-5bbb-8225-64865448db60 ,
+        passage:7318bec4-1a07-5f94-acc0-bc109916ed41 .
+
+condition:02122e1b-d47d-5311-aedb-0d2629402691 a eCH-0264:Condition ;
+    schema:name "Im Warte- und Zutriebsbereich überschreitet der Grundlärmpegel bei laufender Anlage und laufendem Tierzutrieb 85 Dezibel nicht; einzelne Spitzen darüber sind zulässig."@de ;
+    prov:wasDerivedFrom passage:24e153ff-91fc-51d4-aab5-cb585a8269ee .
+
+condition:e130f5e8-7c9b-5e42-beca-37d36044c6d0 a eCH-0264:Condition ;
+    schema:name "Schlachtvieh, Hausgeflügel, Hauskaninchen, Laufvögel und Gehegewild werden vor der Betäubung auf geeignete Art fixiert."@de ;
+    schema:description "Ausgenommen sind Rinder und Gehegewild, die auf der Weide aus Distanz geschossen werden, Hausgeflügel und Schweine, die mit Gas betäubt werden, und Schweine, die in einer Gruppe auf kleinem Raum mit der Elektrozange betäubt werden."@de ;
+    prov:wasDerivedFrom passage:c1c84d54-393b-518d-8f99-486730627d2a .
+
+condition:4218ff31-704b-531e-9c24-091c80255d02 a eCH-0264:Condition ;
+    schema:name "Fixationseinrichtungen verursachen aufgrund ihrer Konstruktion keinen unnötigen Stress, keine vermeidbaren Schmerzen und keine Verletzungen."@de ;
+    prov:wasDerivedFrom passage:4650af72-347f-5eff-bcea-745764f9095d ,
+        passage:30511286-8dac-5035-a93c-34b680cb269f .
+
+condition:fc1031e7-5842-5c2b-8add-707ad694c32d a eCH-0264:Condition ;
+    schema:name "Die Tiere, ausgenommen Geflügel, werden im Stehen oder in aufrechter Haltung betäubt."@de ;
+    prov:wasDerivedFrom passage:30511286-8dac-5035-a93c-34b680cb269f .
+
+condition:220e41cf-ea32-57f3-b3d4-88bb66eb0645 a eCH-0264:Condition ;
+    schema:name "Bei der Betäubung von Rindern mit einem pneumatischen Bolzenschussgerät schränkt die Fixationseinrichtung die Kopfbewegungen so ein, dass das Gerät sicher angesetzt werden kann."@de ;
+    prov:wasDerivedFrom passage:bd7f571b-ea7c-5c6b-bcb1-3744cc6b0641 .
+
+condition:fa4bb71f-96e4-5a09-95b6-b0f0f532063e a eCH-0264:Condition ;
+    schema:name "Die Fixation ermöglicht die unverzügliche und wirksame Betäubung und die unmittelbare Entblutung der Tiere."@de ;
+    prov:wasDerivedFrom passage:b0165177-fd3d-58f6-9a1d-c32d5f1b7bca ,
+        passage:d90de41d-a9f9-5113-847b-386e59a312cc ,
+        passage:04e03ca5-6e97-5fd6-892e-8e296a8688da .
+
+condition:784a92c2-4af8-5a2c-b3dd-8f296e0d757b a eCH-0264:Condition ;
+    schema:name "Die Fixation ermöglicht die sofortige Nachbetäubung eines unzureichend betäubten Tieres."@de ;
+    prov:wasDerivedFrom passage:3aa73bf0-2bc8-5e9c-9c80-1ed053b01aed .
+
+condition:9e417b16-dd87-591c-98e4-c57104e36806 a eCH-0264:Condition ;
+    schema:name "Fixationseinrichtungen werden nicht als Wartebereich benutzt."@de ;
+    prov:wasDerivedFrom passage:97568ab4-222c-5685-9e9d-e373d398a1ea .
+
+condition:7dd1233c-f723-5755-ac5e-9559e50d1ef0 a eCH-0264:Condition ;
+    schema:name "Fixierte Tiere werden unverzüglich betäubt."@de ;
+    prov:wasDerivedFrom passage:2950fe63-e3f3-5626-a8be-0624fa929ae5 .
+
+condition:35513fba-2983-5665-bd06-07f382cb784a a eCH-0264:Condition ;
+    schema:name "Aufgehängtes Hausgeflügel wird betäubt, sobald es sich beruhigt hat, spätestens 60 Sekunden nach dem Aufhängen."@de ;
+    prov:wasDerivedFrom passage:713f9ad4-d0b6-5d84-b3be-27d3d525f2fc .
+
+condition:76641bfd-c359-5c7c-a334-c4d61f5b59b1 a eCH-0264:Condition ;
+    schema:name "Es werden nur die für die Tierart zulässigen Betäubungsmethoden angewendet."@de ;
+    schema:description "Equiden: Bolzen- oder Kugelschuss ins Gehirn; Rinder: Bolzen- oder Kugelschuss, pneumatische Schussapparate ohne Eindringen von Druckluft in den Schädel, Elektrizität; Schweine: Bolzen- oder Kugelschuss, Elektrizität, geeignete Gasmischung; Schafe, Ziegen, Lamas und Alpakas: Bolzen- oder Kugelschuss, Elektrizität; Kaninchen: Bolzen- oder Kugelschuss, stumpfe Schussschlagbetäubung; Geflügel: Elektrizität, Kopfschlag, stumpfe Schussschlagbetäubung, Bolzenschuss, geeignete Gasmischung, niedriger Atmosphärendruck; Laufvögel: Bolzenschuss, Elektrizität; Zuchtschalenwild: Bolzen- oder Kugelschuss."@de ;
+    prov:wasDerivedFrom passage:2f12b78c-9692-5e89-aafa-7805b7f66e1d ,
+        passage:2cb42c33-01fa-5ee9-b8b0-223eaa8ed46b .
+
+condition:cb473256-6618-59e3-9761-2b2bc91735ba a eCH-0264:Condition ;
+    schema:name "Betäubungsgeräte und -anlagen werden an jedem Arbeitstag mindestens einmal zu Arbeitsbeginn auf ihre Funktionsfähigkeit überprüft."@de ;
+    prov:wasDerivedFrom passage:61303dd9-d4d8-5937-a91f-2ca93a144eb6 ,
+        passage:ffa87fa2-bc4d-5c6a-ab4f-b62d51c3e943 .
+
+condition:ef94b76b-3c5d-556b-866d-2bdeedbec1fe a eCH-0264:Condition ;
+    schema:name "Betäubungsgeräte und -anlagen werden wenn nötig mehrmals täglich gereinigt."@de ;
+    prov:wasDerivedFrom passage:61303dd9-d4d8-5937-a91f-2ca93a144eb6 .
+
+condition:1cbc2f90-e1fe-5d2d-a787-1fdea5fb61d3 a eCH-0264:Condition ;
+    schema:name "Geeignete Ersatzgeräte zur Nachbetäubung, bei Hausgeflügel zur Nachbetäubung oder Tötung, sind an Ort und Stelle einsatzbereit."@de ;
+    prov:wasDerivedFrom passage:61303dd9-d4d8-5937-a91f-2ca93a144eb6 ,
+        passage:6ed8e6f4-06e7-5988-bbb9-1d4df2cdc26a .
+
+condition:8e86759c-c8da-5ae8-97dd-b648d770ccd7 a eCH-0264:Condition ;
+    schema:name "Während des Betriebs wird die Funktionsfähigkeit der Betäubungsgeräte und -anlagen anhand des Betäubungserfolgs kontrolliert, und technische Mängel werden unverzüglich behoben."@de ;
+    prov:wasDerivedFrom passage:837b2f6b-e2dc-5ccc-b60b-b0e002dbd15f .
+
+condition:771b2a80-49b2-5230-b2f7-d1c52ec4e825 a eCH-0264:Condition ;
+    schema:name "Die Wartung und die Funktionsprüfungen der Betäubungsgeräte und -anlagen sowie die Behebung von Mängeln sind dokumentiert."@de ;
+    prov:wasDerivedFrom passage:8258ab9c-59a9-5f38-9e10-bd5a56a15c72 .
+
+condition:ffe279a4-1021-5ad5-a4a8-fe2b909ae5cc a eCH-0264:Condition ;
+    schema:name "Betäubungsanlagen und -geräte werden mindestens alle zwei Jahre durch eine Fachperson gewartet."@de ;
+    prov:wasDerivedFrom passage:ffa87fa2-bc4d-5c6a-ab4f-b62d51c3e943 ,
+        passage:e36fb753-64ca-591d-85c1-b7d3b1e6303d .
+
+condition:8c4906bb-8564-5677-8195-a9a47e852a7a a eCH-0264:Condition ;
+    schema:name "Die Nachweise über die Wartung der Betäubungsanlagen und -geräte werden mindestens drei Jahre aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:e36fb753-64ca-591d-85c1-b7d3b1e6303d .
+
+condition:26702d57-26eb-57c3-92fb-7644ffd964b2 a eCH-0264:Condition ;
+    schema:name "Die technischen Dokumente und Bedienungsanleitungen der Betäubungsanlagen und -geräte sind stets verfügbar."@de ;
+    prov:wasDerivedFrom passage:643055fa-86c1-55ca-8ea4-46e014712067 .
+
+condition:7e633fad-3b27-5b23-b492-3a2014c08dfa a eCH-0264:Condition ;
+    schema:name "Für die Bolzenschussbetäubung werden nur Geräte und Treibladungen verwendet, die für die Tierart und das Körpergewicht geeignet sind, sodass der Bolzen die Gehirnrinde sicher durchschlägt."@de ;
+    prov:wasDerivedFrom passage:cee71736-f41a-5fe6-ba14-960fefd11a9f ,
+        passage:4c527a27-6a96-5a3b-8734-359c1a049ee5 .
+
+condition:a195e735-a9eb-5317-9f06-9607ef70be9c a eCH-0264:Condition ;
+    schema:name "Bei Rindern über 800 kg Körpergewicht beträgt die Austrittslänge des Bolzens mindestens 12 cm."@de ;
+    schema:description "Für ausgewachsene Wasserbüffel und Yaks sind Bolzenschussapparate nur bei nachgewiesener genügender Betäubungswirkung zugelassen."@de ;
+    prov:wasDerivedFrom passage:d9cf188a-528f-5671-8694-30d837c7784f .
+
+condition:cb9f46cd-0660-5b88-a2a1-4fbc41a8eef3 a eCH-0264:Condition ;
+    schema:name "Bei Schlachtvieh und Gehegewild beträgt der Bolzendurchmesser für Lämmer, Zicklein und Ferkel mindestens 7 mm und für grössere Tiere mindestens 9 mm."@de ;
+    prov:wasDerivedFrom passage:da9b0541-de5b-5fe9-89e6-0122f49c6793 .
+
+condition:45ce50f3-b2e9-5c8f-b6fd-db1215fe99ef a eCH-0264:Condition ;
+    schema:name "Bei Hausgeflügel, Hauskaninchen und Laufvögeln beträgt der Bolzendurchmesser 4 bis 6 mm."@de ;
+    prov:wasDerivedFrom passage:3d1517c6-b9c4-5a09-ae1b-1029faa5949d .
+
+condition:a6fe2588-88d3-5189-8d85-a0d85367fdf8 a eCH-0264:Condition ;
+    schema:name "Die Munition für Bolzenschussgeräte wird trocken aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:cd86e0ef-a2d2-5340-bafe-c7cebe25c2cb .
+
+condition:882dbf67-9c35-550c-910f-67dbeaf68a1c a eCH-0264:Condition ;
+    schema:name "Feuchte oder verfärbte Munition und offene Kartuschen, aus denen Pulverkörner ausgetreten sind, werden nicht verwendet."@de ;
+    prov:wasDerivedFrom passage:fbe33afd-8334-5859-a7c4-50556e97b4ac .
+
+condition:9e92eb18-e403-5cb6-93ab-250d23e35408 a eCH-0264:Condition ;
+    schema:name "Das Bolzenschussgerät wird fest auf den Kopf aufgesetzt, an der für die Tierart vorgeschriebenen Stelle und in der vorgeschriebenen Schussrichtung."@de ;
+    prov:wasDerivedFrom passage:5767c023-3dc7-546d-8aee-1fa95a4b4ab6 ,
+        passage:eff1e8db-8e8d-5050-bdf0-53bd3e988cd8 ,
+        passage:be8228fa-19af-5a84-b84a-36022b241109 ,
+        passage:a507487d-d003-5d5d-89b8-d86a7c00046c ,
+        passage:d563b05e-6a15-5cef-b758-44d8ff45fea7 .
+
+condition:6f5c1a47-bfd7-5cda-bdf6-10ef5d986ffb a eCH-0264:Condition ;
+    schema:name "Für die Betäubung durch Kugelschuss ins Gehirn werden Pistolen, Revolver, Gewehre oder ein Kugelschussapparat verwendet, deren Kaliber und Auftreffenergie das Tier sofort betäuben."@de ;
+    prov:wasDerivedFrom passage:3c960316-66a7-5b17-98b8-b218d0d8389d ,
+        passage:76d8d52c-f7e8-5a3f-b5ec-809bf82fbc94 .
+
+condition:45d1e668-d9f7-593c-8232-9d094963e2cf a eCH-0264:Condition ;
+    schema:name "Schlachtvieh wird nur mit Zentralfeuerpatronen geschossen, deren Geschosse sich beim Auftreffen verformen oder zerlegen."@de ;
+    prov:wasDerivedFrom passage:7d5da6c9-cf5f-51c0-9bfd-86d8bcf185ed .
+
+condition:7c4ed295-3359-5fcd-9902-6b11a3992f59 a eCH-0264:Condition ;
+    schema:name "Es werden keine Vollmantelgeschosse verwendet."@de ;
+    prov:wasDerivedFrom passage:cf710940-e3fb-5752-a873-65048c55bf1c .
+
+condition:9d73ca7b-c581-537d-a95c-42bc3742b5bc a eCH-0264:Condition ;
+    schema:name "Die stumpfe Schussschlagbetäubung wird nur bei Hausgeflügel und Hauskaninchen bis 10 kg Lebendgewicht und nur mit mechanischen Geräten durchgeführt, die einen Schlag auf das Schädeldach versetzen."@de ;
+    prov:wasDerivedFrom passage:b3fce14c-12dd-509b-8791-2f365693af89 ,
+        passage:933eff1b-9d8b-5a93-9292-5fc7dd47645f .
+
+condition:38a2cb92-de4e-5d58-8404-cfab4135a23e a eCH-0264:Condition ;
+    schema:name "Die Kopfschlagbetäubung von Hausgeflügel bis 5 kg Lebendgewicht erfolgt mit einem harten, stumpfen und schweren Gegenstand durch einen gezielten, ausreichend kräftigen Schlag auf den Hinterkopf."@de ;
+    prov:wasDerivedFrom passage:44d50f36-0066-59d6-bee8-424742201c3a ,
+        passage:3655ab54-541b-531d-a06c-6689f0ceb58c .
+
+condition:63b3db30-7267-556c-9063-ea2ae33a013b a eCH-0264:Condition ;
+    schema:name "In Grossbetrieben wird die Kopfschlagbetäubung von Hausgeflügel nur als Ersatzverfahren bei Ausfall einer anderen Methode und zur Nachbetäubung angewendet."@de ;
+    prov:wasDerivedFrom passage:936c3b92-876f-5812-9899-488358b91ad2 .
+
+condition:30dcc04b-f920-5b46-9f60-57d08d73949b a eCH-0264:Condition ;
+    schema:name "Elektrobetäubungsgeräte zeigen die Stromstärke und die Spannung im Sichtfeld der ausführenden Person an und geben die Stromfrequenz an."@de ;
+    prov:wasDerivedFrom passage:396ae9c5-b67c-5341-a9f1-7bce69a315ae ,
+        passage:56dec500-90d0-5508-a26e-ca9f79060031 ,
+        passage:bbebbef7-b78d-53f4-9652-f85c340b926b ,
+        passage:6907a0ae-93fc-5fbd-9183-0054c6c46aee .
+
+condition:f07bebef-e319-5857-933d-1dec6f9870db a eCH-0264:Condition ;
+    schema:name "Elektrobetäubungsgeräte geben ein Warnsignal bei fehlerhaftem Stromstärkeverlauf und, ausser bei automatischer Betäubung, ein davon unterscheidbares Signal am Ende der Mindeststromflusszeit."@de ;
+    prov:wasDerivedFrom passage:6ced3a9f-477c-59c8-9f5b-9a88315f1842 ,
+        passage:c0dcfae9-29b3-5846-b9d1-37511ee6133d .
+
+condition:c7655fb8-fb90-513c-a1f6-6acc85bad35f a eCH-0264:Condition ;
+    schema:name "Bei automatischen Elektrobetäubungsgeräten und -anlagen mit variablen Einstellungen werden Stromstärke, Spannung, Frequenz und Stromflussdauer nachvollziehbar erfasst und dokumentiert."@de ;
+    prov:wasDerivedFrom passage:321d4a0f-e1be-5586-9ff0-b19cc24cb7e5 ,
+        passage:ce4e6cb2-9a6a-566e-a570-df6ba8e15e87 .
+
+condition:70b706fc-40c8-5872-be2e-166de92200bc a eCH-0264:Condition ;
+    schema:name "Die Elektroden sind der Tierart und der Grösse der Tiere angepasst, und ihre Ansatzflächen sind frei von Rost, Schmutz und Geweberesten."@de ;
+    prov:wasDerivedFrom passage:4e2b747f-2681-52b5-8669-027c60154188 .
+
+condition:b0182909-b5ff-5fe5-954e-dfcc8ab7bd00 a eCH-0264:Condition ;
+    schema:name "Bei der Elektrobetäubung werden die Elektroden im Bereich der Ohrbasis so angesetzt, dass das Gehirn durchströmt wird."@de ;
+    prov:wasDerivedFrom passage:66fb4c27-bd8a-54c8-b94d-21575d75bdcf .
+
+condition:2f5a207a-ff00-5865-a968-2f84f6512796 a eCH-0264:Condition ;
+    schema:name "Bei der Kopfdurchströmung von Rindern, Schweinen, Schafen und Ziegen werden innerhalb der ersten Sekunde mindestens folgende Stromstärken erreicht: Rinder bis 200 kg 1,3 A, über 200 bis 600 kg 1,5 A, über 600 kg 2,0 A; Schafe und Ziegen 1,0 A; Schweine bis 110 kg 1,3 A, über 110 bis 160 kg 1,5 A, über 160 kg 2,0 A."@de ;
+    prov:wasDerivedFrom passage:19c30a93-851d-5244-b6e3-45d9f3317a66 .
+
+condition:a1e2de62-c0fa-5a59-8226-827f9c2856f1 a eCH-0264:Condition ;
+    schema:name "Der Strom fliesst bei der Kopfdurchströmung mindestens 8 Sekunden bei nicht fixierten Tieren ohne unmittelbar anschliessende Herzdurchströmung, 3 Sekunden bei nicht fixierten Tieren mit anschliessender Herzdurchströmung und bei fixierten Tieren, und bei der vollautomatischen Betäubung von Schweinen 1 Sekunde vor Zuschaltung der Herzelektrode und insgesamt 3 Sekunden."@de ;
+    prov:wasDerivedFrom passage:32b72250-2579-53ab-b392-539052b76251 .
+
+condition:6d1f9222-5b2c-5503-9478-920be98d5d59 a eCH-0264:Condition ;
+    schema:name "Bei der Kopfdurchströmung von Hausgeflügel und Laufvögeln werden innerhalb der ersten Sekunde mindestens 240 mA bei Hühnern, 400 mA bei Truthühnern, 600 mA bei Enten, 300 mA bei Gänsen und 500 mA bei Laufvögeln erreicht und während mindestens 4 Sekunden gehalten."@de ;
+    schema:description "Andere Parameter sind zulässig, wenn die Herstellerin ihre Wirksamkeit nachweist."@de ;
+    prov:wasDerivedFrom passage:b39bfbc8-306c-5d6d-978e-45d8461d0252 .
+
+condition:c6cbce53-276b-55d9-96f9-de0ba16fcf65 a eCH-0264:Condition ;
+    schema:name "Der Betäubungserfolg wird unmittelbar vor der Entblutung anhand der Leitsymptome für die angewendete Methode und Tierart überprüft."@de ;
+    prov:wasDerivedFrom passage:9c44ea9b-b9c5-573d-b1f7-940527af3f62 ,
+        passage:032e3c51-a9cc-5832-8705-b1c98ee95502 ,
+        passage:0a296979-65d0-5e8b-b26a-0bd7cdd818ff .
+
+condition:152f6c84-bc44-561f-a1fa-c60c5d425eae a eCH-0264:Condition ;
+    schema:name "Zeigt ein Tier nach der Betäubung Anzeichen von Empfindungs- und Wahrnehmungsvermögen, wird es vor der Entblutung unverzüglich fachgerecht nachbetäubt."@de ;
+    schema:description "Bei Hausgeflügel bis 3 kg Lebendgewicht ist an Stelle der Nachbetäubung auch das unverzügliche Absetzen des Kopfes zulässig."@de ;
+    prov:wasDerivedFrom passage:0aa822dc-9551-5124-831e-4d7baa224c6b .
+
+condition:a481b74f-9836-54a7-9984-d51af4aba2f9 a eCH-0264:Condition ;
+    schema:name "Die Tiere werden möglichst rasch nach dem Betäuben und solange sie bewusstlos sind entblutet, sodass das Empfindungs- und Wahrnehmungsvermögen bis zum Tod nicht wiederkehrt."@de ;
+    prov:wasDerivedFrom passage:dd10b96c-3ac5-58dc-af23-d66f5695b1df ,
+        passage:9365aff1-bb8c-5fb9-a8e7-110b3159a5b2 ,
+        passage:21ae2743-5781-5e00-a552-893374146a0d .
+
+condition:b978b72c-4765-5b4b-bab4-a86e4416b58d a eCH-0264:Condition ;
+    schema:name "Nach einer Bolzenschussbetäubung beginnt die Entblutung bei Rindern, Wasserbüffeln, Yaks, Schafen, Ziegen und Equiden innerhalb von 60 Sekunden, bei anderen Tieren innerhalb von 20 Sekunden."@de ;
+    prov:wasDerivedFrom passage:6078843a-aeff-5430-b1bf-41b4e4beb03f ,
+        passage:b92970d1-f96f-5813-9091-6639e03b43fb ,
+        passage:21ae2743-5781-5e00-a552-893374146a0d .
+
+condition:66d84ebf-8c1f-530d-b926-04b263d6a551 a eCH-0264:Condition ;
+    schema:name "Nach einer Elektrobetäubung erfolgt der Entblutungsschnitt bei Rindern, Schweinen, Hausgeflügel und Laufvögeln innerhalb von 10 Sekunden und bei Schafen und Ziegen innerhalb von 5 Sekunden nach der Kopfdurchströmung, nach einer Herzdurchströmung innerhalb von 30 Sekunden."@de ;
+    prov:wasDerivedFrom passage:5fba4c40-ec3c-572e-a8cd-d9962e5c6652 ,
+        passage:198d2560-6da8-561f-9ff8-c927447d2aeb ,
+        passage:21ae2743-5781-5e00-a552-893374146a0d .
+
+condition:02f67eca-5327-5179-ad95-fa07732071b8 a eCH-0264:Condition ;
+    schema:name "Nach einer stumpfen Schussschlag- oder Kopfschlagbetäubung wird das Tier spätestens innerhalb von 10 Sekunden entblutet."@de ;
+    prov:wasDerivedFrom passage:a1282996-28e4-5a5b-bfd2-325c1898fdac ,
+        passage:c0abe679-c251-5c83-8eef-89c49dde4bde .
+
+condition:9afd47ef-53b8-5f66-97d3-2e1e4e6c601d a eCH-0264:Condition ;
+    schema:name "Bei der CO2-Betäubung von Schweinen sind CO2-Konzentration, Verweildauer und Zeitintervall bis zum Beginn der Entblutung gemäss den Vorgaben aufeinander abgestimmt, für jedes einzelne Tier."@de ;
+    schema:description "Mindestens 84 Vol.-% CO2: 100 s Verweildauer und Entblutung höchstens 55 s nach dem Auftauchen, 120 s und 60 s, 150 s und 70 s; mindestens 88 Vol.-%: 150 s und 100 s; mindestens 90 Vol.-%: 120 s und 70 s, 150 s und 120 s."@de ;
+    prov:wasDerivedFrom passage:07cd986e-2c5c-55aa-8a89-0c8729714262 ,
+        passage:4ab3e277-1439-5734-9991-af6048c2b5ca ,
+        passage:21ae2743-5781-5e00-a552-893374146a0d .
+
+condition:0051b0fc-1d42-5652-a671-8397e4409b6d a eCH-0264:Condition ;
+    schema:name "Zum Entbluten werden beide Halsschlagadern geöffnet oder es wird ein Bruststich in die Hauptblutgefässe an der Halsbasis gesetzt."@de ;
+    prov:wasDerivedFrom passage:2b2b2707-3d72-5a6b-85b1-b40c3a9353e2 ,
+        passage:dd10b96c-3ac5-58dc-af23-d66f5695b1df .
+
+condition:31c3f291-347a-57b2-9057-90747d5d0aa6 a eCH-0264:Condition ;
+    schema:name "Beim Entbluten werden Luft- und Speiseröhre nicht verletzt, ausser bei Schafen und Ziegen."@de ;
+    prov:wasDerivedFrom passage:06550215-f676-5359-95cf-2437cacc493c .
+
+condition:1338ddf1-ca43-59c6-a18a-36cc46bb2301 a eCH-0264:Condition ;
+    schema:name "Nach dem Entblutungsschnitt werden weitere Schlachtarbeiten an einem Tier erst durchgeführt, wenn es tot ist."@de ;
+    prov:wasDerivedFrom passage:aa2d4a26-a601-5f96-a4d5-9b0190d7953b ,
+        passage:22a2c9a6-5ceb-5e03-8612-9eab21e1b398 .
+
+condition:1e517d9a-cf4e-50ca-a562-07bfc9a78eb7 a eCH-0264:Condition ;
+    schema:name "Zwischen dem Beginn des Entblutens und dem Ausführen weiterer Schlachtarbeiten liegen mindestens drei Minuten."@de ;
+    schema:description "Bei Hausgeflügel bis 3 kg Lebendgewicht kann der Kopf unmittelbar nach der Betäubung abgesetzt werden, wenn der Betäubungserfolg sichergestellt ist."@de ;
+    prov:wasDerivedFrom passage:22a2c9a6-5ceb-5e03-8612-9eab21e1b398 ,
+        passage:b5391e79-1655-5e21-ab07-3e3209650e74 .
+
+condition:462333da-1ab1-5b70-a140-db0dd46623c5 a eCH-0264:Condition ;
+    schema:name "Die Tiere sind während der gesamten Entblutung sichtbar und zugänglich."@de ;
+    prov:wasDerivedFrom passage:0b936ed6-7553-5726-8c07-87ecb5385e61 .
+
+condition:d2d90df4-651c-53f0-a796-9d7aa4d25688 a eCH-0264:Condition ;
+    schema:name "Die Entblutung wird regelmässig überprüft und der Eintritt des Todes stichprobenweise anhand der maximalen Pupillenweitung kontrolliert."@de ;
+    prov:wasDerivedFrom passage:4130f193-270c-561d-9d99-4225ca5bd8e0 .
+
+condition:4e630ce2-25d0-5740-a771-100ddfca575e a eCH-0264:Condition ;
+    schema:name "Zeigt ein Tier wegen mangelhafter Entblutung Anzeichen von Empfindungs- und Wahrnehmungsvermögen, wird es unverzüglich fachgerecht nachbetäubt und entblutet."@de ;
+    schema:description "Bei Hausgeflügel bis 3 kg Lebendgewicht ist auch das unverzügliche Absetzen des Kopfes zulässig."@de ;
+    prov:wasDerivedFrom passage:e0b6334a-3cec-525e-a0f8-f2b44f216123 .
+
+condition:de1cddd6-4f9a-5ca4-bd4b-b977e3ba3112 a eCH-0264:Condition ;
+    schema:name "Die Überprüfungen des Betäubungserfolgs, der Entblutung und des Todeseintritts sowie die vorgenommenen Korrekturmassnahmen sind dokumentiert."@de ;
+    prov:wasDerivedFrom passage:b93bc638-b124-5a93-8999-492a65bd0337 .
+
+condition:43ea48eb-0cb8-529f-974b-728055f35b38 a eCH-0264:Condition ;
+    schema:name "Die Aufzeichnungen über die Überprüfung von Betäubung, Entblutung und Todeseintritt werden mindestens drei Jahre aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:b93bc638-b124-5a93-8999-492a65bd0337 .
+
+condition:0d0a8ad2-2b5e-5429-9dd4-b58489bddab6 a eCH-0264:Condition ;
+    schema:name "Der Schlachtbetrieb hat Arbeitsanweisungen für den Umgang mit den Tieren in den Wartestallungen, für das Betäuben, für das Entbluten und für die Instruktion des Personals erlassen."@de ;
+    prov:wasDerivedFrom passage:a3492672-2da6-5756-92a4-fe4dfb91331d ,
+        passage:61a4050d-6cfc-5f99-a93f-ad744f56702a ,
+        passage:62a10d63-5cb8-50c9-806d-48083264e583 ,
+        passage:ddd87e5a-d2c1-57bc-bb1d-266661eb38cf ,
+        passage:ba1e63ea-39eb-56c8-bd9e-10b8df6d8cfa .
+
+condition:06f33c52-09e2-59b6-b265-6a040975d9a7 a eCH-0264:Condition ;
+    schema:name "In Schlachtbetrieben mit jährlich mehr als 1500 Schlachteinheiten Rinder, Schafe, Ziegen, Schweine oder Equiden oder mehr als 150 000 Stück Geflügel oder Kaninchen ist eine Tierschutzbeauftragte oder ein Tierschutzbeauftragter bezeichnet."@de ;
+    prov:wasDerivedFrom passage:444fc090-6048-50c6-9d2e-7ccfaa19d551 .
+
+condition:9cd748eb-0cda-5576-89f5-831d812570c0 a eCH-0264:Condition ;
+    schema:name "Das Personal, das Tiere auslädt, treibt, aufstallt und betreut, verfügt über eine aufgabenspezifische Ausbildung nach Artikel 197 TSchV."@de ;
+    schema:description "Befreit sind Personen mit einer landwirtschaftlichen Ausbildung nach Artikel 194 TSchV und Personen mit EFZ als Metzgerin oder Metzger oder als Fleischfachfrau oder Fleischfachmann mit Wahlbereich Gewinnung."@de ;
+    prov:wasDerivedFrom passage:fc44d526-594f-5b3d-928a-123e0eddecae ,
+        passage:3b62a58a-e1b2-5dce-9f3d-62d31689ec94 ,
+        passage:b5a47bcf-8d41-544f-a23e-f2f25bc4180c ,
+        passage:feba3b48-0656-5220-ab9b-841dfcac6776 .
+
+condition:cd47b74e-e547-5cee-bd27-cdc5610c7c60 a eCH-0264:Condition ;
+    schema:name "Das Personal, das Tiere betäubt und entblutet, verfügt über eine aufgabenspezifische Ausbildung nach Artikel 197 TSchV."@de ;
+    schema:description "Befreit sind Personen mit EFZ als Metzgerin oder Metzger oder als Fleischfachfrau oder Fleischfachmann mit Wahlbereich Gewinnung."@de ;
+    prov:wasDerivedFrom passage:fc44d526-594f-5b3d-928a-123e0eddecae ,
+        passage:8b13b154-58c4-5e9c-aa11-4924c271de41 ,
+        passage:b5a47bcf-8d41-544f-a23e-f2f25bc4180c .
+
+condition:984b07f4-e9a5-59da-9a93-d1c2867040ac a eCH-0264:Condition ;
+    schema:name "Wer Tiere schlachtet oder sich in Räumen mit unverpackten Schlachttierkörpern und Schlachterzeugnissen aufhält, trägt leicht zu reinigende Schuhe, helle Arbeitskleidung und eine Kopfbedeckung."@de ;
+    prov:wasDerivedFrom passage:5dbcaea5-7963-5fe5-bc6f-6f81e14a582a ,
+        passage:bf64834a-dc54-56ef-b49f-fcec1eb1e988 .
+
+condition:a729b0fe-c5b7-50c7-ba2c-7e42f003d262 a eCH-0264:Condition ;
+    schema:name "Die Arbeitskleidung ist zu Beginn jedes Arbeitstages sauber und wird im Laufe des Tages gewechselt, wenn sie stark verschmutzt ist."@de ;
+    prov:wasDerivedFrom passage:30675b37-4b7a-5498-96fa-54f181e2d6f5 ,
+        passage:5ba74a9f-226a-59fa-aea3-0329cda95987 .
+
+condition:2e09e689-b733-5e66-8173-3f292cee5c2c a eCH-0264:Condition ;
+    schema:name "Das Personal wäscht die Hände gründlich vor jeder Aufnahme und Wiederaufnahme der Arbeit, nach jeder Verunreinigung und nach dem Berühren kranker Tiere oder ihrer Schlachttierkörper."@de ;
+    prov:wasDerivedFrom passage:5c6caea1-6026-5b05-9eca-26c86e274a90 ,
+        passage:3cd08ed7-da0f-5102-a986-94971cdc5b6b ,
+        passage:45eb1989-7655-5dc9-a0d9-c9e879229cfd ,
+        passage:06c24f60-5609-5b8d-9b94-a279e6adc4fe .
+
+condition:ba7a628a-068b-556c-ac22-76f93de9310c a eCH-0264:Condition ;
+    schema:name "In den Arbeitsbereichen wird nicht gegessen, getrunken oder geraucht."@de ;
+    prov:wasDerivedFrom passage:5dbcaea5-7963-5fe5-bc6f-6f81e14a582a .
+
+condition:757552e8-b7c8-5b77-b935-43d20bb526a5 a eCH-0264:Condition ;
+    schema:name "Das Personal achtet im Umgang mit Lebensmitteln auf persönliche Hygiene und Sauberkeit und verhält sich so, dass Lebensmittel nicht kontaminiert werden."@de ;
+    prov:wasDerivedFrom passage:f604c688-1194-5ae3-a91c-efd2f6712618 ,
+        passage:9eb88802-faed-5c8d-b33a-b1d5d7d4dfe6 .
+
+condition:04bc6255-ba60-5222-86e4-10bbf1ec7879 a eCH-0264:Condition ;
+    schema:name "Die verantwortliche Person hält das Personal zur persönlichen Hygiene an und überwacht es entsprechend seiner Tätigkeit."@de ;
+    prov:wasDerivedFrom passage:4165050c-fa40-5c65-9fd1-489807532d70 ,
+        passage:d447bf45-bde8-5140-9d0d-da81c83a19a7 .
+
+condition:bf3fa7ae-61c1-5b49-96e3-0071a78a6eae a eCH-0264:Condition ;
+    schema:name "Räume (ausgenommen Kühl- und Tiefkühlräume), Einrichtungen und Arbeitsgeräte werden am Ende jedes Arbeitstages gereinigt und desinfiziert, Arbeitsgeräte wie Messer und Sägen zudem nach jeder Verunreinigung."@de ;
+    prov:wasDerivedFrom passage:e1ad06fe-d067-5f66-8e76-05dac658a0fa .
+
+condition:c9d109b9-4ba5-5ddb-b500-758b020ae967 a eCH-0264:Condition ;
+    schema:name "Ist ein Arbeitsplatz stark verunreinigt oder sind Stoffe ausgetreten, die Krankheitserreger enthalten können, wird er vor dem Weiterarbeiten gründlich gereinigt und wenn nötig desinfiziert."@de ;
+    prov:wasDerivedFrom passage:e1ad06fe-d067-5f66-8e76-05dac658a0fa .
+
+condition:0a365234-3fd4-557e-b32d-1ad010ae7665 a eCH-0264:Condition ;
+    schema:name "Beim Reinigen von Einrichtungen, Arbeitsgeräten und Arbeitsschürzen werden Schlachttierkörper, Schlachterzeugnisse und andere Lebensmittel nicht verunreinigt."@de ;
+    prov:wasDerivedFrom passage:e1ad06fe-d067-5f66-8e76-05dac658a0fa .
+
+condition:47b6c1d5-864b-51ea-a2e2-7bb5dcbeb335 a eCH-0264:Condition ;
+    schema:name "Reinigungs- und Desinfektionsmittel werden so angewendet, dass Lebensmittel nicht mit ihnen in Kontakt kommen."@de ;
+    prov:wasDerivedFrom passage:5b852c2f-e412-5d02-906d-a5d677e587d8 ,
+        passage:0e97a948-037d-56a5-a40d-71225ca09a47 .
+
+condition:1446f7cb-5165-5270-8951-55bf44b8997d a eCH-0264:Condition ;
+    schema:name "Die Tiere werden nach dem Verbringen in den Schlachtraum ohne Verzug geschlachtet, und der Schlachtprozess verläuft ohne Verzögerung zwischen den Arbeitsschritten."@de ;
+    prov:wasDerivedFrom passage:acb79d97-1173-56a7-b992-378ef142957b .
+
+condition:015a53b9-4371-5199-a33c-da2013785eda a eCH-0264:Condition ;
+    schema:name "Betäuben, Entbluten, Enthäuten und Ausschlachten werden so durchgeführt, dass jede Kontamination der Schlachttierkörper und Schlachterzeugnisse vermieden wird."@de ;
+    prov:wasDerivedFrom passage:c4dc4d7a-d58a-576f-94c2-fc42c309d0ce .
+
+condition:4dca9e7b-7885-51e2-a4e9-9e79e60c0aba a eCH-0264:Condition ;
+    schema:name "Beim Enthäuten kommt das Fleisch nicht mit der Aussenhaut und nicht mit Händen oder Geräten in Kontakt, die die Aussenhaut bearbeitet haben."@de ;
+    prov:wasDerivedFrom passage:06550215-f676-5359-95cf-2437cacc493c ,
+        passage:49e64a16-bdac-5c9a-9425-43b2142f5c8a ,
+        passage:86d61bae-2929-5c0a-ad3d-7a3a131c2999 .
+
+condition:d3b29b76-0a6c-56f9-ab20-bd12c3fb5b0f a eCH-0264:Condition ;
+    schema:name "Beim Enthäuten werden Milch absondernde Euter nicht angeschnitten, und der Schlachttierkörper wird nicht mit Milch oder Kolostrum verunreinigt."@de ;
+    prov:wasDerivedFrom passage:06550215-f676-5359-95cf-2437cacc493c .
+
+condition:fa494c8b-63f5-5ca5-ab73-dee775702c52 a eCH-0264:Condition ;
+    schema:name "Beim Ausnehmen läuft kein Magen- oder Darminhalt aus."@de ;
+    prov:wasDerivedFrom passage:06550215-f676-5359-95cf-2437cacc493c .
+
+condition:6d96cde5-feb7-54e9-9552-6348c2e2733d a eCH-0264:Condition ;
+    schema:name "Die Tiere werden möglichst schnell, spätestens 90 Minuten nach dem Betäuben und Entbluten, ausgenommen."@de ;
+    prov:wasDerivedFrom passage:06550215-f676-5359-95cf-2437cacc493c .
+
+condition:8f462a33-1e57-5ee5-9dc4-9f14640857f9 a eCH-0264:Condition ;
+    schema:name "Die Eingeweide der Bauchhöhle werden so bald wie möglich aus dem reinen Teil des Schlachtbetriebs entfernt."@de ;
+    prov:wasDerivedFrom passage:06550215-f676-5359-95cf-2437cacc493c ,
+        passage:51ff48fb-4f59-56e5-8166-003f6ef3bf68 .
+
+condition:9ac5ce75-4379-5673-a401-a1668299547a a eCH-0264:Condition ;
+    schema:name "Schlachttierkörper sind nicht mit Kot kontaminiert."@de ;
+    prov:wasDerivedFrom passage:06550215-f676-5359-95cf-2437cacc493c .
+
+condition:0b04fd19-4b4d-5a59-8773-04cfc3f99a46 a eCH-0264:Condition ;
+    schema:name "Sichtbare Kontaminationen von Schlachttierkörpern werden durch Wegschneiden entfernt."@de ;
+    prov:wasDerivedFrom passage:06550215-f676-5359-95cf-2437cacc493c .
+
+condition:a21804da-bab6-5188-b0eb-5d5dea9f6812 a eCH-0264:Condition ;
+    schema:name "Das Fleisch wird nicht mit Brühwasser kontaminiert."@de ;
+    prov:wasDerivedFrom passage:06550215-f676-5359-95cf-2437cacc493c .
+
+condition:a59d5737-2d5c-55dd-b654-b03dd3b9c214 a eCH-0264:Condition ;
+    schema:name "Mägen, die als Lebensmittel weiterverarbeitet werden, werden gereinigt und gebrüht."@de ;
+    schema:description "Kälbermägen für die Labproduktion werden nur entleert."@de ;
+    prov:wasDerivedFrom passage:828acb2f-414c-5614-a4c2-90fe352fda52 ,
+        passage:06550215-f676-5359-95cf-2437cacc493c .
+
+condition:5b04e553-59f3-5ce1-8725-5157dfae2e78 a eCH-0264:Condition ;
+    schema:name "Därme, die als Lebensmittel weiterverarbeitet werden, werden entleert und gereinigt."@de ;
+    prov:wasDerivedFrom passage:7b767a88-dfb8-5039-a8fc-46836ef20bf5 .
+
+condition:1e1c4c30-fa60-5f3e-9451-54f006a1e42c a eCH-0264:Condition ;
+    schema:name "Köpfe und Füsse, die als Lebensmittel weiterverarbeitet werden, werden enthäutet oder gebrüht und enthaart."@de ;
+    prov:wasDerivedFrom passage:37ec94c2-bc0f-54b8-ba62-c464869c668c .
+
+condition:80466c1d-1559-5fea-867e-54b5ddc229ad a eCH-0264:Condition ;
+    schema:name "Schlachttierkörper und Schlachterzeugnisse werden nicht mit Tüchern oder anderen Materialien abgerieben, ausser mit Papierservietten zum einmaligen Gebrauch."@de ;
+    prov:wasDerivedFrom passage:48bd89b8-332c-5f4c-b789-1ed739e33275 ,
+        passage:187c3516-b69e-5055-aa82-85cfe27fb34c .
+
+condition:93d6eede-4060-542f-b9fd-12d4c8e94a47 a eCH-0264:Condition ;
+    schema:name "Schlachttierkörper und Schlachterzeugnisse werden vor der Fleischuntersuchung nicht in stehendes Wasser getaucht."@de ;
+    prov:wasDerivedFrom passage:16a7cf39-1647-50f8-9994-da08c57a07a3 .
+
+condition:1c8f1237-47de-50b1-9f73-a6d68082665a a eCH-0264:Condition ;
+    schema:name "Schlachttierkörper, ausgenommen von Schweinen, werden vor der Fleischuntersuchung nicht mit Wasser abgespritzt."@de ;
+    prov:wasDerivedFrom passage:48bd89b8-332c-5f4c-b789-1ed739e33275 .
+
+condition:3c1663cf-4078-591f-8a19-10aad0772ba1 a eCH-0264:Condition ;
+    schema:name "Tiere, Schlachttierkörper und Schlachterzeugnisse werden vor der Fleischuntersuchung weder chemisch noch physikalisch behandelt."@de ;
+    prov:wasDerivedFrom passage:89722f80-ecf5-5f18-b21d-b64dd5e9b99b .
+
+condition:226db163-9ca4-5504-8193-73e0bb632b58 a eCH-0264:Condition ;
+    schema:name "Krankes Schlachtvieh wird zeitlich oder örtlich getrennt von anderen Tieren geschlachtet."@de ;
+    prov:wasDerivedFrom passage:1f0d76d9-8ef8-5632-8126-84cb27dd3cdd .
+
+condition:82b8e172-015c-5e93-8920-31f17cb5319e a eCH-0264:Condition ;
+    schema:name "Nach dem Schlachten von krankem Schlachtvieh oder einer Notschlachtung werden die Arbeitsplätze und Einrichtungen gereinigt und desinfiziert."@de ;
+    prov:wasDerivedFrom passage:3c19f10c-2ffb-5739-bda8-4029021da89e ,
+        passage:06550215-f676-5359-95cf-2437cacc493c .
+
+condition:99436acd-9d72-55c3-b0d4-110a0d5598a4 a eCH-0264:Condition ;
+    schema:name "Die Schlachttierkörper sind so gekennzeichnet, dass sie den einzelnen angelieferten Tieren eindeutig zugeordnet werden können."@de ;
+    prov:wasDerivedFrom passage:cf8c58ef-6533-587a-aa63-cb99e48b7d98 .
+
+condition:b769d84d-5690-5a6b-8833-052c6cbafce2 a eCH-0264:Condition ;
+    schema:name "Die zu untersuchenden Teile sind bis zum Abschluss der Fleischuntersuchung so angeordnet oder gekennzeichnet, dass ihre Zugehörigkeit zum Schlachttierkörper ausser Zweifel steht."@de ;
+    prov:wasDerivedFrom passage:1ae3b9ec-aad7-557d-99e7-68c4a573d5c7 .
+
+condition:670091e2-a27a-5342-a8ee-275331fe74f1 a eCH-0264:Condition ;
+    schema:name "Schlachttierkörper und Teile eines Tieres haben vor Abschluss der Fleischuntersuchung keinen Kontakt mit Teilen anderer Tiere."@de ;
+    prov:wasDerivedFrom passage:0b71d676-5ef4-521a-a908-115bc7578830 .
+
+condition:f851a0f8-60bc-5444-80ae-0fbeb2f74b8f a eCH-0264:Condition ;
+    schema:name "Schlachttierkörper und die zu untersuchenden Teile werden in der vorgeschriebenen Form zur Fleischuntersuchung präsentiert, die Organe mit den zugehörigen Lymphknoten, soweit diese untersucht werden."@de ;
+    schema:description "Für gastronomische Spezialitäten kann die amtliche Tierärztin oder der amtliche Tierarzt im Einzelfall Abweichungen erlauben."@de ;
+    prov:wasDerivedFrom passage:29db633f-1d51-5311-8171-a6510cf7f92a ,
+        passage:d7a9da4d-7cdb-5ed0-b092-956a98f10ec1 ,
+        passage:3830d446-590d-5163-8a9e-b22114f68902 ,
+        passage:d4b49a89-7823-56ce-bb20-bca3a1302e58 .
+
+condition:838b910f-7f9f-5043-bc5d-64ade866d26f a eCH-0264:Condition ;
+    schema:name "Werden Blut oder andere Schlachterzeugnisse mehrerer Tiere vor Abschluss der Fleischuntersuchung in einem Sammelbehälter gesammelt, wird der ganze Inhalt als genussuntauglich behandelt, sobald der Schlachttierkörper eines dieser Tiere als genussuntauglich beurteilt wird."@de ;
+    prov:wasDerivedFrom passage:1dbb63c8-274d-5552-aaa5-7dcc8f96a923 .
+
+condition:fbccaabf-3e10-5d0c-8210-7d71e5727a05 a eCH-0264:Condition ;
+    schema:name "Beanstandete Schlachttierkörper und Teile werden unverzüglich entfernt und sachgemäss aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:9196da90-5bec-5881-a41c-4df1db0ebbd4 .
+
+condition:3089f483-1388-558a-89ec-fbfceaf211f4 a eCH-0264:Condition ;
+    schema:name "Schlachttierkörper und Schlachterzeugnisse werden spätestens nach der Fleischuntersuchung der Kühlung zugeführt, ausser sie werden schlachtwarm zerlegt und verarbeitet."@de ;
+    prov:wasDerivedFrom passage:586897a6-f170-5f86-ba4d-2588d791b369 ,
+        passage:5020b189-bde5-538b-ae4c-d73bc6cbdf03 .
+
+condition:dea88c5b-0d54-5daa-86f5-fff507a0c4da a eCH-0264:Condition ;
+    schema:name "Die Temperatur wird kontinuierlich abgesenkt auf höchstens 7 °C bei Schlachttierkörpern, 4 °C bei Hausgeflügel und Hauskaninchen und 3 °C bei Schlachterzeugnissen."@de ;
+    prov:wasDerivedFrom passage:b647bfa8-d34a-535e-8a8f-b56149ae1f9d ,
+        passage:2e06603d-cd30-5b0c-9cf0-8bfae28062d5 ,
+        passage:51ff48fb-4f59-56e5-8166-003f6ef3bf68 .
+
+condition:630f1af6-117e-5aa4-a2b4-e5a4f91e107f a eCH-0264:Condition ;
+    schema:name "Während der Kühlung verhindert eine angemessene Belüftung, dass sich auf dem Fleisch Kondenswasser bildet."@de ;
+    prov:wasDerivedFrom passage:e5148564-ffe0-5ae4-9533-fdcb4d87efe9 .
+
+condition:1c711bed-7f82-5902-a295-d6eebc2dfc5b a eCH-0264:Condition ;
+    schema:name "Die Kühlkette wird nicht unterbrochen."@de ;
+    prov:wasDerivedFrom passage:9d233085-a965-53ab-966c-01d7edb4cb7f ,
+        passage:8fb8a832-31cc-5068-9145-6cd4baab1cb3 .
+
+condition:eb1a2382-2115-5590-a056-27917ece8e2f a eCH-0264:Condition ;
+    schema:name "Tiefgefrorene Lebensmittel werden bei –18 °C oder kälter gehalten."@de ;
+    prov:wasDerivedFrom passage:8fb8a832-31cc-5068-9145-6cd4baab1cb3 .
+
+condition:27007a6a-2d5e-5d98-9a3b-1e145fb7f871 a eCH-0264:Condition ;
+    schema:name "Tiefgefrorene Lebensmittel sind vorverpackt, ausser Roh- und Zwischenprodukte, die zur Weiterverarbeitung bestimmt sind."@de ;
+    prov:wasDerivedFrom passage:c1a4d6d9-e310-5d63-8c10-61f0ee4d239b ,
+        passage:0580d5b6-2574-54a6-931b-1495debe0d47 .
+
+condition:ea6ff570-24a5-5276-ab02-e3e38e88cde4 a eCH-0264:Condition ;
+    schema:name "Tiefgefrorene Lebensmittel werden so aufgetaut, dass die Vermehrung pathogener Mikroorganismen und die Bildung von Toxinen auf ein Mindestmass beschränkt sind."@de ;
+    prov:wasDerivedFrom passage:b3e518c5-59bb-5336-9bff-e612c595060a .
+
+condition:a8c0df65-5570-580d-891a-7c4b77d616d2 a eCH-0264:Condition ;
+    schema:name "Tauflüssigkeit, die ein Gesundheitsrisiko darstellt, kann abfliessen."@de ;
+    prov:wasDerivedFrom passage:b3e518c5-59bb-5336-9bff-e612c595060a .
+
+condition:9f562230-2e7f-504a-9b91-92b0d395f58e a eCH-0264:Condition ;
+    schema:name "Der Schlachtbetrieb hat eine Person bezeichnet, die für die Annahme der Tiere verantwortlich ist."@de ;
+    prov:wasDerivedFrom passage:003c5d7a-0c64-5e81-a6e3-747ec7383d77 .
+
+condition:357cf684-6877-5296-9691-b68e1f48f5c2 a eCH-0264:Condition ;
+    schema:name "Die für die Annahme verantwortliche Person überprüft die Gesundheitsmeldungen, die Identität der Tiere, übersichtsweise ihren Gesundheitszustand und die Belange des Tierschutzes."@de ;
+    prov:wasDerivedFrom passage:ce15528b-9760-5a5e-a900-b0025fd502ea ,
+        passage:43f80057-a71d-537a-81af-2ba3ecc414ae ,
+        passage:a545f422-c1cc-533c-84b2-c927b13f1911 ,
+        passage:7bcb336a-e6a6-535d-a9e6-1905bdf3db20 ,
+        passage:b2ec3428-6704-5c3e-bec4-bcbea8f37d9f .
+
+condition:d88a01c8-ea8c-55fe-b88e-cb3bcd2e710e a eCH-0264:Condition ;
+    schema:name "Fehlende, lückenhafte oder auf Mängel hinweisende Gesundheitsmeldungen, ungenügend identifizierte Tiere, sichtbare Erkrankungen und Verletzungen sowie Verstösse gegen den Tierschutz werden unverzüglich der amtlichen Tierärztin oder dem amtlichen Tierarzt gemeldet."@de ;
+    prov:wasDerivedFrom passage:f1990cf4-bf6c-5c35-a008-119d8bd1b2c2 ,
+        passage:9f51a32b-b2a5-5ccc-a49d-d4dd3f5c150a ,
+        passage:cb849957-d0e9-5c16-a7a5-19dd49f539b1 ,
+        passage:51e099da-7a87-51c4-9c2d-a76682b9f298 ,
+        passage:c7945ffb-1ca1-5795-99c0-bd5fb441d8c0 ,
+        passage:198cecda-d54b-50dd-89dc-4ef64aa2fe3a .
+
+condition:361caf93-8a4c-5aeb-84fd-556f1312db32 a eCH-0264:Condition ;
+    schema:name "Die Begleitdokumente und Gesundheitsmeldungen werden der amtlichen Tierärztin oder dem amtlichen Tierarzt vor der Schlachttieruntersuchung übergeben."@de ;
+    prov:wasDerivedFrom passage:1ffe1c2f-4689-528e-9055-9a15da56f167 ,
+        passage:9bf1584b-17bd-5938-a6ec-a42099f6909d .
+
+condition:106141a1-bc4e-59f2-8759-0a6149cc80cf a eCH-0264:Condition ;
+    schema:name "Tiere ohne Gesundheitsmeldung werden nicht zur Schlachtung angenommen, ausser die amtliche Tierärztin oder der amtliche Tierarzt gestattet es."@de ;
+    prov:wasDerivedFrom passage:a0a9ed13-1366-594d-9b8d-7107932ed716 ,
+        passage:c15733c3-a878-5b67-8421-5f5039df08c7 .
+
+condition:489aae2c-3a19-5a47-a87e-48d4280c7de0 a eCH-0264:Condition ;
+    schema:name "Für den Betrieb ist eine verantwortliche Person mit Geschäftsadresse in der Schweiz bezeichnet."@de ;
+    prov:wasDerivedFrom passage:66e11492-23b1-52ea-8212-04b383ebbf10 .
+
+condition:0c5db325-bc62-51e5-a6f9-6df6cf03cb0b a eCH-0264:Condition ;
+    schema:name "Die verantwortliche Person überprüft die Einhaltung der lebensmittelrechtlichen Anforderungen oder lässt sie überprüfen und stellt bei Abweichungen umgehend den gesetzlichen Zustand wieder her."@de ;
+    prov:wasDerivedFrom passage:4fa6f85a-8caa-5280-90ca-8efe57f2164f ,
+        passage:e6f13c8d-0c6d-53d1-b9b9-3c514b631b52 .
+
+condition:167a57b7-86b2-5f62-b731-cb4fc988bbb8 a eCH-0264:Condition ;
+    schema:name "Das Selbstkontrollkonzept und die zu seiner Umsetzung ergriffenen Massnahmen sind schriftlich oder gleichwertig dokumentiert."@de ;
+    prov:wasDerivedFrom passage:95b02614-a7d8-5904-979d-a1f39428de7a ,
+        passage:14e77bac-feb1-5eb7-92f8-4cb36c116f9a .
+
+condition:f5bde281-a151-551d-95bf-f00c9a229a12 a eCH-0264:Condition ;
+    schema:name "Der Betrieb wendet ein Verfahren an, das auf dem HACCP-System oder dessen Grundsätzen beruht, oder setzt eine vom BLV genehmigte Branchenleitlinie um."@de ;
+    prov:wasDerivedFrom passage:fd221bad-66d6-5279-8956-e461b12e5eb0 ,
+        passage:1e6daea0-a1be-53f4-8519-65548251a452 ,
+        passage:ac2dfb86-7701-57eb-bf43-273123e4e017 ,
+        passage:1596ef75-12a0-544e-990c-e9fd50b2b998 .
+
+condition:8e01c456-870a-5e25-9b71-d540c63f392a a eCH-0264:Condition ;
+    schema:name "Die für die Lebensmittelsicherheit bedeutsamen biologischen, chemischen und physikalischen Gefahren sind identifiziert und bewertet, und die Massnahmen zu ihrer Beherrschung sowie die Korrekturmassnahmen sind festgelegt."@de ;
+    prov:wasDerivedFrom passage:a4477021-0657-5772-ad08-ad63a4025df8 ,
+        passage:9eb4c553-5e7a-5cc6-b5f4-ad923932f50e ,
+        passage:566c87bb-292a-5ed0-a53e-5a22a7988188 ,
+        passage:476b1a17-05b1-5ace-8d8f-95156714c07b ,
+        passage:56caf524-4cbf-5d4e-843a-0f0f01fad8ee ,
+        passage:fc1806be-14bb-5b39-96e7-cf1b07f61ac8 .
+
+condition:64dc0599-b12c-55fd-976e-7709fe310583 a eCH-0264:Condition ;
+    schema:name "Die Dokumente und Aufzeichnungen des HACCP-Systems sind auf dem neuesten Stand und werden regelmässig sowie nach jeder sicherheitsrelevanten Prozessänderung überprüft."@de ;
+    prov:wasDerivedFrom passage:8bf192b9-6dd6-50a9-9554-097e3b67b404 ,
+        passage:5333f2b2-4128-5526-8385-6354d1fce464 ,
+        passage:ed1fc74d-5f9d-5f9b-acaa-c59630703566 ,
+        passage:8a5b438e-af98-5aa7-a210-4c911d769706 .
+
+condition:f3506a4a-301f-52a7-9716-7e86ff24ad10 a eCH-0264:Condition ;
+    schema:name "Die Sauberkeit wird an jedem Arbeitstag kontrolliert."@de ;
+    prov:wasDerivedFrom passage:5e035927-8cb2-51b6-8296-010fd1f6eb93 .
+
+condition:c0dfb5b9-06b2-5158-9dd8-05c5c21bf1d7 a eCH-0264:Condition ;
+    schema:name "Schlachttierkörper sowie Oberflächen von Geräten und Einrichtungen werden risikobasiert mikrobiologisch untersucht."@de ;
+    prov:wasDerivedFrom passage:574f0b3b-622e-55dc-be47-a47e9bd8334f ,
+        passage:3c3e75b4-0981-5d9c-94bc-9a7095b22956 .
+
+condition:d2b28200-f04f-5783-a40c-0fbb09a704d9 a eCH-0264:Condition ;
+    schema:name "Die Ergebnisse der Sauberkeitskontrollen und der mikrobiologischen Untersuchungen werden drei Jahre aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:2446fdc1-7ff0-5272-a17c-c21f6b3e761b .
+
+condition:fcc92f3e-d041-5731-a17c-fe1c7ade839f a eCH-0264:Condition ;
+    schema:name "Reinigung und Desinfektion von Räumen, Einrichtungen und Geräten sind im Selbstkontrollkonzept geregelt und dokumentiert."@de ;
+    prov:wasDerivedFrom passage:302ddcde-238a-5bd7-bab1-3c4fb3b9aaa6 ,
+        passage:95b02614-a7d8-5904-979d-a1f39428de7a .
+
+condition:df926491-736d-55dc-b817-3a136ce8fec7 a eCH-0264:Condition ;
+    schema:name "Unterhalt und Funktionskontrollen der Räume und Einrichtungen sind im Selbstkontrollkonzept geregelt."@de ;
+    prov:wasDerivedFrom passage:302ddcde-238a-5bd7-bab1-3c4fb3b9aaa6 ,
+        passage:1e6e2276-afe5-5173-be5f-708350263738 .
+
+condition:f6de9167-ea2b-5cb8-bd70-4baf56ce47e4 a eCH-0264:Condition ;
+    schema:name "Das Personal, das mit Lebensmitteln umgeht, ist entsprechend seiner Tätigkeit in Fragen der Lebensmittelhygiene angewiesen oder geschult."@de ;
+    prov:wasDerivedFrom passage:d447bf45-bde8-5140-9d0d-da81c83a19a7 ,
+        passage:6f8ceec8-d4b5-5598-bf0d-7e7f9ddeddaf .
+
+condition:53397c7d-5920-5c60-bd99-d010cb7ecf02 a eCH-0264:Condition ;
+    schema:name "Personen, die akut an einer durch Lebensmittel übertragbaren Krankheit leiden, haben keinen Zugang zu Bereichen, in denen mit Lebensmitteln umgegangen wird."@de ;
+    prov:wasDerivedFrom passage:9715b2a2-8858-54d7-838d-6f4a3fb30cb3 .
+
+condition:e3758b61-f526-5f94-94d6-390690ccb701 a eCH-0264:Condition ;
+    schema:name "Personen mit infizierten Wunden oder Hautverletzungen oder die nach einer Genesung noch Erreger ausscheiden, haben nur Zugang zu Bereichen mit Lebensmitteln, wenn eine Kontamination durch Hygienemassnahmen ausgeschlossen ist."@de ;
+    prov:wasDerivedFrom passage:4d244b85-877e-55cb-93eb-1b3cb6ccb798 .
+
+condition:8088b7df-d8e4-5ef8-b429-e9872837de73 a eCH-0264:Condition ;
+    schema:name "Mitarbeitende, die von einer durch Lebensmittel übertragbaren Krankheit betroffen sind, melden Krankheit und Symptome unverzüglich der verantwortlichen Person."@de ;
+    prov:wasDerivedFrom passage:ec10bd4d-5fec-597a-9c44-a7d4cebabae6 .
+
+condition:dab3dfa7-0f3f-5a83-8a25-15331d52aea5 a eCH-0264:Condition ;
+    schema:name "Treten durch Lebensmittel übertragbare Krankheiten gleichzeitig bei mehreren Personen auf, meldet die verantwortliche Person dies der kantonalen Vollzugsbehörde."@de ;
+    prov:wasDerivedFrom passage:d4d8e001-c69a-56a7-b523-a454c30d244d .
+
+condition:cd8cac7e-27cc-5e90-b84c-6e6fb49e2497 a eCH-0264:Condition ;
+    schema:name "Für Lebensmittel und Tiere kann angegeben werden, von wem sie bezogen und an wen sie geliefert wurden."@de ;
+    prov:wasDerivedFrom passage:b30a84d2-d3d1-57a9-ab95-f7457b15505e ,
+        passage:7dbf9692-1e90-57a8-89cc-8ecd6830c461 ,
+        passage:55fb7842-77bb-56e5-a4ca-6dffdbb0c720 .
+
+condition:064894aa-6407-5fb6-bef3-cdd98a4663ad a eCH-0264:Condition ;
+    schema:name "Bei der Lieferung von Lebensmitteln tierischer Herkunft an andere Lebensmittelbetriebe stehen Produktbeschreibung, Menge, Absender, Empfänger, Partie- oder Chargenreferenz und Versanddatum zur Verfügung."@de ;
+    prov:wasDerivedFrom passage:2da89db9-d882-587a-9fcd-9058d1248bb7 ,
+        passage:998250a3-4b72-5ada-b9a2-97a2a1d34a24 .
+
+condition:f0ccfb0d-8db0-5f97-b2e2-7a80adf59357 a eCH-0264:Condition ;
+    schema:name "Der Schlachtbetrieb verfügt über eine Betriebsbewilligung der zuständigen kantonalen Behörde."@de ;
+    prov:wasDerivedFrom passage:fbaaf382-99dc-5bf0-8685-12acfb533086 ,
+        passage:4f4a79c5-8d0e-574c-8441-5fb27162285c .
+
+condition:5f769b5c-dd38-56d0-9e60-ebbdfc9881e2 a eCH-0264:Condition ;
+    schema:name "Die in der Betriebsbewilligung festgelegte höchstzulässige Schlachtfrequenz je Tierart und Tierkategorie wird eingehalten."@de ;
+    prov:wasDerivedFrom passage:355e9fe8-3ff7-5017-a248-96dea0948bc5 .
+
+condition:90d36ce6-f16b-59fd-a3a4-4f12cfa9258c a eCH-0264:Condition ;
+    schema:name "Alle Tätigkeiten des Betriebs mit Lebensmitteln sind der kantonalen Vollzugsbehörde gemeldet."@de ;
+    prov:wasDerivedFrom passage:6bd6eea8-7f34-5e8e-bd9b-6b68f234500b .
+
+condition:3434040a-7a61-5303-aa71-d1d1d365f732 a eCH-0264:Condition ;
+    schema:name "Wichtige Veränderungen im Betrieb und Umbauten, die sich auf die Lebensmittelsicherheit oder -hygiene auswirken könnten, sind der kantonalen Vollzugsbehörde gemeldet."@de ;
+    prov:wasDerivedFrom passage:cfc907c8-43fd-57e3-9c41-c5dae930550d ,
+        passage:c57c38d7-b8f5-5009-86f9-2127a7c308df .

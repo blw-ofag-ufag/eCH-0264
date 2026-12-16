@@ -46,7 +46,9 @@ inspectionpoint:a97c92f7-4816-5aaf-bf31-4c2fb0026fb5 a eCH-0264:InspectionPoint 
         schema:name "05.01_2026, 1, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 .
+    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 ;
+    eCH-0264:checks condition:552fd5be-9087-515e-a534-1b3953aa75d3 ,
+        condition:0734eb6e-e4b2-5067-908f-bd49a5e836c7 .
 
 inspectionpoint:4e23f2e1-2bfa-5fc2-a59f-e93687d979f0 a eCH-0264:InspectionPoint ;
     schema:name "Fristgerechte Gesuchseinreichung: Direktzahlungen"@de,
@@ -62,7 +64,10 @@ inspectionpoint:4e23f2e1-2bfa-5fc2-a59f-e93687d979f0 a eCH-0264:InspectionPoint 
         schema:name "05.01_2026, 2, 01"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 .
+    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 ;
+    eCH-0264:checks condition:84c90f8f-a0c5-52bd-8151-ddf579c3742c ,
+        condition:00f1d8e2-15c8-5462-93a0-5cc8e7b2d8ba ,
+        condition:a397112b-4c77-5b16-8ee9-c050bc73ad01 .
 
 inspectionpoint:c043830d-a0ff-5706-a57d-cb391bb59eec a eCH-0264:InspectionPoint ;
     schema:name "Fristgerechte Gesuchseinreichung: in-situ-Beitrag"@de,
@@ -78,7 +83,9 @@ inspectionpoint:c043830d-a0ff-5706-a57d-cb391bb59eec a eCH-0264:InspectionPoint 
         schema:name "05.01_2026, 2, 02"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 .
+    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 ;
+    eCH-0264:checks condition:84c90f8f-a0c5-52bd-8151-ddf579c3742c ,
+        condition:a397112b-4c77-5b16-8ee9-c050bc73ad01 .
 
 inspectionpoint:17c16513-b475-5a19-af7f-c529555c8ff2 a eCH-0264:InspectionPoint ;
     schema:name "Fristgerechte Gesuchseinreichung: Einzelkulturbeiträge"@de,
@@ -94,7 +101,9 @@ inspectionpoint:17c16513-b475-5a19-af7f-c529555c8ff2 a eCH-0264:InspectionPoint 
         schema:name "05.01_2026, 2, 03"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 .
+    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 ;
+    eCH-0264:checks condition:84c90f8f-a0c5-52bd-8151-ddf579c3742c ,
+        condition:a397112b-4c77-5b16-8ee9-c050bc73ad01 .
 
 inspectionpoint:1f52c86f-33b8-5f08-9516-7223de027204 a eCH-0264:InspectionPoint ;
     schema:name "Fristgerechte Gesuchseinreichung: Getreidezulage"@de,
@@ -110,7 +119,9 @@ inspectionpoint:1f52c86f-33b8-5f08-9516-7223de027204 a eCH-0264:InspectionPoint 
         schema:name "05.01_2026, 2, 04"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 .
+    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 ;
+    eCH-0264:checks condition:84c90f8f-a0c5-52bd-8151-ddf579c3742c ,
+        condition:a397112b-4c77-5b16-8ee9-c050bc73ad01 .
 
 inspectionpoint:6d83d45d-f180-5f9a-9250-ea819bb8b907 a eCH-0264:InspectionPoint ;
     schema:name "Keine Erschwerung der Kontrollen: Direktzahlungen"@de,
@@ -126,7 +137,9 @@ inspectionpoint:6d83d45d-f180-5f9a-9250-ea819bb8b907 a eCH-0264:InspectionPoint 
         schema:name "05.01_2026, 3, 01"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 .
+    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 ;
+    eCH-0264:checks condition:6cbcf1b7-7ec4-53f9-8da7-907eefc9ec27 ,
+        condition:57d763f7-fb9a-54e5-926c-bb02f6c6695a .
 
 inspectionpoint:695eecf1-16b0-542b-96db-8e55343aaba0 a eCH-0264:InspectionPoint ;
     schema:name "Keine Erschwerung der Kontrollen: in-situ-Beiträge"@de,
@@ -142,7 +155,9 @@ inspectionpoint:695eecf1-16b0-542b-96db-8e55343aaba0 a eCH-0264:InspectionPoint 
         schema:name "05.01_2026, 3, 02"
     ] ;
     schema:position 7 ;
-    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 .
+    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 ;
+    eCH-0264:checks condition:6cbcf1b7-7ec4-53f9-8da7-907eefc9ec27 ,
+        condition:57d763f7-fb9a-54e5-926c-bb02f6c6695a .
 
 inspectionpoint:49f6c429-8838-5304-972d-778c35608517 a eCH-0264:InspectionPoint ;
     schema:name "Keine Erschwerung der Kontrollen Einzelkulturbeiträge"@de,
@@ -158,7 +173,9 @@ inspectionpoint:49f6c429-8838-5304-972d-778c35608517 a eCH-0264:InspectionPoint 
         schema:name "05.01_2026, 3, 03"
     ] ;
     schema:position 8 ;
-    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 .
+    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 ;
+    eCH-0264:checks condition:6cbcf1b7-7ec4-53f9-8da7-907eefc9ec27 ,
+        condition:57d763f7-fb9a-54e5-926c-bb02f6c6695a .
 
 inspectionpoint:845b8f80-f2ae-5048-87f3-46cc5f64ab05 a eCH-0264:InspectionPoint ;
     schema:name "Keine Erschwerung der Kontrollen: Getreidezulage"@de,
@@ -174,7 +191,9 @@ inspectionpoint:845b8f80-f2ae-5048-87f3-46cc5f64ab05 a eCH-0264:InspectionPoint 
         schema:name "05.01_2026, 3, 04"
     ] ;
     schema:position 9 ;
-    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 .
+    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 ;
+    eCH-0264:checks condition:6cbcf1b7-7ec4-53f9-8da7-907eefc9ec27 ,
+        condition:57d763f7-fb9a-54e5-926c-bb02f6c6695a .
 
 inspectionpoint:2bdbdf90-8666-5fff-b368-58f137e815a3 a eCH-0264:InspectionPoint ;
     schema:name "Vertrag für Zuckerlieferung vorhanden"@de,
@@ -187,7 +206,8 @@ inspectionpoint:2bdbdf90-8666-5fff-b368-58f137e815a3 a eCH-0264:InspectionPoint 
         schema:name "05.01_2026, 4, 01"
     ] ;
     schema:position 10 ;
-    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 .
+    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 ;
+    eCH-0264:checks condition:45e8d379-489e-5bcf-b697-9f865036a43a .
 
 inspectionpoint:f3b8dc65-653e-500c-87bc-798b32983896 a eCH-0264:InspectionPoint ;
     schema:name "Deklarierte Vertragsfläche Saatgutproduktion ist korrekt"@de,
@@ -200,7 +220,8 @@ inspectionpoint:f3b8dc65-653e-500c-87bc-798b32983896 a eCH-0264:InspectionPoint 
         schema:name "05.01_2026, 4, 02"
     ] ;
     schema:position 11 ;
-    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 .
+    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 ;
+    eCH-0264:checks condition:f8577973-d050-5852-9704-759206436287 .
 
 inspectionpoint:623ba6f3-b0b8-5fd0-85cb-d32a0bbb68b5 a eCH-0264:InspectionPoint ;
     schema:name "ÖLN erbracht, Direktzahlungen"@de,
@@ -216,7 +237,8 @@ inspectionpoint:623ba6f3-b0b8-5fd0-85cb-d32a0bbb68b5 a eCH-0264:InspectionPoint 
         schema:name "05.01_2026, 5, 01"
     ] ;
     schema:position 12 ;
-    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 .
+    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 ;
+    eCH-0264:checks condition:bb1c0b15-c073-5465-81df-4e4dc7c64234 .
 
 inspectionpoint:3ad77124-b720-57de-b06b-e983e762e001 a eCH-0264:InspectionPoint ;
     schema:name "ÖLN erbracht, Einzelkulturbeiträge"@de,
@@ -232,7 +254,8 @@ inspectionpoint:3ad77124-b720-57de-b06b-e983e762e001 a eCH-0264:InspectionPoint 
         schema:name "05.01_2026, 5, 02"
     ] ;
     schema:position 13 ;
-    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 .
+    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 ;
+    eCH-0264:checks condition:bb1c0b15-c073-5465-81df-4e4dc7c64234 .
 
 inspectionpoint:de8767ad-cc26-5bf4-886e-4f0353b6ffaa a eCH-0264:InspectionPoint ;
     schema:name "ÖLN erbracht, Getreidezulage"@de,
@@ -248,7 +271,8 @@ inspectionpoint:de8767ad-cc26-5bf4-886e-4f0353b6ffaa a eCH-0264:InspectionPoint 
         schema:name "05.01_2026, 5, 03"
     ] ;
     schema:position 14 ;
-    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 .
+    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 ;
+    eCH-0264:checks condition:bb1c0b15-c073-5465-81df-4e4dc7c64234 .
 
 inspectionpoint:451ea3a7-d3c9-5891-8cac-b874f114d663 a eCH-0264:InspectionPoint ;
     schema:name "ÖLN erbracht, in-situ-Beitrag"@de,
@@ -264,4 +288,5 @@ inspectionpoint:451ea3a7-d3c9-5891-8cac-b874f114d663 a eCH-0264:InspectionPoint 
         schema:name "05.01_2026, 5, 04"
     ] ;
     schema:position 15 ;
-    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 .
+    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 ;
+    eCH-0264:checks condition:bb1c0b15-c073-5465-81df-4e4dc7c64234 .

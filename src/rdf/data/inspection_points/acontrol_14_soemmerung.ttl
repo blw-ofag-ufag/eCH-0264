@@ -183,7 +183,8 @@ inspectionpoint:50667b53-4578-5269-b124-9f2116442067 a eCH-0264:InspectionPoint 
         schema:name "14.01_2017, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:8b498eb5-b24f-5e26-aa1d-e5438ae7a09d .
+    schema:isPartOf checklist:8b498eb5-b24f-5e26-aa1d-e5438ae7a09d ;
+    eCH-0264:checks condition:fbc37aa0-15c8-5504-a372-17ffad3586a7 .
 
 inspectionpoint:d55bae61-f07e-56b7-bb1f-958c6793a786 a eCH-0264:InspectionPoint ;
     schema:name "Tierbestand, andere Tiere"@de,
@@ -199,7 +200,8 @@ inspectionpoint:d55bae61-f07e-56b7-bb1f-958c6793a786 a eCH-0264:InspectionPoint 
         schema:name "14.01_2017, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:8b498eb5-b24f-5e26-aa1d-e5438ae7a09d .
+    schema:isPartOf checklist:8b498eb5-b24f-5e26-aa1d-e5438ae7a09d ;
+    eCH-0264:checks condition:c807e2cd-4528-5756-9a82-ef159caa3943 .
 
 inspectionpoint:fe202eaf-b189-52b7-b3d8-5d38f4da1adf a eCH-0264:InspectionPoint ;
     schema:name "Flächen"@de,
@@ -215,7 +217,8 @@ inspectionpoint:fe202eaf-b189-52b7-b3d8-5d38f4da1adf a eCH-0264:InspectionPoint 
         schema:name "14.01_2017, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:8b498eb5-b24f-5e26-aa1d-e5438ae7a09d .
+    schema:isPartOf checklist:8b498eb5-b24f-5e26-aa1d-e5438ae7a09d ;
+    eCH-0264:checks condition:e21ae4ef-6cb6-5e86-a6ee-d2c701e83042 .
 
 inspectionpoint:7f03f603-9518-5453-9ee7-68c32391f398 a eCH-0264:InspectionPoint ;
     schema:name "Weidedauer"@de,
@@ -231,7 +234,8 @@ inspectionpoint:7f03f603-9518-5453-9ee7-68c32391f398 a eCH-0264:InspectionPoint 
         schema:name "14.01_2017, 04"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:8b498eb5-b24f-5e26-aa1d-e5438ae7a09d .
+    schema:isPartOf checklist:8b498eb5-b24f-5e26-aa1d-e5438ae7a09d ;
+    eCH-0264:checks condition:8925930e-04ad-513c-a27f-e8383307babc .
 
 inspectionpoint:2c1e523b-4f69-54de-9233-58915d055a29 a eCH-0264:InspectionPoint ;
     schema:name "Journal Düngerzufuhr, falls Dünger zugeführt wird"@de,
@@ -247,7 +251,8 @@ inspectionpoint:2c1e523b-4f69-54de-9233-58915d055a29 a eCH-0264:InspectionPoint 
         schema:name "14.02_2024, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:a644d9cb-cb73-5218-8b57-a85319a88171 .
+    schema:isPartOf checklist:a644d9cb-cb73-5218-8b57-a85319a88171 ;
+    eCH-0264:checks condition:68267352-f56f-58f0-af86-f8efb7e27e55 .
 
 inspectionpoint:b53fd87d-105f-508e-bb55-57d498598878 a eCH-0264:InspectionPoint ;
     schema:name "Journal Futterzufuhr, falls Futter (Dürrfutter, Silage, Kraftfutter) zugeführt wird"@de,
@@ -263,7 +268,8 @@ inspectionpoint:b53fd87d-105f-508e-bb55-57d498598878 a eCH-0264:InspectionPoint 
         schema:name "14.02_2024, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:a644d9cb-cb73-5218-8b57-a85319a88171 .
+    schema:isPartOf checklist:a644d9cb-cb73-5218-8b57-a85319a88171 ;
+    eCH-0264:checks condition:8e6e0320-a250-5017-bf97-d6bbfd9a1b01 .
 
 inspectionpoint:bb80cfa6-312d-5516-aed2-e8174f99e572 a eCH-0264:InspectionPoint ;
     schema:name "Plan der Flächen"@de,
@@ -279,7 +285,8 @@ inspectionpoint:bb80cfa6-312d-5516-aed2-e8174f99e572 a eCH-0264:InspectionPoint 
         schema:name "14.02_2024, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:a644d9cb-cb73-5218-8b57-a85319a88171 .
+    schema:isPartOf checklist:a644d9cb-cb73-5218-8b57-a85319a88171 ;
+    eCH-0264:checks condition:e06d7eb5-29b6-5510-9b06-3446e22cf325 .
 
 inspectionpoint:177324ce-9ed2-51f5-b6a8-a9855969f369 a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftungsplan, falls erstellt"@de,
@@ -295,7 +302,8 @@ inspectionpoint:177324ce-9ed2-51f5-b6a8-a9855969f369 a eCH-0264:InspectionPoint 
         schema:name "14.02_2024, 04"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:a644d9cb-cb73-5218-8b57-a85319a88171 .
+    schema:isPartOf checklist:a644d9cb-cb73-5218-8b57-a85319a88171 ;
+    eCH-0264:checks condition:300a8630-dc16-5537-9907-f3ea770bcfe6 .
 
 inspectionpoint:fd371108-0940-5dd4-ab2e-14c03d11154d a eCH-0264:InspectionPoint ;
     schema:name "Begleitdokumente und Tierverzeichnisse (TVD)"@de,
@@ -311,7 +319,10 @@ inspectionpoint:fd371108-0940-5dd4-ab2e-14c03d11154d a eCH-0264:InspectionPoint 
         schema:name "14.02_2024, 05"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:a644d9cb-cb73-5218-8b57-a85319a88171 .
+    schema:isPartOf checklist:a644d9cb-cb73-5218-8b57-a85319a88171 ;
+    eCH-0264:checks condition:a6fdb8da-7935-5ec3-9f2a-2b04408601ad ,
+        condition:c526d0f8-358c-5a25-a551-a78d8d42f27b ,
+        condition:38287675-8160-5019-a092-23664a7e3625 .
 
 inspectionpoint:85708d61-0b03-55d0-83ea-063daf48cdad a eCH-0264:InspectionPoint ;
     schema:name "Aufzeichnungen gemäss Bewirtschaftungsplan, falls verlangt"@de,
@@ -327,7 +338,8 @@ inspectionpoint:85708d61-0b03-55d0-83ea-063daf48cdad a eCH-0264:InspectionPoint 
         schema:name "14.02_2024, 06"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:a644d9cb-cb73-5218-8b57-a85319a88171 .
+    schema:isPartOf checklist:a644d9cb-cb73-5218-8b57-a85319a88171 ;
+    eCH-0264:checks condition:844a56cc-0248-5ba0-a801-fc008a0fac9a .
 
 inspectionpoint:3d5726ff-c963-5540-9812-dad9795a3c6e a eCH-0264:InspectionPoint ;
     schema:name "Aufzeichnungen gemäss kantonalen Auflagen, falls verlangt"@de,
@@ -343,7 +355,8 @@ inspectionpoint:3d5726ff-c963-5540-9812-dad9795a3c6e a eCH-0264:InspectionPoint 
         schema:name "14.02_2024, 07"
     ] ;
     schema:position 7 ;
-    schema:isPartOf checklist:a644d9cb-cb73-5218-8b57-a85319a88171 .
+    schema:isPartOf checklist:a644d9cb-cb73-5218-8b57-a85319a88171 ;
+    eCH-0264:checks condition:2e748fda-6491-54a0-a068-d194774fd23f .
 
 inspectionpoint:bb4fdcfa-ed82-5eba-8e92-71a291a0cb1f a eCH-0264:InspectionPoint ;
     schema:name "Weidejournal und Weideplan, falls Schafe bei ständiger Behirtung oder auf Umtriebsweiden"@de,
@@ -359,7 +372,9 @@ inspectionpoint:bb4fdcfa-ed82-5eba-8e92-71a291a0cb1f a eCH-0264:InspectionPoint 
         schema:name "14.02_2024, 08"
     ] ;
     schema:position 8 ;
-    schema:isPartOf checklist:a644d9cb-cb73-5218-8b57-a85319a88171 .
+    schema:isPartOf checklist:a644d9cb-cb73-5218-8b57-a85319a88171 ;
+    eCH-0264:checks condition:dfd03d13-d17e-5299-8248-72c8573c0299 ,
+        condition:eeb0f49c-78e3-55ef-8c88-7910a67fdf0a .
 
 inspectionpoint:718df9ed-fa38-5e93-9d54-4d9d43a85e26 a eCH-0264:InspectionPoint ;
     schema:name "Einzelbetriebliches Herdenschutzkonzept"@de,
@@ -375,7 +390,8 @@ inspectionpoint:718df9ed-fa38-5e93-9d54-4d9d43a85e26 a eCH-0264:InspectionPoint 
         schema:name "14.02_2024, 09"
     ] ;
     schema:position 9 ;
-    schema:isPartOf checklist:a644d9cb-cb73-5218-8b57-a85319a88171 .
+    schema:isPartOf checklist:a644d9cb-cb73-5218-8b57-a85319a88171 ;
+    eCH-0264:checks condition:176419f3-3599-5a57-9ead-6d980b05faee .
 
 inspectionpoint:24789def-049a-5ef7-b116-785a14aeb8d6 a eCH-0264:InspectionPoint ;
     schema:name "Sachgerechte und umweltschonende Bewirtschaftung"@de,
@@ -391,7 +407,9 @@ inspectionpoint:24789def-049a-5ef7-b116-785a14aeb8d6 a eCH-0264:InspectionPoint 
         schema:name "14.03_2024, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a .
+    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a ;
+    eCH-0264:checks condition:fbe809d5-5909-5cf0-a521-2ac7604fe9d1 ,
+        condition:7cedb895-bd24-5ec1-b1e3-9530b292848a .
 
 inspectionpoint:ce16eb47-f9e5-5172-ae44-079ffa8b4735 a eCH-0264:InspectionPoint ;
     schema:name "Gebäude, Anlagen, Zufahrten"@de,
@@ -407,7 +425,8 @@ inspectionpoint:ce16eb47-f9e5-5172-ae44-079ffa8b4735 a eCH-0264:InspectionPoint 
         schema:name "14.03_2024, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a .
+    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a ;
+    eCH-0264:checks condition:a3878354-6c8e-5462-9ef0-56bdae943b1d .
 
 inspectionpoint:acbaac0d-782e-5fc6-915c-7612a6a620a8 a eCH-0264:InspectionPoint ;
     schema:name "Haltung der Sömmerungstiere"@de,
@@ -423,7 +442,8 @@ inspectionpoint:acbaac0d-782e-5fc6-915c-7612a6a620a8 a eCH-0264:InspectionPoint 
         schema:name "14.03_2024, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a .
+    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a ;
+    eCH-0264:checks condition:e368f32e-57d6-5b65-9b62-dc49ff0a36ab .
 
 inspectionpoint:98b51c7b-8428-5cd9-892e-1a25f70cf491 a eCH-0264:InspectionPoint ;
     schema:name "Verbuschung, Vergandung"@de,
@@ -439,7 +459,8 @@ inspectionpoint:98b51c7b-8428-5cd9-892e-1a25f70cf491 a eCH-0264:InspectionPoint 
         schema:name "14.03_2024, 04"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a .
+    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a ;
+    eCH-0264:checks condition:1d093700-53cb-58a0-af14-ae2678075ac3 .
 
 inspectionpoint:0aafb0c6-92fb-5488-8509-6d296ee6e40b a eCH-0264:InspectionPoint ;
     schema:name "Schutz der Flächen, die nicht beweidet werden dürfen"@de,
@@ -455,7 +476,8 @@ inspectionpoint:0aafb0c6-92fb-5488-8509-6d296ee6e40b a eCH-0264:InspectionPoint 
         schema:name "14.03_2024, 05"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a .
+    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a ;
+    eCH-0264:checks condition:8f2cf443-1241-5d87-9913-d43aa07975b2 .
 
 inspectionpoint:e9ed6b39-67fd-51c3-b5ad-a4cae408835c a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung von Naturschutzflächen"@de,
@@ -471,7 +493,9 @@ inspectionpoint:e9ed6b39-67fd-51c3-b5ad-a4cae408835c a eCH-0264:InspectionPoint 
         schema:name "14.03_2024, 06"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a .
+    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a ;
+    eCH-0264:checks condition:00842806-b34c-5434-8f01-282b5b99895f ,
+        condition:8f2cf443-1241-5d87-9913-d43aa07975b2 .
 
 inspectionpoint:b4ae9138-390d-5c7d-9c48-c796c6ba454d a eCH-0264:InspectionPoint ;
     schema:name "Falls alpfremde Dünger zugeführt werden, ist eine kantonale Bewilligung vorhanden."@de,
@@ -487,7 +511,8 @@ inspectionpoint:b4ae9138-390d-5c7d-9c48-c796c6ba454d a eCH-0264:InspectionPoint 
         schema:name "14.03_2024, 07"
     ] ;
     schema:position 7 ;
-    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a .
+    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a ;
+    eCH-0264:checks condition:a93dbeb3-bf51-5967-97ae-0c73f290481c .
 
 inspectionpoint:9acf8736-5f83-5bba-a73b-775b89839b41 a eCH-0264:InspectionPoint ;
     schema:name "Kein stickstoffhaltiger Mineraldünger und kein alpfremder flüssiger Dünger (Gülle)"@de,
@@ -503,7 +528,8 @@ inspectionpoint:9acf8736-5f83-5bba-a73b-775b89839b41 a eCH-0264:InspectionPoint 
         schema:name "14.03_2024, 08"
     ] ;
     schema:position 8 ;
-    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a .
+    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a ;
+    eCH-0264:checks condition:a1ecc800-7772-52c1-a716-0441466a6d73 .
 
 inspectionpoint:79595098-bdf5-5667-9614-570929bf0dbe a eCH-0264:InspectionPoint ;
     schema:name "Raufutterzufuhr für witterungsbedingte Ausnahmesituationen"@de,
@@ -519,7 +545,8 @@ inspectionpoint:79595098-bdf5-5667-9614-570929bf0dbe a eCH-0264:InspectionPoint 
         schema:name "14.03_2024, 09"
     ] ;
     schema:position 9 ;
-    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a .
+    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a ;
+    eCH-0264:checks condition:111a5b24-1630-5177-9654-6fd9db5770a9 .
 
 inspectionpoint:09c9e338-0f06-5dd7-a4a9-c36518bf5d1e a eCH-0264:InspectionPoint ;
     schema:name "Dürrfutterzufuhr für Milchkühe, Milchziegen oder Milchschafe"@de,
@@ -535,7 +562,8 @@ inspectionpoint:09c9e338-0f06-5dd7-a4a9-c36518bf5d1e a eCH-0264:InspectionPoint 
         schema:name "14.03_2024, 10"
     ] ;
     schema:position 10 ;
-    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a .
+    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a ;
+    eCH-0264:checks condition:b47452c6-c955-58fe-af80-937f7f655deb .
 
 inspectionpoint:9f5ee2cc-d46e-5f31-afcc-54e699a4af40 a eCH-0264:InspectionPoint ;
     schema:name "Kraftfutterzufuhr für Milchkühe, Milchziegen oder Milchschafe"@de,
@@ -551,7 +579,8 @@ inspectionpoint:9f5ee2cc-d46e-5f31-afcc-54e699a4af40 a eCH-0264:InspectionPoint 
         schema:name "14.03_2024, 11"
     ] ;
     schema:position 11 ;
-    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a .
+    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a ;
+    eCH-0264:checks condition:f51c816f-d2e2-5a9f-b470-5691431179c9 .
 
 inspectionpoint:1916e3ed-2a3d-50a6-a371-c56f93048a6b a eCH-0264:InspectionPoint ;
     schema:name "Kraftfutterzufuhr für Schweine"@de,
@@ -567,7 +596,8 @@ inspectionpoint:1916e3ed-2a3d-50a6-a371-c56f93048a6b a eCH-0264:InspectionPoint 
         schema:name "14.03_2024, 12"
     ] ;
     schema:position 12 ;
-    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a .
+    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a ;
+    eCH-0264:checks condition:388681cf-d9b1-5a48-9ee1-971300320b85 .
 
 inspectionpoint:4d0dd88a-eb8c-50b3-9a54-f6eb11d3346e a eCH-0264:InspectionPoint ;
     schema:name "Problempflanzen"@de,
@@ -583,7 +613,8 @@ inspectionpoint:4d0dd88a-eb8c-50b3-9a54-f6eb11d3346e a eCH-0264:InspectionPoint 
         schema:name "14.03_2024, 13"
     ] ;
     schema:position 13 ;
-    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a .
+    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a ;
+    eCH-0264:checks condition:006adb25-57ee-53e6-b8d2-e8f997db8249 .
 
 inspectionpoint:e42eef87-bd0d-5f86-8045-47089107557f a eCH-0264:InspectionPoint ;
     schema:name "Herbizideinsatz"@de,
@@ -599,7 +630,8 @@ inspectionpoint:e42eef87-bd0d-5f86-8045-47089107557f a eCH-0264:InspectionPoint 
         schema:name "14.03_2024, 14"
     ] ;
     schema:position 14 ;
-    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a .
+    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a ;
+    eCH-0264:checks condition:022d5b7f-d78c-593d-9682-5005e1f16bbe .
 
 inspectionpoint:12ec1227-71ec-5387-bfb7-4cbda0fc3e07 a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftungsplan eingehalten"@de,
@@ -615,7 +647,8 @@ inspectionpoint:12ec1227-71ec-5387-bfb7-4cbda0fc3e07 a eCH-0264:InspectionPoint 
         schema:name "14.03_2024, 15"
     ] ;
     schema:position 15 ;
-    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a .
+    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a ;
+    eCH-0264:checks condition:00604ae3-4de0-5732-816e-86153cef27b5 .
 
 inspectionpoint:5189487d-a9b4-5268-9726-9ec2119220a0 a eCH-0264:InspectionPoint ;
     schema:name "Angepasste Nutzungsintensität"@de,
@@ -631,7 +664,8 @@ inspectionpoint:5189487d-a9b4-5268-9726-9ec2119220a0 a eCH-0264:InspectionPoint 
         schema:name "14.03_2024, 16"
     ] ;
     schema:position 16 ;
-    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a .
+    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a ;
+    eCH-0264:checks condition:d6e4a9d9-794f-506b-8199-ed30b4f65bdf .
 
 inspectionpoint:251905ac-0bc8-5dde-826c-8b2f247607dd a eCH-0264:InspectionPoint ;
     schema:name "Keine ökologische Schäden"@de,
@@ -647,7 +681,8 @@ inspectionpoint:251905ac-0bc8-5dde-826c-8b2f247607dd a eCH-0264:InspectionPoint 
         schema:name "14.03_2024, 17"
     ] ;
     schema:position 17 ;
-    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a .
+    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a ;
+    eCH-0264:checks condition:61740cc3-453d-5a36-a7aa-4fe2f7431271 .
 
 inspectionpoint:cb684782-45c2-5b11-82d9-f73b3cc972a4 a eCH-0264:InspectionPoint ;
     schema:name "Mulchen zur Weidepflege"@de,
@@ -663,7 +698,8 @@ inspectionpoint:cb684782-45c2-5b11-82d9-f73b3cc972a4 a eCH-0264:InspectionPoint 
         schema:name "14.03_2024, 18"
     ] ;
     schema:position 18 ;
-    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a .
+    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a ;
+    eCH-0264:checks condition:f0ec5b69-c43c-5f91-9d24-05a546b390eb .
 
 inspectionpoint:83eec604-f054-5c9b-91d5-b1bf762b090e a eCH-0264:InspectionPoint ;
     schema:name "Mulchen zur Entbuschung"@de,
@@ -679,7 +715,10 @@ inspectionpoint:83eec604-f054-5c9b-91d5-b1bf762b090e a eCH-0264:InspectionPoint 
         schema:name "14.03_2024, 19"
     ] ;
     schema:position 19 ;
-    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a .
+    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a ;
+    eCH-0264:checks condition:c0cc8690-fe17-5948-aea8-0b0561217adc ,
+        condition:a19561be-b81f-5086-aef6-e33eddf238d2 ,
+        condition:d5982468-3d6e-5c68-9639-93a3ec6b07fb .
 
 inspectionpoint:9a6375d3-0aa3-5ba8-8b0a-401acfb7646e a eCH-0264:InspectionPoint ;
     schema:name "Herdenführung"@de,
@@ -695,7 +734,8 @@ inspectionpoint:9a6375d3-0aa3-5ba8-8b0a-401acfb7646e a eCH-0264:InspectionPoint 
         schema:name "14.04_2024, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:a7ac7721-821e-5887-817d-bb06ab8dab13 .
+    schema:isPartOf checklist:a7ac7721-821e-5887-817d-bb06ab8dab13 ;
+    eCH-0264:checks condition:22077b14-bd71-5bf9-887c-6a8e68f2984d .
 
 inspectionpoint:d011c463-6d22-5850-9056-fde88399e4b6 a eCH-0264:InspectionPoint ;
     schema:name "Tägliche Führung der Herde"@de,
@@ -711,7 +751,8 @@ inspectionpoint:d011c463-6d22-5850-9056-fde88399e4b6 a eCH-0264:InspectionPoint 
         schema:name "14.04_2024, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:a7ac7721-821e-5887-817d-bb06ab8dab13 .
+    schema:isPartOf checklist:a7ac7721-821e-5887-817d-bb06ab8dab13 ;
+    eCH-0264:checks condition:f9fd71f6-e6bb-5f61-86ce-ad1a0831b205 .
 
 inspectionpoint:e65b710c-606d-56c8-9f74-d3f5a190ea4c a eCH-0264:InspectionPoint ;
     schema:name "Weidesektoren"@de,
@@ -727,7 +768,8 @@ inspectionpoint:e65b710c-606d-56c8-9f74-d3f5a190ea4c a eCH-0264:InspectionPoint 
         schema:name "14.04_2024, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:a7ac7721-821e-5887-817d-bb06ab8dab13 .
+    schema:isPartOf checklist:a7ac7721-821e-5887-817d-bb06ab8dab13 ;
+    eCH-0264:checks condition:1dd5c8cb-abbe-5d1a-b848-bd8f7a9f9ca3 .
 
 inspectionpoint:b9034e85-658a-5825-b4ba-f6f52b13245f a eCH-0264:InspectionPoint ;
     schema:name "Aufenthaltsdauer"@de,
@@ -743,7 +785,8 @@ inspectionpoint:b9034e85-658a-5825-b4ba-f6f52b13245f a eCH-0264:InspectionPoint 
         schema:name "14.04_2024, 07"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:a7ac7721-821e-5887-817d-bb06ab8dab13 .
+    schema:isPartOf checklist:a7ac7721-821e-5887-817d-bb06ab8dab13 ;
+    eCH-0264:checks condition:b461cd15-08e8-5b16-a317-2271c0d1e1ff .
 
 inspectionpoint:8b086fc3-bd5c-5767-bd79-ff31e2421091 a eCH-0264:InspectionPoint ;
     schema:name "Pause zwischen zwei Beweidungen"@de,
@@ -759,7 +802,8 @@ inspectionpoint:8b086fc3-bd5c-5767-bd79-ff31e2421091 a eCH-0264:InspectionPoint 
         schema:name "14.04_2024, 08"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:a7ac7721-821e-5887-817d-bb06ab8dab13 .
+    schema:isPartOf checklist:a7ac7721-821e-5887-817d-bb06ab8dab13 ;
+    eCH-0264:checks condition:f45af18d-c3af-5c3f-8c2e-9b88eac0dd35 .
 
 inspectionpoint:75b0484c-f7da-59a9-969d-227a905508c7 a eCH-0264:InspectionPoint ;
     schema:name "Beweidung nach Schneeschmelze"@de,
@@ -782,7 +826,8 @@ inspectionpoint:75b0484c-f7da-59a9-969d-227a905508c7 a eCH-0264:InspectionPoint 
     ] ;
     schema:position 5 ;
     schema:isPartOf checklist:a7ac7721-821e-5887-817d-bb06ab8dab13 ,
-        checklist:bd40e25c-b828-5e61-8ebe-44a23cc6e1bf .
+        checklist:bd40e25c-b828-5e61-8ebe-44a23cc6e1bf ;
+    eCH-0264:checks condition:e25fdca4-d538-590a-8eb2-141aadf6ce93 .
 
 inspectionpoint:e7eeeeea-eec5-546b-ab71-8f259b0d6da1 a eCH-0264:InspectionPoint ;
     schema:name "Übernachtungsplätze"@de,
@@ -798,7 +843,8 @@ inspectionpoint:e7eeeeea-eec5-546b-ab71-8f259b0d6da1 a eCH-0264:InspectionPoint 
         schema:name "14.04_2024, 10"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:a7ac7721-821e-5887-817d-bb06ab8dab13 .
+    schema:isPartOf checklist:a7ac7721-821e-5887-817d-bb06ab8dab13 ;
+    eCH-0264:checks condition:96d22037-5e86-5fe2-8b9b-5e25b304d153 .
 
 inspectionpoint:fd1a698f-90ca-594a-b6f5-3b12d36b1f1d a eCH-0264:InspectionPoint ;
     schema:name "Kunststoffweidenetze"@de,
@@ -821,7 +867,8 @@ inspectionpoint:fd1a698f-90ca-594a-b6f5-3b12d36b1f1d a eCH-0264:InspectionPoint 
     ] ;
     schema:position 6 ;
     schema:isPartOf checklist:a7ac7721-821e-5887-817d-bb06ab8dab13 ,
-        checklist:bd40e25c-b828-5e61-8ebe-44a23cc6e1bf .
+        checklist:bd40e25c-b828-5e61-8ebe-44a23cc6e1bf ;
+    eCH-0264:checks condition:025ac485-4897-5258-bddb-08d4953b45fb .
 
 inspectionpoint:d8430bbc-27a8-5304-8c56-4f098e94cc3b a eCH-0264:InspectionPoint ;
     schema:name "Beweidung in Koppeln"@de,
@@ -837,7 +884,8 @@ inspectionpoint:d8430bbc-27a8-5304-8c56-4f098e94cc3b a eCH-0264:InspectionPoint 
         schema:name "14.05_2024, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:bd40e25c-b828-5e61-8ebe-44a23cc6e1bf .
+    schema:isPartOf checklist:bd40e25c-b828-5e61-8ebe-44a23cc6e1bf ;
+    eCH-0264:checks condition:01e19d20-887b-5038-805a-2c9a9ac2596e .
 
 inspectionpoint:17dd4ae2-a1e4-546d-baef-adc50c81240d a eCH-0264:InspectionPoint ;
     schema:name "Regelmässiger Umtrieb"@de,
@@ -853,7 +901,8 @@ inspectionpoint:17dd4ae2-a1e4-546d-baef-adc50c81240d a eCH-0264:InspectionPoint 
         schema:name "14.05_2024, 04"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:bd40e25c-b828-5e61-8ebe-44a23cc6e1bf .
+    schema:isPartOf checklist:bd40e25c-b828-5e61-8ebe-44a23cc6e1bf ;
+    eCH-0264:checks condition:5474d804-94ce-595a-9a3c-57021533aeca .
 
 inspectionpoint:a31cba7e-5bb4-52d6-962b-93fa82ee4835 a eCH-0264:InspectionPoint ;
     schema:name "Aufenthaltsdauer"@de,
@@ -869,7 +918,8 @@ inspectionpoint:a31cba7e-5bb4-52d6-962b-93fa82ee4835 a eCH-0264:InspectionPoint 
         schema:name "14.05_2024, 05"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:bd40e25c-b828-5e61-8ebe-44a23cc6e1bf .
+    schema:isPartOf checklist:bd40e25c-b828-5e61-8ebe-44a23cc6e1bf ;
+    eCH-0264:checks condition:b461cd15-08e8-5b16-a317-2271c0d1e1ff .
 
 inspectionpoint:0554a005-e8e0-5389-83e3-c4600770d79d a eCH-0264:InspectionPoint ;
     schema:name "Pause zwischen zwei Beweidungen"@de,
@@ -885,7 +935,8 @@ inspectionpoint:0554a005-e8e0-5389-83e3-c4600770d79d a eCH-0264:InspectionPoint 
         schema:name "14.05_2024, 06"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:bd40e25c-b828-5e61-8ebe-44a23cc6e1bf .
+    schema:isPartOf checklist:bd40e25c-b828-5e61-8ebe-44a23cc6e1bf ;
+    eCH-0264:checks condition:f45af18d-c3af-5c3f-8c2e-9b88eac0dd35 .
 
 inspectionpoint:a33225d1-6b64-5b60-a8b4-e89874d3bb43 a eCH-0264:InspectionPoint ;
     schema:name "Einhaltung Tierschutzgesetzgebung"@de,
@@ -901,7 +952,8 @@ inspectionpoint:a33225d1-6b64-5b60-a8b4-e89874d3bb43 a eCH-0264:InspectionPoint 
         schema:name "14.06_2017, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:35ecfe42-ce4b-5717-9ada-56997585eb2e .
+    schema:isPartOf checklist:35ecfe42-ce4b-5717-9ada-56997585eb2e ;
+    eCH-0264:checks condition:5d9204c7-a418-5609-a077-5beb104baa71 .
 
 inspectionpoint:90f4ad24-e51d-5325-8cac-d67e5743b20f a eCH-0264:InspectionPoint ;
     schema:name "Einhaltung Gewässerschutzgesetzgebung"@de,
@@ -917,7 +969,8 @@ inspectionpoint:90f4ad24-e51d-5325-8cac-d67e5743b20f a eCH-0264:InspectionPoint 
         schema:name "14.06_2017, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:35ecfe42-ce4b-5717-9ada-56997585eb2e .
+    schema:isPartOf checklist:35ecfe42-ce4b-5717-9ada-56997585eb2e ;
+    eCH-0264:checks condition:1dfddcbc-948d-510d-ad4d-257daa320c4b .
 
 inspectionpoint:cab356b8-95be-5123-a110-80cce32db0a4 a eCH-0264:InspectionPoint ;
     schema:name "Einhaltung Umweltgesetzgebung"@de,
@@ -933,7 +986,8 @@ inspectionpoint:cab356b8-95be-5123-a110-80cce32db0a4 a eCH-0264:InspectionPoint 
         schema:name "14.06_2017, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:35ecfe42-ce4b-5717-9ada-56997585eb2e .
+    schema:isPartOf checklist:35ecfe42-ce4b-5717-9ada-56997585eb2e ;
+    eCH-0264:checks condition:0958ee2d-0d03-5be3-b7b4-aede635be82f .
 
 inspectionpoint:91e7f5db-cca1-5e33-97e8-3af2ce77e06f a eCH-0264:InspectionPoint ;
     schema:name "Einhaltung Natur- und Heimatschutzgesetzgebung"@de,
@@ -949,7 +1003,8 @@ inspectionpoint:91e7f5db-cca1-5e33-97e8-3af2ce77e06f a eCH-0264:InspectionPoint 
         schema:name "14.06_2017, 04"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:35ecfe42-ce4b-5717-9ada-56997585eb2e .
+    schema:isPartOf checklist:35ecfe42-ce4b-5717-9ada-56997585eb2e ;
+    eCH-0264:checks condition:e5a900ef-10fa-5c25-9289-4833133fc909 .
 
 inspectionpoint:09b587a6-07ce-54ff-a3b7-c245b85a5a20 a eCH-0264:InspectionPoint ;
     schema:name "Bewilligtes Herdenschutzkonzept"@de,
@@ -965,4 +1020,6 @@ inspectionpoint:09b587a6-07ce-54ff-a3b7-c245b85a5a20 a eCH-0264:InspectionPoint 
         schema:name "14.07_2024, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:bc3582bf-7567-5d58-9098-dd45ffdf8f59 .
+    schema:isPartOf checklist:bc3582bf-7567-5d58-9098-dd45ffdf8f59 ;
+    eCH-0264:checks condition:896bb7e0-3602-5a95-b07d-6f17cd81ce9d ,
+        condition:1916964d-48b1-5e92-a3e5-309d8435c351 .

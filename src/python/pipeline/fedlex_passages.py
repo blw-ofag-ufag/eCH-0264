@@ -41,6 +41,7 @@ LABELS = {  # citation label of each structural level per language
     "let":   {"de": "Bst. {}",    "fr": "let. {}",   "it": "lett. {}"},
     "annex": {"de": "Anhang {}",  "fr": "annexe {}", "it": "allegato {}"},
     "num":   {"de": "Ziff. {}",   "fr": "ch. {}",    "it": "n. {}"},
+    "table": {"de": "Tab. {}",    "fr": "tabl. {}",  "it": "tab. {}"},
 }
 ANNEX_UNNUMBERED = {"de": "Anhang", "fr": "annexe", "it": "allegato"}
 SEPARATOR = {"de": " ", "fr": ", ", "it": " "}
@@ -165,6 +166,8 @@ def segments(key, numbers=None):
             out.append(("annex", "" if tokens[1].startswith("u") else joined(tokens[1:], False)))
         elif head == "para":
             out.append(("para", joined(tokens[1:], False)))
+        elif head == "tab":
+            out.append(("table", tokens[1]))
         elif head == "part" or re.fullmatch(r"(lvl|lbl)_[A-Z]+", part):
             out.append(("let", tokens[1]))
         elif head == "lbl" and tokens[1].isalpha():
@@ -205,8 +208,15 @@ def add_version(graph, version, abbr):
     if trees["de"] is None:
         print(f"  no XML for {version}, skipped", file=sys.stderr)
         return 0
-    index = {lang: {e.get("eId"): e for e in tree.iter() if e.get("eId")}
-             for lang, tree in trees.items() if tree is not None}
+    index = {}                                         # lang -> eId -> elements (eIds repeat in table annexes)
+    for lang, tree in trees.items():
+        if tree is not None:
+            index[lang] = {}
+            for e in tree.iter():
+                if e.get("eId"):
+                    index[lang].setdefault(e.get("eId"), []).append(e)
+    occurrence = {}                                    # eId -> number of times seen in the German tree
+    annex, table_count = None, {}                      # last numbered annex; tables per annex
     parent_of = {child: parent for parent in trees["de"].iter() for child in parent}
     key_of, keys, last_numbered, position = {}, set(), {}, 0
     numbers = {}                                       # key -> number as printed in the XML
@@ -223,9 +233,8 @@ def add_version(graph, version, abbr):
 
     for element in trees["de"].iter():
         if element.tag == AKN + "table":
-            # Fedlex often places a table after the list it belongs to; attach it to the preceding passage
             table_no += 1
-            # tables inside a passage are part of its text, except in headed passages, which carry no text
+            # tables outside the passage element (Fedlex places them after a list) or in a container belong to the preceding passage
             if previous is not None and (not inside(element, previous[1]) or previous[0] not in texts):
                 for lang, found in tables.items():
                     if table_no < len(found):
@@ -239,7 +248,17 @@ def add_version(graph, version, abbr):
             continue                                   # list containers and bullets belong to the parent
         if element.tag == AKN + "paragraph" and eid.endswith("/para"):
             continue                                   # sole paragraph: its text belongs to the article
+        occurrence[eid] = occurrence.get(eid, 0) + 1
+        if re.match(r"annex_\d", eid):
+            annex = eid.split("/")[0]
         key = re.sub(r"^(art_[^/]+)/para/", r"\1/", canonical(eid))
+        head, _, rest = key.partition("/")
+        if head.startswith("annex_u") and annex:
+            # Fedlex publishes the tables of a numbered annex as separate unnumbered annexes,
+            # all with the eId annex_u1/…: number them as tables of the preceding annex
+            if not rest:
+                table_count[annex] = table_count.get(annex, 0) + 1
+            key = f"{annex}/tab_{table_count.get(annex, 1)}" + (f"/{rest}" if rest else "")
         upper, _, last = key.rpartition("/")
         if re.fullmatch(r"lbl_[a-z]", last) and upper in last_numbered and re.search(r"/lvl_\d+$", upper):
             key = last_numbered[upper] + "/" + last    # letters that Fedlex put into a separate list
@@ -263,6 +282,8 @@ def add_version(graph, version, abbr):
             sibling = f"{key.rsplit('/', 1)[0]}/lbl_{number.group(1).rsplit('_', 1)[0]}"
             if sibling in keys and sibling != key:
                 parent = sibling
+        if parent is None and annex and key.startswith(annex + "/tab_") and annex in keys:
+            parent = annex                             # table annexes belong to their numbered annex
 
         node = passage_iri(version, key)
         previous = (node, element)
@@ -273,9 +294,9 @@ def add_version(graph, version, abbr):
         graph.add((node, SCHEMA.isPartOf, passage_iri(version, parent) if parent else URIRef(version)))
         last_part = key.rsplit("/", 1)[-1]
         container = is_container(last_part, "/" not in key) or last_part.startswith("part_") and not segments(key)
-        headed = element.find(AKN + "heading") is not None and element.tag != AKN + "article"
         for lang in LANGS:
-            found = index.get(lang, {}).get(eid)
+            same = index.get(lang, {}).get(eid, [])
+            found = same[occurrence[eid] - 1] if len(same) >= occurrence[eid] else None
             if container:
                 num = num_text(found) if found is not None else ""
                 if not num and found is not None and found.find(AKN + "heading") is not None:
@@ -290,9 +311,9 @@ def add_version(graph, version, abbr):
             heading = found.find(AKN + "heading")
             if heading is not None and text_of(heading):
                 graph.add((node, SCHEMA.headline, Literal(text_of(heading), lang=lang)))
-            if container or headed:
-                continue                               # headed levels only carry a headline
-            text = text_of(found)
+            if container:
+                continue                               # titles, chapters and sections only carry a headline
+            text = text_of(found)                      # headed levels: own text below the heading, if any
             if found.tag == AKN + "article":
                 single = found.find(f"{AKN}paragraph[@eId='{eid}/para']")
                 text = "\n".join(t for t in [text, text_of(single) if single is not None else ""] if t)

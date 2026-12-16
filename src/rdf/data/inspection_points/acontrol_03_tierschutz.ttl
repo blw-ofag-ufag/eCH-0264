@@ -432,7 +432,11 @@ inspectionpoint:7586f4d0-3723-5ba9-be6a-32e1c2189dc9 a eCH-0264:InspectionPoint 
         schema:name "03.1_82_v2, 01"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:5e771629-fde5-5d5d-819f-be35bfa1abf0 .
+    schema:isPartOf checklist:5e771629-fde5-5d5d-819f-be35bfa1abf0 ;
+    eCH-0264:checks condition:76013b41-11fa-5784-839b-2ca75e74e6cd ,
+        condition:28c35613-e8a0-5a75-b6f7-714bb99c0402 ,
+        condition:abbacf93-49c6-5394-a7a0-e2e2358250ce ,
+        condition:f14b2709-c4c9-5e8d-b6af-1b6458eacc09 .
 
 inspectionpoint:e18c96d3-95d3-51eb-a1e0-931e3078fded a eCH-0264:InspectionPoint ;
     schema:name "Die Wasserqualität ist in Ordnung und wird regelmässig überprüft."@de,
@@ -448,7 +452,12 @@ inspectionpoint:e18c96d3-95d3-51eb-a1e0-931e3078fded a eCH-0264:InspectionPoint 
         schema:name "03.1_82_v2, 02"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:5e771629-fde5-5d5d-819f-be35bfa1abf0 .
+    schema:isPartOf checklist:5e771629-fde5-5d5d-819f-be35bfa1abf0 ;
+    eCH-0264:checks condition:b5e20eab-5d70-5423-ae62-31da8213a8fa ,
+        condition:09fc5660-a828-589f-8408-5514dd1047bd ,
+        condition:2462511d-e160-5bd0-88d1-fd504c513842 ,
+        condition:8063d631-f9af-5605-a5f1-3f83e165dfd1 ,
+        condition:a1edd9bb-a0c9-5f39-930a-f90316e0f639 .
 
 inspectionpoint:50a4a758-223a-560a-add6-256fdd2d6e3e a eCH-0264:InspectionPoint ;
     schema:name "Die Fische und Panzerkrebse sind soweit als nötig vor Witterungseinflüssen und vor Störungen durch Personen geschützt."@de,
@@ -464,7 +473,9 @@ inspectionpoint:50a4a758-223a-560a-add6-256fdd2d6e3e a eCH-0264:InspectionPoint 
         schema:name "03.1_82_v2, 03"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:5e771629-fde5-5d5d-819f-be35bfa1abf0 .
+    schema:isPartOf checklist:5e771629-fde5-5d5d-819f-be35bfa1abf0 ;
+    eCH-0264:checks condition:b64361ca-5826-56d1-b2d2-faa93ad42908 ,
+        condition:374ad1d6-352c-5bf0-b509-bb1351fc9520 .
 
 inspectionpoint:b426fd84-75b2-5c2f-9553-0af6b8669ed4 a eCH-0264:InspectionPoint ;
     schema:name "Die Tierhalterin / der Tierhalter sowie Mitarbeitende der Aquakulturanlage sind ordnungsgemäss ausgebildet."@de,
@@ -480,7 +491,11 @@ inspectionpoint:b426fd84-75b2-5c2f-9553-0af6b8669ed4 a eCH-0264:InspectionPoint 
         schema:name "03.1_82_v2, 04"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:5e771629-fde5-5d5d-819f-be35bfa1abf0 .
+    schema:isPartOf checklist:5e771629-fde5-5d5d-819f-be35bfa1abf0 ;
+    eCH-0264:checks condition:0d0cdf72-feb9-56f1-bd6d-a06a6001c97a ,
+        condition:3a6d4d94-4d89-5c4f-aa65-993583aa31c1 ,
+        condition:76d9ea2e-8aa2-5545-98ae-0e3d46a1acfe ,
+        condition:13f2d746-b8dd-593f-b6ba-607855ecf21f .
 
 inspectionpoint:ca82458b-a375-520e-9ee7-2f6f1b953062 a eCH-0264:InspectionPoint ;
     schema:name "Der Umgang mit den Fischen und Panzerkrebsen ist angemessen."@de,
@@ -496,7 +511,12 @@ inspectionpoint:ca82458b-a375-520e-9ee7-2f6f1b953062 a eCH-0264:InspectionPoint 
         schema:name "03.1_82_v2, 05"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:5e771629-fde5-5d5d-819f-be35bfa1abf0 .
+    schema:isPartOf checklist:5e771629-fde5-5d5d-819f-be35bfa1abf0 ;
+    eCH-0264:checks condition:be7d5318-1423-5661-a0ab-e6ecbebc4a78 ,
+        condition:76d9ea2e-8aa2-5545-98ae-0e3d46a1acfe ,
+        condition:b14db847-c9b3-5645-8f0e-00a09b7265e1 ,
+        condition:6eed1124-7ec3-5bb8-b4ee-3b25828b1800 ,
+        condition:36217d2e-0a5a-52be-9412-f7ff4f7bef45 .
 
 inspectionpoint:cfc2a143-6500-5857-8146-537a5c352d1f a eCH-0264:InspectionPoint ;
     schema:name "Die gesetzlichen Anforderungen beim Betäuben und Töten der Fische und Panzerkrebse werden umgesetzt."@de,
@@ -512,7 +532,16 @@ inspectionpoint:cfc2a143-6500-5857-8146-537a5c352d1f a eCH-0264:InspectionPoint 
         schema:name "03.1_82_v2, 06"
     ] ;
     schema:position 7 ;
-    schema:isPartOf checklist:5e771629-fde5-5d5d-819f-be35bfa1abf0 .
+    schema:isPartOf checklist:5e771629-fde5-5d5d-819f-be35bfa1abf0 ;
+    eCH-0264:checks condition:1dbedca1-2e6d-575f-8443-1f19f0e34080 ,
+        condition:ea6f7552-1913-5f1f-8d85-2c67bb6e2e2c ,
+        condition:d74eae15-7fc7-5442-9303-b729277857d7 ,
+        condition:306bd329-b9bd-5614-a35f-b9915ea4f13a ,
+        condition:ef0209b7-0127-5f3c-87fe-cd17f7741e40 ,
+        condition:f5250414-792c-5a3e-ac14-0d1a4747efe3 ,
+        condition:15b54373-62ae-5be7-bd0b-d62f3de372a5 ,
+        condition:7022247f-b8c1-5505-843d-7a57f1a03fc4 ,
+        condition:0db7d652-41f5-5eb5-a715-3090c8c81f55 .
 
 inspectionpoint:8310b2e7-3021-5d00-8b97-231b40434c24 a eCH-0264:InspectionPoint ;
     schema:name "Für die gewerbsmässige Wassertierhaltung liegt eine Bewilligung vor."@de,
@@ -528,7 +557,8 @@ inspectionpoint:8310b2e7-3021-5d00-8b97-231b40434c24 a eCH-0264:InspectionPoint 
         schema:name "03.1_82_v2, 07"
     ] ;
     schema:position 8 ;
-    schema:isPartOf checklist:5e771629-fde5-5d5d-819f-be35bfa1abf0 .
+    schema:isPartOf checklist:5e771629-fde5-5d5d-819f-be35bfa1abf0 ;
+    eCH-0264:checks condition:12d7028f-c27d-5c06-808e-71ece3598d23 .
 
 inspectionpoint:cd7b989d-91ab-53f7-bf33-2aad4d6deda4 a eCH-0264:InspectionPoint ;
     schema:name "Der Betrieb des Angelgewässers erfolgt gesetzeskonform."@de,
@@ -544,7 +574,14 @@ inspectionpoint:cd7b989d-91ab-53f7-bf33-2aad4d6deda4 a eCH-0264:InspectionPoint 
         schema:name "03.1_82_v2, 08"
     ] ;
     schema:position 9 ;
-    schema:isPartOf checklist:5e771629-fde5-5d5d-819f-be35bfa1abf0 .
+    schema:isPartOf checklist:5e771629-fde5-5d5d-819f-be35bfa1abf0 ;
+    eCH-0264:checks condition:a3c5ec64-47f8-5402-9b48-0dac32b831dc ,
+        condition:e03d9b64-ed2b-50a3-af34-e882098be09d ,
+        condition:c00c392c-e2a8-5387-8637-4daaca9ec26b ,
+        condition:2eb62b13-1fe6-5ba0-8dd2-7250784089de ,
+        condition:706b07b3-f801-5918-9ec5-a39eb9d0b696 ,
+        condition:0ec7cf49-2905-5476-b12f-58d8817c1a68 ,
+        condition:3ab554ed-08e2-5edb-b263-5b9caf0aa197 .
 
 inspectionpoint:16839481-8301-57e5-aacc-c0459b288716 a eCH-0264:InspectionPoint ;
     schema:name "Anzahl Tiere"@de,
@@ -802,7 +839,10 @@ inspectionpoint:655d169d-514f-54a0-b041-c903b76eaa22 a eCH-0264:InspectionPoint 
     ] ;
     schema:position 2 ;
     schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 ,
-        checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece .
+        checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece ;
+    eCH-0264:checks condition:a443d246-eee5-53cf-8db0-bc3b97c51e6f ,
+        condition:05155789-9177-5201-8afc-71990846a0cb ,
+        condition:6cb8c3c3-dbaa-5c83-9235-059d4539450e .
 
 inspectionpoint:138a7fbb-5be8-508c-8a73-73c13e1f87ee a eCH-0264:InspectionPoint ;
     schema:name "Wurden seit der letzten Tierschutzkontrolle bauliche Aenderungen vorgenommen?"@de,
@@ -1092,7 +1132,13 @@ inspectionpoint:17e2f0c0-6eb6-5024-8136-a4678839fe5a a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 ,
         checklist:18fe05bd-34cc-54d4-9530-d557464988d0 ,
         checklist:d03ba333-82db-561a-b0b6-3bbb692129fa ,
-        checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 .
+        checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 ;
+    eCH-0264:checks condition:9393a3c2-8d60-58c4-879e-2ea01428fd1b ,
+        condition:1c9c0552-8ca2-5d1a-981d-9e2989dc514f ,
+        condition:279994ae-2606-5f8b-84cb-441f00470ad6 ,
+        condition:bbfafcee-62d0-591f-982c-9e88e61220f5 ,
+        condition:334190d3-eee3-5e72-88d1-002a9280ceb2 ,
+        condition:5e41f6ea-fe61-5fa1-aae8-54de9639beb4 .
 
 inspectionpoint:b26eb2cd-9531-58fd-a040-9112624c273d a eCH-0264:InspectionPoint ;
     schema:name "Belegung der Stallungen"@de,
@@ -1126,7 +1172,10 @@ inspectionpoint:b26eb2cd-9531-58fd-a040-9112624c273d a eCH-0264:InspectionPoint 
         schema:name "03.30_v1, 04, 03"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 .
+    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 ;
+    eCH-0264:checks condition:815efa66-0b91-5837-b0a2-df2d0c30431e ,
+        condition:1daa8fa1-f99e-5bad-b9b0-5385fcd30de9 ,
+        condition:d1b1831a-659a-5355-ac7c-cc0f8b6fe8d5 .
 
 inspectionpoint:bdbdffc3-46ca-5ee4-b329-3d2326e018b2 a eCH-0264:InspectionPoint ;
     schema:name "Stallböden"@de,
@@ -1160,7 +1209,14 @@ inspectionpoint:bdbdffc3-46ca-5ee4-b329-3d2326e018b2 a eCH-0264:InspectionPoint 
         schema:name "03.30_v1, 04, 04"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 .
+    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 ;
+    eCH-0264:checks condition:bda0eb14-d57d-5157-a40e-1365782ab959 ,
+        condition:1c1d5a25-10fb-5240-8523-2c8038a4316d ,
+        condition:2ea8bc0b-9b83-512e-8399-aa9f765363d7 ,
+        condition:fb32a326-ad96-5316-aa0b-3eae88f60658 ,
+        condition:e2f40b32-dc6e-55c5-bc8e-c4a302aadee7 ,
+        condition:41eddaef-b046-536b-a144-01922db763cc ,
+        condition:d96e0c3d-4525-5033-9efe-2e6df256d44a .
 
 inspectionpoint:a75d28cd-a23c-55f5-ab30-4b6edbda122f a eCH-0264:InspectionPoint ;
     schema:name "Liegebereich"@de,
@@ -1194,7 +1250,13 @@ inspectionpoint:a75d28cd-a23c-55f5-ab30-4b6edbda122f a eCH-0264:InspectionPoint 
         schema:name "03.30_v1, 04, 05"
     ] ;
     schema:position 7 ;
-    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 .
+    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 ;
+    eCH-0264:checks condition:866a2f4f-f6fe-5f98-a1f5-fdfdecbd3f5b ,
+        condition:846e0b99-c66f-5e34-8842-cd4d82661e7c ,
+        condition:093f5f8d-fc61-5719-9f27-77197da240a1 ,
+        condition:30727bff-e6d2-5583-b0ba-2850e5555d2e ,
+        condition:3759aca9-21d7-54cd-abcd-2a90449e4a38 ,
+        condition:e22b0538-84d3-59cf-a1d8-9e5845963867 .
 
 inspectionpoint:4beea0dc-39b8-5400-8bda-531488fdc1bf a eCH-0264:InspectionPoint ;
     schema:name "Steuervorrichtungen in Ställen und auf Auslaufflächen"@de,
@@ -1228,7 +1290,17 @@ inspectionpoint:4beea0dc-39b8-5400-8bda-531488fdc1bf a eCH-0264:InspectionPoint 
         schema:name "03.30_v1, 04, 06"
     ] ;
     schema:position 8 ;
-    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 .
+    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 ;
+    eCH-0264:checks condition:e6d4f80a-46bc-51e7-8286-8eac7a8bcd68 ,
+        condition:ddb677de-9826-52a7-b743-1e157ea80ee7 ,
+        condition:3485029b-e12b-5b93-bf6f-3352232e2462 ,
+        condition:730c39e8-da0a-5369-8a4c-28da70bc1ce3 ,
+        condition:bb29dabe-802b-5e26-9d8a-e43cf7aa74d7 ,
+        condition:8ff5fc8b-f73c-5674-98f9-efd851289ceb ,
+        condition:a4a03e30-a6c7-50f0-a5ef-7602286a6615 ,
+        condition:2c835987-323d-5be3-a976-d3167432fa69 ,
+        condition:9fdcc538-00cb-580f-b16c-dc418837810a ,
+        condition:d66241f6-d928-5bad-a556-940c400a03aa .
 
 inspectionpoint:d9983b63-e1ce-5df9-990b-2ea825420a79 a eCH-0264:InspectionPoint ;
     schema:name "Beleuchtung"@de,
@@ -1385,7 +1457,11 @@ inspectionpoint:d9983b63-e1ce-5df9-990b-2ea825420a79 a eCH-0264:InspectionPoint 
         checklist:1260ba09-66b0-5456-b77e-c5325508d05d ,
         checklist:29a15e5c-f18d-5d20-b91f-0a2e657646b0 ,
         checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 ,
-        checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece .
+        checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece ;
+    eCH-0264:checks condition:900f97f0-9f21-555f-be7b-42d42b03c887 ,
+        condition:662ff86d-c3cd-502c-ba54-18a2f257b84b ,
+        condition:6e6b8868-dd21-5fd7-88db-a7b5730a984c ,
+        condition:d95f2885-8c12-5306-92cf-a39df411c0f6 .
 
 inspectionpoint:074d31b5-8bfa-5e7e-9a85-bd773105b5f4 a eCH-0264:InspectionPoint ;
     schema:name "Luftqualität, Sicherstellung der Frischluftzufuhr und Lärm im Stall"@de,
@@ -1419,7 +1495,10 @@ inspectionpoint:074d31b5-8bfa-5e7e-9a85-bd773105b5f4 a eCH-0264:InspectionPoint 
         schema:name "03.30_v1, 04, 08"
     ] ;
     schema:position 10 ;
-    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 .
+    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 ;
+    eCH-0264:checks condition:16e174dd-acf0-5b7a-8051-960a5ab30257 ,
+        condition:541dcdc5-b92c-592e-95b8-35fa6328a22e ,
+        condition:3502cd25-9048-5141-aa23-12bd9eff6ffb .
 
 inspectionpoint:2158186c-e2bd-5a11-b051-8fc46bab506a a eCH-0264:InspectionPoint ;
     schema:name "Versorgung mit Wasser"@de,
@@ -1453,7 +1532,11 @@ inspectionpoint:2158186c-e2bd-5a11-b051-8fc46bab506a a eCH-0264:InspectionPoint 
         schema:name "03.30_v1, 04, 09"
     ] ;
     schema:position 11 ;
-    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 .
+    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 ;
+    eCH-0264:checks condition:c8329ddd-8912-55ea-9700-d9e5d5bfdcea ,
+        condition:198f7f98-fc52-5a85-94ee-859217e98474 ,
+        condition:5e3d92d4-7188-5cd4-a55a-6eb37283cfb7 ,
+        condition:4587c27a-c119-5dac-a5bb-b03420eb96c0 .
 
 inspectionpoint:71198b4e-8139-58b6-b162-1d3f82de9861 a eCH-0264:InspectionPoint ;
     schema:name "Fressbereich im Laufstall"@de,
@@ -1487,7 +1570,10 @@ inspectionpoint:71198b4e-8139-58b6-b162-1d3f82de9861 a eCH-0264:InspectionPoint 
         schema:name "03.30_v1, 04, 10"
     ] ;
     schema:position 12 ;
-    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 .
+    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 ;
+    eCH-0264:checks condition:0cfc74df-e35d-5ab0-83b8-3d1d9a68b319 ,
+        condition:10d8f378-e1ba-5f28-b8aa-8bdca7afd9a0 ,
+        condition:63c26438-c622-5579-a6f5-98353eaceb58 .
 
 inspectionpoint:727ea833-d202-56e7-b113-2046f3ab6c94 a eCH-0264:InspectionPoint ;
     schema:name "Abkalbebucht im Laufstall"@de,
@@ -1503,7 +1589,9 @@ inspectionpoint:727ea833-d202-56e7-b113-2046f3ab6c94 a eCH-0264:InspectionPoint 
         schema:name "03.30_v1, 01, 11"
     ] ;
     schema:position 13 ;
-    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 .
+    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 ;
+    eCH-0264:checks condition:c679f53e-5363-5f2b-aa7e-d537ac656b78 ,
+        condition:b2b7f0e0-b683-588c-8538-fcb993fae623 .
 
 inspectionpoint:7e8d5ffc-990d-56b7-ac55-3223b49c214e a eCH-0264:InspectionPoint ;
     schema:name "Sonstiges"@de,
@@ -1780,7 +1868,13 @@ inspectionpoint:2034aac5-30ab-5543-a3aa-d6add9c15561 a eCH-0264:InspectionPoint 
         schema:name "03.30_v1, 03, 13"
     ] ;
     schema:position 14 ;
-    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 .
+    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 ;
+    eCH-0264:checks condition:76f04a74-b413-55d0-9080-018dc22e5ec8 ,
+        condition:3eb94852-c526-5a01-b4c3-ba5f7348dcea ,
+        condition:75fb14f6-6563-5249-a67a-24ee548e516c ,
+        condition:78d0dcad-feed-5aae-bd64-cdd6eb8acc4b ,
+        condition:80fb8c95-6fc2-57e8-b708-9ecc98eeea81 ,
+        condition:3472fbdc-d8d4-505f-97d5-3cbce915c725 .
 
 inspectionpoint:9123ae07-5542-56ef-a0e1-405feffd7119 a eCH-0264:InspectionPoint ;
     schema:name "Dauernde Haltung im Freien"@de,
@@ -1887,7 +1981,18 @@ inspectionpoint:9123ae07-5542-56ef-a0e1-405feffd7119 a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 ,
         checklist:d03ba333-82db-561a-b0b6-3bbb692129fa ,
         checklist:1260ba09-66b0-5456-b77e-c5325508d05d ,
-        checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece .
+        checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece ;
+    eCH-0264:checks condition:b64361ca-5826-56d1-b2d2-faa93ad42908 ,
+        condition:5f0fbbe6-b9c4-589a-a45e-b30b26203bd6 ,
+        condition:78dbe2f6-f6a5-56fa-95d0-83d0aefa8da2 ,
+        condition:4878a7d3-c9cd-5034-9549-677bdbf5516f ,
+        condition:9878112c-50ca-5516-b0a1-90d7c4d9fa38 ,
+        condition:eb7001c9-fa9b-5721-b970-6a8d67408671 ,
+        condition:0804d0b0-e4aa-57a9-b9ca-72c3bd6c97a4 ,
+        condition:bcc5fd5c-0d3e-5311-a3cc-77b0d3d22948 ,
+        condition:3407b6bd-02e3-5a07-9c95-9bbfa7386619 ,
+        condition:767bc263-cf4c-58c5-8048-31a349092f64 ,
+        condition:5db269ac-8029-5c4b-b7d7-c86d692cdf34 .
 
 inspectionpoint:aa48d652-0d5b-5dbc-8763-cacd5806e876 a eCH-0264:InspectionPoint ;
     schema:name "Bewegung für Yaks und angebunden gehaltene Rinder"@de,
@@ -1921,7 +2026,12 @@ inspectionpoint:aa48d652-0d5b-5dbc-8763-cacd5806e876 a eCH-0264:InspectionPoint 
         schema:name "03.30_v1, 04, 14"
     ] ;
     schema:position 15 ;
-    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 .
+    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 ;
+    eCH-0264:checks condition:8522c14c-23eb-5f79-b4dc-93492641a69e ,
+        condition:f8da5040-aa4e-5be6-a816-f15ad69192c0 ,
+        condition:1f1f8f2a-5630-5efb-9261-45c6be90d2f2 ,
+        condition:b808662c-0218-5c68-8a21-20c1e65d1b81 ,
+        condition:cba78489-55ed-56b7-b4f6-600f3d7bcfe0 .
 
 inspectionpoint:a287a8e0-faa8-55c9-bc5e-9d69f07ba44e a eCH-0264:InspectionPoint ;
     schema:name "Verletzungen und Tierpflege inkl. Klauenpflege und Abkühlung für Wasserbüffel und Yaks"@de,
@@ -1955,7 +2065,18 @@ inspectionpoint:a287a8e0-faa8-55c9-bc5e-9d69f07ba44e a eCH-0264:InspectionPoint 
         schema:name "03.30_v1, 04, 16"
     ] ;
     schema:position 17 ;
-    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 .
+    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 ;
+    eCH-0264:checks condition:5d9bb979-e9af-5e43-9079-413a03e7003f ,
+        condition:c42e8a59-3f41-5ab3-97c7-d6d9a14059d1 ,
+        condition:1ee79cfd-8677-5f23-8855-9c0e1ca45b9d ,
+        condition:eb6ada48-6955-5d28-8591-9ff3472e1602 ,
+        condition:f14b2709-c4c9-5e8d-b6af-1b6458eacc09 ,
+        condition:a3c49ddb-7acf-5813-b196-da35f2fafd20 ,
+        condition:dd3e36aa-59f6-5031-b26f-414927e7a967 ,
+        condition:8b2ebe1a-4457-5b47-80f2-c45584d7ba43 ,
+        condition:191066b7-1cbb-5e0b-9d00-53bf7b8aa5a6 ,
+        condition:ea6f7552-1913-5f1f-8d85-2c67bb6e2e2c ,
+        condition:1dbedca1-2e6d-575f-8443-1f19f0e34080 .
 
 inspectionpoint:e8f71261-755e-53cd-b9ed-4c482552e1df a eCH-0264:InspectionPoint ;
     schema:name "Eingriffe am Tier"@de,
@@ -1989,7 +2110,20 @@ inspectionpoint:e8f71261-755e-53cd-b9ed-4c482552e1df a eCH-0264:InspectionPoint 
         schema:name "03.30_v1, 04, 17"
     ] ;
     schema:position 18 ;
-    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 .
+    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 ;
+    eCH-0264:checks condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a ,
+        condition:a7bd8bf3-6e6f-5d55-a42b-0a91c30ac2fe ,
+        condition:c198b52a-7464-5c86-8f36-4abc14ab1f6f ,
+        condition:7f1841ab-9c9e-5760-8c65-e3c5cafc66d1 ,
+        condition:631b1a51-36a2-5684-ad89-2fde08dc50f5 ,
+        condition:e9420dff-5e4b-55e8-8ca6-3989f4a3eb4a ,
+        condition:1f0733cb-14ab-5693-aaf0-28e7bdd16f1b ,
+        condition:d26ff7b2-39b3-59be-bb57-5a8f808e8995 ,
+        condition:d0dcfa67-5f37-54d3-bcc9-20eec024cc57 ,
+        condition:4cc4277c-e438-5b33-a5d5-0c52cd0c142e ,
+        condition:1c88a6b9-067b-5b28-9047-d6adfd705998 ,
+        condition:2d1d9fe1-df2e-5aec-a3a6-ebb5fd094679 ,
+        condition:5a449fed-1113-508c-a5ac-57d90c6f4995 .
 
 inspectionpoint:2532dc5c-bf60-5ba5-893b-2a1721a750ff a eCH-0264:InspectionPoint ;
     schema:name "Kälberhaltung: Einzelhaltung, Sichtkontakt und Fütterung"@de,
@@ -2005,7 +2139,15 @@ inspectionpoint:2532dc5c-bf60-5ba5-893b-2a1721a750ff a eCH-0264:InspectionPoint 
         schema:name "03.30_v1, 04, 12"
     ] ;
     schema:position 68 ;
-    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 .
+    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 ;
+    eCH-0264:checks condition:1589dd4d-05bd-5344-b156-b7c425b1615d ,
+        condition:ae4d5cbf-c6e0-5144-9146-8ac15f539afc ,
+        condition:317176d2-d28a-5ed8-a065-761333a358b7 ,
+        condition:1b5275e6-0d2b-52ad-9fab-525c0f476c82 ,
+        condition:68e04be3-ae5e-5cf6-897d-954c4ddb96a7 ,
+        condition:f6425196-fad8-5197-8dce-1b4489ec4324 ,
+        condition:8095700a-10ad-5c2e-afc4-a7ecfcf85dbd ,
+        condition:2f93c4c5-232c-5f02-b21b-a5e6e9c1777c .
 
 inspectionpoint:62968401-909c-59a9-b188-73a40e760897 a eCH-0264:InspectionPoint ;
     schema:name "Ausbildung"@de,
@@ -2033,7 +2175,11 @@ inspectionpoint:62968401-909c-59a9-b188-73a40e760897 a eCH-0264:InspectionPoint 
         schema:name "03.31_v1, 13, 01"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 .
+    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 ;
+    eCH-0264:checks condition:a443d246-eee5-53cf-8db0-bc3b97c51e6f ,
+        condition:05155789-9177-5201-8afc-71990846a0cb ,
+        condition:6cb8c3c3-dbaa-5c83-9235-059d4539450e ,
+        condition:c4ce7c66-16a1-5e00-9311-609174b36ad0 .
 
 inspectionpoint:a735c8e6-4b18-5db9-8000-316bf7e2e03a a eCH-0264:InspectionPoint ;
     schema:name "Belegung der Stallungen"@de,
@@ -2061,7 +2207,8 @@ inspectionpoint:a735c8e6-4b18-5db9-8000-316bf7e2e03a a eCH-0264:InspectionPoint 
         schema:name "03.31_v1, 13, 03"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 .
+    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 ;
+    eCH-0264:checks condition:815efa66-0b91-5837-b0a2-df2d0c30431e .
 
 inspectionpoint:e72576c5-947d-5597-8716-f0ba63d65c3e a eCH-0264:InspectionPoint ;
     schema:name "Stall- und Auslaufböden"@de,
@@ -2089,7 +2236,10 @@ inspectionpoint:e72576c5-947d-5597-8716-f0ba63d65c3e a eCH-0264:InspectionPoint 
         schema:name "03.31_v1, 13, 04"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 .
+    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 ;
+    eCH-0264:checks condition:bda0eb14-d57d-5157-a40e-1365782ab959 ,
+        condition:b8eeab8c-7726-52e5-af1e-7c24fbcdf4fa ,
+        condition:eb7001c9-fa9b-5721-b970-6a8d67408671 .
 
 inspectionpoint:e2ab2fed-f233-5cc2-a9ab-5c4a834ef3a4 a eCH-0264:InspectionPoint ;
     schema:name "Liegebereich"@de,
@@ -2117,7 +2267,8 @@ inspectionpoint:e2ab2fed-f233-5cc2-a9ab-5c4a834ef3a4 a eCH-0264:InspectionPoint 
         schema:name "03.31_v1, 13, 05"
     ] ;
     schema:position 7 ;
-    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 .
+    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 ;
+    eCH-0264:checks condition:25560680-9313-58c9-900a-09e8ea70bab8 .
 
 inspectionpoint:ac660431-c0c0-5d71-ae71-7f6e2450c322 a eCH-0264:InspectionPoint ;
     schema:name "Steuervorrichtungen in Ställen und auf Auslaufflächen"@de,
@@ -2145,7 +2296,10 @@ inspectionpoint:ac660431-c0c0-5d71-ae71-7f6e2450c322 a eCH-0264:InspectionPoint 
         schema:name "03.31_v1, 13, 06"
     ] ;
     schema:position 8 ;
-    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 .
+    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 ;
+    eCH-0264:checks condition:9fdcc538-00cb-580f-b16c-dc418837810a ,
+        condition:d66241f6-d928-5bad-a556-940c400a03aa ,
+        condition:fee798d0-0265-56ec-9d33-452826d8dd8a .
 
 inspectionpoint:b9b85443-edc1-52c2-87b0-66da5f811933 a eCH-0264:InspectionPoint ;
     schema:name "Beleuchtung"@de,
@@ -2173,7 +2327,10 @@ inspectionpoint:b9b85443-edc1-52c2-87b0-66da5f811933 a eCH-0264:InspectionPoint 
         schema:name "03.31_v1, 13, 07"
     ] ;
     schema:position 9 ;
-    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 .
+    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 ;
+    eCH-0264:checks condition:900f97f0-9f21-555f-be7b-42d42b03c887 ,
+        condition:662ff86d-c3cd-502c-ba54-18a2f257b84b ,
+        condition:6e6b8868-dd21-5fd7-88db-a7b5730a984c .
 
 inspectionpoint:cdf96278-b220-5fc6-a5f9-cdad7be5043a a eCH-0264:InspectionPoint ;
     schema:name "Luftqualität und Lärm im Stall"@de,
@@ -2201,7 +2358,9 @@ inspectionpoint:cdf96278-b220-5fc6-a5f9-cdad7be5043a a eCH-0264:InspectionPoint 
         schema:name "03.31_v1, 13, 08"
     ] ;
     schema:position 10 ;
-    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 .
+    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 ;
+    eCH-0264:checks condition:16e174dd-acf0-5b7a-8051-960a5ab30257 ,
+        condition:3502cd25-9048-5141-aa23-12bd9eff6ffb .
 
 inspectionpoint:e6ff48f9-2fec-5382-bcc8-537503a27d24 a eCH-0264:InspectionPoint ;
     schema:name "Versorgung mit Futter und Wasser"@de,
@@ -2229,7 +2388,9 @@ inspectionpoint:e6ff48f9-2fec-5382-bcc8-537503a27d24 a eCH-0264:InspectionPoint 
         schema:name "03.31_v1, 13, 09"
     ] ;
     schema:position 11 ;
-    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 .
+    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 ;
+    eCH-0264:checks condition:30c669df-7742-5bda-ad16-402dabb80991 ,
+        condition:369ba4d6-547b-51d4-b885-988bb40ca628 .
 
 inspectionpoint:d2059d05-050b-52bf-b2da-bc37414e6fc6 a eCH-0264:InspectionPoint ;
     schema:name "Einzelhaltung und Sozialkontakt"@de,
@@ -2257,7 +2418,9 @@ inspectionpoint:d2059d05-050b-52bf-b2da-bc37414e6fc6 a eCH-0264:InspectionPoint 
         schema:name "03.31_v1, 13, 10"
     ] ;
     schema:position 12 ;
-    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 .
+    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 ;
+    eCH-0264:checks condition:c1c796f2-53df-5dc3-bafb-501d785a0bdb ,
+        condition:5dd574d5-afe0-5c74-b85a-03a1ee260bc5 .
 
 inspectionpoint:1f3829cd-7427-5766-9653-e34992e341d8 a eCH-0264:InspectionPoint ;
     schema:name "Gruppenhaltung"@de,
@@ -2285,7 +2448,12 @@ inspectionpoint:1f3829cd-7427-5766-9653-e34992e341d8 a eCH-0264:InspectionPoint 
         schema:name "03.31_v1, 13, 11"
     ] ;
     schema:position 13 ;
-    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 .
+    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 ;
+    eCH-0264:checks condition:2482f396-0abe-5049-ae2b-8361603bca7a ,
+        condition:35da1461-f2e2-5a18-a9ca-a90ef796106f ,
+        condition:9393a3c2-8d60-58c4-879e-2ea01428fd1b ,
+        condition:93e430d1-83ef-513c-90ec-689f218724ad ,
+        condition:c1c796f2-53df-5dc3-bafb-501d785a0bdb .
 
 inspectionpoint:0a10b619-0a61-592d-9745-bf4a6e86f59a a eCH-0264:InspectionPoint ;
     schema:name "Anbindehaltung"@de,
@@ -2313,7 +2481,10 @@ inspectionpoint:0a10b619-0a61-592d-9745-bf4a6e86f59a a eCH-0264:InspectionPoint 
         schema:name "03.31_v1, 13, 12"
     ] ;
     schema:position 14 ;
-    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 .
+    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 ;
+    eCH-0264:checks condition:a82ee48e-be2e-588e-b5d9-cab284fe2424 ,
+        condition:c42e8a59-3f41-5ab3-97c7-d6d9a14059d1 ,
+        condition:9393a3c2-8d60-58c4-879e-2ea01428fd1b .
 
 inspectionpoint:c5dfa5ba-dc3e-54c6-a35c-10293e2d3c23 a eCH-0264:InspectionPoint ;
     schema:name "Bewegung"@de,
@@ -2341,7 +2512,17 @@ inspectionpoint:c5dfa5ba-dc3e-54c6-a35c-10293e2d3c23 a eCH-0264:InspectionPoint 
         schema:name "03.31_v1, 13, 13"
     ] ;
     schema:position 15 ;
-    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 .
+    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 ;
+    eCH-0264:checks condition:a8fd8aee-c193-553d-8233-3643e5015a26 ,
+        condition:fee798d0-0265-56ec-9d33-452826d8dd8a ,
+        condition:7286f00b-7ef9-541c-944f-ad09376635d6 ,
+        condition:d4a12cd4-bb55-52fb-94eb-ed80d5c070a9 ,
+        condition:1d7a2c6e-cae5-53f6-8687-da9208677da8 ,
+        condition:822f389d-2570-5f24-8304-a1ace254d644 ,
+        condition:f353c02a-e101-58de-88f4-9e17428c14c2 ,
+        condition:dae42a72-bb0a-54d9-881f-e1d76711badc ,
+        condition:cba78489-55ed-56b7-b4f6-600f3d7bcfe0 ,
+        condition:d799b215-c1f7-5e74-b6d7-138f6d4bec0e .
 
 inspectionpoint:8ed6fe19-a82d-5b82-beb5-6568ac32f7de a eCH-0264:InspectionPoint ;
     schema:name "Dauernde Haltung im Freien"@de,
@@ -2369,7 +2550,16 @@ inspectionpoint:8ed6fe19-a82d-5b82-beb5-6568ac32f7de a eCH-0264:InspectionPoint 
         schema:name "03.31_v1, 13, 14"
     ] ;
     schema:position 16 ;
-    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 .
+    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 ;
+    eCH-0264:checks condition:b64361ca-5826-56d1-b2d2-faa93ad42908 ,
+        condition:5f0fbbe6-b9c4-589a-a45e-b30b26203bd6 ,
+        condition:78dbe2f6-f6a5-56fa-95d0-83d0aefa8da2 ,
+        condition:4878a7d3-c9cd-5034-9549-677bdbf5516f ,
+        condition:9878112c-50ca-5516-b0a1-90d7c4d9fa38 ,
+        condition:eb7001c9-fa9b-5721-b970-6a8d67408671 ,
+        condition:0804d0b0-e4aa-57a9-b9ca-72c3bd6c97a4 ,
+        condition:bcc5fd5c-0d3e-5311-a3cc-77b0d3d22948 ,
+        condition:5db269ac-8029-5c4b-b7d7-c86d692cdf34 .
 
 inspectionpoint:a92beb61-7f9e-58cf-9912-cd3a0373875a a eCH-0264:InspectionPoint ;
     schema:name "Verletzungen und Tierpflege inkl. Hufpflege"@de,
@@ -2397,7 +2587,17 @@ inspectionpoint:a92beb61-7f9e-58cf-9912-cd3a0373875a a eCH-0264:InspectionPoint 
         schema:name "03.31_v1, 13, 15"
     ] ;
     schema:position 17 ;
-    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 .
+    schema:isPartOf checklist:18fe05bd-34cc-54d4-9530-d557464988d0 ;
+    eCH-0264:checks condition:5d9bb979-e9af-5e43-9079-413a03e7003f ,
+        condition:c42e8a59-3f41-5ab3-97c7-d6d9a14059d1 ,
+        condition:1ee79cfd-8677-5f23-8855-9c0e1ca45b9d ,
+        condition:eb6ada48-6955-5d28-8591-9ff3472e1602 ,
+        condition:f14b2709-c4c9-5e8d-b6af-1b6458eacc09 ,
+        condition:e45cc4b3-21e5-5ca3-af4e-85c001fe6220 ,
+        condition:41a3413d-57b2-5af2-845c-493b1649a83a ,
+        condition:a3c49ddb-7acf-5813-b196-da35f2fafd20 ,
+        condition:ea6f7552-1913-5f1f-8d85-2c67bb6e2e2c ,
+        condition:1dbedca1-2e6d-575f-8443-1f19f0e34080 .
 
 inspectionpoint:d4d5078e-e647-5434-8593-c21e639e81d1 a eCH-0264:InspectionPoint ;
     schema:name "Ausbildung"@de,
@@ -2462,7 +2662,10 @@ inspectionpoint:d4d5078e-e647-5434-8593-c21e639e81d1 a eCH-0264:InspectionPoint 
     ] ;
     schema:position 2 ;
     schema:isPartOf checklist:d03ba333-82db-561a-b0b6-3bbb692129fa ,
-        checklist:1260ba09-66b0-5456-b77e-c5325508d05d .
+        checklist:1260ba09-66b0-5456-b77e-c5325508d05d ;
+    eCH-0264:checks condition:a443d246-eee5-53cf-8db0-bc3b97c51e6f ,
+        condition:05155789-9177-5201-8afc-71990846a0cb ,
+        condition:6cb8c3c3-dbaa-5c83-9235-059d4539450e .
 
 inspectionpoint:5117c8c2-c683-5270-8d27-c29a0a943a00 a eCH-0264:InspectionPoint ;
     schema:name "Belegung der Stallungen"@de,
@@ -2496,7 +2699,8 @@ inspectionpoint:5117c8c2-c683-5270-8d27-c29a0a943a00 a eCH-0264:InspectionPoint 
         schema:name "03.32_v1, 24, 03"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:d03ba333-82db-561a-b0b6-3bbb692129fa .
+    schema:isPartOf checklist:d03ba333-82db-561a-b0b6-3bbb692129fa ;
+    eCH-0264:checks condition:815efa66-0b91-5837-b0a2-df2d0c30431e .
 
 inspectionpoint:1e5875da-c162-54a9-8be0-6fb4cd64f6ec a eCH-0264:InspectionPoint ;
     schema:name "Stallböden"@de,
@@ -2561,7 +2765,12 @@ inspectionpoint:1e5875da-c162-54a9-8be0-6fb4cd64f6ec a eCH-0264:InspectionPoint 
     ] ;
     schema:position 6 ;
     schema:isPartOf checklist:d03ba333-82db-561a-b0b6-3bbb692129fa ,
-        checklist:1260ba09-66b0-5456-b77e-c5325508d05d .
+        checklist:1260ba09-66b0-5456-b77e-c5325508d05d ;
+    eCH-0264:checks condition:bda0eb14-d57d-5157-a40e-1365782ab959 ,
+        condition:1c1d5a25-10fb-5240-8523-2c8038a4316d ,
+        condition:2ea8bc0b-9b83-512e-8399-aa9f765363d7 ,
+        condition:ee9ec50e-efaf-5486-871c-f584f6821959 ,
+        condition:bf85c795-091d-5c96-9230-c77e4be24db3 .
 
 inspectionpoint:17e2bd47-4c73-56a0-af05-0053af5fbc3b a eCH-0264:InspectionPoint ;
     schema:name "Steuervorrichtungen in Ställen und auf Auslaufflächen"@de,
@@ -2719,7 +2928,9 @@ inspectionpoint:17e2bd47-4c73-56a0-af05-0053af5fbc3b a eCH-0264:InspectionPoint 
         checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 ,
         checklist:709af2db-7208-5c2b-8812-74d5a047a2e8 ,
         checklist:0d374f06-f8cb-5769-9011-611862d9c1b8 ,
-        checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 .
+        checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 ;
+    eCH-0264:checks condition:9fdcc538-00cb-580f-b16c-dc418837810a ,
+        condition:d66241f6-d928-5bad-a556-940c400a03aa .
 
 inspectionpoint:035460e0-9bd9-5bc8-84fd-7c456f5edbb3 a eCH-0264:InspectionPoint ;
     schema:name "Liegebereich"@de,
@@ -2753,7 +2964,8 @@ inspectionpoint:035460e0-9bd9-5bc8-84fd-7c456f5edbb3 a eCH-0264:InspectionPoint 
         schema:name "03.32_v1, 24, 05"
     ] ;
     schema:position 7 ;
-    schema:isPartOf checklist:d03ba333-82db-561a-b0b6-3bbb692129fa .
+    schema:isPartOf checklist:d03ba333-82db-561a-b0b6-3bbb692129fa ;
+    eCH-0264:checks condition:112cbd3c-caca-5c34-bb30-4d5cdeb5d7d5 .
 
 inspectionpoint:f23d847e-81dd-51dc-963a-1e96435fb171 a eCH-0264:InspectionPoint ;
     schema:name "Luftqualität, Sicherstellung der Frischluftzufuhr und Lärm im Stall"@de,
@@ -2787,7 +2999,10 @@ inspectionpoint:f23d847e-81dd-51dc-963a-1e96435fb171 a eCH-0264:InspectionPoint 
         schema:name "03.32_v1, 24, 08"
     ] ;
     schema:position 10 ;
-    schema:isPartOf checklist:d03ba333-82db-561a-b0b6-3bbb692129fa .
+    schema:isPartOf checklist:d03ba333-82db-561a-b0b6-3bbb692129fa ;
+    eCH-0264:checks condition:16e174dd-acf0-5b7a-8051-960a5ab30257 ,
+        condition:541dcdc5-b92c-592e-95b8-35fa6328a22e ,
+        condition:3502cd25-9048-5141-aa23-12bd9eff6ffb .
 
 inspectionpoint:3eb23e4c-6e29-5131-a39b-f4ecda2330ac a eCH-0264:InspectionPoint ;
     schema:name "Versorgung mit Wasser"@de,
@@ -2852,7 +3067,9 @@ inspectionpoint:3eb23e4c-6e29-5131-a39b-f4ecda2330ac a eCH-0264:InspectionPoint 
     ] ;
     schema:position 11 ;
     schema:isPartOf checklist:d03ba333-82db-561a-b0b6-3bbb692129fa ,
-        checklist:1260ba09-66b0-5456-b77e-c5325508d05d .
+        checklist:1260ba09-66b0-5456-b77e-c5325508d05d ;
+    eCH-0264:checks condition:198f7f98-fc52-5a85-94ee-859217e98474 ,
+        condition:4587c27a-c119-5dac-a5bb-b03420eb96c0 .
 
 inspectionpoint:0a4d79ea-dc99-5f7a-b04b-ad36563c185e a eCH-0264:InspectionPoint ;
     schema:name "Raufutter für Zicklein"@de,
@@ -2868,7 +3085,8 @@ inspectionpoint:0a4d79ea-dc99-5f7a-b04b-ad36563c185e a eCH-0264:InspectionPoint 
         schema:name "03.32_v1, 21, 10"
     ] ;
     schema:position 12 ;
-    schema:isPartOf checklist:d03ba333-82db-561a-b0b6-3bbb692129fa .
+    schema:isPartOf checklist:d03ba333-82db-561a-b0b6-3bbb692129fa ;
+    eCH-0264:checks condition:2c7cfbe6-a823-56ee-9e75-9a60d91b7f99 .
 
 inspectionpoint:2f310c44-2fc5-5751-b46f-460a9683ce1d a eCH-0264:InspectionPoint ;
     schema:name "Einzelhaltung"@de,
@@ -2902,7 +3120,9 @@ inspectionpoint:2f310c44-2fc5-5751-b46f-460a9683ce1d a eCH-0264:InspectionPoint 
         schema:name "03.32_v1, 24, 11"
     ] ;
     schema:position 13 ;
-    schema:isPartOf checklist:d03ba333-82db-561a-b0b6-3bbb692129fa .
+    schema:isPartOf checklist:d03ba333-82db-561a-b0b6-3bbb692129fa ;
+    eCH-0264:checks condition:f846535f-9e78-5db8-887b-b0d5b7df3013 ,
+        condition:1b5275e6-0d2b-52ad-9fab-525c0f476c82 .
 
 inspectionpoint:66ff586a-5e42-579f-9bd1-cc9d15040898 a eCH-0264:InspectionPoint ;
     schema:name "Verletzungen und Tierpflege inkl. Klauenpflege"@de,
@@ -2936,7 +3156,17 @@ inspectionpoint:66ff586a-5e42-579f-9bd1-cc9d15040898 a eCH-0264:InspectionPoint 
         schema:name "03.32_v1, 24, 14"
     ] ;
     schema:position 15 ;
-    schema:isPartOf checklist:d03ba333-82db-561a-b0b6-3bbb692129fa .
+    schema:isPartOf checklist:d03ba333-82db-561a-b0b6-3bbb692129fa ;
+    eCH-0264:checks condition:5d9bb979-e9af-5e43-9079-413a03e7003f ,
+        condition:c42e8a59-3f41-5ab3-97c7-d6d9a14059d1 ,
+        condition:1ee79cfd-8677-5f23-8855-9c0e1ca45b9d ,
+        condition:eb6ada48-6955-5d28-8591-9ff3472e1602 ,
+        condition:f14b2709-c4c9-5e8d-b6af-1b6458eacc09 ,
+        condition:ea6f7552-1913-5f1f-8d85-2c67bb6e2e2c ,
+        condition:1dbedca1-2e6d-575f-8443-1f19f0e34080 ,
+        condition:499b052a-b3f2-52d5-ac5a-101535e6736e ,
+        condition:dd3e36aa-59f6-5031-b26f-414927e7a967 ,
+        condition:a3c49ddb-7acf-5813-b196-da35f2fafd20 .
 
 inspectionpoint:37061aa7-590e-5077-92bc-93738419124a a eCH-0264:InspectionPoint ;
     schema:name "Eingriffe am Tier"@de,
@@ -2970,7 +3200,14 @@ inspectionpoint:37061aa7-590e-5077-92bc-93738419124a a eCH-0264:InspectionPoint 
         schema:name "03.32_v1, 24, 15"
     ] ;
     schema:position 16 ;
-    schema:isPartOf checklist:d03ba333-82db-561a-b0b6-3bbb692129fa .
+    schema:isPartOf checklist:d03ba333-82db-561a-b0b6-3bbb692129fa ;
+    eCH-0264:checks condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a ,
+        condition:a7bd8bf3-6e6f-5d55-a42b-0a91c30ac2fe ,
+        condition:c198b52a-7464-5c86-8f36-4abc14ab1f6f ,
+        condition:7f1841ab-9c9e-5760-8c65-e3c5cafc66d1 ,
+        condition:03e2d2a1-4c53-54d9-8ae8-2524a254ed7b ,
+        condition:1f0733cb-14ab-5693-aaf0-28e7bdd16f1b ,
+        condition:4cc4277c-e438-5b33-a5d5-0c52cd0c142e .
 
 inspectionpoint:56e30d67-c446-54f3-a2cd-0cc74a5ef0e0 a eCH-0264:InspectionPoint ;
     schema:name "Anbindehaltung und Bewegung für angebunden gehaltene Ziegen"@de,
@@ -2998,7 +3235,11 @@ inspectionpoint:56e30d67-c446-54f3-a2cd-0cc74a5ef0e0 a eCH-0264:InspectionPoint 
         schema:name "03.32_v1, 24, 12"
     ] ;
     schema:position 30 ;
-    schema:isPartOf checklist:d03ba333-82db-561a-b0b6-3bbb692129fa .
+    schema:isPartOf checklist:d03ba333-82db-561a-b0b6-3bbb692129fa ;
+    eCH-0264:checks condition:04e69963-8eac-5e3e-9bf9-e640777b7b8b ,
+        condition:1eae2f52-8db4-53b0-ab79-4a10a549de8d ,
+        condition:fd0ec8a0-05a8-5ca5-a3db-41747dce0660 ,
+        condition:cba78489-55ed-56b7-b4f6-600f3d7bcfe0 .
 
 inspectionpoint:0a547e19-e449-5441-96e1-99a47841dd0d a eCH-0264:InspectionPoint ;
     schema:name "Mindestabmessungen"@de,
@@ -3086,7 +3327,8 @@ inspectionpoint:0a547e19-e449-5441-96e1-99a47841dd0d a eCH-0264:InspectionPoint 
     schema:position 4 ;
     schema:isPartOf checklist:1260ba09-66b0-5456-b77e-c5325508d05d ,
         checklist:29a15e5c-f18d-5d20-b91f-0a2e657646b0 ,
-        checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece .
+        checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece ;
+    eCH-0264:checks condition:9393a3c2-8d60-58c4-879e-2ea01428fd1b .
 
 inspectionpoint:99f5fc84-91f8-50ff-b4cc-f72d16f12ed7 a eCH-0264:InspectionPoint ;
     schema:name "Belegung der Stallungen"@de,
@@ -3145,7 +3387,9 @@ inspectionpoint:99f5fc84-91f8-50ff-b4cc-f72d16f12ed7 a eCH-0264:InspectionPoint 
     ] ;
     schema:position 5 ;
     schema:isPartOf checklist:1260ba09-66b0-5456-b77e-c5325508d05d ,
-        checklist:709af2db-7208-5c2b-8812-74d5a047a2e8 .
+        checklist:709af2db-7208-5c2b-8812-74d5a047a2e8 ;
+    eCH-0264:checks condition:815efa66-0b91-5837-b0a2-df2d0c30431e ,
+        condition:e0bcc3f1-b511-53b4-a315-3a856c802ec9 .
 
 inspectionpoint:4d51a880-ba07-5195-8238-b5e026a46ebc a eCH-0264:InspectionPoint ;
     schema:name "Liegebereich"@de,
@@ -3185,7 +3429,8 @@ inspectionpoint:4d51a880-ba07-5195-8238-b5e026a46ebc a eCH-0264:InspectionPoint 
         schema:name "03.33_v1, 35, 05"
     ] ;
     schema:position 7 ;
-    schema:isPartOf checklist:1260ba09-66b0-5456-b77e-c5325508d05d .
+    schema:isPartOf checklist:1260ba09-66b0-5456-b77e-c5325508d05d ;
+    eCH-0264:checks condition:112cbd3c-caca-5c34-bb30-4d5cdeb5d7d5 .
 
 inspectionpoint:a7b64143-c4d5-5aa6-9b57-277fac48a890 a eCH-0264:InspectionPoint ;
     schema:name "Luftqualität, Sicherung der Frischluftzufuhr und Lärm im Stall"@de,
@@ -3225,7 +3470,10 @@ inspectionpoint:a7b64143-c4d5-5aa6-9b57-277fac48a890 a eCH-0264:InspectionPoint 
         schema:name "03.33_v1, 35, 08"
     ] ;
     schema:position 10 ;
-    schema:isPartOf checklist:1260ba09-66b0-5456-b77e-c5325508d05d .
+    schema:isPartOf checklist:1260ba09-66b0-5456-b77e-c5325508d05d ;
+    eCH-0264:checks condition:16e174dd-acf0-5b7a-8051-960a5ab30257 ,
+        condition:541dcdc5-b92c-592e-95b8-35fa6328a22e ,
+        condition:3502cd25-9048-5141-aa23-12bd9eff6ffb .
 
 inspectionpoint:c5511cae-3eac-545c-a043-bd28f124a0db a eCH-0264:InspectionPoint ;
     schema:name "Raufutter für Lämmer"@de,
@@ -3253,7 +3501,8 @@ inspectionpoint:c5511cae-3eac-545c-a043-bd28f124a0db a eCH-0264:InspectionPoint 
         schema:name "03.33_v1, 34, 10"
     ] ;
     schema:position 12 ;
-    schema:isPartOf checklist:1260ba09-66b0-5456-b77e-c5325508d05d .
+    schema:isPartOf checklist:1260ba09-66b0-5456-b77e-c5325508d05d ;
+    eCH-0264:checks condition:2c7cfbe6-a823-56ee-9e75-9a60d91b7f99 .
 
 inspectionpoint:2d0884cb-8160-5e7b-8001-e9ad1ed1f6d0 a eCH-0264:InspectionPoint ;
     schema:name "Einzelhaltung"@de,
@@ -3293,7 +3542,8 @@ inspectionpoint:2d0884cb-8160-5e7b-8001-e9ad1ed1f6d0 a eCH-0264:InspectionPoint 
         schema:name "03.33_v1, 35, 11"
     ] ;
     schema:position 13 ;
-    schema:isPartOf checklist:1260ba09-66b0-5456-b77e-c5325508d05d .
+    schema:isPartOf checklist:1260ba09-66b0-5456-b77e-c5325508d05d ;
+    eCH-0264:checks condition:1b5275e6-0d2b-52ad-9fab-525c0f476c82 .
 
 inspectionpoint:54527651-cf58-5d26-92e0-d707323931bf a eCH-0264:InspectionPoint ;
     schema:name "Verletzungen und Tierpflege inkl. Klauenpflege und Schur"@de,
@@ -3333,7 +3583,20 @@ inspectionpoint:54527651-cf58-5d26-92e0-d707323931bf a eCH-0264:InspectionPoint 
         schema:name "03.33_v1, 35, 13"
     ] ;
     schema:position 15 ;
-    schema:isPartOf checklist:1260ba09-66b0-5456-b77e-c5325508d05d .
+    schema:isPartOf checklist:1260ba09-66b0-5456-b77e-c5325508d05d ;
+    eCH-0264:checks condition:5d9bb979-e9af-5e43-9079-413a03e7003f ,
+        condition:c42e8a59-3f41-5ab3-97c7-d6d9a14059d1 ,
+        condition:1ee79cfd-8677-5f23-8855-9c0e1ca45b9d ,
+        condition:eb6ada48-6955-5d28-8591-9ff3472e1602 ,
+        condition:f14b2709-c4c9-5e8d-b6af-1b6458eacc09 ,
+        condition:ea6f7552-1913-5f1f-8d85-2c67bb6e2e2c ,
+        condition:1dbedca1-2e6d-575f-8443-1f19f0e34080 ,
+        condition:499b052a-b3f2-52d5-ac5a-101535e6736e ,
+        condition:dd3e36aa-59f6-5031-b26f-414927e7a967 ,
+        condition:a3c49ddb-7acf-5813-b196-da35f2fafd20 ,
+        condition:b0e9fad3-9a80-5ada-9e26-cf1f084446e1 ,
+        condition:234804d6-73f1-57e4-b8b8-1ae20606dcca ,
+        condition:326e0970-3e0f-5860-a858-67822a49af9a .
 
 inspectionpoint:458dd080-bcec-5476-ae0e-3aa672233a76 a eCH-0264:InspectionPoint ;
     schema:name "Eingriffe am Tier"@de,
@@ -3373,7 +3636,13 @@ inspectionpoint:458dd080-bcec-5476-ae0e-3aa672233a76 a eCH-0264:InspectionPoint 
         schema:name "03.33_v1, 35, 14"
     ] ;
     schema:position 16 ;
-    schema:isPartOf checklist:1260ba09-66b0-5456-b77e-c5325508d05d .
+    schema:isPartOf checklist:1260ba09-66b0-5456-b77e-c5325508d05d ;
+    eCH-0264:checks condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a ,
+        condition:a7bd8bf3-6e6f-5d55-a42b-0a91c30ac2fe ,
+        condition:c198b52a-7464-5c86-8f36-4abc14ab1f6f ,
+        condition:1bafc65c-756a-5941-9ffd-72dc7ae4c52c ,
+        condition:1f0733cb-14ab-5693-aaf0-28e7bdd16f1b ,
+        condition:4cc4277c-e438-5b33-a5d5-0c52cd0c142e .
 
 inspectionpoint:70d067fa-178e-52b9-82ea-ca33d88075ac a eCH-0264:InspectionPoint ;
     schema:name "Ausbildung"@de,
@@ -3413,7 +3682,10 @@ inspectionpoint:70d067fa-178e-52b9-82ea-ca33d88075ac a eCH-0264:InspectionPoint 
         schema:name "03.34_v1, 45, 01"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:29a15e5c-f18d-5d20-b91f-0a2e657646b0 .
+    schema:isPartOf checklist:29a15e5c-f18d-5d20-b91f-0a2e657646b0 ;
+    eCH-0264:checks condition:a443d246-eee5-53cf-8db0-bc3b97c51e6f ,
+        condition:05155789-9177-5201-8afc-71990846a0cb ,
+        condition:6cb8c3c3-dbaa-5c83-9235-059d4539450e .
 
 inspectionpoint:baa0e978-f96a-5f97-a13d-834615fdf175 a eCH-0264:InspectionPoint ;
     schema:name "Belegung der Stallungen"@de,
@@ -3453,7 +3725,9 @@ inspectionpoint:baa0e978-f96a-5f97-a13d-834615fdf175 a eCH-0264:InspectionPoint 
         schema:name "03.34_v1, 45, 03"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:29a15e5c-f18d-5d20-b91f-0a2e657646b0 .
+    schema:isPartOf checklist:29a15e5c-f18d-5d20-b91f-0a2e657646b0 ;
+    eCH-0264:checks condition:815efa66-0b91-5837-b0a2-df2d0c30431e ,
+        condition:82632082-7299-5966-a6dd-553cefe830ef .
 
 inspectionpoint:6c87760a-6718-5045-b9b1-5e41d3297f45 a eCH-0264:InspectionPoint ;
     schema:name "Stallböden und Liegebereich"@de,
@@ -3493,7 +3767,12 @@ inspectionpoint:6c87760a-6718-5045-b9b1-5e41d3297f45 a eCH-0264:InspectionPoint 
         schema:name "03.34_v1, 45, 04"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:29a15e5c-f18d-5d20-b91f-0a2e657646b0 .
+    schema:isPartOf checklist:29a15e5c-f18d-5d20-b91f-0a2e657646b0 ;
+    eCH-0264:checks condition:bda0eb14-d57d-5157-a40e-1365782ab959 ,
+        condition:1c1d5a25-10fb-5240-8523-2c8038a4316d ,
+        condition:2ea8bc0b-9b83-512e-8399-aa9f765363d7 ,
+        condition:b7740878-68a6-5954-89a2-f5978f24d206 ,
+        condition:dac762db-f1b7-5ab7-94a1-e5c058f560fd .
 
 inspectionpoint:b8bfce9e-8db2-591d-995b-311e6f1f71a8 a eCH-0264:InspectionPoint ;
     schema:name "Luftqualität, Sicherheit der Frischluftzufuhr und Lärm im Stall"@de,
@@ -3533,7 +3812,10 @@ inspectionpoint:b8bfce9e-8db2-591d-995b-311e6f1f71a8 a eCH-0264:InspectionPoint 
         schema:name "03.34_v1, 45, 07"
     ] ;
     schema:position 9 ;
-    schema:isPartOf checklist:29a15e5c-f18d-5d20-b91f-0a2e657646b0 .
+    schema:isPartOf checklist:29a15e5c-f18d-5d20-b91f-0a2e657646b0 ;
+    eCH-0264:checks condition:16e174dd-acf0-5b7a-8051-960a5ab30257 ,
+        condition:541dcdc5-b92c-592e-95b8-35fa6328a22e ,
+        condition:3502cd25-9048-5141-aa23-12bd9eff6ffb .
 
 inspectionpoint:9149a109-9dc1-5e3b-948a-a571893bcb3d a eCH-0264:InspectionPoint ;
     schema:name "Stalltemperatur"@de,
@@ -3573,7 +3855,13 @@ inspectionpoint:9149a109-9dc1-5e3b-948a-a571893bcb3d a eCH-0264:InspectionPoint 
         schema:name "03.34_v1, 45, 08"
     ] ;
     schema:position 10 ;
-    schema:isPartOf checklist:29a15e5c-f18d-5d20-b91f-0a2e657646b0 .
+    schema:isPartOf checklist:29a15e5c-f18d-5d20-b91f-0a2e657646b0 ;
+    eCH-0264:checks condition:16e174dd-acf0-5b7a-8051-960a5ab30257 ,
+        condition:8c0358fc-1572-5b66-827c-ac8ec0bcc080 ,
+        condition:ee8c41b3-6c28-5742-babf-19bffc351249 ,
+        condition:7bf7e93f-41ef-5521-951f-f3d9fc42a97c ,
+        condition:47f263c3-245e-51ea-b7dc-1ad8757416dd ,
+        condition:0cbb00e9-9e1d-5416-9b79-d13249a161bc .
 
 inspectionpoint:841cd6ad-7577-51b8-b8ef-68892a951be7 a eCH-0264:InspectionPoint ;
     schema:name "Versorgung mit Wasser"@de,
@@ -3613,7 +3901,10 @@ inspectionpoint:841cd6ad-7577-51b8-b8ef-68892a951be7 a eCH-0264:InspectionPoint 
         schema:name "03.34_v1, 45, 09"
     ] ;
     schema:position 11 ;
-    schema:isPartOf checklist:29a15e5c-f18d-5d20-b91f-0a2e657646b0 .
+    schema:isPartOf checklist:29a15e5c-f18d-5d20-b91f-0a2e657646b0 ;
+    eCH-0264:checks condition:b714577e-9028-5563-8dc1-b40d5e8937bb ,
+        condition:4edc932b-716d-56bc-8bd5-e90c6f0500b5 ,
+        condition:369ba4d6-547b-51d4-b885-988bb40ca628 .
 
 inspectionpoint:8d14a07d-277a-5cde-afae-b77d343fd848 a eCH-0264:InspectionPoint ;
     schema:name "Beschäftigung, Einstreu und Nestbaumaterial"@de,
@@ -3653,7 +3944,13 @@ inspectionpoint:8d14a07d-277a-5cde-afae-b77d343fd848 a eCH-0264:InspectionPoint 
         schema:name "03.34_v1, 45, 10"
     ] ;
     schema:position 12 ;
-    schema:isPartOf checklist:29a15e5c-f18d-5d20-b91f-0a2e657646b0 .
+    schema:isPartOf checklist:29a15e5c-f18d-5d20-b91f-0a2e657646b0 ;
+    eCH-0264:checks condition:65aeb0d7-41c9-574f-ba7a-66475c019540 ,
+        condition:fafc5edd-3212-57f8-a2e6-5df63a7e4acf ,
+        condition:3ec48358-b989-5789-a0cd-01e0f05daa5a ,
+        condition:e1d9f119-843f-55a9-9eb1-e5c4567e92e1 ,
+        condition:60579324-9d24-513c-a05a-4ab20c9f720c ,
+        condition:5029284b-bfbe-5752-9b3f-573e3ffd1898 .
 
 inspectionpoint:ffc47cf7-8caa-5fb0-b024-f83be1b96788 a eCH-0264:InspectionPoint ;
     schema:name "Einzelhaltung"@de,
@@ -3693,7 +3990,12 @@ inspectionpoint:ffc47cf7-8caa-5fb0-b024-f83be1b96788 a eCH-0264:InspectionPoint 
         schema:name "03.34_v1, 45, 11"
     ] ;
     schema:position 13 ;
-    schema:isPartOf checklist:29a15e5c-f18d-5d20-b91f-0a2e657646b0 .
+    schema:isPartOf checklist:29a15e5c-f18d-5d20-b91f-0a2e657646b0 ;
+    eCH-0264:checks condition:ea8b91cc-f90f-5bbd-b409-b83fa9172415 ,
+        condition:a8c5f9f8-0e93-56fb-8d9c-cda1a6d6320e ,
+        condition:c61bbf78-1d60-58e2-9aa1-1478d96c03e3 ,
+        condition:9586a416-e3c8-5e98-ade4-f07f3096f22f ,
+        condition:941d54b0-0bde-5408-a4c2-765444eba718 .
 
 inspectionpoint:0dcd8c61-1b4c-57e6-9496-8d29a2e12cb7 a eCH-0264:InspectionPoint ;
     schema:name "Dauernde Haltung im Freien"@de,
@@ -3733,7 +4035,17 @@ inspectionpoint:0dcd8c61-1b4c-57e6-9496-8d29a2e12cb7 a eCH-0264:InspectionPoint 
         schema:name "03.34_v1, 45, 12"
     ] ;
     schema:position 14 ;
-    schema:isPartOf checklist:29a15e5c-f18d-5d20-b91f-0a2e657646b0 .
+    schema:isPartOf checklist:29a15e5c-f18d-5d20-b91f-0a2e657646b0 ;
+    eCH-0264:checks condition:b64361ca-5826-56d1-b2d2-faa93ad42908 ,
+        condition:5f0fbbe6-b9c4-589a-a45e-b30b26203bd6 ,
+        condition:9393a3c2-8d60-58c4-879e-2ea01428fd1b ,
+        condition:5387ff99-bd0d-5115-b2b6-e958729a06ac ,
+        condition:0c781f6b-52e8-54dc-876c-6abc6d1534d5 ,
+        condition:9878112c-50ca-5516-b0a1-90d7c4d9fa38 ,
+        condition:b714577e-9028-5563-8dc1-b40d5e8937bb ,
+        condition:eb7001c9-fa9b-5721-b970-6a8d67408671 ,
+        condition:0804d0b0-e4aa-57a9-b9ca-72c3bd6c97a4 ,
+        condition:bcc5fd5c-0d3e-5311-a3cc-77b0d3d22948 .
 
 inspectionpoint:cb3551de-51d2-53aa-88bd-05d092acca64 a eCH-0264:InspectionPoint ;
     schema:name "Verletzungen und Tierpflege inkl. Klauenpflege"@de,
@@ -3773,7 +4085,15 @@ inspectionpoint:cb3551de-51d2-53aa-88bd-05d092acca64 a eCH-0264:InspectionPoint 
         schema:name "03.34_v1, 45, 13"
     ] ;
     schema:position 15 ;
-    schema:isPartOf checklist:29a15e5c-f18d-5d20-b91f-0a2e657646b0 .
+    schema:isPartOf checklist:29a15e5c-f18d-5d20-b91f-0a2e657646b0 ;
+    eCH-0264:checks condition:5d9bb979-e9af-5e43-9079-413a03e7003f ,
+        condition:c42e8a59-3f41-5ab3-97c7-d6d9a14059d1 ,
+        condition:1ee79cfd-8677-5f23-8855-9c0e1ca45b9d ,
+        condition:eb6ada48-6955-5d28-8591-9ff3472e1602 ,
+        condition:f14b2709-c4c9-5e8d-b6af-1b6458eacc09 ,
+        condition:ea6f7552-1913-5f1f-8d85-2c67bb6e2e2c ,
+        condition:1dbedca1-2e6d-575f-8443-1f19f0e34080 ,
+        condition:a3c49ddb-7acf-5813-b196-da35f2fafd20 .
 
 inspectionpoint:de1c7e13-4882-5a7c-a74c-caafe9f4b21e a eCH-0264:InspectionPoint ;
     schema:name "Eingriffe am Tier"@de,
@@ -3813,7 +4133,14 @@ inspectionpoint:de1c7e13-4882-5a7c-a74c-caafe9f4b21e a eCH-0264:InspectionPoint 
         schema:name "03.34_v1, 45, 14"
     ] ;
     schema:position 16 ;
-    schema:isPartOf checklist:29a15e5c-f18d-5d20-b91f-0a2e657646b0 .
+    schema:isPartOf checklist:29a15e5c-f18d-5d20-b91f-0a2e657646b0 ;
+    eCH-0264:checks condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a ,
+        condition:a7bd8bf3-6e6f-5d55-a42b-0a91c30ac2fe ,
+        condition:c198b52a-7464-5c86-8f36-4abc14ab1f6f ,
+        condition:2dd2dfc3-1c1c-566e-acae-938cab86d0f9 ,
+        condition:56560a6c-0959-51d7-8a22-820247996368 ,
+        condition:a9eac75d-27da-54c2-b50a-a0faba871bf1 ,
+        condition:925e76f0-0dd1-5e6a-9d01-bfa996a49cc9 .
 
 inspectionpoint:54bddf4f-34a9-5b4c-af3d-8bfb836ad6fd a eCH-0264:InspectionPoint ;
     schema:name "Ausbildung"@de,
@@ -3852,7 +4179,12 @@ inspectionpoint:54bddf4f-34a9-5b4c-af3d-8bfb836ad6fd a eCH-0264:InspectionPoint 
     ] ;
     schema:position 2 ;
     schema:isPartOf checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 ,
-        checklist:0d374f06-f8cb-5769-9011-611862d9c1b8 .
+        checklist:0d374f06-f8cb-5769-9011-611862d9c1b8 ;
+    eCH-0264:checks condition:13f2d746-b8dd-593f-b6ba-607855ecf21f ,
+        condition:a443d246-eee5-53cf-8db0-bc3b97c51e6f ,
+        condition:6cb8c3c3-dbaa-5c83-9235-059d4539450e ,
+        condition:813c3aae-0e23-51be-b463-0b65e3c19049 ,
+        condition:13c80d2b-553d-52f4-934a-bb16f5e9c716 .
 
 inspectionpoint:240acb73-c02c-5409-8a36-7c58e8ad61c4 a eCH-0264:InspectionPoint ;
     schema:name "Belegung der Gehege"@de,
@@ -3880,7 +4212,11 @@ inspectionpoint:240acb73-c02c-5409-8a36-7c58e8ad61c4 a eCH-0264:InspectionPoint 
         schema:name "03.35_v1, 53, 03"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 .
+    schema:isPartOf checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 ;
+    eCH-0264:checks condition:815efa66-0b91-5837-b0a2-df2d0c30431e ,
+        condition:1c9c0552-8ca2-5d1a-981d-9e2989dc514f ,
+        condition:279994ae-2606-5f8b-84cb-441f00470ad6 ,
+        condition:334190d3-eee3-5e72-88d1-002a9280ceb2 .
 
 inspectionpoint:64689def-219e-53e4-b17d-30eca3aff622 a eCH-0264:InspectionPoint ;
     schema:name "Böden, erhöhte Flächen und Einstreu"@de,
@@ -3908,7 +4244,13 @@ inspectionpoint:64689def-219e-53e4-b17d-30eca3aff622 a eCH-0264:InspectionPoint 
         schema:name "03.35_v1, 53, 04"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 .
+    schema:isPartOf checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 ;
+    eCH-0264:checks condition:1c1d5a25-10fb-5240-8523-2c8038a4316d ,
+        condition:bda0eb14-d57d-5157-a40e-1365782ab959 ,
+        condition:aca40162-4bd7-574f-b116-4d5a80c20f96 ,
+        condition:d87f93ff-a5eb-5706-b8ad-185d9f6ed5e3 ,
+        condition:b7740878-68a6-5954-89a2-f5978f24d206 ,
+        condition:b8eeab8c-7726-52e5-af1e-7c24fbcdf4fa .
 
 inspectionpoint:453a5e21-53d5-5571-a214-523d95c43b85 a eCH-0264:InspectionPoint ;
     schema:name "Rückzugsmöglichkeiten"@de,
@@ -3924,7 +4266,9 @@ inspectionpoint:453a5e21-53d5-5571-a214-523d95c43b85 a eCH-0264:InspectionPoint 
         schema:name "03.35_v1, 51, 05"
     ] ;
     schema:position 7 ;
-    schema:isPartOf checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 .
+    schema:isPartOf checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 ;
+    eCH-0264:checks condition:9fdcc538-00cb-580f-b16c-dc418837810a ,
+        condition:d66241f6-d928-5bad-a556-940c400a03aa .
 
 inspectionpoint:4fbe2a4f-7175-51b1-9493-9efe46389ece a eCH-0264:InspectionPoint ;
     schema:name "Nester"@de,
@@ -3940,7 +4284,10 @@ inspectionpoint:4fbe2a4f-7175-51b1-9493-9efe46389ece a eCH-0264:InspectionPoint 
         schema:name "03.35_v1, 51, 06"
     ] ;
     schema:position 8 ;
-    schema:isPartOf checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 .
+    schema:isPartOf checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 ;
+    eCH-0264:checks condition:a39be21d-e80e-526c-8ad6-e39b5131e2fa ,
+        condition:94bb79d3-0909-5714-be2f-7f17f757e14c ,
+        condition:5e41f6ea-fe61-5fa1-aae8-54de9639beb4 .
 
 inspectionpoint:9be9f7b7-82da-53c1-b857-34aa2003d7a6 a eCH-0264:InspectionPoint ;
     schema:name "Luftqualität, Sicherstellung der Frischluftzufuhr und Lärm im Stall"@de,
@@ -3985,7 +4332,10 @@ inspectionpoint:9be9f7b7-82da-53c1-b857-34aa2003d7a6 a eCH-0264:InspectionPoint 
     ] ;
     schema:position 10 ;
     schema:isPartOf checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 ,
-        checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece .
+        checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece ;
+    eCH-0264:checks condition:16e174dd-acf0-5b7a-8051-960a5ab30257 ,
+        condition:541dcdc5-b92c-592e-95b8-35fa6328a22e ,
+        condition:3502cd25-9048-5141-aa23-12bd9eff6ffb .
 
 inspectionpoint:f3151a18-6cb5-5cd7-9bae-2e3138b00500 a eCH-0264:InspectionPoint ;
     schema:name "Versorgung mit Futter und Wasser, Beschäftigung"@de,
@@ -4013,7 +4363,11 @@ inspectionpoint:f3151a18-6cb5-5cd7-9bae-2e3138b00500 a eCH-0264:InspectionPoint 
         schema:name "03.35_v1, 53, 10"
     ] ;
     schema:position 12 ;
-    schema:isPartOf checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 .
+    schema:isPartOf checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 ;
+    eCH-0264:checks condition:8744a03b-8dc7-5680-9b8d-96c96304a3e4 ,
+        condition:0de73e06-bfab-590c-82e7-36dc54d74b87 ,
+        condition:369ba4d6-547b-51d4-b885-988bb40ca628 ,
+        condition:f14b2709-c4c9-5e8d-b6af-1b6458eacc09 .
 
 inspectionpoint:1fd8de43-85f9-5838-a159-795fcfdac6bf a eCH-0264:InspectionPoint ;
     schema:name "Einzelhaltung"@de,
@@ -4041,7 +4395,9 @@ inspectionpoint:1fd8de43-85f9-5838-a159-795fcfdac6bf a eCH-0264:InspectionPoint 
         schema:name "03.35_v1, 53, 11"
     ] ;
     schema:position 13 ;
-    schema:isPartOf checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 .
+    schema:isPartOf checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 ;
+    eCH-0264:checks condition:45ffaed3-b106-5555-8a55-25c8196d9718 ,
+        condition:811ecef3-4605-56a2-9a26-aabfd1f6dbc4 .
 
 inspectionpoint:882ed53a-1c60-539d-b86b-4094bef325f6 a eCH-0264:InspectionPoint ;
     schema:name "Verletzungen und Tierpflege"@de,
@@ -4069,7 +4425,13 @@ inspectionpoint:882ed53a-1c60-539d-b86b-4094bef325f6 a eCH-0264:InspectionPoint 
         schema:name "03.35_v1, 53, 12"
     ] ;
     schema:position 14 ;
-    schema:isPartOf checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 .
+    schema:isPartOf checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 ;
+    eCH-0264:checks condition:5d9bb979-e9af-5e43-9079-413a03e7003f ,
+        condition:eb6ada48-6955-5d28-8591-9ff3472e1602 ,
+        condition:1ee79cfd-8677-5f23-8855-9c0e1ca45b9d ,
+        condition:f14b2709-c4c9-5e8d-b6af-1b6458eacc09 ,
+        condition:a3c49ddb-7acf-5813-b196-da35f2fafd20 ,
+        condition:ea6f7552-1913-5f1f-8d85-2c67bb6e2e2c .
 
 inspectionpoint:eaf140da-7cc6-58a0-92f8-5ff4533b8b45 a eCH-0264:InspectionPoint ;
     schema:name "Mindestabmessungen"@de,
@@ -4091,7 +4453,14 @@ inspectionpoint:eaf140da-7cc6-58a0-92f8-5ff4533b8b45 a eCH-0264:InspectionPoint 
         schema:name "03.35_v1, 53, 02"
     ] ;
     schema:position 19 ;
-    schema:isPartOf checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 .
+    schema:isPartOf checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 ;
+    eCH-0264:checks condition:9393a3c2-8d60-58c4-879e-2ea01428fd1b ,
+        condition:1c9c0552-8ca2-5d1a-981d-9e2989dc514f ,
+        condition:279994ae-2606-5f8b-84cb-441f00470ad6 ,
+        condition:aca40162-4bd7-574f-b116-4d5a80c20f96 ,
+        condition:bbfafcee-62d0-591f-982c-9e88e61220f5 ,
+        condition:334190d3-eee3-5e72-88d1-002a9280ceb2 ,
+        condition:5e41f6ea-fe61-5fa1-aae8-54de9639beb4 .
 
 inspectionpoint:d15b8e00-dd01-5eb5-bc15-287a2274c96b a eCH-0264:InspectionPoint ;
     schema:name "Rückzugsmöglichkeiten"@de,
@@ -4113,7 +4482,11 @@ inspectionpoint:d15b8e00-dd01-5eb5-bc15-287a2274c96b a eCH-0264:InspectionPoint 
         schema:name "03.35_v1, 53, 05"
     ] ;
     schema:position 22 ;
-    schema:isPartOf checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 .
+    schema:isPartOf checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 ;
+    eCH-0264:checks condition:0f27dbc7-4245-55af-9af3-3d5d7331d881 ,
+        condition:245e9d6a-d056-53b2-9931-52c87cecde36 ,
+        condition:af956c13-1138-5cd4-9631-d32a9f3a60af ,
+        condition:7599b8a0-2f81-531e-92be-455be56f5c41 .
 
 inspectionpoint:fdfc1aa1-2dac-502d-8354-b376e037ebb7 a eCH-0264:InspectionPoint ;
     schema:name "Ausbildung"@de,
@@ -4141,7 +4514,11 @@ inspectionpoint:fdfc1aa1-2dac-502d-8354-b376e037ebb7 a eCH-0264:InspectionPoint 
         schema:name "03.36_v1, 63, 01"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:709af2db-7208-5c2b-8812-74d5a047a2e8 .
+    schema:isPartOf checklist:709af2db-7208-5c2b-8812-74d5a047a2e8 ;
+    eCH-0264:checks condition:13f2d746-b8dd-593f-b6ba-607855ecf21f ,
+        condition:a443d246-eee5-53cf-8db0-bc3b97c51e6f ,
+        condition:6cb8c3c3-dbaa-5c83-9235-059d4539450e ,
+        condition:13c80d2b-553d-52f4-934a-bb16f5e9c716 .
 
 inspectionpoint:52a14ff4-7ce4-5ebc-884b-d00356288802 a eCH-0264:InspectionPoint ;
     schema:name "Mindestabmessungen"@de,
@@ -4169,7 +4546,17 @@ inspectionpoint:52a14ff4-7ce4-5ebc-884b-d00356288802 a eCH-0264:InspectionPoint 
         schema:name "03.36_v1, 63, 02"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:709af2db-7208-5c2b-8812-74d5a047a2e8 .
+    schema:isPartOf checklist:709af2db-7208-5c2b-8812-74d5a047a2e8 ;
+    eCH-0264:checks condition:9393a3c2-8d60-58c4-879e-2ea01428fd1b ,
+        condition:2f1185d8-1b75-51e2-8b9a-2f4140e96b80 ,
+        condition:1daacbeb-5912-5e77-b821-1c88d9303a1f ,
+        condition:6ac36a18-ea8b-57c5-a776-5e7f98e2f2d3 ,
+        condition:271ec5f1-ae97-5816-87da-bd29295e1c9f ,
+        condition:c7d67308-c67c-50ae-92f9-fcd288364278 ,
+        condition:a2e7614d-6875-50f9-99f3-716b75130aeb ,
+        condition:a1e5ba4b-fa1d-5894-aeb5-58413200e108 ,
+        condition:df133b10-ec4c-5a8b-b91a-86e022c11432 ,
+        condition:e0bcc3f1-b511-53b4-a315-3a856c802ec9 .
 
 inspectionpoint:92ebc290-08bb-55f7-af78-ba51b57ae805 a eCH-0264:InspectionPoint ;
     schema:name "Böden und Einstreu"@de,
@@ -4197,7 +4584,16 @@ inspectionpoint:92ebc290-08bb-55f7-af78-ba51b57ae805 a eCH-0264:InspectionPoint 
         schema:name "03.36_v1, 63, 04"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:709af2db-7208-5c2b-8812-74d5a047a2e8 .
+    schema:isPartOf checklist:709af2db-7208-5c2b-8812-74d5a047a2e8 ;
+    eCH-0264:checks condition:90d18e27-df17-5585-955a-50eb3668c02e ,
+        condition:1c1d5a25-10fb-5240-8523-2c8038a4316d ,
+        condition:c53def71-247e-5da9-a51d-dd21593cd4d0 ,
+        condition:134cc9b2-0e9c-5d93-ba75-bd51ddca1f8f ,
+        condition:2ea8bc0b-9b83-512e-8399-aa9f765363d7 ,
+        condition:a2e7614d-6875-50f9-99f3-716b75130aeb ,
+        condition:a1e5ba4b-fa1d-5894-aeb5-58413200e108 ,
+        condition:df133b10-ec4c-5a8b-b91a-86e022c11432 ,
+        condition:19da2f65-44e9-5936-8c76-56c463343c75 .
 
 inspectionpoint:31b2d75c-00e0-5e39-9b0b-e318940a8e80 a eCH-0264:InspectionPoint ;
     schema:name "Sitzstangen"@de,
@@ -4225,7 +4621,10 @@ inspectionpoint:31b2d75c-00e0-5e39-9b0b-e318940a8e80 a eCH-0264:InspectionPoint 
         schema:name "03.36_v1, 63, 05"
     ] ;
     schema:position 7 ;
-    schema:isPartOf checklist:709af2db-7208-5c2b-8812-74d5a047a2e8 .
+    schema:isPartOf checklist:709af2db-7208-5c2b-8812-74d5a047a2e8 ;
+    eCH-0264:checks condition:49778f8e-85f4-5494-afb0-8f12e925ceeb ,
+        condition:3ce65f79-2951-526f-b18d-89469d89fdd9 ,
+        condition:271ec5f1-ae97-5816-87da-bd29295e1c9f .
 
 inspectionpoint:88ddcfd2-0e94-53d5-afaf-06282126b7f1 a eCH-0264:InspectionPoint ;
     schema:name "Nester"@de,
@@ -4241,7 +4640,10 @@ inspectionpoint:88ddcfd2-0e94-53d5-afaf-06282126b7f1 a eCH-0264:InspectionPoint 
         schema:name "03.36_v1, 61, 06"
     ] ;
     schema:position 8 ;
-    schema:isPartOf checklist:709af2db-7208-5c2b-8812-74d5a047a2e8 .
+    schema:isPartOf checklist:709af2db-7208-5c2b-8812-74d5a047a2e8 ;
+    eCH-0264:checks condition:3f58b8be-e052-5c3d-8b22-20cecb433b99 ,
+        condition:b2ae1c50-d040-5dee-b4b5-ae2e9481c687 ,
+        condition:558c4361-88a8-5697-8b02-6bf2f2d70bf3 .
 
 inspectionpoint:5e5b279b-e9a7-5595-a992-4fb6a39fd17f a eCH-0264:InspectionPoint ;
     schema:name "Beleuchtung"@de,
@@ -4269,7 +4671,13 @@ inspectionpoint:5e5b279b-e9a7-5595-a992-4fb6a39fd17f a eCH-0264:InspectionPoint 
         schema:name "03.36_v1, 63, 08"
     ] ;
     schema:position 10 ;
-    schema:isPartOf checklist:709af2db-7208-5c2b-8812-74d5a047a2e8 .
+    schema:isPartOf checklist:709af2db-7208-5c2b-8812-74d5a047a2e8 ;
+    eCH-0264:checks condition:77108076-01f1-529c-b49a-194f01b2f43a ,
+        condition:57b7e73e-a66a-5301-9a64-2b249dcec7ba ,
+        condition:f5914b2d-c828-560a-9f22-7c0489e4e7b5 ,
+        condition:6e6b8868-dd21-5fd7-88db-a7b5730a984c ,
+        condition:d95f2885-8c12-5306-92cf-a39df411c0f6 ,
+        condition:b7f2537b-660c-576f-9efe-5471deb27ffa .
 
 inspectionpoint:18b8384c-0e36-51a3-b852-76b95e43e8f3 a eCH-0264:InspectionPoint ;
     schema:name "Versorgung mit Futter und Wasser"@de,
@@ -4310,7 +4718,10 @@ inspectionpoint:18b8384c-0e36-51a3-b852-76b95e43e8f3 a eCH-0264:InspectionPoint 
     ] ;
     schema:position 10 ;
     schema:isPartOf checklist:709af2db-7208-5c2b-8812-74d5a047a2e8 ,
-        checklist:0d374f06-f8cb-5769-9011-611862d9c1b8 .
+        checklist:0d374f06-f8cb-5769-9011-611862d9c1b8 ;
+    eCH-0264:checks condition:2f1185d8-1b75-51e2-8b9a-2f4140e96b80 ,
+        condition:aefeae78-55be-580d-969e-214bfd7f69e7 ,
+        condition:369ba4d6-547b-51d4-b885-988bb40ca628 .
 
 inspectionpoint:4e1b1d17-28fe-5856-8e8b-b6cb7dc33731 a eCH-0264:InspectionPoint ;
     schema:name "Luftqualität, Sicherung der Frischluftzufuhr und Lärm im Stall"@de,
@@ -4338,7 +4749,10 @@ inspectionpoint:4e1b1d17-28fe-5856-8e8b-b6cb7dc33731 a eCH-0264:InspectionPoint 
         schema:name "03.36_v1, 63, 09"
     ] ;
     schema:position 11 ;
-    schema:isPartOf checklist:709af2db-7208-5c2b-8812-74d5a047a2e8 .
+    schema:isPartOf checklist:709af2db-7208-5c2b-8812-74d5a047a2e8 ;
+    eCH-0264:checks condition:16e174dd-acf0-5b7a-8051-960a5ab30257 ,
+        condition:541dcdc5-b92c-592e-95b8-35fa6328a22e ,
+        condition:3502cd25-9048-5141-aa23-12bd9eff6ffb .
 
 inspectionpoint:beb0ca2d-725b-58e8-8db9-94f92d7431a1 a eCH-0264:InspectionPoint ;
     schema:name "Eingriffe am Tier"@de,
@@ -4377,7 +4791,15 @@ inspectionpoint:beb0ca2d-725b-58e8-8db9-94f92d7431a1 a eCH-0264:InspectionPoint 
     ] ;
     schema:position 12 ;
     schema:isPartOf checklist:709af2db-7208-5c2b-8812-74d5a047a2e8 ,
-        checklist:0d374f06-f8cb-5769-9011-611862d9c1b8 .
+        checklist:0d374f06-f8cb-5769-9011-611862d9c1b8 ;
+    eCH-0264:checks condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a ,
+        condition:0ca530bf-ba20-5ea3-a55e-82e0f48c52db ,
+        condition:7c0e60f3-d45e-59ba-b496-3fa559d3c0d3 ,
+        condition:8d4cf4c2-2e03-5978-a5ec-982de7efb747 ,
+        condition:71a031c7-ed33-5e38-863a-f1317dfde3d0 ,
+        condition:e5be1f65-322e-5879-9797-b67cdb4973b1 ,
+        condition:ccd882d2-fc9a-598b-bc8f-f313f20956d1 ,
+        condition:684dcf9e-ca61-5579-935d-843b6e3efe96 .
 
 inspectionpoint:afc41d0a-b741-53c3-a678-4b641bfd63df a eCH-0264:InspectionPoint ;
     schema:name "Verletzungen und Tierpflege"@de,
@@ -4405,7 +4827,13 @@ inspectionpoint:afc41d0a-b741-53c3-a678-4b641bfd63df a eCH-0264:InspectionPoint 
         schema:name "03.36_v1, 63, 11"
     ] ;
     schema:position 13 ;
-    schema:isPartOf checklist:709af2db-7208-5c2b-8812-74d5a047a2e8 .
+    schema:isPartOf checklist:709af2db-7208-5c2b-8812-74d5a047a2e8 ;
+    eCH-0264:checks condition:5d9bb979-e9af-5e43-9079-413a03e7003f ,
+        condition:1ee79cfd-8677-5f23-8855-9c0e1ca45b9d ,
+        condition:f14b2709-c4c9-5e8d-b6af-1b6458eacc09 ,
+        condition:5a3ac03b-7cbb-59aa-9e16-2165e92ba04c ,
+        condition:33ee98eb-a5b1-5919-b235-acc4a1b183b6 ,
+        condition:ea6f7552-1913-5f1f-8d85-2c67bb6e2e2c .
 
 inspectionpoint:71fd21fd-eca6-58a9-8bf4-c8a2ef85ae14 a eCH-0264:InspectionPoint ;
     schema:name "Mindestabmessungen"@de,
@@ -4427,7 +4855,15 @@ inspectionpoint:71fd21fd-eca6-58a9-8bf4-c8a2ef85ae14 a eCH-0264:InspectionPoint 
         schema:name "03.37_v1, 72, 02"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:0d374f06-f8cb-5769-9011-611862d9c1b8 .
+    schema:isPartOf checklist:0d374f06-f8cb-5769-9011-611862d9c1b8 ;
+    eCH-0264:checks condition:9393a3c2-8d60-58c4-879e-2ea01428fd1b ,
+        condition:2f1185d8-1b75-51e2-8b9a-2f4140e96b80 ,
+        condition:a2e7614d-6875-50f9-99f3-716b75130aeb ,
+        condition:a1e5ba4b-fa1d-5894-aeb5-58413200e108 ,
+        condition:df133b10-ec4c-5a8b-b91a-86e022c11432 ,
+        condition:7781aa5e-d001-5ced-bec1-f6d3af49cf91 ,
+        condition:d7357508-4d47-5e8a-b74b-d045b9ef2539 ,
+        condition:d2e92a33-eb4e-5d5b-8731-10475f474ac7 .
 
 inspectionpoint:ac420270-078d-5ca6-a323-42c6f0414b30 a eCH-0264:InspectionPoint ;
     schema:name "Belegung der Stallungen"@de,
@@ -4449,7 +4885,11 @@ inspectionpoint:ac420270-078d-5ca6-a323-42c6f0414b30 a eCH-0264:InspectionPoint 
         schema:name "03.37_v1, 72, 03"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:0d374f06-f8cb-5769-9011-611862d9c1b8 .
+    schema:isPartOf checklist:0d374f06-f8cb-5769-9011-611862d9c1b8 ;
+    eCH-0264:checks condition:815efa66-0b91-5837-b0a2-df2d0c30431e ,
+        condition:7781aa5e-d001-5ced-bec1-f6d3af49cf91 ,
+        condition:d7357508-4d47-5e8a-b74b-d045b9ef2539 ,
+        condition:d2e92a33-eb4e-5d5b-8731-10475f474ac7 .
 
 inspectionpoint:f15846c3-e620-55ec-839b-0a8f7379d4f1 a eCH-0264:InspectionPoint ;
     schema:name "Böden und Einstreu"@de,
@@ -4471,7 +4911,13 @@ inspectionpoint:f15846c3-e620-55ec-839b-0a8f7379d4f1 a eCH-0264:InspectionPoint 
         schema:name "03.37_v1, 72, 04"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:0d374f06-f8cb-5769-9011-611862d9c1b8 .
+    schema:isPartOf checklist:0d374f06-f8cb-5769-9011-611862d9c1b8 ;
+    eCH-0264:checks condition:90d18e27-df17-5585-955a-50eb3668c02e ,
+        condition:c53def71-247e-5da9-a51d-dd21593cd4d0 ,
+        condition:a2e7614d-6875-50f9-99f3-716b75130aeb ,
+        condition:a1e5ba4b-fa1d-5894-aeb5-58413200e108 ,
+        condition:df133b10-ec4c-5a8b-b91a-86e022c11432 ,
+        condition:19da2f65-44e9-5936-8c76-56c463343c75 .
 
 inspectionpoint:48aa2b76-32ff-535f-b988-edcb4d4ae459 a eCH-0264:InspectionPoint ;
     schema:name "Beleuchtung"@de,
@@ -4493,7 +4939,13 @@ inspectionpoint:48aa2b76-32ff-535f-b988-edcb4d4ae459 a eCH-0264:InspectionPoint 
         schema:name "03.37_v1, 72, 06"
     ] ;
     schema:position 8 ;
-    schema:isPartOf checklist:0d374f06-f8cb-5769-9011-611862d9c1b8 .
+    schema:isPartOf checklist:0d374f06-f8cb-5769-9011-611862d9c1b8 ;
+    eCH-0264:checks condition:77108076-01f1-529c-b49a-194f01b2f43a ,
+        condition:57b7e73e-a66a-5301-9a64-2b249dcec7ba ,
+        condition:f5914b2d-c828-560a-9f22-7c0489e4e7b5 ,
+        condition:6e6b8868-dd21-5fd7-88db-a7b5730a984c ,
+        condition:d95f2885-8c12-5306-92cf-a39df411c0f6 ,
+        condition:b7f2537b-660c-576f-9efe-5471deb27ffa .
 
 inspectionpoint:0f44b56d-ce7a-5b4c-aeba-bc494f60232f a eCH-0264:InspectionPoint ;
     schema:name "Luftqualität, Sicherstellung der Frischluftzufuhr und Lärm im Stall"@de,
@@ -4515,7 +4967,10 @@ inspectionpoint:0f44b56d-ce7a-5b4c-aeba-bc494f60232f a eCH-0264:InspectionPoint 
         schema:name "03.37_v1, 72, 07"
     ] ;
     schema:position 9 ;
-    schema:isPartOf checklist:0d374f06-f8cb-5769-9011-611862d9c1b8 .
+    schema:isPartOf checklist:0d374f06-f8cb-5769-9011-611862d9c1b8 ;
+    eCH-0264:checks condition:16e174dd-acf0-5b7a-8051-960a5ab30257 ,
+        condition:541dcdc5-b92c-592e-95b8-35fa6328a22e ,
+        condition:3502cd25-9048-5141-aa23-12bd9eff6ffb .
 
 inspectionpoint:25f71446-2f18-5ccb-8184-6728002dca29 a eCH-0264:InspectionPoint ;
     schema:name "Verletzungen und Tierpflege"@de,
@@ -4537,7 +4992,12 @@ inspectionpoint:25f71446-2f18-5ccb-8184-6728002dca29 a eCH-0264:InspectionPoint 
         schema:name "03.37_v1, 72, 09"
     ] ;
     schema:position 11 ;
-    schema:isPartOf checklist:0d374f06-f8cb-5769-9011-611862d9c1b8 .
+    schema:isPartOf checklist:0d374f06-f8cb-5769-9011-611862d9c1b8 ;
+    eCH-0264:checks condition:5d9bb979-e9af-5e43-9079-413a03e7003f ,
+        condition:1ee79cfd-8677-5f23-8855-9c0e1ca45b9d ,
+        condition:f14b2709-c4c9-5e8d-b6af-1b6458eacc09 ,
+        condition:33ee98eb-a5b1-5919-b235-acc4a1b183b6 ,
+        condition:ea6f7552-1913-5f1f-8d85-2c67bb6e2e2c .
 
 inspectionpoint:ab3f9b70-10d3-54a7-84cb-552d87eb4fe2 a eCH-0264:InspectionPoint ;
     schema:name "Belegung der Stallungen"@de,
@@ -4565,7 +5025,10 @@ inspectionpoint:ab3f9b70-10d3-54a7-84cb-552d87eb4fe2 a eCH-0264:InspectionPoint 
         schema:name "03.38_v1, 83, 03"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece .
+    schema:isPartOf checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece ;
+    eCH-0264:checks condition:b64361ca-5826-56d1-b2d2-faa93ad42908 ,
+        condition:9393a3c2-8d60-58c4-879e-2ea01428fd1b ,
+        condition:815efa66-0b91-5837-b0a2-df2d0c30431e .
 
 inspectionpoint:4c0c220c-591f-51f7-aaad-bfa72af36a63 a eCH-0264:InspectionPoint ;
     schema:name "Stall- und Gehegeböden"@de,
@@ -4593,7 +5056,12 @@ inspectionpoint:4c0c220c-591f-51f7-aaad-bfa72af36a63 a eCH-0264:InspectionPoint 
         schema:name "03.38_v1, 83, 04"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece .
+    schema:isPartOf checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece ;
+    eCH-0264:checks condition:bda0eb14-d57d-5157-a40e-1365782ab959 ,
+        condition:ac38448e-0aef-556b-b197-a6a95755abfb ,
+        condition:ee49543b-b2b2-58e7-843c-3d87220f7ac6 ,
+        condition:eb7001c9-fa9b-5721-b970-6a8d67408671 ,
+        condition:b8eeab8c-7726-52e5-af1e-7c24fbcdf4fa .
 
 inspectionpoint:2bd6f6fa-dcfe-55cd-9701-d77146a67074 a eCH-0264:InspectionPoint ;
     schema:name "Liegebereich"@de,
@@ -4621,7 +5089,8 @@ inspectionpoint:2bd6f6fa-dcfe-55cd-9701-d77146a67074 a eCH-0264:InspectionPoint 
         schema:name "03.38_v1, 83, 05"
     ] ;
     schema:position 7 ;
-    schema:isPartOf checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece .
+    schema:isPartOf checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece ;
+    eCH-0264:checks condition:811eefd0-01b6-540d-96d7-4502cb67e1e1 .
 
 inspectionpoint:8e3839a3-862e-57ab-9403-934560ec3810 a eCH-0264:InspectionPoint ;
     schema:name "Steuervorrichtungen in Ställen und auf Auslaufflächen"@de,
@@ -4649,7 +5118,11 @@ inspectionpoint:8e3839a3-862e-57ab-9403-934560ec3810 a eCH-0264:InspectionPoint 
         schema:name "03.38_v1, 83, 06"
     ] ;
     schema:position 8 ;
-    schema:isPartOf checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece .
+    schema:isPartOf checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece ;
+    eCH-0264:checks condition:9fdcc538-00cb-580f-b16c-dc418837810a ,
+        condition:d66241f6-d928-5bad-a556-940c400a03aa ,
+        condition:fee798d0-0265-56ec-9d33-452826d8dd8a ,
+        condition:5d9bb979-e9af-5e43-9079-413a03e7003f .
 
 inspectionpoint:4a39dbe4-b930-53dd-b3e2-e807e988b3e8 a eCH-0264:InspectionPoint ;
     schema:name "Versorgung mit Futter und Wasser"@de,
@@ -4677,7 +5150,10 @@ inspectionpoint:4a39dbe4-b930-53dd-b3e2-e807e988b3e8 a eCH-0264:InspectionPoint 
         schema:name "03.38_v1, 83, 09"
     ] ;
     schema:position 11 ;
-    schema:isPartOf checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece .
+    schema:isPartOf checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece ;
+    eCH-0264:checks condition:5cdffc14-9774-5001-bc5b-d76e8ad202d1 ,
+        condition:d51c0dae-f761-54d0-b30c-10660af1ca5a ,
+        condition:3b3047a6-40c2-5e0d-80a1-66d4f11f8197 .
 
 inspectionpoint:766a23b3-9c80-5a76-ae2c-15cd7f360b92 a eCH-0264:InspectionPoint ;
     schema:name "Einzelhaltung und Sozialkontakt"@de,
@@ -4705,7 +5181,10 @@ inspectionpoint:766a23b3-9c80-5a76-ae2c-15cd7f360b92 a eCH-0264:InspectionPoint 
         schema:name "03.38_v1, 83, 10"
     ] ;
     schema:position 12 ;
-    schema:isPartOf checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece .
+    schema:isPartOf checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece ;
+    eCH-0264:checks condition:d09bf404-15c1-5515-a347-bc8d68c4bf2a ,
+        condition:1b5275e6-0d2b-52ad-9fab-525c0f476c82 ,
+        condition:78d0dcad-feed-5aae-bd64-cdd6eb8acc4b .
 
 inspectionpoint:37eff329-6549-5d37-87bf-136dd84d9c37 a eCH-0264:InspectionPoint ;
     schema:name "Bewegung"@de,
@@ -4733,7 +5212,9 @@ inspectionpoint:37eff329-6549-5d37-87bf-136dd84d9c37 a eCH-0264:InspectionPoint 
         schema:name "03.38_v1, 83, 11"
     ] ;
     schema:position 13 ;
-    schema:isPartOf checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece .
+    schema:isPartOf checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece ;
+    eCH-0264:checks condition:682eb7df-ceee-53e1-bf19-605c88064464 ,
+        condition:ee49543b-b2b2-58e7-843c-3d87220f7ac6 .
 
 inspectionpoint:bc66b820-78f4-54b3-b3d6-de925e7196b0 a eCH-0264:InspectionPoint ;
     schema:name "Verletzungen und Tierpflege inkl. Nagel-, Zahnpflege und Schur"@de,
@@ -4761,7 +5242,17 @@ inspectionpoint:bc66b820-78f4-54b3-b3d6-de925e7196b0 a eCH-0264:InspectionPoint 
         schema:name "03.38_v1, 83, 13"
     ] ;
     schema:position 15 ;
-    schema:isPartOf checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece .
+    schema:isPartOf checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece ;
+    eCH-0264:checks condition:5d9bb979-e9af-5e43-9079-413a03e7003f ,
+        condition:c42e8a59-3f41-5ab3-97c7-d6d9a14059d1 ,
+        condition:1ee79cfd-8677-5f23-8855-9c0e1ca45b9d ,
+        condition:eb6ada48-6955-5d28-8591-9ff3472e1602 ,
+        condition:f14b2709-c4c9-5e8d-b6af-1b6458eacc09 ,
+        condition:499b052a-b3f2-52d5-ac5a-101535e6736e ,
+        condition:a013d26d-bffd-5520-8ae0-3f81cd877079 ,
+        condition:a3c49ddb-7acf-5813-b196-da35f2fafd20 ,
+        condition:3c313c5b-edf1-5e3e-81d9-34ab4294948d ,
+        condition:b64361ca-5826-56d1-b2d2-faa93ad42908 .
 
 inspectionpoint:679fa039-fff8-5724-8533-ea6c880ce60f a eCH-0264:InspectionPoint ;
     schema:name "Eingriffe am Tier"@de,
@@ -4789,7 +5280,8 @@ inspectionpoint:679fa039-fff8-5724-8533-ea6c880ce60f a eCH-0264:InspectionPoint 
         schema:name "03.38_v1, 83, 14"
     ] ;
     schema:position 16 ;
-    schema:isPartOf checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece .
+    schema:isPartOf checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece ;
+    eCH-0264:checks condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a .
 
 inspectionpoint:1d156af4-8594-5aac-a8bc-1cde00e3a225 a eCH-0264:InspectionPoint ;
     schema:name "Haltungseinheit: Abmessungen"@de,
@@ -5114,7 +5606,10 @@ inspectionpoint:1d156af4-8594-5aac-a8bc-1cde00e3a225 a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:9c291512-b084-545f-90e4-7086cf3c2f2b ,
         checklist:99b5c2b7-8c39-5db8-9a1c-a14403dfcfbe ,
         checklist:ec43f957-0c42-5771-b55b-b53d4a92dd96 ,
-        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 .
+        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 ;
+    eCH-0264:checks condition:1b817b06-d709-5c14-a63e-4d14518d8ae7 ,
+        condition:b4968c8d-2108-5fc3-b46a-8f48f01c52c5 ,
+        condition:23c276f0-7796-51cf-b365-f1b34d0abba3 .
 
 inspectionpoint:e596430d-5a57-5016-9888-d5f8500bf82c a eCH-0264:InspectionPoint ;
     schema:name "Handling"@de,
@@ -5518,7 +6013,13 @@ inspectionpoint:e596430d-5a57-5016-9888-d5f8500bf82c a eCH-0264:InspectionPoint 
         checklist:99b5c2b7-8c39-5db8-9a1c-a14403dfcfbe ,
         checklist:ec43f957-0c42-5771-b55b-b53d4a92dd96 ,
         checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 ,
-        checklist:0ca61138-fd96-537e-8960-b1a4ab489737 .
+        checklist:0ca61138-fd96-537e-8960-b1a4ab489737 ;
+    eCH-0264:checks condition:ac5d041b-e9fa-510d-86c0-242d87420b04 ,
+        condition:139479d3-6504-5ae7-8085-5ddd58dda7ea ,
+        condition:9fffa78a-595d-5afa-b961-165abe60fdce ,
+        condition:cb0bffa7-17fd-5644-a433-12a5422de7e7 ,
+        condition:1e112f93-11f7-51f2-87e4-358a64d13c56 ,
+        condition:017d3bbe-4da6-5b5e-b804-9619db9d5d8f .
 
 inspectionpoint:c0f16af0-b90c-5d01-b83d-13b2f49cc826 a eCH-0264:InspectionPoint ;
     schema:name "Haltungseinheit: Einrichtungen"@de,
@@ -5843,7 +6344,18 @@ inspectionpoint:c0f16af0-b90c-5d01-b83d-13b2f49cc826 a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:9c291512-b084-545f-90e4-7086cf3c2f2b ,
         checklist:99b5c2b7-8c39-5db8-9a1c-a14403dfcfbe ,
         checklist:ec43f957-0c42-5771-b55b-b53d4a92dd96 ,
-        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 .
+        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 ;
+    eCH-0264:checks condition:5d9bb979-e9af-5e43-9079-413a03e7003f ,
+        condition:9ae79be1-394c-5a5c-9a4e-6df7202e2fd9 ,
+        condition:fd3c93f4-afe5-58f3-a180-8369c440f3db ,
+        condition:23c276f0-7796-51cf-b365-f1b34d0abba3 ,
+        condition:c0b61566-ef7a-52ad-a673-7afd91117412 ,
+        condition:a9f7490d-4d81-595d-ba67-778eb45ba867 ,
+        condition:8b8686e7-a2dd-5e8f-a9a9-c673a0e1a490 ,
+        condition:9928d982-dae3-5d7d-bd21-7b77173cbcab ,
+        condition:4fd27e1a-5895-52d5-82d1-b695b96f00b4 ,
+        condition:3887720c-165e-59d5-aaf6-613a97001a7f ,
+        condition:4ec9d90d-09ee-5e41-aa39-481ebb8aa342 .
 
 inspectionpoint:d7152598-abf0-5f45-92d8-c53cca2fdfb0 a eCH-0264:InspectionPoint ;
     schema:name "Andere Mängel"@de,
@@ -6247,7 +6759,13 @@ inspectionpoint:d7152598-abf0-5f45-92d8-c53cca2fdfb0 a eCH-0264:InspectionPoint 
         checklist:99b5c2b7-8c39-5db8-9a1c-a14403dfcfbe ,
         checklist:ec43f957-0c42-5771-b55b-b53d4a92dd96 ,
         checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 ,
-        checklist:0ca61138-fd96-537e-8960-b1a4ab489737 .
+        checklist:0ca61138-fd96-537e-8960-b1a4ab489737 ;
+    eCH-0264:checks condition:139479d3-6504-5ae7-8085-5ddd58dda7ea ,
+        condition:ac5d041b-e9fa-510d-86c0-242d87420b04 ,
+        condition:5978d7e3-daeb-5f25-841e-0cb5a735b8e3 ,
+        condition:b5f75e95-a563-56b7-b3bc-542de654515d ,
+        condition:9198c365-f48d-593e-9efd-582e859f197a ,
+        condition:ecd46051-306d-5aa7-bf32-42fff911f163 .
 
 inspectionpoint:43a5077c-dfe6-558f-a01a-bfab638f8977 a eCH-0264:InspectionPoint ;
     schema:name "Haltungseinheit: Belegung"@de,
@@ -6572,7 +7090,13 @@ inspectionpoint:43a5077c-dfe6-558f-a01a-bfab638f8977 a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:9c291512-b084-545f-90e4-7086cf3c2f2b ,
         checklist:99b5c2b7-8c39-5db8-9a1c-a14403dfcfbe ,
         checklist:ec43f957-0c42-5771-b55b-b53d4a92dd96 ,
-        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 .
+        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 ;
+    eCH-0264:checks condition:1b817b06-d709-5c14-a63e-4d14518d8ae7 ,
+        condition:78f1ed68-4f59-59d4-8e78-b2ff6e46d67c ,
+        condition:93e430d1-83ef-513c-90ec-689f218724ad ,
+        condition:f5d9d05d-f0ff-54d5-9539-b36263068de0 ,
+        condition:52dca8e5-7cc9-5e74-a861-c1f06c2b4e8f ,
+        condition:ccf4dc2c-f6ab-5256-abd2-1d4e0b4f698e .
 
 inspectionpoint:e86b3d30-9454-5ecd-91ef-da6884073c9b a eCH-0264:InspectionPoint ;
     schema:name "Sozialpartner, Sozialkontakt Mensch und Sozialisierung"@de,
@@ -6897,7 +7421,14 @@ inspectionpoint:e86b3d30-9454-5ecd-91ef-da6884073c9b a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:9c291512-b084-545f-90e4-7086cf3c2f2b ,
         checklist:99b5c2b7-8c39-5db8-9a1c-a14403dfcfbe ,
         checklist:ec43f957-0c42-5771-b55b-b53d4a92dd96 ,
-        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 .
+        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 ;
+    eCH-0264:checks condition:78f1ed68-4f59-59d4-8e78-b2ff6e46d67c ,
+        condition:816cf21c-2762-59b2-879a-3f6d8b3bdb3f ,
+        condition:d3e8bfe9-8bc7-5978-a6d7-3d4cee53ef13 ,
+        condition:697bda4b-cee8-58ad-abd6-672e99020c92 ,
+        condition:ccf4dc2c-f6ab-5256-abd2-1d4e0b4f698e ,
+        condition:f5d9d05d-f0ff-54d5-9539-b36263068de0 ,
+        condition:1d3cda53-01d2-59fb-9441-a5c06ee0cebc .
 
 inspectionpoint:0c02155b-282d-558b-8b45-2a567513046a a eCH-0264:InspectionPoint ;
     schema:name "Enrichment: Auslauf"@de,
@@ -7222,7 +7753,11 @@ inspectionpoint:0c02155b-282d-558b-8b45-2a567513046a a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:9c291512-b084-545f-90e4-7086cf3c2f2b ,
         checklist:99b5c2b7-8c39-5db8-9a1c-a14403dfcfbe ,
         checklist:ec43f957-0c42-5771-b55b-b53d4a92dd96 ,
-        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 .
+        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 ;
+    eCH-0264:checks condition:0de90060-6c3b-51ce-8081-21ffc36c7669 ,
+        condition:bb4bb442-2485-5cf0-9e0e-741705ff2727 ,
+        condition:ba105ea4-e8fa-56c9-bcfb-598a379a3192 ,
+        condition:711d1b42-1745-5009-a7c6-85cb8a4289de .
 
 inspectionpoint:70bec051-2754-5bfb-84d1-c44e1ebd226f a eCH-0264:InspectionPoint ;
     schema:name "Enrichment: Beschäftigung"@de,
@@ -7547,7 +8082,9 @@ inspectionpoint:70bec051-2754-5bfb-84d1-c44e1ebd226f a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:9c291512-b084-545f-90e4-7086cf3c2f2b ,
         checklist:99b5c2b7-8c39-5db8-9a1c-a14403dfcfbe ,
         checklist:ec43f957-0c42-5771-b55b-b53d4a92dd96 ,
-        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 .
+        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 ;
+    eCH-0264:checks condition:4b7e6087-ae68-5561-a20a-744307fce5ac ,
+        condition:43b913b6-6139-5534-b394-abe765221517 .
 
 inspectionpoint:dba28ee3-8ef6-56d4-8192-3d8ec96ee259 a eCH-0264:InspectionPoint ;
     schema:name "Klima/Licht"@de,
@@ -7872,7 +8409,13 @@ inspectionpoint:dba28ee3-8ef6-56d4-8192-3d8ec96ee259 a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:9c291512-b084-545f-90e4-7086cf3c2f2b ,
         checklist:99b5c2b7-8c39-5db8-9a1c-a14403dfcfbe ,
         checklist:ec43f957-0c42-5771-b55b-b53d4a92dd96 ,
-        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 .
+        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 ;
+    eCH-0264:checks condition:16e174dd-acf0-5b7a-8051-960a5ab30257 ,
+        condition:900f97f0-9f21-555f-be7b-42d42b03c887 ,
+        condition:c03934a6-3d6e-509b-bf3d-858c0e6da90e ,
+        condition:1f6685d8-4568-57f5-bf83-90dcd3930ce8 ,
+        condition:e25eafbe-4d80-55ee-8f2b-d01c3cfef88a ,
+        condition:b5e20eab-5d70-5423-ae62-31da8213a8fa .
 
 inspectionpoint:690f6a8a-3342-5301-83d1-f41e6878b1e9 a eCH-0264:InspectionPoint ;
     schema:name "Fütterung und Trinkwasser"@de,
@@ -8197,7 +8740,11 @@ inspectionpoint:690f6a8a-3342-5301-83d1-f41e6878b1e9 a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:9c291512-b084-545f-90e4-7086cf3c2f2b ,
         checklist:99b5c2b7-8c39-5db8-9a1c-a14403dfcfbe ,
         checklist:ec43f957-0c42-5771-b55b-b53d4a92dd96 ,
-        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 .
+        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 ;
+    eCH-0264:checks condition:f14b2709-c4c9-5e8d-b6af-1b6458eacc09 ,
+        condition:369ba4d6-547b-51d4-b885-988bb40ca628 ,
+        condition:3b3047a6-40c2-5e0d-80a1-66d4f11f8197 ,
+        condition:e0bbd209-f878-5be4-833e-0fb87f81b6c5 .
 
 inspectionpoint:abf683b6-edef-5180-9368-160221f391be a eCH-0264:InspectionPoint ;
     schema:name "Hygiene und Pflege Gehege"@de,
@@ -8522,7 +9069,9 @@ inspectionpoint:abf683b6-edef-5180-9368-160221f391be a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:9c291512-b084-545f-90e4-7086cf3c2f2b ,
         checklist:99b5c2b7-8c39-5db8-9a1c-a14403dfcfbe ,
         checklist:ec43f957-0c42-5771-b55b-b53d4a92dd96 ,
-        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 .
+        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 ;
+    eCH-0264:checks condition:1d10ae19-b694-5134-a2f7-21faf2ffc954 ,
+        condition:5d9bb979-e9af-5e43-9079-413a03e7003f .
 
 inspectionpoint:cb997df2-8c56-5386-9a54-f940f2346e21 a eCH-0264:InspectionPoint ;
     schema:name "Eingriffe am Tier"@de,
@@ -8847,7 +9396,12 @@ inspectionpoint:cb997df2-8c56-5386-9a54-f940f2346e21 a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:9c291512-b084-545f-90e4-7086cf3c2f2b ,
         checklist:99b5c2b7-8c39-5db8-9a1c-a14403dfcfbe ,
         checklist:ec43f957-0c42-5771-b55b-b53d4a92dd96 ,
-        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 .
+        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 ;
+    eCH-0264:checks condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a ,
+        condition:182377e2-1387-59b0-8cb9-c2797e0fadf0 ,
+        condition:4eb4e298-6d0d-5d3a-8345-cbaaaa5c65b0 ,
+        condition:9dd544a0-5315-59bc-a49b-2b3680b4f917 ,
+        condition:1071e30d-c3d3-58af-9abc-570c5c54bf1c .
 
 inspectionpoint:4c37bf0a-0837-5ec3-a809-406ce26203d3 a eCH-0264:InspectionPoint ;
     schema:name "Gesundheit und Pflege Tiere"@de,
@@ -9172,7 +9726,15 @@ inspectionpoint:4c37bf0a-0837-5ec3-a809-406ce26203d3 a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:9c291512-b084-545f-90e4-7086cf3c2f2b ,
         checklist:99b5c2b7-8c39-5db8-9a1c-a14403dfcfbe ,
         checklist:ec43f957-0c42-5771-b55b-b53d4a92dd96 ,
-        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 .
+        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 ;
+    eCH-0264:checks condition:1ee79cfd-8677-5f23-8855-9c0e1ca45b9d ,
+        condition:33ee98eb-a5b1-5919-b235-acc4a1b183b6 ,
+        condition:a3c49ddb-7acf-5813-b196-da35f2fafd20 ,
+        condition:55653155-b2fe-5731-837d-777734b0ffc9 ,
+        condition:24ea8f29-c40e-593a-aa6f-ae9f2cd5d08e ,
+        condition:7054c7de-db35-5881-a611-d978e75ad87e ,
+        condition:08d4f403-744b-5ea7-bcdc-373ecbf63397 ,
+        condition:bffe8a66-1827-5ce1-9827-05f1ef16b628 .
 
 inspectionpoint:3e12d422-4faa-5802-8ef1-000056aee7fc a eCH-0264:InspectionPoint ;
     schema:name "Zuchtbedingte Mängel an den Tieren"@de,
@@ -9497,7 +10059,11 @@ inspectionpoint:3e12d422-4faa-5802-8ef1-000056aee7fc a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:9c291512-b084-545f-90e4-7086cf3c2f2b ,
         checklist:99b5c2b7-8c39-5db8-9a1c-a14403dfcfbe ,
         checklist:ec43f957-0c42-5771-b55b-b53d4a92dd96 ,
-        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 .
+        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 ;
+    eCH-0264:checks condition:986c451b-060d-503a-a581-373453ee3683 ,
+        condition:f20154b0-382f-5b25-8605-5577baf71225 ,
+        condition:79cec004-8564-578a-8a57-28f6d4e3c9e8 ,
+        condition:a01177ba-cf34-5ba5-8c94-0e743a65acbd .
 
 inspectionpoint:99fda4f7-0006-514f-8381-3ecb99f929ad a eCH-0264:InspectionPoint ;
     schema:name "Transportaspekte"@de,
@@ -9708,7 +10274,19 @@ inspectionpoint:99fda4f7-0006-514f-8381-3ecb99f929ad a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:9c291512-b084-545f-90e4-7086cf3c2f2b ,
         checklist:99b5c2b7-8c39-5db8-9a1c-a14403dfcfbe ,
         checklist:ec43f957-0c42-5771-b55b-b53d4a92dd96 ,
-        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 .
+        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 ;
+    eCH-0264:checks condition:4f6e7f08-9b36-5601-82cf-eb653100931b ,
+        condition:335232e3-b6d5-5594-af4a-679d49e6be37 ,
+        condition:fd8a0ac7-91a3-5b20-a580-eee1322fe3d6 ,
+        condition:e3fd94de-9a4a-5e0b-97ae-0cd440853853 ,
+        condition:f85de9b4-e87c-597c-9f82-aac90653c183 ,
+        condition:bd5dab51-52bf-564a-be4e-9a264daf4339 ,
+        condition:4b721388-0774-5750-9368-6e5889b6e366 ,
+        condition:1e91af82-216b-5bc7-b51d-4e4cf4c9cbf3 ,
+        condition:1af632e0-35f8-566a-b475-68263460a7ea ,
+        condition:07141bc0-a356-505d-9313-cb348a827492 ,
+        condition:e94b3628-0865-5d3f-bcf6-c9b86d6ddf26 ,
+        condition:d4b499e2-463e-51f1-a4b7-1ed44df21821 .
 
 inspectionpoint:5713932f-8d66-543c-b46f-780ec8924905 a eCH-0264:InspectionPoint ;
     schema:name "Zuchtmanagement"@de,
@@ -10033,7 +10611,12 @@ inspectionpoint:5713932f-8d66-543c-b46f-780ec8924905 a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:9c291512-b084-545f-90e4-7086cf3c2f2b ,
         checklist:99b5c2b7-8c39-5db8-9a1c-a14403dfcfbe ,
         checklist:ec43f957-0c42-5771-b55b-b53d4a92dd96 ,
-        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 .
+        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 ;
+    eCH-0264:checks condition:42c8411b-5927-5625-bb0d-dd2205af3d06 ,
+        condition:1cf7913d-4e3d-53e6-8c8f-66928d394e7b ,
+        condition:6936124c-2732-5a34-b823-2ce3c5e39e5e ,
+        condition:bbf6bbd4-8e83-5a8a-aa72-bd6c8427a62b ,
+        condition:033978cf-b8a5-560e-a583-b1ef733704c8 .
 
 inspectionpoint:a375841d-2e81-50f8-abe2-af67fdd05435 a eCH-0264:InspectionPoint ;
     schema:name "Sicherheitsaspekte"@de,
@@ -10358,7 +10941,11 @@ inspectionpoint:a375841d-2e81-50f8-abe2-af67fdd05435 a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:9c291512-b084-545f-90e4-7086cf3c2f2b ,
         checklist:99b5c2b7-8c39-5db8-9a1c-a14403dfcfbe ,
         checklist:ec43f957-0c42-5771-b55b-b53d4a92dd96 ,
-        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 .
+        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 ;
+    eCH-0264:checks condition:5d9bb979-e9af-5e43-9079-413a03e7003f ,
+        condition:108f20a3-db3e-52a5-b880-d183fd70dc7d ,
+        condition:374ad1d6-352c-5bf0-b509-bb1351fc9520 ,
+        condition:9494c40d-5168-5aa8-9b07-deaeca6fc4f2 .
 
 inspectionpoint:869f10b2-41e1-5595-b0e2-5fb2b0244d71 a eCH-0264:InspectionPoint ;
     schema:name "Personelle Voraussetzungen"@de,
@@ -10683,7 +11270,13 @@ inspectionpoint:869f10b2-41e1-5595-b0e2-5fb2b0244d71 a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:9c291512-b084-545f-90e4-7086cf3c2f2b ,
         checklist:99b5c2b7-8c39-5db8-9a1c-a14403dfcfbe ,
         checklist:ec43f957-0c42-5771-b55b-b53d4a92dd96 ,
-        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 .
+        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 ;
+    eCH-0264:checks condition:13f2d746-b8dd-593f-b6ba-607855ecf21f ,
+        condition:3f6c49d1-fd1a-5850-88c0-8463e61d3bb6 ,
+        condition:cf2a2c6b-dfea-549f-9723-141ece44b32e ,
+        condition:409000f4-f7a6-5109-9974-996424ccd701 ,
+        condition:db0b7917-f8bc-5db9-9b21-304df1d71756 ,
+        condition:ec2d3ca8-6083-54ab-90be-c3c8d4328739 .
 
 inspectionpoint:dbc99fc9-7b6b-5985-8a5d-423328cc3dde a eCH-0264:InspectionPoint ;
     schema:name "Dokumentation/Aufzeichnungen"@de,
@@ -11008,7 +11601,18 @@ inspectionpoint:dbc99fc9-7b6b-5985-8a5d-423328cc3dde a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:9c291512-b084-545f-90e4-7086cf3c2f2b ,
         checklist:99b5c2b7-8c39-5db8-9a1c-a14403dfcfbe ,
         checklist:ec43f957-0c42-5771-b55b-b53d4a92dd96 ,
-        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 .
+        checklist:4a3fb55c-4b22-56e1-bb9e-42df7dadddc0 ;
+    eCH-0264:checks condition:12d7028f-c27d-5c06-808e-71ece3598d23 ,
+        condition:a394fa1a-3ed9-5e8e-aa20-d600cd50cf69 ,
+        condition:dbda4cdf-4110-58d5-8d12-b9ec233c35f4 ,
+        condition:da9ad410-2910-58a5-b807-2428394d7f7f ,
+        condition:be276542-244a-5521-b728-b8b8088d7eb2 ,
+        condition:3e90c5a1-8636-5bf6-af0b-8b3bd81dbbcf ,
+        condition:8eeb3480-b882-5f38-9e78-11560ed26112 ,
+        condition:d61a0f63-3b28-568e-a143-d78a61c9c954 ,
+        condition:033978cf-b8a5-560e-a583-b1ef733704c8 ,
+        condition:d7d485f3-b5cb-57e4-87ce-b6630dd210da ,
+        condition:3d9e2557-016f-55f1-a4bd-5cc392f5b54e .
 
 inspectionpoint:fe3b2b09-eb43-5ee5-808c-db8162eecdad a eCH-0264:InspectionPoint ;
     schema:name "Ausbildung und Registrierungspflicht"@de,
@@ -11030,7 +11634,9 @@ inspectionpoint:fe3b2b09-eb43-5ee5-808c-db8162eecdad a eCH-0264:InspectionPoint 
         schema:name "03.41_v1, 12, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 .
+    schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 ;
+    eCH-0264:checks condition:13f2d746-b8dd-593f-b6ba-607855ecf21f ,
+        condition:23dfdde1-b24b-5853-b5f3-b528f22daaa0 .
 
 inspectionpoint:229174c3-a399-5798-99ac-ba8cfac91b04 a eCH-0264:InspectionPoint ;
     schema:name "Mindestabmessungen"@de,
@@ -11052,7 +11658,8 @@ inspectionpoint:229174c3-a399-5798-99ac-ba8cfac91b04 a eCH-0264:InspectionPoint 
         schema:name "03.41_v1, 12, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 .
+    schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 ;
+    eCH-0264:checks condition:b4968c8d-2108-5fc3-b46a-8f48f01c52c5 .
 
 inspectionpoint:bdb01d2c-c651-57a6-ad8b-0c800170d6f2 a eCH-0264:InspectionPoint ;
     schema:name "Belegung der Gehege"@de,
@@ -11074,7 +11681,8 @@ inspectionpoint:bdb01d2c-c651-57a6-ad8b-0c800170d6f2 a eCH-0264:InspectionPoint 
         schema:name "03.41_v1, 12, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 .
+    schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 ;
+    eCH-0264:checks condition:b4968c8d-2108-5fc3-b46a-8f48f01c52c5 .
 
 inspectionpoint:d6875ce0-064a-53bd-b6aa-3c2c13da2ac8 a eCH-0264:InspectionPoint ;
     schema:name "Böden und Einstreu"@de,
@@ -11096,7 +11704,11 @@ inspectionpoint:d6875ce0-064a-53bd-b6aa-3c2c13da2ac8 a eCH-0264:InspectionPoint 
         schema:name "03.41_v1, 12, 04"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 .
+    schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 ;
+    eCH-0264:checks condition:90d18e27-df17-5585-955a-50eb3668c02e ,
+        condition:134cc9b2-0e9c-5d93-ba75-bd51ddca1f8f ,
+        condition:c53def71-247e-5da9-a51d-dd21593cd4d0 ,
+        condition:9ae79be1-394c-5a5c-9a4e-6df7202e2fd9 .
 
 inspectionpoint:7ee169ca-0b15-5f69-93bc-e1c7475621b6 a eCH-0264:InspectionPoint ;
     schema:name "Legenester"@de,
@@ -11118,7 +11730,8 @@ inspectionpoint:7ee169ca-0b15-5f69-93bc-e1c7475621b6 a eCH-0264:InspectionPoint 
         schema:name "03.41_v1, 12, 05"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 .
+    schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 ;
+    eCH-0264:checks condition:3f58b8be-e052-5c3d-8b22-20cecb433b99 .
 
 inspectionpoint:5f9e5c75-c82c-56f9-84a4-b1501159f120 a eCH-0264:InspectionPoint ;
     schema:name "Schwimmgelegenheit"@de,
@@ -11140,7 +11753,9 @@ inspectionpoint:5f9e5c75-c82c-56f9-84a4-b1501159f120 a eCH-0264:InspectionPoint 
         schema:name "03.41_v1, 12, 07"
     ] ;
     schema:position 7 ;
-    schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 .
+    schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 ;
+    eCH-0264:checks condition:b689be63-e712-550c-a69d-d6782d4d5ee0 ,
+        condition:aefeae78-55be-580d-969e-214bfd7f69e7 .
 
 inspectionpoint:6359133c-a66f-507b-b07d-cb2c244c1d78 a eCH-0264:InspectionPoint ;
     schema:name "Weide und Auslauf"@de,
@@ -11162,7 +11777,10 @@ inspectionpoint:6359133c-a66f-507b-b07d-cb2c244c1d78 a eCH-0264:InspectionPoint 
         schema:name "03.41_v1, 12, 08"
     ] ;
     schema:position 8 ;
-    schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 .
+    schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 ;
+    eCH-0264:checks condition:b64361ca-5826-56d1-b2d2-faa93ad42908 ,
+        condition:0de90060-6c3b-51ce-8081-21ffc36c7669 ,
+        condition:b4968c8d-2108-5fc3-b46a-8f48f01c52c5 .
 
 inspectionpoint:2ec8cb98-44d6-50bf-8fd4-52887e8cc43a a eCH-0264:InspectionPoint ;
     schema:name "Beleuchtung"@de,
@@ -11184,7 +11802,11 @@ inspectionpoint:2ec8cb98-44d6-50bf-8fd4-52887e8cc43a a eCH-0264:InspectionPoint 
         schema:name "03.41_v1, 12, 09"
     ] ;
     schema:position 9 ;
-    schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 .
+    schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 ;
+    eCH-0264:checks condition:77108076-01f1-529c-b49a-194f01b2f43a ,
+        condition:57b7e73e-a66a-5301-9a64-2b249dcec7ba ,
+        condition:6e6b8868-dd21-5fd7-88db-a7b5730a984c ,
+        condition:f5914b2d-c828-560a-9f22-7c0489e4e7b5 .
 
 inspectionpoint:d53611bd-3ea6-5202-abd1-343c3bb144c0 a eCH-0264:InspectionPoint ;
     schema:name "Luftqualität, Lärm und Sicherstellung der Frischluftzufuhr im Stall"@de,
@@ -11206,7 +11828,10 @@ inspectionpoint:d53611bd-3ea6-5202-abd1-343c3bb144c0 a eCH-0264:InspectionPoint 
         schema:name "03.41_v1, 12, 10"
     ] ;
     schema:position 10 ;
-    schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 .
+    schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 ;
+    eCH-0264:checks condition:16e174dd-acf0-5b7a-8051-960a5ab30257 ,
+        condition:3502cd25-9048-5141-aa23-12bd9eff6ffb ,
+        condition:541dcdc5-b92c-592e-95b8-35fa6328a22e .
 
 inspectionpoint:c456a666-299e-5829-a5ac-a6fd8b0a64cb a eCH-0264:InspectionPoint ;
     schema:name "Versorgung mit Futter und Wasser"@de,
@@ -11228,7 +11853,11 @@ inspectionpoint:c456a666-299e-5829-a5ac-a6fd8b0a64cb a eCH-0264:InspectionPoint 
         schema:name "03.41_v1, 12, 11"
     ] ;
     schema:position 11 ;
-    schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 .
+    schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 ;
+    eCH-0264:checks condition:f14b2709-c4c9-5e8d-b6af-1b6458eacc09 ,
+        condition:369ba4d6-547b-51d4-b885-988bb40ca628 ,
+        condition:2f1185d8-1b75-51e2-8b9a-2f4140e96b80 ,
+        condition:aefeae78-55be-580d-969e-214bfd7f69e7 .
 
 inspectionpoint:7f7e6516-292a-59b0-b87d-933de3b8cb81 a eCH-0264:InspectionPoint ;
     schema:name "Verletzungen und Tierpflege"@de,
@@ -11250,7 +11879,13 @@ inspectionpoint:7f7e6516-292a-59b0-b87d-933de3b8cb81 a eCH-0264:InspectionPoint 
         schema:name "03.41_v1, 12, 12"
     ] ;
     schema:position 12 ;
-    schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 .
+    schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 ;
+    eCH-0264:checks condition:5d9bb979-e9af-5e43-9079-413a03e7003f ,
+        condition:1ee79cfd-8677-5f23-8855-9c0e1ca45b9d ,
+        condition:33ee98eb-a5b1-5919-b235-acc4a1b183b6 ,
+        condition:ea6f7552-1913-5f1f-8d85-2c67bb6e2e2c ,
+        condition:1dbedca1-2e6d-575f-8443-1f19f0e34080 ,
+        condition:33abf253-54c7-535e-80cc-61cfe8228763 .
 
 inspectionpoint:eda20e46-acb3-5f62-ae0c-2c834dc324ee a eCH-0264:InspectionPoint ;
     schema:name "Eingriffe am Tier"@de,
@@ -11277,7 +11912,14 @@ inspectionpoint:eda20e46-acb3-5f62-ae0c-2c834dc324ee a eCH-0264:InspectionPoint 
     ] ;
     schema:position 13 ;
     schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 ,
-        checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c .
+        checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c ;
+    eCH-0264:checks condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a ,
+        condition:0ca530bf-ba20-5ea3-a55e-82e0f48c52db ,
+        condition:71a031c7-ed33-5e38-863a-f1317dfde3d0 ,
+        condition:8d4cf4c2-2e03-5978-a5ec-982de7efb747 ,
+        condition:e5be1f65-322e-5879-9797-b67cdb4973b1 ,
+        condition:ccd882d2-fc9a-598b-bc8f-f313f20956d1 ,
+        condition:7c524c19-7cd0-5dca-8792-1341042aea4e .
 
 inspectionpoint:3e51dbed-3c13-5f19-9ede-0f0cc8920a9a a eCH-0264:InspectionPoint ;
     schema:name "Eingriffe am Tier"@de,
@@ -11293,7 +11935,13 @@ inspectionpoint:3e51dbed-3c13-5f19-9ede-0f0cc8920a9a a eCH-0264:InspectionPoint 
         schema:name "03.41_v1, 11, 13"
     ] ;
     schema:position 13 ;
-    schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 .
+    schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 ;
+    eCH-0264:checks condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a ,
+        condition:0ca530bf-ba20-5ea3-a55e-82e0f48c52db ,
+        condition:71a031c7-ed33-5e38-863a-f1317dfde3d0 ,
+        condition:8d4cf4c2-2e03-5978-a5ec-982de7efb747 ,
+        condition:e5be1f65-322e-5879-9797-b67cdb4973b1 ,
+        condition:ccd882d2-fc9a-598b-bc8f-f313f20956d1 .
 
 inspectionpoint:ef2a0aa4-1b99-56f8-a8df-6ddd1d71d0ec a eCH-0264:InspectionPoint ;
     schema:name "Ausbildung, Bewilligungen und Meldepflicht"@de,
@@ -11326,7 +11974,13 @@ inspectionpoint:ef2a0aa4-1b99-56f8-a8df-6ddd1d71d0ec a eCH-0264:InspectionPoint 
     ] ;
     schema:position 1 ;
     schema:isPartOf checklist:83d21bff-1c29-5287-8bdd-d0c5846aa72c ,
-        checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c .
+        checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c ;
+    eCH-0264:checks condition:ee4cbe48-9e8b-55b4-a3d3-727c9045d7a6 ,
+        condition:3f6c49d1-fd1a-5850-88c0-8463e61d3bb6 ,
+        condition:cf2a2c6b-dfea-549f-9723-141ece44b32e ,
+        condition:d61a0f63-3b28-568e-a143-d78a61c9c954 ,
+        condition:ed96343c-7c72-50ee-956f-95f56052e728 ,
+        condition:57665bd0-ea8e-5481-9bb6-a87b4f95bd6b .
 
 inspectionpoint:238dbbf1-341b-5233-b2ed-410eeac38173 a eCH-0264:InspectionPoint ;
     schema:name "Mindestabmessungen"@de,
@@ -11359,7 +12013,13 @@ inspectionpoint:238dbbf1-341b-5233-b2ed-410eeac38173 a eCH-0264:InspectionPoint 
     ] ;
     schema:position 2 ;
     schema:isPartOf checklist:83d21bff-1c29-5287-8bdd-d0c5846aa72c ,
-        checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c .
+        checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c ;
+    eCH-0264:checks condition:ee8f1e76-11c9-5e30-8e9d-e585754509e4 ,
+        condition:ed3c7c10-81fc-50b1-994d-686605618a6c ,
+        condition:fe49b765-31b0-5ae7-8707-a82bc654f1b4 ,
+        condition:091021f8-d0d3-59ca-9fa0-6e13f634ca77 ,
+        condition:80919b09-b2c9-5db9-8a3b-85613d9a3ae3 ,
+        condition:214ed3d0-3fd3-5827-b772-d1e489538ee9 .
 
 inspectionpoint:9610d295-a713-5ed3-8adb-914610c8274e a eCH-0264:InspectionPoint ;
     schema:name "Belegung der Gehege"@de,
@@ -11381,7 +12041,12 @@ inspectionpoint:9610d295-a713-5ed3-8adb-914610c8274e a eCH-0264:InspectionPoint 
         schema:name "03.42_v1, 22, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:83d21bff-1c29-5287-8bdd-d0c5846aa72c .
+    schema:isPartOf checklist:83d21bff-1c29-5287-8bdd-d0c5846aa72c ;
+    eCH-0264:checks condition:2a81c836-f6bb-53da-b5fe-9a7395581825 ,
+        condition:ee8f1e76-11c9-5e30-8e9d-e585754509e4 ,
+        condition:ed3c7c10-81fc-50b1-994d-686605618a6c ,
+        condition:091021f8-d0d3-59ca-9fa0-6e13f634ca77 ,
+        condition:52dca8e5-7cc9-5e74-a861-c1f06c2b4e8f .
 
 inspectionpoint:279bcd87-b7bc-51c5-9d15-efcab6a68753 a eCH-0264:InspectionPoint ;
     schema:name "Böden und Weide"@de,
@@ -11403,7 +12068,10 @@ inspectionpoint:279bcd87-b7bc-51c5-9d15-efcab6a68753 a eCH-0264:InspectionPoint 
         schema:name "03.42_v1, 22, 04"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:83d21bff-1c29-5287-8bdd-d0c5846aa72c .
+    schema:isPartOf checklist:83d21bff-1c29-5287-8bdd-d0c5846aa72c ;
+    eCH-0264:checks condition:9ae79be1-394c-5a5c-9a4e-6df7202e2fd9 ,
+        condition:a3c49ddb-7acf-5813-b196-da35f2fafd20 ,
+        condition:5d9bb979-e9af-5e43-9079-413a03e7003f .
 
 inspectionpoint:c7c56377-b4d7-55a6-9faf-061304092749 a eCH-0264:InspectionPoint ;
     schema:name "Zäune und Steuerungsvorrichtungen"@de,
@@ -11425,7 +12093,10 @@ inspectionpoint:c7c56377-b4d7-55a6-9faf-061304092749 a eCH-0264:InspectionPoint 
         schema:name "03.42_v1, 22, 05"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:83d21bff-1c29-5287-8bdd-d0c5846aa72c .
+    schema:isPartOf checklist:83d21bff-1c29-5287-8bdd-d0c5846aa72c ;
+    eCH-0264:checks condition:5d9bb979-e9af-5e43-9079-413a03e7003f ,
+        condition:c861aec9-dbf2-5f30-b353-7575d6895fdd ,
+        condition:47c8b81b-ca49-5a6c-8819-d2b72a93003e .
 
 inspectionpoint:6cb68a89-65a5-5529-a68e-531fa2ac2433 a eCH-0264:InspectionPoint ;
     schema:name "Witterungsschutz"@de,
@@ -11447,7 +12118,9 @@ inspectionpoint:6cb68a89-65a5-5529-a68e-531fa2ac2433 a eCH-0264:InspectionPoint 
         schema:name "03.42_v1, 22, 06"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:83d21bff-1c29-5287-8bdd-d0c5846aa72c .
+    schema:isPartOf checklist:83d21bff-1c29-5287-8bdd-d0c5846aa72c ;
+    eCH-0264:checks condition:2a81c836-f6bb-53da-b5fe-9a7395581825 ,
+        condition:b64361ca-5826-56d1-b2d2-faa93ad42908 .
 
 inspectionpoint:cdc555e4-2d13-52ed-8818-f71efc23d269 a eCH-0264:InspectionPoint ;
     schema:name "Fegebäume, Äste und Suhle"@de,
@@ -11469,7 +12142,9 @@ inspectionpoint:cdc555e4-2d13-52ed-8818-f71efc23d269 a eCH-0264:InspectionPoint 
         schema:name "03.42_v1, 22, 07"
     ] ;
     schema:position 7 ;
-    schema:isPartOf checklist:83d21bff-1c29-5287-8bdd-d0c5846aa72c .
+    schema:isPartOf checklist:83d21bff-1c29-5287-8bdd-d0c5846aa72c ;
+    eCH-0264:checks condition:9fbd7647-a99f-5b39-aa96-201ee98fd89b ,
+        condition:176b68db-c780-51f2-b009-5e46f0db5e22 .
 
 inspectionpoint:9b2c6a24-4cca-5586-bb59-ec3dd1ef42d5 a eCH-0264:InspectionPoint ;
     schema:name "Licht und Lärm"@de,
@@ -11491,7 +12166,9 @@ inspectionpoint:9b2c6a24-4cca-5586-bb59-ec3dd1ef42d5 a eCH-0264:InspectionPoint 
         schema:name "03.42_v1, 22, 08"
     ] ;
     schema:position 8 ;
-    schema:isPartOf checklist:83d21bff-1c29-5287-8bdd-d0c5846aa72c .
+    schema:isPartOf checklist:83d21bff-1c29-5287-8bdd-d0c5846aa72c ;
+    eCH-0264:checks condition:c03934a6-3d6e-509b-bf3d-858c0e6da90e ,
+        condition:3502cd25-9048-5141-aa23-12bd9eff6ffb .
 
 inspectionpoint:3b63fa03-ab85-52c1-a182-ddf71244c752 a eCH-0264:InspectionPoint ;
     schema:name "Versorgung mit Futter und Wasser"@de,
@@ -11513,7 +12190,10 @@ inspectionpoint:3b63fa03-ab85-52c1-a182-ddf71244c752 a eCH-0264:InspectionPoint 
         schema:name "03.42_v1, 22, 09"
     ] ;
     schema:position 9 ;
-    schema:isPartOf checklist:83d21bff-1c29-5287-8bdd-d0c5846aa72c .
+    schema:isPartOf checklist:83d21bff-1c29-5287-8bdd-d0c5846aa72c ;
+    eCH-0264:checks condition:f14b2709-c4c9-5e8d-b6af-1b6458eacc09 ,
+        condition:3b3047a6-40c2-5e0d-80a1-66d4f11f8197 ,
+        condition:369ba4d6-547b-51d4-b885-988bb40ca628 .
 
 inspectionpoint:546737fa-7c09-5e10-a80c-71ad3bd5546a a eCH-0264:InspectionPoint ;
     schema:name "Gruppenhaltung und Sozialkontakt"@de,
@@ -11535,7 +12215,10 @@ inspectionpoint:546737fa-7c09-5e10-a80c-71ad3bd5546a a eCH-0264:InspectionPoint 
         schema:name "03.42_v1, 22, 10"
     ] ;
     schema:position 10 ;
-    schema:isPartOf checklist:83d21bff-1c29-5287-8bdd-d0c5846aa72c .
+    schema:isPartOf checklist:83d21bff-1c29-5287-8bdd-d0c5846aa72c ;
+    eCH-0264:checks condition:b6eba87d-1d5d-578d-ab94-4b521e049256 ,
+        condition:0191d9cf-7a98-5baf-8975-65d56488af26 ,
+        condition:93e430d1-83ef-513c-90ec-689f218724ad .
 
 inspectionpoint:4b4762e0-b52b-572b-a17b-847a872d7876 a eCH-0264:InspectionPoint ;
     schema:name "Verletzungen und Tierpflege"@de,
@@ -11557,7 +12240,16 @@ inspectionpoint:4b4762e0-b52b-572b-a17b-847a872d7876 a eCH-0264:InspectionPoint 
         schema:name "03.42_v1, 22, 11"
     ] ;
     schema:position 11 ;
-    schema:isPartOf checklist:83d21bff-1c29-5287-8bdd-d0c5846aa72c .
+    schema:isPartOf checklist:83d21bff-1c29-5287-8bdd-d0c5846aa72c ;
+    eCH-0264:checks condition:ac5d041b-e9fa-510d-86c0-242d87420b04 ,
+        condition:eb6ada48-6955-5d28-8591-9ff3472e1602 ,
+        condition:5d9bb979-e9af-5e43-9079-413a03e7003f ,
+        condition:1ee79cfd-8677-5f23-8855-9c0e1ca45b9d ,
+        condition:f14b2709-c4c9-5e8d-b6af-1b6458eacc09 ,
+        condition:33ee98eb-a5b1-5919-b235-acc4a1b183b6 ,
+        condition:a3c49ddb-7acf-5813-b196-da35f2fafd20 ,
+        condition:93e430d1-83ef-513c-90ec-689f218724ad ,
+        condition:d61a0f63-3b28-568e-a143-d78a61c9c954 .
 
 inspectionpoint:52a1349e-bf7d-551a-b204-408caf30ff86 a eCH-0264:InspectionPoint ;
     schema:name "Transport, Betäuben und Töten"@de,
@@ -11579,7 +12271,15 @@ inspectionpoint:52a1349e-bf7d-551a-b204-408caf30ff86 a eCH-0264:InspectionPoint 
         schema:name "03.42_v1, 22, 12"
     ] ;
     schema:position 12 ;
-    schema:isPartOf checklist:83d21bff-1c29-5287-8bdd-d0c5846aa72c .
+    schema:isPartOf checklist:83d21bff-1c29-5287-8bdd-d0c5846aa72c ;
+    eCH-0264:checks condition:70fbd882-5d64-5be2-84c9-bc3b5828f30c ,
+        condition:1dbedca1-2e6d-575f-8443-1f19f0e34080 ,
+        condition:ba9edc08-87d2-5367-bfbf-fa84f6971d10 ,
+        condition:9df122b9-7750-531f-8851-ee076fc1f53a ,
+        condition:90b12b79-832e-5352-9c4a-5c85773e8b22 ,
+        condition:6a6100e0-3808-5b01-8cad-9fbfa2be6d7f ,
+        condition:592079f3-286d-56a7-bd71-7594b2556143 ,
+        condition:ea6f7552-1913-5f1f-8d85-2c67bb6e2e2c .
 
 inspectionpoint:5f264931-fc32-5379-9ab2-5141fa5c617f a eCH-0264:InspectionPoint ;
     schema:name "Belegung der Gehege"@de,
@@ -11601,7 +12301,10 @@ inspectionpoint:5f264931-fc32-5379-9ab2-5141fa5c617f a eCH-0264:InspectionPoint 
         schema:name "03.43_v1, 32, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c .
+    schema:isPartOf checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c ;
+    eCH-0264:checks condition:97f53656-df1f-506b-acd9-e14df989ad34 ,
+        condition:80919b09-b2c9-5db9-8a3b-85613d9a3ae3 ,
+        condition:52dca8e5-7cc9-5e74-a861-c1f06c2b4e8f .
 
 inspectionpoint:fc15aaf5-2cef-5e43-b936-e652f83038d6 a eCH-0264:InspectionPoint ;
     schema:name "Böden und Weide"@de,
@@ -11623,7 +12326,9 @@ inspectionpoint:fc15aaf5-2cef-5e43-b936-e652f83038d6 a eCH-0264:InspectionPoint 
         schema:name "03.43_v1, 32, 04"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c .
+    schema:isPartOf checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c ;
+    eCH-0264:checks condition:9ae79be1-394c-5a5c-9a4e-6df7202e2fd9 ,
+        condition:5d9bb979-e9af-5e43-9079-413a03e7003f .
 
 inspectionpoint:d070bf16-cfd8-55fd-a88f-65c4352d1b74 a eCH-0264:InspectionPoint ;
     schema:name "Zäune und Steuerungsvorrichtungen"@de,
@@ -11645,7 +12350,10 @@ inspectionpoint:d070bf16-cfd8-55fd-a88f-65c4352d1b74 a eCH-0264:InspectionPoint 
         schema:name "03.43_v1, 32, 05"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c .
+    schema:isPartOf checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c ;
+    eCH-0264:checks condition:5d9bb979-e9af-5e43-9079-413a03e7003f ,
+        condition:c861aec9-dbf2-5f30-b353-7575d6895fdd ,
+        condition:47c8b81b-ca49-5a6c-8819-d2b72a93003e .
 
 inspectionpoint:3fa1e7c0-11c0-56cc-9b19-09e068db4c9a a eCH-0264:InspectionPoint ;
     schema:name "Witterungsschutz"@de,
@@ -11667,7 +12375,10 @@ inspectionpoint:3fa1e7c0-11c0-56cc-9b19-09e068db4c9a a eCH-0264:InspectionPoint 
         schema:name "03.43_v1, 32, 06"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c .
+    schema:isPartOf checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c ;
+    eCH-0264:checks condition:97f53656-df1f-506b-acd9-e14df989ad34 ,
+        condition:753d11e9-efee-5505-9b5a-f3f4e194c4a8 ,
+        condition:b64361ca-5826-56d1-b2d2-faa93ad42908 .
 
 inspectionpoint:0c1d1e56-3419-5648-bc3e-a86e1e88401b a eCH-0264:InspectionPoint ;
     schema:name "Sandbad und Nistplätze"@de,
@@ -11689,7 +12400,8 @@ inspectionpoint:0c1d1e56-3419-5648-bc3e-a86e1e88401b a eCH-0264:InspectionPoint 
         schema:name "03.43_v1, 32, 07"
     ] ;
     schema:position 7 ;
-    schema:isPartOf checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c .
+    schema:isPartOf checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c ;
+    eCH-0264:checks condition:8adcd142-1050-5a0b-b5d1-eb2434ab4448 .
 
 inspectionpoint:817d8b0f-a0f4-5f18-bdc9-ffcfc29f62e8 a eCH-0264:InspectionPoint ;
     schema:name "Luft, Licht und Lärm"@de,
@@ -11711,7 +12423,10 @@ inspectionpoint:817d8b0f-a0f4-5f18-bdc9-ffcfc29f62e8 a eCH-0264:InspectionPoint 
         schema:name "03.43_v1, 32, 08"
     ] ;
     schema:position 8 ;
-    schema:isPartOf checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c .
+    schema:isPartOf checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c ;
+    eCH-0264:checks condition:16e174dd-acf0-5b7a-8051-960a5ab30257 ,
+        condition:c03934a6-3d6e-509b-bf3d-858c0e6da90e ,
+        condition:3502cd25-9048-5141-aa23-12bd9eff6ffb .
 
 inspectionpoint:c2ad6654-e3af-5250-a5ce-75c8dc9a04b6 a eCH-0264:InspectionPoint ;
     schema:name "Versorgung mit Futter und Wasser"@de,
@@ -11733,7 +12448,10 @@ inspectionpoint:c2ad6654-e3af-5250-a5ce-75c8dc9a04b6 a eCH-0264:InspectionPoint 
         schema:name "03.43_v1, 32, 09"
     ] ;
     schema:position 9 ;
-    schema:isPartOf checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c .
+    schema:isPartOf checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c ;
+    eCH-0264:checks condition:f14b2709-c4c9-5e8d-b6af-1b6458eacc09 ,
+        condition:3b3047a6-40c2-5e0d-80a1-66d4f11f8197 ,
+        condition:369ba4d6-547b-51d4-b885-988bb40ca628 .
 
 inspectionpoint:57f553fb-f4b4-5fba-a6d0-98324b717659 a eCH-0264:InspectionPoint ;
     schema:name "Bewegung"@de,
@@ -11755,7 +12473,8 @@ inspectionpoint:57f553fb-f4b4-5fba-a6d0-98324b717659 a eCH-0264:InspectionPoint 
         schema:name "03.43_v1, 32, 10"
     ] ;
     schema:position 10 ;
-    schema:isPartOf checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c .
+    schema:isPartOf checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c ;
+    eCH-0264:checks condition:3096972f-3236-5455-824b-75d8fe61895d .
 
 inspectionpoint:68bda6f2-58ab-5883-9e0f-6b7bca6d897e a eCH-0264:InspectionPoint ;
     schema:name "Gruppenhaltung und Sozialkontakt"@de,
@@ -11777,7 +12496,8 @@ inspectionpoint:68bda6f2-58ab-5883-9e0f-6b7bca6d897e a eCH-0264:InspectionPoint 
         schema:name "03.43_v1, 32, 11"
     ] ;
     schema:position 11 ;
-    schema:isPartOf checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c .
+    schema:isPartOf checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c ;
+    eCH-0264:checks condition:b6eba87d-1d5d-578d-ab94-4b521e049256 .
 
 inspectionpoint:ee69694c-0e08-54d9-9653-194875b4b932 a eCH-0264:InspectionPoint ;
     schema:name "Verletzungen und Tierpflege"@de,
@@ -11799,7 +12519,15 @@ inspectionpoint:ee69694c-0e08-54d9-9653-194875b4b932 a eCH-0264:InspectionPoint 
         schema:name "03.43_v1, 32, 12"
     ] ;
     schema:position 12 ;
-    schema:isPartOf checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c .
+    schema:isPartOf checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c ;
+    eCH-0264:checks condition:ac5d041b-e9fa-510d-86c0-242d87420b04 ,
+        condition:5d9bb979-e9af-5e43-9079-413a03e7003f ,
+        condition:1ee79cfd-8677-5f23-8855-9c0e1ca45b9d ,
+        condition:f14b2709-c4c9-5e8d-b6af-1b6458eacc09 ,
+        condition:33ee98eb-a5b1-5919-b235-acc4a1b183b6 ,
+        condition:a3c49ddb-7acf-5813-b196-da35f2fafd20 ,
+        condition:9ae79be1-394c-5a5c-9a4e-6df7202e2fd9 ,
+        condition:d61a0f63-3b28-568e-a143-d78a61c9c954 .
 
 inspectionpoint:a94ddcf5-7c54-5147-abd6-6a7dfeb97c10 a eCH-0264:InspectionPoint ;
     schema:name "Transport, Betäuben und Töten"@de,
@@ -11821,7 +12549,15 @@ inspectionpoint:a94ddcf5-7c54-5147-abd6-6a7dfeb97c10 a eCH-0264:InspectionPoint 
         schema:name "03.43_v1, 32, 14"
     ] ;
     schema:position 14 ;
-    schema:isPartOf checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c .
+    schema:isPartOf checklist:3c8cbfda-e1af-5b33-9192-11220bb7e05c ;
+    eCH-0264:checks condition:1dbedca1-2e6d-575f-8443-1f19f0e34080 ,
+        condition:b9eceb67-a0c1-5dd1-89e1-3c5cdb1ec7c6 ,
+        condition:f6666308-98b6-52ed-9e78-8e59d5257fe7 ,
+        condition:66a50890-e68f-53cd-8ef1-0d8d69c8f2d8 ,
+        condition:90b12b79-832e-5352-9c4a-5c85773e8b22 ,
+        condition:6a6100e0-3808-5b01-8cad-9fbfa2be6d7f ,
+        condition:592079f3-286d-56a7-bd71-7594b2556143 ,
+        condition:ea6f7552-1913-5f1f-8d85-2c67bb6e2e2c .
 
 inspectionpoint:2d493695-2036-5fa2-a8b5-da576b6fd3ee a eCH-0264:InspectionPoint ;
     schema:name "Fachliche Voraussetzungen (Qualifikation)"@de,
@@ -11849,7 +12585,11 @@ inspectionpoint:2d493695-2036-5fa2-a8b5-da576b6fd3ee a eCH-0264:InspectionPoint 
         schema:name "03.60_v1, C, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 .
+    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
+    eCH-0264:checks condition:a7bd8bf3-6e6f-5d55-a42b-0a91c30ac2fe ,
+        condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a ,
+        condition:7f1841ab-9c9e-5760-8c65-e3c5cafc66d1 ,
+        condition:c198b52a-7464-5c86-8f36-4abc14ab1f6f .
 
 inspectionpoint:7bec7ee2-f9be-552a-b0ec-aacce85e22d4 a eCH-0264:InspectionPoint ;
     schema:name "Korrektes Alter beim Eingriff"@de,
@@ -11875,7 +12615,8 @@ inspectionpoint:7bec7ee2-f9be-552a-b0ec-aacce85e22d4 a eCH-0264:InspectionPoint 
         schema:name "03.60_v1, D, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 .
+    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
+    eCH-0264:checks condition:c198b52a-7464-5c86-8f36-4abc14ab1f6f .
 
 inspectionpoint:1445429a-5b1b-5f4b-af02-99b4bff7dce9 a eCH-0264:InspectionPoint ;
     schema:name "Vorbereitung der Tiere"@de,
@@ -11891,7 +12632,9 @@ inspectionpoint:1445429a-5b1b-5f4b-af02-99b4bff7dce9 a eCH-0264:InspectionPoint 
         schema:name "03.60_v1, A, 03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 .
+    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
+    eCH-0264:checks condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a ,
+        condition:6ef0240b-93b9-5b74-945e-3d3de1458094 .
 
 inspectionpoint:5e77f7ad-0922-527d-a8d2-be33ebfeb146 a eCH-0264:InspectionPoint ;
     schema:name "Geeigneter Ort der Durchführung"@de,
@@ -11907,7 +12650,8 @@ inspectionpoint:5e77f7ad-0922-527d-a8d2-be33ebfeb146 a eCH-0264:InspectionPoint 
         schema:name "03.60_v1, A, 03a"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 .
+    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
+    eCH-0264:checks condition:6ef0240b-93b9-5b74-945e-3d3de1458094 .
 
 inspectionpoint:8a1fc313-e5f9-54e8-a873-ad9929a50219 a eCH-0264:InspectionPoint ;
     schema:name "Gerätschaften (Wartung, Sauberkeit, korrekter Einsatz)"@de,
@@ -11923,7 +12667,9 @@ inspectionpoint:8a1fc313-e5f9-54e8-a873-ad9929a50219 a eCH-0264:InspectionPoint 
         schema:name "03.60_v1, A, 04"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 .
+    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
+    eCH-0264:checks condition:6ef0240b-93b9-5b74-945e-3d3de1458094 ,
+        condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a .
 
 inspectionpoint:ac56ac06-cf28-5016-8ac9-66d4e5c19835 a eCH-0264:InspectionPoint ;
     schema:name "Schmerzausschaltung/Narkosetiefe"@de,
@@ -11939,7 +12685,8 @@ inspectionpoint:ac56ac06-cf28-5016-8ac9-66d4e5c19835 a eCH-0264:InspectionPoint 
         schema:name "03.60_v1, A, 05"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 .
+    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
+    eCH-0264:checks condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a .
 
 inspectionpoint:7d08f9b6-b997-586a-866e-4b03adc753f7 a eCH-0264:InspectionPoint ;
     schema:name "Vorgehen bei Narkoseproblemen"@de,
@@ -11955,7 +12702,9 @@ inspectionpoint:7d08f9b6-b997-586a-866e-4b03adc753f7 a eCH-0264:InspectionPoint 
         schema:name "03.60_v1, A, 05a"
     ] ;
     schema:position 7 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 .
+    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
+    eCH-0264:checks condition:6ef0240b-93b9-5b74-945e-3d3de1458094 ,
+        condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a .
 
 inspectionpoint:9e189835-c421-571b-9b0d-37efe9266813 a eCH-0264:InspectionPoint ;
     schema:name "Durchführung schmerzhafter Eingriff (Technik), inkl. Überwachung"@de,
@@ -11971,7 +12720,9 @@ inspectionpoint:9e189835-c421-571b-9b0d-37efe9266813 a eCH-0264:InspectionPoint 
         schema:name "03.60_v1, A, 06"
     ] ;
     schema:position 8 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 .
+    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
+    eCH-0264:checks condition:6ef0240b-93b9-5b74-945e-3d3de1458094 ,
+        condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a .
 
 inspectionpoint:412db982-9519-5db1-833b-406ddf38e873 a eCH-0264:InspectionPoint ;
     schema:name "Aufzeichnungen, Menge Arzneimittel plausibel"@de,
@@ -11987,7 +12738,13 @@ inspectionpoint:412db982-9519-5db1-833b-406ddf38e873 a eCH-0264:InspectionPoint 
         schema:name "03.60_v1, A, 07"
     ] ;
     schema:position 9 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 .
+    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
+    eCH-0264:checks condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a ,
+        condition:a7bd8bf3-6e6f-5d55-a42b-0a91c30ac2fe ,
+        condition:54bea9e1-0edf-5fbd-b4c8-3604ba1ca9f7 ,
+        condition:828020d0-6148-58dc-a45d-a8841310e1d4 ,
+        condition:ed49b9cb-324c-5841-ae3c-061c40e2e7f5 ,
+        condition:1015120c-9887-5a0e-979f-ef8f392ae732 .
 
 inspectionpoint:58f785b1-ee11-5069-bdfe-ec2820f5a879 a eCH-0264:InspectionPoint ;
     schema:name "Korrektes Alter beim Eingriff"@de,
@@ -12003,7 +12760,9 @@ inspectionpoint:58f785b1-ee11-5069-bdfe-ec2820f5a879 a eCH-0264:InspectionPoint 
         schema:name "03.60_v1, B, 02"
     ] ;
     schema:position 11 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 .
+    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
+    eCH-0264:checks condition:7f1841ab-9c9e-5760-8c65-e3c5cafc66d1 ,
+        condition:c198b52a-7464-5c86-8f36-4abc14ab1f6f .
 
 inspectionpoint:a24d74af-034e-5ca9-ab8a-edd7e899e302 a eCH-0264:InspectionPoint ;
     schema:name "Vorbereitung der Tiere"@de,
@@ -12023,7 +12782,9 @@ inspectionpoint:a24d74af-034e-5ca9-ab8a-edd7e899e302 a eCH-0264:InspectionPoint 
         schema:name "03.60_v1, C, 03"
     ] ;
     schema:position 12 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 .
+    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
+    eCH-0264:checks condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a ,
+        condition:6ef0240b-93b9-5b74-945e-3d3de1458094 .
 
 inspectionpoint:e6480fdb-3dca-5b9c-b78b-baa44d8c2722 a eCH-0264:InspectionPoint ;
     schema:name "Gerätschaften (Wartung, Sauberkeit, korrekter Einsatz)"@de,
@@ -12051,7 +12812,8 @@ inspectionpoint:e6480fdb-3dca-5b9c-b78b-baa44d8c2722 a eCH-0264:InspectionPoint 
         schema:name "03.60_v1, D, 04"
     ] ;
     schema:position 13 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 .
+    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
+    eCH-0264:checks condition:6ef0240b-93b9-5b74-945e-3d3de1458094 .
 
 inspectionpoint:5d2b9d6c-c7eb-594f-8896-7127d28acff5 a eCH-0264:InspectionPoint ;
     schema:name "Schmerzausschaltung/Narkosetiefe"@de,
@@ -12079,7 +12841,8 @@ inspectionpoint:5d2b9d6c-c7eb-594f-8896-7127d28acff5 a eCH-0264:InspectionPoint 
         schema:name "03.60_v1, D, 05"
     ] ;
     schema:position 14 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 .
+    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
+    eCH-0264:checks condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a .
 
 inspectionpoint:b486a48d-6436-5ce1-ba5a-1b6cfef75b87 a eCH-0264:InspectionPoint ;
     schema:name "Durchführung schmerzhafter Eingriff (Technik), inkl. Überwachung"@de,
@@ -12095,7 +12858,10 @@ inspectionpoint:b486a48d-6436-5ce1-ba5a-1b6cfef75b87 a eCH-0264:InspectionPoint 
         schema:name "03.60_v1, B, 06"
     ] ;
     schema:position 15 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 .
+    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
+    eCH-0264:checks condition:6ef0240b-93b9-5b74-945e-3d3de1458094 ,
+        condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a ,
+        condition:1f0733cb-14ab-5693-aaf0-28e7bdd16f1b .
 
 inspectionpoint:e205f41b-224b-58ce-8f95-7e8a0e59ca18 a eCH-0264:InspectionPoint ;
     schema:name "Aufzeichnungen, Menge Arzneimittel plausibel"@de,
@@ -12111,7 +12877,13 @@ inspectionpoint:e205f41b-224b-58ce-8f95-7e8a0e59ca18 a eCH-0264:InspectionPoint 
         schema:name "03.60_v1, B, 07"
     ] ;
     schema:position 16 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 .
+    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
+    eCH-0264:checks condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a ,
+        condition:a7bd8bf3-6e6f-5d55-a42b-0a91c30ac2fe ,
+        condition:54bea9e1-0edf-5fbd-b4c8-3604ba1ca9f7 ,
+        condition:828020d0-6148-58dc-a45d-a8841310e1d4 ,
+        condition:ed49b9cb-324c-5841-ae3c-061c40e2e7f5 ,
+        condition:1015120c-9887-5a0e-979f-ef8f392ae732 .
 
 inspectionpoint:31252e5d-284b-580c-8aec-975615342a4e a eCH-0264:InspectionPoint ;
     schema:name "Durchführung schmerzhafter Eingriff (Technik), inkl. Überwachung"@de,
@@ -12133,7 +12905,9 @@ inspectionpoint:31252e5d-284b-580c-8aec-975615342a4e a eCH-0264:InspectionPoint 
         schema:name "03.60_v1, D, 06"
     ] ;
     schema:position 22 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 .
+    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
+    eCH-0264:checks condition:6ef0240b-93b9-5b74-945e-3d3de1458094 ,
+        condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a .
 
 inspectionpoint:c116c15f-4e05-5641-a1a9-49ce6e66f865 a eCH-0264:InspectionPoint ;
     schema:name "Aufzeichnungen, Menge Arzneimittel plausibel"@de,
@@ -12155,7 +12929,13 @@ inspectionpoint:c116c15f-4e05-5641-a1a9-49ce6e66f865 a eCH-0264:InspectionPoint 
         schema:name "03.60_v1, D, 07"
     ] ;
     schema:position 23 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 .
+    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
+    eCH-0264:checks condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a ,
+        condition:a7bd8bf3-6e6f-5d55-a42b-0a91c30ac2fe ,
+        condition:54bea9e1-0edf-5fbd-b4c8-3604ba1ca9f7 ,
+        condition:828020d0-6148-58dc-a45d-a8841310e1d4 ,
+        condition:ed49b9cb-324c-5841-ae3c-061c40e2e7f5 ,
+        condition:1015120c-9887-5a0e-979f-ef8f392ae732 .
 
 inspectionpoint:704876f0-7611-557e-bf64-0e5986a8cc4f a eCH-0264:InspectionPoint ;
     schema:name "Fachliche Voraussetzungen (Qualifikation)"@de,
@@ -12171,7 +12951,11 @@ inspectionpoint:704876f0-7611-557e-bf64-0e5986a8cc4f a eCH-0264:InspectionPoint 
         schema:name "03.60_v1, D, 01"
     ] ;
     schema:position 24 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 .
+    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
+    eCH-0264:checks condition:a7bd8bf3-6e6f-5d55-a42b-0a91c30ac2fe ,
+        condition:03e2d2a1-4c53-54d9-8ae8-2524a254ed7b ,
+        condition:7f1841ab-9c9e-5760-8c65-e3c5cafc66d1 ,
+        condition:c198b52a-7464-5c86-8f36-4abc14ab1f6f .
 
 inspectionpoint:b602ceeb-10f7-5028-bb0c-278853dfbdf6 a eCH-0264:InspectionPoint ;
     schema:name "Vorbereitung der Tiere"@de,
@@ -12187,4 +12971,6 @@ inspectionpoint:b602ceeb-10f7-5028-bb0c-278853dfbdf6 a eCH-0264:InspectionPoint 
         schema:name "03.60_v1, D, 03"
     ] ;
     schema:position 26 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 .
+    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
+    eCH-0264:checks condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a ,
+        condition:6ef0240b-93b9-5b74-945e-3d3de1458094 .

@@ -1,0 +1,790 @@
+# ==============================================================================
+# CONDITIONS: TIERGESUNDHEIT, TIERVERKEHR UND TIERISCHE NEBENPRODUKTE
+# ==============================================================================
+#
+# Legal requirements of animal health, animal movements and animal by-products (no appliesTo).
+# Sources: TSV (version 1 Nov 2026: registration, identification, TVD reporting, accompanying documents, bees,
+# aquaculture, semen and embryo establishments, general duties), TSG, IdTVD-V, VTNP (by-product plants,
+# collection points, transport, self-control, processing and disposal routes), and for the veterinary private
+# pharmacy checklist TAMV and HMG (vet-side duties only; shared facts reuse tierarzneimittel.ttl).
+# Not recorded: rules for authorities, payments, transitional provisions, BLV technical directives (ear tag
+# numbers, aquaculture biosecurity details) and acts not in the dataset (BetmG/BetmKV, ISABV-V, VAM, MedBG,
+# ESV, cantonal law).
+
+@prefix condition:       <https://agriculture.ld.admin.ch/inspections/condition/> .
+@prefix passage:         <https://agriculture.ld.admin.ch/inspections/passage/> .
+@prefix program:         <https://agriculture.ld.admin.ch/inspections/program/> .
+@prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
+@prefix prov:            <http://www.w3.org/ns/prov#> .
+@prefix schema:          <http://schema.org/> .
+
+condition:7f67836b-3cdf-5dd6-b409-dabbdf817b03 a eCH-0264:Condition ;
+    schema:name "Die Tiere werden ordnungsgemäss betreut und gepflegt, und es sind die notwendigen Massnahmen getroffen, um sie gesund zu erhalten."@de ;
+    prov:wasDerivedFrom passage:b0437043-7b26-592b-9e43-35b32b7bb155 ,
+        passage:cf5e52bf-939e-5f7b-8356-4c7b7968f696 .
+
+condition:0fcb6a15-5066-53a1-af33-92fd602d91aa a eCH-0264:Condition ;
+    schema:name "Die Biosicherheit in der Tierhaltung ist mit geeigneten Massnahmen gegen die Einschleppung und Verbreitung von Seuchenerregern gewährleistet, auch gegenüber Dritten, die Zutritt zur Tierhaltung haben."@de ;
+    prov:wasDerivedFrom passage:b0437043-7b26-592b-9e43-35b32b7bb155 ,
+        passage:b1ba14be-fb93-5b60-bddd-fc35cf2d3400 ,
+        passage:cf5e52bf-939e-5f7b-8356-4c7b7968f696 .
+
+condition:65629f87-b832-56bf-a842-c2016cf18b8b a eCH-0264:Condition ;
+    schema:name "Der Ausbruch einer Tierseuche und jede verdächtige Erscheinung, die eine Seuche befürchten lässt, sind unverzüglich einer Tierärztin oder einem Tierarzt gemeldet."@de ;
+    prov:wasDerivedFrom passage:589e585b-4914-56d8-9d38-e8fdb648965d ,
+        passage:9e1f0ad4-c2d6-5f8b-829c-a0bb5d100a86 .
+
+condition:3a6bd291-294d-5e40-b55e-04cf4ca0aa4a a eCH-0264:Condition ;
+    schema:name "Bei festgestellter Tierseuche oder Seuchenverdacht ist bis zur amtstierärztlichen Abklärung alles vorgekehrt, um eine Verschleppung zu verhindern; insbesondere werden keine Tiere vom und zum Seuchen- oder Verdachtsherd verbracht."@de ;
+    prov:wasDerivedFrom passage:5cf883d6-e1fd-539e-a86c-6db142ae538e ,
+        passage:9e1f0ad4-c2d6-5f8b-829c-a0bb5d100a86 .
+
+condition:82b439ff-76ad-59cc-94f4-3e54e429a545 a eCH-0264:Condition ;
+    schema:name "Jeder Abort von Tieren der Rindergattung, die drei Monate oder länger trächtig waren, sowie jedes Verwerfen von Schafen, Ziegen und Schweinen ist einer Tierärztin oder einem Tierarzt gemeldet."@de ;
+    prov:wasDerivedFrom passage:96d8085d-0e83-55b0-bcb7-a0c4582036f1 .
+
+condition:a6223500-7005-561a-b144-0df2782384ce a eCH-0264:Condition ;
+    schema:name "An Nutztiere werden keine Speisereste und keine Futtermittel, die Speisereste enthalten, verfüttert."@de ;
+    prov:wasDerivedFrom passage:06de0d7b-856c-57c4-9272-dfc693b03c97 ,
+        passage:29635cd8-5331-5916-8c04-19c8672b1fba .
+
+condition:a6665c99-3bac-5955-9d40-982a87d97843 a eCH-0264:Condition ;
+    schema:name "Rampen, Verladeplätze, Fahrzeuge und Behälter für den Tiertransport sind sauber und werden nach jedem Tiertransport gründlich gereinigt."@de ;
+    prov:wasDerivedFrom passage:c33abe13-c8d5-525e-956d-45ba0bd525d4 .
+
+condition:5b00a7b3-5fee-5343-8e49-f420c5279d28 a eCH-0264:Condition ;
+    schema:name "Eine neue Tierhaltung mit Klauentieren, der Wechsel der Tierhalterin oder des Tierhalters und die Auflösung der Tierhaltung sind der kantonalen Stelle innert drei Arbeitstagen gemeldet."@de ;
+    prov:wasDerivedFrom passage:aaeaaa1e-25b5-5b07-a975-23f15a0dbbce ,
+        passage:e142a67d-e548-5cb2-b4e1-22ab5c973022 .
+
+condition:23dfdde1-b24b-5853-b5f3-b528f22daaa0 a eCH-0264:Condition ;
+    schema:name "Bei Tierhaltungen mit Equiden oder Hausgeflügel sind eine neue Tierhaltung, der Wechsel der Tierhalterin oder des Tierhalters und die Auflösung der Tierhaltung der kantonalen Stelle innert zehn Arbeitstagen gemeldet."@de ;
+    prov:wasDerivedFrom passage:e177dd13-9849-5390-ba49-ef1d3408ca04 ,
+        passage:19c3f83b-22c3-5740-9b0f-014a06f203df .
+
+condition:1478c61a-ac33-5bcf-b558-787732eb4fac a eCH-0264:Condition ;
+    schema:name "Ein neuer Bienenstand, der Wechsel der Imkerin oder des Imkers und die Auflösung eines Bienenstandes sind der kantonalen Stelle innert drei Arbeitstagen gemeldet."@de ;
+    schema:description "Erfasst werden besetzte und unbesetzte Bienenstände."@de ;
+    prov:wasDerivedFrom passage:24c0fd13-fe6d-5715-8099-b13f4f98b085 ,
+        passage:10ab2c3c-d2a8-531f-b868-81c9b433cdda .
+
+condition:a0ba1b74-6f0e-5006-8b9c-b3538b3f545e a eCH-0264:Condition ;
+    schema:name "Ein neuer registrierungspflichtiger Aquakulturbetrieb, der Wechsel der Tierhalterin oder des Tierhalters, wesentliche Änderungen der registrierten Daten und die Auflösung des Betriebs sind der kantonalen Stelle innert zehn Arbeitstagen gemeldet."@de ;
+    schema:description "Registriert werden Name und Adresse, Standort und Koordinaten, Haltungsart und Produktionsform, gehaltene Arten, jährliche Produktionsmenge sowie Wasserversorgung und Abwasserentsorgung. Haltungen zu Zierzwecken und Hälterungen von Wildfängen bis zur Schlachtung sind ausgenommen."@de ;
+    prov:wasDerivedFrom passage:21c2165f-8ab8-5603-b9a1-d2287bdc59ee ,
+        passage:71a38d08-6569-5ea2-af8b-bcd66f39f7c2 ,
+        passage:21674657-933b-5c25-8b99-1998c4c51c9b .
+
+condition:7df64e6c-7bd3-579b-ac2b-eba89b7be317 a eCH-0264:Condition ;
+    schema:name "Jedes Klauentier ist einheitlich, eindeutig und dauerhaft gekennzeichnet, nach den Vorschriften des BLV."@de ;
+    schema:description "Nach den technischen Vorschriften des BLV: Rinder, Bisons, Schafe und Ziegen mit zwei Ohrmarken (bei Schafen eine elektronisch), Schweine und Gehegewild mit einer Ohrmarke der Tierhaltung."@de ;
+    prov:wasDerivedFrom passage:fa3b194d-39be-551c-b861-3fc9d2dcc146 ,
+        passage:e9c878d1-8929-5e34-accb-8f39efc919d4 .
+
+condition:c1ecfb86-acc1-5c77-8d21-e9c8d9578a43 a eCH-0264:Condition ;
+    schema:name "Tiere der Rindergattung sind spätestens 20 Tage nach der Geburt gekennzeichnet."@de ;
+    prov:wasDerivedFrom passage:556d3a9f-8d7a-582a-a5fe-df2e68bd8826 .
+
+condition:e2251f34-01de-5ec2-81b0-8445f679ee10 a eCH-0264:Condition ;
+    schema:name "Klauentiere ausser Rindern und Wild sind spätestens 30 Tage nach der Geburt gekennzeichnet."@de ;
+    prov:wasDerivedFrom passage:d2ec0fa5-bd16-554f-8484-5823e9307afc .
+
+condition:13acb4d0-76a3-5947-abe6-0e65a8a587d1 a eCH-0264:Condition ;
+    schema:name "Gehegewild ist gekennzeichnet, bevor es aus dem Gehege verbracht wird, in dem es geboren wurde."@de ;
+    prov:wasDerivedFrom passage:9b033c67-07a3-54e3-8e0c-8a40e44d3a91 ,
+        passage:a46e55c1-c309-5740-8986-7ce5044bd455 .
+
+condition:f11467b1-24ec-576c-9a00-5c5c6d88edc5 a eCH-0264:Condition ;
+    schema:name "Es werden keine ungekennzeichneten Klauentiere in eine andere Tierhaltung verbracht."@de ;
+    prov:wasDerivedFrom passage:a1d36afe-191c-5dbb-a07f-9fb46b428669 .
+
+condition:4cef3f3f-d061-57d2-b655-138b9425e323 a eCH-0264:Condition ;
+    schema:name "Kennzeichen von Klauentieren werden nur mit Genehmigung der kantonalen Stelle entfernt, bei umgestandenen oder getöteten Tieren erst in der Entsorgungsanlage."@de ;
+    prov:wasDerivedFrom passage:c90d6ddc-996a-56ff-8bee-a49b047b337b ,
+        passage:89403b09-1fb4-549c-b53a-00e793f4e175 .
+
+condition:1c3430d3-dcdc-5580-97a2-089e846af3df a eCH-0264:Condition ;
+    schema:name "Alt- und Neuweltkameliden sind mit einem Mikrochip gekennzeichnet."@de ;
+    schema:description "Nach Acontrol gilt die Pflicht für ab dem 1. November 2022 geborene Tiere."@de ;
+    prov:wasDerivedFrom passage:d46ada28-8727-591a-bf39-59b16a3e1945 .
+
+condition:247f5564-d029-59b1-be38-e6bcead296d6 a eCH-0264:Condition ;
+    schema:name "Jeder Equide ist bis zum 30. November seines Geburtsjahres mit einem Mikrochip gekennzeichnet, ausser er wird vor dem 31. Dezember des Geburtsjahres geschlachtet."@de ;
+    prov:wasDerivedFrom passage:8eaf8ab6-c325-50b5-8a28-8eb3845b7afc .
+
+condition:6f9d8a2a-3830-564c-81cb-4d708292b381 a eCH-0264:Condition ;
+    schema:name "Für jeden Equiden ist bis zum 31. Dezember seines Geburtsjahres ein Equidenpass ausgestellt, für im November und Dezember geborene Equiden bis zum 31. Dezember des Folgejahres."@de ;
+    prov:wasDerivedFrom passage:218d13db-8a22-54a7-8b4b-101cc4ee2aac .
+
+condition:f72f6402-8493-544b-ae2b-9ab00928130d a eCH-0264:Condition ;
+    schema:name "Der Equidenpass, eine Kopie des Signalementblattes oder eine Kopie des Deckblattes mit der Mikrochipnummer befindet sich beim Tier."@de ;
+    prov:wasDerivedFrom passage:6456785d-c5dc-5e9c-8434-93d31c7189ff .
+
+condition:dccc37ab-f188-55e6-9c70-ef74f5541cc9 a eCH-0264:Condition ;
+    schema:name "Bei Tieren der Rinder-, Schaf- und Ziegengattung, Büffeln und Bisons sind Zu- und Abgänge sowie Verendungen innert drei Arbeitstagen der Tierverkehrsdatenbank gemeldet."@de ;
+    prov:wasDerivedFrom passage:beffe1ee-09e8-5936-870d-d3d8b7e8f8fc ,
+        passage:2e20cb0b-15a6-5a71-8673-7876c19b1881 ,
+        passage:8aaf9718-c55c-5d3f-aeb6-0c194e911f4d ,
+        passage:dcd04d79-8ce9-57e8-bd52-f6948ae96b3e .
+
+condition:1965b787-51af-5619-8edc-7256ab108a6b a eCH-0264:Condition ;
+    schema:name "Der Verlust von Ohrmarken bei Tieren der Rinder-, Schaf- und Ziegengattung, Büffeln und Bisons ist innert drei Arbeitstagen der Tierverkehrsdatenbank gemeldet."@de ;
+    prov:wasDerivedFrom passage:beffe1ee-09e8-5936-870d-d3d8b7e8f8fc .
+
+condition:4812d34b-6d96-59c6-95a8-935501246dce a eCH-0264:Condition ;
+    schema:name "Geburten von Tieren der Rinder-, Schaf- und Ziegengattung, Büffeln und Bisons sind innert 30 Tagen der Tierverkehrsdatenbank gemeldet."@de ;
+    prov:wasDerivedFrom passage:3004f131-7744-52eb-aa5c-6a297c48f28e ,
+        passage:2e20cb0b-15a6-5a71-8673-7876c19b1881 ,
+        passage:8aaf9718-c55c-5d3f-aeb6-0c194e911f4d .
+
+condition:43ab11c7-676a-58f1-aa18-4464bfc74015 a eCH-0264:Condition ;
+    schema:name "Zugänge von Tieren der Schweinegattung sind innert drei Arbeitstagen der Tierverkehrsdatenbank gemeldet."@de ;
+    prov:wasDerivedFrom passage:ad0f3d94-91a2-5a15-91ae-18a3f025d347 ,
+        passage:96cbbefd-3d02-5f75-9d0b-80b858301564 ,
+        passage:dcd04d79-8ce9-57e8-bd52-f6948ae96b3e .
+
+condition:725a4cb6-d296-538c-8fe3-102ac3f05df8 a eCH-0264:Condition ;
+    schema:name "Geburt, Verendung oder Euthanasie, Einfuhr, Ausfuhr, Eigentümerwechsel, Verstellen in eine andere Tierhaltung und Kastration eines Hengstes sind bei Equiden innert 30 Tagen der Tierverkehrsdatenbank gemeldet."@de ;
+    schema:description "Keine Meldung ist nötig, wenn das Tier weniger als 30 Tage in der Schweiz, im Ausland oder in der anderen Tierhaltung bleibt."@de ;
+    prov:wasDerivedFrom passage:8d685d31-19c2-553b-b5ba-99f4331e4f88 ,
+        passage:e6b1c83f-ff8b-5233-914d-13d3d47f3b8f ,
+        passage:90d8ce9e-794a-5675-8405-61ee6e1ae529 .
+
+condition:460c3f14-cd4e-5961-a555-e85416ffbbad a eCH-0264:Condition ;
+    schema:name "Der Wechsel des Verwendungszwecks eines Equiden vom Nutztier zum Heimtier ist innert drei Tagen der Tierverkehrsdatenbank gemeldet."@de ;
+    prov:wasDerivedFrom passage:6cd840a8-30d0-513f-a5ca-3713a17089aa ,
+        passage:0c31277b-6163-51c2-a085-d84dfcfd5f50 .
+
+condition:d1336b1a-6ca6-5517-99e1-aaf2f38c3462 a eCH-0264:Condition ;
+    schema:name "In Geflügelhaltungen mit mehr als 250 Plätzen für Zuchttiere, mehr als 1000 Plätzen für Legehennen, mehr als 333 m² Stallgrundfläche für Mastpoulets oder mehr als 200 m² für Masttruten ist das Einstallen jeder neuen Herde innert zehn Tagen der Tierverkehrsdatenbank gemeldet."@de ;
+    schema:description "Zu melden sind die Daten nach Anhang 1 Ziffer 5 IdTVD-V."@de ;
+    prov:wasDerivedFrom passage:02b09ec3-b5e4-51d1-8595-1dc9a2bb9a50 ,
+        passage:a585cb23-6543-5494-a5f2-b573a078ab54 .
+
+condition:c526d0f8-358c-5a25-a551-a78d8d42f27b a eCH-0264:Condition ;
+    schema:name "Für die Klauentiere der Tierhaltung ist ein aktuelles Verzeichnis geführt: bei Rindern und Ziegen mit den Belegungs-, Besamungs- und Sprungdaten, bei Schweinen und Gehegewild mit den Zu- und Abgängen, jeweils spätestens drei Tage nach dem Ereignis erfasst."@de ;
+    schema:description "Bei Rindern, Schafen und Ziegen gilt eine korrekte Tierliste in der TVD als Verzeichnis der Zu- und Abgänge."@de ;
+    prov:wasDerivedFrom passage:465d0bdf-c473-54bd-b123-acad31c05ec2 ,
+        passage:ae586c90-2c47-526c-82b4-f8ca4eae340d ,
+        passage:c0a1b833-eda1-5d4c-a024-ede595085b61 .
+
+condition:38287675-8160-5019-a092-23664a7e3625 a eCH-0264:Condition ;
+    schema:name "Die Daten über Klauentiere, die Bestandeskontrollen und die Begleitdokumente sind während drei Jahren schriftlich oder elektronisch aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:3fadd86e-c1ca-5c74-9a1f-54748756d9b2 .
+
+condition:a6fdb8da-7935-5ec3-9f2a-2b04408601ad a eCH-0264:Condition ;
+    schema:name "Für jedes Klauentier, das in eine andere Tierhaltung verbracht wird, ist ein Begleitdokument ausgestellt und eine Kopie davon aufbewahrt."@de ;
+    schema:description "Ausnahme: Verstellen innerhalb der gleichen Gemeinde zur Sömmerung, Winterung oder zum Weidgang in Bestände der gleichen Tierhaltung mit gleicher Nummer."@de ;
+    prov:wasDerivedFrom passage:f65d567d-ef4d-53ab-96ca-e734e1dc9a9d .
+
+condition:0813ba5a-4eec-5b0f-98d5-685079548b4b a eCH-0264:Condition ;
+    schema:name "Das Begleitdokument enthält die Adresse und TVD- oder BUR-Nummer der Herkunftstierhaltung, die Tierart, die Identifikationsnummer (bei Rindern zusätzlich Alter und Geschlecht, bei Schweinen und Gehegewild die Anzahl Tiere), das Datum des Verbringens, die Adresse der Bestimmungstierhaltung und die unterschriebene Bestätigung, dass keine seuchenpolizeilichen Sperrmassnahmen bestehen."@de ;
+    prov:wasDerivedFrom passage:d8a6a75a-2558-5bfc-b06d-cebd3729d02a .
+
+condition:7a47ba49-3ebd-522f-add2-068f36caac36 a eCH-0264:Condition ;
+    schema:name "Ist die Tierhaltung seuchenpolizeilichen Sperrmassnahmen unterworfen, ist das Begleitdokument nur mit Bescheinigung eines seuchenpolizeilichen Organs ausgestellt."@de ;
+    prov:wasDerivedFrom passage:9f10ea9c-4515-5472-997a-926a44a065f7 .
+
+condition:1270b69a-cf5a-5aca-9ae4-951de4cd8a31 a eCH-0264:Condition ;
+    schema:name "Ein Begleitdokument in Papierform wird während des Transports mitgeführt und dem Empfänger abgegeben; ein elektronisches ist während des Transports und beim Empfänger abrufbar."@de ;
+    prov:wasDerivedFrom passage:3e846843-691f-5284-90b1-31f1e20cbffd ,
+        passage:fdfef0c8-ed10-5c2b-8a96-5367d53a03ac .
+
+condition:57308e68-03af-5dd1-ac86-a7350642d16f a eCH-0264:Condition ;
+    schema:name "Besetzte und unbesetzte Bienenstände sind ordnungsgemäss gewartet, so dass von ihnen keine Seuchengefahr ausgeht."@de ;
+    schema:description "Dazu gehören nach Acontrol z. B. gereinigte und geschlossene leere Beuten, für Bienen und Schädlinge unzugängliche Waben, Futtervorräte und Honiggebinde sowie gereinigte Werkzeuge."@de ;
+    prov:wasDerivedFrom passage:344e33f0-e944-576d-bde7-140674f0b077 .
+
+condition:7f21a50f-4013-5255-a835-d2c0061b4fce a eCH-0264:Condition ;
+    schema:name "Die Bienenbehausungen sind für Kontrollen jederzeit zugänglich, und die Brutnester können jederzeit geöffnet werden."@de ;
+    prov:wasDerivedFrom passage:344e33f0-e944-576d-bde7-140674f0b077 .
+
+condition:0bea3b88-0dac-5ae0-ab58-8a0a85518bf6 a eCH-0264:Condition ;
+    schema:name "Bienenseuchen und der Verdacht auf solche, namentlich Faulbrut, Sauerbrut und der Kleine Beutenkäfer, sind der Bieneninspektorin oder dem Bieneninspektor gemeldet."@de ;
+    prov:wasDerivedFrom passage:80106667-fbb9-515a-bfe2-ceff76b92534 ,
+        passage:9e1f0ad4-c2d6-5f8b-829c-a0bb5d100a86 ,
+        passage:40a3de86-a979-5584-83e3-e9059c06aed4 ,
+        passage:ce54bed9-27db-5293-a729-77cacfac8eb7 .
+
+condition:e868dae7-f292-571e-ad7b-7233778c1e8f a eCH-0264:Condition ;
+    schema:name "Der Befall der Bienenvölker mit der Varroamilbe wird regelmässig kontrolliert und mit geeigneten Massnahmen bekämpft."@de ;
+    schema:description "Die Milbenkrankheiten der Bienen sind zu überwachende Seuchen. Die Bekämpfungspflicht folgt aus der allgemeinen Pflicht, die Tiere gesund zu erhalten und keine Seuchengefahr von den Bienenständen ausgehen zu lassen."@de ;
+    prov:wasDerivedFrom passage:b0437043-7b26-592b-9e43-35b32b7bb155 ,
+        passage:344e33f0-e944-576d-bde7-140674f0b077 ,
+        passage:938ba381-eef2-5e30-b8bd-1b089eec2080 .
+
+condition:e48e292c-3461-5576-b055-d1ab82d5c245 a eCH-0264:Condition ;
+    schema:name "Jeder Bienenstand ist nach den Vorgaben der kantonalen Stelle mit der Identifikationsnummer gekennzeichnet, die von aussen gut sichtbar ist."@de ;
+    prov:wasDerivedFrom passage:a50af9bd-f8eb-5113-9e3d-be636cd79a3a .
+
+condition:66166274-f6b7-5dcd-a9b1-1c5aafdd6a3b a eCH-0264:Condition ;
+    schema:name "Bevor Bienen in einen anderen Inspektionskreis verbracht werden, ist dies den Bieneninspektorinnen oder Bieneninspektoren des alten und des neuen Standorts gemeldet."@de ;
+    schema:description "Ausgenommen ist das Verstellen von Begattungseinheiten auf Belegstationen."@de ;
+    prov:wasDerivedFrom passage:22455827-2030-50bf-85fd-91114f18e0c9 ,
+        passage:898876ac-248d-5f28-a2ef-41028340d3ab .
+
+condition:51e45907-a7b0-53b1-9799-c93302cc564d a eCH-0264:Condition ;
+    schema:name "Die Bestandeskontrolle über die Bienenvölker enthält alle Zu- und Abgänge, die Standorte der Völker und die Verstelldaten."@de ;
+    prov:wasDerivedFrom passage:03cce96b-89aa-5d3c-91bc-ff02601bb300 ,
+        passage:83550762-4fec-56ca-b3c5-e0007160a6e8 .
+
+condition:4f9d0bf6-8447-5772-b61b-134537224875 a eCH-0264:Condition ;
+    schema:name "Die Bestandeskontrollen über Geflügel-, Papageienvögel- und Bienenbestände sind während drei Jahren aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:d49fb981-7d58-5fda-86f1-8784efee7969 .
+
+condition:f54edd01-7ecc-555e-8917-5953dcbc4887 a eCH-0264:Condition ;
+    schema:name "Der Aquakulturbetrieb führt eine Bestandeskontrolle mit den gehaltenen Wassertierarten und der Anzahl oder dem Gesamtgewicht pro Art."@de ;
+    prov:wasDerivedFrom passage:fa9f7113-2d6b-5de2-bd7b-d7c4584b7175 ,
+        passage:80895fda-bb1c-5f5f-9f12-010a761f5e2e ,
+        passage:e7f73f53-f9e0-5e38-83b2-1c267dfce19e .
+
+condition:afc88924-a923-588e-a1ba-e880b8da4093 a eCH-0264:Condition ;
+    schema:name "In der Bestandeskontrolle des Aquakulturbetriebs sind alle Zu- und Abgänge von Wassertieren, Eiern und Samen mit Herkunfts- oder Bestimmungsort, Art, Anzahl oder Gesamtgewicht, Alter und Datum sowie die Abgänge von Erzeugnissen mit Bestimmungsort, Art, Gesamtgewicht und Datum eingetragen."@de ;
+    prov:wasDerivedFrom passage:6ee1f6ce-852f-5fee-90b4-4ff86ba90dba ,
+        passage:448676e2-0028-54dc-a973-36d817e300e3 .
+
+condition:4a200ac1-7ab9-5f81-88b8-99be14147d19 a eCH-0264:Condition ;
+    schema:name "In der Bestandeskontrolle des Aquakulturbetriebs ist die Mortalität in jeder epidemiologischen Einheit eingetragen."@de ;
+    prov:wasDerivedFrom passage:40e9f092-faa3-5640-b785-3550d9c6140b .
+
+condition:3c5b54c3-eb5c-5a67-93b7-96c1590d6b7a a eCH-0264:Condition ;
+    schema:name "Die Dokumente der Bestandeskontrolle des Aquakulturbetriebs sind während drei Jahren aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:f42b7d56-42a7-5003-a9af-58adb289c3ee .
+
+condition:977e3455-2bd5-578c-bdc7-30f9e5a3e1f9 a eCH-0264:Condition ;
+    schema:name "Für lebende Wassertiere, die in einen anderen Aquakulturbetrieb verbracht werden, ist ein Begleitdokument ausgestellt und ein Doppel davon während drei Jahren aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:e09b4215-8903-576d-85da-d337154a1db6 ,
+        passage:14cf56ee-e58f-5747-a8e6-27d124b96118 ,
+        passage:3fadd86e-c1ca-5c74-9a1f-54748756d9b2 .
+
+condition:ca4a5f20-9947-54b4-8d79-66206176d90c a eCH-0264:Condition ;
+    schema:name "Das Begleitdokument für Wassertiere enthält die Adressen des Herkunfts- und des Bestimmungsbetriebs, die Tierart, die Anzahl oder das Gesamtgewicht, das Alter, das Datum des Verbringens und die unterschriebene Bestätigung, dass keine seuchenpolizeilichen Sperrmassnahmen bestehen."@de ;
+    prov:wasDerivedFrom passage:766747e5-4914-5243-ab5d-df04791eeadd .
+
+condition:bb29ef3a-ba95-5c37-9106-fc8b7bbb5d88 a eCH-0264:Condition ;
+    schema:name "Diagnostische Befunde, Impfungen und der Einsatz von Biozidprodukten zur Therapie des Bestandes sind aufgezeichnet."@de ;
+    prov:wasDerivedFrom passage:df8dadcc-42f0-5a8f-b230-9284e65382a7 .
+
+condition:dedbe9e7-0085-5f73-a87c-ea22ad8963c2 a eCH-0264:Condition ;
+    schema:name "Die Aufzeichnungen über Befunde, Impfungen und Biozidprodukte sind während drei Jahren aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:a19921e0-183a-56c0-b624-cc1e02e37238 .
+
+condition:4891b4e3-c000-5523-9753-f48af188d31b a eCH-0264:Condition ;
+    schema:name "Der Aquakulturbetrieb betreibt eine gute Hygienepraxis, welche die Einschleppung und Ausbreitung von Seuchenerregern verhütet."@de ;
+    schema:description "Die Einzelheiten (Personen- und Fahrzeugverkehr, Reinigung und Desinfektion, Schutz vor Eindringen und Entweichen von Tieren, Absonderung) regeln die technischen Vorschriften des BLV."@de ;
+    prov:wasDerivedFrom passage:3cae0f76-3470-54e4-9a48-bc75a330493a ,
+        passage:b0437043-7b26-592b-9e43-35b32b7bb155 .
+
+condition:052b6796-875e-547b-bb06-3c1a57c11237 a eCH-0264:Condition ;
+    schema:name "In Aquakulturbetrieben, die lebende Wassertiere importieren, lebende Wassertiere abgeben (ausser Besatzfischzuchten), mehr als 500 kg pro Jahr produzieren oder Wasser aus einem natürlichen Gewässer verwenden, prüft eine Tierärztin oder ein Tierarzt mit Erfahrung bei Wassertieren mindestens einmal pro Jahr die Gesundheit der Tiere."@de ;
+    prov:wasDerivedFrom passage:a0571a23-5cb0-5eb8-b8b1-7bc17296f91c .
+
+condition:f9702f62-f852-51b7-89cb-eb4181872b7d a eCH-0264:Condition ;
+    schema:name "Bei der Gesundheitsprüfung im Aquakulturbetrieb sind Gesundheitssituation, seitherige Gesundheitsprobleme und Behandlungen, prophylaktische Massnahmen, Behandlungsjournal und Lagerung der Tierarzneimittel, Aufzeichnungen über Befunde und Impfungen sowie Biosicherheit und Hygienepraxis kontrolliert und dokumentiert."@de ;
+    prov:wasDerivedFrom passage:01a1d949-6e2f-594b-8948-d64824387059 .
+
+condition:bb6264a8-5563-515e-9ed7-401495d498e0 a eCH-0264:Condition ;
+    schema:name "Die Dokumentation zur Gesundheitsüberwachung des Aquakulturbetriebs ist während drei Jahren aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:757ca17f-405c-5b73-bb6c-422474cbd44c .
+
+condition:19ac4c2c-210b-5590-81d6-540ddfd149f4 a eCH-0264:Condition ;
+    schema:name "Verdacht und Ausbruch einer Fischseuche in Gewässern mit Fischereirechten sind unverzüglich der für die Fischereiaufsicht zuständigen kantonalen Stelle gemeldet."@de ;
+    prov:wasDerivedFrom passage:df1024b6-1c59-560e-a3a3-3bcf3dba32ea .
+
+condition:832b100d-dbb2-59a1-b3d8-02055d5370e5 a eCH-0264:Condition ;
+    schema:name "Insektenlarven werden nur mit pflanzlichen Substraten, Milch und Milchprodukten, Eiern und Eiprodukten, Kollagen, Gelatine, hydrolysiertem Protein, ausgeschmolzenen Fetten, Fischmehl, Blutprodukten von Nichtwiederkäuern und Di- oder Tricalciumphosphat tierischer Herkunft gefüttert."@de ;
+    prov:wasDerivedFrom passage:1c943ceb-0d38-55df-9311-acc4e495c24f ,
+        passage:7452824a-48ce-54b2-9375-ddbd6df80888 ,
+        passage:ab3bc3cc-9d11-5dae-85a9-87e54d652a27 .
+
+condition:be02f971-5e50-59b0-84a8-42aaee667254 a eCH-0264:Condition ;
+    schema:name "Besamungsstationen, Samenlager, Trennlabore und andere Anlagen zur Samenverarbeitung sowie dazugehörige Aufzucht-, Warte- und Quarantänestationen liegen an einem seuchenpolizeilich unbedenklichen Standort, getrennt von anderen Tierhaltungen."@de ;
+    prov:wasDerivedFrom passage:20c37eae-8a17-5e66-871e-8d2264bbad7f ,
+        passage:b2bb8799-3033-5dcc-82b0-acd1a302bcc0 .
+
+condition:a64d55bc-972e-5f2c-bbb6-43128769ce1c a eCH-0264:Condition ;
+    schema:name "Die baulichen Anlagen ermöglichen eine seuchenpolizeilich gefahrlose Gewinnung, Verarbeitung und Lagerung von Samen und Haltung der Tiere."@de ;
+    prov:wasDerivedFrom passage:f380d27f-a3b7-5194-94a9-a0fb5b0d4c9d ,
+        passage:b2bb8799-3033-5dcc-82b0-acd1a302bcc0 .
+
+condition:90177b07-186f-5bb0-b08e-cea58ec3bcbc a eCH-0264:Condition ;
+    schema:name "Betriebliche Vorkehren stellen sicher, dass bei Gewinnung, Verarbeitung, Lagerung und Abgabe von Samen, Eizellen und Embryonen keine Krankheitskeime verbreitet werden."@de ;
+    prov:wasDerivedFrom passage:4d685212-517a-50bb-9fd6-8324dee99aa1 ,
+        passage:b2bb8799-3033-5dcc-82b0-acd1a302bcc0 ,
+        passage:e681a185-880b-5655-a5cd-d3d0bdf947b7 .
+
+condition:68a49781-7fd3-5ef4-9990-9918248d63c6 a eCH-0264:Condition ;
+    schema:name "Tiere werden vor der Aufnahme in die Besamungsstation einer Quarantäne unterzogen."@de ;
+    prov:wasDerivedFrom passage:cd2a1d26-85ea-5053-ad90-17ed7e166434 .
+
+condition:df32c743-b889-5fdf-8e18-09d06aa6688f a eCH-0264:Condition ;
+    schema:name "Die Tiere der Besamungsstation werden vor der Aufnahme und periodisch während des Aufenthalts untersucht."@de ;
+    prov:wasDerivedFrom passage:7db21e56-03fc-59ff-8568-e2a5e912a662 .
+
+condition:87cdeedc-f3ef-57af-a0d7-cb8357b4f439 a eCH-0264:Condition ;
+    schema:name "Die Besamungsstation oder Anlage zur Samenverarbeitung steht unter der fachtechnischen Leitung einer Tierärztin oder eines Tierarztes."@de ;
+    prov:wasDerivedFrom passage:b2bb8799-3033-5dcc-82b0-acd1a302bcc0 ,
+        passage:08b72817-e50c-5933-a3fe-7004fa64154e .
+
+condition:2369cf1a-5aa4-5ea5-8ba8-d5c68fbedcaa a eCH-0264:Condition ;
+    schema:name "Über Gewinnung, Verarbeitung, Lagerung, Abgabe und Übertragung von Samen, Eizellen und Embryonen sind Aufzeichnungen geführt und während drei Jahren aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:e6975520-40ac-5a4f-bac2-225be99cb237 ,
+        passage:e26e7ee3-03fe-5b19-ac4f-a82935ad3618 ,
+        passage:e280dfbf-7d24-5a30-8201-27de56ce268e ,
+        passage:4d5f439d-c065-5cdf-aa74-6870f7eebd03 ,
+        passage:a658c36a-4e98-590d-b7df-30803e770afa .
+
+condition:84337f46-ec0e-5867-90d2-78eac9ebe952 a eCH-0264:Condition ;
+    schema:name "Der Handel mit oder die Entsorgung von tierischen Nebenprodukten ist der Kantonstierärztin oder dem Kantonstierarzt im Voraus gemeldet, mit Anlagen, Tätigkeiten und Kategorien."@de ;
+    prov:wasDerivedFrom passage:f4f6f18a-429d-5fd6-99bd-04d4c7e4efd7 ,
+        passage:1b5f0f55-4183-5c4c-9f94-f24d77643c2b .
+
+condition:53075b66-ed76-506a-996b-a3fa82f1d302 a eCH-0264:Condition ;
+    schema:name "Namensänderungen, neue oder geänderte Tätigkeiten, die Aufgabe einer Tätigkeit und hygienerelevante Umbauten sind der Kantonstierärztin oder dem Kantonstierarzt gemeldet."@de ;
+    prov:wasDerivedFrom passage:01475a5e-0fed-5ed6-8cdf-c06350652020 .
+
+condition:8490de99-75cd-5615-be14-ed3b09a9a698 a eCH-0264:Condition ;
+    schema:name "Die Gesamtmenge der im Vorjahr entsorgten tierischen Nebenprodukte ist der Kantonstierärztin oder dem Kantonstierarzt bis zum 31. Januar nach Warengruppen aufgeschlüsselt gemeldet."@de ;
+    schema:description "Ausgenommen sind unter anderem Mengen unter 1000 kg pro Jahr."@de ;
+    prov:wasDerivedFrom passage:32d71c24-1dff-51e1-9e71-a33552899f5e ,
+        passage:a93b8854-3d48-5af4-90e6-ab650cd1c636 ,
+        passage:4f602b73-cb97-5779-80da-c771c42b766f .
+
+condition:d6c90411-c284-5dc4-934c-3acd5bdd18f2 a eCH-0264:Condition ;
+    schema:name "Beim Umgang mit tierischen Nebenprodukten werden keine Krankheitserreger verbreitet, und die Umwelt wird nicht gefährdet."@de ;
+    prov:wasDerivedFrom passage:c24caaa4-838b-557d-ac34-93543ad96e9a .
+
+condition:0f9a0b48-3822-597a-9512-46f23f3fed8d a eCH-0264:Condition ;
+    schema:name "Tierische Nebenprodukte der Kategorien 1, 2 und 3 bleiben identifizierbar und getrennt."@de ;
+    schema:description "Mischungen gelten als Material der höchsten Risikokategorie."@de ;
+    prov:wasDerivedFrom passage:a66e9448-95e7-51db-a832-e922f6ae3e35 ,
+        passage:20eab16e-7fa2-5108-89e2-151594c115eb .
+
+condition:d45016e7-9180-5ae2-bf1b-59242ed7ed54 a eCH-0264:Condition ;
+    schema:name "Behälter, Räume, Fahrzeuge und Geräte für tierische Nebenprodukte sind in gutem Zustand, genügend gross, für den Zweck geeignet und werden regelmässig gereinigt."@de ;
+    prov:wasDerivedFrom passage:7127be11-c088-58e7-b635-692ecf8d08d7 ,
+        passage:8abcd321-04cb-5e9a-874c-382b16d2df5c .
+
+condition:70e29a3a-02c3-5b94-8a01-6f09844d36b1 a eCH-0264:Condition ;
+    schema:name "Die Warenflüsse der tierischen Nebenprodukte (Herkunft, Menge, Abnehmer) sind nachvollziehbar dokumentiert."@de ;
+    prov:wasDerivedFrom passage:c0db3ebd-2520-598b-bcf7-c23b1d025de3 .
+
+condition:0a1d2afd-8fdb-5b47-9808-dd8bf1cbc0a3 a eCH-0264:Condition ;
+    schema:name "Ein Kontrollverfahren (Selbstkontrolle), das die Einhaltung der Vorschriften über tierische Nebenprodukte gewährleistet, ist erstellt, dokumentiert und wird laufend angewendet."@de ;
+    prov:wasDerivedFrom passage:2415ec9e-b6c0-5e5d-adb8-beceabf3137c .
+
+condition:9a3ee870-a619-5a7f-ad4f-233420804f89 a eCH-0264:Condition ;
+    schema:name "Die Dokumentation der Selbstkontrolle ist während drei Jahren aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:e4418740-524c-55c6-a4e7-11f71fe77e2a .
+
+condition:a36b434c-8675-5b56-ae97-dab561041943 a eCH-0264:Condition ;
+    schema:name "Bei Abweichungen von den Vorschriften sind unverzüglich die erforderlichen Massnahmen eingeleitet."@de ;
+    prov:wasDerivedFrom passage:b42de748-cb09-54b9-9660-9b6a79dc06c4 .
+
+condition:98af1039-3324-53cb-ae84-2c801a0e4629 a eCH-0264:Condition ;
+    schema:name "In schwerwiegenden Fällen, wie der Anlieferung einer nicht bewilligten Kategorie oder Abweichungen im Sterilisationsprozess, ist die amtliche Tierärztin oder der amtliche Tierarzt informiert."@de ;
+    prov:wasDerivedFrom passage:b42de748-cb09-54b9-9660-9b6a79dc06c4 .
+
+condition:e2ae565a-079c-50af-bcc3-791d0445b2bc a eCH-0264:Condition ;
+    schema:name "In Verarbeitungsbetrieben, Heimtierfutterherstellern sowie Biogas- und Kompostierungsanlagen sind die möglichen Gesundheitsrisiken für Mensch und Tier identifiziert und bewertet."@de ;
+    prov:wasDerivedFrom passage:f3479b96-cb60-5eb4-a8f1-021d01bb69cf ,
+        passage:2415ec9e-b6c0-5e5d-adb8-beceabf3137c .
+
+condition:edd8483f-501a-52f2-b6de-8bb4bd79448f a eCH-0264:Condition ;
+    schema:name "In Verarbeitungsbetrieben, Heimtierfutterherstellern sowie Biogas- und Kompostierungsanlagen sind die kritischen Kontrollpunkte mit Standardwerten und Toleranzbereichen festgelegt."@de ;
+    prov:wasDerivedFrom passage:562d2d28-6334-5deb-a317-936aca3059ae ,
+        passage:39e04c39-328e-5a72-af42-bcdb26e5e399 ,
+        passage:2415ec9e-b6c0-5e5d-adb8-beceabf3137c .
+
+condition:ee006731-a881-507e-b456-64f41708c8d6 a eCH-0264:Condition ;
+    schema:name "In Verarbeitungsbetrieben, Heimtierfutterherstellern sowie Biogas- und Kompostierungsanlagen überwacht ein Monitoring die Einhaltung der Bedingungen an den kritischen Kontrollpunkten."@de ;
+    prov:wasDerivedFrom passage:bd453403-530a-5f08-8fe3-cd28498e93c7 ,
+        passage:2415ec9e-b6c0-5e5d-adb8-beceabf3137c .
+
+condition:35a9f730-52c9-5a63-909c-ab1f14dc2884 a eCH-0264:Condition ;
+    schema:name "In Verarbeitungsbetrieben, Heimtierfutterherstellern sowie Biogas- und Kompostierungsanlagen sind Massnahmen für Abweichungen an den kritischen Kontrollpunkten festgelegt."@de ;
+    prov:wasDerivedFrom passage:c9959728-99a7-58d1-b87e-6be37c8d4605 ,
+        passage:2415ec9e-b6c0-5e5d-adb8-beceabf3137c .
+
+condition:82e36efc-fa90-51c9-9967-6b671d262043 a eCH-0264:Condition ;
+    schema:name "In Verarbeitungsbetrieben, Heimtierfutterherstellern sowie Biogas- und Kompostierungsanlagen sind Verfahren zur Überprüfung der Funktionstüchtigkeit des Kontrollsystems festgelegt."@de ;
+    prov:wasDerivedFrom passage:dcb3d5cf-ca40-57a2-8a8f-761b5f2bd1d6 ,
+        passage:2415ec9e-b6c0-5e5d-adb8-beceabf3137c .
+
+condition:933a371f-404f-5e83-bd08-9e5553944349 a eCH-0264:Condition ;
+    schema:name "In Verarbeitungsbetrieben, Heimtierfutterherstellern sowie Biogas- und Kompostierungsanlagen sind Gefahrenanalyse, kritische Kontrollpunkte, Monitoring, Korrekturmassnahmen und Verifikation dokumentiert."@de ;
+    prov:wasDerivedFrom passage:68b929ee-e5fb-5103-b2f4-950b4ebd4d87 ,
+        passage:b38e4282-4af2-5b21-8165-8dbad31195b6 ,
+        passage:2415ec9e-b6c0-5e5d-adb8-beceabf3137c .
+
+condition:c6aaf9ba-9f7d-5df1-b5ef-4393e4f3d6de a eCH-0264:Condition ;
+    schema:name "Die für die Entsorgungssicherheit notwendigen Vorschriften und Arbeitsanweisungen sind den Beschäftigten bekannt."@de ;
+    prov:wasDerivedFrom passage:c82cda23-e1a6-5090-97f2-43397344b668 .
+
+condition:03fd5f17-03e0-58f8-982c-9e479561f047 a eCH-0264:Condition ;
+    schema:name "Eine für den Betrieb verantwortliche Person setzt die Befolgung der Vorschriften durch und kontrolliert sie."@de ;
+    prov:wasDerivedFrom passage:c82cda23-e1a6-5090-97f2-43397344b668 .
+
+condition:6c14bacd-95c1-570d-8148-4181f01ec9fe a eCH-0264:Condition ;
+    schema:name "Die Anlage ist so gebaut und eingerichtet, dass die unreinen von den reinen Arbeitsgängen getrennt sind und eine Verunreinigung der verarbeiteten tierischen Nebenprodukte ausgeschlossen ist."@de ;
+    prov:wasDerivedFrom passage:3c522eeb-f607-52eb-8ad1-956574afbef1 ,
+        passage:6c788343-c249-5c01-a739-46c79465beea .
+
+condition:3b151378-0c22-580b-b006-73c461f4cf5e a eCH-0264:Condition ;
+    schema:name "Die Anlage liegt in einem Gebäudeteil, der von Nutztierhaltungen, Schlacht- und anderen Lebensmittelbetrieben getrennt ist, und ist von öffentlichen Strassen getrennt."@de ;
+    prov:wasDerivedFrom passage:3b23f931-2b61-5eda-ad41-c74f8f98e105 .
+
+condition:76b13aa7-d9bc-5ab9-97fb-4f76ab9b0f00 a eCH-0264:Condition ;
+    schema:name "Die Anlage entsorgt nur die eine Kategorie tierischer Nebenprodukte, für die sie zugelassen ist, und hat keinen räumlichen oder betrieblichen Zusammenhang mit Anlagen anderer Kategorien."@de ;
+    prov:wasDerivedFrom passage:c40ae856-3b09-5221-8b81-0b1f9e29c768 .
+
+condition:43a9f78f-6fa4-5f45-8925-92c3cdc49e39 a eCH-0264:Condition ;
+    schema:name "Anlagen und Sammelstellen für tierische Nebenprodukte sind eingezäunt oder auf andere Weise gegen den Zugang von Unbefugten und Tieren gesichert."@de ;
+    prov:wasDerivedFrom passage:e4be49d6-2ab0-5c0a-92b4-24ceb347ba87 ,
+        passage:e2322367-d8b0-5c1f-b866-9562e35f1c4e .
+
+condition:8efae6cf-10d1-59a2-a58a-86a0bcddc36f a eCH-0264:Condition ;
+    schema:name "Die Zufahrtswege sind so angelegt, dass die Anlieferung der tierischen Nebenprodukte getrennt von der Auslieferung der verarbeiteten Erzeugnisse erfolgt."@de ;
+    prov:wasDerivedFrom passage:176622b5-5501-53f1-baa0-04ed7a70995c .
+
+condition:7c66c6c5-a245-56ce-b298-62f68542d301 a eCH-0264:Condition ;
+    schema:name "Der unreine Teil der Anlage mit der Entladestelle bildet einen geschlossenen Raum."@de ;
+    prov:wasDerivedFrom passage:b581d7d7-e476-569c-b931-f326dbec61d0 .
+
+condition:5ff1e082-97dc-554e-b4d6-5657732f39d4 a eCH-0264:Condition ;
+    schema:name "Anlagen und Sammelstellen verfügen über einen überdachten Ort für die Annahme der tierischen Nebenprodukte."@de ;
+    prov:wasDerivedFrom passage:246dfbfa-a334-545b-a101-d4f4c20c8b8d ,
+        passage:8976aa9e-d294-54dc-b27b-bef287a43d17 .
+
+condition:fb1636a8-fac9-5fb1-97a1-9ee8a19397d2 a eCH-0264:Condition ;
+    schema:name "Anlagen und Sammelstellen sind leicht zu reinigen und zu desinfizieren, und Flüssigkeiten fliessen von den Fussböden leicht ab."@de ;
+    prov:wasDerivedFrom passage:83f302f3-d0ef-50a0-aed7-0273adc2fa96 ,
+        passage:21b79b6a-dd52-5464-a076-669caffee4fe .
+
+condition:58f75fe5-bb29-583b-b990-c72ea6721637 a eCH-0264:Condition ;
+    schema:name "Anlagen und Sammelstellen verfügen über eine Kühlanlage, die tierische Nebenprodukte, die nicht innert 24 Stunden verarbeitet oder abgeholt werden, auf höchstens +4 °C kühlt."@de ;
+    prov:wasDerivedFrom passage:498705c3-d4d8-5aee-81aa-a3cf8282602e ,
+        passage:9741fe36-f1c4-5c82-a830-002e9c4c5b46 .
+
+condition:4e43dce2-d67c-5765-93bd-29f7aafd9faa a eCH-0264:Condition ;
+    schema:name "Die Anlage verfügt über Waschbecken und genügend Toiletten, Duschen und Umkleideräume für das Personal."@de ;
+    prov:wasDerivedFrom passage:6c3c5faf-c3aa-5d20-bf58-74cec878f689 .
+
+condition:b4c2a278-ff59-5abf-a975-6369ef3ee1a1 a eCH-0264:Condition ;
+    schema:name "In Anlagen für Material der Kategorie 1 oder 2 hält ein Vorbehandlungsprozess im unreinen Teil das tierische Material im Abwasser zurück, so dass die festen Bestandteile höchstens 1 mm Kantenlänge haben."@de ;
+    prov:wasDerivedFrom passage:f18c5189-821b-5e1a-9e9f-05398b409ce7 .
+
+condition:cba3024b-d66c-52ad-a5fb-4494ff516528 a eCH-0264:Condition ;
+    schema:name "In Anlagen für Material der Kategorie 1 oder 2 wird tierisches Material vor dem Vorbehandlungsprozess des Abwassers nicht gemahlen oder zerkleinert, und die zurückgehaltenen Feststoffe werden als Rohmaterial ihrer Kategorie entsorgt."@de ;
+    prov:wasDerivedFrom passage:f18c5189-821b-5e1a-9e9f-05398b409ce7 .
+
+condition:945507fa-9de9-5bec-b80a-8c7d60b509fc a eCH-0264:Condition ;
+    schema:name "Die Sammelstelle verfügt über ein hygienisch einwandfreies Abwasserableitungssystem."@de ;
+    prov:wasDerivedFrom passage:5fcf7c0a-1238-5269-a7d5-4029b3ddb3df .
+
+condition:1cfae814-3382-52f4-900b-c94805542319 a eCH-0264:Condition ;
+    schema:name "Angelieferte tierische Nebenprodukte werden ordnungsgemäss gelagert und möglichst rasch verarbeitet, verwertet oder verbrannt."@de ;
+    prov:wasDerivedFrom passage:9e41185e-551f-5465-a76a-53ad2c19e228 .
+
+condition:9e026fd7-0bd6-5265-860e-1a11a5c29749 a eCH-0264:Condition ;
+    schema:name "Rohe tierische Nebenprodukte werden im Schlachtbetrieb oder in der Sammelstelle gekühlt aufbewahrt oder möglichst rasch in eine bewilligte Anlage gebracht."@de ;
+    prov:wasDerivedFrom passage:94e3b626-8349-5fa2-b375-46e5ab99852e .
+
+condition:77803292-ef8f-53f7-b56a-4d6017cd9879 a eCH-0264:Condition ;
+    schema:name "Tierische Nebenprodukte werden nicht zusammen mit Tieren transportiert."@de ;
+    prov:wasDerivedFrom passage:94e3b626-8349-5fa2-b375-46e5ab99852e .
+
+condition:f44e1d24-68c8-5c59-ab82-9de5cc090cb8 a eCH-0264:Condition ;
+    schema:name "Container, Behälter und Fahrzeuge für Rohmaterial werden an einem dafür bestimmten Ort gereinigt, ohne dass verarbeitete Erzeugnisse kontaminiert werden können."@de ;
+    prov:wasDerivedFrom passage:8758510d-9fff-547b-a759-fd22b3290015 .
+
+condition:06d03013-0021-57fa-aff3-07efa3555d14 a eCH-0264:Condition ;
+    schema:name "Personen aus dem unreinen Bereich betreten den reinen Bereich nur nach Wechsel der Arbeitskleidung und Fussbekleidung oder Desinfektion der Fussbekleidung."@de ;
+    prov:wasDerivedFrom passage:e80096e3-3627-588e-b14f-ab3ee85cb7ff .
+
+condition:c13123ab-a0a6-5337-97fb-ee5c6849f9c7 a eCH-0264:Condition ;
+    schema:name "Ausrüstungen und Geräte werden nur gereinigt und desinfiziert vom unreinen in den reinen Bereich gebracht."@de ;
+    prov:wasDerivedFrom passage:e80096e3-3627-588e-b14f-ab3ee85cb7ff .
+
+condition:73073819-f368-59f1-8c78-416325046bc4 a eCH-0264:Condition ;
+    schema:name "Der Personalverkehr zwischen den Arbeitsbereichen der Anlage ist geregelt, einschliesslich der Benutzung von Fuss- und Durchfahrbecken."@de ;
+    prov:wasDerivedFrom passage:e80096e3-3627-588e-b14f-ab3ee85cb7ff .
+
+condition:a172e533-73ab-56b8-933f-fa66a130bc58 a eCH-0264:Condition ;
+    schema:name "Bei vorgeschriebener Hitzebehandlung werden Temperatur, Dauer und gegebenenfalls Druck ständig erhoben und aufgezeichnet."@de ;
+    prov:wasDerivedFrom passage:182e11c0-84b5-5953-aaa0-a5b53b87d902 .
+
+condition:38cd5746-e5a2-5fc7-84df-6fd6aed9a66a a eCH-0264:Condition ;
+    schema:name "Die Messgeräte für die Prozessparameter werden regelmässig kalibriert."@de ;
+    prov:wasDerivedFrom passage:182e11c0-84b5-5953-aaa0-a5b53b87d902 ,
+        passage:c1354b4c-7e85-5124-93f5-3f870a403480 .
+
+condition:37df9809-4f23-5c54-b1f9-055b1ff92166 a eCH-0264:Condition ;
+    schema:name "Material, das möglicherweise nicht ausreichend hitzebehandelt wurde, wird erneut eingespeist und hitzebehandelt oder gesammelt und verarbeitet."@de ;
+    prov:wasDerivedFrom passage:5610eec8-45ee-586b-abdd-ea45ba70eb90 .
+
+condition:4d8eb285-1ddb-5d90-8f74-ab56816e23c2 a eCH-0264:Condition ;
+    schema:name "Verarbeitete Erzeugnisse werden so gelagert und entsorgt, dass eine Rekontamination ausgeschlossen ist."@de ;
+    prov:wasDerivedFrom passage:3812820b-7daa-5f6d-b130-7a1d370d5ce6 ,
+        passage:3ae5cb9e-61ba-5cd0-a8c2-c1300641616f .
+
+condition:85824b60-9faf-518e-a47e-931187f3e977 a eCH-0264:Condition ;
+    schema:name "Anlagen und Sammelstellen verfügen über Einrichtungen zur Reinigung und Desinfektion von Räumen, Behältern und Geräten sowie zum Händewaschen."@de ;
+    prov:wasDerivedFrom passage:83fb308c-1699-5f90-b367-45331ca0153b ,
+        passage:98c6eec7-e3a1-5c84-aa55-1913cde352f8 .
+
+condition:0aff59be-6043-529e-9622-aafe2a8af9e6 a eCH-0264:Condition ;
+    schema:name "Anlagen, in denen rohe tierische Nebenprodukte entsorgt werden, verfügen über eine Einrichtung zur Reinigung und Desinfektion von Fahrzeugen."@de ;
+    prov:wasDerivedFrom passage:1a27efd4-b0f1-5f8d-a67c-609ef7dcb149 .
+
+condition:2e8034b2-1c3d-5042-bca4-bc3b548527c3 a eCH-0264:Condition ;
+    schema:name "Anlagen, Sammelstellen und Fahrzeuge sind sauber und werden regelmässig desinfiziert."@de ;
+    prov:wasDerivedFrom passage:4b158ad6-f1ab-5028-b444-bf8d69fe46ae ,
+        passage:ac4e2c5b-c743-5707-bd57-694722ea29fb .
+
+condition:d4154bc4-72a1-575a-8f55-e4565f2a9adc a eCH-0264:Condition ;
+    schema:name "Für alle Bereiche der Anlage sind Reinigungsverfahren festgelegt und dokumentiert, und geeignete Putzgeräte und Reinigungsmittel sind vorhanden."@de ;
+    prov:wasDerivedFrom passage:64863d1d-534e-584c-9e0a-300940310e35 .
+
+condition:2cdbf561-6c67-5614-8872-ed29f8f88e2b a eCH-0264:Condition ;
+    schema:name "In Anlagen und Sammelstellen ist Vögeln und Nagern der Zugang verwehrt, und Insekten werden bekämpft."@de ;
+    prov:wasDerivedFrom passage:e423fc64-0f5b-5450-86e2-460020b55ebf ,
+        passage:a0b0dd5b-12e7-5de4-ae4c-a7589309fc83 ,
+        passage:a4354ce4-52a0-5f3a-9ca2-7b9512260bc8 .
+
+condition:3776f28a-edf5-5819-ac1c-88eb9a7beb73 a eCH-0264:Condition ;
+    schema:name "Für die Anlage ist ein dokumentierter Bekämpfungsplan gegen Vögel, Nager und Insekten vorhanden."@de ;
+    prov:wasDerivedFrom passage:e423fc64-0f5b-5450-86e2-460020b55ebf .
+
+condition:5f667096-76f4-5270-90d2-173bf56efcf7 a eCH-0264:Condition ;
+    schema:name "Die Anlage verfügt über Einrichtungen zur Luftreinigung, die Geruchsemissionen begrenzen und die Verbreitung von Krankheitserregern verhindern."@de ;
+    prov:wasDerivedFrom passage:e14bfb59-fb04-5fc1-9082-57231b2eb8f5 .
+
+condition:291347a3-42df-5ad2-a3e1-5ff519f197f4 a eCH-0264:Condition ;
+    schema:name "In Verbrennungsanlagen werden tierische Nebenprodukte vor der Verbrennung in geschlossenen Behältern gelagert."@de ;
+    prov:wasDerivedFrom passage:42ebd131-2a43-52f1-a719-40cb68a3dc6a .
+
+condition:bee74092-7cac-5e01-bb81-4f0cdde9f2be a eCH-0264:Condition ;
+    schema:name "In Verbrennungsanlagen werden Temperatur und Zeit der Verbrennung ständig erhoben und aufgezeichnet."@de ;
+    prov:wasDerivedFrom passage:b15be701-fe96-5397-a0af-a970f10d4829 .
+
+condition:42b64662-72b9-5110-a219-2aac9f8e08ab a eCH-0264:Condition ;
+    schema:name "Befindet sich auf dem Areal der Anlage eine Tierhaltung, sind Anlage und Stall in separaten Gebäuden, und Tierbestand, Futter und Einstreu sind vollständig physisch von der Anlage getrennt."@de ;
+    prov:wasDerivedFrom passage:284eebd2-fbdd-5ba5-ba2e-f27fccf198ee ,
+        passage:5570a5d6-7a99-5b35-8212-3421e6449e1f .
+
+condition:ab7f27c5-5ef3-5608-8018-e89c40b141e4 a eCH-0264:Condition ;
+    schema:name "Nutztiere haben weder direkten noch indirekten Kontakt zur Anlage oder zu Fahrzeugen, Behältern und Geräten für tierische Nebenprodukte."@de ;
+    prov:wasDerivedFrom passage:582fcbf6-d6e1-5911-88f3-a274463aedb8 .
+
+condition:946d1469-d324-589c-b296-748b04be3488 a eCH-0264:Condition ;
+    schema:name "Tierische Nebenprodukte sind mit einem Etikett in der Farbe und Bezeichnung ihrer Kategorie gekennzeichnet: Kategorie 1 schwarz, Kategorie 2 gelb «Darf nicht verfüttert werden», Kategorie 3 grün «Nicht für den menschlichen Verzehr»."@de ;
+    prov:wasDerivedFrom passage:659cd002-baa3-5856-beb5-08cb19d01a81 ,
+        passage:f5c7577b-3265-5083-8cd5-2a43a8bb9194 .
+
+condition:a340fee1-e149-55d5-8b81-7f140d4890fe a eCH-0264:Condition ;
+    schema:name "Drucksterilisiertes Material der Kategorien 1 und 2 ist mit Glycerintriheptanoat (GTH) markiert, mit dokumentierter Mindestkonzentration von 250 mg GTH pro kg Fett, ausser es wird direkt in der gleichen Anlage oder über ein geschlossenes System verbrannt."@de ;
+    prov:wasDerivedFrom passage:caf7d347-17b6-50cb-84b6-b3942e4fa724 .
+
+condition:29bd9662-8704-5b90-961d-18da6bd68860 a eCH-0264:Condition ;
+    schema:name "Während des Transports liegt den tierischen Nebenprodukten ein Begleitpapier oder ein Entscheid der Fleischkontrolle bei."@de ;
+    prov:wasDerivedFrom passage:e836bef0-c548-5ccf-aae1-6e6052cab3d5 .
+
+condition:34735b06-62c4-5991-9558-7820c4be4b2a a eCH-0264:Condition ;
+    schema:name "Das Begleitpapier enthält Abholdatum, Beschreibung und Kategorie des Materials, Gewicht, gegebenenfalls Tierart und Ohrmarkennummer sowie Name, Anschrift und Kontrollnummer von Herkunftsbetrieb, Transportunternehmen und Empfängerbetrieb."@de ;
+    prov:wasDerivedFrom passage:73d0cd8e-8d15-5f02-9e9e-c41069dfe212 .
+
+condition:391374b4-5f71-5868-aec1-f867d963b0fd a eCH-0264:Condition ;
+    schema:name "Die Absenderin oder der Absender stellt das Begleitpapier in mindestens drei Exemplaren aus; das Original begleitet die Sendung bis zum Empfängerbetrieb, je eine Kopie bleibt beim Herkunftsbetrieb und beim Transportunternehmen."@de ;
+    prov:wasDerivedFrom passage:3fff5480-33a4-543d-b9c5-d25abae5e049 ,
+        passage:8ae02b0e-aed6-5ce0-8d69-e4bb6448e026 .
+
+condition:71d80b36-a02d-5a11-be92-006fe9c2886d a eCH-0264:Condition ;
+    schema:name "Bei der Annahme wird geprüft, ob die angelieferten tierischen Nebenprodukte dem Begleitpapier und der bewilligten Kategorie der Anlage entsprechen."@de ;
+    prov:wasDerivedFrom passage:b42de748-cb09-54b9-9660-9b6a79dc06c4 ,
+        passage:a66e9448-95e7-51db-a832-e922f6ae3e35 ,
+        passage:e836bef0-c548-5ccf-aae1-6e6052cab3d5 .
+
+condition:2ec7d288-234c-5ca6-98ce-382b6d2093b0 a eCH-0264:Condition ;
+    schema:name "Die Begleitpapiere sind während drei Jahren aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:00fbd191-171a-53a6-832c-6d670998e122 .
+
+condition:5a84d4ed-96e0-5129-b27f-c7aaebfb43ea a eCH-0264:Condition ;
+    schema:name "Tierische Nebenprodukte werden in fest verschlossenen Verpackungen oder in abgedeckten, dichten, korrosionsbeständigen und leicht zu reinigenden Behältern oder Fahrzeugen transportiert."@de ;
+    prov:wasDerivedFrom passage:c1c584d7-9060-5244-a611-09c131967c09 .
+
+condition:96b4b3e4-36e6-5bff-bfff-ea3c6b3645b5 a eCH-0264:Condition ;
+    schema:name "Fahrzeuge, wiederverwendbare Behälter und Geräte, die mit tierischen Nebenprodukten in Berührung kommen, werden nach jeder Verwendung gereinigt und desinfiziert."@de ;
+    prov:wasDerivedFrom passage:e68f4391-b26b-5034-bc46-49cc66a242a0 .
+
+condition:7065a3bd-270d-55b2-af7b-fe58c259c0b9 a eCH-0264:Condition ;
+    schema:name "Behälter für tierische Nebenprodukte werden nicht für Lebensmittel verwendet."@de ;
+    prov:wasDerivedFrom passage:3b3ed8b3-b3a4-5ba0-a5b2-15c8451ae88b .
+
+condition:2df408d1-5b9d-523e-8f76-c14642d61a83 a eCH-0264:Condition ;
+    schema:name "Rohe tierische Nebenprodukte der Kategorie 3 für Futtermittel oder Heimtierfutter werden gekühlt oder gefroren transportiert, ausser sie werden innert 24 Stunden ab Versand verarbeitet oder erneut gekühlt."@de ;
+    prov:wasDerivedFrom passage:1969bbac-8917-5dc4-b3f9-be4aff9287c6 ,
+        passage:a9312533-def0-5f4a-81f3-fc84e029a7a2 .
+
+condition:3cf94473-fa20-5d95-b68d-18991899f90b a eCH-0264:Condition ;
+    schema:name "Tierische Nebenprodukte werden nach einer zulässigen Methode so verarbeitet, dass allfällige Krankheitserreger vernichtet werden."@de ;
+    prov:wasDerivedFrom passage:4977db81-96d9-52d7-8c55-c4c4d76add61 .
+
+condition:db553464-5d29-5dbd-a397-9df0a211a841 a eCH-0264:Condition ;
+    schema:name "Das Rohmaterial ist vor der Drucksterilisation auf höchstens 50 mm Partikelgrösse zerkleinert; die Zerkleinerung wird kontrolliert und aufgezeichnet."@de ;
+    prov:wasDerivedFrom passage:a7035a20-4c99-5059-baac-327a1f2eee07 .
+
+condition:f2b8ac48-1359-5661-b0c4-2e6110d0567f a eCH-0264:Condition ;
+    schema:name "Die Drucksterilisation entspricht in ihrer Wirkung einer Erhitzung auf eine Kerntemperatur von mindestens 133 °C bei 3 bar während 20 Minuten."@de ;
+    prov:wasDerivedFrom passage:093c27de-8188-59d4-aad1-4a82953360e6 .
+
+condition:0cfc827b-eb2f-5986-87b5-3009e8e347cd a eCH-0264:Condition ;
+    schema:name "Tierische Nebenprodukte der Kategorie 1 werden direkt verbrannt oder drucksterilisiert und anschliessend verbrannt oder zur Gewinnung von Brenn- oder Treibstoffen verwendet."@de ;
+    prov:wasDerivedFrom passage:1b77bfcb-7e67-5a77-8247-69206c92793f .
+
+condition:7a53459a-ebaa-5a89-be8d-c0915574c21d a eCH-0264:Condition ;
+    schema:name "Tierische Nebenprodukte der Kategorie 2 werden wie Material der Kategorie 1 entsorgt oder nach Drucksterilisation in Biogas- oder Kompostierungsanlagen, Düngern oder technischen Erzeugnissen verwertet."@de ;
+    prov:wasDerivedFrom passage:ac964017-eeac-57c0-9987-b6eba4eec2ef .
+
+condition:b3af51e9-3cdd-5f96-87a1-adcc55d5c66f a eCH-0264:Condition ;
+    schema:name "Tierische Nebenprodukte der Kategorie 3 werden wie Material der Kategorie 2 entsorgt, in Biogas- oder Kompostierungsanlagen verwertet oder als Tierfutter, für Dünger oder technische Erzeugnisse verwendet."@de ;
+    prov:wasDerivedFrom passage:ae1af917-e587-5cef-8118-190ffe8c5395 .
+
+condition:9df34b4d-685c-5a05-bb6e-90e3506f01a7 a eCH-0264:Condition ;
+    schema:name "Tierische Nebenprodukte und daraus verarbeitete Erzeugnisse werden nur an bewilligte oder registrierte Anlagen und Betriebe weitergegeben."@de ;
+    prov:wasDerivedFrom passage:94e3b626-8349-5fa2-b375-46e5ab99852e ,
+        passage:073bab3b-089f-518c-890f-478fef7da312 ,
+        passage:16015d16-ebfa-52c2-821c-136286d60a06 .
+
+condition:c3cc8d27-605f-5fc5-8531-87b1c39f98e0 a eCH-0264:Condition ;
+    schema:name "Rückstände aus Verbrennungs-, Biogas- und Kompostierungsanlagen werden nach der Abfallverordnung entsorgt oder verwertet."@de ;
+    prov:wasDerivedFrom passage:fc046ff1-39f8-54ef-ae33-d9a29eab42e0 ,
+        passage:09881254-9279-5b3c-83ae-e1819a5b1acf .
+
+condition:77b5ab14-c0b6-5cf6-8c71-525e82a03881 a eCH-0264:Condition ;
+    schema:name "Tierische Nebenprodukte, die nicht selber vorschriftsgemäss entsorgt werden können, werden an die vom Kanton bestimmte Sammelstelle geliefert."@de ;
+    prov:wasDerivedFrom passage:1a8fbba6-8488-546d-9e53-38ad1928ec34 ,
+        passage:9b08b05c-f1c2-5a7b-9725-d7dce0ef2846 .
+
+condition:0945e8d3-5a7f-54b6-a241-97c4486ceafe a eCH-0264:Condition ;
+    schema:name "Nicht tierärztliches Personal gibt verschreibungspflichtige Arzneimittel nur unter der Kontrolle einer abgabeberechtigten Tierärztin oder eines abgabeberechtigten Tierarztes ab."@de ;
+    prov:wasDerivedFrom passage:4a11fbe7-82b7-570a-8996-f1ed969f9578 .
+
+condition:9e822e4f-bb80-578b-8da4-6b938f9d869f a eCH-0264:Condition ;
+    schema:name "Es werden nur zugelassene Arzneimittel, nicht zulassungspflichtige Arzneimittel oder vorschriftsgemäss eingeführte Arzneimittel gelagert, angewendet und abgegeben."@de ;
+    prov:wasDerivedFrom passage:ae824f3a-ef08-5393-b998-b17026462203 ,
+        passage:d9642b32-5ac6-541d-ab11-3006056085ef .
+
+condition:a3d7060c-5504-56f8-af2e-16f62dfe04de a eCH-0264:Condition ;
+    schema:name "Arzneimittel werden nach den anerkannten Regeln der veterinärmedizinischen und pharmazeutischen Wissenschaften verschrieben, abgegeben und angewendet."@de ;
+    prov:wasDerivedFrom passage:dff94fdd-ac39-55fa-9906-907d0d2b108a ,
+        passage:fd97fefb-6ed3-5c9f-a4df-2ddc86e9de94 .
+
+condition:82c1dcc2-3c86-5f6d-9fd5-8d6d684ae290 a eCH-0264:Condition ;
+    schema:name "Arzneimittel werden nur für Tiere verschrieben, deren Gesundheitszustand der verschreibenden Person bekannt ist."@de ;
+    prov:wasDerivedFrom passage:a09b051c-94bf-546e-b457-5a0378c9a51a .
+
+condition:69e9e2d3-8767-5d53-9c0b-65ed89653ce1 a eCH-0264:Condition ;
+    schema:name "Vor der Verschreibung oder Abgabe buchführungspflichtiger Tierarzneimittel für Nutztiere ohne TAM-Vereinbarung beurteilt die Tierärztin oder der Tierarzt den Gesundheitszustand der Tiere persönlich (Bestandesbesuch)."@de ;
+    prov:wasDerivedFrom passage:31782dac-7ddf-5d57-8970-6b99544622de ,
+        passage:713e5ce4-3e7a-53f6-9e6d-84713401ead3 .
+
+condition:ab43d152-b22a-5032-96f3-886b7c77a0e4 a eCH-0264:Condition ;
+    schema:name "Bei einem Bestandesbesuch wird nur die Menge Tierarzneimittel verschrieben oder abgegeben, die für Behandlung und Nachbehandlung der aktuell betroffenen Tiere notwendig ist."@de ;
+    prov:wasDerivedFrom passage:6713462d-d770-57f8-bc1b-6c38415a3239 .
+
+condition:fafa2bae-2d15-551c-8881-3aac4c9f1686 a eCH-0264:Condition ;
+    schema:name "Wer die Inhaberin oder den Inhaber einer TAM-Vereinbarung vertritt, verschreibt oder gibt Tierarzneimittel nur für die aktuelle Indikation und die aktuell zu behandelnden Tiere ab."@de ;
+    prov:wasDerivedFrom passage:fad97177-091d-5c3f-868a-e0c74a17b566 .
+
+condition:00663b15-29a2-56e5-8f74-45e42c926d2d a eCH-0264:Condition ;
+    schema:name "Die Unterlagen zu TAM-Vereinbarung und Betriebsbesuchen, zu Fütterungsarzneimittel-Vereinbarungen, die Buchführung über Tierarzneimittel sowie die Verschreibungen von Fütterungsarzneimitteln und Arzneimittel-Vormischungen sind während drei Jahren aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:cd451a9c-583c-5d25-a43b-e1f43e3183ce .
+
+condition:ae302fea-a019-5075-8de2-ed9a04c30929 a eCH-0264:Condition ;
+    schema:name "Bei der Abgabe buchführungspflichtiger Tierarzneimittel ist eine Anwendungsanweisung mit Tier oder Tiergruppe, Indikation, Applikation, Dosierung und Dauer, Absetzfristen und nötigenfalls Lagerungsvorschriften formuliert."@de ;
+    prov:wasDerivedFrom passage:beaa561b-d47a-566b-941f-3a6b4d0398ec .
+
+condition:860adfe5-b7ee-5d46-932d-5f1dd2938755 a eCH-0264:Condition ;
+    schema:name "Tierarzneimittel zur Schmerzausschaltung bei der Enthornung oder Kastration werden nur an Tierhalterinnen und Tierhalter mit Sachkundenachweis abgegeben."@de ;
+    prov:wasDerivedFrom passage:a4242813-60fe-5c06-8950-14ff08b57fe2 .
+
+condition:5c32ede5-a8ad-5912-b18a-6d6ce4287696 a eCH-0264:Condition ;
+    schema:name "Betäubungsmittel werden nicht für Nutztiere abgegeben, ausser für eine unmittelbar vorgesehene Distanzimmobilisation von Gehege- oder freilebendem Wild."@de ;
+    prov:wasDerivedFrom passage:d66281b4-938c-5991-8b6d-383be7881fcb .
+
+condition:fc14401f-7082-5db5-b245-05dcb0653921 a eCH-0264:Condition ;
+    schema:name "Impfungen, die durch ein tierärztliches Zeugnis zu bestätigen sind, werden nur in Anwesenheit der Tierärztin oder des Tierarztes durchgeführt."@de ;
+    prov:wasDerivedFrom passage:e57a72eb-8a25-5bf1-99e0-37c3a7b8e1a0 .
+
+condition:f8f45afa-b547-5caa-9f2c-37708a4a1968 a eCH-0264:Condition ;
+    schema:name "Antibiotika werden nicht routinemässig verschrieben, abgegeben oder angewendet, um mangelhafte Hygiene, Haltung, Pflege oder Betriebsführung auszugleichen."@de ;
+    prov:wasDerivedFrom passage:c290a59a-fc9d-50cc-b060-e86cf9f45d8d .
+
+condition:1ceaec35-9942-5aa4-b32a-8fe90501b927 a eCH-0264:Condition ;
+    schema:name "Für den Menschen reservierte antimikrobielle Wirkstoffe nach der Durchführungsverordnung (EU) 2022/1255 werden nicht an Nutztieren und an Heimtieren nur als letzte Therapiemöglichkeit mit erfolgversprechender Prognose angewendet."@de ;
+    prov:wasDerivedFrom passage:f9cf5495-9571-59ef-a849-0f6117c38d70 .
+
+condition:65d8ca96-a3e4-50a1-afa3-480c6b218065 a eCH-0264:Condition ;
+    schema:name "Arzneimittel werden nur in kleinere Einheiten aufgeteilt, wenn keine passende Packungsgrösse zugelassen ist, die Stabilität es zulässt und sie unmittelbar abgegeben werden."@de ;
+    prov:wasDerivedFrom passage:720ce12e-17ea-50f2-8380-7247922a70b6 .
+
+condition:cc76f441-98a6-50ab-979d-eee230b2158f a eCH-0264:Condition ;
+    schema:name "Unterkonfektionierte Einheiten tragen eine Etikette mit Arzneimittel und Dosisstärke, Tier oder Tiergruppe, Applikationsweg, Verfalldatum der Teilpackung, Chargennummer, Lagerungsvorschriften und Sicherheitshinweisen, bei buchführungspflichtigen Arzneimitteln zusätzlich mit den Angaben zu Abgabe, Indikation, Dosierung und Absetzfristen."@de ;
+    prov:wasDerivedFrom passage:f4852916-e900-54a5-a08b-2446cc17af81 ,
+        passage:22bac586-9559-5998-aeb8-a5c0b2a64bcc ,
+        passage:e0f2ffcb-6288-5ffc-8adb-22564efd9878 .
+
+condition:f983d965-7da8-57c1-8afb-5aa2cc919dbc a eCH-0264:Condition ;
+    schema:name "Arzneimittel werden nur umgewidmet, wenn kein geeignetes Tierarzneimittel zugelassen und verfügbar ist, und in der Reihenfolge: Tierarzneimittel derselben Zieltierart für eine andere Indikation, Tierarzneimittel einer anderen Zieltierart, zugelassenes Humanarzneimittel."@de ;
+    prov:wasDerivedFrom passage:07a18729-0685-5c0b-a9a4-75985c9c52b7 ,
+        passage:3ab229c3-9545-5e7d-bbac-b3ca2f7850ce ,
+        passage:0c99e4da-17b5-5bf6-b537-98c5d1579dd1 .
+
+condition:d7e2d917-8994-5dc7-b0a1-f7642b8b44ff a eCH-0264:Condition ;
+    schema:name "Equiden, die in der Tierverkehrsdatenbank nicht als Heimtier eingetragen sind, werden nach den Vorschriften für Nutztiere behandelt."@de ;
+    prov:wasDerivedFrom passage:a7c0a966-0d57-597e-bdd3-cf47c0115783 ,
+        passage:8997b02c-19ce-5298-8432-67b54227a9e8 ,
+        passage:fa35f67b-892e-599f-8781-3cc417c27de7 .
+
+condition:69fe906d-d255-5948-9d9b-970e52ef3ec3 a eCH-0264:Condition ;
+    schema:name "Bei Nutztierequiden, denen Wirkstoffe der Positivliste nach Verordnung (EU) Nr. 122/2013 verabreicht werden, beträgt die Absetzfrist 6 Monate."@de ;
+    prov:wasDerivedFrom passage:c805c3b8-35d4-5e97-a4eb-061f12f704ab ,
+        passage:b48f6fdc-23f5-591e-874f-5b7a5bb4dd03 .
+
+condition:16386eb9-55cb-556f-9709-cb7421378e0d a eCH-0264:Condition ;
+    schema:name "Arzneimittel mit Zulassung in einem Land mit vergleichbarer Arzneimittelkontrolle werden nur eingeführt, wenn in der Schweiz kein alternatives Tierarzneimittel zugelassen und verfügbar ist, höchstens in der Menge eines Jahresbedarfs und nach vorgängiger Meldung an das BLV."@de ;
+    prov:wasDerivedFrom passage:04bfb85c-ef2c-5263-9a75-94c7360303bc ,
+        passage:61f2e4d5-9017-59bc-8309-e4e410cd3759 .
+
+condition:b737439a-8d2a-5c71-945a-f457b7919c4b a eCH-0264:Condition ;
+    schema:name "Arzneimittel mit Wirkstoffen nach Anhang 5 TAMV, mit in der Schweiz nicht zugelassenen antimikrobiellen Wirkstoffen, immunologische Arzneimittel, Arzneimittel für Bienen und Arzneimittel aus Ländern ohne vergleichbare Kontrolle werden nur mit Bewilligung des BLV eingeführt."@de ;
+    prov:wasDerivedFrom passage:696b5acc-ab2e-553a-b5d7-4cec5e08fcc1 ,
+        passage:13834334-4405-5f5c-aec0-1540ed149374 ,
+        passage:1f3acb92-e275-5ba7-9ea1-8e4d9c372a65 .
+
+condition:b02598e5-0eb0-5546-9f4e-4470667bb4f9 a eCH-0264:Condition ;
+    schema:name "Fütterungsarzneimittel und Arzneimittel-Vormischungen für die orale Gruppentherapie werden auf dem elektronischen Rezeptformular des BLV verschrieben, bei antimikrobiellen Wirkstoffen im IS ABV, mit vollständigen Angaben einschliesslich Anwendungsanweisung."@de ;
+    prov:wasDerivedFrom passage:ebe2d2a8-1bb9-58a3-b884-1b245dbd61a8 ,
+        passage:1223e6d0-3161-50ab-9916-030381092c70 ,
+        passage:8c24f62f-2289-50fc-8e9a-a12d9da51552 .
+
+condition:0583722c-8773-5cc7-a748-a2dacd5e9ce9 a eCH-0264:Condition ;
+    schema:name "Das Rezept für Fütterungsarzneimittel ist dem Herstellungsbetrieb und der Tierhalterin oder dem Tierhalter zugestellt, und ein Exemplar ist in der Krankengeschichte aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:23622228-e7d7-5fa3-8232-e42060ec76ff ,
+        passage:eaf9dd0e-e768-5550-b3ae-e7808af37503 .
+
+condition:805e531c-00db-5eea-bec9-90a991580b8c a eCH-0264:Condition ;
+    schema:name "Fachtechnisch verantwortliche Tierärztinnen und Tierärzte haben innert 12 Monaten nach Aufnahme der Tätigkeit eine vom BLV genehmigte Weiterbildung absolviert."@de ;
+    prov:wasDerivedFrom passage:37014738-9ddd-59f8-9625-02767979e36a ,
+        passage:9d421268-407a-5699-900d-99fb0651c875 ,
+        passage:fec6144b-1f67-5be1-b792-651e71fd1ca7 .
+
+condition:ab10ee1b-37d9-5dc0-bd8a-bc2f8dc7ba36 a eCH-0264:Condition ;
+    schema:name "Fachtechnisch verantwortliche Tierärztinnen und Tierärzte haben die Weiterbildung alle fünf Jahre in einem vom BLV genehmigten Kurs aufgefrischt."@de ;
+    prov:wasDerivedFrom passage:0c764cb4-bc00-5171-9fc4-4c994333e2da .
+
+condition:5f3ddcf6-e9ec-5c2e-90eb-14e1278b242e a eCH-0264:Condition ;
+    schema:name "Die fachtechnisch verantwortliche Tierärztin oder der fachtechnisch verantwortliche Tierarzt übt die Aufsicht über Herstellung und Verabreichung der Fütterungsarzneimittel im Betrieb aus und überprüft Funktionalität, Hygiene und Wartung der Anlagen."@de ;
+    prov:wasDerivedFrom passage:2b5770c9-31d0-5b37-9c8c-8352de20c5a6 ,
+        passage:51d1ba02-b8d0-5d57-8458-1ffe52919e2e .

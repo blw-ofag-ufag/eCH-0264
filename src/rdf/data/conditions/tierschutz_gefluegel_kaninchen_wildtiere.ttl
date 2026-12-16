@@ -1,0 +1,450 @@
+# ==============================================================================
+# CONDITIONS: TIERSCHUTZ: GEFLÜGEL, KANINCHEN UND WILDTIERE
+# ==============================================================================
+#
+# Animal protection for domestic poultry, rabbits, ostriches and farmed deer. Sources: TSchV (rabbits
+# Art. 64-65, poultry Art. 20, 66-67, wild animals Art. 85-96, killing Art. 177-179d, Annex 1 tables 8-9,
+# cited via the passage the parser labels "Anhang TSchV", and Annex 2), Nutz- und Haustierverordnung,
+# TSchG, VTSchS. General provisions (feeding, water, checks, floors, control devices, light phase,
+# training, killing) are in tierschutz.ttl and only referenced by the mapping. Not recorded: Acontrol
+# requirements without basis in these acts (fence heights and mesh sizes, ostrich grit and roughage,
+# mortality thresholds, litter ecology outside BTS) and reporting duties under the TSV.
+
+@prefix condition:       <https://agriculture.ld.admin.ch/inspections/condition/> .
+@prefix passage:         <https://agriculture.ld.admin.ch/inspections/passage/> .
+@prefix program:         <https://agriculture.ld.admin.ch/inspections/program/> .
+@prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
+@prefix prov:            <http://www.w3.org/ns/prov#> .
+@prefix schema:          <http://schema.org/> .
+
+condition:2f1185d8-1b75-51e2-8b9a-2f4140e96b80 a eCH-0264:Condition ;
+    schema:name "Dem Hausgeflügel stehen genügend Fütterungs- und Tränkeeinrichtungen zur Verfügung."@de ;
+    schema:description "Mindestangebot für Haushühner nach Anhang 1 Tabelle 9-1 Ziffer 11 TSchV, z. B. für Legehennen 8 cm Fressplatzlänge bei mechanischer Fütterung, 1 Trinknippel pro 15 Tiere (mindestens 2 je Haltungseinheit) oder 1 Cuptränke pro 25 Tiere."@de ;
+    prov:wasDerivedFrom passage:e403ea5f-3e4d-53cc-b03d-2429c1e510c0 ,
+        passage:3fd460af-e1e7-58fe-8d3f-cd40cde45201 .
+
+condition:aefeae78-55be-580d-969e-214bfd7f69e7 a eCH-0264:Condition ;
+    schema:name "Fütterungs- und Tränkeeinrichtungen, Nester und Sitzgelegenheiten sind für das Hausgeflügel leicht erreichbar."@de ;
+    prov:wasDerivedFrom passage:a81ad8f8-371d-5e38-a742-07a591cfd6e8 .
+
+condition:90d18e27-df17-5585-955a-50eb3668c02e a eCH-0264:Condition ;
+    schema:name "Beim Hausgeflügel ist auf dem Stallboden eine Fläche von mindestens 20 Prozent der begehbaren Fläche mit geeigneter Einstreu bedeckt."@de ;
+    schema:description "Geeignet ist Einstreu, die Scharren, Picken und Staubbaden ermöglicht (z. B. Hobelspäne, Strohmehlpellets, Langstroh, Strohhäcksel). Küken in Volierenhaltung brauchen in den ersten zwei Lebenswochen keinen Zugang zur Einstreu."@de ;
+    prov:wasDerivedFrom passage:e30b6ad6-b1da-5265-b4e5-017969f97e9d ,
+        passage:ef405fe2-885f-554b-8c9a-159471448dc7 .
+
+condition:134cc9b2-0e9c-5d93-ba75-bd51ddca1f8f a eCH-0264:Condition ;
+    schema:name "Die eingestreute Fläche steht dem Hausgeflügel während der ganzen Lichtphase zur Verfügung."@de ;
+    prov:wasDerivedFrom passage:e30b6ad6-b1da-5265-b4e5-017969f97e9d .
+
+condition:c53def71-247e-5da9-a51d-dd21593cd4d0 a eCH-0264:Condition ;
+    schema:name "Die Einstreu im Geflügelstall ist grösstenteils trocken und locker."@de ;
+    prov:wasDerivedFrom passage:e30b6ad6-b1da-5265-b4e5-017969f97e9d .
+
+condition:5a3ac03b-7cbb-59aa-9e16-2165e92ba04c a eCH-0264:Condition ;
+    schema:name "Dem Hausgeflügel, ausgenommen Mastpoulets, stehen jederzeit geeignete Beschäftigungsmöglichkeiten zur Verfügung."@de ;
+    schema:description "Zum Beispiel Strohballen oder Picksteine, insbesondere zur Vorbeugung von Federpicken und Kannibalismus."@de ;
+    prov:wasDerivedFrom passage:8f5a9540-72e9-5a1c-8651-32eb5e72d2e1 .
+
+condition:3f58b8be-e052-5c3d-8b22-20cecb433b99 a eCH-0264:Condition ;
+    schema:name "Für Legetiere des Hausgeflügels sind geeignete Nester vorhanden."@de ;
+    prov:wasDerivedFrom passage:ff2f5868-6ec6-51a1-a3b6-f85d4b6c6e90 .
+
+condition:b2ae1c50-d040-5dee-b4b5-ae2e9481c687 a eCH-0264:Condition ;
+    schema:name "Die Nester für Haushühner sind geschützt und geeignet."@de ;
+    prov:wasDerivedFrom passage:53e8b0ce-8967-55a8-b01d-f2f802c2813e .
+
+condition:558c4361-88a8-5697-8b02-6bf2f2d70bf3 a eCH-0264:Condition ;
+    schema:name "Die Nester für Haushühner sind mit Einstreu oder weichen Einlagen wie Kunststoffrasen oder Gumminoppenmatten versehen, Einzelnester auch mit Kunststoffschalen."@de ;
+    prov:wasDerivedFrom passage:53e8b0ce-8967-55a8-b01d-f2f802c2813e .
+
+condition:c7d67308-c67c-50ae-92f9-fcd288364278 a eCH-0264:Condition ;
+    schema:name "Für Legehennen und Elterntiere der Haushühner steht pro 5 Tiere ein Einzelnest oder pro 100 Tiere 1 m² Gruppennestfläche zur Verfügung."@de ;
+    schema:description "Pro Gruppennest sind mehrere Nestöffnungen vorzusehen, sofern die Nester nicht mit Vorhängen versehen sind."@de ;
+    prov:wasDerivedFrom passage:3fd460af-e1e7-58fe-8d3f-cd40cde45201 .
+
+condition:49778f8e-85f4-5494-afb0-8f12e925ceeb a eCH-0264:Condition ;
+    schema:name "Aufzucht-, Lege- und Elterntieren der Haushühner sowie Perlhühnern stehen dem Alter und Verhalten angepasste erhöhte Sitzgelegenheiten auf verschiedenen Höhen zur Verfügung."@de ;
+    schema:description "Für Lege- und Elterntierküken ist der Zugang zu erhöhten Sitzgelegenheiten schon in den ersten zwei Lebenswochen gewährleistet."@de ;
+    prov:wasDerivedFrom passage:4679567c-4706-5af7-81f7-0c390f330938 ,
+        passage:a5f1f51f-8e9a-5f8a-840c-03bfb5c18e23 .
+
+condition:3ce65f79-2951-526f-b18d-89469d89fdd9 a eCH-0264:Condition ;
+    schema:name "Sitzstangen für Haushühner sind mindestens 50 cm über dem Stallboden angebracht, bei Zwergrassen mindestens 40 cm."@de ;
+    prov:wasDerivedFrom passage:6acf5d04-5187-5e11-84c8-962437849d98 .
+
+condition:271ec5f1-ae97-5816-87da-bd29295e1c9f a eCH-0264:Condition ;
+    schema:name "Über den Sitzstangen für Haushühner bleibt eine lichte Höhe von mindestens 50 cm frei."@de ;
+    schema:description "Für Volierenaufbauten kann das BLV im Bewilligungsverfahren geringere Höhen bewilligen."@de ;
+    prov:wasDerivedFrom passage:3fd460af-e1e7-58fe-8d3f-cd40cde45201 .
+
+condition:1daacbeb-5912-5e77-b821-1c88d9303a1f a eCH-0264:Condition ;
+    schema:name "Bei Haushühnern stehen pro Tier mindestens 8 cm (Küken), 11 cm (Junghennen) beziehungsweise 14 cm (Legehennen und Elterntiere) Sitzstangenlänge zur Verfügung."@de ;
+    schema:description "Küken in Volierenhaltung: in den ersten zwei Lebenswochen angemessen unterschreitbar (Art. 66 Abs. 5 TSchV)."@de ;
+    prov:wasDerivedFrom passage:3fd460af-e1e7-58fe-8d3f-cd40cde45201 .
+
+condition:6ac36a18-ea8b-57c5-a776-5e7f98e2f2d3 a eCH-0264:Condition ;
+    schema:name "Der horizontale Abstand zwischen Sitzstangen für Haushühner (Achsmass) beträgt mindestens 25 cm bei Küken und Junghennen und mindestens 30 cm bei Legehennen und Elterntieren."@de ;
+    prov:wasDerivedFrom passage:3fd460af-e1e7-58fe-8d3f-cd40cde45201 .
+
+condition:a2e7614d-6875-50f9-99f3-716b75130aeb a eCH-0264:Condition ;
+    schema:name "Begehbare Flächen für Haushühner weisen eine lichte Höhe von mindestens 50 cm auf."@de ;
+    prov:wasDerivedFrom passage:3fd460af-e1e7-58fe-8d3f-cd40cde45201 .
+
+condition:a1e5ba4b-fa1d-5894-aeb5-58413200e108 a eCH-0264:Condition ;
+    schema:name "Begehbare Flächen für Haushühner sind mindestens 30 cm breit."@de ;
+    prov:wasDerivedFrom passage:3fd460af-e1e7-58fe-8d3f-cd40cde45201 .
+
+condition:df133b10-ec4c-5a8b-b91a-86e022c11432 a eCH-0264:Condition ;
+    schema:name "Begehbare Flächen für Haushühner haben eine Neigung von höchstens 12 Prozent, für Masttiere keine Neigung."@de ;
+    prov:wasDerivedFrom passage:3fd460af-e1e7-58fe-8d3f-cd40cde45201 .
+
+condition:19da2f65-44e9-5936-8c76-56c463343c75 a eCH-0264:Condition ;
+    schema:name "Auf begehbaren Flächen für Haushühner bleibt der Kot nicht offen liegen."@de ;
+    prov:wasDerivedFrom passage:3fd460af-e1e7-58fe-8d3f-cd40cde45201 .
+
+condition:e0bcc3f1-b511-53b4-a315-3a856c802ec9 a eCH-0264:Condition ;
+    schema:name "Bei Küken, Junghennen, Legehennen und Elterntieren der Haushühner wird die höchstzulässige Anzahl Tiere pro m² begehbare Fläche nach Anhang 1 Tabelle 9-1 Ziffer 2 der Tierschutzverordnung nicht überschritten."@de ;
+    schema:description "In Haltungen bis 150 Tiere z. B. höchstens 14 Küken, 9,3 Junghennen, 7 Legehennen bis 2 kg oder 6 Legehennen über 2 kg pro m². Die kleinste Haltungseinheit misst mindestens 2 m². Sitzstangen-Fütterungsebenen über Gitterflächen werden nach Art. 34b der Nutz- und Haustierverordnung angerechnet."@de ;
+    prov:wasDerivedFrom passage:3fd460af-e1e7-58fe-8d3f-cd40cde45201 ,
+        passage:1d3b77ff-d362-5bfd-89e6-019d2d39ebb0 .
+
+condition:7781aa5e-d001-5ced-bec1-f6d3af49cf91 a eCH-0264:Condition ;
+    schema:name "Bei Masthühnern beträgt das Belegungsgewicht pro m² begehbare Fläche während der ganzen Mast höchstens 15 kg (bis 20 Tiere), 20 kg (21–40 Tiere), 25 kg (41–80 Tiere) beziehungsweise 30 kg (über 80 Tiere je Haltungseinheit)."@de ;
+    prov:wasDerivedFrom passage:3fd460af-e1e7-58fe-8d3f-cd40cde45201 .
+
+condition:d7357508-4d47-5e8a-b74b-d045b9ef2539 a eCH-0264:Condition ;
+    schema:name "Mastelterntieren steht pro Tier eine begehbare Fläche von mindestens 1400 cm² zur Verfügung."@de ;
+    prov:wasDerivedFrom passage:3fd460af-e1e7-58fe-8d3f-cd40cde45201 .
+
+condition:d2e92a33-eb4e-5d5b-8731-10475f474ac7 a eCH-0264:Condition ;
+    schema:name "Bei Haustruten beträgt die Besatzdichte bis Ende der 6. Lebenswoche höchstens 32 kg und ab der 7. Lebenswoche höchstens 36,5 kg pro m²."@de ;
+    prov:wasDerivedFrom passage:3fd460af-e1e7-58fe-8d3f-cd40cde45201 .
+
+condition:77108076-01f1-529c-b49a-194f01b2f43a a eCH-0264:Condition ;
+    schema:name "In Räumen für Hausgeflügel beträgt die Beleuchtungsstärke tagsüber mindestens 5 Lux, ausgenommen in Ruhe- und Rückzugsbereichen sowie in Legenestern."@de ;
+    schema:description "Gemessen auf Tierhöhe über den Fütterungs- und Tränkeeinrichtungen, dem grössten Teil des Einstreubereichs und den Anflugorten erhöhter Einrichtungen."@de ;
+    prov:wasDerivedFrom passage:090a7103-a42c-570a-b00d-baef2ed4a5b0 ,
+        passage:84aba92d-5eb6-5038-8ab0-f9e534c853b2 .
+
+condition:57b7e73e-a66a-5301-9a64-2b249dcec7ba a eCH-0264:Condition ;
+    schema:name "Räume für Hausgeflügel werden durch Tageslicht beleuchtet."@de ;
+    schema:description "Wird in am 1. September 2008 bestehenden Räumen die Beleuchtungsstärke mit zumutbarem Aufwand nicht durch Tageslicht erreicht, sind zusätzlich künstliche Lichtquellen eingesetzt."@de ;
+    prov:wasDerivedFrom passage:f31a3df9-88ea-59bb-acb9-1e5ead111e78 ,
+        passage:ff6662a0-6dc6-5a88-909d-cbe82066e9e5 .
+
+condition:f5914b2d-c828-560a-9f22-7c0489e4e7b5 a eCH-0264:Condition ;
+    schema:name "Wird beim Hausgeflügel wegen Kannibalismus die Beleuchtungsstärke vorübergehend unter 5 Lux gesenkt oder auf Tageslicht verzichtet, ist dies der kantonalen Behörde gemeldet."@de ;
+    prov:wasDerivedFrom passage:7e070f3c-6a26-5523-ab94-f5cce8b6b648 .
+
+condition:b7f2537b-660c-576f-9efe-5471deb27ffa a eCH-0264:Condition ;
+    schema:name "In der Mast- und Mastelterntierhaltung hat eine Orientierungsbeleuchtung während der Dunkelphase eine Lichtstärke von weniger als 1 Lux."@de ;
+    prov:wasDerivedFrom passage:f5177e16-0fd6-5e34-a189-a26a7c53aa4a .
+
+condition:0ca530bf-ba20-5ea3-a55e-82e0f48c52db a eCH-0264:Condition ;
+    schema:name "Beim Hausgeflügel werden die Schnäbel nicht coupiert und nur am ersten und zweiten Lebenstag in Brütereien touchiert."@de ;
+    prov:wasDerivedFrom passage:6b25532f-7606-554c-8b59-25a0d6d1088f ,
+        passage:446adfdd-a19c-595d-bd21-d83ea832004b .
+
+condition:7c0e60f3-d45e-59ba-b496-3fa559d3c0d3 a eCH-0264:Condition ;
+    schema:name "Beim Hausgeflügel werden Zehen und Sporen nicht im Bereich des durchbluteten Gewebes gekürzt, ausser bei männlichen Küken, die für die Zucht von Mastpoulets und Legehennen vorgesehen sind, am ersten und zweiten Lebenstag in Brütereien."@de ;
+    prov:wasDerivedFrom passage:364b4e19-5d88-5fc8-b199-78bd2a580709 .
+
+condition:71a031c7-ed33-5e38-863a-f1317dfde3d0 a eCH-0264:Condition ;
+    schema:name "Beim Hausgeflügel werden Kopfanhänge (z. B. Kämme) und Flügel nicht coupiert."@de ;
+    prov:wasDerivedFrom passage:8b4a51d2-27ef-5905-a4b7-505ea079beab .
+
+condition:8d4cf4c2-2e03-5978-a5ec-982de7efb747 a eCH-0264:Condition ;
+    schema:name "Beim Hausgeflügel werden keine Brillen oder Kontaktlinsen verwendet und keine Hilfsmittel angebracht, die das Schliessen des Schnabels verhindern."@de ;
+    prov:wasDerivedFrom passage:685fcbe7-3e01-5b60-92e8-ba3983ed7d80 .
+
+condition:684dcf9e-ca61-5579-935d-843b6e3efe96 a eCH-0264:Condition ;
+    schema:name "Dem Hausgeflügel wird kein Wasser entzogen, um die Mauser herbeizuführen."@de ;
+    prov:wasDerivedFrom passage:4631d106-dafd-5c80-a207-12f1aa8f6582 .
+
+condition:e5be1f65-322e-5879-9797-b67cdb4973b1 a eCH-0264:Condition ;
+    schema:name "Hausgeflügel wird nicht gestopft."@de ;
+    prov:wasDerivedFrom passage:bfda50c5-1d84-54ca-9389-f1b319a72617 .
+
+condition:ccd882d2-fc9a-598b-bc8f-f313f20956d1 a eCH-0264:Condition ;
+    schema:name "Hausgeflügel wird nicht lebend gerupft."@de ;
+    prov:wasDerivedFrom passage:45afbe8f-877c-56dd-99c0-e67df612a2d9 .
+
+condition:13c80d2b-553d-52f4-934a-bb16f5e9c716 a eCH-0264:Condition ;
+    schema:name "In Tierhaltungen mit höchstens zehn Grossvieheinheiten, in denen mehr als 150 Legehennen gehalten oder mehr als 200 Junghennen oder 500 Mastpoulets pro Jahr produziert werden, verfügt die für die Haltung und Betreuung verantwortliche Person über einen Sachkundenachweis."@de ;
+    schema:description "Der Sachkundenachweis wird durch einen Kurs oder ein Praktikum erbracht. Personen, die am 1. September 2008 bereits als Halterin oder Halter erfasst waren, müssen ihn nicht nachholen."@de ;
+    prov:wasDerivedFrom passage:d4cc5555-a360-5551-96b4-901be1cfae38 ,
+        passage:e68e5c7b-3e62-5bae-98c1-03217ead78a8 ,
+        passage:810eba4d-a43d-516b-934f-7740b4253b05 ,
+        passage:50413e8f-5e9a-5dfe-99a3-63c12f590e75 ,
+        passage:f89d0aaf-3128-5522-992b-11878daf5c88 ,
+        passage:4ec9e750-70d7-5bd6-ae3f-2a185d98338e .
+
+condition:8744a03b-8dc7-5680-9b8d-96c96304a3e4 a eCH-0264:Condition ;
+    schema:name "Kaninchen werden täglich mit grob strukturiertem Futter wie Heu oder Stroh versorgt."@de ;
+    prov:wasDerivedFrom passage:77bf6b70-6c67-5b64-9560-8348ab8bacdd .
+
+condition:0de73e06-bfab-590c-82e7-36dc54d74b87 a eCH-0264:Condition ;
+    schema:name "Kaninchen haben ständig Objekte zum Benagen zur Verfügung."@de ;
+    prov:wasDerivedFrom passage:77bf6b70-6c67-5b64-9560-8348ab8bacdd .
+
+condition:45ffaed3-b106-5555-8a55-25c8196d9718 a eCH-0264:Condition ;
+    schema:name "Junge Kaninchen werden in den ersten acht Lebenswochen nicht einzeln gehalten."@de ;
+    prov:wasDerivedFrom passage:902b39ec-3061-5187-a88c-5793af297e45 .
+
+condition:811ecef3-4605-56a2-9a26-aabfd1f6dbc4 a eCH-0264:Condition ;
+    schema:name "Kaninchen haben angemessene Sozialkontakte mit Artgenossen."@de ;
+    schema:description "Bei einzeln gehaltenen Kaninchen besteht nach Vollzugspraxis zumindest Geruchs- und Hörkontakt zu anderen Kaninchen."@de ;
+    prov:wasDerivedFrom passage:c9b0420a-34de-5d63-80f6-0b8b5c3d4909 .
+
+condition:1c9c0552-8ca2-5d1a-981d-9e2989dc514f a eCH-0264:Condition ;
+    schema:name "Gehege für adulte Kaninchen ohne erhöhte Fläche weisen eine Grundfläche von mindestens 3400 cm² (Tiere bis 2,3 kg), 4800 cm² (2,3–3,5 kg), 7200 cm² (3,5–5,5 kg) beziehungsweise 9300 cm² (über 5,5 kg) auf."@de ;
+    schema:description "Auf dieser Fläche dürfen ein oder zwei verträgliche, ausgewachsene Tiere ohne Junge gehalten werden. Vor dem 1. Dezember 1991 gebaute Käfige mit mehr als 85 Prozent dieser Fläche müssen nicht angepasst werden. Eine Zibbe mit Jungen darf auf der doppelten Fläche bis zum 56. Alterstag der Jungen gehalten werden."@de ;
+    prov:wasDerivedFrom passage:e3c73cc6-039f-53e0-8f61-c08ea2e87e17 ,
+        passage:86d836db-2bc0-5697-a527-6009f095f877 .
+
+condition:279994ae-2606-5f8b-84cb-441f00470ad6 a eCH-0264:Condition ;
+    schema:name "Gehege für adulte Kaninchen mit erhöhter Fläche weisen eine Gesamtfläche von mindestens 2800 cm² (Tiere bis 2,3 kg), 4000 cm² (2,3–3,5 kg), 6000 cm² (3,5–5,5 kg) beziehungsweise 7800 cm² (über 5,5 kg) auf, davon mindestens 2000, 2800, 4200 beziehungsweise 5400 cm² Grundfläche."@de ;
+    prov:wasDerivedFrom passage:e3c73cc6-039f-53e0-8f61-c08ea2e87e17 ,
+        passage:86d836db-2bc0-5697-a527-6009f095f877 .
+
+condition:aca40162-4bd7-574f-b116-4d5a80c20f96 a eCH-0264:Condition ;
+    schema:name "Erhöhte Flächen in Kaninchengehegen liegen mindestens 20 cm über der Bodenfläche und sind so gross, dass die Tiere darauf ausgestreckt liegen können."@de ;
+    prov:wasDerivedFrom passage:e3c73cc6-039f-53e0-8f61-c08ea2e87e17 .
+
+condition:bbfafcee-62d0-591f-982c-9e88e61220f5 a eCH-0264:Condition ;
+    schema:name "Kaninchengehege sind auf mindestens 35 Prozent der Gesamtfläche mindestens 40 cm (Tiere bis 2,3 kg), 50 cm (2,3–3,5 kg) beziehungsweise 60 cm (über 3,5 kg) hoch, sodass die Tiere aufrecht sitzen können."@de ;
+    prov:wasDerivedFrom passage:f87697a6-1af8-58f2-a8aa-0f79fb15e85b ,
+        passage:86d836db-2bc0-5697-a527-6009f095f877 .
+
+condition:334190d3-eee3-5e72-88d1-002a9280ceb2 a eCH-0264:Condition ;
+    schema:name "Für Jungkaninchen ab dem Absetzen bis zur Geschlechtsreife stehen pro Tier bis 1,5 kg mindestens 1000 cm² (Gruppen bis 40 Tiere) beziehungsweise 800 cm² (über 40 Tiere) und pro Tier über 1,5 kg mindestens 1500 cm² beziehungsweise 1200 cm² zur Verfügung."@de ;
+    schema:description "Das Gehege selbst erreicht mindestens die Masse für Jungtiere nach Anhang 1 Tabelle 8 Ziffern 4 und 5 TSchV (z. B. 3400 cm² Grundfläche für Zwergkaninchen)."@de ;
+    prov:wasDerivedFrom passage:86d836db-2bc0-5697-a527-6009f095f877 .
+
+condition:5e41f6ea-fe61-5fa1-aae8-54de9639beb4 a eCH-0264:Condition ;
+    schema:name "Für die Nestkammer steht zusätzlich zur Gehegefläche mindestens 800 cm² (Zibben bis 2,3 kg), 1000 cm² (2,3–5,5 kg) beziehungsweise 1200 cm² (über 5,5 kg) zur Verfügung."@de ;
+    prov:wasDerivedFrom passage:86d836db-2bc0-5697-a527-6009f095f877 .
+
+condition:a39be21d-e80e-526c-8ad6-e39b5131e2fa a eCH-0264:Condition ;
+    schema:name "Gehege für hochträchtige Zibben sind mit einer Nestkammer ausgestattet."@de ;
+    prov:wasDerivedFrom passage:2cd8eb66-61e1-5c0a-b6cc-51f1aadfe2dc .
+
+condition:94bb79d3-0909-5714-be2f-7f17f757e14c a eCH-0264:Condition ;
+    schema:name "Hochträchtige Zibben können die Nestkammer mit Stroh oder anderem geeignetem Nestmaterial auspolstern."@de ;
+    prov:wasDerivedFrom passage:2cd8eb66-61e1-5c0a-b6cc-51f1aadfe2dc .
+
+condition:af956c13-1138-5cd4-9631-d32a9f3a60af a eCH-0264:Condition ;
+    schema:name "Säugende Zibben können sich von ihren Jungen in ein anderes Abteil oder auf eine erhöhte Fläche zurückziehen."@de ;
+    prov:wasDerivedFrom passage:2cd8eb66-61e1-5c0a-b6cc-51f1aadfe2dc .
+
+condition:0f27dbc7-4245-55af-9af3-3d5d7331d881 a eCH-0264:Condition ;
+    schema:name "Kaninchengehege sind mit einem abgedunkelten Bereich ausgestattet, in den sich die Tiere zurückziehen können."@de ;
+    schema:description "Abgedunkelte Bereiche können z. B. durch eine erhöhte Fläche, eine oben abgeschlossene Struktur oder eine teilweise Abdeckung der Gitterfront entstehen. Ein Nest mit Nestlingen zählt nicht als Rückzugsbereich."@de ;
+    prov:wasDerivedFrom passage:750146ae-590a-5940-a4e6-5fc4362a4710 ,
+        passage:8af16ec9-677d-5e50-946a-9364bee7f2a2 .
+
+condition:245e9d6a-d056-53b2-9931-52c87cecde36 a eCH-0264:Condition ;
+    schema:name "Bei Gruppen von mehr als fünf Kaninchen ist der Rückzugsbereich von mehreren Seiten zugänglich und bei Gruppen von mehr als zehn Kaninchen unterteilt."@de ;
+    schema:description "Statt der Unterteilung können mindestens zwei Rückzugsbereiche vorhanden sein."@de ;
+    prov:wasDerivedFrom passage:86d836db-2bc0-5697-a527-6009f095f877 .
+
+condition:7599b8a0-2f81-531e-92be-455be56f5c41 a eCH-0264:Condition ;
+    schema:name "In Kaninchengehegen beträgt die Beleuchtungsstärke im Bereich der Fütterungs- und Tränkeeinrichtungen und im Zentrum des übrigen Aktivitätsbereichs mindestens 15 Lux."@de ;
+    prov:wasDerivedFrom passage:8af16ec9-677d-5e50-946a-9364bee7f2a2 ,
+        passage:84aba92d-5eb6-5038-8ab0-f9e534c853b2 .
+
+condition:d87f93ff-a5eb-5706-b8ad-185d9f6ed5e3 a eCH-0264:Condition ;
+    schema:name "Kaninchengehege ohne Einstreu werden nur in Räumen verwendet, in denen die Lufttemperatur im Tierbereich nicht unter 10 °C fällt und keine Zugluft auftritt."@de ;
+    prov:wasDerivedFrom passage:3729c7fd-47e0-55da-8af4-587c93d728ff ,
+        passage:a79fba0b-4b0a-5f1d-af8d-26730b4b4629 .
+
+condition:813c3aae-0e23-51be-b463-0b65e3c19049 a eCH-0264:Condition ;
+    schema:name "In Tierhaltungen mit höchstens zehn Grossvieheinheiten, in denen mehr als 500 junge Kaninchen pro Jahr produziert werden, verfügt die für die Haltung und Betreuung verantwortliche Person über einen Sachkundenachweis."@de ;
+    schema:description "Der Sachkundenachweis wird durch einen Kurs oder ein Praktikum erbracht. Personen, die am 1. September 2008 bereits als Halterin oder Halter erfasst waren, müssen ihn nicht nachholen."@de ;
+    prov:wasDerivedFrom passage:d4cc5555-a360-5551-96b4-901be1cfae38 ,
+        passage:8d02ff8b-392b-557c-bf7c-41aa90cda17b ,
+        passage:810eba4d-a43d-516b-934f-7740b4253b05 ,
+        passage:50413e8f-5e9a-5dfe-99a3-63c12f590e75 ,
+        passage:f89d0aaf-3128-5522-992b-11878daf5c88 ,
+        passage:4ec9e750-70d7-5bd6-ae3f-2a185d98338e .
+
+condition:ee4cbe48-9e8b-55b4-a3d3-727c9045d7a6 a eCH-0264:Condition ;
+    schema:name "Für die Haltung von Hirschen und Straussen liegt eine gültige Bewilligung der kantonalen Behörde vor."@de ;
+    schema:description "Die Bewilligung gilt höchstens zwei Jahre für private und zehn Jahre für gewerbsmässige Haltungen."@de ;
+    prov:wasDerivedFrom passage:26eb163b-868b-5998-95db-556af4c39f08 ,
+        passage:33ce3451-f81c-54a1-a279-921ef1b4cbbf ,
+        passage:c3613897-e6f3-5589-8354-f7ea6ee79699 ,
+        passage:04726c50-f6c6-5e6d-b109-e09969697322 ,
+        passage:e6d54bce-e3d4-535c-bf9c-90d613d5e878 ,
+        passage:7aefef48-8351-57f5-8105-bd3cca019304 .
+
+condition:3f6c49d1-fd1a-5850-88c0-8463e61d3bb6 a eCH-0264:Condition ;
+    schema:name "In bewilligungspflichtigen Wildtierhaltungen mit nur einer Tiergruppe mit ähnlichen Haltungsansprüchen verfügt die für die Tierbetreuung verantwortliche Person mindestens über eine fachspezifische berufsunabhängige Ausbildung (FBA)."@de ;
+    schema:description "Landwirtschaftliche Berufe nach Art. 194 TSchV gelten für die Haltung von Hirschen und Straussen nicht als fachspezifisch."@de ;
+    prov:wasDerivedFrom passage:1fe41710-fd5a-5792-9aef-94cf24f72822 ,
+        passage:ab69de9e-9a31-507c-8783-11032a127be4 ,
+        passage:66dc2f3f-64b0-5d3a-aefc-2a20c46b5cb6 .
+
+condition:cf2a2c6b-dfea-549f-9723-141ece44b32e a eCH-0264:Condition ;
+    schema:name "In bewilligungspflichtigen Wildtierhaltungen mit mehreren Tiergruppen mit unterschiedlichen Haltungsansprüchen werden die Tiere unter der Verantwortung einer Tierpflegerin oder eines Tierpflegers betreut."@de ;
+    prov:wasDerivedFrom passage:b68e710f-09d2-58c4-9434-10e07c587fbd ,
+        passage:1fe41710-fd5a-5792-9aef-94cf24f72822 .
+
+condition:ed96343c-7c72-50ee-956f-95f56052e728 a eCH-0264:Condition ;
+    schema:name "In öffentlich zugänglichen gewerbsmässigen Wildtierhaltungen überwacht eine Tierärztin oder ein Tierarzt mit Fachkenntnissen über Wildtiererkrankungen den Tierbestand regelmässig."@de ;
+    prov:wasDerivedFrom passage:2ed869a8-552e-5479-a72f-f170a2c4be2f .
+
+condition:57665bd0-ea8e-5481-9bb6-a87b4f95bd6b a eCH-0264:Condition ;
+    schema:name "In öffentlich zugänglichen gewerbsmässigen Wildtierhaltungen berät eine Fachperson mit Kenntnissen in Tiergartenbiologie die Betriebsleitung."@de ;
+    prov:wasDerivedFrom passage:2c23bffb-e51d-5901-883f-9a07eeab9366 .
+
+condition:d61a0f63-3b28-568e-a143-d78a61c9c954 a eCH-0264:Condition ;
+    schema:name "In bewilligungspflichtigen Wildtierhaltungen wird eine Tierbestandeskontrolle geführt, die nach Tierarten Zuwachs (Datum, Geburt oder Herkunft, Anzahl) und Abgang (Datum, Abnehmer oder Tod mit Ursache und Art der Tötung, Anzahl) enthält."@de ;
+    prov:wasDerivedFrom passage:cfa968bf-72e9-5009-b64b-6cb00ecff9ee ,
+        passage:f76348b3-8666-568e-8a40-4a54cf77aa35 ,
+        passage:75582ebc-7184-503e-9669-50199d92043a ,
+        passage:c757731d-528f-50be-b487-eb2a1c700fc9 .
+
+condition:c861aec9-dbf2-5f30-b353-7575d6895fdd a eCH-0264:Condition ;
+    schema:name "In öffentlich zugänglichen Wildtierhaltungen ist den Besucherinnen und Besuchern das unkontrollierte Füttern verboten."@de ;
+    schema:description "Zum Beispiel mit Schildern am Gehege."@de ;
+    prov:wasDerivedFrom passage:06f40702-e0fd-55fe-b427-e691bf898104 .
+
+condition:47c8b81b-ca49-5a6c-8819-d2b72a93003e a eCH-0264:Condition ;
+    schema:name "Werden Tiere, bei denen Fluchtverhalten zu erwarten ist, in ein neues Gehege eingesetzt, ist die Gehegebegrenzung für sie gut erkennbar."@de ;
+    prov:wasDerivedFrom passage:79de71e7-d5b4-591c-9c5f-1c302f7d7bb4 .
+
+condition:52dca8e5-7cc9-5e74-a861-c1f06c2b4e8f a eCH-0264:Condition ;
+    schema:name "In Wildtierhaltungen zur Fleisch- oder Eiergewinnung ist die Anzahl Tiere pro Fläche dem Futterangebot und der Beanspruchung des Bodens angepasst."@de ;
+    schema:description "Nach Vollzugspraxis bleibt die Grasnarbe das ganze Jahr über erhalten."@de ;
+    prov:wasDerivedFrom passage:e15686ea-3095-5132-b6d2-a9dd11695e23 ,
+        passage:04726c50-f6c6-5e6d-b109-e09969697322 .
+
+condition:9ae79be1-394c-5a5c-9a4e-6df7202e2fd9 a eCH-0264:Condition ;
+    schema:name "Die Böden in Unterkünften und Gehegen sind so beschaffen, dass die Gesundheit der Tiere nicht beeinträchtigt wird."@de ;
+    schema:description "Bei Hirschen und Straussen insbesondere: keine morastigen oder vereisten Böden, keine erhebliche Verschmutzung mit Kot oder Harn, gleitsichere Oberflächen, ausreichender Abrieb von Klauen und Fussnägeln."@de ;
+    prov:wasDerivedFrom passage:ea6d54ec-1cf4-59cf-aefc-c3b7fcdfe38a .
+
+condition:c03934a6-3d6e-509b-bf3d-858c0e6da90e a eCH-0264:Condition ;
+    schema:name "Gehege und Ställe für Wildtiere werden mit Tageslicht oder mit nicht flimmerndem Kunstlicht beleuchtet, dessen Lichtspektrum der Tierart entspricht."@de ;
+    prov:wasDerivedFrom passage:b73997f7-ebad-54de-827e-803ff62bae05 .
+
+condition:b6eba87d-1d5d-578d-ab94-4b521e049256 a eCH-0264:Condition ;
+    schema:name "Hirsche und Strausse werden zusammen mit Artgenossen in Gruppen gehalten."@de ;
+    prov:wasDerivedFrom passage:c9b0420a-34de-5d63-80f6-0b8b5c3d4909 ,
+        passage:544da1e7-f97a-5321-b58b-3388175a4a93 .
+
+condition:592079f3-286d-56a7-bd71-7594b2556143 a eCH-0264:Condition ;
+    schema:name "Die Betäubung versetzt das Tier unverzüglich und ohne vermeidbare Schmerzen oder Leiden in einen Zustand der Empfindungs- und Wahrnehmungslosigkeit, der bis zum Tod anhält."@de ;
+    prov:wasDerivedFrom passage:1107fec2-66ec-5547-adc6-7756a8c8183b ,
+        passage:9365aff1-bb8c-5fb9-a8e7-110b3159a5b2 .
+
+condition:90b12b79-832e-5352-9c4a-5c85773e8b22 a eCH-0264:Condition ;
+    schema:name "Gehegewild und Laufvögel werden unverzüglich nach der Betäubung entblutet."@de ;
+    prov:wasDerivedFrom passage:dd10b96c-3ac5-58dc-af23-d66f5695b1df ,
+        passage:b988a82b-121c-55f3-bf35-348fc83c4b1c .
+
+condition:6a6100e0-3808-5b01-8cad-9fbfa2be6d7f a eCH-0264:Condition ;
+    schema:name "Beim Entbluten von Gehegewild und Laufvögeln werden beide Halsschlagadern geöffnet oder es wird ein Bruststich durchgeführt."@de ;
+    prov:wasDerivedFrom passage:dd10b96c-3ac5-58dc-af23-d66f5695b1df ,
+        passage:2b2b2707-3d72-5a6b-85b1-b40c3a9353e2 .
+
+condition:ee8f1e76-11c9-5e30-8e9d-e585754509e4 a eCH-0264:Condition ;
+    schema:name "Gehege für mittelgrosse Hirsche wie Sika- und Damhirsche weisen für bis zu 8 Tiere eine Aussenfläche von mindestens 500 m² und für jedes weitere Tier zusätzlich 60 m² auf."@de ;
+    schema:description "Die Gehege dürfen auch bei weniger Tieren nicht kleiner sein. Die Fläche gilt für teilweise befestigte Anlagen."@de ;
+    prov:wasDerivedFrom passage:45754746-49a8-503b-9d82-b1011e87fee8 ,
+        passage:bc20d87f-c00c-5a62-8e53-7eda13ba79ea ,
+        passage:ada01a1f-5d76-5b18-b661-672786e68ae6 .
+
+condition:ed3c7c10-81fc-50b1-994d-686605618a6c a eCH-0264:Condition ;
+    schema:name "Gehege für grosse Hirsche weisen für bis zu 6 Tiere eine Aussenfläche von mindestens 800 m² und für jedes weitere Tier zusätzlich 80 m² auf."@de ;
+    schema:description "Die Gehege dürfen auch bei weniger Tieren nicht kleiner sein. Die Fläche gilt für teilweise befestigte Anlagen."@de ;
+    prov:wasDerivedFrom passage:45754746-49a8-503b-9d82-b1011e87fee8 ,
+        passage:bc20d87f-c00c-5a62-8e53-7eda13ba79ea ,
+        passage:ada01a1f-5d76-5b18-b661-672786e68ae6 .
+
+condition:fe49b765-31b0-5ae7-8707-a82bc654f1b4 a eCH-0264:Condition ;
+    schema:name "Im Stall oder Innengehege stehen mittelgrossen Hirschen mindestens 4 m² und grossen Hirschen mindestens 6 m² pro Tier zur Verfügung."@de ;
+    prov:wasDerivedFrom passage:45754746-49a8-503b-9d82-b1011e87fee8 .
+
+condition:091021f8-d0d3-59ca-9fa0-6e13f634ca77 a eCH-0264:Condition ;
+    schema:name "Bei Hirschgehegen, die nur über Naturboden verfügen, ist die Mindestfläche verdreifacht und das Gehege unterteilbar."@de ;
+    prov:wasDerivedFrom passage:45754746-49a8-503b-9d82-b1011e87fee8 .
+
+condition:2a81c836-f6bb-53da-b5fe-9a7395581825 a eCH-0264:Condition ;
+    schema:name "Für Hirsche ist ein natürlicher oder künstlicher Unterstand vorhanden, der allen Tieren gleichzeitig Platz bietet."@de ;
+    prov:wasDerivedFrom passage:45754746-49a8-503b-9d82-b1011e87fee8 ,
+        passage:ee77024f-24e1-539d-ac88-3edace073be9 .
+
+condition:0191d9cf-7a98-5baf-8975-65d56488af26 a eCH-0264:Condition ;
+    schema:name "In Hirschgehegen besteht eine Möglichkeit, männliche Tiere abzutrennen, oder es sind Fluchtgänge für weibliche Tiere und Jungtiere vorhanden."@de ;
+    prov:wasDerivedFrom passage:45754746-49a8-503b-9d82-b1011e87fee8 ,
+        passage:46380fca-64d7-570e-b992-bf1744989a43 .
+
+condition:176b68db-c780-51f2-b009-5e46f0db5e22 a eCH-0264:Condition ;
+    schema:name "Hirsche, ausgenommen Damhirsche und Rentiere, haben Zugang zu einer Suhle."@de ;
+    prov:wasDerivedFrom passage:45754746-49a8-503b-9d82-b1011e87fee8 ,
+        passage:46380fca-64d7-570e-b992-bf1744989a43 .
+
+condition:9fbd7647-a99f-5b39-aa96-201ee98fd89b a eCH-0264:Condition ;
+    schema:name "Hirschen stehen Fegebäume und Äste zur Verfügung."@de ;
+    prov:wasDerivedFrom passage:45754746-49a8-503b-9d82-b1011e87fee8 .
+
+condition:70fbd882-5d64-5be2-84c9-bc3b5828f30c a eCH-0264:Condition ;
+    schema:name "Gehegewild wird nur lebend zur Schlachtung transportiert, wenn es vorgängig an den Transport gewöhnt worden ist."@de ;
+    prov:wasDerivedFrom passage:66bee08b-c916-5429-8c80-b84a98e77d44 .
+
+condition:ba9edc08-87d2-5367-bfbf-fa84f6971d10 a eCH-0264:Condition ;
+    schema:name "Gehegewild wird durch Bolzen- oder Kugelschuss ins Gehirn betäubt."@de ;
+    prov:wasDerivedFrom passage:2f12b78c-9692-5e89-aafa-7805b7f66e1d ,
+        passage:34e62655-38d2-5c9e-bfa1-fb16ab182a24 .
+
+condition:9df122b9-7750-531f-8851-ee076fc1f53a a eCH-0264:Condition ;
+    schema:name "Wird Gehegewild auf Distanz betäubt, wird eine Langwaffe mit eingeschossener Zieloptik verwendet und die Abschussdistanz so gewählt, dass der Kopf sicher getroffen wird."@de ;
+    schema:description "Der Schuss erfolgt aus aufgelegter oder angestrichener Position mit sicherem Kugelfang; nach Möglichkeit wird ein Schalldämpfer verwendet."@de ;
+    prov:wasDerivedFrom passage:f6a5d2a9-670a-54c5-8866-e4a617c34dd6 ,
+        passage:59e31e56-e2b2-5245-b532-d838da3519e5 ,
+        passage:b74b0c33-fa74-5680-98ea-9fd1c88e59f2 .
+
+condition:80919b09-b2c9-5db9-8a3b-85613d9a3ae3 a eCH-0264:Condition ;
+    schema:name "Gehege für Afrikanische Strausse weisen für 2 Tiere eine Fläche von mindestens 1100 m² und für 3 Tiere von mindestens 1600 m² auf, zusätzlich 200 m² für jedes weitere weibliche und 800 m² für jedes weitere männliche Tier."@de ;
+    prov:wasDerivedFrom passage:45754746-49a8-503b-9d82-b1011e87fee8 ,
+        passage:bc20d87f-c00c-5a62-8e53-7eda13ba79ea ,
+        passage:ada01a1f-5d76-5b18-b661-672786e68ae6 ,
+        passage:4040d3b0-7ec8-5f3e-9547-e07f080b2b0d .
+
+condition:214ed3d0-3fd3-5827-b772-d1e489538ee9 a eCH-0264:Condition ;
+    schema:name "Im Innenraum, Stall oder Unterstand stehen Afrikanischen Straussen mindestens 6 m² pro Tier zur Verfügung."@de ;
+    prov:wasDerivedFrom passage:45754746-49a8-503b-9d82-b1011e87fee8 .
+
+condition:97f53656-df1f-506b-acd9-e14df989ad34 a eCH-0264:Condition ;
+    schema:name "Für Laufvögel ist ein Innenraum, Stall oder Unterstand vorhanden, der allen Tieren gleichzeitig Platz bietet."@de ;
+    prov:wasDerivedFrom passage:45754746-49a8-503b-9d82-b1011e87fee8 ,
+        passage:ee77024f-24e1-539d-ac88-3edace073be9 .
+
+condition:753d11e9-efee-5505-9b5a-f3f4e194c4a8 a eCH-0264:Condition ;
+    schema:name "Der Stall oder Unterstand für Laufvögel bleibt trocken und weist eine windgeschützte Liegefläche auf."@de ;
+    prov:wasDerivedFrom passage:45754746-49a8-503b-9d82-b1011e87fee8 .
+
+condition:8adcd142-1050-5a0b-b5d1-eb2434ab4448 a eCH-0264:Condition ;
+    schema:name "Laufvögeln steht ein Sandbad zur Verfügung."@de ;
+    prov:wasDerivedFrom passage:45754746-49a8-503b-9d82-b1011e87fee8 .
+
+condition:3096972f-3236-5455-824b-75d8fe61895d a eCH-0264:Condition ;
+    schema:name "Laufvögel haben ab dem 3. Lebensmonat das ganze Jahr freien Zugang zu einem Auslauf oder einer Weide."@de ;
+    schema:description "Abweichungen sind aus medizinischen oder seuchenpolizeilichen Gründen zulässig (Art. 14 TSchV)."@de ;
+    prov:wasDerivedFrom passage:45754746-49a8-503b-9d82-b1011e87fee8 .
+
+condition:b9eceb67-a0c1-5dd1-89e1-3c5cdb1ec7c6 a eCH-0264:Condition ;
+    schema:name "Laufvögel werden durch Bolzenschuss ins Gehirn oder mit Elektrizität betäubt."@de ;
+    prov:wasDerivedFrom passage:2f12b78c-9692-5e89-aafa-7805b7f66e1d .
+
+condition:f6666308-98b6-52ed-9e78-8e59d5257fe7 a eCH-0264:Condition ;
+    schema:name "Bei der Bolzenschussbetäubung von Laufvögeln beträgt der Durchmesser des Bolzens 4–6 mm."@de ;
+    prov:wasDerivedFrom passage:3d1517c6-b9c4-5a09-ae1b-1029faa5949d ,
+        passage:b8a7cbcd-fd7d-503d-befc-976dced59895 .
+
+condition:66a50890-e68f-53cd-8ef1-0d8d69c8f2d8 a eCH-0264:Condition ;
+    schema:name "Bei der Elektrobetäubung von Laufvögeln wird innerhalb der ersten Sekunde eine Stromstärke von mindestens 500 mA erreicht und mindestens 4 Sekunden gehalten."@de ;
+    prov:wasDerivedFrom passage:b39bfbc8-306c-5d6d-978e-45d8461d0252 .

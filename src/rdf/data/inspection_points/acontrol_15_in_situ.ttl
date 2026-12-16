@@ -46,7 +46,9 @@ inspectionpoint:13e68b56-df93-5f10-a0ef-e5c404bbec35 a eCH-0264:InspectionPoint 
         schema:name "15.01_2025, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:5f68ff7c-7f91-5c45-99fa-653456204644 .
+    schema:isPartOf checklist:5f68ff7c-7f91-5c45-99fa-653456204644 ;
+    eCH-0264:checks condition:7e716c93-f5dd-508e-a225-a114838a7153 ,
+        condition:af9f52d5-113d-5582-9587-c59d4cfff255 .
 
 inspectionpoint:d785de28-f35d-5bd7-91ad-2b98eaebb730 a eCH-0264:InspectionPoint ;
     schema:name "Bei Schäden wurde kein Zuchtsaatgut eingesetzt."@de,
@@ -62,4 +64,5 @@ inspectionpoint:d785de28-f35d-5bd7-91ad-2b98eaebb730 a eCH-0264:InspectionPoint 
         schema:name "15.01_2025, 02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:5f68ff7c-7f91-5c45-99fa-653456204644 .
+    schema:isPartOf checklist:5f68ff7c-7f91-5c45-99fa-653456204644 ;
+    eCH-0264:checks condition:95fe2946-1d41-5bfd-a67e-0d1a5bb53340 .

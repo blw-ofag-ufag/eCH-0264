@@ -1,0 +1,690 @@
+# ==============================================================================
+# CONDITIONS: HYGIENE IN DER PRIMÄRPRODUKTION
+# ==============================================================================
+#
+# Legal hygiene requirements for primary production (no appliesTo: apply to every primary producer).
+# Sources: VPrP (Art. 3-6), VHyPrP (plant and animal production, eggs), VHyMP (milk production),
+# HyV Art. 44 (temperatures for fishery products), LMG Art. 8 and 28.
+# Annex texts of VHyMP (forbidden feed, silage-free feeding) are missing in the passages; the
+# conditions refer to the annex numbers. Not recorded: provisions for authorities, guidelines (VPrP
+# Art. 11), milk quality criteria checked by laboratories (VHyMP Art. 8 Abs. 2-3, 9), colostrum, GMO
+# seed records, treatment records (see veterinary medicines). Honey, combs, egg shelf life, insect
+# species and feed additive registration have no specific basis in the available acts.
+
+@prefix condition:       <https://agriculture.ld.admin.ch/inspections/condition/> .
+@prefix passage:         <https://agriculture.ld.admin.ch/inspections/passage/> .
+@prefix program:         <https://agriculture.ld.admin.ch/inspections/program/> .
+@prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
+@prefix prov:            <http://www.w3.org/ns/prov#> .
+@prefix schema:          <http://schema.org/> .
+
+condition:2c7d6427-5c50-52bc-b465-c2d31b0702ff a eCH-0264:Condition ;
+    schema:name "Der Betrieb hat seine Tätigkeit in der Primärproduktion der zuständigen kantonalen Stelle gemeldet oder ist im landwirtschaftlichen Informationssystem registriert."@de ;
+    schema:description "Keine Meldepflicht für Betriebe mit weniger als 1 ha landwirtschaftlicher Nutzfläche, 30 Aren Spezialkulturen und 10 Aren geschützten Kulturen, ohne Registrierungspflicht nach Tierseuchenverordnung und mit Abgabe kleiner Mengen nur direkt oder über lokale Einzelhandelsbetriebe an Konsumentinnen und Konsumenten."@de ;
+    prov:wasDerivedFrom passage:b7a23d80-e01c-5bb4-b529-999f5d53c623 ,
+        passage:9bfd3866-7bcc-5254-b14e-6c9ea9e4b022 .
+
+condition:cbcbcb6c-4a4c-5510-b41d-689ee795ad02 a eCH-0264:Condition ;
+    schema:name "Das in der Primärproduktion tätige Personal leidet nicht akut an einer durch Lebensmittel übertragbaren Krankheit."@de ;
+    prov:wasDerivedFrom passage:c59ad8a4-ee6f-59ce-b413-97e70a9cca83 ,
+        passage:03715d3b-ec7d-547b-b1cb-467ee754e7e4 .
+
+condition:55a4322a-b804-534f-b03e-5daefe403cc3 a eCH-0264:Condition ;
+    schema:name "Das Personal ist über die Gesundheitsmassnahmen unterrichtet."@de ;
+    prov:wasDerivedFrom passage:c59ad8a4-ee6f-59ce-b413-97e70a9cca83 ,
+        passage:24ef76b8-0b97-58db-a530-f538811a2074 .
+
+condition:1b0501f9-e8c8-552f-8003-ccdfc8e2d7dc a eCH-0264:Condition ;
+    schema:name "Kontaminationen der Primärprodukte durch Tiere, Schädlinge, Abfälle, schädliche Bestandteile von Luft, Wasser und Boden, Rückstände chemischer Stoffe, Dünger sowie Futtermittel und deren Verpackungsmaterial sind vermieden."@de ;
+    prov:wasDerivedFrom passage:4b8b14bc-efe9-5f26-a0dc-f1073d3a8dff ,
+        passage:c59ad8a4-ee6f-59ce-b413-97e70a9cca83 ,
+        passage:d1072c2b-ef62-513a-abcb-e4b25a86ec24 ,
+        passage:8a99a1bc-217c-5468-bf84-3ea1b9dc199a .
+
+condition:b8d44ac6-aae9-5e87-9930-3fb084820d6d a eCH-0264:Condition ;
+    schema:name "Primärprodukte werden so produziert, gelagert, behandelt und befördert, dass ihre hygienische Qualität und Sauberkeit nicht beeinträchtigt werden."@de ;
+    prov:wasDerivedFrom passage:c59ad8a4-ee6f-59ce-b413-97e70a9cca83 ,
+        passage:f444d445-c004-528e-9595-98e3de9a5abc ,
+        passage:225a070b-ccdf-5699-a18d-0359db6d567a ,
+        passage:080a8ba4-a916-5649-aece-e3acd11e829a .
+
+condition:ecba7fae-9df8-50b5-823d-710ab7d86746 a eCH-0264:Condition ;
+    schema:name "Ergebnisse von Untersuchungen von Proben von pflanzlichem, tierischem und sonstigem Material, die für die Gesundheit von Mensch und Tier von Belang sind, werden berücksichtigt."@de ;
+    prov:wasDerivedFrom passage:c59ad8a4-ee6f-59ce-b413-97e70a9cca83 ,
+        passage:c8d25a6c-a1ea-55ab-b31b-08358f915b56 .
+
+condition:4f01abd2-3640-58ce-9b3b-ae60d7d50727 a eCH-0264:Condition ;
+    schema:name "Mit schriftlichen Dokumenten ist jederzeit belegt, an wen die Primärprodukte geliefert wurden."@de ;
+    schema:description "Gilt nicht für direkte Lieferungen an Konsumentinnen und Konsumenten oder an lokale Einzelhandelsgeschäfte. Als Belege gelten z. B. Lieferscheine, Rechnungen, Milchabrechnungen und Begleitdokumente für Tiere."@de ;
+    prov:wasDerivedFrom passage:0324730f-2424-5ac3-bf69-9e3d71e5d17e ,
+        passage:828eea99-cccd-5132-bf90-dcf3eec3881b ,
+        passage:7319bbc3-79fa-5ab0-a6ac-807e60b51cf4 ,
+        passage:22c7b45c-6d8f-5fa4-a227-a167e4797f3a .
+
+condition:d0e382aa-6861-5b5d-97ff-6a69bc07be2a a eCH-0264:Condition ;
+    schema:name "Mit schriftlichen Dokumenten ist jederzeit belegt, von wem die verwendeten Produktionsmittel bezogen wurden."@de ;
+    schema:description "Die Produktionsmittel bestimmt das WBF; für die Tierproduktion sind dies insbesondere die Futtermittel."@de ;
+    prov:wasDerivedFrom passage:0324730f-2424-5ac3-bf69-9e3d71e5d17e ,
+        passage:7319bbc3-79fa-5ab0-a6ac-807e60b51cf4 ,
+        passage:22c7b45c-6d8f-5fa4-a227-a167e4797f3a .
+
+condition:f52c0752-aecf-5013-bfa9-bfa0558dda97 a eCH-0264:Condition ;
+    schema:name "Die Dokumente zur Rückverfolgbarkeit sowie die Berichte über Analysen und Untersuchungen von Tieren und Primärprodukten sind während drei Jahren aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:7e6dfab1-808a-5392-90aa-2c8774faae39 .
+
+condition:0e8af560-dbd5-5cb9-a2ba-1e576fcd6700 a eCH-0264:Condition ;
+    schema:name "Wurden Primärprodukte abgegeben, welche die menschliche Gesundheit gefährden oder gefährden können, sind unverzüglich die erforderlichen Massnahmen getroffen, um sie vom Markt zu nehmen."@de ;
+    prov:wasDerivedFrom passage:a89b4692-0290-5afb-acee-55c60f8b4225 ,
+        passage:7b86d899-f188-5fe2-9980-eebe8ede8579 .
+
+condition:92858f4f-cffc-53e4-8373-8cc04394e29a a eCH-0264:Condition ;
+    schema:name "Wurden Primärprodukte abgegeben, welche die menschliche Gesundheit gefährden oder gefährden können, sind die Vollzugsbehörden unverzüglich informiert."@de ;
+    prov:wasDerivedFrom passage:a89b4692-0290-5afb-acee-55c60f8b4225 ,
+        passage:132d054a-b1bd-53da-97de-f4b652f7347e .
+
+condition:a97f7e0d-e192-5fec-9439-d1579f0277a7 a eCH-0264:Condition ;
+    schema:name "Wurden Primärprodukte abgegeben, welche die menschliche Gesundheit gefährden oder gefährden können, arbeitet der Betrieb mit den zuständigen Behörden zusammen, um die Gefahr möglichst schnell zu beseitigen."@de ;
+    prov:wasDerivedFrom passage:a89b4692-0290-5afb-acee-55c60f8b4225 ,
+        passage:ef975085-1ec5-5182-a279-1b17b3d3947f .
+
+condition:706b7d94-1eb9-5233-88b6-c51b1c7163ce a eCH-0264:Condition ;
+    schema:name "Anlagen, Ausrüstungen, Behälter, Transportkisten und Transportmittel der Pflanzenproduktion werden regelmässig gereinigt."@de ;
+    prov:wasDerivedFrom passage:eb3ecf38-b646-5c9c-9d95-defb9d835da1 .
+
+condition:90428fb6-2369-583a-ae98-745e3d6a2ce8 a eCH-0264:Condition ;
+    schema:name "Ausrüstungen, Behälter, Transportkisten und Transportmittel, die für Erzeugnisse verwendet wurden, die Allergien oder andere unerwünschte Reaktionen auslösen können (z. B. glutenhaltiges Getreide, Nüsse, Soja), werden für Lebensmittel ohne dieses Erzeugnis nur verwendet, wenn sie gereinigt und auf sichtbare Reste kontrolliert sind."@de ;
+    schema:description "Die Erzeugnisse sind in Anhang 6 der Verordnung des EDI betreffend die Information über Lebensmittel (LIV) aufgeführt."@de ;
+    prov:wasDerivedFrom passage:2bfa5cfd-4897-529c-8c62-7036da17de9d ,
+        passage:19ecae00-dd87-5609-a1ed-8da226505437 .
+
+condition:999489c6-0505-50e5-b608-6265829f061b a eCH-0264:Condition ;
+    schema:name "Frischgemüse und frische Früchte werden nur mit Trinkwasser gewaschen."@de ;
+    prov:wasDerivedFrom passage:9c4a6e80-8559-5809-93d6-fb54be2c8309 .
+
+condition:9694d4c4-1082-5f5c-947e-436b4cc3a252 a eCH-0264:Condition ;
+    schema:name "Abfälle und gefährliche Stoffe sind so getrennt gelagert, dass Lebensmittel und Futtermittel nicht kontaminiert werden."@de ;
+    schema:description "Eine räumliche Trennung ist nicht zwingend."@de ;
+    prov:wasDerivedFrom passage:640e54b4-2163-514c-8baa-0b8c5062a8fb ,
+        passage:2932ab9c-1e6c-52ce-8b15-74d7e6c3ae25 .
+
+condition:21ba1463-20e5-5346-b971-e6505e4353ff a eCH-0264:Condition ;
+    schema:name "Pflanzenschutzmittel und Biozide werden nach den Anwendungsvorschriften verwendet."@de ;
+    prov:wasDerivedFrom passage:5eaa9a53-4599-52e7-af6a-a1480246ca2d .
+
+condition:b3129e19-f09c-5d34-a307-4e847843a5f5 a eCH-0264:Condition ;
+    schema:name "In der Pflanzenproduktion sind alle erforderlichen Massnahmen gegen Krankheiten getroffen, die nachteilige Auswirkungen auf die menschliche Gesundheit haben können."@de ;
+    prov:wasDerivedFrom passage:099e064f-f85b-56e7-8803-d33426d8eac1 .
+
+condition:bcdaeef2-37cd-56bb-909e-d9d994873543 a eCH-0264:Condition ;
+    schema:name "In der Pflanzenproduktion ist über die Verwendung von Pflanzenschutzmitteln und Bioziden Buch geführt."@de ;
+    schema:description "Für ÖLN-Betriebe gelten zusätzlich die detaillierten Aufzeichnungen nach DZV (Produkt, Zulassungsnummer, Datum, Menge)."@de ;
+    prov:wasDerivedFrom passage:32d4dc0e-c8c8-5a9c-89b9-7f3a91d7715c ,
+        passage:730a7753-8b0f-5d8e-b58e-327bc5adffd2 .
+
+condition:c2b58862-9855-5201-8f70-3186dea3c9d5 a eCH-0264:Condition ;
+    schema:name "Aufgetretene Pflanzenschädlinge, welche die Sicherheit von pflanzlichen Erzeugnissen beeinträchtigen können, sind vermerkt."@de ;
+    prov:wasDerivedFrom passage:83815732-ec2f-57e6-bc70-1724b90813e3 .
+
+condition:e2d69f21-5f42-5766-8af9-63eb74470aa0 a eCH-0264:Condition ;
+    schema:name "Ergebnisse von Analysen von Pflanzenmaterialproben, die für die menschliche Gesundheit von Belang sind, sind aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:1c8d8f27-0abf-529a-8675-e9f48b5c644c .
+
+condition:fffc60d3-81bb-53bb-b847-1483a92ab88b a eCH-0264:Condition ;
+    schema:name "Anlagen, einschliesslich jener zur Lagerung und Behandlung von Futtermitteln, Stallungen, Fütterungs- und Tränkeeinrichtungen, Behälter, Transportkisten und Transportmittel der Tierproduktion werden regelmässig gereinigt und nach Bedarf desinfiziert."@de ;
+    prov:wasDerivedFrom passage:387fdf06-5fa5-5d7e-8f47-b882d5341619 .
+
+condition:79b1f36d-3bbd-5fb0-aac2-9b7165e90dc3 a eCH-0264:Condition ;
+    schema:name "Die Nutztiere sind sauber."@de ;
+    prov:wasDerivedFrom passage:4649333c-4d32-5db3-a0b9-028958ac62a9 .
+
+condition:a7055108-4612-5abd-a387-11c54c51d001 a eCH-0264:Condition ;
+    schema:name "Das Einstreumaterial ist in einem Zustand, der die Gesundheit der Tiere und die Sicherheit der Lebensmittel nicht gefährdet."@de ;
+    prov:wasDerivedFrom passage:2370ad1e-7c48-5888-be44-a742a33e3d86 .
+
+condition:5d4ec145-3ea9-5bc6-9441-3b26d3cd7151 a eCH-0264:Condition ;
+    schema:name "Chemikalien für Reinigung und Desinfektion werden nach den Anweisungen verwendet."@de ;
+    prov:wasDerivedFrom passage:55d547f4-55b6-5b92-9e52-e631787cbe66 .
+
+condition:9f32da1d-5b0e-523d-9e5a-5ea1ba7ff2de a eCH-0264:Condition ;
+    schema:name "Futtermittelzusatzstoffe werden nach den Anwendungsvorschriften verwendet."@de ;
+    prov:wasDerivedFrom passage:2ce17653-5168-56cd-ac18-3b389f46a34d .
+
+condition:aa282593-aeea-5fb4-bdcf-2c50c4fea78e a eCH-0264:Condition ;
+    schema:name "Die erforderlichen Massnahmen zur Tiergesundheit sind getroffen, insbesondere gegen vom Tier auf den Menschen übertragbare Krankheiten."@de ;
+    prov:wasDerivedFrom passage:da0034f4-fe2a-56cb-9649-981ed9cc008e .
+
+condition:f0378eb5-d7ba-507c-a0bb-38a26c24a8ff a eCH-0264:Condition ;
+    schema:name "Futtermittel und Tränkewasser beeinträchtigen weder die Gesundheit der Tiere noch die Qualität der von ihnen stammenden Lebensmittel."@de ;
+    prov:wasDerivedFrom passage:d10e5c49-7cdf-5994-a438-02268471e756 ,
+        passage:68ea2d30-6118-5a0a-9144-67d82a8957b8 .
+
+condition:7fb339ea-9e4d-5fdd-8988-f269ff0a48a6 a eCH-0264:Condition ;
+    schema:name "Es werden nur saubere, hygienisch einwandfreie und unverdorbene Futtermittel verfüttert."@de ;
+    prov:wasDerivedFrom passage:d10e5c49-7cdf-5994-a438-02268471e756 ,
+        passage:68ea2d30-6118-5a0a-9144-67d82a8957b8 .
+
+condition:7a431cb6-f791-5337-a489-be41682b498c a eCH-0264:Condition ;
+    schema:name "Die verfütterten Futtermittel halten die Verbote und Beschränkungen für unerwünschte und verbotene Stoffe der Futtermittel-Verordnung ein."@de ;
+    schema:description "Verweis auf Artikel 8 und das 4. Kapitel der Futtermittel-Verordnung vom 26. Oktober 2011."@de ;
+    prov:wasDerivedFrom passage:d10e5c49-7cdf-5994-a438-02268471e756 .
+
+condition:e36d7245-41f4-5666-aa48-ac3972b6f437 a eCH-0264:Condition ;
+    schema:name "Art und Herkunft der an die Tiere verfütterten Futtermittel sind jederzeit mit schriftlichen Dokumenten belegt."@de ;
+    schema:description "Z. B. Lieferscheine; bei überbetrieblicher Zusammenarbeit ein Vertrag."@de ;
+    prov:wasDerivedFrom passage:9862d031-a0b4-5eed-8736-9e2b6d38314a ,
+        passage:0324730f-2424-5ac3-bf69-9e3d71e5d17e .
+
+condition:79df95d0-75a1-55a4-b71b-dbf2aafcdff0 a eCH-0264:Condition ;
+    schema:name "Ergebnisse von Analysen von Tiermaterialproben und Berichte über Untersuchungen an Tieren oder Erzeugnissen tierischer Herkunft, die für die menschliche Gesundheit von Belang sind, stehen der Behörde zur Verfügung."@de ;
+    prov:wasDerivedFrom passage:9cad867a-8835-5a80-a615-379407f0a524 .
+
+condition:f7706a1f-f83f-555a-9753-a9f224023b80 a eCH-0264:Condition ;
+    schema:name "Eier sind im Betrieb sauber, trocken und frei von Fremdgeruch aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:4cdb9bc6-c825-5280-a951-0aaa8e826c0b .
+
+condition:762938f5-b383-599d-8668-18ae53fc0d9e a eCH-0264:Condition ;
+    schema:name "Eier sind im Betrieb wirksam vor Stössen und Sonnenstrahlung geschützt."@de ;
+    prov:wasDerivedFrom passage:4cdb9bc6-c825-5280-a951-0aaa8e826c0b .
+
+condition:181e5e2c-a76a-54c4-bd12-265ee2fe089d a eCH-0264:Condition ;
+    schema:name "Der Stall der Milchtiere, die Tränke- und Fütterungseinrichtungen und die zum Stall gehörenden Räume sind sauber, ordentlich und in gutem Zustand."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:18b9a553-e0e2-5d5e-b612-d15b283429ec .
+
+condition:59ef989b-1dc9-5480-bb7f-619cd1f82f2c a eCH-0264:Condition ;
+    schema:name "Die Liegeflächen der Milchtiere sind sauber und trocken."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:10a89437-6659-5402-b366-ec2f5c7b07a4 .
+
+condition:0333f29f-f51c-5cf0-a871-296af665ec5e a eCH-0264:Condition ;
+    schema:name "Bei Milchtieren wird nur Stroh oder andere geeignete Einstreu in einwandfreiem Zustand verwendet, welche die Tiergesundheit nicht gefährdet und die Milch nicht beeinträchtigt."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:10a89437-6659-5402-b366-ec2f5c7b07a4 .
+
+condition:402333e1-1ca1-51b8-9f93-d691a74a6c65 a eCH-0264:Condition ;
+    schema:name "Die Milchtiere sind sauber und gesund."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:db16eb70-8858-59b9-92bf-f7a3a0cb412a ,
+        passage:8250a08b-0b98-51cc-9b05-5fc872c3bfce .
+
+condition:16485d81-6576-53de-898f-68c0eabaa6b0 a eCH-0264:Condition ;
+    schema:name "Milchtiere, die an einer auf den Menschen übertragbaren Krankheit leiden oder bei denen ein entsprechender Verdacht besteht, sind wirksam abgesondert."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:db16eb70-8858-59b9-92bf-f7a3a0cb412a ,
+        passage:fc277b0f-a113-53c6-91ea-700582d809bf .
+
+condition:05c99030-2fbd-5bde-8c09-a03b44239334 a eCH-0264:Condition ;
+    schema:name "In Milchviehställen und den zugehörigen Laufhöfen werden ausser Tieren der Rinder-, Pferde-, Schaf- und Ziegengattung keine anderen Nutztiere gehalten."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:db16eb70-8858-59b9-92bf-f7a3a0cb412a ,
+        passage:fe5eb973-d6b5-5b7b-8067-3a9e10f23f9d .
+
+condition:7fdb76b9-837f-5c2a-9517-5c5f82a64e3f a eCH-0264:Condition ;
+    schema:name "Tieren in Milchviehställen werden keine Futtermittel verfüttert, die nach Anhang 1 Ziffer 1 der Verordnung über die Hygiene in der Milchproduktion (VHyMP) verboten sind."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:37cc514d-f44a-5dd1-81e4-d6b77185dd6b ,
+        passage:83ec9f92-13d0-5613-8235-5b8e79b8ae45 ,
+        passage:bfc42e2d-4d65-592b-bc4f-2feedfe3e639 .
+
+condition:5bd73329-a29a-58d5-a95b-ee9320387253 a eCH-0264:Condition ;
+    schema:name "Tieren in Milchviehställen werden mengenmässig oder zeitlich begrenzt einsetzbare Futtermittel nur im nach Anhang 1 Ziffern 2 und 3 VHyMP zulässigen Umfang verfüttert."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:37cc514d-f44a-5dd1-81e4-d6b77185dd6b ,
+        passage:83ec9f92-13d0-5613-8235-5b8e79b8ae45 ,
+        passage:57907646-3ec3-5ffd-816f-4e8b73768d6b ,
+        passage:0ef34d2f-ec8c-5c78-9558-8797abecbb05 .
+
+condition:b75f611f-24ab-5d4f-8ef5-289fa9c14c74 a eCH-0264:Condition ;
+    schema:name "Schotte und andere flüssige Milchnebenprodukte werden Tieren in Milchviehställen nur nach den Anforderungen von Anhang 1 Ziffer 4 VHyMP verfüttert."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:37cc514d-f44a-5dd1-81e4-d6b77185dd6b ,
+        passage:d556c322-d53a-5ff7-942d-06187ffcf577 .
+
+condition:98622f51-2331-559e-aa4a-d39ec0990ffa a eCH-0264:Condition ;
+    schema:name "Bei Produktion von Milch zur Käseherstellung nach Artikel 3 der Milchpreisstützungsverordnung wird den laktierenden Tieren keine Silage verfüttert."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:8f8a54aa-c916-5abb-bad7-e81556ff5c29 .
+
+condition:6f684deb-dd52-5d81-b817-52de03d42513 a eCH-0264:Condition ;
+    schema:name "Bei der Umstellung auf Fütterung ohne Silage für die Produktion von Milch zur Käseherstellung sind die Anforderungen nach Anhang 2 Ziffer 1 VHyMP eingehalten."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:8f8a54aa-c916-5abb-bad7-e81556ff5c29 ,
+        passage:af37adde-89b3-53e5-ab1f-159c59d8a5af ,
+        passage:f31a7313-883a-5d4e-94be-6594dbf93eb7 .
+
+condition:498d2905-f11e-57e9-9b10-a860446f0d28 a eCH-0264:Condition ;
+    schema:name "Bei Produktion von Milch zur Käseherstellung werden die Futtermittel nach Anhang 2 Ziffer 2 VHyMP in den vier Wochen vor und während der Käseherstellung nicht oder nur im zulässigen Umfang verfüttert."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:3776c0c7-2f2e-5874-94f5-a0d9984c3751 ,
+        passage:7db491b3-c053-5220-ac6d-d86697b9ae9d ,
+        passage:ead36901-5eb0-564c-9517-6e252baac09b ,
+        passage:8cb6d55b-1c88-53c6-897a-34d3aabdc0b4 .
+
+condition:acacaa81-f283-59be-8223-6025b0ed41de a eCH-0264:Condition ;
+    schema:name "Bei Produktion von Milch zur Käseherstellung wird anderen als laktierenden Tieren Silage nur unter Einhaltung der Anforderungen an Personalhygiene, Bauten, Organisation und Schutz vor Silosaft, Mist und Gülle nach Anhang 2 Ziffer 3 VHyMP verfüttert."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:a464a767-7709-5d41-8329-5ad987e7e66c ,
+        passage:65b912e5-1d6d-5a91-8e20-be094c05c964 ,
+        passage:54c70b14-2ef4-5a41-8b58-0c973ae7e333 ,
+        passage:4f887b06-611e-5296-9690-62a06aa80221 ,
+        passage:bea06a8f-40f7-534d-83aa-fd4ce20ac19e ,
+        passage:e23f3fa1-4330-5404-bd51-f9005a610e0e .
+
+condition:92789dcc-ad98-5a71-9521-9c5f3ebb60b0 a eCH-0264:Condition ;
+    schema:name "Die Euter aller Kühe, deren Milch abgeliefert wird, sind mindestens einmal pro Monat mit dem Schalmtest kontrolliert."@de ;
+    schema:description "Anstelle des Schalmtests gelten die Einzelkuh-Zellzahlbestimmungen im 4/4-Tagesgemelk der Viehzuchtverbände oder die permanente, viertelsweise Leitfähigkeitsmessung."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:5ff43a91-761e-554e-a9d0-0fd7674f218b ,
+        passage:00a53ea0-fb74-50af-8be4-661249eb14fc .
+
+condition:7d49ecf4-2a77-5285-8d4b-bd6266fb178d a eCH-0264:Condition ;
+    schema:name "Auf Sömmerungsbetrieben ist die erste Euterkontrolle spätestens sieben Tage nach der Bestossung durchgeführt."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:c301828c-5c19-5efc-aafb-d621e790eaf8 .
+
+condition:4a166677-2202-525b-b396-db4f39eb5f84 a eCH-0264:Condition ;
+    schema:name "Bei Kühen mit einer Zellzahl über 150 000 pro ml oder einer Abweichung der Leitfähigkeit eines Viertels um 50 Prozent von der Norm ist der Schalmtest durchgeführt."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:00a53ea0-fb74-50af-8be4-661249eb14fc .
+
+condition:5b319e0d-cae1-565d-9e0d-f2301d6d044d a eCH-0264:Condition ;
+    schema:name "Die Ergebnisse der Euterkontrollen sind schriftlich festgehalten."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:e9fc2289-d04a-521c-b25a-f0b183e56581 .
+
+condition:2db9f5ba-d4e5-5ac9-b0dd-1951c818bf06 a eCH-0264:Condition ;
+    schema:name "Die Ergebnisse der Euterkontrollen sind während drei Jahren aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:e9fc2289-d04a-521c-b25a-f0b183e56581 .
+
+condition:2b649c5b-f195-5c4a-b220-d7e3f56998b9 a eCH-0264:Condition ;
+    schema:name "Es wird nur einwandfreie Milch mit unverändertem Gehalt von Tieren mit gutem allgemeinem Gesundheitszustand abgeliefert."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:579007ca-0fd3-5af5-8ec9-cdf1e1dedfac .
+
+condition:75279204-5bb5-5072-aa36-46b04e0afd53 a eCH-0264:Condition ;
+    schema:name "Es wird keine Milch von Tieren abgeliefert, denen verbotene, nicht zugelassene oder für die betreffende Behandlung nicht zugelassene Stoffe oder Erzeugnisse verabreicht wurden."@de ;
+    prov:wasDerivedFrom passage:a3e61c5c-1d76-511a-8d47-95719ed11921 ,
+        passage:d6ff4d44-13be-5852-82d8-f7cd20bf77d5 .
+
+condition:02ebf958-2727-5753-b113-8121baaa6b3b a eCH-0264:Condition ;
+    schema:name "Es wird keine Milch von Tieren abgeliefert, die mit Arzneimitteln oder anderen Stoffen behandelt werden, welche die Milch nachteilig beeinflussen, oder deren Absetzfrist für die Milch noch nicht abgelaufen ist."@de ;
+    prov:wasDerivedFrom passage:a3e61c5c-1d76-511a-8d47-95719ed11921 ,
+        passage:b3e50251-5fe7-5762-b749-289e687292ba .
+
+condition:ac4011cc-eee9-5424-8342-a4dfc3f03c13 a eCH-0264:Condition ;
+    schema:name "Es wird keine Milch von Tieren abgeliefert, die Anzeichen einer über Milch auf den Menschen übertragbaren Krankheit, insbesondere Tuberkulose oder Brucellose, aufweisen oder einer solchen Krankheit verdächtigt werden."@de ;
+    prov:wasDerivedFrom passage:a3e61c5c-1d76-511a-8d47-95719ed11921 ,
+        passage:2a994bfa-b7aa-5b44-8778-fc2c7734d383 .
+
+condition:48bffbbd-3be7-5849-98f4-1dfc94ad4dc9 a eCH-0264:Condition ;
+    schema:name "Es wird keine Milch von Tieren abgeliefert, die an einer Krankheit leiden, welche die Milch negativ beeinflussen kann, wie Infektionen, Magen-Darm-Krankheiten mit Durchfall und Fieber, Acetonämie, Eierstockzysten oder Infektionen des Genitalapparates mit Ausfluss."@de ;
+    prov:wasDerivedFrom passage:a3e61c5c-1d76-511a-8d47-95719ed11921 ,
+        passage:2294ba5d-82da-50f8-934e-d7844d04fbb9 .
+
+condition:f257751c-bd32-5e92-b240-64669738b23f a eCH-0264:Condition ;
+    schema:name "Es wird keine Milch aus sichtbar entzündeten Eutern oder aus Eutern, die im Schalmtest positiv reagieren, abgeliefert."@de ;
+    prov:wasDerivedFrom passage:a3e61c5c-1d76-511a-8d47-95719ed11921 ,
+        passage:b89e6c9e-306a-5152-ad4f-86a0cbf88780 .
+
+condition:028149ce-c165-5b09-94ed-7dd9ec416a8f a eCH-0264:Condition ;
+    schema:name "Es wird keine Milch von Tieren mit offenen eiternden Wunden am oder in der Nähe des Euters oder anderen Wunden, welche die Milch nachteilig beeinflussen können, abgeliefert."@de ;
+    prov:wasDerivedFrom passage:a3e61c5c-1d76-511a-8d47-95719ed11921 ,
+        passage:b71c0c5d-700a-5518-93a8-8434cecad55f .
+
+condition:e3bdece9-b523-5c52-8ce7-57446081d69f a eCH-0264:Condition ;
+    schema:name "Es wird keine Milch abgeliefert, die in den ersten acht Tagen nach Beginn der Laktation gewonnen wurde."@de ;
+    prov:wasDerivedFrom passage:a3e61c5c-1d76-511a-8d47-95719ed11921 ,
+        passage:00e7a90d-ed02-5407-803c-9fd2725576ce .
+
+condition:95167561-c400-51e3-8cbd-5b6e4d00f757 a eCH-0264:Condition ;
+    schema:name "Es wird keine Milch von Kühen abgeliefert, die weniger als zwei Liter Milch pro Tag geben."@de ;
+    prov:wasDerivedFrom passage:a3e61c5c-1d76-511a-8d47-95719ed11921 ,
+        passage:fed89002-f602-5757-882c-ba2abff62517 .
+
+condition:ff3b423a-c6f8-5792-9aea-8c288e4d898f a eCH-0264:Condition ;
+    schema:name "Es wird keine Milch abgeliefert, die für die vorgesehene Verwendungsart untauglich ist."@de ;
+    prov:wasDerivedFrom passage:a3e61c5c-1d76-511a-8d47-95719ed11921 ,
+        passage:9cecd10a-6d30-5848-b0d8-09392df44868 .
+
+condition:f3326d66-ae19-5235-888b-2a615ef8b087 a eCH-0264:Condition ;
+    schema:name "Es wird keine Milch aus dem Vorgemelk abgeliefert."@de ;
+    prov:wasDerivedFrom passage:a3e61c5c-1d76-511a-8d47-95719ed11921 ,
+        passage:f7231069-82ad-571a-b6fb-4a148bd17cd9 .
+
+condition:d59ed85e-61dd-5ba9-a1c0-3dac38519ef1 a eCH-0264:Condition ;
+    schema:name "Tiere, die infolge einer tierärztlichen Behandlung Fremdstoffe in die Milch übertragen können, sind gekennzeichnet."@de ;
+    schema:description "Z. B. mit einem gut sichtbaren Markierungsband oder Farbzeichen, oder mit einer elektronischen Sperre im Melkstand oder Melkroboter."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:47eca793-96d5-5a82-8f26-eff639dd13cb .
+
+condition:e7fe051c-7df7-55dc-a5b0-00ea82de4dd7 a eCH-0264:Condition ;
+    schema:name "Milch von Tieren mit klinischen Anzeichen einer Euterkrankheit wird nur nach Anweisung einer Tierärztin oder eines Tierarztes als Lebensmittel verwendet."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:9aae78a4-22e5-5e1a-9588-898dead1f424 .
+
+condition:57d603f6-d68d-5881-b347-8d7b69ecd8a4 a eCH-0264:Condition ;
+    schema:name "Personen, die Milch gewinnen oder behandeln, halten eine hohe persönliche Sauberkeit ein."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:83d400d6-e6da-5165-a18b-c9425c42f7b3 .
+
+condition:5a98b392-38d4-558d-97ee-e2d9dad52ac8 a eCH-0264:Condition ;
+    schema:name "Am Melkplatz sind geeignete Waschvorrichtungen vorhanden, an denen das Personal Arme und Hände regelmässig reinigen kann."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:83d400d6-e6da-5165-a18b-c9425c42f7b3 .
+
+condition:4537e466-3cc1-5b57-9088-d37b00e8d2ac a eCH-0264:Condition ;
+    schema:name "Personen, die Milch gewinnen oder behandeln, tragen saubere, zweckmässige Kleider."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:c2a2223f-588c-517b-80e6-d9c06a0e3a77 .
+
+condition:3ee8ed27-70a0-5779-b560-77e5bd85c1c0 a eCH-0264:Condition ;
+    schema:name "Personen, die akut an einer durch Lebensmittel übertragbaren Krankheit leiden oder auf Lebensmittel übertragbare Infektionserreger ausscheiden, melken nicht und behandeln keine Milch."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:05af7bf2-a5a6-5a03-8d97-8194855eae75 .
+
+condition:9f13391a-ac64-5f14-8eb9-53d613faa097 a eCH-0264:Condition ;
+    schema:name "Das Personal ist darüber informiert, dass es ärztlich festgestellte Krankheitsbefunde der Produzentin oder dem Produzenten meldet."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:05af7bf2-a5a6-5a03-8d97-8194855eae75 .
+
+condition:57806e56-7ef9-5285-8dca-cac63cb02924 a eCH-0264:Condition ;
+    schema:name "Vor dem Melken sind die von der Milch berührten Anlageteile, Behälter und Milchgeräte sauber und frei von Restwasser."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:2626a67a-900d-5449-b995-d548a058bfe0 .
+
+condition:9d48f7b6-0bc2-5647-a572-541e08daaf35 a eCH-0264:Condition ;
+    schema:name "Vor Melkbeginn sind Zitzen, Euter und angrenzende Körperteile sauber."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:a7e20d23-0337-5763-bfca-d95387df879b .
+
+condition:2f14073e-8a85-5e53-9f74-951b0f3ff20f a eCH-0264:Condition ;
+    schema:name "Die Milch jedes Tieres ist im Vorgemelk auf organoleptische und abnorme physikalisch-chemische Merkmale kontrolliert."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:f799aa50-b127-5ce4-8ab8-17d9125027cc .
+
+condition:28efaf4c-155a-575d-a786-6bdc09ddf6b9 a eCH-0264:Condition ;
+    schema:name "Milch mit abweichender Organoleptik oder abnormen physikalisch-chemischen Merkmalen wird nicht als Lebensmittel verwendet."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:f799aa50-b127-5ce4-8ab8-17d9125027cc .
+
+condition:8f75a4df-d625-5c7c-8e99-6d3820bc8f20 a eCH-0264:Condition ;
+    schema:name "Es werden nur nach der Heilmittel- oder der Chemikaliengesetzgebung zugelassene Zitzenbäder und -sprays verwendet."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:d041cbd9-8051-54c5-9209-c09165033fc3 .
+
+condition:3f6bf378-276e-5eb7-a3dd-5946e5b90367 a eCH-0264:Condition ;
+    schema:name "Die Milch ist während oder sofort nach dem Melken mit einem lebensmitteltauglichen Filtriergerät filtriert."@de ;
+    schema:description "Wird Milch zur Käseherstellung täglich zweimal direkt abgeliefert, kann mit dem Milchverarbeiter vereinbart werden, dass sie in der Käserei filtriert wird."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:75f0af4b-e6a2-5e3d-8f1f-d045069d0bf2 ,
+        passage:aa90e532-6a97-57e4-ab87-e068f789eeab .
+
+condition:955711d1-e19c-55ba-b38b-8448b0958a46 a eCH-0264:Condition ;
+    schema:name "Es werden keine Milchfilter verwendet, welche die Zellzahl beeinflussen."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:75f0af4b-e6a2-5e3d-8f1f-d045069d0bf2 .
+
+condition:a14977a4-4e69-5512-8419-488629ffac8a a eCH-0264:Condition ;
+    schema:name "Unmittelbar nach dem Melken ist die Milch an einen sauberen Ort verbracht, der eine Kontamination ausschliesst."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:c3735988-0d6e-5351-bc26-58d4298b66ca .
+
+condition:fc1b7e9c-b855-5f09-b20d-2f466e5782c0 a eCH-0264:Condition ;
+    schema:name "Bei zweimal täglicher Lieferung ist die Milch mit fliessendem, kaltem Wasser wirkungsvoll vorgekühlt."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:642dd42d-a6b1-54b0-a5cc-25cc4b5d109b .
+
+condition:986a1f4c-adf4-5fd2-8a7f-813eacf55191 a eCH-0264:Condition ;
+    schema:name "Bei einmal täglicher Lieferung ist die Milch innerhalb von zwei Stunden nach dem Melken auf 8 °C oder tiefer abgekühlt und wird bei dieser Temperatur gelagert."@de ;
+    schema:description "Für die Käseherstellung kann der Milchverarbeiter abweichende Kühltemperaturen bis höchstens 18 °C festlegen; dies ist mit einer Vereinbarung belegt."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:a595adbc-0bc8-59d9-b9c2-b7ae0072285d ,
+        passage:103caba8-cc18-53ab-a5d2-c5727f977b12 .
+
+condition:53a0a4ae-dac8-5001-9631-9b269ddbdc1e a eCH-0264:Condition ;
+    schema:name "Bei nicht täglicher Lieferung ist die Milch auf 6 °C oder tiefer abgekühlt und wird bei dieser Temperatur gelagert."@de ;
+    schema:description "Für die Käseherstellung kann der Milchverarbeiter abweichende Kühltemperaturen bis höchstens 18 °C festlegen; dies ist mit einer Vereinbarung belegt."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:377a0407-fed3-57fe-9f2f-835a6b18c6ce ,
+        passage:103caba8-cc18-53ab-a5d2-c5727f977b12 .
+
+condition:94ae2547-93b0-5fca-a725-f8098bb94382 a eCH-0264:Condition ;
+    schema:name "Kühlzeit und Lagertemperatur der Milch werden regelmässig überprüft."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:ccb06197-4538-5530-8885-3c36aa52c27b .
+
+condition:472a4bea-e690-5188-ac7e-b242bdaaf4de a eCH-0264:Condition ;
+    schema:name "Während Kühlung und Lagerung tritt keine qualitätsbeeinträchtigende Fettschädigung der Milch auf."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:ccb06197-4538-5530-8885-3c36aa52c27b .
+
+condition:59e08ac9-6783-5a75-af5c-22a02da48a03 a eCH-0264:Condition ;
+    schema:name "Kuhmilch wird ab dem ersten Gemelk höchstens zwei Kalendertage bis zum Abtransport in den Verarbeitungsbetrieb gelagert."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:110b715a-8951-5d28-8d66-d91306e786bb .
+
+condition:4611325c-255e-59ac-91c3-55eb6a7941ba a eCH-0264:Condition ;
+    schema:name "Bei vom Milchverarbeiter für die Käseherstellung festgelegten abweichenden Kühltemperaturen beträgt die Lagertemperatur der Milch höchstens 18 °C."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:103caba8-cc18-53ab-a5d2-c5727f977b12 .
+
+condition:a64b4068-ceef-5cb9-b40b-17e45a27e3f2 a eCH-0264:Condition ;
+    schema:name "Die Milch wird schonend und hygienisch in den Verarbeitungsbetrieb transportiert."@de ;
+    prov:wasDerivedFrom passage:fe7bd6a0-7583-5beb-b9d1-292cd5234b5b ,
+        passage:50bc0c1a-19e4-5905-ba44-5d73b3691dba .
+
+condition:d5b9800f-dc88-5856-8ac6-31f6c936da4e a eCH-0264:Condition ;
+    schema:name "Beim Transport der Milch bleibt die Kühlkette erhalten, und am Bestimmungsort beträgt die Milchtemperatur höchstens 10 °C."@de ;
+    prov:wasDerivedFrom passage:fe7bd6a0-7583-5beb-b9d1-292cd5234b5b ,
+        passage:747a796e-fc81-5434-a983-23a8482bb8a6 .
+
+condition:9336430f-8eff-5e40-b3c6-e57d2163d6db a eCH-0264:Condition ;
+    schema:name "Oberflächen von Materialien, die mit Milch in Berührung kommen, bestehen aus nicht toxischem Material, das die Milch nicht beeinträchtigt."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:577326cd-da91-5a64-a75c-ef0a9654411f ,
+        passage:91b329b5-b2e1-57cf-ad05-6642a6d0b2e8 .
+
+condition:03d87980-dec2-5e5e-a3dc-c30b186e15cd a eCH-0264:Condition ;
+    schema:name "Oberflächen von Materialien, die mit Milch in Berührung kommen, sind glatt und korrosionsbeständig."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:577326cd-da91-5a64-a75c-ef0a9654411f ,
+        passage:3d8d03fa-dd5c-57c9-932d-f88315f9c323 .
+
+condition:cc333c77-d210-5f72-a1ed-c4f9146d7c16 a eCH-0264:Condition ;
+    schema:name "Oberflächen von Materialien, die mit Milch in Berührung kommen, sind leicht zugänglich und leicht zu reinigen und zu desinfizieren."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:577326cd-da91-5a64-a75c-ef0a9654411f ,
+        passage:52ac7d73-7885-566c-8dc6-d20eeee3d3f7 ,
+        passage:540ee494-ea88-57db-a35f-5bd31ef1a48e .
+
+condition:551809f3-6012-5e7b-89e8-32d2ba0fbd7b a eCH-0264:Condition ;
+    schema:name "Oberflächen von Materialien, die mit Milch in Berührung kommen, sind in einwandfreiem Zustand."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:577326cd-da91-5a64-a75c-ef0a9654411f ,
+        passage:f9b6540a-64a5-5f07-8ddf-3d93830d040e .
+
+condition:15a7925b-0a58-5365-8e17-327591990376 a eCH-0264:Condition ;
+    schema:name "Oberflächen mit Milchkontakt werden nach der Benutzung gereinigt und erforderlichenfalls desinfiziert."@de ;
+    schema:description "Anstelle von Desinfektionsmitteln kann nach gründlicher Reinigung Heisswasser von mindestens 85 °C verwendet werden."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:c67d0229-0b4c-596e-8360-79a80f3e961c ,
+        passage:d5dadef9-ee86-594a-8df1-6bcb0561e1a5 .
+
+condition:75362510-4590-5644-9757-279f8bbcf538 a eCH-0264:Condition ;
+    schema:name "Behälter und Tanks für die Beförderung von Milch werden nach jeder Benutzung gereinigt und desinfiziert."@de ;
+    schema:description "Wird Milch mehrmals pro Tag abgeliefert und sind die Zeitspannen zwischen Entleeren und Nachfüllen sehr kurz, genügt eine tägliche Reinigung und Desinfektion."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:493a5c1e-7c0b-5b39-abe9-8fd69575b70b .
+
+condition:42f53869-fbc6-59a4-b8c4-7ee930286fb7 a eCH-0264:Condition ;
+    schema:name "Räume, in denen Behälter, Melkanlagen und Milchgeräte gereinigt werden, haben abwaschbare, säurefeste Wände und Böden."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:c9ca92b0-bb25-54cc-ab92-a6e2588e46bf ,
+        passage:a7a3c81f-e309-584a-ba14-da6691d769df .
+
+condition:897e6335-0803-58e4-af8a-707d8ff53773 a eCH-0264:Condition ;
+    schema:name "Räume, in denen Behälter, Melkanlagen und Milchgeräte gereinigt werden, verfügen über warmes und kaltes Wasser."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:c9ca92b0-bb25-54cc-ab92-a6e2588e46bf ,
+        passage:bd112f78-b5b4-52f5-9dd6-e89082db548a .
+
+condition:4bd02ca0-4480-5c5c-a953-cc281a3eeda7 a eCH-0264:Condition ;
+    schema:name "Räume, in denen Behälter, Melkanlagen und Milchgeräte gereinigt werden, haben siphonierte Abläufe."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:c9ca92b0-bb25-54cc-ab92-a6e2588e46bf ,
+        passage:6c2417d5-01b6-5507-a2bb-2841ecfc401d .
+
+condition:502b649d-7e1f-5f82-b21d-f48236480e27 a eCH-0264:Condition ;
+    schema:name "Räume, in denen Behälter, Melkanlagen und Milchgeräte gereinigt werden, sind gut beleuchtet und belüftet."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:c9ca92b0-bb25-54cc-ab92-a6e2588e46bf ,
+        passage:5718d88d-7629-5a58-96a1-68ca99d5e288 .
+
+condition:1bdf0552-5492-51ae-b2dd-389162511405 a eCH-0264:Condition ;
+    schema:name "Reinigungs- und Desinfektionsmittel sind in den Originalpackungen oder in nach der Chemikaliengesetzgebung gekennzeichneten Behältnissen gut verschlossen aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:0a11b744-5a0f-55f4-84c7-3433458bec85 .
+
+condition:a21ba8f3-5347-5f86-a0de-e966bad8d71c a eCH-0264:Condition ;
+    schema:name "Reinigungs- und Desinfektionsmittel sind von Lebens- und Futtermitteln genügend getrennt aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:0a11b744-5a0f-55f4-84c7-3433458bec85 .
+
+condition:e21aa496-b2ef-5f07-bc1a-dfc8ee2b054f a eCH-0264:Condition ;
+    schema:name "Das Wasser für die Reinigung und das Nachspülen von Melkanlagen, Behältern und Milchgeräten hat Trinkwasserqualität."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:7814cda6-c74c-59a5-a207-484680737790 .
+
+condition:f15ee62b-6cbf-5807-9c3b-1c135662f517 a eCH-0264:Condition ;
+    schema:name "Für Reinigung und Entkeimung in der Milchgewinnung werden nur hygienisch einwandfreie Hilfsmittel und keine Tücher oder Lappen verwendet."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:f9550527-fd14-515d-b2a2-357d247dc065 .
+
+condition:7beb7d8d-9879-5cdd-b87d-79f36be7e54e a eCH-0264:Condition ;
+    schema:name "Die Hilfsmittel für die Reinigung der Milchgeräte werden nicht anderweitig verwendet."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:8a380785-710e-5d5a-8ae7-b5b5e5bc69cc .
+
+condition:6387e458-9cf3-5962-85e3-5fdea1377deb a eCH-0264:Condition ;
+    schema:name "Die Melkanlage funktioniert einwandfrei."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:eee9d05b-c60e-5abf-93d0-b7a222524c8d .
+
+condition:0b776737-fa1a-5844-8585-c2376ef5296d a eCH-0264:Condition ;
+    schema:name "Die Melkanlage ist mindestens einmal pro Jahr, auf Sömmerungsbetrieben mindestens einmal in zwei Jahren, von einer Fachperson nach international anerkannten Normen gewartet."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:eee9d05b-c60e-5abf-93d0-b7a222524c8d .
+
+condition:822352dc-d4f2-5a81-8237-808293e8f4c3 a eCH-0264:Condition ;
+    schema:name "Die Serviceblätter der Melkanlage sind während drei Jahren aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:eee9d05b-c60e-5abf-93d0-b7a222524c8d .
+
+condition:70015719-756b-5732-890a-0a53814f50de a eCH-0264:Condition ;
+    schema:name "Der Melkplatz ermöglicht ein hygienisches und sauberes Melken."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:416171f3-4e3a-5013-8666-863e7af78df1 .
+
+condition:d045ebc7-0201-5c62-a1be-a419b4d4fdc6 a eCH-0264:Condition ;
+    schema:name "Der Warteraum der Milchtiere und der Melkplatz haben befestigte Bodenbeläge."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:5899586c-0459-51e8-80a4-552de5dcbf52 .
+
+condition:d74cefc2-5bb4-5659-8459-c2f88ed97b32 a eCH-0264:Condition ;
+    schema:name "Räume, in denen Milch gelagert, behandelt und gekühlt wird, sind so gelegen und beschaffen, dass eine Kontamination der Milch möglichst vermieden wird."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:940fb469-6a92-5ebd-87cb-012604d6d57f .
+
+condition:b5a9ba4a-6d1d-53c0-beaf-413919e23e37 a eCH-0264:Condition ;
+    schema:name "Behälter und Milchgeräte sind so beschaffen, dass eine Kontamination der Milch möglichst vermieden wird."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:b908085a-9a9d-5fd1-a725-759f8f36242e .
+
+condition:a0d95589-e001-5b6e-be3c-598c9b9827bb a eCH-0264:Condition ;
+    schema:name "Behälter und Milchgeräte werden nur zum Melken, für Behandlung, Kühlung, Lagerung und Transport der Milch sowie zur Rücknahme verwendet, nicht zur Lagerung von Schotte und Magermilch."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:26599161-2682-56ec-af54-129d138c4318 .
+
+condition:f9f2c8b5-eb6f-544a-b8d7-fe1bc35aeb3c a eCH-0264:Condition ;
+    schema:name "Bei Milch, die nicht täglich zweimal abgeliefert wird, ist der Milchlagerraum vom Milchviehstall und vom Melkstand räumlich getrennt; bei direktem Zugang zum Stall hat er eine selbstschliessende Türe, eine Schwelle oder einen Rost, stallseitiges Gefälle und eine separate Türe ins Freie."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:9175c438-f8e7-550b-a31f-97347a7dedd2 ,
+        passage:3051a004-6d57-5551-936c-dbd8222c99c5 .
+
+condition:2323f56f-1b97-5f41-84b0-6feb6c4abd0c a eCH-0264:Condition ;
+    schema:name "Bei Milch, die nicht täglich zweimal abgeliefert wird, hat der Milchlagerraum keine direkten Verbindungen wie Türen oder Lüftungsöffnungen zu Dusche und WC."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:9175c438-f8e7-550b-a31f-97347a7dedd2 ,
+        passage:c0cdbffc-465f-57f4-8fab-3a0a13b0622a .
+
+condition:65011cf0-a4bd-5735-b801-266fa7af81bb a eCH-0264:Condition ;
+    schema:name "Bei Milch, die nicht täglich zweimal abgeliefert wird, hat der Milchlagerraum stossfeste Wände und einen befestigten Boden mit genügend Gefälle zur Entwässerung."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:9175c438-f8e7-550b-a31f-97347a7dedd2 ,
+        passage:62d34b71-d107-5adf-a3ed-ce52320ed30c .
+
+condition:2b919065-3e9c-58ca-a0eb-b4f677664475 a eCH-0264:Condition ;
+    schema:name "Bei Milch, die nicht täglich zweimal abgeliefert wird, ist der Milchlagerraum verschliessbar, Haustieren nicht zugänglich und vor Ungeziefer, insbesondere Fliegen, geschützt."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:9175c438-f8e7-550b-a31f-97347a7dedd2 ,
+        passage:1e067977-e999-5a07-a9e8-e491031bff41 .
+
+condition:2ea10d8b-5e46-54f8-9b6e-01aadd262279 a eCH-0264:Condition ;
+    schema:name "Bei Milch, die nicht täglich zweimal abgeliefert wird, ist der Milchlagerraum vor geruchlicher Beeinträchtigung, namentlich durch Mistlagerplatz, Jauchegrube oder Verunreinigungen aus der Umgebung, geschützt."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:9175c438-f8e7-550b-a31f-97347a7dedd2 ,
+        passage:df717611-5858-5707-be74-cdb4bcc5f92a .
+
+condition:db68a43c-86a9-52bb-9502-91e5b26df0a6 a eCH-0264:Condition ;
+    schema:name "Bei Milch, die nicht täglich zweimal abgeliefert wird, ist der Milchlagerraum gut belüftet und verfügt über eine geeignete Kühlanlage, sofern die Hygieneanforderungen nicht anderweitig eingehalten werden können."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:9175c438-f8e7-550b-a31f-97347a7dedd2 ,
+        passage:1ac3d553-7cc9-53d8-a60a-a47256cb0c39 .
+
+condition:b8a4b7c3-efce-58a3-bb47-83fd9d2e8d33 a eCH-0264:Condition ;
+    schema:name "Bei Milch, die nicht täglich zweimal abgeliefert wird, sind im Milchlagerraum keine ölgeschmierten Vakuumpumpen installiert, und die Abluft der übrigen Vakuumpumpen wird nach aussen geleitet."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:9175c438-f8e7-550b-a31f-97347a7dedd2 ,
+        passage:34acf843-6b42-53c8-84a3-984080bf8946 .
+
+condition:d0ad3933-7dce-5b8c-8b1a-96e76235bc58 a eCH-0264:Condition ;
+    schema:name "Bei Milch, die nicht täglich zweimal abgeliefert wird, hat der Milchlagerraum einen befestigten, sauberen Vorplatz."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:9175c438-f8e7-550b-a31f-97347a7dedd2 ,
+        passage:b1c7a262-6198-52ab-84c4-370dd819fb4f .
+
+condition:d8b532e9-bbbd-5965-8f23-e179bf9aeb8a a eCH-0264:Condition ;
+    schema:name "Bei Milch, die nicht täglich zweimal abgeliefert wird, sind im Milchlagerraum zweckmässige Halterungen und Gestelle für die Aufbewahrung von Behältern und Milchgeräten vorhanden."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:9175c438-f8e7-550b-a31f-97347a7dedd2 ,
+        passage:c12a810d-da8e-552e-9d35-44237f219031 .
+
+condition:3e4fccfa-9069-50d9-9a83-2addece5b714 a eCH-0264:Condition ;
+    schema:name "Ein geschlossener Milchlagertank steht an einem sauberen, vor Witterungseinflüssen, geruchlicher Beeinträchtigung und Verunreinigung geschützten Standort mit befestigtem, glattem Boden und genügend Gefälle zur Entwässerung."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:42b7d80f-39d1-5da6-aa56-1a0c45bd8b68 .
+
+condition:22ca05a3-7a1c-585d-808d-a2b2706857c8 a eCH-0264:Condition ;
+    schema:name "Sämtliche Öffnungen eines geschlossenen Milchlagertanks sind abschliessbar."@de ;
+    prov:wasDerivedFrom passage:1bff262f-92bb-54d0-8dda-ef4a28175fa3 ,
+        passage:42b7d80f-39d1-5da6-aa56-1a0c45bd8b68 .
+
+condition:57b6b515-cdc5-5d37-9cc4-f1dc6ade1816 a eCH-0264:Condition ;
+    schema:name "Frische und aufgetaute unverarbeitete Fischereierzeugnisse sowie gegarte und gekühlte Krebs- und Weichtiererzeugnisse werden bei Schmelzeistemperatur (höchstens 2 °C) gelagert und transportiert."@de ;
+    prov:wasDerivedFrom passage:d56bc128-f66b-5ae8-b243-7c37e03c7de5 .
+
+condition:675cd578-b396-52b8-92f1-1b3703979e1a a eCH-0264:Condition ;
+    schema:name "Gefrorene Fischereierzeugnisse werden durch und durch tiefgefroren gelagert und transportiert."@de ;
+    schema:description "Ausgenommen sind ganze, in Salzlake eingefrorene Fische zum Eindosen; sie werden bei höchstens –9 °C gelagert und transportiert."@de ;
+    prov:wasDerivedFrom passage:e875ebab-e241-5056-bfac-cd3de51a3762 .
+
+condition:ab2f7841-4ebe-5016-898c-34cb1c567882 a eCH-0264:Condition ;
+    schema:name "Lebend in Verkehr zu bringende Fischereierzeugnisse werden so gelagert und transportiert, dass weder die Lebensmittelsicherheit noch ihre Lebensfähigkeit beeinträchtigt wird."@de ;
+    prov:wasDerivedFrom passage:e76b8a7e-6427-543a-bdbe-b2aa15646171 .
+
+condition:fe4b5e09-4f23-5c48-a6df-f8415e6b972f a eCH-0264:Condition ;
+    schema:name "Im Verkauf werden frische, unverarbeitete oder marinierte Fischereierzeugnisse bei Schmelzeistemperatur und gegarte oder geräucherte Fischereierzeugnisse bei höchstens 5 °C gehalten."@de ;
+    prov:wasDerivedFrom passage:aa990383-02d7-510b-a947-bb5401c4a35c ,
+        passage:53e8ae56-8123-5aab-87a3-0531339d7bd3 ,
+        passage:d91d8c76-f327-5c6e-874d-dd741a6030da .
