@@ -1001,11 +1001,12 @@ document:33e810bf-9623-5c1e-9a7c-bbfae781cd81 a schema:DigitalDocument ;
         <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> .
 
 # Key: document/kip-richtlinien-2026
-# Publisher: KIP is a coordination group of cantons, not a legal entity; copy published by the canton of Aargau.
+# Copy published by the canton of Aargau.
 document:4aa9e7da-8979-5893-9e8b-f1f42bc4ed5d a schema:DigitalDocument ;
     schema:name "KIP-Richtlinien zum ökologischen Leistungsnachweis (ÖLN)"@de ;
     schema:alternateName "KIP-Richtlinien 2026"@de ;
     schema:description "Richtlinien der Koordinationsgruppe Richtlinien Tessin und Deutschschweiz (KIP) zum ÖLN, erarbeitet mit AGRIDEA, dem Fachzentrum Anbau und Schutz der Kulturen im Obstbau, dem VSGP und VITISWISS, 13. Auflage, Januar 2026; gültig ab 1. Januar 2026 für 20 Kantone, vom BLW anerkannt (Anhang 1 Ziff. 8.2.1 Bst. b DZV). Enthält auch die ÖLN-Regelung im Weinbau (VITISWISS, Anhang 1 Ziff. 8.1.2 Bst. c DZV)."@de ;
+    schema:publisher organization:6d778c35-c729-59b2-a88f-2c7a4f1b1364 ;
     schema:version "13" ;
     schema:datePublished "2026-01-01"^^xsd:date ;
     schema:validFrom "2026-01-01"^^xsd:date ;
@@ -1016,11 +1017,11 @@ document:4aa9e7da-8979-5893-9e8b-f1f42bc4ed5d a schema:DigitalDocument ;
         <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> .
 
 # Key: document/vsgp-oeln-fruchtfolge-2025
-# Publisher VSGP: no UID found (association not in the commercial register), therefore no organisation entry.
 document:c452c9f2-30b4-591e-b5fc-7b67fd706d9e a schema:DigitalDocument ;
     schema:name "ÖLN – Anforderungen im Gemüsebau: Fruchtfolge"@de ;
     schema:alternateName "VSGP ÖLN Fruchtfolge"@de ;
     schema:description "Fruchtfolgeregelung im Gemüsebau mit Tabelle der maximalen Belegungen (Anhang 1 Ziff. 8.1.2 Bst. a DZV), Verband Schweizer Gemüseproduzenten (VSGP), Ausgabe 2025."@de ;
+    schema:publisher organization:139a618b-d246-5235-b893-b62cfeb45ba7 ;
     schema:version "2025" ;
     schema:validFrom "2025-01-01"^^xsd:date ;
     schema:inLanguage "de" ;
@@ -1033,6 +1034,7 @@ document:1e8674a5-eee6-5f09-b50d-f9e8f4e59b25 a schema:DigitalDocument ;
     schema:name "ÖLN – Anforderungen im Gemüsebau: Bodenschutz"@de ;
     schema:alternateName "VSGP ÖLN Bodenschutz"@de ;
     schema:description "Bodenschutz im Gemüsebau (Art. 17 und Anhang 1 Ziff. 5 DZV), Verband Schweizer Gemüseproduzenten (VSGP), Ausgabe 2025."@de ;
+    schema:publisher organization:139a618b-d246-5235-b893-b62cfeb45ba7 ;
     schema:version "2025" ;
     schema:validFrom "2025-01-01"^^xsd:date ;
     schema:inLanguage "de" ;
