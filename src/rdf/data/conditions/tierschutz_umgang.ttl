@@ -174,7 +174,7 @@ condition:e25eafbe-4d80-55ee-8f2b-d01c3cfef88a a eCH-0264:Condition ;
 condition:108f20a3-db3e-52a5-b880-d183fd70dc7d a eCH-0264:Condition ;
     schema:name "Gehege für wehrhafte oder giftige Reptilien, grosse Riesenschlangen und grosse Echsen sind mit Sicherheitsverschlüssen wie Schlössern oder Verschlussriegeln ausgerüstet."@de ;
     schema:description "In öffentlich zugänglichen Tierhaltungen sind diese Gehege zudem mit Sicherheitsglas sowie Schlupfkästen oder Absperranlagen versehen."@de ;
-    prov:wasDerivedFrom passage:20c59f3d-a3b1-5925-851f-4c90fb5a3da9 .
+    prov:wasDerivedFrom passage:383609ad-0bbb-5224-a50f-7f145ef0e373 .
 
 condition:12d7028f-c27d-5c06-808e-71ece3598d23 a eCH-0264:Condition ;
     schema:name "Für eine gewerbsmässige Wildtierhaltung liegt eine kantonale Bewilligung vor."@de ;
@@ -351,7 +351,8 @@ condition:d4b499e2-463e-51f1-a4b7-1ed44df21821 a eCH-0264:Condition ;
     schema:name "Es werden nur Tiere transportiert, bei denen zu erwarten ist, dass sie den Transport ohne Schaden überstehen."@de ;
     schema:description "Hochträchtige, frisch geborene, abhängige Jung- und geschwächte Tiere nur mit besonderen Vorsichtsmassnahmen; verletzte und kranke Tiere nur zur Behandlung oder Schlachtung."@de ;
     prov:wasDerivedFrom passage:08f11fa5-d54c-5859-8c27-f353e1c1c0f8 ,
-        passage:895009d3-8a9d-594d-99dc-e9abc907dfad .
+        passage:895009d3-8a9d-594d-99dc-e9abc907dfad ,
+        passage:8fdfeea5-aa79-59c3-851a-014ffb9d4e34 .
 
 condition:07141bc0-a356-505d-9313-cb348a827492 a eCH-0264:Condition ;
     schema:name "Nach der Ankunft werden die Tiere ohne Verzug ausgeladen und, soweit nötig, untergebracht, getränkt, gefüttert und gepflegt."@de ;
@@ -359,18 +360,21 @@ condition:07141bc0-a356-505d-9313-cb348a827492 a eCH-0264:Condition ;
 
 condition:cb0bffa7-17fd-5644-a433-12a5422de7e7 a eCH-0264:Condition ;
     schema:name "Tiere werden nur von fachkundigen oder ausreichend instruierten Personen geführt, getrieben, ein- und ausgeladen und dabei schonend behandelt."@de ;
-    prov:wasDerivedFrom passage:6014050c-aa8a-5f99-a38d-5d94da75c37f .
+    prov:wasDerivedFrom passage:6014050c-aa8a-5f99-a38d-5d94da75c37f ,
+        passage:ad508036-38a0-56eb-b1e6-c663256973f3 .
 
 condition:e94b3628-0865-5d3f-bcf6-c9b86d6ddf26 a eCH-0264:Condition ;
     schema:name "Einhufer und Klauentiere, die nicht in Behältern transportiert werden, werden ab einer Ladebrückenhöhe von 25 cm über gleitsichere Rampen ein- und ausgeladen, die nicht zu steil sind und ab 10 Grad Gefälle Querleisten aufweisen."@de ;
     prov:wasDerivedFrom passage:93961545-9235-539e-b71a-044260369ea4 ,
         passage:d71ae0c5-0324-5efc-a5b8-1092640a3b6d ,
-        passage:56c815ce-5153-5fbb-a5e8-a57fb1ec6df6 .
+        passage:56c815ce-5153-5fbb-a5e8-a57fb1ec6df6 ,
+        passage:ad508036-38a0-56eb-b1e6-c663256973f3 .
 
 condition:1af632e0-35f8-566a-b475-68263460a7ea a eCH-0264:Condition ;
     schema:name "Die Tiere haben im Transportmittel genügend Raum; für Nutztiere ist der Mindestraumbedarf nach Anhang 4 TSchV eingehalten."@de ;
     prov:wasDerivedFrom passage:e980d8e2-b96d-5c48-9659-9a69c00a032c ,
-        passage:11f499d1-3b70-523d-a35d-717ecb1a9815 .
+        passage:11f499d1-3b70-523d-a35d-717ecb1a9815 ,
+        passage:8fdfeea5-aa79-59c3-851a-014ffb9d4e34 .
 
 condition:4b721388-0774-5750-9368-6e5889b6e366 a eCH-0264:Condition ;
     schema:name "Gewerbsmässig für den Tiertransport verwendete Fahrzeuge tragen vorne und hinten gut sichtbar die Aufschrift «Lebende Tiere» oder eine Angabe mit gleicher Bedeutung."@de ;

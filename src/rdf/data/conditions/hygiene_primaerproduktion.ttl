@@ -109,7 +109,9 @@ condition:9694d4c4-1082-5f5c-947e-436b4cc3a252 a eCH-0264:Condition ;
 
 condition:21ba1463-20e5-5346-b971-e6505e4353ff a eCH-0264:Condition ;
     schema:name "Pflanzenschutzmittel und Biozide werden nach den Anwendungsvorschriften verwendet."@de ;
-    prov:wasDerivedFrom passage:5eaa9a53-4599-52e7-af6a-a1480246ca2d .
+    prov:wasDerivedFrom passage:5eaa9a53-4599-52e7-af6a-a1480246ca2d ,
+        passage:36969311-7e6b-5029-90a6-2c99a3fb2476 ,
+        passage:3ce6f2f5-86fe-5708-87a4-1d7fc0b694a9 .
 
 condition:b3129e19-f09c-5d34-a307-4e847843a5f5 a eCH-0264:Condition ;
     schema:name "In der Pflanzenproduktion sind alle erforderlichen Massnahmen gegen Krankheiten getroffen, die nachteilige Auswirkungen auf die menschliche Gesundheit haben können."@de ;
@@ -131,7 +133,8 @@ condition:e2d69f21-5f42-5766-8af9-63eb74470aa0 a eCH-0264:Condition ;
 
 condition:fffc60d3-81bb-53bb-b847-1483a92ab88b a eCH-0264:Condition ;
     schema:name "Anlagen, einschliesslich jener zur Lagerung und Behandlung von Futtermitteln, Stallungen, Fütterungs- und Tränkeeinrichtungen, Behälter, Transportkisten und Transportmittel der Tierproduktion werden regelmässig gereinigt und nach Bedarf desinfiziert."@de ;
-    prov:wasDerivedFrom passage:387fdf06-5fa5-5d7e-8f47-b882d5341619 .
+    prov:wasDerivedFrom passage:387fdf06-5fa5-5d7e-8f47-b882d5341619 ,
+        passage:ec5faf1a-f99f-50aa-a7cd-0410ba0e9a34 .
 
 condition:79b1f36d-3bbd-5fb0-aac2-9b7165e90dc3 a eCH-0264:Condition ;
     schema:name "Die Nutztiere sind sauber."@de ;

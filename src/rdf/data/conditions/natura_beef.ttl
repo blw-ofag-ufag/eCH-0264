@@ -40,8 +40,10 @@ condition:d3781a83-f197-57b3-8f2d-73208394c202 a eCH-0264:Condition ;
 
 condition:f7d14bba-d260-5395-a108-162b07f3a8f3 a eCH-0264:Condition ;
     schema:name "Es werden keine Futtermittel mit Palmöl oder Palmfett verfüttert."@de ;
-    prov:wasDerivedFrom passage:e9ce0d97-36d1-508c-b0b0-a6fa35261a7a ;
-    eCH-0264:appliesTo program:2ca06fb2-9d46-5717-8fa7-8dd85bcfdd23 .
+    prov:wasDerivedFrom passage:e9ce0d97-36d1-508c-b0b0-a6fa35261a7a ,
+        passage:769f6f38-bda2-5d0a-9d30-60d2a2899e7f ;
+    eCH-0264:appliesTo program:2ca06fb2-9d46-5717-8fa7-8dd85bcfdd23 ,
+        program:f1783a68-2550-50e9-bca0-42bc709d850c .
 
 condition:e30e403c-4947-5ffc-b68f-ba223930101a a eCH-0264:Condition ;
     schema:name "An Mutterkühe ab der ersten Abkalbung und an Kälber bis zum Absetzen wird kein Soja verfüttert."@de ;

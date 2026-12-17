@@ -24,7 +24,12 @@ condition:f14b2709-c4c9-5e8d-b6af-1b6458eacc09 a eCH-0264:Condition ;
 
 condition:369ba4d6-547b-51d4-b885-988bb40ca628 a eCH-0264:Condition ;
     schema:name "Die Tiere werden regelmässig und ausreichend mit Wasser versorgt."@de ;
-    prov:wasDerivedFrom passage:2055bb49-dbf7-5185-912d-5e1e3230dae5 .
+    prov:wasDerivedFrom passage:2055bb49-dbf7-5185-912d-5e1e3230dae5 ,
+        passage:882a6a50-b245-5ad9-b868-d2ee2d7fd296 ,
+        passage:7161477d-6321-58e4-bb6e-caef8d267b24 ,
+        passage:9fb219b8-b2a2-5eca-b2e6-e94ab0bb9194 ,
+        passage:ce4820b9-b1f6-572a-9d53-21a775360a71 ,
+        passage:ec5faf1a-f99f-50aa-a7cd-0410ba0e9a34 .
 
 condition:3b3047a6-40c2-5e0d-80a1-66d4f11f8197 a eCH-0264:Condition ;
     schema:name "Bei Gruppenhaltung erhält jedes Tier genügend Futter und Wasser."@de ;
@@ -37,12 +42,15 @@ condition:33ee98eb-a5b1-5919-b235-acc4a1b183b6 a eCH-0264:Condition ;
 
 condition:1ee79cfd-8677-5f23-8855-9c0e1ca45b9d a eCH-0264:Condition ;
     schema:name "Kranke oder verletzte Tiere werden unverzüglich ihrem Zustand entsprechend untergebracht, gepflegt und behandelt oder getötet."@de ;
-    prov:wasDerivedFrom passage:4ff8524a-0360-5edd-baaf-ad3d33af232e .
+    prov:wasDerivedFrom passage:4ff8524a-0360-5edd-baaf-ad3d33af232e ,
+        passage:a7a35648-4f58-513c-acee-06c7ee8b1161 ,
+        passage:afed076c-aa16-568d-9c89-9df3e9eddba0 .
 
 condition:a3c49ddb-7acf-5813-b196-da35f2fafd20 a eCH-0264:Condition ;
     schema:name "Hufe, Klauen, Nägel und Krallen sind soweit nötig regelmässig und fachgerecht gepflegt und beschnitten."@de ;
     prov:wasDerivedFrom passage:907a4474-df5c-598f-af85-20bab25d4a00 ,
-        passage:c9116cc0-27d7-5047-8384-b996589c778f .
+        passage:c9116cc0-27d7-5047-8384-b996589c778f ,
+        passage:1f150256-ffab-53c5-83c7-203b118cbb7f .
 
 condition:b64361ca-5826-56d1-b2d2-faa93ad42908 a eCH-0264:Condition ;
     schema:name "Tiere, die sich der Witterung nicht anpassen können, sind vor extremer Witterung geschützt."@de ;
@@ -52,22 +60,29 @@ condition:5d9bb979-e9af-5e43-9079-413a03e7003f a eCH-0264:Condition ;
     schema:name "Unterkünfte und Gehege sind so gebaut und eingerichtet, dass die Verletzungsgefahr für die Tiere gering ist und die Tiere nicht entweichen können."@de ;
     prov:wasDerivedFrom passage:388d57a8-f2aa-5593-b003-cde9f47de9df ,
         passage:7d3b62cf-a7df-5ad8-9151-f2bb22eb7c64 ,
-        passage:81c87fca-c11e-5622-90ee-f7b408612e00 .
+        passage:81c87fca-c11e-5622-90ee-f7b408612e00 ,
+        passage:72ba8d21-0554-58b7-8ae3-6db83d518ee7 ,
+        passage:ce03df14-de8c-5563-ad52-59bca458f8a8 .
 
 condition:16e174dd-acf0-5b7a-8051-960a5ab30257 a eCH-0264:Condition ;
     schema:name "In Räumen und Innengehegen herrscht ein den Tieren angepasstes Klima (Temperatur, Luftfeuchtigkeit, Luftqualität)."@de ;
-    prov:wasDerivedFrom passage:b60cf0c6-f945-52fb-b44f-c044aa025d6d .
+    prov:wasDerivedFrom passage:b60cf0c6-f945-52fb-b44f-c044aa025d6d ,
+        passage:72ba8d21-0554-58b7-8ae3-6db83d518ee7 ,
+        passage:1d68a5a0-44ef-57ce-b00a-cee224cde90d .
 
 condition:3502cd25-9048-5141-aa23-12bd9eff6ffb a eCH-0264:Condition ;
     schema:name "Die Tiere sind nicht über längere Zeit übermässigem Lärm ausgesetzt, der Flucht-, Meide- oder Aggressionsverhalten oder Erstarren hervorruft."@de ;
     prov:wasDerivedFrom passage:69b90301-0fd7-5cde-bd5b-87215e9860a0 ,
-        passage:c3fd2594-8da2-5ef9-816c-14c36d2df53b .
+        passage:c3fd2594-8da2-5ef9-816c-14c36d2df53b ,
+        passage:7db9e3f3-27ef-5d7f-8547-0eb184ad2e8b .
 
 condition:900f97f0-9f21-555f-be7b-42d42b03c887 a eCH-0264:Condition ;
     schema:name "Räume, in denen sich Haustiere überwiegend aufhalten, sind durch Tageslicht mit einer Beleuchtungsstärke von tagsüber mindestens 15 Lux beleuchtet; ausgenommen sind Ruhe- und Rückzugsbereiche, sofern die Tiere permanent einen ausreichend hellen Standort aufsuchen können."@de ;
     schema:description "Wo in am 1. September 2008 bestehenden Räumen das Tageslicht nicht mit zumutbarem Aufwand ausreicht, ergänzen geeignete künstliche Lichtquellen die Beleuchtung (Art. 33 Abs. 4 TSchV). Für Hausgeflügel gilt Art. 67 TSchV."@de ;
     prov:wasDerivedFrom passage:f31a3df9-88ea-59bb-acb9-1e5ead111e78 ,
-        passage:84aba92d-5eb6-5038-8ab0-f9e534c853b2 .
+        passage:84aba92d-5eb6-5038-8ab0-f9e534c853b2 ,
+        passage:882a6a50-b245-5ad9-b868-d2ee2d7fd296 ,
+        passage:1db2fee1-de5d-5a4c-accf-4c99872fe5b8 .
 
 condition:13f2d746-b8dd-593f-b6ba-607855ecf21f a eCH-0264:Condition ;
     schema:name "Die für die Betreuung der Tiere verantwortliche Person verfügt über die von der Tierschutzverordnung für die gehaltene Tierart und Bestandesgrösse verlangte Ausbildung."@de ;
@@ -86,12 +101,14 @@ condition:ac5d041b-e9fa-510d-86c0-242d87420b04 a eCH-0264:Condition ;
 condition:9393a3c2-8d60-58c4-879e-2ea01428fd1b a eCH-0264:Condition ;
     schema:name "Ställe, Buchten, Standplätze, Liegeboxen, Fressplätze und Auslaufflächen entsprechen den Mindestabmessungen nach Anhang 1 der Tierschutzverordnung für die gehaltene Tierkategorie."@de ;
     prov:wasDerivedFrom passage:8bba2fd5-549d-5408-8e43-40ba7c7cd0e9 ,
-        passage:36dc79be-c42b-5150-b2bc-d8842af613a4 .
+        passage:36dc79be-c42b-5150-b2bc-d8842af613a4 ,
+        passage:672ca30d-825e-555e-8d6f-bfd5e6764c68 .
 
 condition:815efa66-0b91-5837-b0a2-df2d0c30431e a eCH-0264:Condition ;
     schema:name "Es sind nicht mehr Tiere eingestallt, als die Mindestabmessungen nach Anhang 1 der Tierschutzverordnung für die vorhandenen Flächen, Standplätze und Einzelboxen zulassen."@de ;
     prov:wasDerivedFrom passage:8bba2fd5-549d-5408-8e43-40ba7c7cd0e9 ,
-        passage:36dc79be-c42b-5150-b2bc-d8842af613a4 .
+        passage:36dc79be-c42b-5150-b2bc-d8842af613a4 ,
+        passage:9748ee5d-e603-5719-b9cb-f411d6703185 .
 
 condition:c42e8a59-3f41-5ab3-97c7-d6d9a14059d1 a eCH-0264:Condition ;
     schema:name "Standplätze, Boxen und Anbindevorrichtungen sind so gestaltet, dass sie nicht zu Verletzungen führen und die Tiere arttypisch stehen, sich hinlegen, ruhen und aufstehen können."@de ;
@@ -109,11 +126,13 @@ condition:eb6ada48-6955-5d28-8591-9ff3472e1602 a eCH-0264:Condition ;
     schema:name "Die Tiere sind nicht übermässig verschmutzt."@de ;
     prov:wasDerivedFrom passage:4ff8524a-0360-5edd-baaf-ad3d33af232e ,
         passage:fd4e59ad-0f73-5652-9eec-a7832a3df42a ,
-        passage:a237a9bf-3eba-57b7-abce-f5e2b06b5fd3 .
+        passage:a237a9bf-3eba-57b7-abce-f5e2b06b5fd3 ,
+        passage:a7a35648-4f58-513c-acee-06c7ee8b1161 .
 
 condition:bda0eb14-d57d-5157-a40e-1365782ab959 a eCH-0264:Condition ;
     schema:name "Befestigte Böden in Ställen und Ausläufen sind gleitsicher."@de ;
-    prov:wasDerivedFrom passage:a237a9bf-3eba-57b7-abce-f5e2b06b5fd3 .
+    prov:wasDerivedFrom passage:a237a9bf-3eba-57b7-abce-f5e2b06b5fd3 ,
+        passage:2d52e5ca-908f-5222-8ebf-7c3b1c98aa33 .
 
 condition:b8eeab8c-7726-52e5-af1e-7c24fbcdf4fa a eCH-0264:Condition ;
     schema:name "Befestigte Böden sind ausreichend sauber und nicht erheblich mit Kot oder Harn verunreinigt."@de ;
@@ -121,7 +140,8 @@ condition:b8eeab8c-7726-52e5-af1e-7c24fbcdf4fa a eCH-0264:Condition ;
 
 condition:b7740878-68a6-5954-89a2-f5978f24d206 a eCH-0264:Condition ;
     schema:name "Die Böden im Liegebereich sind ausreichend trocken und genügen dem Wärmebedürfnis der Tiere."@de ;
-    prov:wasDerivedFrom passage:a237a9bf-3eba-57b7-abce-f5e2b06b5fd3 .
+    prov:wasDerivedFrom passage:a237a9bf-3eba-57b7-abce-f5e2b06b5fd3 ,
+        passage:2d52e5ca-908f-5222-8ebf-7c3b1c98aa33 .
 
 condition:1c1d5a25-10fb-5240-8523-2c8038a4316d a eCH-0264:Condition ;
     schema:name "Perforierte Böden sind der Grösse und dem Gewicht der Tiere angepasst, eben und ihre Elemente sind unverschiebbar verlegt."@de ;
@@ -135,7 +155,8 @@ condition:2ea8bc0b-9b83-512e-8399-aa9f765363d7 a eCH-0264:Condition ;
 condition:9fdcc538-00cb-580f-b16c-dc418837810a a eCH-0264:Condition ;
     schema:name "Im Stall sind keine scharfkantigen, spitzen oder elektrisierenden Vorrichtungen vorhanden, die das Verhalten der Tiere steuern."@de ;
     schema:description "Ausnahmen: Elektrobügel bei Rindern nach Art. 35 Abs. 4 TSchV sowie bei Rindern vorübergehende, nicht treibende elektrische Abschrankungen in Laufställen für das Verrichten von Stallarbeiten (Art. 35 Abs. 2 TSchV)."@de ;
-    prov:wasDerivedFrom passage:d9240950-912a-5429-881e-135d6ad6f77f .
+    prov:wasDerivedFrom passage:d9240950-912a-5429-881e-135d6ad6f77f ,
+        passage:8c038674-e632-5736-b19b-6fb19d46690f .
 
 condition:d66241f6-d928-5bad-a556-940c400a03aa a eCH-0264:Condition ;
     schema:name "Mit stromführenden Zäunen begrenzte Auslaufflächen sind ausreichend gross und so gestaltet, dass die Tiere genügend Distanz zum Zaun halten und einander ausweichen können."@de ;
@@ -150,12 +171,14 @@ condition:fee798d0-0265-56ec-9d33-452826d8dd8a a eCH-0264:Condition ;
 condition:541dcdc5-b92c-592e-95b8-35fa6328a22e a eCH-0264:Condition ;
     schema:name "In geschlossenen Räumen mit künstlicher Lüftung ist die Frischluftzufuhr auch bei Ausfall der Lüftungsanlage gesichert."@de ;
     schema:description "Zum Beispiel durch eine funktionstüchtige Alarmanlage, selbstöffnende Fenster oder ein Notstromaggregat."@de ;
-    prov:wasDerivedFrom passage:8dbe5307-fc22-5f5c-a38a-11c0caabeac6 .
+    prov:wasDerivedFrom passage:8dbe5307-fc22-5f5c-a38a-11c0caabeac6 ,
+        passage:c9260684-2ae8-5426-b8c4-8e6601609a2e .
 
 condition:662ff86d-c3cd-502c-ba54-18a2f257b84b a eCH-0264:Condition ;
     schema:name "In am 1. September 2008 bestehenden Räumen, in denen Tageslicht mit zumutbarem Aufwand nicht 15 Lux erreicht, ergänzen geeignete künstliche Lichtquellen die Beleuchtung."@de ;
     prov:wasDerivedFrom passage:84aba92d-5eb6-5038-8ab0-f9e534c853b2 ,
-        passage:ff6662a0-6dc6-5a88-909d-cbe82066e9e5 .
+        passage:ff6662a0-6dc6-5a88-909d-cbe82066e9e5 ,
+        passage:1db2fee1-de5d-5a4c-accf-4c99872fe5b8 .
 
 condition:6e6b8868-dd21-5fd7-88db-a7b5730a984c a eCH-0264:Condition ;
     schema:name "Die Lichtphase ist nicht künstlich über 16 Stunden pro Tag ausgedehnt."@de ;
@@ -172,7 +195,8 @@ condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:114a2717-e8e7-5944-8a86-3355d2cbc5f3 ,
         passage:84f8779d-dca6-5b2d-89f1-c331c7ffd79a ,
         passage:c373bdbf-77a0-5929-b7fb-6a9c42312f7a ,
-        passage:33f9deb3-89b6-5bd4-95d6-b7065c290e62 .
+        passage:33f9deb3-89b6-5bd4-95d6-b7065c290e62 ,
+        passage:16f79e96-14f3-589a-9b8e-d9fdf9dfd787 .
 
 condition:ea6f7552-1913-5f1f-8d85-2c67bb6e2e2c a eCH-0264:Condition ;
     schema:name "Tiere werden nur von fachkundigen Personen getötet."@de ;
@@ -189,7 +213,8 @@ condition:a443d246-eee5-53cf-8db0-bc3b97c51e6f a eCH-0264:Condition ;
     schema:description "Tierhalterinnen und Tierhalter im Berggebiet, die weniger als 0,5 Standardarbeitskräfte für die Tierbetreuung benötigen, erbringen stattdessen einen Sachkundenachweis (Art. 31 Abs. 2 TSchV). Bereits am 1. September 2008 erfasste Personen müssen die Ausbildung nicht nachholen."@de ;
     prov:wasDerivedFrom passage:7e146cc7-fe67-534d-9e8c-7ad2e5c5a284 ,
         passage:48925ed4-b5ec-5ead-903c-fff8dc1710ee ,
-        passage:74a3997e-be0f-5ec7-bfc2-3b849a0a8fd7 .
+        passage:74a3997e-be0f-5ec7-bfc2-3b849a0a8fd7 ,
+        passage:721687a6-5d8f-584b-85ef-2546a936fafb .
 
 condition:05155789-9177-5201-8afc-71990846a0cb a eCH-0264:Condition ;
     schema:name "In Tierhaltungen mit höchstens zehn Grossvieheinheiten verfügt die verantwortliche Person über einen Sachkundenachweis, wenn sie Rinder, Lamas oder Alpakas, mehr als drei Schweine, mehr als zehn Schafe, mehr als zehn Ziegen oder mehr als fünf Equiden hält (vom Muttertier abhängige Jungtiere und Saugfohlen nicht mitgezählt)."@de ;
@@ -213,11 +238,14 @@ condition:5f0fbbe6-b9c4-589a-a45e-b30b26203bd6 a eCH-0264:Condition ;
     schema:name "Werden Haustiere bei extremer Witterung nicht eingestallt, steht ein natürlicher oder künstlicher Schutz zur Verfügung, der allen Tieren gleichzeitig Platz und Schutz vor Nässe, Wind und starker Sonneneinstrahlung bietet."@de ;
     schema:description "Als extreme Witterung gelten Hitze mit starker Sonneneinstrahlung oder Kälte mit Nässe und Wind."@de ;
     prov:wasDerivedFrom passage:a1e651d3-b895-5204-ad3d-bb5c2c015b6a ,
-        passage:3cc7a541-e4cc-5607-918f-d97d30b01b28 .
+        passage:3cc7a541-e4cc-5607-918f-d97d30b01b28 ,
+        passage:3cec2c11-50a1-5036-a25e-39a0b2c35c1c ,
+        passage:5d85c466-c7ca-50ae-b439-fdaa7a69e0ee .
 
 condition:78dbe2f6-f6a5-56fa-95d0-83d0aefa8da2 a eCH-0264:Condition ;
     schema:name "Werden Haustiere bei extremer Witterung nicht eingestallt, ist ein ausreichend trockener Liegeplatz vorhanden."@de ;
-    prov:wasDerivedFrom passage:a1e651d3-b895-5204-ad3d-bb5c2c015b6a .
+    prov:wasDerivedFrom passage:a1e651d3-b895-5204-ad3d-bb5c2c015b6a ,
+        passage:5d85c466-c7ca-50ae-b439-fdaa7a69e0ee .
 
 condition:3407b6bd-02e3-5a07-9c95-9bbfa7386619 a eCH-0264:Condition ;
     schema:name "Ein Unterstand für Rinder, Schafe oder Ziegen, der nur zum Schutz gegen Nässe und Kälte dient und in dem nicht gefüttert wird, weist mindestens die Flächen nach Anhang 2 der Nutz- und Haustierverordnung auf."@de ;
@@ -265,7 +293,9 @@ condition:1b5275e6-0d2b-52ad-9fab-525c0f476c82 a eCH-0264:Condition ;
         passage:0d7802dc-a268-52a3-960d-6a2690b1f621 ,
         passage:db5dca44-511a-57b2-882d-9e294a03b0be ,
         passage:52d2e8e6-4957-58fc-b8c5-d92cbd207ac6 ,
-        passage:35b7819b-d2da-5a81-9fc3-eef207769ee7 .
+        passage:35b7819b-d2da-5a81-9fc3-eef207769ee7 ,
+        passage:97e7ebd8-5c0d-589c-9fd5-cc730d95c121 ,
+        passage:f42ea34f-ad17-56d2-a69a-5fef84f9173c .
 
 condition:78d0dcad-feed-5aae-bd64-cdd6eb8acc4b a eCH-0264:Condition ;
     schema:name "Schweine, Schafe, Yaks, Lamas und Alpakas werden nicht angebunden gehalten."@de ;
@@ -274,7 +304,9 @@ condition:78d0dcad-feed-5aae-bd64-cdd6eb8acc4b a eCH-0264:Condition ;
         passage:68c4398b-ef20-52ac-9e2a-4d63ce532cf8 ,
         passage:b6de405a-730f-5712-978a-1f27fbefee94 ,
         passage:55542eb3-dcf2-51f2-a667-d9d9a580efba ,
-        passage:3ff59d6b-a402-5687-8a72-a8c32e9d23cd .
+        passage:3ff59d6b-a402-5687-8a72-a8c32e9d23cd ,
+        passage:ffa7940e-c96e-5979-ae64-64b26ade743f ,
+        passage:82cfc897-1f14-52ff-8fd2-39712f5e2f43 .
 
 condition:198f7f98-fc52-5a85-94ee-859217e98474 a eCH-0264:Condition ;
     schema:name "Rinder (ausser Kälber in Ställen oder Hütten), Schafe und Ziegen haben mindestens zweimal täglich Zugang zu Wasser."@de ;
@@ -291,18 +323,22 @@ condition:4587c27a-c119-5dac-a5bb-b03420eb96c0 a eCH-0264:Condition ;
 condition:2c7cfbe6-a823-56ee-9e75-9a60d91b7f99 a eCH-0264:Condition ;
     schema:name "Über zwei Wochen alten Lämmern und Zicklein steht Heu oder anderes geeignetes Raufutter zur freien Aufnahme zur Verfügung, wobei Stroh nicht das alleinige Raufutter ist."@de ;
     prov:wasDerivedFrom passage:bfe9c8df-9c66-592b-83f4-0f6d7ad35f19 ,
-        passage:53a7d448-b4f7-55d2-9255-ab8852cb6017 .
+        passage:53a7d448-b4f7-55d2-9255-ab8852cb6017 ,
+        passage:69fba65e-cb5c-5d96-89c7-60914566716c .
 
 condition:112cbd3c-caca-5c34-bb30-4d5cdeb5d7d5 a eCH-0264:Condition ;
     schema:name "Für Schafe und Ziegen ist ein Liegebereich mit ausreichend geeigneter Einstreu vorhanden."@de ;
     schema:description "Erhöht angebrachte Liegenischen für Ziegen müssen nicht eingestreut sein."@de ;
     prov:wasDerivedFrom passage:bed9ba25-1e72-5d0c-9eac-00e9b8b32eea ,
-        passage:ba1536ad-334d-54d4-8ff8-7d73cd8784b8 .
+        passage:ba1536ad-334d-54d4-8ff8-7d73cd8784b8 ,
+        passage:ffa7940e-c96e-5979-ae64-64b26ade743f ,
+        passage:0ccfeef4-d2ff-5631-8701-3f340a617741 .
 
 condition:499b052a-b3f2-52d5-ac5a-101535e6736e a eCH-0264:Condition ;
     schema:name "Bei Schafen, Ziegen, Lamas und Alpakas wird eine fachgerechte Parasitenbekämpfung durchgeführt."@de ;
     prov:wasDerivedFrom passage:63b6f264-5931-55a9-b471-e4b7c4f4c650 ,
-        passage:38273890-f264-592a-ad41-4b69c34fbce6 .
+        passage:38273890-f264-592a-ad41-4b69c34fbce6 ,
+        passage:a7a35648-4f58-513c-acee-06c7ee8b1161 .
 
 condition:cba78489-55ed-56b7-b4f6-600f3d7bcfe0 a eCH-0264:Condition ;
     schema:name "Der Auslauf angebunden gehaltener Rinder und Ziegen sowie der Auslauf von Equiden ist spätestens drei Tage danach im Auslaufjournal eingetragen."@de ;
@@ -317,11 +353,13 @@ condition:cba78489-55ed-56b7-b4f6-600f3d7bcfe0 a eCH-0264:Condition ;
 
 condition:7f1841ab-9c9e-5760-8c65-e3c5cafc66d1 a eCH-0264:Condition ;
     schema:name "Tierhalterinnen und Tierhalter enthornen Tiere nur in den ersten drei Lebenswochen und nur im eigenen Bestand."@de ;
-    prov:wasDerivedFrom passage:37d16dad-a70f-50b5-874e-5d791efd03fd .
+    prov:wasDerivedFrom passage:37d16dad-a70f-50b5-874e-5d791efd03fd ,
+        passage:16f79e96-14f3-589a-9b8e-d9fdf9dfd787 .
 
 condition:c198b52a-7464-5c86-8f36-4abc14ab1f6f a eCH-0264:Condition ;
     schema:name "Tierhalterinnen und Tierhalter kastrieren männliche Jungtiere nur in den ersten zwei Lebenswochen und nur im eigenen Bestand."@de ;
-    prov:wasDerivedFrom passage:37d16dad-a70f-50b5-874e-5d791efd03fd .
+    prov:wasDerivedFrom passage:37d16dad-a70f-50b5-874e-5d791efd03fd ,
+        passage:16f79e96-14f3-589a-9b8e-d9fdf9dfd787 .
 
 condition:a7bd8bf3-6e6f-5d55-a42b-0a91c30ac2fe a eCH-0264:Condition ;
     schema:name "Tierhalterinnen und Tierhalter, die selbst enthornen oder kastrieren, verfügen über einen anerkannten Sachkundenachweis und arbeiten unter Anleitung und Aufsicht der Bestandestierärztin oder des Bestandestierarztes oder sind zur selbstständigen Durchführung angemeldet."@de ;
@@ -339,7 +377,10 @@ condition:4cc4277c-e438-5b33-a5d5-0c52cd0c142e a eCH-0264:Condition ;
 
 condition:c8329ddd-8912-55ea-9700-d9e5d5bfdcea a eCH-0264:Condition ;
     schema:name "Kälber, die in Ställen oder Hütten gehalten werden, haben jederzeit Zugang zu Wasser."@de ;
-    prov:wasDerivedFrom passage:9eb55b24-96c6-5fba-a7b1-fd9aad896fe1 .
+    prov:wasDerivedFrom passage:9eb55b24-96c6-5fba-a7b1-fd9aad896fe1 ,
+        passage:309c8974-180a-531b-9391-797e42202316 ,
+        passage:849da628-7a25-5081-888f-dc56569bbd44 ,
+        passage:fc6cb7db-6e45-512e-8147-632367acca3b .
 
 condition:5e3d92d4-7188-5cd4-a55a-6eb37283cfb7 a eCH-0264:Condition ;
     schema:name "Für die Wasseraufnahme von Rindern werden keine Tränkezapfen oder Tränkenippel eingesetzt."@de ;
@@ -349,11 +390,16 @@ condition:f6425196-fad8-5197-8dce-1b4489ec4324 a eCH-0264:Condition ;
     schema:name "Über zwei Wochen alten Kälbern steht Heu, Mais oder anderes geeignetes Futter zur Rohfaserversorgung zur freien Aufnahme zur Verfügung, wobei Stroh allein nicht als geeignetes Futter gilt."@de ;
     schema:description "Steht Stroh dauernd zur Verfügung, kann anderes geeignetes Futter zur Rohfaserversorgung täglich limitiert angeboten werden."@de ;
     prov:wasDerivedFrom passage:6ed5a7f8-587c-5fff-9420-a93d9c07961b ,
-        passage:67c9d6e6-5588-5585-96eb-c283b69fe2ae .
+        passage:67c9d6e6-5588-5585-96eb-c283b69fe2ae ,
+        passage:309c8974-180a-531b-9391-797e42202316 ,
+        passage:849da628-7a25-5081-888f-dc56569bbd44 ,
+        passage:61f8e55d-ddbd-552e-bb6d-9b7adec7f008 .
 
 condition:8095700a-10ad-5c2e-afc4-a7ecfcf85dbd a eCH-0264:Condition ;
     schema:name "Kälbern wird Raufutter nicht am Boden, sondern in einer geeigneten Einrichtung wie einer Raufe verabreicht."@de ;
-    prov:wasDerivedFrom passage:483e6b90-d290-5382-b6ad-8bea7bd6193b .
+    prov:wasDerivedFrom passage:483e6b90-d290-5382-b6ad-8bea7bd6193b ,
+        passage:309c8974-180a-531b-9391-797e42202316 ,
+        passage:849da628-7a25-5081-888f-dc56569bbd44 .
 
 condition:2f93c4c5-232c-5f02-b21b-a5e6e9c1777c a eCH-0264:Condition ;
     schema:name "Kälbern sind keine Maulkörbe angelegt."@de ;
@@ -380,15 +426,18 @@ condition:68e04be3-ae5e-5cf6-897d-954c4ddb96a7 a eCH-0264:Condition ;
 condition:866a2f4f-f6fe-5f98-a1f5-fdfdecbd3f5b a eCH-0264:Condition ;
     schema:name "Für Kälber bis vier Monate, Kühe, hochträchtige Rinder, Zuchtstiere, Wasserbüffel und Yaks ist der Liegebereich mit ausreichend geeigneter Einstreu versehen."@de ;
     schema:description "Herkömmliche Gummimatten und weiche Matten gelten nicht als Einstreu."@de ;
-    prov:wasDerivedFrom passage:f4894636-b561-5447-9960-2beb1355f546 .
+    prov:wasDerivedFrom passage:f4894636-b561-5447-9960-2beb1355f546 ,
+        passage:c44ce45c-13bb-5ce8-bc8f-6a0cd45943a4 .
 
 condition:846e0b99-c66f-5e34-8842-cd4d82661e7c a eCH-0264:Condition ;
     schema:name "Für die übrigen Rinder ist ein Liegebereich mit ausreichend geeigneter Einstreu oder einem weichen, verformbaren Material vorhanden."@de ;
-    prov:wasDerivedFrom passage:89c00dc0-cf8f-54da-92f0-74655d215313 .
+    prov:wasDerivedFrom passage:89c00dc0-cf8f-54da-92f0-74655d215313 ,
+        passage:c44ce45c-13bb-5ce8-bc8f-6a0cd45943a4 .
 
 condition:093f5f8d-fc61-5719-9f27-77197da240a1 a eCH-0264:Condition ;
     schema:name "Rinder zur Grossviehmast über fünf Monate werden nicht ausschliesslich in Einflächenbuchten mit Tiefstreu gehalten und ihre Haltung gewährleistet den Klauenabrieb."@de ;
-    prov:wasDerivedFrom passage:808a41a9-74b4-52e8-9bb1-9b622f0e2241 .
+    prov:wasDerivedFrom passage:808a41a9-74b4-52e8-9bb1-9b622f0e2241 ,
+        passage:c44ce45c-13bb-5ce8-bc8f-6a0cd45943a4 .
 
 condition:30727bff-e6d2-5583-b0ba-2850e5555d2e a eCH-0264:Condition ;
     schema:name "Liegeboxen für Rinder sind mit einer Bugkante versehen."@de ;
@@ -404,7 +453,8 @@ condition:e22b0538-84d3-59cf-a1d8-9e5845963867 a eCH-0264:Condition ;
 
 condition:d1b1831a-659a-5355-ac7c-cc0f8b6fe8d5 a eCH-0264:Condition ;
     schema:name "In Laufställen mit Liegeboxen sind nicht mehr Rinder eingestallt, als Liegeboxen vorhanden sind."@de ;
-    prov:wasDerivedFrom passage:8aa9d7a2-93ce-54ef-98ef-f0a0256e576b .
+    prov:wasDerivedFrom passage:8aa9d7a2-93ce-54ef-98ef-f0a0256e576b ,
+        passage:9748ee5d-e603-5719-b9cb-f411d6703185 .
 
 condition:1daa8fa1-f99e-5bad-b9b0-5385fcd30de9 a eCH-0264:Condition ;
     schema:name "In Laufställen für Rinder sind die Laufgänge so angelegt und so breit, dass die Tiere einander ausweichen können."@de ;
@@ -426,29 +476,36 @@ condition:0cfc74df-e35d-5ab0-83b8-3d1d9a68b319 a eCH-0264:Condition ;
 
 condition:10d8f378-e1ba-5f28-b8aa-8bdca7afd9a0 a eCH-0264:Condition ;
     schema:name "Steht Futter von einheitlicher Qualität und Beschaffenheit dauernd zur Verfügung, werden höchstens 2,5 Rinder pro Fressplatz gehalten."@de ;
-    prov:wasDerivedFrom passage:7d3f0be5-0aab-56c3-a061-edda3188e69e .
+    prov:wasDerivedFrom passage:7d3f0be5-0aab-56c3-a061-edda3188e69e ,
+        passage:9748ee5d-e603-5719-b9cb-f411d6703185 .
 
 condition:63c26438-c622-5579-a6f5-98353eaceb58 a eCH-0264:Condition ;
     schema:name "Einsperrfressgitter werden ausser zur Fixierung von Einzeltieren unter Aufsicht nur verwendet, wenn für jedes Rind mindestens ein Fressplatz vorhanden ist."@de ;
-    prov:wasDerivedFrom passage:4462937d-ce99-5b9f-ac21-0394989f8a81 .
+    prov:wasDerivedFrom passage:4462937d-ce99-5b9f-ac21-0394989f8a81 ,
+        passage:9748ee5d-e603-5719-b9cb-f411d6703185 .
 
 condition:76f04a74-b413-55d0-9080-018dc22e5ec8 a eCH-0264:Condition ;
     schema:name "Die Anbindevorrichtung lässt Rindern in Längsrichtung genügend Spiel für arttypisches Aufstehen und Abliegen sowie für das Zurücktreten zum Koten und Harnen."@de ;
     prov:wasDerivedFrom passage:10b06b9f-b320-508c-a820-d150f541de4a ,
-        passage:07501bdb-3805-568d-b058-9a7900e3c5f7 .
+        passage:07501bdb-3805-568d-b058-9a7900e3c5f7 ,
+        passage:060aae37-8df7-5b86-930c-a73f78649e55 .
 
 condition:3eb94852-c526-5a01-b4c3-ba5f7348dcea a eCH-0264:Condition ;
     schema:name "Die Anbindevorrichtung lässt Rindern in der Vertikalen genügend Spiel, damit sie stehend den Kopf aufrecht halten und sich möglichst uneingeschränkt lecken können."@de ;
     prov:wasDerivedFrom passage:10b06b9f-b320-508c-a820-d150f541de4a ,
-        passage:adc3f054-fbe0-5325-8b75-8d010117c1b3 .
+        passage:adc3f054-fbe0-5325-8b75-8d010117c1b3 ,
+        passage:060aae37-8df7-5b86-930c-a73f78649e55 .
 
 condition:f8da5040-aa4e-5be6-a816-f15ad69192c0 a eCH-0264:Condition ;
     schema:name "Angebunden gehaltene Rinder erhalten an mindestens 60 Tagen vom 1. Mai bis 31. Oktober und an mindestens 30 Tagen vom 1. November bis 30. April Auslauf."@de ;
-    prov:wasDerivedFrom passage:b0de01de-11bf-5ee3-a937-6eb958f80965 .
+    prov:wasDerivedFrom passage:b0de01de-11bf-5ee3-a937-6eb958f80965 ,
+        passage:8faf838e-f613-532f-8a51-9c36bd7277a4 .
 
 condition:1f1f8f2a-5630-5efb-9261-45c6be90d2f2 a eCH-0264:Condition ;
     schema:name "Angebunden gehaltene Rinder bleiben höchstens zwei Wochen ohne Auslauf."@de ;
-    prov:wasDerivedFrom passage:b0de01de-11bf-5ee3-a937-6eb958f80965 .
+    prov:wasDerivedFrom passage:b0de01de-11bf-5ee3-a937-6eb958f80965 ,
+        passage:849da628-7a25-5081-888f-dc56569bbd44 ,
+        passage:8faf838e-f613-532f-8a51-9c36bd7277a4 .
 
 condition:b808662c-0218-5c68-8a21-20c1e65d1b81 a eCH-0264:Condition ;
     schema:name "Angebunden gehaltene Zuchtstiere erhalten Auslauf auf einem Laufhof oder einer Weide oder werden im Freien geführt; geführtes Bewegen zum Deckakt gilt nicht als Auslauf."@de ;
@@ -458,7 +515,8 @@ condition:b808662c-0218-5c68-8a21-20c1e65d1b81 a eCH-0264:Condition ;
 
 condition:3472fbdc-d8d4-505f-97d5-3cbce915c725 a eCH-0264:Condition ;
     schema:name "Kälber angebunden gehaltener Mutter- und Ammenkühe haben im Stall nur kurzfristig zum Tränken Zugang zu ihren Müttern oder Ammen."@de ;
-    prov:wasDerivedFrom passage:3552b7bb-7c65-56ea-b69d-33de6c34d48c .
+    prov:wasDerivedFrom passage:3552b7bb-7c65-56ea-b69d-33de6c34d48c ,
+        passage:1708a3a7-f2d2-5583-b8d7-d4efbba950ad .
 
 condition:80fb8c95-6fc2-57e8-b708-9ecc98eeea81 a eCH-0264:Condition ;
     schema:name "Wasserbüffel werden nur auf Standplätzen angebunden gehalten, auf denen bereits vor dem 1. September 2008 Wasserbüffel gehalten wurden."@de ;
@@ -499,36 +557,44 @@ condition:e2f40b32-dc6e-55c5-bc8e-c4a302aadee7 a eCH-0264:Condition ;
 
 condition:e6d4f80a-46bc-51e7-8286-8eac7a8bcd68 a eCH-0264:Condition ;
     schema:name "Elektrobügel sind nur auf Standplätzen für Rinder vorhanden, die vor dem 1. September 2013 eingerichtet wurden."@de ;
-    prov:wasDerivedFrom passage:409ff6ca-a3f9-5376-9af9-312d3c2b7d8b .
+    prov:wasDerivedFrom passage:409ff6ca-a3f9-5376-9af9-312d3c2b7d8b ,
+        passage:6b6da1f4-2a14-5645-a6ca-85885cf5db36 .
 
 condition:ddb677de-9826-52a7-b743-1e157ea80ee7 a eCH-0264:Condition ;
     schema:name "Elektrobügel sind auf das einzelne Tier einstellbar."@de ;
     prov:wasDerivedFrom passage:3b29e616-4a13-57ee-9e37-63da2a0f7b06 ,
-        passage:21d4315b-0002-5aac-a30d-7b25ee25e9a3 .
+        passage:21d4315b-0002-5aac-a30d-7b25ee25e9a3 ,
+        passage:6b6da1f4-2a14-5645-a6ca-85885cf5db36 .
 
 condition:3485029b-e12b-5b93-bf6f-3352232e2462 a eCH-0264:Condition ;
     schema:name "Elektrobügel werden nur bei Kühen und bei über 18 Monate alten weiblichen Rindern eingesetzt."@de ;
-    prov:wasDerivedFrom passage:3681b71d-e9be-5889-a607-f771ecbccd8d .
+    prov:wasDerivedFrom passage:3681b71d-e9be-5889-a607-f771ecbccd8d ,
+        passage:6b6da1f4-2a14-5645-a6ca-85885cf5db36 .
 
 condition:730c39e8-da0a-5369-8a4c-28da70bc1ce3 a eCH-0264:Condition ;
     schema:name "Für Elektrobügel werden nur geeignete und vom BLV bewilligte Netzgeräte verwendet."@de ;
-    prov:wasDerivedFrom passage:0140e118-8730-5a60-b935-c53b6258a4cc .
+    prov:wasDerivedFrom passage:0140e118-8730-5a60-b935-c53b6258a4cc ,
+        passage:6b6da1f4-2a14-5645-a6ca-85885cf5db36 .
 
 condition:bb29dabe-802b-5e26-9d8a-e43cf7aa74d7 a eCH-0264:Condition ;
     schema:name "Elektrobügel werden nur bei einer Standplatzlänge von mindestens 175 cm verwendet."@de ;
-    prov:wasDerivedFrom passage:d0d09c48-2352-5348-879a-f2379d142cc0 .
+    prov:wasDerivedFrom passage:d0d09c48-2352-5348-879a-f2379d142cc0 ,
+        passage:6b6da1f4-2a14-5645-a6ca-85885cf5db36 .
 
 condition:8ff5fc8b-f73c-5674-98f9-efd851289ceb a eCH-0264:Condition ;
     schema:name "Der Abstand zwischen Widerrist und Elektrobügel beträgt mindestens 5 cm."@de ;
-    prov:wasDerivedFrom passage:a6d8167f-d4c9-589f-9cbc-cfa7e7927ed3 .
+    prov:wasDerivedFrom passage:a6d8167f-d4c9-589f-9cbc-cfa7e7927ed3 ,
+        passage:6b6da1f4-2a14-5645-a6ca-85885cf5db36 .
 
 condition:a4a03e30-a6c7-50f0-a5ef-7602286a6615 a eCH-0264:Condition ;
     schema:name "Die Netzgeräte der Elektrobügel sind höchstens an zwei Tagen pro Woche eingeschaltet."@de ;
-    prov:wasDerivedFrom passage:8464b469-167f-5a93-b4a9-1196fb594704 .
+    prov:wasDerivedFrom passage:8464b469-167f-5a93-b4a9-1196fb594704 ,
+        passage:6b6da1f4-2a14-5645-a6ca-85885cf5db36 .
 
 condition:2c835987-323d-5be3-a976-d3167432fa69 a eCH-0264:Condition ;
     schema:name "Von einigen Tagen vor bis sieben Tage nach der Geburt ist der Elektrobügel bis zum oberen Anschlag verschoben."@de ;
-    prov:wasDerivedFrom passage:cc639b64-3b5f-562a-a9a5-0dce97075af5 .
+    prov:wasDerivedFrom passage:cc639b64-3b5f-562a-a9a5-0dce97075af5 ,
+        passage:6b6da1f4-2a14-5645-a6ca-85885cf5db36 .
 
 condition:631b1a51-36a2-5684-ad89-2fde08dc50f5 a eCH-0264:Condition ;
     schema:name "Bei Rindern wird der Schwanz nicht coupiert."@de ;
@@ -561,7 +627,8 @@ condition:1c88a6b9-067b-5b28-9047-d6adfd705998 a eCH-0264:Condition ;
 condition:65aeb0d7-41c9-574f-ba7a-66475c019540 a eCH-0264:Condition ;
     schema:name "Schweine können sich jederzeit mit Stroh, Raufutter oder anderem gleichwertigem Material beschäftigen, das kaubar, benagbar, fressbar und nicht toxisch ist."@de ;
     prov:wasDerivedFrom passage:5d5c9708-abf7-5212-89c9-70743b3c9157 ,
-        passage:9efc9b46-9117-5def-9ac7-61b51a4e0722 .
+        passage:9efc9b46-9117-5def-9ac7-61b51a4e0722 ,
+        passage:7cd99fad-f958-567a-8fef-8065be3ab8fc .
 
 condition:fafc5edd-3212-57f8-a2e6-5df63a7e4acf a eCH-0264:Condition ;
     schema:name "Wird Beschäftigungsmaterial für Schweine auf dem Boden angeboten, ist jederzeit so viel vorhanden, dass sich die Tiere damit beschäftigen können."@de ;
@@ -582,12 +649,15 @@ condition:60579324-9d24-513c-a05a-4ab20c9f720c a eCH-0264:Condition ;
     schema:description "Hobelspäne, Sägemehl, Zeitungsschnitzel und Strohhäcksel sind kein geeignetes Nestbaumaterial."@de ;
     prov:wasDerivedFrom passage:05c8d802-5310-5b87-9a11-b273ae170a53 ,
         passage:522d2aa8-af48-5cca-b026-471960f6df4c ,
-        passage:18c5a506-376c-59fe-8919-3d260ff62e31 .
+        passage:18c5a506-376c-59fe-8919-3d260ff62e31 ,
+        passage:488439c0-4e9d-5dad-b1c3-4c5d91e69306 ,
+        passage:7cd99fad-f958-567a-8fef-8065be3ab8fc .
 
 condition:5029284b-bfbe-5752-9b3f-573e3ffd1898 a eCH-0264:Condition ;
     schema:name "Vom zweiten Tag nach der Geburt bis zum Ende der Säugezeit ist der Liegebereich von Sau und Ferkeln täglich mit Langstroh, Strohhäcksel, Chinaschilf oder entstaubten Hobelspänen eingestreut."@de ;
     prov:wasDerivedFrom passage:05c8d802-5310-5b87-9a11-b273ae170a53 ,
-        passage:04e64254-1136-5cbf-90c6-7733edcb9c69 .
+        passage:04e64254-1136-5cbf-90c6-7733edcb9c69 ,
+        passage:7cd99fad-f958-567a-8fef-8065be3ab8fc .
 
 condition:b714577e-9028-5563-8dc1-b40d5e8937bb a eCH-0264:Condition ;
     schema:name "Schweine haben jederzeit Zugang zu Wasser; in Freilandhaltung werden sie mindestens mehrmals täglich getränkt."@de ;
@@ -602,11 +672,13 @@ condition:8c0358fc-1572-5b66-827c-ac8ec0bcc080 a eCH-0264:Condition ;
     schema:name "In seit dem 1. September 2008 neu eingerichteten Ställen steht Schweinen ab 25 kg in Gruppenhaltung und Ebern bei Temperaturen über 25 °C eine Abkühlungsmöglichkeit zur Verfügung."@de ;
     prov:wasDerivedFrom passage:cc0e97dd-5064-5b38-98e4-93cd2e246113 ,
         passage:a7eb1ff3-2dd9-5f12-a8a6-7018c3652241 ,
-        passage:02321ae6-2ab5-5129-94ae-981b56073b9e .
+        passage:02321ae6-2ab5-5129-94ae-981b56073b9e ,
+        passage:488439c0-4e9d-5dad-b1c3-4c5d91e69306 .
 
 condition:5387ff99-bd0d-5115-b2b6-e958729a06ac a eCH-0264:Condition ;
     schema:name "Bei Freilandhaltung steht Schweinen ab 25 °C Lufttemperatur im Schatten eine Suhle zur Verfügung."@de ;
-    prov:wasDerivedFrom passage:225415bb-efb5-5977-9585-75711c14bba2 .
+    prov:wasDerivedFrom passage:225415bb-efb5-5977-9585-75711c14bba2 ,
+        passage:ce4820b9-b1f6-572a-9d53-21a775360a71 .
 
 condition:0c781f6b-52e8-54dc-876c-6abc6d1534d5 a eCH-0264:Condition ;
     schema:name "Bei Freilandhaltung ist bei starker Sonneneinstrahlung ausserhalb der Liegehütten eine ausreichend grosse beschattete Fläche vorhanden."@de ;
@@ -618,7 +690,8 @@ condition:0cbb00e9-9e1d-5416-9b79-d13249a161bc a eCH-0264:Condition ;
         passage:28d27e93-1ad4-587f-b057-08d9c2c04fe0 ,
         passage:5531975b-3526-579d-81cb-06ec1b902a98 ,
         passage:8d39f592-1a96-5795-a0a9-46b9a9bada1d ,
-        passage:1a95ae8f-39e5-50af-a02c-cfd60c70250e .
+        passage:1a95ae8f-39e5-50af-a02c-cfd60c70250e ,
+        passage:a29ac09a-5f1c-543c-87b5-4611558d7290 .
 
 condition:ee8c41b3-6c28-5742-babf-19bffc351249 a eCH-0264:Condition ;
     schema:name "Die Temperatur im Ferkelnest beträgt in den ersten drei Tagen nach der Geburt mindestens 30 °C."@de ;
@@ -639,32 +712,41 @@ condition:dac762db-f1b7-5ab7-94a1-e5c058f560fd a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:2d4c5472-9c4c-5d23-87e5-15391c4f7e9c ,
         passage:9d04d0ed-d30c-5be7-9607-3d16de372855 ,
         passage:061bea13-aab8-51fa-ae67-9b372656feef ,
-        passage:1b754d78-a49a-585f-a7cb-780bbb7f65b1 .
+        passage:1b754d78-a49a-585f-a7cb-780bbb7f65b1 ,
+        passage:488439c0-4e9d-5dad-b1c3-4c5d91e69306 .
 
 condition:ea8b91cc-f90f-5bbd-b409-b83fa9172415 a eCH-0264:Condition ;
     schema:name "Schweine werden in Gruppen gehalten, ausgenommen Sauen während der Säuge- und Deckzeit sowie Eber ab der Geschlechtsreife."@de ;
-    prov:wasDerivedFrom passage:114ce291-a333-5eaa-8689-0db27ecd998e .
+    prov:wasDerivedFrom passage:114ce291-a333-5eaa-8689-0db27ecd998e ,
+        passage:488439c0-4e9d-5dad-b1c3-4c5d91e69306 ,
+        passage:82cfc897-1f14-52ff-8fd2-39712f5e2f43 .
 
 condition:a8c5f9f8-0e93-56fb-8d9c-cda1a6d6320e a eCH-0264:Condition ;
     schema:name "Zuchteber und Mastschweine werden nicht in Kastenständen gehalten."@de ;
-    prov:wasDerivedFrom passage:abfb4c1c-6ee5-5dcc-99d3-f29f2ce96ae1 .
+    prov:wasDerivedFrom passage:abfb4c1c-6ee5-5dcc-99d3-f29f2ce96ae1 ,
+        passage:82cfc897-1f14-52ff-8fd2-39712f5e2f43 .
 
 condition:c61bbf78-1d60-58e2-9aa1-1478d96c03e3 a eCH-0264:Condition ;
     schema:name "Kastenstände für Sauen werden nur während der Deckzeit und höchstens während zehn Tagen verwendet."@de ;
-    prov:wasDerivedFrom passage:5d321f7a-825f-50bc-aa34-66776620db43 .
+    prov:wasDerivedFrom passage:5d321f7a-825f-50bc-aa34-66776620db43 ,
+        passage:82cfc897-1f14-52ff-8fd2-39712f5e2f43 .
 
 condition:82632082-7299-5966-a6dd-553cefe830ef a eCH-0264:Condition ;
     schema:name "In Gruppen gehaltene Schweine werden nur während der Fütterung in Fress- oder Kastenständen fixiert."@de ;
-    prov:wasDerivedFrom passage:955d42b3-ef60-52c0-879e-f037a75a6405 .
+    prov:wasDerivedFrom passage:955d42b3-ef60-52c0-879e-f037a75a6405 ,
+        passage:82cfc897-1f14-52ff-8fd2-39712f5e2f43 .
 
 condition:9586a416-e3c8-5e98-ade4-f07f3096f22f a eCH-0264:Condition ;
     schema:name "In Abferkelbuchten kann sich die Sau frei drehen; fixiert wird sie nur im Einzelfall bei Bösartigkeit gegenüber den Ferkeln oder Gliedmassenproblemen und nur während der Geburtsphase bis längstens zum Ende des dritten Tages nach der Geburt."@de ;
     prov:wasDerivedFrom passage:d472fc5d-f4d0-5dca-abb0-b4e954d0c6b1 ,
-        passage:49a8fea6-99f7-5e75-aa8b-58757eb78891 .
+        passage:49a8fea6-99f7-5e75-aa8b-58757eb78891 ,
+        passage:488439c0-4e9d-5dad-b1c3-4c5d91e69306 ,
+        passage:82cfc897-1f14-52ff-8fd2-39712f5e2f43 .
 
 condition:941d54b0-0bde-5408-a4c2-765444eba718 a eCH-0264:Condition ;
     schema:name "Es ist aufgezeichnet, welche Sau während der Geburtsphase aus welchem Grund fixiert wurde."@de ;
-    prov:wasDerivedFrom passage:49a8fea6-99f7-5e75-aa8b-58757eb78891 .
+    prov:wasDerivedFrom passage:49a8fea6-99f7-5e75-aa8b-58757eb78891 ,
+        passage:488439c0-4e9d-5dad-b1c3-4c5d91e69306 .
 
 condition:a9eac75d-27da-54c2-b50a-a0faba871bf1 a eCH-0264:Condition ;
     schema:name "Bei Schweinen wird der Schwanz nicht coupiert."@de ;
@@ -676,7 +758,8 @@ condition:925e76f0-0dd1-5e6a-9d01-bfa996a49cc9 a eCH-0264:Condition ;
 
 condition:56560a6c-0959-51d7-8a22-820247996368 a eCH-0264:Condition ;
     schema:name "Bei Schweinen werden keine Nasenringe, Klammern oder Drähte in die Rüsselscheibe eingesetzt."@de ;
-    prov:wasDerivedFrom passage:118e382e-a9cc-58e4-8a86-0d55e4db47e2 .
+    prov:wasDerivedFrom passage:118e382e-a9cc-58e4-8a86-0d55e4db47e2 ,
+        passage:ce4820b9-b1f6-572a-9d53-21a775360a71 .
 
 condition:2dd2dfc3-1c1c-566e-acae-938cab86d0f9 a eCH-0264:Condition ;
     schema:name "Zahnspitzen von Saugferkeln werden nur mit dafür vorgesehenen Geräten und einem dafür vorgesehenen Schleifstein abgeschliffen."@de ;
@@ -692,15 +775,18 @@ condition:bf85c795-091d-5c96-9230-c77e4be24db3 a eCH-0264:Condition ;
 
 condition:b0e9fad3-9a80-5ada-9e26-cf1f084446e1 a eCH-0264:Condition ;
     schema:name "Wollschafe werden mindestens einmal pro Jahr geschoren."@de ;
-    prov:wasDerivedFrom passage:d5ade5bb-9b05-5ee7-8441-7e52d31a6df0 .
+    prov:wasDerivedFrom passage:d5ade5bb-9b05-5ee7-8441-7e52d31a6df0 ,
+        passage:a7a35648-4f58-513c-acee-06c7ee8b1161 .
 
 condition:234804d6-73f1-57e4-b8b8-1ae20606dcca a eCH-0264:Condition ;
     schema:name "Frisch geschorene Schafe sind vor extremer Witterung geschützt."@de ;
-    prov:wasDerivedFrom passage:60d3d3b6-0472-5dec-98c9-e7f553df4ffc .
+    prov:wasDerivedFrom passage:60d3d3b6-0472-5dec-98c9-e7f553df4ffc ,
+        passage:a7a35648-4f58-513c-acee-06c7ee8b1161 .
 
 condition:326e0970-3e0f-5860-a858-67822a49af9a a eCH-0264:Condition ;
     schema:name "Bei dauernd im Freien gehaltenen Schafen erfolgt die Schur so, dass die Dicke des Vlieses den Witterungsverhältnissen angepasst ist."@de ;
-    prov:wasDerivedFrom passage:9e74248a-f2e3-54aa-8999-9416593f57e4 .
+    prov:wasDerivedFrom passage:9e74248a-f2e3-54aa-8999-9416593f57e4 ,
+        passage:a7a35648-4f58-513c-acee-06c7ee8b1161 .
 
 condition:1bafc65c-756a-5941-9ffd-72dc7ae4c52c a eCH-0264:Condition ;
     schema:name "Bei Schafen wird der Schwanz nicht gekürzt."@de ;
@@ -710,15 +796,19 @@ condition:1bafc65c-756a-5941-9ffd-72dc7ae4c52c a eCH-0264:Condition ;
 
 condition:04e69963-8eac-5e3e-9bf9-e640777b7b8b a eCH-0264:Condition ;
     schema:name "Ziegen werden nur auf Standplätzen angebunden gehalten, die vor dem 1. September 2008 bestanden oder in Ställen im Sömmerungsgebiet nur saisonal genutzt werden."@de ;
-    prov:wasDerivedFrom passage:d6e2ae36-c358-5421-88b3-8d5960f27bd3 .
+    prov:wasDerivedFrom passage:d6e2ae36-c358-5421-88b3-8d5960f27bd3 ,
+        passage:ffa7940e-c96e-5979-ae64-64b26ade743f .
 
 condition:1eae2f52-8db4-53b0-ab79-4a10a549de8d a eCH-0264:Condition ;
     schema:name "Angebunden gehaltene Ziegen erhalten an mindestens 120 Tagen während der Vegetationsperiode und an mindestens 50 Tagen während der Winterfütterungsperiode Auslauf, wobei Tüdern nicht als Auslauf gilt."@de ;
-    prov:wasDerivedFrom passage:4243db91-2f0a-5d6f-b593-75b771f83b27 .
+    prov:wasDerivedFrom passage:4243db91-2f0a-5d6f-b593-75b771f83b27 ,
+        passage:ffa7940e-c96e-5979-ae64-64b26ade743f ,
+        passage:8a357e6b-1516-50e6-afdf-3ff25fcfdda3 .
 
 condition:fd0ec8a0-05a8-5ca5-a3db-41747dce0660 a eCH-0264:Condition ;
     schema:name "Angebunden gehaltene Ziegen bleiben höchstens zwei Wochen ohne Auslauf."@de ;
-    prov:wasDerivedFrom passage:4243db91-2f0a-5d6f-b593-75b771f83b27 .
+    prov:wasDerivedFrom passage:4243db91-2f0a-5d6f-b593-75b771f83b27 ,
+        passage:8a357e6b-1516-50e6-afdf-3ff25fcfdda3 .
 
 condition:f846535f-9e78-5db8-887b-b0d5b7df3013 a eCH-0264:Condition ;
     schema:name "Zicklein bis zum Alter von vier Monaten werden in Gruppen gehalten, sofern mehr als ein Zicklein auf dem Betrieb vorhanden ist."@de ;
@@ -767,7 +857,8 @@ condition:3c313c5b-edf1-5e3e-81d9-34ab4294948d a eCH-0264:Condition ;
 condition:a82ee48e-be2e-588e-b5d9-cab284fe2424 a eCH-0264:Condition ;
     schema:name "Equiden werden nicht angebunden gehalten; neu eingestallte Equiden und Equiden im Militäreinsatz höchstens während drei Wochen."@de ;
     schema:description "Kurzzeitiges Anbinden während Futteraufnahme, Pflege, Transport, Übernachtung auf Wanderritten, Anlässen oder in vergleichbaren Situationen fällt nicht unter das Verbot."@de ;
-    prov:wasDerivedFrom passage:fe4e4954-5cb4-56e2-b38f-e381dab2eeaa .
+    prov:wasDerivedFrom passage:fe4e4954-5cb4-56e2-b38f-e381dab2eeaa ,
+        passage:d1f1aaea-e570-51a6-9c5a-c03b6e53ffcd .
 
 condition:25560680-9313-58c9-900a-09e8ea70bab8 a eCH-0264:Condition ;
     schema:name "Liegeplätze von Equiden in Unterkünften sind ausreichend mit geeigneter, sauberer und trockener Einstreu versehen."@de ;
@@ -807,7 +898,8 @@ condition:e45cc4b3-21e5-5ca3-af4e-85c001fe6220 a eCH-0264:Condition ;
 
 condition:7286f00b-7ef9-541c-944f-ad09376635d6 a eCH-0264:Condition ;
     schema:name "Equiden wird täglich ausreichend Bewegung durch Nutzung oder Auslauf gewährt."@de ;
-    prov:wasDerivedFrom passage:7ab31157-88b2-5848-91d1-e85294b0d0d8 .
+    prov:wasDerivedFrom passage:7ab31157-88b2-5848-91d1-e85294b0d0d8 ,
+        passage:d1f1aaea-e570-51a6-9c5a-c03b6e53ffcd .
 
 condition:a8fd8aee-c193-553d-8233-3643e5015a26 a eCH-0264:Condition ;
     schema:name "Für Equiden ist eine Auslauffläche mit den Mindestabmessungen nach Anhang 1 TSchV vorhanden."@de ;
@@ -825,11 +917,13 @@ condition:dae42a72-bb0a-54d9-881f-e1d76711badc a eCH-0264:Condition ;
 
 condition:d4a12cd4-bb55-52fb-94eb-ed80d5c070a9 a eCH-0264:Condition ;
     schema:name "Equiden, die nicht genutzt werden, erhalten täglich mindestens zwei Stunden Auslauf."@de ;
-    prov:wasDerivedFrom passage:92361a78-05aa-539d-8a3b-103f0012aae6 .
+    prov:wasDerivedFrom passage:92361a78-05aa-539d-8a3b-103f0012aae6 ,
+        passage:d1f1aaea-e570-51a6-9c5a-c03b6e53ffcd .
 
 condition:1d7a2c6e-cae5-53f6-8687-da9208677da8 a eCH-0264:Condition ;
     schema:name "Genutzte Equiden erhalten an mindestens zwei Tagen pro Woche je mindestens zwei Stunden Auslauf."@de ;
-    prov:wasDerivedFrom passage:92da0ce4-6114-59f3-9c3d-b5cdd067596b .
+    prov:wasDerivedFrom passage:92da0ce4-6114-59f3-9c3d-b5cdd067596b ,
+        passage:d1f1aaea-e570-51a6-9c5a-c03b6e53ffcd .
 
 condition:822f389d-2570-5f24-8304-a1ace254d644 a eCH-0264:Condition ;
     schema:name "Auf den Auslauf von Equiden wird höchstens vier Wochen verzichtet, nur bei täglicher Nutzung und nur bei Neueinstallung, extremen Witterungs- und Bodenverhältnissen zwischen 1. November und 30. April, Militärdienst oder Show-, Sporttourneen und Ausstellungen."@de ;

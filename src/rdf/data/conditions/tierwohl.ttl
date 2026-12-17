@@ -89,7 +89,8 @@ condition:c170001e-8376-5c72-bb0d-8df9132c45ca a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:5eb64fd1-5384-5a65-8999-9cbb9fa2ae24 ,
         passage:b50a16ab-5708-5fbc-a922-19c34728d15c ,
         passage:437be862-0cfb-543d-8b0f-d82a28f74ed3 ,
-        passage:1e7751dc-f6ae-52ec-b271-2247ab22fa66 ;
+        passage:1e7751dc-f6ae-52ec-b271-2247ab22fa66 ,
+        passage:ce4820b9-b1f6-572a-9d53-21a775360a71 ;
     eCH-0264:appliesTo program:c710958c-c06e-5a94-b084-9f6217b46305 ,
         program:57784514-8bf0-5de2-919b-230bb36edfe0 ,
         program:640376e4-2c2d-5efb-9466-477360447888 ,
@@ -190,8 +191,11 @@ condition:c2abb840-9fa2-5984-b94f-6fc857920047 a eCH-0264:Condition ;
 condition:c21b4460-4e17-5596-aa80-b21c678cef74 a eCH-0264:Condition ;
     schema:name "Kaninchen haben dauernd Zugang zu einem Bereich mit einer Einstreuschicht, die ihnen das Scharren ermöglicht."@de ;
     prov:wasDerivedFrom passage:00e07046-e647-596d-8acb-2d03050a3d83 ,
-        passage:dbc40901-b17a-551d-8022-12b83bb05961 ;
-    eCH-0264:appliesTo program:62135bcc-fd82-5aca-a9f2-8197f87b2fc7 .
+        passage:dbc40901-b17a-551d-8022-12b83bb05961 ,
+        passage:4dc4cd84-f2f6-586e-bdc0-ed513e691765 ,
+        passage:1926e88d-6c5c-585a-9385-ad0a50ebfc7c ;
+    eCH-0264:appliesTo program:62135bcc-fd82-5aca-a9f2-8197f87b2fc7 ,
+        program:d1ff5c0f-db76-501d-abf8-a8228a13f289 .
 
 condition:bef5814a-ca3e-5451-be52-0cbc27464962 a eCH-0264:Condition ;
     schema:name "Kaninchen haben dauernd Zugang zu einem erhöhten Bereich, dessen Perforierung, falls vorhanden, dem Gewicht und der Grösse der Tiere angepasst ist."@de ;
@@ -201,8 +205,11 @@ condition:bef5814a-ca3e-5451-be52-0cbc27464962 a eCH-0264:Condition ;
 
 condition:d3927788-a96b-5508-8b91-9783908a303a a eCH-0264:Condition ;
     schema:name "Die erhöhten Flächen liegen mindestens 20 cm über der Bodenfläche."@de ;
-    prov:wasDerivedFrom passage:25adc372-5404-564f-bf03-55406557295d ;
-    eCH-0264:appliesTo program:62135bcc-fd82-5aca-a9f2-8197f87b2fc7 .
+    prov:wasDerivedFrom passage:25adc372-5404-564f-bf03-55406557295d ,
+        passage:63223fc3-b1fb-5f15-b9ec-7ddd5bfc3330 ,
+        passage:4dc4cd84-f2f6-586e-bdc0-ed513e691765 ;
+    eCH-0264:appliesTo program:62135bcc-fd82-5aca-a9f2-8197f87b2fc7 ,
+        program:d1ff5c0f-db76-501d-abf8-a8228a13f289 .
 
 condition:ce166004-390e-5fcb-8ee6-43f48dbce59f a eCH-0264:Condition ;
     schema:name "Pro Zibbe mit Jungtieren steht ein separates eingestreutes Nest mit mindestens 0,10 m² zur Verfügung."@de ;
@@ -211,7 +218,8 @@ condition:ce166004-390e-5fcb-8ee6-43f48dbce59f a eCH-0264:Condition ;
 
 condition:45b38534-915f-5c4a-9952-1eefa820ea0b a eCH-0264:Condition ;
     schema:name "Jede Bucht für abgesetzte Jungtiere umfasst mindestens 2 m²."@de ;
-    prov:wasDerivedFrom passage:2eef4727-68ae-5539-a11e-e4858ecd3f08 ;
+    prov:wasDerivedFrom passage:2eef4727-68ae-5539-a11e-e4858ecd3f08 ,
+        passage:14ed4828-a521-5a49-8223-c086263670f6 ;
     eCH-0264:appliesTo program:62135bcc-fd82-5aca-a9f2-8197f87b2fc7 .
 
 condition:295f8bb3-8757-5beb-b7b6-79cd3435367b a eCH-0264:Condition ;
@@ -243,9 +251,13 @@ condition:f056634e-d0f3-5f4d-b12d-ffdd9cba92f0 a eCH-0264:Condition ;
     schema:name "Der Zugang zum AKB und gegebenenfalls zur Weide ist nach spätestens drei Tagen dokumentiert, Einschränkungen mit Datum und Grund."@de ;
     prov:wasDerivedFrom passage:399cac95-1203-57dc-bb1d-402dc5e61f93 ,
         passage:f3643670-53ef-521f-9cd7-fd8383d155c3 ,
-        passage:f0b611ad-2205-5936-9eed-d3d8f13b1ac3 ;
+        passage:f0b611ad-2205-5936-9eed-d3d8f13b1ac3 ,
+        passage:448c670c-2abd-5aba-ad2d-c5dfac3aeeec ,
+        passage:c60ebbaa-4a4e-5c0f-8208-fac059637483 ,
+        passage:72ba8d21-0554-58b7-8ae3-6db83d518ee7 ;
     eCH-0264:appliesTo program:4c72683c-9aaa-5e6f-9078-a24625c065e6 ,
-        program:e7020962-9603-52d3-bf17-ed609b65cecd .
+        program:e7020962-9603-52d3-bf17-ed609b65cecd ,
+        program:7ed7b856-dc58-580d-974f-1ef325582663 .
 
 condition:dc29433c-faf9-5600-9ec5-d58ecaba33de a eCH-0264:Condition ;
     schema:name "In Ställen für Hennen, Hähne, Junghennen, Junghähne und Küken für die Eierproduktion ist die Lichtstärke von 15 Lux auch dort erreicht, wo das Tageslicht wegen Stalleinrichtungen oder der Distanz zur Fensterfront stark reduziert ist."@de ;
@@ -319,14 +331,18 @@ condition:168e861c-e563-5cfe-9280-8bd18cbe0508 a eCH-0264:Condition ;
 condition:e5a41ca1-3685-5bdb-8baf-167387d2523c a eCH-0264:Condition ;
     schema:name "Die Öffnungen zur Weide haben mindestens die Masse der Öffnungen zum AKB."@de ;
     prov:wasDerivedFrom passage:01497e3e-389b-5a4c-b218-88f1cd58c67c ,
-        passage:7627d197-2454-59cf-a742-1ac352513b00 ;
-    eCH-0264:appliesTo program:e7020962-9603-52d3-bf17-ed609b65cecd .
+        passage:7627d197-2454-59cf-a742-1ac352513b00 ,
+        passage:448c670c-2abd-5aba-ad2d-c5dfac3aeeec ;
+    eCH-0264:appliesTo program:e7020962-9603-52d3-bf17-ed609b65cecd ,
+        program:7ed7b856-dc58-580d-974f-1ef325582663 .
 
 condition:496c1d10-e7ff-585f-a43b-3474939ff38f a eCH-0264:Condition ;
     schema:name "Auf der Weide stehen den Tieren Zufluchtsmöglichkeiten wie Bäume, Sträucher oder Unterstände zur Verfügung."@de ;
     prov:wasDerivedFrom passage:01497e3e-389b-5a4c-b218-88f1cd58c67c ,
-        passage:b48a55db-56bd-593a-9c92-e1a110ac6091 ;
-    eCH-0264:appliesTo program:e7020962-9603-52d3-bf17-ed609b65cecd .
+        passage:b48a55db-56bd-593a-9c92-e1a110ac6091 ,
+        passage:448c670c-2abd-5aba-ad2d-c5dfac3aeeec ;
+    eCH-0264:appliesTo program:e7020962-9603-52d3-bf17-ed609b65cecd ,
+        program:7ed7b856-dc58-580d-974f-1ef325582663 .
 
 condition:9d53792b-6b1b-57c6-a991-1e8d3fd3f064 a eCH-0264:Condition ;
     schema:name "Pro Tier der Pferdegattung auf der Weide stehen mindestens 8 Aren zur Verfügung."@de ;

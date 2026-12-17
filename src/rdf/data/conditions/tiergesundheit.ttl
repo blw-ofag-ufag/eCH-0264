@@ -79,7 +79,9 @@ condition:7df64e6c-7bd3-579b-ac2b-eba89b7be317 a eCH-0264:Condition ;
     schema:name "Jedes Klauentier ist einheitlich, eindeutig und dauerhaft gekennzeichnet, nach den Vorschriften des BLV."@de ;
     schema:description "Nach den technischen Vorschriften des BLV: Rinder, Bisons, Schafe und Ziegen mit zwei Ohrmarken (bei Schafen eine elektronisch), Schweine und Gehegewild mit einer Ohrmarke der Tierhaltung."@de ;
     prov:wasDerivedFrom passage:fa3b194d-39be-551c-b861-3fc9d2dcc146 ,
-        passage:e9c878d1-8929-5e34-accb-8f39efc919d4 .
+        passage:e9c878d1-8929-5e34-accb-8f39efc919d4 ,
+        passage:d7a7b183-33ab-55ba-8224-5dfed6726204 ,
+        passage:34d9e2f5-7b56-5e91-9f16-177d37f43942 .
 
 condition:c1ecfb86-acc1-5c77-8d21-e9c8d9578a43 a eCH-0264:Condition ;
     schema:name "Tiere der Rindergattung sind spätestens 20 Tage nach der Geburt gekennzeichnet."@de ;
@@ -125,7 +127,8 @@ condition:dccc37ab-f188-55e6-9c70-ef74f5541cc9 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:beffe1ee-09e8-5936-870d-d3d8b7e8f8fc ,
         passage:2e20cb0b-15a6-5a71-8673-7876c19b1881 ,
         passage:8aaf9718-c55c-5d3f-aeb6-0c194e911f4d ,
-        passage:dcd04d79-8ce9-57e8-bd52-f6948ae96b3e .
+        passage:dcd04d79-8ce9-57e8-bd52-f6948ae96b3e ,
+        passage:16b08bf4-9145-5fe0-b31b-d3181fc59a47 .
 
 condition:1965b787-51af-5619-8edc-7256ab108a6b a eCH-0264:Condition ;
     schema:name "Der Verlust von Ohrmarken bei Tieren der Rinder-, Schaf- und Ziegengattung, Büffeln und Bisons ist innert drei Arbeitstagen der Tierverkehrsdatenbank gemeldet."@de ;
@@ -135,13 +138,15 @@ condition:4812d34b-6d96-59c6-95a8-935501246dce a eCH-0264:Condition ;
     schema:name "Geburten von Tieren der Rinder-, Schaf- und Ziegengattung, Büffeln und Bisons sind innert 30 Tagen der Tierverkehrsdatenbank gemeldet."@de ;
     prov:wasDerivedFrom passage:3004f131-7744-52eb-aa5c-6a297c48f28e ,
         passage:2e20cb0b-15a6-5a71-8673-7876c19b1881 ,
-        passage:8aaf9718-c55c-5d3f-aeb6-0c194e911f4d .
+        passage:8aaf9718-c55c-5d3f-aeb6-0c194e911f4d ,
+        passage:16b08bf4-9145-5fe0-b31b-d3181fc59a47 .
 
 condition:43ab11c7-676a-58f1-aa18-4464bfc74015 a eCH-0264:Condition ;
     schema:name "Zugänge von Tieren der Schweinegattung sind innert drei Arbeitstagen der Tierverkehrsdatenbank gemeldet."@de ;
     prov:wasDerivedFrom passage:ad0f3d94-91a2-5a15-91ae-18a3f025d347 ,
         passage:96cbbefd-3d02-5f75-9d0b-80b858301564 ,
-        passage:dcd04d79-8ce9-57e8-bd52-f6948ae96b3e .
+        passage:dcd04d79-8ce9-57e8-bd52-f6948ae96b3e ,
+        passage:16b08bf4-9145-5fe0-b31b-d3181fc59a47 .
 
 condition:725a4cb6-d296-538c-8fe3-102ac3f05df8 a eCH-0264:Condition ;
     schema:name "Geburt, Verendung oder Euthanasie, Einfuhr, Ausfuhr, Eigentümerwechsel, Verstellen in eine andere Tierhaltung und Kastration eines Hengstes sind bei Equiden innert 30 Tagen der Tierverkehrsdatenbank gemeldet."@de ;
@@ -166,7 +171,8 @@ condition:c526d0f8-358c-5a25-a551-a78d8d42f27b a eCH-0264:Condition ;
     schema:description "Bei Rindern, Schafen und Ziegen gilt eine korrekte Tierliste in der TVD als Verzeichnis der Zu- und Abgänge."@de ;
     prov:wasDerivedFrom passage:465d0bdf-c473-54bd-b123-acad31c05ec2 ,
         passage:ae586c90-2c47-526c-82b4-f8ca4eae340d ,
-        passage:c0a1b833-eda1-5d4c-a024-ede595085b61 .
+        passage:c0a1b833-eda1-5d4c-a024-ede595085b61 ,
+        passage:2241419f-afb4-560f-9259-87bcf1e02cec .
 
 condition:38287675-8160-5019-a092-23664a7e3625 a eCH-0264:Condition ;
     schema:name "Die Daten über Klauentiere, die Bestandeskontrollen und die Begleitdokumente sind während drei Jahren schriftlich oder elektronisch aufbewahrt."@de ;
@@ -175,7 +181,8 @@ condition:38287675-8160-5019-a092-23664a7e3625 a eCH-0264:Condition ;
 condition:a6fdb8da-7935-5ec3-9f2a-2b04408601ad a eCH-0264:Condition ;
     schema:name "Für jedes Klauentier, das in eine andere Tierhaltung verbracht wird, ist ein Begleitdokument ausgestellt und eine Kopie davon aufbewahrt."@de ;
     schema:description "Ausnahme: Verstellen innerhalb der gleichen Gemeinde zur Sömmerung, Winterung oder zum Weidgang in Bestände der gleichen Tierhaltung mit gleicher Nummer."@de ;
-    prov:wasDerivedFrom passage:f65d567d-ef4d-53ab-96ca-e734e1dc9a9d .
+    prov:wasDerivedFrom passage:f65d567d-ef4d-53ab-96ca-e734e1dc9a9d ,
+        passage:b93289ae-a89d-59da-8f64-b3db927ab59a .
 
 condition:0813ba5a-4eec-5b0f-98d5-685079548b4b a eCH-0264:Condition ;
     schema:name "Das Begleitdokument enthält die Adresse und TVD- oder BUR-Nummer der Herkunftstierhaltung, die Tierart, die Identifikationsnummer (bei Rindern zusätzlich Alter und Geschlecht, bei Schweinen und Gehegewild die Anzahl Tiere), das Datum des Verbringens, die Adresse der Bestimmungstierhaltung und die unterschriebene Bestätigung, dass keine seuchenpolizeilichen Sperrmassnahmen bestehen."@de ;

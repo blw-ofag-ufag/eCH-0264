@@ -56,13 +56,15 @@ condition:f1553e6a-5645-5692-92ff-10433236ec05 a eCH-0264:Condition ;
 condition:221b5ebe-0891-5eef-8c2e-3ac9c00e9b55 a eCH-0264:Condition ;
     schema:name "Bei den Lagern für Pflanzenschutzmittel, Treibstoffe und Öle ist absorbierendes Material (z. B. Sägemehl, Ölbinder) vorhanden."@de ;
     prov:wasDerivedFrom passage:0aa82b05-d354-5092-a424-547f5bdc4502 ,
-        passage:cc28822b-0f92-5346-8683-177fa6d64ac4 .
+        passage:cc28822b-0f92-5346-8683-177fa6d64ac4 ,
+        passage:0d8c07f3-7ec0-56b3-a3ef-59b0d25f896f .
 
 condition:6b784081-1d35-5485-8c87-57680b7f6455 a eCH-0264:Condition ;
     schema:name "Treibstoffe, Motoren- und Hydrauliköle, Fette, Heizöl und AdBlue sind in einer Auffangwanne oder hinter einer baulichen Massnahme gelagert, die das Auslaufen verhindert, und aus der Auffangwanne tritt keine Flüssigkeit aus."@de ;
     schema:description "Nach der Vollzugspraxis gilt dies für Einzelgebinde über 20 Liter; die Auffangwanne fasst mindestens das Volumen des grössten Gebindes."@de ;
     prov:wasDerivedFrom passage:446cd8fd-2b2f-58cc-a75e-0f60ba1b3310 ,
-        passage:0aa82b05-d354-5092-a424-547f5bdc4502 .
+        passage:0aa82b05-d354-5092-a424-547f5bdc4502 ,
+        passage:9847648c-3fe7-51ab-b13b-a06c04a84c03 .
 
 condition:7914f350-00dc-5ccb-8e8d-5b002dae40ea a eCH-0264:Condition ;
     schema:name "Von Umschlagplätzen für Hofdünger, Silage und Dünger sowie von Gülleentnahmeplätzen kann kein Abwasser in Oberflächengewässer, Regenabwasserleitungen oder Sickerschächte gelangen."@de ;

@@ -31,7 +31,10 @@ condition:54bea9e1-0edf-5fbd-b4c8-3604ba1ca9f7 a eCH-0264:Condition ;
         passage:6eebee72-7c62-5f89-91c5-88df99b36a3d ,
         passage:0b8b0768-b1e4-5227-a7b8-1a5c8f7e7b45 ,
         passage:8648d0fe-6fa4-56e3-aa5a-150e1d7728e1 ,
-        passage:593ae00f-125e-58d9-94b5-1a40a9c57824 .
+        passage:593ae00f-125e-58d9-94b5-1a40a9c57824 ,
+        passage:5aae475a-654a-5d6c-aeb7-d83df0ea9d3c ,
+        passage:c60ebbaa-4a4e-5c0f-8208-fac059637483 ,
+        passage:692d8833-6e3e-558f-8805-3fa3d71250fd .
 
 condition:04ee52f3-4999-5da4-ae94-980fe24fde44 a eCH-0264:Condition ;
     schema:name "Jeder Eintrag im Behandlungsjournal enthält das Datum der ersten und der letzten Anwendung, die Kennzeichnung der behandelten Tiere oder Tiergruppe, die Indikation, den Handelsnamen und die Menge des Tierarzneimittels, die Absetzfristen, die Daten der Freigabe der gewonnenen Lebensmittel und den Namen der Person, die das Tierarzneimittel verschrieben, abgegeben oder verabreicht hat."@de ;
@@ -60,14 +63,19 @@ condition:828020d0-6148-58dc-a45d-a8841310e1d4 a eCH-0264:Condition ;
         passage:6eebee72-7c62-5f89-91c5-88df99b36a3d ,
         passage:0b8b0768-b1e4-5227-a7b8-1a5c8f7e7b45 ,
         passage:8648d0fe-6fa4-56e3-aa5a-150e1d7728e1 ,
-        passage:593ae00f-125e-58d9-94b5-1a40a9c57824 .
+        passage:593ae00f-125e-58d9-94b5-1a40a9c57824 ,
+        passage:5aae475a-654a-5d6c-aeb7-d83df0ea9d3c ,
+        passage:c60ebbaa-4a4e-5c0f-8208-fac059637483 ,
+        passage:23067169-7341-5363-bc20-83a855c9a7c1 .
 
 condition:29c933de-9626-56d8-af4b-e41ef788777d a eCH-0264:Condition ;
     schema:name "Das Behandlungsjournal und die Inventarliste sind während mindestens drei Jahren aufbewahrt."@de ;
     schema:description "Bei einem laufenden Verfahren bis zu dessen Abschluss."@de ;
     prov:wasDerivedFrom passage:cd451a9c-583c-5d25-a43b-e1f43e3183ce ,
         passage:1214499b-96eb-5fcb-8599-94518ab2e91e ,
-        passage:14d44064-cc38-5b25-b95c-442a6f0711b6 .
+        passage:14d44064-cc38-5b25-b95c-442a6f0711b6 ,
+        passage:23067169-7341-5363-bc20-83a855c9a7c1 ,
+        passage:692d8833-6e3e-558f-8805-3fa3d71250fd .
 
 condition:f8f7b86a-cdf1-5dcb-8966-571eac51cd5c a eCH-0264:Condition ;
     schema:name "Die Tierarzneimittel auf dem Betrieb sind hygienisch einwandfrei, sicher und geordnet aufbewahrt."@de ;
@@ -90,7 +98,9 @@ condition:e74bf9c4-cc1b-5253-9928-9910deeb5273 a eCH-0264:Condition ;
 condition:663518f7-5469-53bd-8927-b02da3518a4d a eCH-0264:Condition ;
     schema:name "Fleisch, Milch, Eier und Honig von behandelten Tieren werden erst nach Ablauf der Absetzfrist des eingesetzten Tierarzneimittels als Lebensmittel verwendet."@de ;
     schema:description "Milch aus der Absetzfrist darf an Nutztiere derselben Tierhaltung verfüttert werden; dies ist wie ein Arzneimitteleinsatz zu dokumentieren."@de ;
-    prov:wasDerivedFrom passage:a6c058da-ded6-5643-bebb-0eb2fadc78cb .
+    prov:wasDerivedFrom passage:a6c058da-ded6-5643-bebb-0eb2fadc78cb ,
+        passage:692d8833-6e3e-558f-8805-3fa3d71250fd ,
+        passage:75c92525-ddce-5882-b279-31779c349070 .
 
 condition:b5f7cc0d-8802-512a-9179-7cba7f4b4e53 a eCH-0264:Condition ;
     schema:name "Es werden keine Arzneimittel mit abgelaufenem Verfalldatum angewendet oder abgegeben."@de ;
@@ -206,7 +216,11 @@ condition:1015120c-9887-5a0e-979f-ef8f392ae732 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:31782dac-7ddf-5d57-8970-6b99544622de ,
         passage:713e5ce4-3e7a-53f6-9e6d-84713401ead3 ,
         passage:16cae209-f584-57aa-a3bd-1b48f01a0f5c ,
-        passage:e3703294-9687-5c77-a6e7-da872e6c6215 .
+        passage:e3703294-9687-5c77-a6e7-da872e6c6215 ,
+        passage:5aae475a-654a-5d6c-aeb7-d83df0ea9d3c ,
+        passage:523af548-a63e-5541-a567-3aa9fd705114 ,
+        passage:c60ebbaa-4a4e-5c0f-8208-fac059637483 ,
+        passage:36b459c8-b049-5d05-bbf6-d20d52a1fae6 .
 
 condition:ed2f1074-a5d6-55a1-a111-928bb072ed2e a eCH-0264:Condition ;
     schema:name "Für jede Nutztierart besteht höchstens eine TAM-Vereinbarung."@de ;
@@ -240,7 +254,8 @@ condition:7f2af540-7cf3-579c-b7eb-42ab69e74044 a eCH-0264:Condition ;
     schema:description "Bei Mastschweinen und Mastkälbern möglichst bei jeder Einstallung. Die kantonale Behörde kann zusätzliche Besuche vorschreiben."@de ;
     prov:wasDerivedFrom passage:713e5ce4-3e7a-53f6-9e6d-84713401ead3 ,
         passage:b919274b-fe54-5e89-80c6-d1bc66a2628e ,
-        passage:2d991936-3125-5231-8141-74b2cadb20d4 .
+        passage:2d991936-3125-5231-8141-74b2cadb20d4 ,
+        passage:36b459c8-b049-5d05-bbf6-d20d52a1fae6 .
 
 condition:8c7952ea-fc63-5ed8-9555-c94c7906d5a3 a eCH-0264:Condition ;
     schema:name "Über jeden Betriebsbesuch im Rahmen der TAM-Vereinbarung liegt ein Protokoll zur aktuellen Gesundheitssituation im Bestand, zu den seit dem letzten Besuch festgestellten Problemen, Behandlungen und Nachkontrollen, zu den Indikationen für Prophylaxe und Therapien sowie zu den Aufzeichnungen und der Ablage der Tierarzneimittel vor."@de ;
@@ -287,7 +302,8 @@ condition:a108077f-6f8d-5426-a464-1b1cf319319b a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:ad89b346-b004-50af-8d74-8b2aabed4613 ,
         passage:1f2ed453-d690-5d75-a809-f136fab1240a ,
         passage:924f1741-89c0-5632-8e41-eb9ab05c1bb3 ,
-        passage:9136b168-678e-5f05-b7ba-f98c6c6c9f9b .
+        passage:9136b168-678e-5f05-b7ba-f98c6c6c9f9b ,
+        passage:2868545b-7e3f-539b-b39e-39e498c73573 .
 
 condition:4bc284de-57db-596a-a587-cd54b461bb13 a eCH-0264:Condition ;
     schema:name "Auf Betrieben, die auf technischen Anlagen mehr als eine Tagesration Fütterungsarzneimittel für den eigenen Tierbestand herstellen, liegt eine Herstellungsbewilligung der Swissmedic vor."@de ;

@@ -31,7 +31,8 @@ condition:90d18e27-df17-5585-955a-50eb3668c02e a eCH-0264:Condition ;
     schema:name "Beim Hausgeflügel ist auf dem Stallboden eine Fläche von mindestens 20 Prozent der begehbaren Fläche mit geeigneter Einstreu bedeckt."@de ;
     schema:description "Geeignet ist Einstreu, die Scharren, Picken und Staubbaden ermöglicht (z. B. Hobelspäne, Strohmehlpellets, Langstroh, Strohhäcksel). Küken in Volierenhaltung brauchen in den ersten zwei Lebenswochen keinen Zugang zur Einstreu."@de ;
     prov:wasDerivedFrom passage:e30b6ad6-b1da-5265-b4e5-017969f97e9d ,
-        passage:ef405fe2-885f-554b-8c9a-159471448dc7 .
+        passage:ef405fe2-885f-554b-8c9a-159471448dc7 ,
+        passage:0d15c5e7-af4a-5993-a243-10ba370bb490 .
 
 condition:134cc9b2-0e9c-5d93-ba75-bd51ddca1f8f a eCH-0264:Condition ;
     schema:name "Die eingestreute Fläche steht dem Hausgeflügel während der ganzen Lichtphase zur Verfügung."@de ;
@@ -67,7 +68,8 @@ condition:49778f8e-85f4-5494-afb0-8f12e925ceeb a eCH-0264:Condition ;
     schema:name "Aufzucht-, Lege- und Elterntieren der Haushühner sowie Perlhühnern stehen dem Alter und Verhalten angepasste erhöhte Sitzgelegenheiten auf verschiedenen Höhen zur Verfügung."@de ;
     schema:description "Für Lege- und Elterntierküken ist der Zugang zu erhöhten Sitzgelegenheiten schon in den ersten zwei Lebenswochen gewährleistet."@de ;
     prov:wasDerivedFrom passage:4679567c-4706-5af7-81f7-0c390f330938 ,
-        passage:a5f1f51f-8e9a-5f8a-840c-03bfb5c18e23 .
+        passage:a5f1f51f-8e9a-5f8a-840c-03bfb5c18e23 ,
+        passage:0d15c5e7-af4a-5993-a243-10ba370bb490 .
 
 condition:3ce65f79-2951-526f-b18d-89469d89fdd9 a eCH-0264:Condition ;
     schema:name "Sitzstangen für Haushühner sind mindestens 50 cm über dem Stallboden angebracht, bei Zwergrassen mindestens 40 cm."@de ;
@@ -131,7 +133,8 @@ condition:57b7e73e-a66a-5301-9a64-2b249dcec7ba a eCH-0264:Condition ;
     schema:name "Räume für Hausgeflügel werden durch Tageslicht beleuchtet."@de ;
     schema:description "Wird in am 1. September 2008 bestehenden Räumen die Beleuchtungsstärke mit zumutbarem Aufwand nicht durch Tageslicht erreicht, sind zusätzlich künstliche Lichtquellen eingesetzt."@de ;
     prov:wasDerivedFrom passage:f31a3df9-88ea-59bb-acb9-1e5ead111e78 ,
-        passage:ff6662a0-6dc6-5a88-909d-cbe82066e9e5 .
+        passage:ff6662a0-6dc6-5a88-909d-cbe82066e9e5 ,
+        passage:882a6a50-b245-5ad9-b868-d2ee2d7fd296 .
 
 condition:f5914b2d-c828-560a-9f22-7c0489e4e7b5 a eCH-0264:Condition ;
     schema:name "Wird beim Hausgeflügel wegen Kannibalismus die Beleuchtungsstärke vorübergehend unter 5 Lux gesenkt oder auf Tageslicht verzichtet, ist dies der kantonalen Behörde gemeldet."@de ;
@@ -182,20 +185,33 @@ condition:13c80d2b-553d-52f4-934a-bb16f5e9c716 a eCH-0264:Condition ;
 
 condition:8744a03b-8dc7-5680-9b8d-96c96304a3e4 a eCH-0264:Condition ;
     schema:name "Kaninchen werden täglich mit grob strukturiertem Futter wie Heu oder Stroh versorgt."@de ;
-    prov:wasDerivedFrom passage:77bf6b70-6c67-5b64-9560-8348ab8bacdd .
+    prov:wasDerivedFrom passage:77bf6b70-6c67-5b64-9560-8348ab8bacdd ,
+        passage:6a89a6c9-ea72-5b3d-a833-bbdb36a397a5 ,
+        passage:1926e88d-6c5c-585a-9385-ad0a50ebfc7c ,
+        passage:63223fc3-b1fb-5f15-b9ec-7ddd5bfc3330 ,
+        passage:4dc4cd84-f2f6-586e-bdc0-ed513e691765 ,
+        passage:75339a2b-1e10-50e2-93ff-f25ecfa1cd2c .
 
 condition:0de73e06-bfab-590c-82e7-36dc54d74b87 a eCH-0264:Condition ;
     schema:name "Kaninchen haben ständig Objekte zum Benagen zur Verfügung."@de ;
-    prov:wasDerivedFrom passage:77bf6b70-6c67-5b64-9560-8348ab8bacdd .
+    prov:wasDerivedFrom passage:77bf6b70-6c67-5b64-9560-8348ab8bacdd ,
+        passage:5dec41af-6598-515f-815f-8fa7d0f886c5 ,
+        passage:6a89a6c9-ea72-5b3d-a833-bbdb36a397a5 ,
+        passage:1926e88d-6c5c-585a-9385-ad0a50ebfc7c ,
+        passage:63223fc3-b1fb-5f15-b9ec-7ddd5bfc3330 ,
+        passage:4dc4cd84-f2f6-586e-bdc0-ed513e691765 ,
+        passage:75339a2b-1e10-50e2-93ff-f25ecfa1cd2c .
 
 condition:45ffaed3-b106-5555-8a55-25c8196d9718 a eCH-0264:Condition ;
     schema:name "Junge Kaninchen werden in den ersten acht Lebenswochen nicht einzeln gehalten."@de ;
-    prov:wasDerivedFrom passage:902b39ec-3061-5187-a88c-5793af297e45 .
+    prov:wasDerivedFrom passage:902b39ec-3061-5187-a88c-5793af297e45 ,
+        passage:42f135fc-9f25-577f-bcc8-3ce707dafac4 .
 
 condition:811ecef3-4605-56a2-9a26-aabfd1f6dbc4 a eCH-0264:Condition ;
     schema:name "Kaninchen haben angemessene Sozialkontakte mit Artgenossen."@de ;
     schema:description "Bei einzeln gehaltenen Kaninchen besteht nach Vollzugspraxis zumindest Geruchs- und Hörkontakt zu anderen Kaninchen."@de ;
-    prov:wasDerivedFrom passage:c9b0420a-34de-5d63-80f6-0b8b5c3d4909 .
+    prov:wasDerivedFrom passage:c9b0420a-34de-5d63-80f6-0b8b5c3d4909 ,
+        passage:42f135fc-9f25-577f-bcc8-3ce707dafac4 .
 
 condition:1c9c0552-8ca2-5d1a-981d-9e2989dc514f a eCH-0264:Condition ;
     schema:name "Gehege für adulte Kaninchen ohne erhöhte Fläche weisen eine Grundfläche von mindestens 3400 cm² (Tiere bis 2,3 kg), 4800 cm² (2,3–3,5 kg), 7200 cm² (3,5–5,5 kg) beziehungsweise 9300 cm² (über 5,5 kg) auf."@de ;
@@ -236,28 +252,35 @@ condition:94bb79d3-0909-5714-be2f-7f17f757e14c a eCH-0264:Condition ;
 
 condition:af956c13-1138-5cd4-9631-d32a9f3a60af a eCH-0264:Condition ;
     schema:name "Säugende Zibben können sich von ihren Jungen in ein anderes Abteil oder auf eine erhöhte Fläche zurückziehen."@de ;
-    prov:wasDerivedFrom passage:2cd8eb66-61e1-5c0a-b6cc-51f1aadfe2dc .
+    prov:wasDerivedFrom passage:2cd8eb66-61e1-5c0a-b6cc-51f1aadfe2dc ,
+        passage:6a89a6c9-ea72-5b3d-a833-bbdb36a397a5 .
 
 condition:0f27dbc7-4245-55af-9af3-3d5d7331d881 a eCH-0264:Condition ;
     schema:name "Kaninchengehege sind mit einem abgedunkelten Bereich ausgestattet, in den sich die Tiere zurückziehen können."@de ;
     schema:description "Abgedunkelte Bereiche können z. B. durch eine erhöhte Fläche, eine oben abgeschlossene Struktur oder eine teilweise Abdeckung der Gitterfront entstehen. Ein Nest mit Nestlingen zählt nicht als Rückzugsbereich."@de ;
     prov:wasDerivedFrom passage:750146ae-590a-5940-a4e6-5fc4362a4710 ,
-        passage:8af16ec9-677d-5e50-946a-9364bee7f2a2 .
+        passage:8af16ec9-677d-5e50-946a-9364bee7f2a2 ,
+        passage:f1955073-70de-5e4b-9673-0124ebbeac80 .
 
 condition:245e9d6a-d056-53b2-9931-52c87cecde36 a eCH-0264:Condition ;
     schema:name "Bei Gruppen von mehr als fünf Kaninchen ist der Rückzugsbereich von mehreren Seiten zugänglich und bei Gruppen von mehr als zehn Kaninchen unterteilt."@de ;
     schema:description "Statt der Unterteilung können mindestens zwei Rückzugsbereiche vorhanden sein."@de ;
-    prov:wasDerivedFrom passage:86d836db-2bc0-5697-a527-6009f095f877 .
+    prov:wasDerivedFrom passage:86d836db-2bc0-5697-a527-6009f095f877 ,
+        passage:f1955073-70de-5e4b-9673-0124ebbeac80 .
 
 condition:7599b8a0-2f81-531e-92be-455be56f5c41 a eCH-0264:Condition ;
     schema:name "In Kaninchengehegen beträgt die Beleuchtungsstärke im Bereich der Fütterungs- und Tränkeeinrichtungen und im Zentrum des übrigen Aktivitätsbereichs mindestens 15 Lux."@de ;
     prov:wasDerivedFrom passage:8af16ec9-677d-5e50-946a-9364bee7f2a2 ,
-        passage:84aba92d-5eb6-5038-8ab0-f9e534c853b2 .
+        passage:84aba92d-5eb6-5038-8ab0-f9e534c853b2 ,
+        passage:1926e88d-6c5c-585a-9385-ad0a50ebfc7c ,
+        passage:63223fc3-b1fb-5f15-b9ec-7ddd5bfc3330 ,
+        passage:4dc4cd84-f2f6-586e-bdc0-ed513e691765 .
 
 condition:d87f93ff-a5eb-5706-b8ad-185d9f6ed5e3 a eCH-0264:Condition ;
     schema:name "Kaninchengehege ohne Einstreu werden nur in Räumen verwendet, in denen die Lufttemperatur im Tierbereich nicht unter 10 °C fällt und keine Zugluft auftritt."@de ;
     prov:wasDerivedFrom passage:3729c7fd-47e0-55da-8af4-587c93d728ff ,
-        passage:a79fba0b-4b0a-5f1d-af8d-26730b4b4629 .
+        passage:a79fba0b-4b0a-5f1d-af8d-26730b4b4629 ,
+        passage:dc941ffe-34fa-59ea-8eca-52abcacdc265 .
 
 condition:813c3aae-0e23-51be-b463-0b65e3c19049 a eCH-0264:Condition ;
     schema:name "In Tierhaltungen mit höchstens zehn Grossvieheinheiten, in denen mehr als 500 junge Kaninchen pro Jahr produziert werden, verfügt die für die Haltung und Betreuung verantwortliche Person über einen Sachkundenachweis."@de ;

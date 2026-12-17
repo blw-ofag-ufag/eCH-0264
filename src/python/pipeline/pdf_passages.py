@@ -46,7 +46,7 @@ BULLET = re.compile(r"^[■•▪●◦\-–—]\s+")
 NUMBERED = re.compile(r"^(\d{1,2}(?:\.\d{1,3}){0,4})\.?\s+(\S.*)$")      # «2.4.1 Heading» or «2.4. Heading»
 LETTER = re.compile(r"^([a-z])[.)]\s+(\S.*)$")                           # «a. text» or «a) text»
 PART = re.compile(r"^Teil\s+([IVX]+)\s*(?:[:–-]\s*(.*))?$")              # «Teil II: Pflanzenbau»
-ANNEX = re.compile(r"^Anhang\s+(\d{1,2})\s*[:–-]\s*(.*)$")                 # «Anhang 9: Sanktionsreglement»
+ANNEX = re.compile(r"^Anhang\s+(\d{1,2}[a-z]?)(?:\s*[:–-]\s*(.*))?$")       # «Anhang 9: Sanktionsreglement», «Anhang 2a»
 ROMAN = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5, "VI": 6, "VII": 7, "VIII": 8, "IX": 9, "X": 10}
 TOC_LINE = re.compile(r"(\.{4,}|…{2,})\s*\d{0,3}\s*$|\s{2,}\d{1,3}\s*$")
 FOOTER = re.compile(r"(Seite|Page)\s+\d+\s+(von|/|de)\s+\d+\s*$")
@@ -74,7 +74,16 @@ def pages_of(document, url):
     body = sizes.most_common(1)[0][0] if sizes else 0
     pages = []
     for found in chunks:
-        text = "".join(t for t, size in found if size >= 0.85 * body or not t.strip())
+        pieces = []
+        for t, size in found:
+            if size >= 0.85 * body or not t.strip():
+                pieces.append(t)
+            elif t.strip() in ("2", "3"):                 # superscript of m², m³ (smaller font)
+                last = next((i for i in range(len(pieces) - 1, -1, -1) if pieces[i].strip()), None)
+                if last is not None and re.search(r"(?<![A-Za-zÄÖÜäöü])[cdk]?m\s*$", pieces[last]):
+                    tail = pieces[last][len(pieces[last].rstrip()):]
+                    pieces[last] = pieces[last].rstrip() + ("²" if t.strip() == "2" else "³") + tail
+        text = "".join(pieces)
         pages.append([line.rstrip() for line in text.split("\n")])
     return pages
 
@@ -104,7 +113,8 @@ def strip_furniture(pages):
         for i, line in enumerate(lines):
             edge = i < 3 or i >= len(lines) - 3
             ends = re.search(r"(\d{1,3})\s*$", line)
-            if edge and (zone[norm(line)] >= limit or (ends and int(ends.group(1)) - number == offset and len(line) > 3)
+            repeated = zone[norm(line)] >= (limit if len(line.strip()) <= 80 else max(limit, len(pages) // 3))
+            if edge and (repeated or (ends and int(ends.group(1)) - number == offset and len(line) > 3)
                          or re.fullmatch(r"\s*(Seite|Page)?\s*\d+(\s*(von|/)\s*\d+)?\s*", line)):
                 continue
             keep.append(line.strip())
@@ -161,8 +171,71 @@ def drop_contents(pages):
         refs = [l for l in page if re.search(r"\s\d{1,3}$", l)]
         if number <= limit and page and (len(refs) >= 0.3 * len(page) or any(
                 re.fullmatch(r"(Inhaltsverzeichnis|Inhalt)", l.strip()) for l in page)):
-            page = [l for l in page if not re.search(r"\s\d{1,3}$", l) and not re.fullmatch(r"(Inhaltsverzeichnis|Inhalt)", l.strip())]
+            ref = lambda l: re.search(r"\s\d{1,3}$", l)
+            page = [l for i, l in enumerate(page) if not ref(l) and not re.fullmatch(r"(Inhaltsverzeichnis|Inhalt)", l.strip())
+                    and not (i + 1 < len(page) and ref(page[i + 1]) and (NUMBERED.match(l) or PART.match(l) or ANNEX.match(l)))]
+            # (the last condition: an entry that wraps onto a second line ending with the page number)
         out.append(page)
+    return out
+
+
+def normalise_number(line):
+    """«7. 2 .1 Haltung» -> «7.2.1 Haltung»: spaces inside a section number at the start of a line."""
+    m = re.match(r"^(\d{1,2}(?:\s*\.\s*\d{1,3}){1,4})(\s*\.)?(\s+)(?=\S)", line)
+    if m and re.search(r"\s", m.group(1)):
+        return re.sub(r"\s+", "", m.group(1)) + (m.group(2) or "").strip() + " " + line[m.end():]
+    return line
+
+
+ORPHAN = re.compile(r"^(\d{1,2}(?:\.\d{1,3}){0,4})\.?$")
+
+
+def attach_orphan_numbers(flat):
+    """Some PDFs set section numbers in a margin column: pypdf returns a run of bare numbers
+    («4.3», «4.3.1», «4.3.2») and the headings later as short lines. A run of at least two
+    numbers that follow each other (successor()) is paired, in order, with the next heading-like
+    lines before the next numbered line; numbers that find no heading stay text."""
+    # 1. a numbered heading that follows a bare number with the same number on the same or the next
+    #    page (table layouts print group headings at the end of the page) moves to the bare number
+    flat, first, used, drop = list(flat), {}, set(), set()
+    for i, (page, line) in enumerate(flat):
+        m = ORPHAN.match(line.strip())
+        if m:
+            first.setdefault(m.group(1), i)
+        m = NUMBERED.match(line)
+        if m and m.group(1) in first and first[m.group(1)] not in used and page - flat[first[m.group(1)]][0] <= 1:
+            j = first[m.group(1)]
+            flat[j] = (flat[j][0], f"{m.group(1)} {m.group(2).strip()}")
+            used.add(j); drop.add(i)
+    flat = [x for i, x in enumerate(flat) if i not in drop]
+
+    # 2. runs of bare numbers are paired with the following heading-like lines
+    out, i = [], 0
+    while i < len(flat):
+        run = []
+        j = i
+        while j < len(flat) and ORPHAN.match(flat[j][1].strip()):
+            number = [int(n) for n in ORPHAN.match(flat[j][1].strip()).group(1).split(".")]
+            if run and not successor(run[-1][1], number):
+                break
+            run.append((flat[j], number))
+            j += 1
+        if len(run) < 2 or not any("." in r[0][1] for r in run):
+            out.append(flat[i]); i += 1
+            continue
+        queue, k, rest = [r[0] for r in run], j, []
+        while k < len(flat) and queue and not NUMBERED.match(flat[k][1]) and not ORPHAN.match(flat[k][1].strip()):
+            page, line = flat[k]
+            heading_like = (len(line) <= 70 and line[:1].isupper() and not line.rstrip().endswith((".", ",", ";", ":"))
+                            and ":" not in line and not BULLET.match(line))
+            if heading_like:
+                rest.append((page, queue.pop(0)[1].strip().rstrip(".") + " " + line))
+            else:
+                rest.append((page, line))
+            k += 1
+        out.extend(queue)                               # numbers without heading stay text
+        out.extend(rest)
+        i = k
     return out
 
 
@@ -201,14 +274,18 @@ def sections(pages):
     decides which numbered lines are headings. A block of nearly empty sections is discarded as
     a table of contents."""
     flat = []
+    dots = re.compile(r"(\.{4,}|…{2,})\s*\d{0,3}\s*$")
     for n, page in enumerate(drop_contents(pages), 1):
-        for line in page:
-            if re.search(r"(\.{4,}|…{2,})\s*\d{0,3}\s*$", line) or (
-                    TOC_LINE.search(line) and (NUMBERED.match(line) or PART.match(line))):
-                continue                                # table of contents
+        for i, line in enumerate(page):
+            following = page[i + 1] if i + 1 < len(page) else ""
+            if dots.search(line) or (TOC_LINE.search(line) and (NUMBERED.match(line) or PART.match(line))) or (
+                    dots.search(following) and (NUMBERED.match(line) or PART.match(line) or ANNEX.match(line))):
+                continue                                # table of contents (entries may wrap onto a second line)
             if FOOTER.search(line) and len(line) < 140:
                 continue                                # footer «… Seite 2 von 8»
             flat.append((n, line))
+
+    flat = attach_orphan_numbers([(n, normalise_number(line)) for n, line in flat])
 
     # containers: «Teil II», «Anhang 9»; they only increase, running headers repeat them
     containers, rank = {}, {}
@@ -216,7 +293,9 @@ def sections(pages):
         m = PART.match(line) or ANNEX.match(line)
         if m and len(line) < 120 and not re.search(r"\d{2}\.\d{2}\.\d{4}|\s\d{1,3}$", line):
             kind = "Teil" if line.startswith("Teil") else "Anhang"
-            value = ROMAN.get(m.group(1), 0) if kind == "Teil" else int(m.group(1))
+            value = ROMAN.get(m.group(1), 0) if kind == "Teil" else (
+                int(re.match(r"\d+", m.group(1)).group(0)) + (ord(m.group(1)[-1]) - 96) / 100 if m.group(1)[-1].isalpha()
+                else int(m.group(1)))
             if value > rank.get(kind, 0):
                 rank[kind] = value
                 containers[at] = (f"{kind} {m.group(1)}", (m.group(2) or "").strip())
@@ -228,6 +307,8 @@ def sections(pages):
         for at in range(start, end):
             m = NUMBERED.match(flat[at][1])
             if m and at not in containers:
+                if "." not in m.group(1) and re.search(r"[a-zäöü]{2,}\.\s+[A-ZÄÖÜ]", m.group(2)):
+                    continue                            # «10 Aren gross sind. …»: a number in running text
                 candidates.append((at, [int(n) for n in m.group(1).split(".")]))
         headings.update(best_chain(candidates))
 
@@ -252,6 +333,8 @@ def sections(pages):
             rest = m.group(2).strip()
             label = ".".join(map(str, numbering))
             heading = rest if len(rest) <= 100 and not rest.endswith((".", ";", ",")) else ""
+            if re.fullmatch(r"\+{1,3}", rest):
+                heading = ""                            # level marker of a checkpoint («++»): part of the text
             prefix = (f"{container}/" if container else "") + (f"Block {block}/" if block > 1 else "")
             current = {"key": prefix + label, "label": label, "block": block,
                        "head": heading, "lines": [] if heading else [rest], "page": page_no}

@@ -97,8 +97,13 @@ def text_of(element):
         if tag == AKN + "table":
             parts.append("\n" + table_text(node) + "\n")
             return
+        if tag == AKN + "br":
+            parts.append("\n")                       # line break inside a paragraph or heading
+            return
         if bullet:
             parts.append("\n– ")
+        elif tag == AKN + "p" and parts:
+            parts.append("\n")                       # paragraphs without own eId (e.g. «1 … 2 …» in annexes)
         if node.text:
             parts.append(node.text)
         for child in node:
@@ -112,11 +117,33 @@ def text_of(element):
     return re.sub(r"\n{2,}", "\n", text).strip()
 
 
+def cell_text(cell):
+    """Text of a table cell without footnotes; paragraphs, list items and line breaks separated by « / »."""
+    parts = []
+
+    def walk(node, parent=None):
+        if node.tag == AKN + "authorialNote":
+            return
+        first_in_item = parent is not None and parent.tag == AKN + "item" and node.tag == AKN + "p"
+        if node.tag in (AKN + "p", AKN + "item", AKN + "br") and parts and not first_in_item:
+            parts.append(" / ")
+        if node.text:
+            parts.append(node.text)
+        for child in node:
+            walk(child, node)
+            if child.tail:
+                parts.append(child.tail)
+
+    walk(cell)
+    text = re.sub(r"\s+", " ", "".join(parts))
+    return re.sub(r"(\s*/\s*)+", " / ", text).strip(" /")
+
+
 def table_text(table):
     """A table row by row: «cell | cell»."""
     rows = []
     for row in table.iter(AKN + "tr"):
-        cells = [re.sub(r"\s+", " ", "".join(cell.itertext())).strip() for cell in row]
+        cells = [cell_text(cell) for cell in row]
         rows.append(" | ".join(c for c in cells if c))
     return "\n".join(r for r in rows if r)
 
@@ -149,11 +176,12 @@ def is_container(part, first):
     return part.split("_")[0] in ("tit", "chap", "sec", "disp") or (first and re.fullmatch(r"lvl_[IVX]+(_[a-z]+)?", part))
 
 
-def segments(key, numbers=None):
+def segments(key, numbers=None, paras=None):
     """Splits a key into citable levels: [(level, number), ...]. Containers are left out.
 
     numbers maps keys of numbered levels to the number printed in the XML (e.g. «3.1a»);
-    the eId alone is ambiguous (lbl_31_a may be «3.1a» or «31a»)."""
+    the eId alone is ambiguous (lbl_31_a may be «3.1a» or «31a»). paras maps keys of list items to the
+    paragraph number printed in the list introduction (annex paragraphs without own eId)."""
     out, parts = [], key.split("/")
     for i, part in enumerate(parts):
         tokens = part.split("_")
@@ -171,6 +199,9 @@ def segments(key, numbers=None):
         elif head == "part" or re.fullmatch(r"(lvl|lbl)_[A-Z]+", part):
             out.append(("let", tokens[1]))
         elif head == "lbl" and tokens[1].isalpha():
+            para = (paras or {}).get("/".join(parts[:i + 1]))
+            if para and not any(level == "para" for level, _ in out):
+                out.append(("para", para))             # «Ziff. 2.1 Abs. 2 Bst. a»
             out.append(("let", joined(tokens[1:], False)))
         elif head in ("lvl", "lbl"):
             number = (numbers or {}).get("/".join(parts[:i + 1])) or joined(tokens[1:], True)
@@ -186,11 +217,46 @@ def printed_number(element):
     return num if re.fullmatch(r"\d+[a-z]*(\.\d+[a-z]*)*", num) else None
 
 
-def citation(key, abbr, lang, numbers=None):
+def citation(key, abbr, lang, numbers=None, paras=None):
     """Citation, e.g. «Art. 71g Abs. 1 Bst. a DZV»."""
     labels = [ANNEX_UNNUMBERED[lang] if level == "annex" and not n else LABELS[level][lang].format(n)
-              for level, n in segments(key, numbers)]
+              for level, n in segments(key, numbers, paras)]
     return SEPARATOR[lang].join(labels) + " " + abbr[lang] if labels else ""
+
+
+def table_blocks(tree):
+    """Keys of the blocks of table annexes: {(component, block): "annex_2/tab_5" or "annex_2/tab_5/blk_2"}.
+
+    Fedlex publishes the tables of a numbered annex as unnumbered annex components (eId annex_u1/…),
+    each with one or more blocks (lvl_u1, lvl_u2). The blocks of a component form one table, except
+    a last block whose heading equals the heading of the next component: Fedlex sometimes appends
+    the notes of a table to the preceding component, so this block starts the next table."""
+    order, annex, component = [], None, 0
+    for element in tree.iter():
+        eid = element.get("eId") or ""
+        if re.match(r"annex_\d+(/|$)", eid):
+            annex = eid.split("/")[0]
+        match = re.fullmatch(r"annex_u\d+/(lvl_u\d+)", eid)
+        if match and annex:
+            component += match.group(1) == "lvl_u1"
+            heading = element.find(AKN + "heading")
+            order.append((annex, component, match.group(1), " ".join(text_of(heading).split()) if heading is not None else ""))
+    keys, count, part, forward = {}, {}, 0, False
+    for i, (annex, component, block, heading) in enumerate(order):
+        nxt = order[i + 1] if i + 1 < len(order) else None
+        if block == "lvl_u1" and not forward:
+            count[annex] = count.get(annex, 0) + 1
+            part = 1
+        elif block != "lvl_u1" and nxt and nxt[2] == "lvl_u1" and nxt[0] == annex and heading and heading == nxt[3]:
+            count[annex] = count.get(annex, 0) + 1     # notes that belong to the next table
+            part, forward = 1, True
+            keys[(component, block)] = f"{annex}/tab_{count[annex]}"
+            continue
+        else:
+            part += 1
+        forward = False
+        keys[(component, block)] = f"{annex}/tab_{count[annex]}" + (f"/blk_{part}" if part > 1 else "")
+    return keys
 
 
 def canonical(eid):
@@ -216,7 +282,15 @@ def add_version(graph, version, abbr):
                 if e.get("eId"):
                     index[lang].setdefault(e.get("eId"), []).append(e)
     occurrence = {}                                    # eId -> number of times seen in the German tree
-    annex, table_count = None, {}                      # last numbered annex; tables per annex
+    paras, list_para = {}, {}                          # item key -> paragraph number; item element -> number
+    for block in trees["de"].iter(AKN + "blockList"):
+        intro = block.find(AKN + "listIntroduction")
+        sup = intro.find(AKN + "sup") if intro is not None else None
+        if sup is not None and not (intro.text or "").strip() and (sup.text or "").strip().isdigit():
+            for item in block.findall(AKN + "item"):
+                list_para[item] = sup.text.strip()
+    annex = None                                       # last numbered annex
+    blocks, component = table_blocks(trees["de"]), 0  # table blocks: (component, block) -> key
     parent_of = {child: parent for parent in trees["de"].iter() for child in parent}
     key_of, keys, last_numbered, position = {}, set(), {}, 0
     numbers = {}                                       # key -> number as printed in the XML
@@ -255,21 +329,29 @@ def add_version(graph, version, abbr):
         head, _, rest = key.partition("/")
         if head.startswith("annex_u") and annex:
             # Fedlex publishes the tables of a numbered annex as separate unnumbered annexes,
-            # all with the eId annex_u1/…: number them as tables of the preceding annex
-            if not rest:
-                table_count[annex] = table_count.get(annex, 0) + 1
-            key = f"{annex}/tab_{table_count.get(annex, 1)}" + (f"/{rest}" if rest else "")
+            # all with the eId annex_u1/…; see table_blocks()
+            match = re.match(r"lvl_u\d+", rest)
+            block = match.group(0) if match else "lvl_u1"
+            sub = rest[len(block):].lstrip("/") if match else rest
+            if block == "lvl_u1" and not sub:
+                component += 1
+            key = blocks.get((component, block), f"{annex}/tab_0") + (f"/{sub}" if sub else "")
         upper, _, last = key.rpartition("/")
         if re.fullmatch(r"lbl_[a-z]", last) and upper in last_numbered and re.search(r"/lvl_\d+$", upper):
             key = last_numbered[upper] + "/" + last    # letters that Fedlex put into a separate list
         elif re.fullmatch(r"lbl_\d+(_\d+)*", last):
             last_numbered[upper] = key
+        if key in keys and re.fullmatch(r"lbl_[a-z]+", last) and upper in last_numbered \
+                and f"{last_numbered[upper]}/{last}" not in keys:
+            key = f"{last_numbered[upper]}/{last}"     # letters of a later list belong to the last numbered item
         if key in keys:
             key = eid                                  # collision after simplification: keep the full eId
             if key in keys:
                 continue
         keys.add(key)
         key_of[element] = key
+        if element in list_para:
+            paras[key] = list_para[element]
         if re.fullmatch(r"(lvl|lbl)_\d+(_[0-9a-z]+)*", key.rsplit("/", 1)[-1]) and printed_number(element):
             numbers[key] = printed_number(element)
 
@@ -300,17 +382,18 @@ def add_version(graph, version, abbr):
             if container:
                 num = num_text(found) if found is not None else ""
                 if not num and found is not None and found.find(AKN + "heading") is not None:
-                    num = text_of(found.find(AKN + "heading"))   # e.g. transitional provisions without number
+                    num = " ".join(text_of(found.find(AKN + "heading")).split())   # e.g. transitional provisions without number
                 label = f"{num} {abbr[lang]}" if num else ""
             else:
-                label = citation(key, abbr, lang, numbers)
+                label = citation(key, abbr, lang, numbers, paras)
             if label:
                 graph.add((node, SCHEMA.name, Literal(label, lang=lang)))
             if found is None:
                 continue
             heading = found.find(AKN + "heading")
-            if heading is not None and text_of(heading):
-                graph.add((node, SCHEMA.headline, Literal(text_of(heading), lang=lang)))
+            headline = " ".join(text_of(heading).split()) if heading is not None else ""
+            if headline:                               # line breaks in headings become spaces
+                graph.add((node, SCHEMA.headline, Literal(headline, lang=lang)))
             if container:
                 continue                               # titles, chapters and sections only carry a headline
             text = text_of(found)                      # headed levels: own text below the heading, if any

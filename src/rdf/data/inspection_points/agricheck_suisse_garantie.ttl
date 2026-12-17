@@ -1,0 +1,1352 @@
+# ==============================================================================
+# CHECKLIST: AGRICHECK SUISSE GARANTIE
+# ==============================================================================
+#
+# Inspection points as published on Agricheck/LINDAS (graph
+# https://lindas.admin.ch/foag/inspections), with the hierarchy of Agricheck
+# groups as checklists (schema:isPartOf). IRIs: UUIDv5 of
+# checklist/agricheck/<key> and inspection-point/agricheck/<key>.
+#
+# Links to conditions (eCH-0264:checks) are added by hand.
+
+@prefix checklist:       <https://agriculture.ld.admin.ch/inspections/checklist/> .
+@prefix condition:       <https://agriculture.ld.admin.ch/inspections/condition/> .
+@prefix document:        <https://agriculture.ld.admin.ch/inspections/document/> .
+@prefix inspectionpoint: <https://agriculture.ld.admin.ch/inspections/inspection-point/> .
+@prefix organization:    <https://agriculture.ld.admin.ch/inspections/organization/> .
+@prefix program:         <https://agriculture.ld.admin.ch/inspections/program/> .
+@prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
+@prefix schema:          <http://schema.org/> .
+
+checklist:6b7cc638-3ded-5a2b-8b06-149c27862881 a eCH-0264:Checklist ;
+    schema:name "Suisse Garantie"@de,
+        "Suisse Garantie"@fr,
+        "Suisse Garantie"@it ;
+    schema:description "<p> Die Kontrollpunkte für Suisse Garantie basieren auf den Anforderungen anerkannter Qualitätssicherungsprogramme der jeweiligen landwirtschaftlichen Branchen. <ul> <li>Milch: Es gibt keine spezifischen Kontrollpunkte für Landwirtschaftsbetriebe; es wird auf anerkannte QS-Programme und die ÖLN-Kontrollen des Bundes abgestellt.</li> <li>Fleisch: Es gelten die Kontrollpunkte von QM-Schweizer Fleisch.</li> <li>Früchte, Gemüse, Kartoffeln: Die Kontrollpunkte werden zusammen mit SwissGAP in einer Checkliste geführt. Diese unterliegt Anpassungen und ist nicht final. Die Anforderungen sind nicht alle gleichwertig; es wird zwischen kritischen (100% Erfüllung) und nicht-kritischen (95% Erfüllung) Punkten unterschieden. Zudem gelten nicht alle Punkte für jeden Betrieb, da zwischen Produktion und Vermarktung differenziert wird.</li> </ul> Für eine betriebsindividuelle und administrativ vereinfachte Checkliste wird dringend empfohlen, das Portal agrosolution.ch zu nutzen. </p>"@de,
+        "<p> Les points de contrôle pour Suisse Garantie se basent sur les exigences des programmes d'assurance qualité reconnus des branches agricoles respectives. <ul> <li>Lait: Il n'existe pas de points de contrôle spécifiques pour les exploitations agricoles; on se base sur des programmes de QS reconnus et sur les contrôles PER de la Confédération.</li> <li>Viande: Les points de contrôle de QM-Viande Suisse s'appliquent.</li> <li>Fruits, légumes, pommes de terre: Les points de contrôle sont gérés dans une check-liste commune avec SwissGAP. Celle-ci est sujette à des adaptations et n'est pas définitive. Les exigences ne sont pas toutes équivalentes; une distinction est faite entre les points critiques (100% de conformité) et non critiques (95% de conformité). De plus, tous les points ne s'appliquent pas à chaque exploitation, car une différenciation est faite entre la production et la commercialisation.</li> </ul> Pour une check-liste individualisée et administrativement simplifiée, il est vivement recommandé d'utiliser le portail agrosolution.ch. </p>"@fr,
+        "<p> I punti di controllo per Suisse Garantie si basano sui requisiti dei programmi di garanzia della qualità riconosciuti dei rispettivi settori agricoli. <ul> <li>Latte: Non esistono punti di controllo specifici per le aziende agricole; ci si basa su programmi di GQ riconosciuti e sui controlli della Confederazione relativi alla PER.</li> <li>Carne: Si applicano i punti di controllo di QM-Carne Svizzera.</li> <li>Frutta, verdura, patate: I punti di controllo sono gestiti in una lista di controllo insieme a SwissGAP. Questa è soggetta a modifiche e non è definitiva. I requisiti non sono tutti equivalenti; si distingue tra punti critici (soddisfazione al 100%) e non critici (soddisfazione al 95%). Inoltre, non tutti i punti si applicano a ogni azienda, poiché si distingue tra produzione e commercializzazione.</li> </ul> Per una lista di controllo personalizzata e semplificata dal punto di vista amministrativo, si raccomanda vivamente di utilizzare il portale agrosolution.ch. </p>"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "B3A2CF324826FC66839483546480AE23"
+    ] ;
+    schema:position 29 ;
+    schema:publisher organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
+    schema:isBasedOn document:6c7daa0a-870f-5115-9fd6-80923ce68b8c ;
+    eCH-0264:appliesTo program:d55375bb-e0e9-5832-b083-59e7c32c14b7 .
+
+checklist:01f03dec-8c2e-55d2-907c-e38231af806b a eCH-0264:Checklist ;
+    schema:name "Eier (nur Produktion)"@de,
+        "Œufs (production uniquement)"@fr,
+        "Uova (solo produzione)"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "B3A2CF324826FC66839483546480AE26"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:6b7cc638-3ded-5a2b-8b06-149c27862881 ;
+    eCH-0264:appliesTo program:a6a7b0b8-c25a-59fb-a95b-b2fbda5fe16c .
+
+inspectionpoint:2fec97f0-d6f9-57e9-acc0-1ec3e5b4d377 a eCH-0264:InspectionPoint ;
+    schema:name "Anforderungen ÖLN"@de,
+        "Exigences PER"@fr ;
+    schema:description "Der Betrieb erfüllt die ÖLN-Anforderungen (Mängel über Toleranz notieren)"@de,
+        "L’exploitation respecte les exigences PER. (En cas de non-respect hors tolérance noter la/les raison(s))"@fr ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "B3A2CF324826FC66839483546480AB01"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:01f03dec-8c2e-55d2-907c-e38231af806b ;
+    eCH-0264:checks condition:f8fcdae1-04a3-502e-9b59-1198b70149ba .
+
+inspectionpoint:7b9f16e2-6f7c-5f0c-a261-28af391137ba a eCH-0264:InspectionPoint ;
+    schema:name "Aussenklimabereich"@de,
+        "Aire à clima"@fr ;
+    schema:description "Aussenklimabereich vorhanden"@de,
+        "Une aire à climat extérieur est disponible"@fr ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "B3A2CF324826FC66839483546480AB05"
+    ] ;
+    schema:position 2 ;
+    schema:isPartOf checklist:01f03dec-8c2e-55d2-907c-e38231af806b ;
+    eCH-0264:checks condition:72772add-040b-52d8-a031-b5b97ea5083d .
+
+inspectionpoint:3d04c3d2-3463-56cc-9199-8241f99811f8 a eCH-0264:InspectionPoint ;
+    schema:name "Gentechfreies Futter"@de,
+        "Aliments sans OGM"@fr ;
+    schema:description "Kein Einsatz von gentechnisch veränderten Futtermitteln (gemäss Art. 66 FMV)"@de,
+        "Pas d’utilisation d’aliments contenant des OGM (selon l’art. 66 de l’OSALA)"@fr ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "B3A2CF324826FC66839483546480AB03"
+    ] ;
+    schema:position 3 ;
+    schema:isPartOf checklist:01f03dec-8c2e-55d2-907c-e38231af806b ;
+    eCH-0264:checks condition:ffb1bfe7-776c-5404-881c-a9d879c90793 .
+
+inspectionpoint:f8d5fd7d-af50-5a1c-bf37-ed1243e9cc45 a eCH-0264:InspectionPoint ;
+    schema:name "Schweizer Futter"@de,
+        "Aliments suisses"@fr ;
+    schema:description "Der Mischfutterlieferant ist anerkannt und das Futter wird in der Schweiz gemischt"@de,
+        "Le fournisseur d’aliment est reconnu et l’aliment est mélangé en Suisse."@fr ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "B3A2CF324826FC66839483546480AB04"
+    ] ;
+    schema:position 4 ;
+    schema:isPartOf checklist:01f03dec-8c2e-55d2-907c-e38231af806b ;
+    eCH-0264:checks condition:187337bf-ed11-568a-af21-cb2d179d7082 .
+
+inspectionpoint:ba174488-ca64-582e-a872-7b67aa0ed79e a eCH-0264:InspectionPoint ;
+    schema:name "Schweizer Herkunft"@de,
+        "Origine Suisse"@fr ;
+    schema:description "Alle Lege- und Aufzuchthennen auf dem Betrieb sind in der Schweiz geschlüpft und ihre Elterntiere in der Schweiz gehalten worden"@de,
+        "Toutes les poules pondeuses et d’élevage de l’exploitation sont nés en Suisse et leurs parents ont été élevés en Suisse."@fr ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "B3A2CF324826FC66839483546480AB02"
+    ] ;
+    schema:position 5 ;
+    schema:isPartOf checklist:01f03dec-8c2e-55d2-907c-e38231af806b ;
+    eCH-0264:checks condition:32fb8c4f-2d78-5918-9cbc-85aca26feb73 ,
+        condition:310ac50f-6e0a-5d8b-8f21-3f327ace5097 .
+
+inspectionpoint:e7a36828-7e6a-5741-880e-b57c0f61c656 a eCH-0264:InspectionPoint ;
+    schema:name "Sektorielle Erfüllung"@de,
+        "Rempli pour tout le secteur"@fr ;
+    schema:description "Alle Hennen auf dem Betrieb erfüllen die Suisse Garantie Bedingungen"@de,
+        "Toutes les poules de l’exploitation remplissent les exigences Suisse Garantie"@fr ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "B3A2CF324826FC66839483546480AB06"
+    ] ;
+    schema:position 6 ;
+    schema:isPartOf checklist:01f03dec-8c2e-55d2-907c-e38231af806b ;
+    eCH-0264:checks condition:4829e69a-a800-5474-a56a-302ea745113d .
+
+checklist:ee67c734-a7df-5df1-a0a3-360d1e537e91 a eCH-0264:Checklist ;
+    schema:name "Gemüse, Kartoffel, Obst"@de,
+        "Légumes, pommes de terre, fruits"@fr,
+        "Verdura, patate, frutta"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "B3A2CF324826FC66839483546480AE24"
+    ] ;
+    schema:position 2 ;
+    schema:isPartOf checklist:6b7cc638-3ded-5a2b-8b06-149c27862881 ;
+    eCH-0264:appliesTo program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .
+
+checklist:66f959fe-1cfa-5bf7-998b-544286e4f44d a eCH-0264:Checklist ;
+    schema:name "Grundanforderungen"@de,
+        "Exigences de base"@fr,
+        "Esigenze di base"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "1.0.0"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "EB939084ED998FB464F30A7A2735991F"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:ee67c734-a7df-5df1-a0a3-360d1e537e91 .
+
+checklist:c1cf24fc-d4d0-51c1-ad05-9bee06d55c2d a eCH-0264:Checklist ;
+    schema:name "Sektorielle Umsetzung pro Betriebszweig"@de,
+        "Application sectorielle par secteur d'exploitation"@fr,
+        "Applicazione settoriale per ramo aziendale"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "1.2.0"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "98D0553119E90C54B19267F47781E580"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:66f959fe-1cfa-5bf7-998b-544286e4f44d .
+
+inspectionpoint:e5e79325-9b67-559c-be65-5dd5088cb2c3 a eCH-0264:InspectionPoint ;
+    schema:name "Die Anforderungen an den Betriebszweig Obst- und Beerenbau, den Betriebszweig Gemüsebau, bzw. Kartoffelbau müssen im einzelnen Betriebszweig bei ALLEN Kulturen (auch im geschützten Anbau und bei Kulturen zur Direktvermarktung) eingehalten werden. Ausnahme: Flächen zur Selbstversorgung (z.B. Hausgärten)."@de,
+        "Les exigences relatives aux secteurs des fruits, légumes et pommes de terre doivent être respectées pour chaque secteur dans TOUTES les cultures (y compris les cultures sous abris et les cultures destinées à la vente directe). Exception: cultures destinées à l’autoapprovisionnement (jardins familiaux, p. ex.)."@fr,
+        "I requisiti per il ramo aziendale frutticoltura e bacche, orticoltura, (comprese le patate) devono essere rispettati in ogni ramo aziendale per TUTTE le colture (anche per le colture protette e quelle destinate alla vendita diretta). Eccezione: superfici destinate all’autoapprovvigionamento (p. es. orti famigliari)."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "1.2.1"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "4AD23DEA59C569BF9057C23919D29A79"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:c1cf24fc-d4d0-51c1-ad05-9bee06d55c2d .
+
+checklist:45d5da55-584d-52c8-9468-65be97463f52 a eCH-0264:Checklist ;
+    schema:name "Flächen in Grenzzonen / Überbetriebliche Zusammenarbeit"@de,
+        "Surfaces en zones frontalières / Collaboration entre exploitations"@fr,
+        "Superfici nelle zone di confine / Collaborazione interaziendale"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "1.3.0"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "A496B9FBC7B765EF89303CF2A4C14F4A"
+    ] ;
+    schema:position 2 ;
+    schema:isPartOf checklist:66f959fe-1cfa-5bf7-998b-544286e4f44d .
+
+inspectionpoint:a2ec9a3e-a6d1-51d2-8141-59c3532fb90c a eCH-0264:InspectionPoint ;
+    schema:name "Schweizerische Herkunft: alle Anbauflächen sind in der Schweiz, im Fürstentum Liechtenstein, der Freizone Genf, Büsingen, oder auf Flächen in der Grenzzone, welche mindestens seit dem 1. Januar 2014 ununterbrochen von Schweizer Betrieben bewirtschaftet werden."@de,
+        "Origine suisse: toutes les surfaces cultivées doivent se situer en Suisse, dans la Principauté du Liechtenstein, la zone franche genevoise, Büsingen ou les surfaces en zones frontalières qui sont exploitées sans interruption par des exploitations suisses depuis le 1er janvier 2014 au moins."@fr,
+        "Origine svizzera: tutte le superfici coltivate si trovano in Svizzera, nel Principato del Liechtenstein, nella zona franca di Ginevra, a Büsingen oppure su superfici situate nella zona di confine che sono coltivate ininterrottamente da aziende svizzere almeno dal 1° gennaio 2014."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "1.3.1"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "FB6BFF5FDDEF27B3B8D9561D012B5969"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:45d5da55-584d-52c8-9468-65be97463f52 ;
+    eCH-0264:checks condition:2ad2b846-a0a8-5dd0-8cca-e52c2d296837 .
+
+inspectionpoint:0d5de8d4-89d4-556a-9344-4189716279a2 a eCH-0264:InspectionPoint ;
+    schema:name "Flächenabtausch ist nur unter Betrieben zugelassen, die sich für den ökologischen Leistungsnachweis angemeldet haben. Haben Betriebe Flächen ausgetauscht, sind diese Flächen nach Bewirtschaftung zu deklarieren (nicht nach Eigentum oder Pacht)."@de,
+        "L’échange de surfaces n’est admis qu’entre des exploitations qui se sont annoncées pour les prestations écologiques requises (PER). Les surfaces échangées doivent être déclarées selon leur utilisation (pas selon la propriété ou le bail à ferme)."@fr,
+        "Lo scambio di superfici è ammesso solo tra aziende che hanno aderito alla Prova che le esigenze ecologiche sono rispettate (PER). Nel caso di scambio di superfici, queste devono essere dichiarate in base alla gestione aziendale (e non in base alla proprietà o all’affitto)."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "1.3.2"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "F8E592488523F8B90DF405F34537C57E"
+    ] ;
+    schema:position 2 ;
+    schema:isPartOf checklist:45d5da55-584d-52c8-9468-65be97463f52 ;
+    eCH-0264:checks condition:f1d4a4e7-84c4-5a35-b7b7-3e9192c94ad9 .
+
+checklist:66c8ff1f-807a-53fd-ac53-b218d3d394ac a eCH-0264:Checklist ;
+    schema:name "Allgemeine Aufzeichnungen / Selbstkontrolle"@de,
+        "Enregistrements généraux / Auto-contrôle"@fr,
+        "Registrazioni generali / Autocontrollo"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "1.4.0"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "ED29FA23C8F91EFE661AC83E44A38BE7"
+    ] ;
+    schema:position 3 ;
+    schema:isPartOf checklist:66f959fe-1cfa-5bf7-998b-544286e4f44d .
+
+inspectionpoint:67920fe8-0a76-5525-a6ae-9d7a2b78a592 a eCH-0264:InspectionPoint ;
+    schema:name "Sämtliche Aufzeichnungen sind zugänglich und mindestens 5 Jahre aufbewahrt. Elektronische Aufzeichnungen sind zugelassen. Neueinsteiger müssen über vollständige Aufzeichnungen von mind. 3 Monaten vor der ersten Kontrolle verfügen."@de,
+        "Tous les enregistrements sont disponibles et sont conservés durant au moins 5 ans. Les documents électroniques sont autorisés. Les nouvelles exploitations doivent pouvoir présenter des enregistrements complets datant d'au moins 3 mois avant le premier contrôle."@fr,
+        "Tutte le registrazioni devono essere accessibili e conservate per almeno 5 anni. Sono ammesse anche le registrazioni in formato elettronico. Le nuove aziende devono disporre di registrazioni complete di almeno 3 mesi prima del primo controllo."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "1.4.1"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "25BEA01E6E0EA77F9153CEABC76FA6E9"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:66c8ff1f-807a-53fd-ac53-b218d3d394ac .
+
+inspectionpoint:3035221c-4541-5fb0-8550-2eebecc50512 a eCH-0264:InspectionPoint ;
+    schema:name "Sämtliche Aufzeichnungen müssen laufend, aber spätestens bis 1 Woche nach Ausführung einer Arbeit nachgeführt sein."@de,
+        "Tous les enregistrements doivent se faire au fur et à mesure, mais au plus tard 1 semaine après l’exécution du travail."@fr,
+        "Tutte le registrazioni devono essere aggiornate continuamente, al più tardi entro una settimana dall’esecuzione di un’attività."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "1.4.2"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "2B55392FA7E09E93BC9E5A929F9BF339"
+    ] ;
+    schema:position 2 ;
+    schema:isPartOf checklist:66c8ff1f-807a-53fd-ac53-b218d3d394ac ;
+    eCH-0264:checks condition:e49723a3-e3be-5ed5-8a99-9aca12f47b18 .
+
+inspectionpoint:22a599d7-3b2e-522a-9c54-d2fee9b50cf9 a eCH-0264:InspectionPoint ;
+    schema:name "Jede Parzelle (Freiland und geschützter Anbau, inkl. Kurzpacht, ...) ist eindeutig identifizierbar. Dies kann z.B. erfolgen durch Parzellenplan oder Beschilderung."@de,
+        "Chaque parcelle (en plein champ et sous abri, y c. fermage de courte durée, ...) est clairement identifiable. Cela peut se faire par exemple au moyen d'un plan de parcelle ou d'une signalisation."@fr,
+        "Ogni parcella (coltivazione in pieno campo e protetta, inclusi affitti di breve durata, ...) deve essere chiaramente identificabile. Ciò può avvenire, ad esempio, tramite una piantina aziendale o cartelli identificativi."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "1.4.3"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "E902F71E6C68685EA282D9999E63B8C9"
+    ] ;
+    schema:position 3 ;
+    schema:isPartOf checklist:66c8ff1f-807a-53fd-ac53-b218d3d394ac ;
+    eCH-0264:checks condition:71d5e949-795b-535b-9926-f5838a7c4f3a .
+
+inspectionpoint:78f66018-81ba-5c3b-a6c9-d1aafbac1c6d a eCH-0264:InspectionPoint ;
+    schema:name "Aufzeichnungen über die Erntemengen bei Ackerkulturen."@de,
+        "Enregistrements concernant la quantité récoltée pour les grandes cultures."@fr,
+        "Registrazioni delle quantità raccolte per le colture estensive."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "1.4.4"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "5D3783E0D6CAAB3F7C0A1C0D4571ADED"
+    ] ;
+    schema:position 4 ;
+    schema:isPartOf checklist:66c8ff1f-807a-53fd-ac53-b218d3d394ac ;
+    eCH-0264:checks condition:f0d5b425-58da-5f1d-b141-e99345fbf2e2 .
+
+checklist:257da962-ca78-557f-aeda-ffedc2a58b46 a eCH-0264:Checklist ;
+    schema:name "Boden und substrate"@de,
+        "Sols et substrats"@fr,
+        "Suolo e substrati"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "3.0.0"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "C6B6D99D5D04037343A79B3FEF3DD8EB"
+    ] ;
+    schema:position 2 ;
+    schema:isPartOf checklist:ee67c734-a7df-5df1-a0a3-360d1e537e91 .
+
+checklist:a9a408d4-30b7-533d-b059-a8302ac41f5f a eCH-0264:Checklist ;
+    schema:name "Bodenbewirtschaftung"@de,
+        "Exploitation du sol"@fr,
+        "Gestione del suolo"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "3.1.0"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "06852463C37F14D53F99519214899C12"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:257da962-ca78-557f-aeda-ffedc2a58b46 .
+
+inspectionpoint:0efc1dfc-f624-543e-90b3-a0c2db5c4250 a eCH-0264:InspectionPoint ;
+    schema:name "Aufzeichnung Grundbodenbearbeitung vor Kulturbeginn (Datum, Art, Ort der Bearbeitung)"@de,
+        "Enregistrement de la préparation du sol avant le début de la culture (date, méthode, lieu du travail)"@fr,
+        "Registrazione della lavorazione di base del suolo prima dell’inizio della coltura (data, tipo e luogo della lavorazione)."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "3.1.1"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "7991A9C2C8E13781CBC1E7FD3C28FEA4"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:a9a408d4-30b7-533d-b059-a8302ac41f5f ;
+    eCH-0264:checks condition:9f047433-117f-5e83-8585-2ab3ce32baa0 .
+
+inspectionpoint:2e488409-680b-572b-bbd4-53a70060d309 a eCH-0264:InspectionPoint ;
+    schema:name "Die eingesetzten Anbautechniken minimieren eine Bodenerosion (gem. ÖLN). Die Vorschriften an die Bodenbedeckung sind einzuhalten (gem. ÖLN)."@de,
+        "Les techniques de culture utilisées minimisent l’érosion (conformément aux PER). Les prescriptions de couverture du sol doivent être respectées (conformément aux PER)."@fr,
+        "Le tecniche colturali impiegate minimizzano l’erosione del suolo (conformemente alla PER). Le prescrizioni relative alla copertura del suolo devono essere rispettate (secondo PER)."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "3.1.3"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "779ABF0FE9B38F75440AAB726E43AEAE"
+    ] ;
+    schema:position 2 ;
+    schema:isPartOf checklist:a9a408d4-30b7-533d-b059-a8302ac41f5f ;
+    eCH-0264:checks condition:16ef95d6-019b-5004-b5cd-6bb52ecf1e13 ,
+        condition:4f6578cd-9fd4-5fa0-b72e-13f15a4cfc79 ,
+        condition:fb552f3a-6ba9-5aad-a856-640230012d94 .
+
+inspectionpoint:8aa3b4f7-24e5-5bf5-92ec-38b3cae43bd8 a eCH-0264:InspectionPoint ;
+    schema:name "Es muss pro Parzelle alle 10 Jahre eine Bodenprobe entnommen und bei einem anerkannten Labor mit dem im jeweiligen Bereich geltenden Minimalanalyseprogramm gemäss ÖLN untersucht werden."@de,
+        "Une analyse de terre doit être prélevée au moins tous les 10 ans sur chaque parcelle et analysée par un laboratoire reconnu sur la base du programme d’analyse minimal pour le secteur concerné (conformément aux PER)."@fr,
+        "Per ogni parcella, deve essere prelevato un campione di suolo ogni 10 anni e analizzato presso un laboratorio riconosciuto, secondo il programma minimo di analisi valido per il rispettivo ambito, conformemente alla PER."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "3.1.4"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "2A1666582B61665C378C37890E68AF1E"
+    ] ;
+    schema:position 3 ;
+    schema:isPartOf checklist:a9a408d4-30b7-533d-b059-a8302ac41f5f ;
+    eCH-0264:checks condition:118dfd4d-fa8a-5ae6-b15a-0312e8e8e6a2 ,
+        condition:2108dc3a-144c-5d79-a071-54e113f64043 ,
+        condition:0f74c467-0ca2-51e8-aa8f-febe5dfd32c1 .
+
+checklist:c4927d69-11ad-5960-8a78-db017dfe602b a eCH-0264:Checklist ;
+    schema:name "Fruchtfolge"@de,
+        "Assolement"@fr,
+        "Rotazione delle colture"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "3.2.0"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "230C88BD0AC010A0D8BB028F196DBD49"
+    ] ;
+    schema:position 2 ;
+    schema:isPartOf checklist:257da962-ca78-557f-aeda-ffedc2a58b46 .
+
+inspectionpoint:00871ae7-962c-588d-8078-e2c643479efc a eCH-0264:InspectionPoint ;
+    schema:name "Bei einjährigen Freilandkulturen gibt es eine Fruchtfolge."@de,
+        "Pour les cultures annuelles de plein champ, il y a une rotation des cultures."@fr,
+        "Per le colture annuali in pieno campo è documentata la rotazione colturale."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "3.2.1"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "D761E503C3BAA5D99E53C2E95D55C526"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:c4927d69-11ad-5960-8a78-db017dfe602b ;
+    eCH-0264:checks condition:15cf5d44-1c3e-5046-8e7e-7bf71ef74eec ,
+        condition:9993b9a4-579d-558a-88d5-9b79c49d725e .
+
+inspectionpoint:250f7545-1739-5ef5-aa69-178fc1d32021 a eCH-0264:InspectionPoint ;
+    schema:name "Die allgemeinen Fruchtfolgevorschriften gemäss ÖLN sind einzuhalten."@de,
+        "Les exigences générales PER en matière d’assolement doivent être respectées."@fr,
+        "Devono essere rispettate le prescrizioni generali sulla rotazione delle colture conformemente alla PER."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "3.2.2"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "AAE85CB4A254A5B6F64E85E10B9132DE"
+    ] ;
+    schema:position 2 ;
+    schema:isPartOf checklist:c4927d69-11ad-5960-8a78-db017dfe602b ;
+    eCH-0264:checks condition:9993b9a4-579d-558a-88d5-9b79c49d725e ,
+        condition:6192693d-20d3-5aad-b244-be8e560ba3eb ,
+        condition:15cf5d44-1c3e-5046-8e7e-7bf71ef74eec ,
+        condition:19caefc0-d6e7-5139-95ae-b36a5fc3d868 .
+
+inspectionpoint:9dcebdec-3539-5a63-a8d5-52bb4f320039 a eCH-0264:InspectionPoint ;
+    schema:name "Die Fruchtfolgevorschriften für Gemüse und Erdbeeren gemäss ÖLN (www.gemuese.ch; www.swissfruit.ch) sind einzuhalten."@de,
+        "Les exigences d’assolement pour les légumes et les fraises doivent être respectées conformément aux PER (www.gemuese.ch; www.swissfruit.ch)."@fr,
+        "Devono essere rispettate le prescrizioni sulla rotazione delle colture per ortaggi e fragole conformemente alla PER (vedi www.gemuese.ch; www.swissfruit.ch)."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "3.2.3"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "F415337C3A72A2A65B850E62310D7A54"
+    ] ;
+    schema:position 3 ;
+    schema:isPartOf checklist:c4927d69-11ad-5960-8a78-db017dfe602b ;
+    eCH-0264:checks condition:8b263ef4-d004-5926-b6f7-16e0a11dbf7d ,
+        condition:c8a5e8b6-f037-54fc-bbec-025df32dd38b .
+
+checklist:c73fd217-2d01-5c28-8da4-419e01c729ce a eCH-0264:Checklist ;
+    schema:name "Bodenbegasung"@de,
+        "Fumigation du sol"@fr,
+        "Disinfezione del suolo"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "3.3.0"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "9DC84E7D8C79F8A93A431D2163522940"
+    ] ;
+    schema:position 3 ;
+    schema:isPartOf checklist:257da962-ca78-557f-aeda-ffedc2a58b46 .
+
+inspectionpoint:b0f0e768-7b8c-5291-bade-494c51c54343 a eCH-0264:InspectionPoint ;
+    schema:name "Chemische Bodendesinfektionen sind grundsätzlich verboten. Ausnahmen (Gewächshaus, Anzuchtflächen) müssen begründet und aufgezeichnet werden."@de,
+        "Les désinfections chimiques du sol sont en principe interdites. Toute exception (serre, surfaces de multiplication) doit être justifiée et documentée."@fr,
+        "La disinfezione chimica del suolo è fondamentalmente vietata. Eventuali eccezioni (serre, superfici per la produzione di piantine) devono essere giustificate e documentate."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "3.3.1"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "C49722B1FE7734598394A8307B85027E"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:c73fd217-2d01-5c28-8da4-419e01c729ce .
+
+checklist:9c41a26a-84a2-546c-955d-d3d5691a03ce a eCH-0264:Checklist ;
+    schema:name "Ökologie"@de,
+        "Ecologie"@fr,
+        "Ecologia"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "4.0.0"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "51E8E3020799E0E30F598AA70FB6005F"
+    ] ;
+    schema:position 3 ;
+    schema:isPartOf checklist:ee67c734-a7df-5df1-a0a3-360d1e537e91 .
+
+checklist:db9f7986-87a8-5d34-88fd-d97918ef9ef3 a eCH-0264:Checklist ;
+    schema:name "Biodiversität"@de,
+        "Biodiversité"@fr,
+        "Biodiversità"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "4.1.0"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "4B5EA3BD74F2E237122B9F2318F79AEA"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:9c41a26a-84a2-546c-955d-d3d5691a03ce .
+
+inspectionpoint:39a84bc0-a160-5b7e-8f8f-3a006a30cab4 a eCH-0264:InspectionPoint ;
+    schema:name "Die Biodiversitätsförderflächen (BFF) und Pufferstreifen müssen nach den Vorschriften des ÖLN bewirtschaftet und dokumentiert sein. Die landwirtschaftlich genutzen Flächen werden gemäss ÖLN durch eine geregelte Fruchtfolge und durch Massnahmen vor Erosion geschützt."@de,
+        "Les surfaces de promotion de la diversité (SPB) et les bandes tampons doivent être exploitées et enregistrées d’après les prescriptions des PER. Conformément aux PER, les surfaces agricoles sont protégées contre l'érosion par un assolement régulier et par des mesures."@fr,
+        "Le aree di promozione della biodiversità (APB) e le fasce tampone devono essere gestite e documentate conformemente alle prescrizioni della PER. Le superfici agricole utilizzate sono protette tramite una rotazione colturale regolamentata e misure contro l’erosione, in linea con i requisiti della PER."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "4.1.2"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "2059EDBE935F9E9C77CD4927AD9A6F0D"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:db9f7986-87a8-5d34-88fd-d97918ef9ef3 ;
+    eCH-0264:checks condition:06412d9a-53c3-5796-9221-d8a2c1e8df24 ,
+        condition:7c49f650-03e4-5090-92ac-ed627b1af9fb ,
+        condition:16ef95d6-019b-5004-b5cd-6bb52ecf1e13 .
+
+inspectionpoint:336d9182-3646-5e82-b726-97c56659e29f a eCH-0264:InspectionPoint ;
+    schema:name "Entlang von Wegen sind Wiesenstreifen von mindestens 50 cm Breite zu belassen. Wege und Borde dürfen nicht mit Pflanzenschutzmitteln behandelt werden."@de,
+        "Des bandes herbeuses d’au moins 50 cm de large doivent être préservées le long des chemins. Les chemins et bordures ne doivent pas être traités avec des produits phytosanitaires."@fr,
+        "Lungo i sentieri devono essere mantenute fasce erbose di almeno 50 cm di larghezza. I sentieri e i bordi non devono essere trattati con prodotti fitosanitari."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "4.1.5"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "2521570B87EF3EEA8542B08CE8A8FD8B"
+    ] ;
+    schema:position 2 ;
+    schema:isPartOf checklist:db9f7986-87a8-5d34-88fd-d97918ef9ef3 ;
+    eCH-0264:checks condition:53d2a88e-c3a6-50db-bdfc-9f15200a6040 .
+
+inspectionpoint:9bfc7055-db46-57ec-bbde-46ce06a7df36 a eCH-0264:InspectionPoint ;
+    schema:name "Entlang von Gewässern, Waldrändern, Hecken, Feld- und Ufergehölzen, Moor und Feuchtgebieten ohne Bewirtschaftungsvereinbarungen müssen gemäss ÖLN sichtbare Grün- oder Streueflächenstreifen vorhanden und nach Vorschrift bewirtschaftet sein."@de,
+        "Le long des cours d’eau, des plans d’eau, des lisières de forêt, des haies, des bosquets champêtres, des berges boisées, des marais et des zones humides sans conventions d’exploitation, des bandes herbeuses ou de surfaces à litière doivent être préservées et exploitées selon les directives PER."@fr,
+        "Lungo corsi d’acqua, margini di bosco, siepi, alberature campestri e rivierasche, torbiere e zone umide senza accordi di gestione, devono essere presenti fasce visibili di vegetazione erbosa o di sfalcio e queste devono essere gestite secondo le prescrizioni della PER."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "4.1.6"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "359492C4D71AE2ED4323A54E1814006A"
+    ] ;
+    schema:position 3 ;
+    schema:isPartOf checklist:db9f7986-87a8-5d34-88fd-d97918ef9ef3 ;
+    eCH-0264:checks condition:2b82d5f7-98e0-5711-b6db-19cfb4d6610b ,
+        condition:df5a2dfc-158c-5209-bb79-a169c920c392 ,
+        condition:1c8c4fe5-5ea9-5931-b72d-809a5d2cf7a4 ,
+        condition:da6145a1-2e85-5ceb-b314-5d48ab92ef0d .
+
+checklist:63eaa81a-c423-5b83-b3a8-0fd48ea16a92 a eCH-0264:Checklist ;
+    schema:name "Vermehrungsmaterial"@de,
+        "Materiel de multiplication"@fr,
+        "Materiale di moltiplicazione"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "5.0.0"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "E1AADF36B70FFFA930B9245A6CBD5E48"
+    ] ;
+    schema:position 4 ;
+    schema:isPartOf checklist:ee67c734-a7df-5df1-a0a3-360d1e537e91 .
+
+checklist:24fd35c3-92d2-57da-a1aa-73588c401082 a eCH-0264:Checklist ;
+    schema:name "Qualität und Gesundheit"@de,
+        "Qualité et santé"@fr,
+        "Qualità e sanità"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "5.1.0"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "831B6150E0699F8BDD2EB3E4A13BDD89"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:63eaa81a-c423-5b83-b3a8-0fd48ea16a92 .
+
+inspectionpoint:f53778d8-760d-51c8-a79a-f84e067bf284 a eCH-0264:InspectionPoint ;
+    schema:name "Die angebauten Kartoffelsorten sind auf der Schweizer Sortenliste aufgeführt oder befinden sich im Aufnahmeverfahren (Praxisversuche) gemäss Sortenliste: www.swisspatat.ch"@de,
+        "Les variétés de pommes de terre cultivées figurent sur la liste des variétés suisses (voir www.swisspatat.ch) ou sont au bénéfice d’une procédure d’inscription (essais pratiques)."@fr,
+        "Le varietà di patate coltivate sono iscritte nell’elenco svizzero delle varietà oppure in fase di registrazione (prove in campo) secondo l’elenco varietale disponibile su: www.swisspatat.ch"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "5.1.3"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "974DEBAB2DE2E7FAF3B06FDA0683ED4C"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:24fd35c3-92d2-57da-a1aa-73588c401082 .
+
+inspectionpoint:a90b0f6a-0393-54a9-b567-d6664bc03556 a eCH-0264:InspectionPoint ;
+    schema:name "Die Verwendung von Schweizer Saat- und Pflanzgut ist erwünscht. Wenn importiertes Saat- oder Pflanzgut verwendet wird, muss zumindest 80% des Zuwachses des Erntegutes (Frischgewicht) in der Schweiz entstehen. Die minimale Anbauzeit für Nüsslisalat beträgt vom 'Pflanzdatum' bis 'Erntebeginn' 21 Tage."@de,
+        "L’utilisation de semences et de plantons suisses est souhaitée. Si les semences et les plantons sont importés, au moins 80% de l’accroissement de la quantité récoltée (poids frais) doit se faire en Suisse. La durée minimale pour le rampon est de 21 jours depuis la 'date de plantation' jusqu'au 'début de récolte'."@fr,
+        "L’impiego di sementi e piantine svizzere è auspicato. Nel caso di impiego di sementi o piantine importate, almeno l’80% della massa fresca del prodotti finito deve svilupparsi in Svizzera. Per il formentino, la durata minima di coltivazione dal trapianto all’inizio della raccolta è di 21 giorni."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "5.1.4"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "36A448814A6A55484A7D405F0BCFA610"
+    ] ;
+    schema:position 2 ;
+    schema:isPartOf checklist:24fd35c3-92d2-57da-a1aa-73588c401082 .
+
+checklist:7d2e1bee-67c6-5a3d-8abf-704cbef7d780 a eCH-0264:Checklist ;
+    schema:name "Gentechnisch veränderte Organismen (GVO)"@de,
+        "Organismes génétiquement modifiés (OGM)"@fr,
+        "Organismi geneticamente modificati (OGM)"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "5.3.0"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "2E88437821F9FA644BDB7218456C54B5"
+    ] ;
+    schema:position 2 ;
+    schema:isPartOf checklist:63eaa81a-c423-5b83-b3a8-0fd48ea16a92 .
+
+inspectionpoint:55a40db5-ffa2-5435-9f7a-85190c7df447 a eCH-0264:InspectionPoint ;
+    schema:name "Es werden keine gentechnisch veränderten Produktionsverfahren eingesetzt oder angewendet."@de,
+        "Aucune méthode de production recourant à des organismes génétiquement modifiés n’est utilisée ou appliquée."@fr,
+        "Non vengono utilizzati o applicati procedimenti di produzione con organismi geneticamente modificati (OGM)."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "5.3.1"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "ECA20374A64D862A5E21E089D1D8677D"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:7d2e1bee-67c6-5a3d-8abf-704cbef7d780 ;
+    eCH-0264:checks condition:a8162caf-ede4-5b86-af62-e2282b17eb8f .
+
+inspectionpoint:60cae54e-0802-5b7d-a18d-411647636d95 a eCH-0264:InspectionPoint ;
+    schema:name "Für zugekauftes Saat- und Pflanzgut muss ein Nachweis 'ohne GVO' vorliegen."@de,
+        "Une attestation 'sans OGM' doit être disponible pour les semences et plants achetés."@fr,
+        "Per le sementi e il materiale di piantagione acquistati deve essere disponibile una dichiarazione attestante l’assenza di OGM."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "5.3.2"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "DF301960BFB9218D70A8177B27616D6F"
+    ] ;
+    schema:position 2 ;
+    schema:isPartOf checklist:7d2e1bee-67c6-5a3d-8abf-704cbef7d780 .
+
+checklist:c873dac9-7ca2-559e-a117-2998aac41545 a eCH-0264:Checklist ;
+    schema:name "Düngung"@de,
+        "Fumure"@fr,
+        "Concimazione"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "7.0.0"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "2D8A5F229F94B473E071B947A99FCD16"
+    ] ;
+    schema:position 5 ;
+    schema:isPartOf checklist:ee67c734-a7df-5df1-a0a3-360d1e537e91 .
+
+checklist:a9d9c1dc-ecfe-57c5-9ac5-3dc1af5fc732 a eCH-0264:Checklist ;
+    schema:name "Nährstoffgehalt"@de,
+        "Teneur en éléments nutritifs"@fr,
+        "Contenuto di nutrienti"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "7.1.0"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "FBB3E39A73B0B84A3BCE6875FAB9BB7A"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:c873dac9-7ca2-559e-a117-2998aac41545 .
+
+inspectionpoint:38bef958-9549-5bbc-9c21-a41ba5a44501 a eCH-0264:InspectionPoint ;
+    schema:name "Es muss gemäss ÖLN eine gesamtbetriebliche Nährstoffbilanz vorliegen. Alle Düngergaben berücksichtigen den Nährstoffbedarf der Kultur und den Bodenzustand."@de,
+        "Conformément aux PER, un bilan de fumure doit être établi pour l'ensemble de l'exploitation. Tous les apports d'engrais tiennent compte des besoins en éléments nutritifs de la culture et de l'état du sol."@fr,
+        "Deve essere disponibile un bilancio di concimazione aziendale complessivo, conformemente alla PER. Tutte le concimazioni corrispondono al fabbisogno nutritivo della coltura e dello stato del suolo."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "7.1.1"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "32C7BA9F2F3825E37E871469C17A718F"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:a9d9c1dc-ecfe-57c5-9ac5-3dc1af5fc732 ;
+    eCH-0264:checks condition:574a5010-62b5-5700-90f0-07e7bbfbeea4 ,
+        condition:18e1fae1-806d-5410-a314-87caf871dcb0 ,
+        condition:f9fdcae8-234d-5067-a252-3c2b4b87b8b2 .
+
+checklist:bbd9ec06-a411-5a92-9ea4-b06081856655 a eCH-0264:Checklist ;
+    schema:name "Anwendung Dünger"@de,
+        "Utilisation des engrais"@fr,
+        "Applicazione dei fertilizzanti"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "7.2.0"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "898562F2FD639C4A37F4C518003C0325"
+    ] ;
+    schema:position 2 ;
+    schema:isPartOf checklist:c873dac9-7ca2-559e-a117-2998aac41545 .
+
+inspectionpoint:82910d79-7049-5db2-a743-e984252eed88 a eCH-0264:InspectionPoint ;
+    schema:name "Gemüse: Keine Einzelgabe von Stickstoff über 60 kg N-NO3/ha"@de,
+        "Légumes: pas d'amendement azoté supérieur à 60 kg N-NO3/ha par apport."@fr,
+        "Ortaggi: nessuna singola somministrazione di azoto superiore a 60 kg N-NO₃/ha (azoto nitrico)."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "7.2.1"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "BC12FF4F6E0D3D7C7713E95D2C4ADB76"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:bbd9ec06-a411-5a92-9ea4-b06081856655 .
+
+inspectionpoint:51da0d6f-0477-5357-a00c-402603fa526f a eCH-0264:InspectionPoint ;
+    schema:name "Früchte: Die Richtwerte der GRUD sind einzuhalten."@de,
+        "Fruits: les valeurs indicatives des PRIF sont respectées."@fr,
+        "Frutta: Rispetto dei Principi di concimazione delle colture agricole in Svizzera (PRIC)"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "7.2.2"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "0238F5F828224144626046A71962104B"
+    ] ;
+    schema:position 2 ;
+    schema:isPartOf checklist:bbd9ec06-a411-5a92-9ea4-b06081856655 ;
+    eCH-0264:checks condition:ef80106c-b545-56c6-a372-a93b43187d55 .
+
+checklist:9b561af1-26c9-5b5c-873e-39631146ba3e a eCH-0264:Checklist ;
+    schema:name "Aufzeichnungen Dünger"@de,
+        "Enregistrements des engrais"@fr,
+        "Registrazioni concimi"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "7.3.0"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "52BBEC15942B1A29557F63043D89B9A9"
+    ] ;
+    schema:position 3 ;
+    schema:isPartOf checklist:c873dac9-7ca2-559e-a117-2998aac41545 .
+
+inspectionpoint:748ded9e-b8b2-5fa1-825a-73cc0cf696ec a eCH-0264:InspectionPoint ;
+    schema:name "- Parzelle oder Gewächshausbezeichnung"@de,
+        "- la désignation des parcelles ou des serres"@fr,
+        "Denominazione della parcella o della serra"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "7.3.2"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "C7AB25BB218D1596F3185605CABCCD89"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:9b561af1-26c9-5b5c-873e-39631146ba3e ;
+    eCH-0264:checks condition:e3349ab5-0265-5494-a274-eb077ccaeb03 .
+
+inspectionpoint:72d04ad7-1e69-50a3-8867-6199345e86ba a eCH-0264:InspectionPoint ;
+    schema:name "- Anwendungsdatum (TT.MM.JJJJ)"@de,
+        "- Date d’application (JJ.MM.AAAA)"@fr,
+        "Data di applicazione (GG.MM.AAAA)"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "7.3.3"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "DDBB90558CE1423EDC70BED0142EB3D5"
+    ] ;
+    schema:position 2 ;
+    schema:isPartOf checklist:9b561af1-26c9-5b5c-873e-39631146ba3e ;
+    eCH-0264:checks condition:e3349ab5-0265-5494-a274-eb077ccaeb03 .
+
+inspectionpoint:94377faf-dcad-590b-9a58-c2e14597d60a a eCH-0264:InspectionPoint ;
+    schema:name "- Handelsname, Düngertyp und Gehalt"@de,
+        "- Nom commercial, type d’engrais et teneur"@fr,
+        "Nome commerciale, tipo di fertilizzante e titolo (contenuto di nutrienti)"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "7.3.4"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "A81DFF8F2775DCBC44C63F5C83C1B66F"
+    ] ;
+    schema:position 3 ;
+    schema:isPartOf checklist:9b561af1-26c9-5b5c-873e-39631146ba3e ;
+    eCH-0264:checks condition:e3349ab5-0265-5494-a274-eb077ccaeb03 .
+
+inspectionpoint:5ac4b9d8-da1f-541d-be84-2f41d19a63b7 a eCH-0264:InspectionPoint ;
+    schema:name "- Menge des ausgebrachten Düngers"@de,
+        "- Quantité de l’engrais épandu"@fr,
+        "Quantità di fertilizzante applicata"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "7.3.5"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "A4517BE9F8090EF161BF4CC77AD8D305"
+    ] ;
+    schema:position 4 ;
+    schema:isPartOf checklist:9b561af1-26c9-5b5c-873e-39631146ba3e ;
+    eCH-0264:checks condition:e3349ab5-0265-5494-a274-eb077ccaeb03 .
+
+checklist:ec82cd9f-7582-55ca-ba25-a52922f831c0 a eCH-0264:Checklist ;
+    schema:name "Pflanzenschutz"@de,
+        "Protection des vegetaux"@fr,
+        "Protezione delle piante"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "8.0.0"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "B6294E8CEDDBC4FA6D776A3ACEE9BCC7"
+    ] ;
+    schema:position 6 ;
+    schema:isPartOf checklist:ee67c734-a7df-5df1-a0a3-360d1e537e91 .
+
+checklist:35becc4e-69a8-59b6-bb88-016e7d66d092 a eCH-0264:Checklist ;
+    schema:name "Integrierter Pflanzenschutz"@de,
+        "Protection intégrée des végétaux"@fr,
+        "Protezione integrata delle piante"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "8.1.0"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "DC9F35D335E1EB4D78F45DD00380A143"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:ec82cd9f-7582-55ca-ba25-a52922f831c0 .
+
+inspectionpoint:715c683c-d15e-5ef4-b7dc-557b0797a127 a eCH-0264:InspectionPoint ;
+    schema:name "Durch eine angepasste Bewirtschaftung wird das Auftreten und die Intensität des Schädlingsbefalls verringert."@de,
+        "Une exploitation adaptée permet de réduire l’apparition et l’intensité des dégâts par les ravageurs."@fr,
+        "Una gestione adeguata riduce l'insorgenza e l'intensità delle infestazioni da parassiti."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "8.1.3"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "6871AB1F3DC4444533EABAD1237A000F"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:35becc4e-69a8-59b6-bb88-016e7d66d092 ;
+    eCH-0264:checks condition:2d2a2da5-ac4c-532a-948c-6a7dfe383a02 .
+
+inspectionpoint:cbcd1858-8b38-5bbd-bcf1-a022a4cf9758 a eCH-0264:InspectionPoint ;
+    schema:name "Schädlinge und deren natürlichen Feinde werden beobachtet. Falls ein Schädlingsbefall den ökonomischen Wert einer Kultur negativ beeinflussen kann, werden spezifische Schädlingsbekämpfungsmethoden angewendet. Wenn möglich werden nicht-chemische Methoden in Betracht gezogen."@de,
+        "Les ravageurs et leurs auxiliaires font l’objet d’observations. Si les dégâts causés par les ravageurs ont un impact négatif sur la valeur économique d’une culture, des méthodes spécifiques de lutte contre les ravageurs sont appliquées. On privilégiera des procédés non-chimiques."@fr,
+        "I parassiti e i loro predatori naturali vengono monitorati. Se un’infestazione di parassiti può influire negativamente sul valore economico di una coltura, vengono adottate misure specifiche di controllo dei parassiti. Quando possibile, si considerano metodi non chimici."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "8.1.4"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "B8F68FB7D00480791E8F87A7EDEEC467"
+    ] ;
+    schema:position 2 ;
+    schema:isPartOf checklist:35becc4e-69a8-59b6-bb88-016e7d66d092 ;
+    eCH-0264:checks condition:b1a54d53-befe-5e4b-bbc8-96a59f99e067 ,
+        condition:2d2a2da5-ac4c-532a-948c-6a7dfe383a02 .
+
+checklist:66ec6f94-470f-5027-99bb-943d5c4e1997 a eCH-0264:Checklist ;
+    schema:name "Pflanzenschutzmittelmanagement (inkl. Nacherntebehandlungen)"@de,
+        "Gestion des produits phytosanitaires (y.c. les traitements post-récolte)"@fr,
+        "Gestione dei prodotti fitosanitari (compresi i trattamenti post-raccolta)"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "8.2.0"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "69D1EAA139BDC2DFB41EA59099A7456F"
+    ] ;
+    schema:position 2 ;
+    schema:isPartOf checklist:ec82cd9f-7582-55ca-ba25-a52922f831c0 .
+
+inspectionpoint:31a21b25-927d-51fa-8dab-d707ee64a75e a eCH-0264:InspectionPoint ;
+    schema:name "Korrekter Einsatz bewilligter Pflanzenschutzmittel entsprechend dem aktuellen Pflanzenschutzmittelverzeichnis des BLV oder den Packungsangaben. Weitere Auflagen werden eingehalten, wie: Zulassung für entsprechende Kultur und Zielorganismus/Schädling, Anzahl Behandlungen, Anwendungsfristen, Aufwandmengen, Empfehlungen gegen Resistenzbildung, etc."@de,
+        "Utilisation correcte des produits phytosanitaires autorisés conformément à l'index des produits phytosanitaires de l'OSAV ou aux indications figurant sur les emballages. D'autres conditions sont respectées, telles que : Autorisation pour la culture correspondante et l'organisme cible/le ravageur, nombre de traitements, délais d'application, quantités utilisées, recommandations concernant la formation des résistances, etc."@fr,
+        "L’uso corretto dei prodotti fitosanitari autorizzati avviene in conformità con l’elenco aggiornato dei prodotti fitosanitari dell'USAV o con le indicazioni riportate sulla confezione. Vengono rispettate anche altre condizioni come: - l'autorizzazione per la coltura e l'organismo/parassita target, - il numero di trattamenti, - le finestra di applicazione, - le quantità d'uso, - le raccomandazioni contro la formazione di resistenze, ecc."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "8.2.2"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "200ABC0A40113B264ED9BD6D729B88F7"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:66ec6f94-470f-5027-99bb-943d5c4e1997 ;
+    eCH-0264:checks condition:8778ccaf-35a3-518b-bf40-b85d6d1bc67f ,
+        condition:21ba1463-20e5-5346-b971-e6505e4353ff .
+
+inspectionpoint:fe391df5-eb9f-5a1e-9944-9303bdde706c a eCH-0264:InspectionPoint ;
+    schema:name "- Hochstammanlagen: es darf kein Herbizid eingesetzt um die Stammbasis frei zu halten. Ausnahme: Bei Jungbäumen bis und mit viertes Standjahr, kann die Stammbasis mit Blattherbiziden mit Radius 0.5m gespritzt werden. - Halbstamm- und Niederstammanlagen für Kern- und Steinobst (inkl. Tafeltrauben): - Bei Herbizidbehandlung darf höchstens 30% des Reihenabstandes oder maximal 180cm offen gehalten werden. Wird die 30% Klausel nicht eingehalten, muss der Baumstreifen abgedeckt sein (Rinde, Plastikfolie, etc.). - Die Richtlinien betreffend Abschwemmung sind gemäss AGRIDEA-Merkblatt einzuhalten. - Bei extensiven Anlagen ist eine Herbizidanwendung höchstens auf einer Fläche mit 0.5m Radius um die Stammbasis herum erlaubt."@de,
+        "- Plantations de haute-tigeaucun herbicide n’est autorisé pour nettoyer la base du tronc. Exceptions: Pour les jeunes arbres jusqu’à quatre ans, la base du tronc peut être traité avec un herbicide foliaire sur un rayon de 0.5 m. - Plantations de mi-tige ou basse-tige, pour les fruits à pépins et à noyau (y compris raisin de table): - le traitement herbicide doit couvrir au maximum le 30% de la surface entre les lignes ou au maximum 180 cm à nu. Si la clause des 30% n’est pas respectée, la ligne d’arbres ou de souches doit être couverte (écorces, film plastique etc.). - Les directives concernant le ruissellement doivent être respectées conformément à la fiche technique d'AGRIDEA. - Dans les plantations extensives, l’usage d’herbicides est autorisé sur un rayon de maximum 0.5 m autour du pied de l’arbre."@fr,
+        "´-Fruttiferi ad alto fusto: l’uso di erbicidi per mantenere libera la base del tronco non è consentito. Eccezione: per alberi giovani fino al quarto anno di impianto, è possibile irrorare la base del tronco con erbicidi fogliari su un raggio di 0,5 m. - Impianti di alberi a mezzo e basso tronco e a basso di frutta a nocciolo e a granella (inclusi le viti da tavola): - Nel caso di trattamenti con erbicidi, è consentito mantenere aperto al massimo il 30% della distanza tra le file o 180 cm massimo. - Se non viene rispettata la clausola del 30%, la fascia intorno all’albero deve essere coperta (con corteccia, pacciamatura plastica, ecc.). - Le linee guida contro l'erosione devono essere rispettate secondo le indicazioni del documento AGRIDEA. - Negli impianti estensivi, l’applicazione di erbicidi è consentita solo in un’area con un raggio di 0,5 m intorno alla base del tronco."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "8.2.3"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "5856EE8139E1F78431123FC85089A921"
+    ] ;
+    schema:position 2 ;
+    schema:isPartOf checklist:66ec6f94-470f-5027-99bb-943d5c4e1997 .
+
+checklist:c3244a09-f5bb-51ef-b334-8382978450f4 a eCH-0264:Checklist ;
+    schema:name "Aufzeichnungen Pflanzenschutzmittel (inkl. Nacherntebehandlungen)"@de,
+        "Enregistrements des produits phytosanitaires (y.c. les traitements post-récolte)"@fr,
+        "Registrazioni dei prodotti fitosanitari (inclusi trattamenti post-raccolta)"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "8.3.0"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "0AF5FBD284DFE763E25DA8D0EB75658B"
+    ] ;
+    schema:position 3 ;
+    schema:isPartOf checklist:ec82cd9f-7582-55ca-ba25-a52922f831c0 .
+
+inspectionpoint:6342e468-fd43-51d0-ab35-e6c00a1dd2a4 a eCH-0264:InspectionPoint ;
+    schema:name "Die Aufzeichnungen für alle Pflanzenschutzmittelanwendungen, biologischen Mitteln zur Schädlingsbekämpfung und Nacherntebehandlungen beinhalten: Behandelte Kultur oder Sorte Nacherntebehandlungen: behandeltes Erzeugnis und Charge/Losnummer"@de,
+        "Les enregistrements pour toutes les applications de produits phytosanitaires, de produits biologiques pour la lutte contre les ravageurs et de traitements post-récolte comprennent : la culture ou la variété traitée Traitements post-récolte : produit traité et lot/numéro de lot"@fr,
+        "Le registrazioni per tutte le applicazioni di prodotti fitosanitari, mezzi biologici per il controllo dei parassiti e trattamenti post-raccolta devono includere: - Coltura o varietà trattata - Trattamenti post-raccolta: prodotto trattato e numero di lotto/lotto di produzione."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "8.3.1"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "A8AD13190DA8931FA2EB51E7762C83FF"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:c3244a09-f5bb-51ef-b334-8382978450f4 ;
+    eCH-0264:checks condition:891a9e1a-b17b-5a6f-8a3e-b9296b9c37c4 ,
+        condition:bcdaeef2-37cd-56bb-909e-d9d994873543 .
+
+inspectionpoint:98cb6751-6a5e-56f5-b1a1-2be70846e394 a eCH-0264:InspectionPoint ;
+    schema:name "Parzelle, Gewächshausbezeichnung oder Anwendungsort"@de,
+        "Parcelle, identification de la serre ou du lieu d'application"@fr,
+        "Particella, denominazione della serra o luogo di applicazione"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "8.3.2"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "F376A8B2B53323019047A797B07FC9F0"
+    ] ;
+    schema:position 2 ;
+    schema:isPartOf checklist:c3244a09-f5bb-51ef-b334-8382978450f4 ;
+    eCH-0264:checks condition:891a9e1a-b17b-5a6f-8a3e-b9296b9c37c4 .
+
+inspectionpoint:8282bf58-265f-5e20-9031-acb3833033f4 a eCH-0264:InspectionPoint ;
+    schema:name "Anwendungsdatum (TT.MM.JJJJ)"@de,
+        "Date d’application (JJ.MM.AAAA)"@fr,
+        "Data di applicazione (GG.MM.AAAA)"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "8.3.3"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "C47EA4B7FA6F5755BF06588D68DCB5BC"
+    ] ;
+    schema:position 3 ;
+    schema:isPartOf checklist:c3244a09-f5bb-51ef-b334-8382978450f4 ;
+    eCH-0264:checks condition:891a9e1a-b17b-5a6f-8a3e-b9296b9c37c4 .
+
+inspectionpoint:a419e57b-17c8-5962-b129-4215258e8243 a eCH-0264:InspectionPoint ;
+    schema:name "Handelsname des eingesetzten Mittels und der Zulassungsnummer (W-Nummer) sowie des Wirkstoffs, wobei dieser anhand des PSM-Verzeichnis des BLV dokumentiert ist."@de,
+        "Nom commercial du produit utilisé et numéro d'homologation ainsi que la matière active, celle-ci étant documentée sur la base de l'index des produits phytosanitaires de l'OSAV."@fr,
+        "Nome commerciale del prodotto utilizzato, il numero di autorizzazione (numero W) e il principio attivo, che deve essere documentato secondo l'elenco dei prodotti fitosanitari dell'USAV."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "8.3.4"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "B6A4C90B59F57F3ECF1B4A9629745965"
+    ] ;
+    schema:position 4 ;
+    schema:isPartOf checklist:c3244a09-f5bb-51ef-b334-8382978450f4 ;
+    eCH-0264:checks condition:891a9e1a-b17b-5a6f-8a3e-b9296b9c37c4 .
+
+inspectionpoint:351bdbd0-819a-51b8-aa07-b33735da109f a eCH-0264:InspectionPoint ;
+    schema:name "Aufwandmenge oder Konzentration"@de,
+        "Quantité ou concentration appliquée"@fr,
+        "Quantità utilizzata o concentrazione"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "8.3.8"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "CDAB1D108C0BA0F8431EAA29A827E305"
+    ] ;
+    schema:position 5 ;
+    schema:isPartOf checklist:c3244a09-f5bb-51ef-b334-8382978450f4 ;
+    eCH-0264:checks condition:891a9e1a-b17b-5a6f-8a3e-b9296b9c37c4 .
+
+checklist:2803b6ed-957d-58be-9dd4-cb98ba14dbac a eCH-0264:Checklist ;
+    schema:name "Wartefristen"@de,
+        "Délais d'attente"@fr,
+        "Periodi di attesa"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "8.5.0"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "84C35A667ED68DDD44EA634695D9D414"
+    ] ;
+    schema:position 4 ;
+    schema:isPartOf checklist:ec82cd9f-7582-55ca-ba25-a52922f831c0 .
+
+inspectionpoint:550a0406-929a-5f6f-b619-b67e010e0878 a eCH-0264:InspectionPoint ;
+    schema:name "Die Wartefristen werden eingehalten, was anhand der Aufzeichnungen zum Pflanzenschutz und der Erntedaten belegt werden kann."@de,
+        "Les délais d’attente sont sont respectés, ce qui peut être prouvé à l'aide des enregistrements concernant la protection phytosanitaire et les dates de récolte."@fr,
+        "I periodi di attesa sono rispettati, come indicato nelle registrazioni dei trattamenti fitosanitari e dalle date di raccolta."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "8.5.1"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "4319F49D2C63F88470E8BF802DF92066"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:2803b6ed-957d-58be-9dd4-cb98ba14dbac ;
+    eCH-0264:checks condition:21ba1463-20e5-5346-b971-e6505e4353ff .
+
+checklist:54f89ff0-51ed-546a-80f7-8b46cf98c4f2 a eCH-0264:Checklist ;
+    schema:name "Rückverfolgbarkeit und kennzeichnung / qualitätssicherung"@de,
+        "Traçabilite et identification / assurance qualité"@fr,
+        "Tracciabilità e etichettatura / garanzia della qualità"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "13.0.0"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "9B10FCA4B9016C90567B995E874A77B9"
+    ] ;
+    schema:position 7 ;
+    schema:isPartOf checklist:ee67c734-a7df-5df1-a0a3-360d1e537e91 .
+
+checklist:81b4962c-0edf-5f60-93f8-a2fd3999fa3c a eCH-0264:Checklist ;
+    schema:name "Qualitative Rückverfolgbarkeit: Trennung von Produkten"@de,
+        "Traçabilité qualitative: séparation des produits"@fr,
+        "Tracciabilità qualitativa: Separazione dei prodotti"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "13.1.0"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "96C02ABE9CA8BE653FA19D99F440F44E"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:54f89ff0-51ed-546a-80f7-8b46cf98c4f2 .
+
+inspectionpoint:f8285aba-2dd8-5ca0-9275-b024acb36871 a eCH-0264:InspectionPoint ;
+    schema:name "Nur auf dem eigenen Betrieb angebaute Ware wird unter eigenem Namen an zertifizierte Vermarkter geliefert. Auf dem eigenen Betrieb bedeutet: - eigene Flächen - Flächenabtausch - zugepachtete Flächen (inkl. Kurzpacht)"@de,
+        "Seule la marchandise cultivée sur sa propre exploitation est livrée sous son propre nom aux commerçants certifiés. Sur la propre exploitation signifie: - ses propres surfaces - échange de surfaces - surfaces en fermage (y c. fermage de courte durée)"@fr,
+        "Solo i prodotti coltivati nell'azienda sono consegnati con il proprio nome a commercianti certificati . Per 'azienda propria' si intende: - superfici di proprietà - scambio di terreni - terreni in affitto (incluso affitto a breve termine)"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "13.1.1"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "BF826BD708E27F7CF7EC0F881CF68B58"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:81b4962c-0edf-5f60-93f8-a2fd3999fa3c .
+
+inspectionpoint:23c9cf47-4707-5240-915e-e5c76c90ae1b a eCH-0264:InspectionPoint ;
+    schema:name "Jedes Produkt lässt sich zurück zum Lieferanten und vorwärts bis zum Abnehmer verfolgen."@de,
+        "La traçabilité de chaque produit est assurée depuis le fournisseur jusqu’à l’acheteur."@fr,
+        "Ogni prodotto è tracciabile fino al fornitore e fino al destinatario finale."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "13.1.4"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "62FB5C83117D4FCAC1EC73C41900089E"
+    ] ;
+    schema:position 2 ;
+    schema:isPartOf checklist:81b4962c-0edf-5f60-93f8-a2fd3999fa3c ;
+    eCH-0264:checks condition:5bedaa48-d6d9-5428-811f-7f158a0dc56e ,
+        condition:3d20e045-8de9-5737-896b-b14b163b6c6a .
+
+checklist:14038d18-f075-528d-9274-8d4864ecb63b a eCH-0264:Checklist ;
+    schema:name "Logonutzung / Kennzeichnung"@de,
+        "Utilisation du logo / Libellé"@fr,
+        "Utilizzo del logo / Etichettatura"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "13.3.0"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "5A641F259F42F2852B92A367D0359A23"
+    ] ;
+    schema:position 2 ;
+    schema:isPartOf checklist:54f89ff0-51ed-546a-80f7-8b46cf98c4f2 .
+
+inspectionpoint:1bd889f7-1497-5956-9d40-3ff48fd5a98f a eCH-0264:InspectionPoint ;
+    schema:name "Die Kennzeichnung mit der Produzentenetikette erfolgt gemäss den Vorgaben des Dachreglements, des Branchenreglements (Anhang 6) und des Gestaltungsmanuals"@de,
+        "L’identification avec l’étiquette du producteur respecte les dispositions du Règlement général, du Règlement sectoriel pour les branches (annexe 6) et du Manuel de présentation graphique."@fr,
+        "L’etichettatura con l’etichetta del produttore avviene conformemente alle disposizioni del regolamento quadro, del regolamento di settore (allegato 6) e del manuale di progettazione."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck code" ;
+        schema:value "13.3.2"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "5A0D19A39E8A20A37AF30B45E9B2FF9C"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:14038d18-f075-528d-9274-8d4864ecb63b ;
+    eCH-0264:checks condition:c1e84bc2-048c-53b0-8306-360e97494853 .
+
+checklist:e7bd6f4c-5805-5d3e-b78d-747774603aef a eCH-0264:Checklist ;
+    schema:name "Getreide und Ölsaaten"@de,
+        "Céréales et oléagineux"@fr,
+        "Cereali e semi oleaginosi"@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "B3A2CF324826FC66839483546480AE25"
+    ] ;
+    schema:position 3 ;
+    schema:isPartOf checklist:6b7cc638-3ded-5a2b-8b06-149c27862881 ;
+    eCH-0264:appliesTo program:500042ae-6960-5168-9af2-75135fc3620c .
+
+inspectionpoint:71ca409e-f461-5165-854a-cd44aecffd84 a eCH-0264:InspectionPoint ;
+    schema:name "Gentechnikverbot"@de,
+        "Interdiction de la génie génétique"@fr ;
+    schema:description "Es sind keine gentechnische Produktions- oder Zuchtverfahren eingesetzt oder angewendet worden. Der GVO-Nachweis liegt für das Saat- und Pflanzgut vor"@de,
+        "Tout procédé de sélection ou agent de production faisant appel au génie génétique est interdit (production animale et végétale). Une attestation sans OGM est présentée pour les plants et semences"@fr ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "B3A2CF324826FC66839483546480AA14"
+    ] ;
+    schema:position 1 ;
+    schema:isPartOf checklist:e7bd6f4c-5805-5d3e-b78d-747774603aef ;
+    eCH-0264:checks condition:a8162caf-ede4-5b86-af62-e2282b17eb8f .
+
+inspectionpoint:9c4d323f-7e13-5473-8f50-7c0d13892767 a eCH-0264:InspectionPoint ;
+    schema:name "Schweizerische Herkunft"@de,
+        "Origine suisse"@fr ;
+    schema:description "alle Anbauflächen sind in der Schweiz, im Fürstentum Liechtenstein, der Freizone Genf, Büsingen oder auf Flächen in der Grenzzone, welche mindestens seit dem 1. Januar 2014 ununterbrochen von Schweizer Betrieben bewirtschaftet werden"@de,
+        "Origine suisse: toutes les surfaces cultivées doivent se situer en Suisse, dans la Principauté du Liechtenstein, la zone franche genevoise, Büsingen ou les surfaces en zones frontalières qui sont exploitées sans interruption par des exploitations suisses depuis le 1er janvier 2014 au moins."@fr ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "B3A2CF324826FC66839483546480AA12"
+    ] ;
+    schema:position 2 ;
+    schema:isPartOf checklist:e7bd6f4c-5805-5d3e-b78d-747774603aef ;
+    eCH-0264:checks condition:2ad2b846-a0a8-5dd0-8cca-e52c2d296837 .
+
+inspectionpoint:5590c1c8-6e27-5479-8aa0-77b18123b641 a eCH-0264:InspectionPoint ;
+    schema:name "Sektorielle Erfüllung"@de,
+        "Rempli pour le secteur entier"@fr ;
+    schema:description "Pro Sektor erfüllen alle Kulturen die Richtlinien von Suisse Garantie"@de,
+        "Toutes les cultures, par secteur de production doivent remplir les directives Suisse Garantie"@fr ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "B3A2CF324826FC66839483546480AA13"
+    ] ;
+    schema:position 3 ;
+    schema:isPartOf checklist:e7bd6f4c-5805-5d3e-b78d-747774603aef ;
+    eCH-0264:checks condition:31b25d46-32f9-5f47-9154-9acc9875cd9f .
+
+inspectionpoint:23f3bdb0-ac96-5750-820d-c9c8bee10411 a eCH-0264:InspectionPoint ;
+    schema:name "Sortenliste swiss granum"@de,
+        "Liste des variétés swiss granum"@fr ;
+    schema:description "Die angebauten Getreidesorten zu Lebensmittelzwecken, Raps-, Sonnenblumen- und Sojasorten sind auf den empfohlenen Sortenlisten von swiss granum"@de,
+        "Les variétés cultivées de céréales destinées à l’usage alimentaire, de colza, de tournesol et de soja doivent figurées sur la liste recommandée de swissgranum."@fr ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "B3A2CF324826FC66839483546480AA15"
+    ] ;
+    schema:position 4 ;
+    schema:isPartOf checklist:e7bd6f4c-5805-5d3e-b78d-747774603aef ;
+    eCH-0264:checks condition:e01fc452-f850-579f-b66d-a263e82a5c74 .
+
+inspectionpoint:0908d2b6-0c68-5c86-b812-d32efd4df408 a eCH-0264:InspectionPoint ;
+    schema:name "Zertifiziertes Saatgut"@de,
+        "Semences certifiés"@fr ;
+    schema:description "Es wird nur zertifiziertes Saatgut verwendet. Saatgutmenge und Sorten stimmen mit den angesäten Flächen überein"@de,
+        "Seules des semences certifiées sont utilisées"@fr ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "B3A2CF324826FC66839483546480AA16"
+    ] ;
+    schema:position 5 ;
+    schema:isPartOf checklist:e7bd6f4c-5805-5d3e-b78d-747774603aef ;
+    eCH-0264:checks condition:4bcaaab9-cb7d-5153-b380-d3e58807db6f .
+
+inspectionpoint:0c2d961b-fe9f-5952-93e4-6c7f22c9de95 a eCH-0264:InspectionPoint ;
+    schema:name "ÖLN -Anforderungen"@de,
+        "Exigences PER"@fr ;
+    schema:description "Der Betrieb erfüllt die ÖLN-Anforderungen (Mängel über Toleranz notieren)"@de,
+        "L’exploitation respecte les exigences PER"@fr ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "B3A2CF324826FC66839483546480AA11"
+    ] ;
+    schema:position 6 ;
+    schema:isPartOf checklist:e7bd6f4c-5805-5d3e-b78d-747774603aef ;
+    eCH-0264:checks condition:f8fcdae1-04a3-502e-9b59-1198b70149ba .

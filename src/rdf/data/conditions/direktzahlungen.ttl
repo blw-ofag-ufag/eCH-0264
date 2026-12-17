@@ -663,8 +663,26 @@ condition:f6292bd1-af28-50ee-9276-f022aa296751 a eCH-0264:Condition ;
         passage:5777f36c-62b0-5f5f-8eea-f52f204a81b7 ,
         passage:ccedd112-f7ea-5917-9f22-acd6aee7f8f0 ,
         passage:d3ec4dd7-e866-51c0-87d9-5e14930b0dcb ,
-        passage:6d74b339-23c2-5834-b27b-820185c53683 ;
-    eCH-0264:appliesTo program:d059f94d-a7df-5dc2-9a38-f4c6a0e8afc0 .
+        passage:6d74b339-23c2-5834-b27b-820185c53683 ,
+        passage:179bdaea-594b-5d10-907a-23bd202f453c ,
+        passage:e5434dd3-58db-55ac-945d-e9ded8689e35 ,
+        passage:4e1cff94-97ba-5440-9075-295c747e2a23 ,
+        passage:0893578d-9bda-5c52-aaf8-a494d792a6d5 ,
+        passage:c13a3304-fdb0-5d33-9866-a6459ed22ecf ,
+        passage:0f0f53f9-6f7c-58ec-9489-a14c21f67a7e ,
+        passage:e13c2aa5-6a56-5634-86d8-d50a0c2428e1 ,
+        passage:e3f264d9-508f-5b10-a124-2f364acd68d9 ,
+        passage:1e4f6700-00ed-5a2b-889f-1a4fef48d01f ;
+    eCH-0264:appliesTo program:d059f94d-a7df-5dc2-9a38-f4c6a0e8afc0 ,
+        program:a0b8e2e3-7d8b-5685-9d39-90569009b761 ,
+        program:8a888602-3ccd-50bd-a540-e5136853d06d ,
+        program:4c9daaa8-15e9-5bf3-877c-252c3a8bbb68 ,
+        program:549522b6-427a-524e-ad5c-6cf00e9c0316 ,
+        program:49570c40-f35c-5593-89c3-8156373ff650 ,
+        program:2fa88342-ef85-549f-bfc4-28cf20498f8c ,
+        program:a5eb9875-c036-5e01-9a16-481bda20ece0 ,
+        program:e2eff5de-d2df-5011-ae06-04bbf3417dea ,
+        program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
 
 condition:8459c463-fe13-53ec-83b7-665d22029eef a eCH-0264:Condition ;
     schema:name "Der Verzicht auf Pflanzenschutzmittel ist pro Hauptkultur auf dem gesamten Betrieb eingehalten."@de ;
@@ -675,8 +693,11 @@ condition:b3121a38-b08d-5fcb-9258-97e0ae5e35ea a eCH-0264:Condition ;
     schema:name "Auf Flächen mit einjährigem Freilandgemüse und einjährigen Beerenkulturen werden während eines Jahres keine Insektizide und Akarizide mit chemischen Stoffen dieser Wirkungsarten eingesetzt."@de ;
     prov:wasDerivedFrom passage:9440e6a0-0857-51e2-981f-8b6fed391085 ,
         passage:ecd47c94-acd4-5541-beb0-34395208211e ,
-        passage:56d9634d-8111-5340-90dc-3738241cce14 ;
-    eCH-0264:appliesTo program:511cfc8e-ceba-5894-b997-dc2ecf3ae225 .
+        passage:56d9634d-8111-5340-90dc-3738241cce14 ,
+        passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ,
+        passage:c474e2d2-753c-5c7e-8e10-3f7f66886997 ;
+    eCH-0264:appliesTo program:511cfc8e-ceba-5894-b997-dc2ecf3ae225 ,
+        program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
 
 condition:da3a22b4-1de5-558a-bf55-54eaf77a647e a eCH-0264:Condition ;
     schema:name "In Obstanlagen, Reben und Beerenkulturen werden nach der Blüte nur Insektizide, Akarizide und Fungizide eingesetzt, die nach der Bio-Verordnung erlaubt sind."@de ;
@@ -686,8 +707,12 @@ condition:da3a22b4-1de5-558a-bf55-54eaf77a647e a eCH-0264:Condition ;
         passage:41bcadcb-9fc2-5f28-b421-a0bd88e260ed ,
         passage:e4584cc2-7550-5c75-8bf5-1484d98107f5 ,
         passage:7ec8d898-d1f3-55ef-b054-b1c7344af80f ,
-        passage:1d5880b5-4d3b-5941-abea-3ad338ecf0a3 ;
-    eCH-0264:appliesTo program:a7c2b9fc-2dbb-5cd3-be77-e9181a35bd7f .
+        passage:1d5880b5-4d3b-5941-abea-3ad338ecf0a3 ,
+        passage:94aa767d-a7a6-5d51-9b0c-ffaa3601ac96 ,
+        passage:cba80683-fdbd-5eb3-b6ed-52ca7c035f0c ;
+    eCH-0264:appliesTo program:a7c2b9fc-2dbb-5cd3-be77-e9181a35bd7f ,
+        program:8c001867-c6c9-5066-b9b9-5555395f28b4 ,
+        program:6248def1-6f21-5a37-8def-91464e8051cd .
 
 condition:40b078cf-0e5b-53f1-8742-0f5ffc9d19e5 a eCH-0264:Condition ;
     schema:name "Der Kupfereinsatz beträgt pro Hektare und Jahr im Reb- und Kernobstbau höchstens 1,5 kg und im Steinobst-, Beeren- und übrigen Obstanbau höchstens 3 kg."@de ;
@@ -709,8 +734,12 @@ condition:a5873fad-c191-5e5a-9880-8bd0594fd6c0 a eCH-0264:Condition ;
 condition:eb7c7042-e305-5d0b-a8e9-efe6e6cf9db0 a eCH-0264:Condition ;
     schema:name "In den angemeldeten Dauerkulturen werden nur Pflanzenschutzmittel und Dünger eingesetzt, die nach der Bio-Verordnung erlaubt sind."@de ;
     prov:wasDerivedFrom passage:52122744-7a9f-5531-bbe6-2dcb6461671b ,
-        passage:0264ad72-7068-533d-bd0f-374376078704 ;
-    eCH-0264:appliesTo program:9905125a-3d8c-5df3-8687-b87682b2872b .
+        passage:0264ad72-7068-533d-bd0f-374376078704 ,
+        passage:2aeacfa0-fdf3-5c66-b5d8-0b69f26f5f31 ,
+        passage:cba80683-fdbd-5eb3-b6ed-52ca7c035f0c ;
+    eCH-0264:appliesTo program:9905125a-3d8c-5df3-8687-b87682b2872b ,
+        program:8c001867-c6c9-5066-b9b9-5555395f28b4 ,
+        program:6248def1-6f21-5a37-8def-91464e8051cd .
 
 condition:b37c3aaa-f6f0-56e4-9520-0fa645175d6c a eCH-0264:Condition ;
     schema:name "Bei Hauptkulturen der offenen Ackerfläche werden von der Ernte der vorangehenden Hauptkultur bis zur Ernte der beitragsberechtigten Kultur keine Herbizide eingesetzt, ausser zur Einzelstockbehandlung oder zur Bandbehandlung ab der Saat auf höchstens 50 Prozent der Fläche."@de ;
@@ -736,15 +765,22 @@ condition:d361675f-4464-5c92-ac54-52435ae77a7f a eCH-0264:Condition ;
         passage:9a63a31a-cf03-551b-afd9-fe006aa9ef96 ,
         passage:10474764-00bb-561a-ad39-0805eda6128e ,
         passage:e080a726-80eb-5d50-8fd0-ea3c773a8b86 ,
-        passage:7b5de07e-5f28-52e7-9a29-0aa0e147f45c ;
-    eCH-0264:appliesTo program:e850fc52-a3c2-5460-a568-9bf18225ad83 .
+        passage:7b5de07e-5f28-52e7-9a29-0aa0e147f45c ,
+        passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ,
+        passage:c474e2d2-753c-5c7e-8e10-3f7f66886997 ;
+    eCH-0264:appliesTo program:e850fc52-a3c2-5460-a568-9bf18225ad83 ,
+        program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
 
 condition:0f80f0e9-508c-57ae-b5f2-08c14b97388c a eCH-0264:Condition ;
     schema:name "In Dauerkulturen werden keine Herbizide eingesetzt, ausser bei gezielter Behandlung mit Blattherbiziden direkt um den Stock beziehungsweise den Stamm."@de ;
     prov:wasDerivedFrom passage:edb05ce4-c1dd-54b6-bd3f-447ffc98950b ,
         passage:b805e64d-a176-50ac-849d-387ea9304252 ,
-        passage:3ba05398-8978-5296-ab5e-9bb1fd9f386f ;
-    eCH-0264:appliesTo program:e850fc52-a3c2-5460-a568-9bf18225ad83 .
+        passage:3ba05398-8978-5296-ab5e-9bb1fd9f386f ,
+        passage:4dec980d-f6f7-5000-b869-518ff4f36a92 ,
+        passage:cba80683-fdbd-5eb3-b6ed-52ca7c035f0c ;
+    eCH-0264:appliesTo program:e850fc52-a3c2-5460-a568-9bf18225ad83 ,
+        program:8c001867-c6c9-5066-b9b9-5555395f28b4 ,
+        program:6248def1-6f21-5a37-8def-91464e8051cd .
 
 condition:22d8fd94-ad90-5b5b-939e-946f0166fea1 a eCH-0264:Condition ;
     schema:name "Gesamtbetrieblich sind immer mindestens 70 Prozent der Flächen mit einjährigem Freilandgemüse (ohne Freiland-Konservengemüse), einjährigen Beeren sowie einjährigen Gewürz- und Medizinalpflanzen mit einer Kultur oder einer Zwischenkultur bedeckt."@de ;
@@ -770,8 +806,12 @@ condition:77863222-f7f3-53ce-89e6-02507f54fd2a a eCH-0264:Condition ;
 condition:a605d70c-15a7-50e3-b995-b9b6776e33c8 a eCH-0264:Condition ;
     schema:name "Alle Rebflächen des Betriebs, ohne Junganlagen bis zum dritten Standjahr, sind immer zu mindestens 70 Prozent begrünt."@de ;
     prov:wasDerivedFrom passage:619b58d8-d3e9-5bb7-a720-981081fc847b ,
-        passage:598291df-3de7-50ff-b650-28f704346099 ;
-    eCH-0264:appliesTo program:39fc62df-e4d2-5ceb-9ea4-05855c307431 .
+        passage:598291df-3de7-50ff-b650-28f704346099 ,
+        passage:2f878b5d-403f-57a4-9485-c7c3622f38de ,
+        passage:cba80683-fdbd-5eb3-b6ed-52ca7c035f0c ;
+    eCH-0264:appliesTo program:39fc62df-e4d2-5ceb-9ea4-05855c307431 ,
+        program:8c001867-c6c9-5066-b9b9-5555395f28b4 ,
+        program:6248def1-6f21-5a37-8def-91464e8051cd .
 
 condition:a4ec7931-9614-5a82-8b17-e748b0fd874b a eCH-0264:Condition ;
     schema:name "Bei Direktsaat wird höchstens 25 Prozent der Bodenoberfläche während der Saat bewegt."@de ;

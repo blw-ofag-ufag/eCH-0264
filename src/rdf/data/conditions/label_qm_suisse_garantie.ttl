@@ -1,0 +1,346 @@
+# ==============================================================================
+# CONDITIONS: LABEL: QM-SCHWEIZER FLEISCH UND SUISSE GARANTIE
+# ==============================================================================
+#
+# Conditions of QM-Schweizer Fleisch (version 2026-08), the AMS-Dachreglement and the
+# Suisse Garantie Branchenreglemente FGK, Druschfrüchte and Eier/Legelinie (version 10), plus
+# Natura-Beef conditions not yet covered by natura_beef.ttl. Where the guidelines restate
+# legal or ÖLN rules (animal protection, TVD, veterinary medicines, ÖLN), the existing
+# conditions are reused and only extended with the label passage. Not recorded: the detailed
+# FGK requirements of Anhang 2a (not available as passages), certification and fee rules,
+# and rules addressed to marketers, collection points or processors.
+
+@prefix condition:       <https://agriculture.ld.admin.ch/inspections/condition/> .
+@prefix passage:         <https://agriculture.ld.admin.ch/inspections/passage/> .
+@prefix program:         <https://agriculture.ld.admin.ch/inspections/program/> .
+@prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
+@prefix prov:            <http://www.w3.org/ns/prov#> .
+@prefix schema:          <http://schema.org/> .
+
+condition:658c7f5e-fee6-5440-b5c7-6c73aa13b2fb a eCH-0264:Condition ;
+    schema:name "Als QM-Tiere gelieferte Tiere wurden vor der Schlachtung während der Mindesthaltedauer ununterbrochen auf einem QM-Schweizer Fleisch anerkannten Betrieb gehalten: Bankvieh, Kühe, Schlachtmoren und Eber 5 Monate; Kälber, Mastschweine, Gitzi und Mastkaninchen die gesamte Mastdauer; Mastlämmer, Jährlinge, Mutterschafe, Widder, Jungziegen, Ziegen und Böcke 3 Monate; Zuchtkaninchen 2 Monate."@de ;
+    schema:description "Aufenthalte auf nicht anerkannten Sömmerungsbetrieben, Viehmärkten, Ausstellungen und in Tierkliniken zählen nicht zur Mindesthaltedauer; Unterbrüche von höchstens 10 Tagen (Bankvieh, Kühe) bzw. 2 Tagen (Kälber) sind unschädlich."@de ;
+    prov:wasDerivedFrom passage:710e01ad-3873-5bb1-8d2c-2d6d3396ba0a ;
+    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
+
+condition:64eafc99-6c29-5498-89e5-686650d76881 a eCH-0264:Condition ;
+    schema:name "Es werden keine Klone gehalten."@de ;
+    prov:wasDerivedFrom passage:e8ad367c-3047-502f-b80c-196343ca839a ;
+    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
+
+condition:8115c8af-9bc3-5f3c-9771-a9d411e27269 a eCH-0264:Condition ;
+    schema:name "Zur Reproduktion werden keine Samendosen von Klonen oder von Tieren mit einem Klon unter den Eltern oder Grosseltern eingesetzt."@de ;
+    prov:wasDerivedFrom passage:e8ad367c-3047-502f-b80c-196343ca839a ;
+    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
+
+condition:5ee8c9cf-65e4-595c-a67e-636fdebe7232 a eCH-0264:Condition ;
+    schema:name "Es werden keine Tiere mit einem Klon unter den Eltern, Grosseltern oder Urgrosseltern gehalten."@de ;
+    schema:description "Ausgenommen sind in der Schweiz geborene Tiere aus einer Besamung oder Embryoübertragung vor dem 1. Januar 2019 sowie unter den Bedingungen von Kap. 10.4.2 Bst. a und b danach erzeugte Tiere."@de ;
+    prov:wasDerivedFrom passage:e8ad367c-3047-502f-b80c-196343ca839a ,
+        passage:e91b7f3d-0c4c-5218-aac7-2cf8fd6e7349 ,
+        passage:2051b8ec-3fa7-57a0-97a6-5f31726857e6 ;
+    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
+
+condition:0787277a-d972-5e3b-b544-66f355bee8a0 a eCH-0264:Condition ;
+    schema:name "Die Fensterfläche oder die Fläche einer Firstbeleuchtung mit Tageslichteinfall über das Dach beträgt mindestens 2 Prozent der gesamten Buchtenfläche des Stalls."@de ;
+    schema:description "Ställe gänzlich ohne Fenster werden nicht toleriert."@de ;
+    prov:wasDerivedFrom passage:1db2fee1-de5d-5a4c-accf-4c99872fe5b8 ;
+    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
+
+condition:0c4844af-cb26-52e1-a443-60c8a076c49d a eCH-0264:Condition ;
+    schema:name "Fütterungsarzneimittel sind klar als solche gekennzeichnet."@de ;
+    prov:wasDerivedFrom passage:81b17ab7-5065-5fe4-8a65-6d19da986590 ;
+    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
+
+condition:68498f49-8d4c-5f60-bc11-8c0d60f00694 a eCH-0264:Condition ;
+    schema:name "Fütterungsarzneimittel sind zur Vermeidung von Verwechslungen an einem separaten Ort sachgerecht und hygienisch einwandfrei gelagert."@de ;
+    prov:wasDerivedFrom passage:81b17ab7-5065-5fe4-8a65-6d19da986590 ;
+    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
+
+condition:6c2fa342-84c8-55b9-a28c-4907458f254c a eCH-0264:Condition ;
+    schema:name "Es werden keine Präparate mit dem Wirkstoff Pregnant Mare Serum Gonadotropin (PMSG, auch eCG) angewendet."@de ;
+    schema:description "Synthetisch hergestellte Alternativ- oder Ersatzpräparate sind vom Verbot nicht betroffen."@de ;
+    prov:wasDerivedFrom passage:da652b7c-5885-5191-b8b3-00711feef061 ,
+        passage:bb0a63a8-e7bc-5b30-a089-86e1824cba2b ;
+    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf ,
+        program:2ca06fb2-9d46-5717-8fa7-8dd85bcfdd23 .
+
+condition:bc1201b6-2738-5070-bb9d-6eda5cae980c a eCH-0264:Condition ;
+    schema:name "Es werden nur von Agroscope (Posieux) zugelassene Futtermittel eingesetzt."@de ;
+    prov:wasDerivedFrom passage:5fc9ca4c-f9d2-52a0-840c-624c5ff8b8f3 ;
+    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
+
+condition:38ccd3e2-968d-523f-923a-4d698c6086e6 a eCH-0264:Condition ;
+    schema:name "Die Anwendungsvorschriften der Futtermittel, Futterkonservierungs- und Lagerungsmittel sind eingehalten."@de ;
+    prov:wasDerivedFrom passage:5fc9ca4c-f9d2-52a0-840c-624c5ff8b8f3 ;
+    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
+
+condition:b39dd50d-8231-5b9c-94a0-5b23c545ba42 a eCH-0264:Condition ;
+    schema:name "Palmöl und Palmfett werden weder als Einzelfuttermittel noch als Komponente in Mischfuttermitteln eingesetzt."@de ;
+    schema:description "Ausgenommen sind kleine Mengen für das Coating von Futtermittelzusatzstoffen sowie Nebenprodukte der Nahrungsmittelindustrie, die Palmöl oder Palmfett enthalten können."@de ;
+    prov:wasDerivedFrom passage:a3b02d92-e1a0-5753-81fe-f3a0efaebc30 ;
+    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
+
+condition:c745b90f-c620-5556-9c96-ad037501db79 a eCH-0264:Condition ;
+    schema:name "Die in Misch- und Einzelfuttermitteln eingesetzte Soja stammt aus nachhaltigem Anbau."@de ;
+    prov:wasDerivedFrom passage:a3b02d92-e1a0-5753-81fe-f3a0efaebc30 ;
+    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
+
+condition:3a3aee64-74e7-58e7-8145-69fe0b27b4a5 a eCH-0264:Condition ;
+    schema:name "Die eingesetzten Futterkomponenten Bruchreis, Maiskleber und Dextrose stammen aus verantwortungsvollen Quellen."@de ;
+    schema:description "Übergangsfrist für Dextrose: ab 1. Januar 2026 zu 50 Prozent, ab 1. Januar 2027 zu 100 Prozent."@de ;
+    prov:wasDerivedFrom passage:a3b02d92-e1a0-5753-81fe-f3a0efaebc30 ;
+    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
+
+condition:06e0b3f0-38ce-5f35-8613-db5f36fcee2b a eCH-0264:Condition ;
+    schema:name "Futterweizen, Futtergerste und Futterhafer stammen aus Anbau ohne Abreifebeschleunigung mit Glyphosat (Sikkation)."@de ;
+    prov:wasDerivedFrom passage:a3b02d92-e1a0-5753-81fe-f3a0efaebc30 ;
+    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
+
+condition:18605f01-5595-535f-99d9-8b223694e40f a eCH-0264:Condition ;
+    schema:name "Für zugekaufte Futtermittel und Futter-Rohkomponenten liegen Nachweise des Verkäufers mit der Bestätigung «QM» oder «QM-SF» vor, etwa auf Lieferschein, Etikette oder elektronischem Dokument."@de ;
+    prov:wasDerivedFrom passage:a3b02d92-e1a0-5753-81fe-f3a0efaebc30 ;
+    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
+
+condition:af5064fb-e337-5cdd-8c2b-210544111bb9 a eCH-0264:Condition ;
+    schema:name "Auf Betrieben, die eigene Mischfuttermittel mit Zusatzstoffen oder mit Vormischungen von Vitaminen oder Spurenelementen herstellen, für die nach Anhang 2 der Futtermittelbuch-Verordnung ein Höchstgehalt gilt, ist die Herstellung bei Agroscope (Posieux) gemeldet."@de ;
+    prov:wasDerivedFrom passage:45ec1890-cb5a-51ef-bacf-7ecff493efba ;
+    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
+
+condition:9780504b-8318-5ec4-9751-323a7aed0bd4 a eCH-0264:Condition ;
+    schema:name "Auf Betrieben, die eigene Mischfuttermittel mit Zusatzstoffen oder Vormischungen herstellen, wird nach der Branchenleitlinie zur Herstellung von Mischfutter auf Landwirtschaftsbetrieben oder nach einem gleichwertigen Qualitätssicherungs- oder HACCP-Konzept gearbeitet."@de ;
+    prov:wasDerivedFrom passage:f53c3c4f-20e6-5b24-be63-b14313168305 ;
+    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
+
+condition:41fa58bf-f9dc-5e44-abd6-44d14703e5ac a eCH-0264:Condition ;
+    schema:name "Fischmehl wird nicht direkt an Schweine verfüttert."@de ;
+    prov:wasDerivedFrom passage:c3b1d5d9-93ab-57be-a34d-4c2139923e28 ;
+    eCH-0264:appliesTo program:048ac73d-725a-53d5-bd5f-0fe7205a8e1f .
+
+condition:e03e2afe-d29e-5df7-b7cc-5c3f13c7a487 a eCH-0264:Condition ;
+    schema:name "Auf Betrieben, die Fischmehl für eigene Futtermischungen verwenden, ist die Herstellung bei Agroscope (Posieux) gemeldet und eine Kopie der schriftlichen Meldung vorhanden."@de ;
+    prov:wasDerivedFrom passage:c3b1d5d9-93ab-57be-a34d-4c2139923e28 ;
+    eCH-0264:appliesTo program:048ac73d-725a-53d5-bd5f-0fe7205a8e1f .
+
+condition:fbadbd40-6b23-54c3-99cf-667ba1f354d9 a eCH-0264:Condition ;
+    schema:name "Auf Betrieben, die Fischmehl für eigene Futtermischungen verwenden, ist über die Zumischung von Fischmehl Buch geführt."@de ;
+    prov:wasDerivedFrom passage:c3b1d5d9-93ab-57be-a34d-4c2139923e28 ;
+    eCH-0264:appliesTo program:048ac73d-725a-53d5-bd5f-0fe7205a8e1f .
+
+condition:d5aded7a-b921-5a8a-ae8e-48868894bba6 a eCH-0264:Condition ;
+    schema:name "Es werden nur Konservierungs-, Schädlingsbekämpfungs-, Desinfektions- und Vorratsschutzmittel eingesetzt, die in der Schweiz von Agroscope (Posieux) oder vom BLV zugelassen sind."@de ;
+    prov:wasDerivedFrom passage:ff063b88-53c7-5cb0-9af0-33962e700c34 ;
+    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
+
+condition:0689ab86-1bb3-5ab2-b7ff-f93a31388cea a eCH-0264:Condition ;
+    schema:name "Schädlingsbekämpfungs-, Desinfektions-, Vorratsschutz- und Siliermittel sind kühl, trocken, dunkel, vor Verschmutzung geschützt und für Kinder unerreichbar aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:43e307f8-fbb4-5ff3-af29-f46a6e20d9c2 ;
+    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
+
+condition:8a00fd62-26e5-5c6d-9814-81f7e456bd6d a eCH-0264:Condition ;
+    schema:name "Bei jeder Lieferung von QM-Tieren ist die persönliche QM-Vignette der Tierhalterin oder des Tierhalters auf dem Begleitdokument angebracht."@de ;
+    schema:description "Tiere, welche die Anforderungen an Herkunft und Mindesthaltedauer nicht erfüllen, werden nicht mit der QM-Vignette ausgezeichnet."@de ;
+    prov:wasDerivedFrom passage:b93289ae-a89d-59da-8f64-b3db927ab59a ;
+    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
+
+condition:3d4ee6de-4e90-5364-83d3-56c0cbc10671 a eCH-0264:Condition ;
+    schema:name "Bei Kaninchen sind die Lieferscheine als Herkunftsnachweis während mindestens drei Jahren aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:b93289ae-a89d-59da-8f64-b3db927ab59a ;
+    eCH-0264:appliesTo program:77e6fd52-bd76-5b4f-a874-8a403d10415c .
+
+condition:e3279e75-aa05-5361-8fee-becc07ba8330 a eCH-0264:Condition ;
+    schema:name "Für Kaninchen ist ein Tierverzeichnis geführt, das alle Zu- und Abgänge mit Anzahl Tiere und Datum festhält."@de ;
+    prov:wasDerivedFrom passage:62ffe04c-4c53-5f92-b0d8-58257d28c493 ;
+    eCH-0264:appliesTo program:77e6fd52-bd76-5b4f-a874-8a403d10415c .
+
+condition:a51f6d9a-4b79-5832-947e-20be30dfd26c a eCH-0264:Condition ;
+    schema:name "Das Tierverzeichnis für Kaninchen ist während mindestens drei Jahren aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:62ffe04c-4c53-5f92-b0d8-58257d28c493 ;
+    eCH-0264:appliesTo program:77e6fd52-bd76-5b4f-a874-8a403d10415c .
+
+condition:62ef5c49-e9bd-5ae6-b324-1c1ed66f1945 a eCH-0264:Condition ;
+    schema:name "Für alle betriebsfremden Besucherinnen und Besucher von Schweineställen ist ein Besucherjournal mit Besuchsdatum, Name sowie Datum und Ort des letzten Kontakts mit Schweinen geführt."@de ;
+    prov:wasDerivedFrom passage:c5618b35-1202-5b91-8615-db81024eea4e ;
+    eCH-0264:appliesTo program:048ac73d-725a-53d5-bd5f-0fe7205a8e1f .
+
+condition:f3a9321d-84e1-5f82-b415-908eacef85b4 a eCH-0264:Condition ;
+    schema:name "Das Besucherjournal für Schweineställe ist in der Nähe der Stalltüre angebracht oder aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:c5618b35-1202-5b91-8615-db81024eea4e ;
+    eCH-0264:appliesTo program:048ac73d-725a-53d5-bd5f-0fe7205a8e1f .
+
+condition:02add94a-dfa1-5e2b-a2a0-8448dbfddbe8 a eCH-0264:Condition ;
+    schema:name "Das Besucherjournal für Schweineställe ist während mindestens drei Jahren aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:c5618b35-1202-5b91-8615-db81024eea4e ;
+    eCH-0264:appliesTo program:048ac73d-725a-53d5-bd5f-0fe7205a8e1f .
+
+condition:2f92a0fa-5d85-5268-a1d4-1343c9df628e a eCH-0264:Condition ;
+    schema:name "Für betriebsfremde Personen stehen beim Betreten von Schweineställen ein sauberes Becken mit sauberer Desinfektionslösung, saubere Stiefel, eine Handwaschgelegenheit und bis unter die Knie reichende Schutzkleidung bereit."@de ;
+    prov:wasDerivedFrom passage:44fa189c-6615-553e-901a-e975ce49db6e ;
+    eCH-0264:appliesTo program:048ac73d-725a-53d5-bd5f-0fe7205a8e1f .
+
+condition:d7e8316f-9d9a-5abf-99f1-232cfc93b39d a eCH-0264:Condition ;
+    schema:name "Für zugekaufte Futtermittel, ausgenommen Heu, Stroh und hofeigene Futtermittel ohne Zusätze, sind die Lieferdokumente oder Etiketten mit den Produktdeklarationen während mindestens drei Jahren aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:c5f24378-e9d6-5d6a-87f6-bd50dd1b2322 ;
+    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
+
+condition:6f43e558-0587-530c-9eed-8bfd0aba8a04 a eCH-0264:Condition ;
+    schema:name "Die Lieferscheine oder Rechnungen von Schädlingsbekämpfungs-, Vorratsschutz-, Desinfektions- und Siliermitteln mit genauer Produktbezeichnung sind während mindestens drei Jahren aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:536d8596-4533-565a-b564-2de9062b801d ;
+    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
+
+condition:09cd11e2-5860-511b-bf61-273c7c8cefd4 a eCH-0264:Condition ;
+    schema:name "Bei Gruppen- und Buchtenhaltung, ausgenommen Rinder in Laufställen mit Liegeboxen, liegt ein aktueller Stallplan oder eine Skizze mit Stallgrundriss, Buchtenmassen, Fressplatzverhältnissen und Fensterflächen vor."@de ;
+    prov:wasDerivedFrom passage:f222be1f-d14d-520a-9a1b-f71a1e064c72 ;
+    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
+
+condition:5baeee8d-9c53-51d0-92f4-cbd82a0140ca a eCH-0264:Condition ;
+    schema:name "Ferkel stammen von QM-Schweizer Fleisch anerkannten Zuchtbetrieben."@de ;
+    prov:wasDerivedFrom passage:2b81b305-ee3e-53cd-b78b-d2b673c7c602 ;
+    eCH-0264:appliesTo program:048ac73d-725a-53d5-bd5f-0fe7205a8e1f .
+
+condition:3afbd794-1c73-5c7b-bc31-2e0a807e3e29 a eCH-0264:Condition ;
+    schema:name "In der Kälbermast ist der Kuhmilch oder dem Milchgemisch Eisen in Form geeigneter Präparate zugesetzt, sodass der Eisengehalt mindestens 2 mg pro kg beträgt."@de ;
+    prov:wasDerivedFrom passage:61f8e55d-ddbd-552e-bb6d-9b7adec7f008 ;
+    eCH-0264:appliesTo program:7cea8f8e-09b8-50e8-ac9a-d46aaa0b6621 .
+
+condition:1780a6bf-8549-57f8-a15d-1b73e58b2a14 a eCH-0264:Condition ;
+    schema:name "Die Berichte der öffentlich-rechtlichen Kontrollen, insbesondere zu ÖLN, BTS, RAUS, GMF und Tierschutz, liegen zur Einsicht vor."@de ;
+    prov:wasDerivedFrom passage:4a08f0a4-2392-51f6-99ab-cffe09400e8e ,
+        passage:55428ab4-3b5d-5181-a711-9dad0a6e84df ;
+    eCH-0264:appliesTo program:2ca06fb2-9d46-5717-8fa7-8dd85bcfdd23 .
+
+condition:8e9e516b-6f4e-51f0-84f2-3240a8420b23 a eCH-0264:Condition ;
+    schema:name "Die Tiere sind sauber."@de ;
+    prov:wasDerivedFrom passage:f4f5b9cc-98ea-5c6b-b3ae-92319b340d0c ;
+    eCH-0264:appliesTo program:2ca06fb2-9d46-5717-8fa7-8dd85bcfdd23 .
+
+condition:6b16fcc7-3a6c-581f-bbd7-6879397838c2 a eCH-0264:Condition ;
+    schema:name "Die Liegeflächen sind jederzeit korrekt eingestreut."@de ;
+    prov:wasDerivedFrom passage:f4f5b9cc-98ea-5c6b-b3ae-92319b340d0c ;
+    eCH-0264:appliesTo program:2ca06fb2-9d46-5717-8fa7-8dd85bcfdd23 .
+
+condition:d61e9b4a-681d-59bc-ab97-350e774e3dce a eCH-0264:Condition ;
+    schema:name "Die Stall- und Auslaufflächen werden regelmässig entmistet."@de ;
+    prov:wasDerivedFrom passage:f4f5b9cc-98ea-5c6b-b3ae-92319b340d0c ;
+    eCH-0264:appliesTo program:2ca06fb2-9d46-5717-8fa7-8dd85bcfdd23 .
+
+condition:625d1242-546f-5303-9fe3-d468d6f4ce9a a eCH-0264:Condition ;
+    schema:name "Für den Einsatz von Tierarzneimitteln besteht eine Tierarzneimittelvereinbarung mit der Bestandestierärztin oder dem Bestandestierarzt."@de ;
+    prov:wasDerivedFrom passage:bb0a63a8-e7bc-5b30-a089-86e1824cba2b ;
+    eCH-0264:appliesTo program:2ca06fb2-9d46-5717-8fa7-8dd85bcfdd23 .
+
+condition:efadebc3-96ab-5345-92a1-f37edc382010 a eCH-0264:Condition ;
+    schema:name "Alle auf dem Betrieb vorhandenen Tierarzneimittel sind unmittelbar beim Bezug im Inventar eingetragen."@de ;
+    prov:wasDerivedFrom passage:bb0a63a8-e7bc-5b30-a089-86e1824cba2b ,
+        passage:c8f7c4b0-43a5-5828-a437-0d299debaec9 ;
+    eCH-0264:appliesTo program:2ca06fb2-9d46-5717-8fa7-8dd85bcfdd23 .
+
+condition:577e27db-dcd7-5197-a03d-2847df05a0ef a eCH-0264:Condition ;
+    schema:name "Sämtliche Behandlungen mit Tierarzneimitteln sind lückenlos und laufend im Behandlungsjournal eingetragen."@de ;
+    prov:wasDerivedFrom passage:bb0a63a8-e7bc-5b30-a089-86e1824cba2b ,
+        passage:c8f7c4b0-43a5-5828-a437-0d299debaec9 ;
+    eCH-0264:appliesTo program:2ca06fb2-9d46-5717-8fa7-8dd85bcfdd23 .
+
+condition:2f4c9004-9169-5e87-bfa5-99c0e1bb7d63 a eCH-0264:Condition ;
+    schema:name "Es werden keine chemisch-synthetischen Leistungsförderer verfüttert."@de ;
+    prov:wasDerivedFrom passage:e9ce0d97-36d1-508c-b0b0-a6fa35261a7a ;
+    eCH-0264:appliesTo program:2ca06fb2-9d46-5717-8fa7-8dd85bcfdd23 .
+
+condition:81c5d7b9-2953-5d1f-a7c2-44ac8d0b4e39 a eCH-0264:Condition ;
+    schema:name "Es werden keine chemisch-synthetischen Aminosäuren verfüttert."@de ;
+    prov:wasDerivedFrom passage:e9ce0d97-36d1-508c-b0b0-a6fa35261a7a ;
+    eCH-0264:appliesTo program:2ca06fb2-9d46-5717-8fa7-8dd85bcfdd23 .
+
+condition:a9d0f4d1-fb63-545e-a149-2e0fe8d0d2fd a eCH-0264:Condition ;
+    schema:name "Es wird kein Futterharnstoff verfüttert."@de ;
+    prov:wasDerivedFrom passage:e9ce0d97-36d1-508c-b0b0-a6fa35261a7a ;
+    eCH-0264:appliesTo program:2ca06fb2-9d46-5717-8fa7-8dd85bcfdd23 .
+
+condition:82a21f6b-406d-5cdf-a654-facfa2bbe11d a eCH-0264:Condition ;
+    schema:name "Es werden keine tierischen Eiweisse und keine tierischen Fette verfüttert."@de ;
+    prov:wasDerivedFrom passage:e9ce0d97-36d1-508c-b0b0-a6fa35261a7a ;
+    eCH-0264:appliesTo program:2ca06fb2-9d46-5717-8fa7-8dd85bcfdd23 .
+
+condition:2ad2b846-a0a8-5dd0-8cca-e52c2d296837 a eCH-0264:Condition ;
+    schema:name "Alle Anbauflächen liegen in der Schweiz, im Fürstentum Liechtenstein, im Zollanschlussgebiet Büsingen, in der Freizone Genf oder in der ausländischen Grenzzone auf Flächen, die seit mindestens 1. Januar 2014 ununterbrochen von Schweizer Betrieben bewirtschaftet werden."@de ;
+    prov:wasDerivedFrom passage:44ed8c97-63df-5408-b1a4-3fc40646a993 ,
+        passage:0ae13cfc-9354-51f7-8e06-ded83faaf36f ,
+        passage:fdb6679a-1af6-57bd-b19d-5b805684e3d4 ;
+    eCH-0264:appliesTo program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb ,
+        program:500042ae-6960-5168-9af2-75135fc3620c .
+
+condition:a8162caf-ede4-5b86-af62-e2282b17eb8f a eCH-0264:Condition ;
+    schema:name "Es werden ausschliesslich gentechnisch nicht veränderte Pflanzen angebaut."@de ;
+    prov:wasDerivedFrom passage:44ed8c97-63df-5408-b1a4-3fc40646a993 ,
+        passage:0ae13cfc-9354-51f7-8e06-ded83faaf36f ,
+        passage:fdb6679a-1af6-57bd-b19d-5b805684e3d4 ;
+    eCH-0264:appliesTo program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb ,
+        program:500042ae-6960-5168-9af2-75135fc3620c .
+
+condition:31b25d46-32f9-5f47-9154-9acc9875cd9f a eCH-0264:Condition ;
+    schema:name "Auf Betrieben, die auch Druschfrüchte anbauen, welche die Suisse-Garantie-Anforderungen nicht erfüllen, ist der Warenfluss mit geeigneten Massnahmen getrennt."@de ;
+    prov:wasDerivedFrom passage:0ae13cfc-9354-51f7-8e06-ded83faaf36f ;
+    eCH-0264:appliesTo program:500042ae-6960-5168-9af2-75135fc3620c .
+
+condition:4bcaaab9-cb7d-5153-b380-d3e58807db6f a eCH-0264:Condition ;
+    schema:name "Für Druschfrüchte wird ausschliesslich amtlich geprüftes, zertifiziertes Saatgut ausgesät, das die Qualitätsanforderungen der Vermehrungsmaterial-Verordnung und von swisssem erfüllt."@de ;
+    prov:wasDerivedFrom passage:ef985c89-37f6-519c-b6ed-513d96e12a2d ,
+        passage:fbb67826-f982-5970-aed4-e9fc5fe4f9e6 ;
+    eCH-0264:appliesTo program:500042ae-6960-5168-9af2-75135fc3620c .
+
+condition:e01fc452-f850-579f-b66d-a263e82a5c74 a eCH-0264:Condition ;
+    schema:name "Bei Druschfrüchten mit einer Liste empfohlener Sorten von swiss granum werden nur Sorten angebaut, die auf der aktuellen oder einer bisherigen Liste, im Aufnahmeverfahren oder auf der jährlichen Zusatzliste von swiss granum stehen."@de ;
+    schema:description "Ausgenommen sind Kulturen ohne Liste empfohlener Sorten, z. B. Sommerraps, Lein oder Nackthafer."@de ;
+    prov:wasDerivedFrom passage:ef985c89-37f6-519c-b6ed-513d96e12a2d ;
+    eCH-0264:appliesTo program:500042ae-6960-5168-9af2-75135fc3620c .
+
+condition:e49723a3-e3be-5ed5-8a99-9aca12f47b18 a eCH-0264:Condition ;
+    schema:name "Sämtliche Aufzeichnungen liegen spätestens eine Woche nach Ausführung einer Arbeit lückenlos und schriftlich auf Papier oder elektronisch vor."@de ;
+    prov:wasDerivedFrom passage:86429aa0-4370-5198-b59f-90a1368dc402 ,
+        passage:da91ab3f-c17d-5188-bae9-15e2dc105260 ;
+    eCH-0264:appliesTo program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb ,
+        program:500042ae-6960-5168-9af2-75135fc3620c .
+
+condition:c1e84bc2-048c-53b0-8306-360e97494853 a eCH-0264:Condition ;
+    schema:name "Die Produzentenetikette ist nach dem Manual Produzentenetikette und dem Gestaltungsmanual von Suisse Garantie gestaltet und angewendet."@de ;
+    prov:wasDerivedFrom passage:fa79c6a0-1904-527c-bbf8-86274c9003f7 ,
+        passage:02b66a5b-2816-59bc-99bd-8b03758e1e70 ;
+    eCH-0264:appliesTo program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .
+
+condition:5bedaa48-d6d9-5428-811f-7f158a0dc56e a eCH-0264:Condition ;
+    schema:name "Zwischen dem Produzenten und dem ersten Vermarkter ist die Rückverfolgbarkeit jedes Produkts lückenlos gewährleistet, über die Produzentenetikette oder bei Lieferung ohne Gebinde über die Lieferpapiere."@de ;
+    prov:wasDerivedFrom passage:e15cdaf7-f979-5862-bab6-9df4ca5145f7 ;
+    eCH-0264:appliesTo program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .
+
+condition:3d20e045-8de9-5737-896b-b14b163b6c6a a eCH-0264:Condition ;
+    schema:name "Sämtliche Zu- und Verkäufe von Suisse-Garantie-Ware sind dokumentiert und auf den Lieferpapieren als «Suisse Garantie», «SGA» oder «SG» deklariert."@de ;
+    prov:wasDerivedFrom passage:44ed8c97-63df-5408-b1a4-3fc40646a993 ;
+    eCH-0264:appliesTo program:d55375bb-e0e9-5832-b083-59e7c32c14b7 .
+
+condition:72772add-040b-52d8-a031-b5b97ea5083d a eCH-0264:Condition ;
+    schema:name "Legehennen und Elterntiere haben einen Aussenklimabereich (AKB)."@de ;
+    schema:description "Ab 2027 gilt die AKB-Pflicht auch für Aufzuchttiere."@de ;
+    prov:wasDerivedFrom passage:f08a0b4c-558c-57b5-a756-83ec4b269919 ;
+    eCH-0264:appliesTo program:a6a7b0b8-c25a-59fb-a95b-b2fbda5fe16c .
+
+condition:32fb8c4f-2d78-5918-9cbc-85aca26feb73 a eCH-0264:Condition ;
+    schema:name "Die Legehennen sind in der Schweiz geschlüpft und ihre Elterntiere wurden in der Schweiz gehalten."@de ;
+    schema:description "Elterntiere werden im Alter von höchstens einem Tag in die Schweiz importiert; Ausnahmen für Rassenversuche bewilligt der GalloSuisse-Vorstand."@de ;
+    prov:wasDerivedFrom passage:f08a0b4c-558c-57b5-a756-83ec4b269919 ;
+    eCH-0264:appliesTo program:a6a7b0b8-c25a-59fb-a95b-b2fbda5fe16c .
+
+condition:310ac50f-6e0a-5d8b-8f21-3f327ace5097 a eCH-0264:Condition ;
+    schema:name "Die Legehennen wurden auf Betrieben in der Schweiz, im Fürstentum Liechtenstein oder im Zollanschlussgebiet Büsingen aufgezogen und werden dort gehalten."@de ;
+    prov:wasDerivedFrom passage:4ee9ddfc-7941-52ad-8dd2-c6f7327bc07d ,
+        passage:44ed8c97-63df-5408-b1a4-3fc40646a993 ;
+    eCH-0264:appliesTo program:a6a7b0b8-c25a-59fb-a95b-b2fbda5fe16c .
+
+condition:4829e69a-a800-5474-a56a-302ea745113d a eCH-0264:Condition ;
+    schema:name "Auf dem Legebetrieb erfüllen alle Hennen die Anforderungen des Branchenreglements Suisse Garantie für Eier."@de ;
+    prov:wasDerivedFrom passage:f08a0b4c-558c-57b5-a756-83ec4b269919 ;
+    eCH-0264:appliesTo program:a6a7b0b8-c25a-59fb-a95b-b2fbda5fe16c .
+
+condition:187337bf-ed11-568a-af21-cb2d179d7082 a eCH-0264:Condition ;
+    schema:name "Die Legehennen erhalten nur Futter, das in der Schweiz zu Mischfutter verarbeitet wurde."@de ;
+    prov:wasDerivedFrom passage:f08a0b4c-558c-57b5-a756-83ec4b269919 ;
+    eCH-0264:appliesTo program:a6a7b0b8-c25a-59fb-a95b-b2fbda5fe16c .
