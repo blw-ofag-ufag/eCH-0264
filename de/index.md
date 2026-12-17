@@ -417,9 +417,9 @@ ISO 704 und eCH-0128 \[eCH-0128\]:
 Wo im Material für denselben Sachverhalt unterschiedliche Begriffe
 verwendet werden, legt das Glossar eine Vorzugsbenennung fest und führt
 die übrigen als Synonyme, zum Beispiel «Mangel» mit den Synonymen
-«Beanstandung» und «Abweichung». Uneinheitlich verwendete Begriffe wie
-«Teilbetrieb» werden mit einer Anmerkung auf die rechtlich definierten
-Begriffe verwiesen.
+«Abweichung» und «Nichtkonformität». Uneinheitlich verwendete Begriffe
+wie «Teilbetrieb» werden mit einer Anmerkung auf die rechtlich
+definierten Begriffe verwiesen.
 
 ## Governance
 
@@ -708,50 +708,22 @@ Quellenangabe wurden sinngemäss aus der genannten Quelle übernommen.
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;"><strong>ACmobile</strong></td>
-<td style="text-align: left;"><p>Mobile Anwendung zur Erfassung von
-Kontrollergebnissen auf dem Tablet, deren Checklisten auf den
-Kontrollrubriken von Acontrol beruhen.</p>
-<p><em>Oberbegriff</em>: Acontrol</p></td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Acontrol</strong></td>
-<td style="text-align: left;"><p>Informationssystem des Bundes, in dem
-die Daten der öffentlich-rechtlichen Kontrollen in der
-landwirtschaftlichen Primärproduktion zusammengeführt werden.</p>
+<td style="text-align: left;"><strong>Acontrol</strong>
+(Informationssystem für Kontrolldaten)</td>
+<td style="text-align: left;"><p>Informationssystem des BLW für die
+Planung, Erfassung und Verwaltung von Kontrollen nach dem
+Landwirtschaftsgesetz und für die Auswertung der Kontrollergebnisse.</p>
 <p><em>Verwandt</em>: Kantonales Agrarinformationssystem</p></td>
 </tr>
 <tr>
-<td
-style="text-align: left;"><strong>AGIS-Betriebsidentifikationsnummer</strong>
-(AGIS_ID_B)</td>
-<td style="text-align: left;"><p>Identifikationsnummer eines Betriebs im
-Agrarpolitischen Informationssystem AGIS.</p>
-<p><em>Oberbegriff</em>: Identifikator</p></td>
-</tr>
-<tr>
-<td
-style="text-align: left;"><strong>AGIS-Personenidentifikationsnummer</strong>
-(AGIS_ID_P)</td>
-<td style="text-align: left;"><p>Identifikationsnummer einer Person im
-Agrarpolitischen Informationssystem AGIS.</p>
-<p><em>Oberbegriff</em>: Identifikator</p></td>
-</tr>
-<tr>
 <td style="text-align: left;"><strong>Agrarpolitisches
-Informationssystem</strong> (AGIS)</td>
-<td style="text-align: left;"><p>Informationssystem des Bundes, in dem
-die Kantone die Struktur- und Direktzahlungsdaten der Betriebe,
-Personen, Flächen und Tiere zusammenführen.</p>
+Informationssystem</strong> (Informationssystem für Betriebs-, Struktur-
+und Beitragsdaten)</td>
+<td style="text-align: left;"><p>Informationssystem des BLW für den
+Vollzug des Landwirtschaftsgesetzes, das die von den Kantonen
+beschafften Betriebs-, Struktur- und Direktzahlungsdaten enthält.</p>
 <p><em>Verwandt</em>: Identifikator, Kantonales
 Agrarinformationssystem</p></td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Agricheck</strong></td>
-<td style="text-align: left;"><p>Webanwendung des BLW, mit der
-Bewirtschafterinnen und Bewirtschafter die öffentlich-rechtlichen und
-privatrechtlichen Kontrollpunkte abfragen können.</p>
-<p><em>Verwandt</em>: Kontrollpunkt</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>agridata.ch</strong></td>
@@ -762,9 +734,10 @@ mit Einverständnis der Datenproduzentinnen und Datenproduzenten.</p>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Akkreditierung</strong></td>
-<td style="text-align: left;"><p>Formelle Anerkennung der fachlichen
-Kompetenz einer Kontroll- oder Zertifizierungsstelle, Kontrollen nach
-einer bestimmten Norm durchzuführen.</p>
+<td style="text-align: left;"><p>Formelle Bestätigung durch die
+Schweizerische Akkreditierungsstelle (SAS), dass eine Kontroll- oder
+Zertifizierungsstelle die Anforderungen einer bestimmten Norm erfüllt
+und für einen festgelegten Geltungsbereich fachlich kompetent ist.</p>
 <p><em>Verwandt</em>: Kontrollstelle</p></td>
 </tr>
 <tr>
@@ -779,19 +752,28 @@ und privatrechtliche Kontrollen zu optimieren.</p>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Amtliche Fachassistentin oder
-amtlicher Fachassistent</strong></td>
-<td style="text-align: left;"><p>Qualifikation für Personen, die im
-öffentlichen Veterinärwesen in einem bestimmten Fachbereich, zum
-Beispiel Tierschutz, amtliche Kontrollen durchführen.</p>
-<p><em>Oberbegriff</em>: Qualifikation</p></td>
+amtlicher Fachassistent</strong> (AFA)</td>
+<td style="text-align: left;"><p>Kontrollperson im öffentlichen
+Veterinärwesen, die in der Fachrichtung Primärproduktion oder Tierschutz
+ausgebildet ist und unter der Aufsicht einer amtlichen Tierärztin oder
+eines amtlichen Tierarztes amtliche Kontrollen durchführt.</p>
+<p><em>Oberbegriff</em>: Kontrollperson</p>
+<p><em>Verwandt</em>: Qualifikation</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Anforderung</strong>
 (Vorgabe)</td>
 <td style="text-align: left;"><p>Einzelne verbindliche Vorgabe aus einem
 Regelwerk, die auf einem Kontrollobjekt einzuhalten ist.</p>
-<p><em>Verwandt</em>: Kontrollpunkt, Regelwerk,
-Sammel-Kontrollpunkt</p></td>
+<p><em>Verwandt</em>: Kontrollpunkt, Regelwerk</p></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Angemeldete
+Kontrolle</strong></td>
+<td style="text-align: left;"><p>Kontrolle, die der Bewirtschafterin
+oder dem Bewirtschafter im Voraus angekündigt wird.</p>
+<p><em>Oberbegriff</em>: Kontrollart</p>
+<p><em>Verwandt</em>: Unangemeldete Kontrolle</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Begleitgruppe Landwirtschaftliche
@@ -804,38 +786,30 @@ Aktionsplans Kontrollen begleitet.</p>
 Landwirtschaftsbetrieben</p></td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Besonders tierfreundliche
-Stallhaltungssysteme</strong> (BTS)</td>
-<td style="text-align: left;"><p>Direktzahlungsprogramm des Tierwohls,
-das Beiträge für die Haltung von Nutztieren in besonders
-tierfreundlichen Stallhaltungssystemen ausrichtet.</p>
-<p><em>Oberbegriff</em>: Direktzahlungsprogramm</p></td>
-</tr>
-<tr>
 <td style="text-align: left;"><strong>Betrieb</strong>
 (Ganzjahresbetrieb)</td>
 <td style="text-align: left;"><p>Landwirtschaftliches Unternehmen, das
 Pflanzenbau, Nutztierhaltung oder beide Betriebszweige betreibt, eine
 oder mehrere Produktionsstätten umfasst, rechtlich, wirtschaftlich,
-organisatorisch und finanziell selbständig ist, ein eigenes
-Betriebsergebnis ausweist und während des ganzen Jahres bewirtschaftet
-wird.</p>
+organisatorisch und finanziell selbständig sowie unabhängig von anderen
+Betrieben ist, ein eigenes Betriebsergebnis ausweist und während des
+ganzen Jahres bewirtschaftet wird.</p>
 <p><em>Oberbegriff</em>: Kontrollobjekt</p>
 <p><em>Verwandt</em>: Bewirtschafterin oder Bewirtschafter,
 Produktionsstätte</p></td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Bewegungsdaten</strong>
-(Transaktionsdaten)</td>
-<td style="text-align: left;"><p>Kontrolldaten, die bei einer einzelnen
-Kontrolle entstehen, zum Beispiel Kontrollergebnisse, Mängel und
-Massnahmen.</p>
-<p><em>Oberbegriff</em>: Kontrolldaten</p>
-<p><em>Verwandt</em>: Stammdaten</p></td>
+<td style="text-align: left;"><strong>Betriebsgemeinschaft</strong></td>
+<td style="text-align: left;"><p>Zusammenschluss von zwei oder mehr
+Betrieben zu einem einzigen Betrieb, dessen Bewirtschafterinnen und
+Bewirtschafter ihn gestützt auf einen schriftlichen Vertrag gemeinsam
+auf eigene Rechnung und Gefahr führen.</p>
+<p><em>Oberbegriff</em>: Betrieb</p>
+<p><em>Verwandt</em>: Teilbetrieb</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Bewirtschafterin oder
-Bewirtschafter</strong> (Bewirtschafter/in)</td>
+Bewirtschafter</strong> (Produzent)</td>
 <td style="text-align: left;"><p>Natürliche oder juristische Person oder
 Personengesellschaft, die einen Betrieb auf eigene Rechnung und Gefahr
 führt und damit das Geschäftsrisiko trägt.</p>
@@ -845,9 +819,10 @@ Datenproduzent</p></td>
 <tr>
 <td style="text-align: left;"><strong>Bewirtschafterwechsel</strong>
 (Betriebsleiterwechsel)</td>
-<td style="text-align: left;"><p>Übergang der Bewirtschaftung eines
-Betriebs von einer Bewirtschafterin oder einem Bewirtschafter auf eine
-andere Person.</p>
+<td style="text-align: left;"><p>Änderung der Person oder der Personen,
+die einen Betrieb als Bewirtschafterin oder Bewirtschafter führen, zum
+Beispiel durch Übergabe oder Pacht des Betriebs oder durch den Ausstieg
+einer Mitbewirtschafterin oder eines Mitbewirtschafters.</p>
 <p><em>Oberbegriff</em>: Bewirtschafterin oder Bewirtschafter</p></td>
 </tr>
 <tr>
@@ -862,51 +837,51 @@ Erzeugnisse und Lebensmittel.</p>
 <td
 style="text-align: left;"><strong>Biodiversitätsförderfläche</strong>
 (BFF)</td>
-<td style="text-align: left;"><p>Landwirtschaftlich genutzte Fläche, die
-nach den Anforderungen der Direktzahlungsverordnung zur Förderung der
-Biodiversität bewirtschaftet wird und für die Biodiversitätsbeiträge
-ausgerichtet werden.</p>
-<p><em>Oberbegriff</em>: Direktzahlungsprogramm</p></td>
+<td style="text-align: left;"><p>Fläche oder Baum eines Betriebs, die
+oder der nach den Anforderungen der Direktzahlungsverordnung zur
+Förderung der Biodiversität bewirtschaftet wird.</p>
+<p><em>Verwandt</em>: Direktzahlungsprogramm, Ökologischer
+Leistungsnachweis</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Bundesamt für
 Landwirtschaft</strong> (BLW)</td>
-<td style="text-align: left;"><p>Bundesamt, das die Kontrollrubriken und
-Kontrollpunkte des Direktzahlungssystems festlegt, den Vollzug der VKKL
-überwacht und das System Acontrol betreibt.</p>
+<td style="text-align: left;"><p>Bundesamt im Eidgenössischen
+Departement für Wirtschaft, Bildung und Forschung (WBF), das für die
+Kontrollbereiche der Direktzahlungen, der biologischen Landwirtschaft
+und der pflanzlichen Lebensmittelsicherheit zuständig ist und das
+Informationssystem für Kontrolldaten Acontrol betreibt.</p>
 <p><em>Oberbegriff</em>: Organisation</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Bundesamt für
 Lebensmittelsicherheit und Veterinärwesen</strong> (BLV)</td>
-<td style="text-align: left;"><p>Bundesamt, das die Kontrollrubriken und
-Kontrollpunkte für die Bereiche Tierschutz, Tiergesundheit und
-Lebensmittelsicherheit in der Primärproduktion festlegt.</p>
+<td style="text-align: left;"><p>Bundesamt im Eidgenössischen
+Departement des Innern (EDI), das auf Bundesebene für die
+Kontrollrubriken Hygiene in der tierischen Primärproduktion und in der
+Milchproduktion, Tierarzneimittel, Tiergesundheit, Tierverkehr,
+Tierschutz und Biosicherheit verantwortlich ist.</p>
 <p><em>Oberbegriff</em>: Organisation</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Bundesamt für Umwelt</strong>
 (BAFU)</td>
-<td style="text-align: left;"><p>Bundesamt, für das das BLW seit 2020
-eine Kontrollrubrik zum Gewässerschutz in Acontrol führt.</p>
+<td style="text-align: left;"><p>Bundesamt im Eidgenössischen
+Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK), das
+für die Kontrollbereiche Gewässerschutz und Luftreinhaltung zuständig
+ist und dafür Listen mit Kontrollpunkten und Weisungen zu
+Grundkontrollen und risikobasierten Kontrollen erstellen kann.</p>
 <p><em>Oberbegriff</em>: Organisation</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>BUR-Nummer</strong> (Nummer im
 Betriebs- und Unternehmensregister)</td>
-<td style="text-align: left;"><p>Identifikationsnummer eines Betriebs
-oder einer Produktionsstätte im Betriebs- und Unternehmensregister (BUR)
-des Bundesamts für Statistik.</p>
+<td style="text-align: left;"><p>Identifikationsnummer einer lokalen
+Einheit (Standort) im Betriebs- und Unternehmensregister (BUR), zum
+Beispiel eines Betriebs, einer Produktionsstätte oder einer
+Tierhaltung.</p>
 <p><em>Oberbegriff</em>: Identifikator</p>
 <p><em>Verwandt</em>: Unternehmens-Identifikationsnummer</p></td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Bürokontrolle</strong>
-(Administrative Kontrolle)</td>
-<td style="text-align: left;"><p>Kontrolle, die ohne Besuch des
-Kontrollobjekts anhand von Unterlagen und digital verfügbaren Daten
-durchgeführt wird.</p>
-<p><em>Oberbegriff</em>: Kontrollart</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Chüngeli-Problem</strong></td>
@@ -946,27 +921,27 @@ eine Datenanbieterin über agridata.ch zum Bezug bereitstellt.</p>
 <tr>
 <td style="text-align: left;"><strong>Datenproduzentin oder
 Datenproduzent</strong> (Datenproduzent)</td>
-<td style="text-align: left;"><p>Bewirtschafterin, Bewirtschafter oder
-Betrieb, deren oder dessen Daten nur mit Einverständnis weitergegeben
-werden dürfen.</p>
+<td style="text-align: left;"><p>Bewirtschafterin oder Bewirtschafter,
+Tierhalterin oder Tierhalter, deren oder dessen Daten nur mit ihrem oder
+seinem Einverständnis an Dritte weitergegeben werden dürfen.</p>
 <p><em>Oberbegriff</em>: agridata.ch</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Direktzahlungsprogramm</strong>
 (Direktzahlungsart)</td>
 <td style="text-align: left;"><p>Öffentlich-rechtliches Programm nach
-der Direktzahlungsverordnung, für dessen Erfüllung ein Betrieb
-Direktzahlungen erhält, zum Beispiel Tierwohlbeiträge oder
-Biodiversitätsbeiträge.</p>
+der Direktzahlungsverordnung, für dessen Erfüllung die Bewirtschafterin
+oder der Bewirtschafter Direktzahlungen erhält, zum Beispiel ein
+Tierwohlbeitrag oder der Biodiversitätsbeitrag.</p>
 <p><em>Oberbegriff</em>: Programm</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Direktzahlungsverordnung</strong>
 (SR 910.13)</td>
 <td style="text-align: left;"><p>Verordnung des Bundes, welche die
-Direktzahlungen an die Landwirtschaft, den ökologischen
-Leistungsnachweis sowie die Kürzungen von Direktzahlungen bei Mängeln
-regelt.</p>
+Voraussetzungen, das Verfahren und die Höhe der Direktzahlungen an die
+Landwirtschaft, einschliesslich des ökologischen Leistungsnachweises,
+sowie die Kontrollen und die Kürzungen der Direktzahlungen regelt.</p>
 <p><em>Oberbegriff</em>: Regelwerk</p></td>
 </tr>
 <tr>
@@ -989,40 +964,36 @@ weitergehende oder engere Anforderungen prüfen.</p>
 <tr>
 <td style="text-align: left;"><strong>Ergebnis Rubrik</strong>
 (Rubrikergebnis)</td>
-<td style="text-align: left;"><p>Zusammenfassendes Kontrollergebnis über
-alle geprüften Kontrollpunkte einer Kontrollrubrik bei einer
-Kontrolle.</p>
+<td style="text-align: left;"><p>Kontrollergebnis zu einer
+Kontrollrubrik als Ganzes, das entweder direkt erfasst oder aus den
+Ergebnissen ihrer Kontrollpunkte abgeleitet wird.</p>
 <p><em>Oberbegriff</em>: Kontrollergebnis</p></td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Erhebungsmethode</strong>
-(Kontrollmethode)</td>
-<td style="text-align: left;"><p>Verfahren, mit dem ein Kontrollergebnis
-ermittelt wird, nämlich Betriebsbegehung, Dokumentenprüfung, Befragung,
-Fernerkundung, Selbstdeklaration oder automatisierte Datenprüfung.</p>
-<p><em>Verwandt</em>: Nachweis</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Fokuskontrollpunkt</strong>
 (FKP)</td>
-<td style="text-align: left;"><p>Kontrollpunkt, der bei einer
-Grundkontrolle zwingend geprüft werden muss.</p>
+<td style="text-align: left;"><p>Kontrollpunkt des ÖLN oder eines
+Direktzahlungsprogramms, der bei einer Grundkontrolle zwingend geprüft
+werden muss, wenn er im Kontrollauftrag enthalten ist.</p>
 <p><em>Oberbegriff</em>: Kontrollpunkt</p></td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Graslandbasierte Milch- und
-Fleischproduktion</strong> (GMF)</td>
-<td style="text-align: left;"><p>Direktzahlungsprogramm, das Beiträge
-für eine Milch- und Fleischproduktion ausrichtet, die überwiegend auf
-Wiesen- und Weidefutter beruht.</p>
-<p><em>Oberbegriff</em>: Direktzahlungsprogramm</p></td>
+<td
+style="text-align: left;"><strong>Gemeinschaftsweidebetrieb</strong></td>
+<td style="text-align: left;"><p>Landwirtschaftliches Unternehmen, das
+der gemeinschaftlichen Weidehaltung von Tieren dient,
+Gemeinschaftsweiden sowie Gebäude oder Einrichtungen für die
+Weidehaltung aufweist und von einer öffentlich-rechtlichen Körperschaft,
+einer Allmendkorporation oder einer Personengesellschaft bewirtschaftet
+wird.</p>
+<p><em>Oberbegriff</em>: Kontrollobjekt</p>
+<p><em>Verwandt</em>: Sömmerungsbetrieb</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Grundkontrolle</strong></td>
 <td style="text-align: left;"><p>Kontrolle, mit der überprüft wird, ob
 die Anforderungen auf dem ganzen Betrieb eingehalten werden, und die in
-einer vorgeschriebenen Mindesthäufigkeit durchgeführt wird, in der Regel
-mindestens einmal innerhalb von acht Jahren.</p>
+einer vorgeschriebenen Mindesthäufigkeit durchgeführt wird.</p>
 <p><em>Oberbegriff</em>: Kontrolle</p>
 <p><em>Verwandt</em>: Kontrollgrund</p></td>
 </tr>
@@ -1055,16 +1026,17 @@ weiterzuverwenden.</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Kantonale
-Betriebsidentifikationsnummer</strong> (KT_ID_B)</td>
+Betriebsidentifikationsnummer</strong> (Kantonale Betriebsnummer)</td>
 <td style="text-align: left;"><p>Identifikationsnummer eines Betriebs im
 kantonalen Agrarinformationssystem.</p>
 <p><em>Oberbegriff</em>: Identifikator</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Kantonale
-Personenidentifikationsnummer</strong> (KT_ID_P)</td>
-<td style="text-align: left;"><p>Identifikationsnummer einer Person im
-kantonalen Agrarinformationssystem.</p>
+Personenidentifikationsnummer</strong> (Kantonale Personennummer)</td>
+<td style="text-align: left;"><p>Identifikationsnummer einer
+Bewirtschafterin oder eines Bewirtschafters oder einer Tierhalterin oder
+eines Tierhalters im kantonalen Agrarinformationssystem.</p>
 <p><em>Oberbegriff</em>: Identifikator</p></td>
 </tr>
 <tr>
@@ -1072,8 +1044,9 @@ kantonalen Agrarinformationssystem.</p>
 (Kantonale Vollzugsstelle)</td>
 <td style="text-align: left;"><p>Kantonale Verwaltungseinheit, die für
 den Vollzug bestimmter Verordnungen zuständig ist und dafür Kontrollen
-in Auftrag gibt und deren Ergebnisse verwertet, zum Beispiel ein
-Landwirtschaftsamt oder ein Veterinäramt.</p>
+durchführt oder in Auftrag gibt und deren Ergebnisse verwertet, zum
+Beispiel ein Landwirtschaftsamt, ein Veterinärdienst oder ein kantonales
+Laboratorium.</p>
 <p><em>Oberbegriff</em>: Organisation</p>
 <p><em>Verwandt</em>: Kontrollkoordinationsstelle</p></td>
 </tr>
@@ -1081,8 +1054,8 @@ Landwirtschaftsamt oder ein Veterinäramt.</p>
 <td style="text-align: left;"><strong>Kantonales
 Agrarinformationssystem</strong> (KAIS)</td>
 <td style="text-align: left;"><p>Informationssystem eines Kantons, in
-dem Betriebs- und Strukturdaten erfasst und Kontrollergebnisse an
-Acontrol übermittelt werden, zum Beispiel GELAN, Acorda oder LAWIS.</p>
+dem Betriebs- und Strukturdaten erfasst und Kontrolldaten an Acontrol
+übermittelt werden.</p>
 <p><em>Verwandt</em>: Acontrol, Agrarpolitisches
 Informationssystem</p></td>
 </tr>
@@ -1096,10 +1069,10 @@ festlegt.</p>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Kontrollart</strong></td>
-<td style="text-align: left;"><p>Merkmal einer Kontrolle, das angibt, wo
-sie durchgeführt wird, nämlich als Vor-Ort-Kontrolle auf dem
-Kontrollobjekt oder als Bürokontrolle.</p>
-<p><em>Verwandt</em>: Kontrollgrund, Unangemeldete Kontrolle</p></td>
+<td style="text-align: left;"><p>Merkmal einer Kontrolle, das angibt, ob
+sie der Bewirtschafterin oder dem Bewirtschafter im Voraus angekündigt
+wurde, nämlich angemeldete oder nicht angemeldete Kontrolle.</p>
+<p><em>Verwandt</em>: Kontrollgrund, Kontrollmethode</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Kontrollbereich</strong></td>
@@ -1111,16 +1084,18 @@ Tierwohl.</td>
 <tr>
 <td style="text-align: left;"><strong>Kontrollbericht</strong>
 (Kontrollprotokoll)</td>
-<td style="text-align: left;"><p>Dokument, das die Kontrollergebnisse
-und festgestellten Mängel einer Kontrolle für die Bewirtschafterin oder
-den Bewirtschafter und die Auftraggeberin zusammenfasst.</p>
+<td style="text-align: left;"><p>Dokument, das die Kontrollergebnisse,
+die festgestellten Mängel und die angeordneten Massnahmen einer
+Kontrolle für die Bewirtschafterin oder den Bewirtschafter
+zusammenfasst.</p>
 <p><em>Oberbegriff</em>: Nachweis</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Kontrolldaten</strong></td>
 <td style="text-align: left;"><p>Daten, die bei der Planung,
 Durchführung und Auswertung von Kontrollen entstehen, nämlich
-Kontrollgrunddaten, Kontrollergebnisse, Mängel und Massnahmen.</p>
+Kontrollgrunddaten, Kontrollergebnisse sowie Informationen zu Massnahmen
+und Strafverfahren.</p>
 <p><em>Verwandt</em>: Acontrol</p></td>
 </tr>
 <tr>
@@ -1138,48 +1113,58 @@ Kontrollstelle an einem bestimmten Datum.</p>
 <p><em>Verwandt</em>: Kontrollobjekt, Kontrollstelle</p></td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Kontrolleinheit</strong>
-(Kontrollierte Einheit)</td>
+<td style="text-align: left;"><strong>Kontrolleinheit</strong></td>
 <td style="text-align: left;"><p>Gesamtheit der Kontrollobjekte, die bei
 einer Kontrolle gemeinsam kontrolliert werden.</p>
 <p><em>Oberbegriff</em>: Kontrollobjekt</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Kontrollergebnis</strong>
-(Testpunkt-Resultat)</td>
-<td style="text-align: left;"><p>Feststellung zu einem Kontrollpunkt bei
-einer Kontrolle, zum Beispiel «ohne Mangel», «Mangel», «nicht
-zutreffend» oder «nicht kontrolliert».</p>
-<p><em>Verwandt</em>: Kontrollpunkt, Mangel</p></td>
+(Befund)</td>
+<td style="text-align: left;"><p>Feststellung zu einem Kontrollpunkt,
+einer Punktegruppe oder einer Kontrollrubrik bei einer Kontrolle, zum
+Beispiel «ohne Mangel», «Mangel», «nicht zutreffend» oder «nicht
+kontrolliert».</p>
+<p><em>Verwandt</em>: Kontrollpunkt</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Kontrollgrund</strong></td>
 <td style="text-align: left;"><p>Anlass, aus dem die Kontrollpunkte
-einer Kontrollrubrik bei einer Kontrolle geprüft werden, nämlich eine
-Grundkontrolle, eine der Arten risikobasierter Kontrollen oder eine
-Zertifizierungskontrolle.</p>
-<p><em>Verwandt</em>: Kontrollart, Kontrollumfang</p></td>
+einer Kontrollrubrik bei einer Kontrolle geprüft werden, zum Beispiel
+eine Grundkontrolle, eine Nachkontrolle oder ein Verdacht.</p>
+<p><em>Verwandt</em>: Kontrollart, Kontrollmethode,
+Kontrollumfang</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Kontrollgrunddaten</strong></td>
 <td style="text-align: left;"><p>Kontrolldaten, die eine Kontrolle
-beschreiben, ohne deren Ergebnisse zu enthalten, zum Beispiel der
-Identifikator des Kontrollobjekts, das Kontrolldatum, die Kontrollstelle
-und der Kontrollgrund.</p>
+definieren und beschreiben, nämlich die Identifikation des
+Kontrollobjekts, der Kontrollinhalt, das Kontrolldatum, die
+Kontrollstelle, der Kontrollgrund, die Kontrollart und der
+Kontrollstatus.</p>
 <p><em>Oberbegriff</em>: Kontrolldaten</p></td>
 </tr>
 <tr>
+<td style="text-align: left;"><strong>Kontrollinhalt</strong></td>
+<td style="text-align: left;"><p>Gesamtheit der Kontrollrubriken, die
+bei einer Kontrolle geprüft werden.</p>
+<p><em>Oberbegriff</em>: Kontrolle</p>
+<p><em>Verwandt</em>: Kontrollrubrik, Kontrollumfang</p></td>
+</tr>
+<tr>
 <td style="text-align: left;"><strong>Kontrollkoordination</strong></td>
-<td style="text-align: left;"><p>Abstimmung der Kontrollen verschiedener
-Vollzugsbehörden und Kontrollstellen, sodass ein Betrieb in der Regel
-nicht mehr als einmal pro Kalenderjahr kontrolliert wird.</p>
+<td style="text-align: left;"><p>Abstimmung der Grundkontrollen
+verschiedener Vollzugsbehörden und Kontrollstellen, sodass ein Betrieb
+in der Regel nicht mehr als eine Grundkontrolle pro Kalenderjahr
+hat.</p>
 <p><em>Oberbegriff</em>: Kontrolle</p>
 <p><em>Verwandt</em>: Begleitgruppe Landwirtschaftliche Kontrollen,
 Kontrollkoordinationsstelle</p></td>
 </tr>
 <tr>
 <td
-style="text-align: left;"><strong>Kontrollkoordinationsstelle</strong></td>
+style="text-align: left;"><strong>Kontrollkoordinationsstelle</strong>
+(KKS)</td>
 <td style="text-align: left;"><p>Vom Kanton bezeichnete Stelle, welche
 die Grundkontrollen auf den Betrieben koordiniert und den
 Kontrollstellen vor Beginn einer Kontrollperiode mitteilt, auf welchen
@@ -1190,23 +1175,38 @@ zu kontrollieren haben.</p>
 Kontrollkoordination</p></td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Kontrollobjekt</strong></td>
-<td style="text-align: left;"><p>Betrieb, Produktionsstätte oder
-Tierhaltung, auf die sich eine Kontrolle bezieht.</p>
+<td style="text-align: left;"><strong>Kontrollmethode</strong>
+(Erhebungsmethode)</td>
+<td style="text-align: left;"><p>Verfahren, mit dem bei einer Kontrolle
+geprüft wird, ob Anforderungen eingehalten sind, zum Beispiel eine
+Vor-Ort-Kontrolle, eine Verwaltungskontrolle, eine Probenahme mit
+Laboranalyse, ein Gespräch mit der Bewirtschafterin oder dem
+Bewirtschafter oder die Prüfung von Aufzeichnungen und Dokumenten.</p>
+<p><em>Verwandt</em>: Kontrollart, Nachweis</p></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Kontrollobjekt</strong>
+(Kontrollierte Betriebseinheit)</td>
+<td style="text-align: left;"><p>Betriebseinheit, Tierhaltung oder
+Person, auf die sich eine Kontrolle bezieht, zum Beispiel ein Betrieb,
+eine Produktionsstätte, ein Sömmerungs- oder Gemeinschaftsweidebetrieb,
+eine Betriebsgemeinschaft oder eine Tierhaltung.</p>
 <p><em>Verwandt</em>: Kontrolle</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Kontrollperiode</strong></td>
 <td style="text-align: left;"><p>Zeitraum, für den die
 Kontrollkoordinationsstelle den Kontrollstellen die durchzuführenden
-Kontrollen zuteilt, in der Regel ein Kalenderjahr.</p>
+Kontrollen zuteilt.</p>
 <p><em>Oberbegriff</em>: Kontrolle</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Kontrollperson</strong>
-(Kontrolleur)</td>
-<td style="text-align: left;"><p>Natürliche Person, die im Auftrag einer
-Kontrollstelle Kontrollen durchführt.</p>
+(Inspektor)</td>
+<td style="text-align: left;"><p>Natürliche Person, die als Angestellte
+oder im Auftrag einer Kontrollstelle oder einer kantonalen
+Vollzugsbehörde Kontrollen durchführt und dafür über die erforderliche
+Qualifikation verfügt.</p>
 <p><em>Verwandt</em>: Kontrollstelle, Qualifikation</p></td>
 </tr>
 <tr>
@@ -1229,37 +1229,42 @@ Kontrollpunkten innerhalb eines Kontrollbereichs, zum Beispiel
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Kontrollstelle</strong>
-(Kontrollorganisation)</td>
-<td style="text-align: left;"><p>Organisation, die im Auftrag einer
-kantonalen Vollzugsbehörde oder einer Label-Organisation Kontrollen
-durchführt.</p>
+(Inspektionsstelle)</td>
+<td style="text-align: left;"><p>Öffentlich-rechtliche oder
+privatrechtliche Organisation, die Kontrollen auf Betrieben durchführt,
+im öffentlich-rechtlichen Bereich im Auftrag der zuständigen kantonalen
+Vollzugsbehörde, im privatrechtlichen Bereich im Auftrag einer
+Label-Organisation oder der Bewirtschafterin oder des
+Bewirtschafters.</p>
 <p><em>Oberbegriff</em>: Organisation</p>
 <p><em>Verwandt</em>: Akkreditierung, Kontrollperson,
 Zertifizierungsstelle</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Kontrollumfang</strong></td>
-<td style="text-align: left;"><p>Teil einer Kontrolle, der die aus einem
-bestimmten Kontrollgrund geprüfte Kontrollrubrik und die Ergebnisse zu
-deren Kontrollpunkten umfasst.</p>
+<td style="text-align: left;"><p>Teil einer Kontrolle, der angibt,
+welche Kontrollrubriken, Punktegruppen oder Kontrollpunkte aus einem
+bestimmten Kontrollgrund geprüft wurden, mit den zugehörigen
+Kontrollergebnissen.</p>
 <p><em>Oberbegriff</em>: Kontrolle</p>
-<p><em>Verwandt</em>: Chüngeli-Problem, Kontrollgrund</p></td>
+<p><em>Verwandt</em>: Chüngeli-Problem, Kontrollgrund,
+Kontrollinhalt</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Kürzung von
 Direktzahlungen</strong> (DZ-Kürzung)</td>
-<td style="text-align: left;"><p>Öffentlich-rechtliche Massnahme, bei
-der die Direktzahlungen eines Betriebs aufgrund von Mängeln nach den
-Bestimmungen der Direktzahlungsverordnung reduziert werden.</p>
+<td style="text-align: left;"><p>Verwaltungssanktion, mit der der Kanton
+die Direktzahlungen einer Bewirtschafterin oder eines Bewirtschafters
+wegen Mängeln nach Anhang 8 der Direktzahlungsverordnung reduziert.</p>
 <p><em>Oberbegriff</em>: Massnahme</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Label-Organisation</strong>
-(Labelinhaberin)</td>
+(Labelorganisation)</td>
 <td style="text-align: left;"><p>Privatrechtliche Organisation, die in
-Richtlinien Anforderungen an Produktionspraktiken festlegt, die über die
-öffentlich-rechtlichen Anforderungen hinausgehen, und deren Einhaltung
-durch Kontrollen und Zertifizierung prüfen lässt.</p>
+Richtlinien Anforderungen an Produkte oder Produktionspraktiken
+festlegt, deren Einhaltung zur Verwendung eines Labels berechtigt, und
+diese durch Kontrollen und Zertifizierung prüfen lässt.</p>
 <p><em>Oberbegriff</em>: Organisation</p>
 <p><em>Verwandt</em>: Programm, Richtlinie</p></td>
 </tr>
@@ -1276,20 +1281,22 @@ berechtigt.</p>
 Begriffsverordnung</strong> (SR 910.91)</td>
 <td style="text-align: left;"><p>Verordnung des Bundes, die
 landwirtschaftliche Begriffe wie Bewirtschafter, Betrieb,
-Produktionsstätte und Tierhaltung rechtlich definiert.</p>
+Produktionsstätte und Tierhaltung für das Landwirtschaftsrecht definiert
+und die Anerkennung von Betrieben regelt.</p>
 <p><em>Oberbegriff</em>: Regelwerk</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Mangel</strong>
 (Nichtkonformität)</td>
-<td style="text-align: left;"><p>Bei einer Kontrolle festgestellte
-Nichteinhaltung einer oder mehrerer Anforderungen eines
-Kontrollpunkts.</p>
-<p><em>Verwandt</em>: Kontrollergebnis, Massnahme, Möglicher
-Mangel</p></td>
+<td style="text-align: left;"><p>Kontrollergebnis, das festhält, dass
+eine oder mehrere Anforderungen eines Kontrollpunkts nicht eingehalten
+sind.</p>
+<p><em>Oberbegriff</em>: Kontrollergebnis</p>
+<p><em>Verwandt</em>: Massnahme, Möglicher Mangel</p></td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Massnahme</strong> (Sanktion)</td>
+<td style="text-align: left;"><strong>Massnahme</strong>
+(Verwaltungsmassnahme)</td>
 <td style="text-align: left;"><p>Folge, die eine zuständige Organisation
 aufgrund eines oder mehrerer Mängel anordnet, zum Beispiel eine Kürzung
 von Direktzahlungen, eine Verwarnung, eine Auflage zur Mängelbehebung,
@@ -1299,25 +1306,27 @@ eine Nachkontrolle oder eine Label-Sanktion.</p>
 <tr>
 <td style="text-align: left;"><strong>Meine Agrardatenfreigabe</strong>
 (MAF)</td>
-<td style="text-align: left;"><p>Vorgängersystem von agridata.ch für die
-Freigabe landwirtschaftlicher Daten an Dritte.</p>
+<td style="text-align: left;"><p>Anwendung, mit der zum Beispiel
+Label-Organisationen mit dem Einverständnis ihrer Mitglieder deren
+Kontrolldaten beziehen können.</p>
 <p><em>Oberbegriff</em>: agridata.ch</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Meldepflicht bei
 Mängeln</strong></td>
-<td style="text-align: left;"><p>Pflicht einer Kontrollperson oder
-Kontrollstelle, einen festgestellten Verstoss der zuständigen
-Vollzugsbehörde zu melden, auch wenn der Verstoss nicht Gegenstand ihres
-Kontrollauftrags war.</p>
-<p><em>Oberbegriff</em>: Mangel</p></td>
+<td style="text-align: left;"><p>Pflicht einer Kontrollperson, einen
+offensichtlichen Verstoss, den sie bei einer Kontrolle feststellt, der
+zuständigen Vollzugsbehörde zu melden, auch wenn die Einhaltung der
+betreffenden Bestimmung nicht zu ihrem Kontrollauftrag gehört.</p>
+<p><em>Verwandt</em>: Kontrollperson, Mangel</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Merkmalskatalog
 Acontrol</strong></td>
-<td style="text-align: left;"><p>Technische Vorgabe, die zusammen mit
-dem XSD-Schema und der Masterliste der Kontrollpunkte die Merkmale und
-Wertebereiche für den Datenimport in Acontrol festlegt.</p>
+<td style="text-align: left;"><p>Vorgabe des BLW zur Schnittstelle von
+Acontrol, die zusammen mit dem XML-Schema (XSD) festlegt, wie
+Kontrolldaten aus kantonalen Informationssystemen in Acontrol
+hochzuladen sind.</p>
 <p><em>Oberbegriff</em>: Acontrol</p></td>
 </tr>
 <tr>
@@ -1331,8 +1340,9 @@ Mangels verwiesen werden kann.</p>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Nachkontrolle</strong></td>
-<td style="text-align: left;"><p>Risikobasierte Kontrolle, die aufgrund
-von Mängeln bei einer früheren Kontrolle durchgeführt wird.</p>
+<td style="text-align: left;"><p>Risikobasierte Kontrolle, mit der
+festgestellt wird, ob die bei einer früheren Kontrolle festgestellten
+Mängel behoben worden sind.</p>
 <p><em>Oberbegriff</em>: Risikobasierte Kontrolle</p></td>
 </tr>
 <tr>
@@ -1346,17 +1356,18 @@ Dokument oder ein Satellitenbild.</td>
 <td style="text-align: left;"><strong>Nicht kontrolliert</strong>
 (NK)</td>
 <td style="text-align: left;"><p>Wert eines Kontrollergebnisses, der
-angibt, dass ein anwendbarer Kontrollpunkt bei der Kontrolle nicht
-geprüft wurde.</p>
+angibt, dass ein Kontrollpunkt, eine Punktegruppe oder eine
+Kontrollrubrik, die für das Kontrollobjekt relevant ist, bei der
+Kontrolle nicht geprüft wurde.</p>
 <p><em>Oberbegriff</em>: Kontrollergebnis</p></td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Nicht zutreffend</strong>
-(NZ)</td>
+<td style="text-align: left;"><strong>Nicht zutreffend</strong> (Nicht
+anwendbar)</td>
 <td style="text-align: left;"><p>Wert eines Kontrollergebnisses, der
-angibt, dass der Kontrollpunkt auf das Kontrollobjekt nicht anwendbar
-ist, zum Beispiel weil die betreffende Tierkategorie nicht gehalten
-wird.</p>
+angibt, dass ein Kontrollpunkt, eine Punktegruppe oder eine
+Kontrollrubrik auf das Kontrollobjekt nicht anwendbar ist, zum Beispiel
+weil die betreffende Tierkategorie nicht gehalten wird.</p>
 <p><em>Oberbegriff</em>: Kontrollergebnis</p></td>
 </tr>
 <tr>
@@ -1382,11 +1393,19 @@ Richtlinien durchgeführt wird.</p>
 <p><em>Verwandt</em>: Label-Organisation, Rechtsnatur</p></td>
 </tr>
 <tr>
+<td style="text-align: left;"><strong>Probenahme und
+Laboranalyse</strong></td>
+<td style="text-align: left;"><p>Kontrollmethode, bei der auf dem
+Kontrollobjekt Proben genommen und in einem Labor analysiert werden, zum
+Beispiel bei Kontrollen zu Pflanzenschutzmitteln.</p>
+<p><em>Oberbegriff</em>: Kontrollmethode</p></td>
+</tr>
+<tr>
 <td style="text-align: left;"><strong>Produktionsstätte</strong></td>
 <td style="text-align: left;"><p>Einheit von Land, Gebäuden und
 Einrichtungen, die räumlich als solche erkennbar und von anderen
-Produktionsstätten getrennt ist, auf der eine oder mehrere Personen
-tätig sind und die eine oder mehrere Tierhaltungen umfasst.</p>
+Produktionsstätten getrennt ist und auf der eine oder mehrere Personen
+tätig sind.</p>
 <p><em>Oberbegriff</em>: Kontrollobjekt</p>
 <p><em>Verwandt</em>: BUR-Nummer, Betrieb, Tierhaltung</p></td>
 </tr>
@@ -1415,9 +1434,9 @@ Anmeldung.</p>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Punktegruppe</strong></td>
-<td style="text-align: left;"><p>Optionale Gliederungsebene innerhalb
-einer Kontrollrubrik, die zusammengehörende Kontrollpunkte bündelt, zum
-Beispiel «Schweinehaltung».</p>
+<td style="text-align: left;"><p>Gliederungsebene zwischen
+Kontrollrubrik und Kontrollpunkt, die zusammengehörende Kontrollpunkte
+einer Kontrollrubrik bündelt.</p>
 <p><em>Oberbegriff</em>: Kontrollrubrik</p></td>
 </tr>
 <tr>
@@ -1444,14 +1463,6 @@ Kontrolle, eines Programms oder einer Massnahme, die angibt, ob sie auf
 Kontrolle</p></td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Regelmässiger Auslauf im
-Freien</strong> (RAUS)</td>
-<td style="text-align: left;"><p>Direktzahlungsprogramm des Tierwohls,
-das Beiträge für den regelmässigen Auslauf von Nutztieren im Freien
-ausrichtet.</p>
-<p><em>Oberbegriff</em>: Direktzahlungsprogramm</p></td>
-</tr>
-<tr>
 <td style="text-align: left;"><strong>Regelwerk</strong></td>
 <td style="text-align: left;"><p>Schriftlich festgelegte Sammlung von
 Anforderungen, die von einer Organisation in einer bestimmten Fassung
@@ -1462,15 +1473,16 @@ eine Richtlinie oder ein Reglement.</p>
 <tr>
 <td style="text-align: left;"><strong>Richtlinie</strong>
 (Reglement)</td>
-<td style="text-align: left;"><p>Privatrechtliches Regelwerk einer
-Label-Organisation, das die Anforderungen für die Verwendung eines
-Labels festlegt.</p>
+<td style="text-align: left;"><p>Regelwerk einer privatrechtlichen
+Organisation, das Anforderungen an die Produktion festlegt, zum Beispiel
+für die Verwendung eines Labels oder als vom BLW genehmigte Regelung für
+den ÖLN.</p>
 <p><em>Oberbegriff</em>: Regelwerk</p>
 <p><em>Verwandt</em>: Label-Organisation</p></td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Risikobasierte
-Kontrolle</strong></td>
+<td style="text-align: left;"><strong>Risikobasierte Kontrolle</strong>
+(Zusätzliche Kontrolle)</td>
 <td style="text-align: left;"><p>Kontrolle, die zusätzlich zu den
 Grundkontrollen aufgrund von Mängeln bei früheren Kontrollen, eines
 begründeten Verdachts, wesentlicher Änderungen auf dem Betrieb oder
@@ -1479,29 +1491,29 @@ jährlich festgelegter Risikobereiche durchgeführt wird.</p>
 <p><em>Verwandt</em>: Kontrollgrund</p></td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Sammel-Kontrollpunkt</strong></td>
-<td style="text-align: left;"><p>Kontrollpunkt, der mehrere voneinander
-unabhängige Anforderungen zu einem einzigen Kontrollergebnis
-zusammenfasst.</p>
-<p><em>Oberbegriff</em>: Kontrollpunkt</p>
-<p><em>Verwandt</em>: Anforderung</p></td>
-</tr>
-<tr>
 <td style="text-align: left;"><strong>Sanktionspunkte</strong>
 (Punkte)</td>
-<td style="text-align: left;"><p>Masszahl, mit der ein Regelwerk die
-Schwere eines Mangels bewertet und deren Summe über Art und Umfang einer
-Massnahme entscheidet.</p>
-<p><em>Oberbegriff</em>: Massnahme</p></td>
+<td style="text-align: left;"><p>Masszahl, mit der ein Regelwerk einen
+Mangel bewertet und aus deren Summe die Höhe einer Kürzung oder der
+Wegfall von Beiträgen berechnet wird.</p>
+<p><em>Verwandt</em>: Kürzung von Direktzahlungen, Massnahme,
+Wiederholungsfall</p></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Schweregrad</strong></td>
+<td style="text-align: left;"><p>Merkmal eines Mangels, das angibt, ob
+er geringfügig, wesentlich oder schwerwiegend ist.</p>
+<p><em>Oberbegriff</em>: Mangel</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Selbstdeklaration</strong>
 (Selbstcheckliste)</td>
-<td style="text-align: left;"><p>Erhebungsmethode, bei der die
-Bewirtschafterin oder der Bewirtschafter selbst Angaben zur Einhaltung
-von Anforderungen macht, die von einer Kontrollstelle geprüft werden
-können.</p>
-<p><em>Oberbegriff</em>: Erhebungsmethode</p></td>
+<td style="text-align: left;"><p>Schriftliche Bestätigung der
+Bewirtschafterin oder des Bewirtschafters, bestimmte Anforderungen
+einzuhalten, auf die sich eine Kontrolle stützen kann, zum Beispiel zu
+den sozialen Anforderungen oder zu baulichen Änderungen seit der letzten
+Kontrolle.</p>
+<p><em>Verwandt</em>: Kontrollmethode, Nachweis</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Semantische
@@ -1514,19 +1526,17 @@ beimessen, weil sie Begriffe aus demselben Glossar verwenden.</p>
 <tr>
 <td style="text-align: left;"><strong>Stammdaten</strong>
 (Referenzdaten)</td>
-<td style="text-align: left;"><p>Kontrolldaten, die über viele
-Kontrollen hinweg unverändert gelten und auf die Bewegungsdaten
-verweisen, zum Beispiel Kontrollpunkte, Kontrollrubriken,
-Kontrollstellen und Codelisten.</p>
-<p><em>Oberbegriff</em>: Kontrolldaten</p>
-<p><em>Verwandt</em>: Bewegungsdaten, Codeliste</p></td>
+<td style="text-align: left;"><p>Daten, die über viele Kontrollen hinweg
+unverändert gelten und auf die Transaktionsdaten verweisen, zum Beispiel
+Kontrollpunkte, Kontrollrubriken, Kontrollstellen und Codelisten.</p>
+<p><em>Verwandt</em>: Codeliste, Transaktionsdaten</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Status der Kontrolle</strong>
 (Kontrollstatus)</td>
 <td style="text-align: left;"><p>Bearbeitungsstand einer Kontrolle von
-der Erfassung der Ergebnisse über die Freigabe und die Massnahmen bis zu
-einem allfälligen Rekurs.</p>
+der Planung über die Erfassung und Freigabe der Ergebnisse und die
+Massnahmen bis zur Freigabe der Entscheide.</p>
 <p><em>Oberbegriff</em>: Kontrolle</p></td>
 </tr>
 <tr>
@@ -1534,8 +1544,8 @@ einem allfälligen Rekurs.</p>
 <td style="text-align: left;"><p>Landwirtschaftliches Unternehmen, das
 der Sömmerung von Tieren dient, von den Betrieben der Bestösser örtlich
 getrennt ist, Sömmerungsweiden sowie die dafür nötigen Gebäude oder
-Einrichtungen aufweist und während der Sömmerung bewirtschaftet
-wird.</p>
+Einrichtungen aufweist, während der Sömmerung bewirtschaftet wird und
+von anderen Sömmerungsbetrieben unabhängig ist.</p>
 <p><em>Oberbegriff</em>: Kontrollobjekt</p>
 <p><em>Verwandt</em>: Betrieb, Kontrolleinheit</p></td>
 </tr>
@@ -1553,7 +1563,17 @@ maschinell austauschen.</p>
 Betriebs, der für eine Kontrolle, eine Programmteilnahme oder eine
 Zertifizierung gesondert betrachtet wird.</p>
 <p><em>Oberbegriff</em>: Kontrollobjekt</p>
-<p><em>Verwandt</em>: Produktionsstätte, Tierhaltung</p></td>
+<p><em>Verwandt</em>: Betriebsgemeinschaft, Produktionsstätte,
+Tierhaltung</p></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Tierhalterin oder
+Tierhalter</strong> (Tierhalter/in)</td>
+<td style="text-align: left;"><p>Natürliche oder juristische Person,
+Personengesellschaft oder öffentlich-rechtliche Körperschaft, die eine
+Tierhaltung auf eigene Rechnung und Gefahr führt.</p>
+<p><em>Verwandt</em>: Bewirtschafterin oder Bewirtschafter,
+Tierhaltung</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Tierhaltung</strong></td>
@@ -1565,18 +1585,30 @@ Gemeinschaftsweidebetrieb.</p>
 <p><em>Verwandt</em>: Produktionsstätte, TVD-Nummer</p></td>
 </tr>
 <tr>
+<td style="text-align: left;"><strong>Transaktionsdaten</strong>
+(Bewegungsdaten)</td>
+<td style="text-align: left;"><p>Kontrolldaten, die bei einer einzelnen
+Kontrolle entstehen, zum Beispiel Kontrollgrunddaten, Kontrollergebnisse
+und Massnahmen.</p>
+<p><em>Oberbegriff</em>: Kontrolldaten</p>
+<p><em>Verwandt</em>: Stammdaten</p></td>
+</tr>
+<tr>
 <td style="text-align: left;"><strong>TVD-Nummer</strong> (TVD ID)</td>
-<td style="text-align: left;"><p>Identifikationsnummer einer Tierhaltung
-in der Tierverkehrsdatenbank.</p>
+<td style="text-align: left;"><p>Von der Identitas AG zugeteilte
+Identifikationsnummer einer Tierhaltung oder eines registrierten
+Fleischverarbeitungs- oder Fleischhandelsbetriebs in der
+Tierverkehrsdatenbank.</p>
 <p><em>Oberbegriff</em>: Identifikator</p>
 <p><em>Verwandt</em>: Tierhaltung</p></td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Unangemeldete
-Kontrolle</strong></td>
+<td style="text-align: left;"><strong>Unangemeldete Kontrolle</strong>
+(Nicht angemeldete Kontrolle)</td>
 <td style="text-align: left;"><p>Kontrolle, die der Bewirtschafterin
-oder dem Bewirtschafter nicht im Voraus angekündigt wird.</p>
-<p><em>Oberbegriff</em>: Kontrolle</p></td>
+oder dem Bewirtschafter in keiner Weise angekündigt wird, auch nicht
+kurzfristig per Telefon.</p>
+<p><em>Oberbegriff</em>: Kontrollart</p></td>
 </tr>
 <tr>
 <td
@@ -1588,12 +1620,20 @@ Format CHE-123.456.789.</p>
 <p><em>Oberbegriff</em>: Identifikator</p></td>
 </tr>
 <tr>
+<td style="text-align: left;"><strong>Verdachtskontrolle</strong></td>
+<td style="text-align: left;"><p>Risikobasierte Kontrolle, die bei
+begründetem Verdacht auf Nichteinhaltung von Vorschriften durchgeführt
+wird.</p>
+<p><em>Oberbegriff</em>: Risikobasierte Kontrolle</p></td>
+</tr>
+<tr>
 <td style="text-align: left;"><strong>Verordnung über den mehrjährigen
 nationalen Kontrollplan für die Lebensmittelkette und die
 Gebrauchsgegenstände</strong> (SR 817.032)</td>
 <td style="text-align: left;"><p>Verordnung des Bundes, welche die
-Kontrollen entlang der Lebensmittelkette einschliesslich der
-Primärproduktion regelt.</p>
+Umsetzung des mehrjährigen nationalen Kontrollplans sowie die Grundsätze
+und Zeitspannen der amtlichen Kontrollen entlang der Lebensmittelkette
+und bei Gebrauchsgegenständen regelt.</p>
 <p><em>Oberbegriff</em>: Regelwerk</p></td>
 </tr>
 <tr>
@@ -1615,10 +1655,28 @@ Weitergabe der darin enthaltenen Daten regelt.</p>
 <p><em>Oberbegriff</em>: Regelwerk</p></td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>Vor-Ort-Kontrolle</strong></td>
-<td style="text-align: left;"><p>Kontrolle, bei der die Kontrollperson
-das Kontrollobjekt aufsucht.</p>
-<p><em>Oberbegriff</em>: Kontrollart</p></td>
+<td style="text-align: left;"><strong>Verwaltungskontrolle</strong>
+(Administrative Kontrolle)</td>
+<td style="text-align: left;"><p>Kontrollmethode, bei der die
+administrativen Daten des Betriebs überprüft werden, ohne dass der
+Betrieb vor Ort besucht wird.</p>
+<p><em>Oberbegriff</em>: Kontrollmethode</p></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Vor-Ort-Kontrolle</strong>
+(Kontrolle auf dem Betrieb)</td>
+<td style="text-align: left;"><p>Kontrollmethode, bei der die
+Kontrollperson das Kontrollobjekt aufsucht.</p>
+<p><em>Oberbegriff</em>: Kontrollmethode</p></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Wiederholungsfall</strong>
+(Wiederholung)</td>
+<td style="text-align: left;"><p>Mangel, der beim selben Kontrollpunkt
+bereits in einer Kontrolle für das gleiche Beitragsjahr oder für eines
+der drei vorangehenden Beitragsjahre bei derselben Bewirtschafterin oder
+demselben Bewirtschafter festgestellt wurde.</p>
+<p><em>Oberbegriff</em>: Mangel</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Zertifikat</strong>
@@ -1645,6 +1703,14 @@ aufrechterhalten, suspendiert oder entzogen wird.</p>
 <p><em>Verwandt</em>: Zertifikat</p></td>
 </tr>
 <tr>
+<td style="text-align: left;"><strong>Zwischenkontrolle</strong></td>
+<td style="text-align: left;"><p>Risikobasierte Kontrolle zwischen zwei
+Grundkontrollen, die durchgeführt wird, wenn der Kanton beim Betrieb ein
+erhöhtes individuelles Risiko festgelegt hat oder wenn bei einer
+Grundkontrolle wichtige Elemente nicht überprüft werden konnten.</p>
+<p><em>Oberbegriff</em>: Risikobasierte Kontrolle</p></td>
+</tr>
+<tr>
 <td style="text-align: left;"><strong>Öffentlich-rechtliche
 Kontrolle</strong> (Amtliche Kontrolle)</td>
 <td style="text-align: left;"><p>Kontrolle, die im Auftrag einer Behörde
@@ -1655,9 +1721,10 @@ gestützt auf Bundesrecht oder kantonales Recht durchgeführt wird.</p>
 <tr>
 <td style="text-align: left;"><strong>Ökologischer
 Leistungsnachweis</strong> (ÖLN)</td>
-<td style="text-align: left;"><p>Gesamtheit der ökologischen
-Anforderungen, die ein Betrieb als Voraussetzung für den Bezug von
-Direktzahlungen erfüllen muss.</p>
+<td style="text-align: left;"><p>Gesamtheit der Anforderungen an die
+artgerechte Haltung der Nutztiere und an eine umweltschonende
+Bewirtschaftung, die auf dem gesamten Betrieb erfüllt sein müssen, damit
+Direktzahlungen ausgerichtet werden.</p>
 <p><em>Oberbegriff</em>: Programm</p></td>
 </tr>
 </tbody>
