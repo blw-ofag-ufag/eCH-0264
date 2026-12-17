@@ -545,6 +545,173 @@
     schema:validFrom "2026-01-01"^^xsd:date ;
     schema:url <https://www.fedlex.admin.ch/eli/cc/2011/372> .
 
+# --- acts added for sources missing in the inspection points (narcotics, medicines, organisms, food, feed, chemicals)
+
+<https://fedlex.data.admin.ch/eli/cc/1952/241_241_245/20230901> a schema:Legislation ;
+    schema:name "Bundesgesetz über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz, BetmG)"@de ;
+    schema:alternateName "BetmG"@de ;
+    schema:legislationIdentifier "812.121" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/1952/241_241_245> ;
+    schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S1> ;   # Federal Assembly
+    schema:legislationDate "1951-10-03"^^xsd:date ;
+    schema:legislationDateVersion "2023-09-01"^^xsd:date ;
+    schema:validFrom "2023-09-01"^^xsd:date ;
+    schema:validThrough "2029-07-31"^^xsd:date ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/1952/241_241_245> .
+
+<https://fedlex.data.admin.ch/eli/cc/2011/362/20230123> a schema:Legislation ;
+    schema:name "Verordnung über die Betäubungsmittelkontrolle (Betäubungsmittelkontrollverordnung, BetmKV)"@de ;
+    schema:alternateName "BetmKV"@de ;
+    schema:legislationIdentifier "812.121.1" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/2011/362> ;
+    schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S0> ;   # Federal Council
+    schema:legislationDate "2011-05-25"^^xsd:date ;
+    schema:legislationDateVersion "2023-01-23"^^xsd:date ;
+    schema:validFrom "2023-01-23"^^xsd:date ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2011/362> .
+
+<https://fedlex.data.admin.ch/eli/cc/2018/588/20260101> a schema:Legislation ;
+    schema:name "Verordnung über die Arzneimittel (Arzneimittelverordnung, VAM)"@de ;
+    schema:alternateName "VAM"@de ;
+    schema:legislationIdentifier "812.212.21" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/2018/588> ;
+    schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S0> ;   # Federal Council
+    schema:legislationDate "2018-09-21"^^xsd:date ;
+    schema:legislationDateVersion "2026-01-01"^^xsd:date ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2018/588> .
+
+<https://fedlex.data.admin.ch/eli/cc/2007/537/20250701> a schema:Legislation ;
+    schema:name "Bundesgesetz über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG)"@de ;
+    schema:alternateName "MedBG"@de ;
+    schema:legislationIdentifier "811.11" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/2007/537> ;
+    schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S1> ;   # Federal Assembly
+    schema:legislationDate "2006-06-23"^^xsd:date ;
+    schema:legislationDateVersion "2025-07-01"^^xsd:date ;
+    schema:validFrom "2025-07-01"^^xsd:date ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2007/537> .
+
+<https://fedlex.data.admin.ch/eli/cc/2018/702/20260101> a schema:Legislation ;
+    schema:name "Verordnung über das Informationssystem Antibiotika in der Veterinärmedizin (ISABV-V)"@de ;
+    schema:alternateName "ISABV-V"@de ;
+    schema:legislationIdentifier "812.214.4" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/2018/702> ;
+    schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S0> ;   # Federal Council
+    schema:legislationResponsible organization:da9950a8-bece-50d0-a702-ce529326e218 ;
+    schema:legislationDate "2018-10-31"^^xsd:date ;
+    schema:legislationDateVersion "2026-01-01"^^xsd:date ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2018/702> .
+
+<https://fedlex.data.admin.ch/eli/cc/2008/614/20251201> a schema:Legislation ;
+    schema:name "Verordnung über den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV)"@de ;
+    schema:alternateName "FrSV"@de ;
+    schema:legislationIdentifier "814.911" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/2008/614> ;
+    schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S0> ;   # Federal Council
+    schema:legislationResponsible organization:f86a274a-ba0b-580a-ac7f-46c672a1f390 ;
+    schema:legislationDate "2008-09-10"^^xsd:date ;
+    schema:legislationDateVersion "2025-12-01"^^xsd:date ;
+    schema:validFrom "2025-12-01"^^xsd:date ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2008/614> .
+
+<https://fedlex.data.admin.ch/eli/cc/2012/329/20251201> a schema:Legislation ;
+    schema:name "Verordnung über den Umgang mit Organismen in geschlossenen Systemen (Einschliessungsverordnung, ESV)"@de ;
+    schema:alternateName "ESV"@de ;
+    schema:legislationIdentifier "814.912" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/2012/329> ;
+    schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S0> ;   # Federal Council
+    schema:legislationResponsible organization:f86a274a-ba0b-580a-ac7f-46c672a1f390 ;
+    schema:legislationDate "2012-05-09"^^xsd:date ;
+    schema:legislationDateVersion "2025-12-01"^^xsd:date ;
+    schema:validFrom "2025-12-01"^^xsd:date ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2012/329> .
+
+<https://fedlex.data.admin.ch/eli/cc/2017/152/20260826> a schema:Legislation ;
+    schema:name "Verordnung des EDI über Lebensmittel tierischer Herkunft (VLtH)"@de ;
+    schema:alternateName "VLtH"@de ;
+    schema:legislationIdentifier "817.022.108" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/2017/152> ;
+    schema:legislationResponsible organization:da9950a8-bece-50d0-a702-ce529326e218 ;
+    schema:legislationDate "2016-12-16"^^xsd:date ;
+    schema:legislationDateVersion "2026-08-26"^^xsd:date ;
+    schema:validFrom "2026-08-26"^^xsd:date ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2017/152> .
+
+<https://fedlex.data.admin.ch/eli/cc/2017/154/20260101> a schema:Legislation ;
+    schema:name "Verordnung des EDI über die Höchstgehalte für Rückstände von pharmakologisch wirksamen Stoffen und von Futtermittelzusatzstoffen in Lebensmitteln tierischer Herkunft (VRLtH)"@de ;
+    schema:alternateName "VRLtH"@de ;
+    schema:legislationIdentifier "817.022.13" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/2017/154> ;
+    schema:legislationResponsible organization:da9950a8-bece-50d0-a702-ce529326e218 ;
+    schema:legislationDate "2016-12-16"^^xsd:date ;
+    schema:legislationDateVersion "2026-01-01"^^xsd:date ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2017/154> .
+
+<https://fedlex.data.admin.ch/eli/cc/2017/158/20250701> a schema:Legislation ;
+    schema:name "Verordnung des EDI betreffend die Information über Lebensmittel (LIV)"@de ;
+    schema:alternateName "LIV"@de ;
+    schema:legislationIdentifier "817.022.16" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/2017/158> ;
+    schema:legislationResponsible organization:da9950a8-bece-50d0-a702-ce529326e218 ;
+    schema:legislationDate "2016-12-16"^^xsd:date ;
+    schema:legislationDateVersion "2025-07-01"^^xsd:date ;
+    schema:validFrom "2025-07-01"^^xsd:date ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2017/158> .
+
+<https://fedlex.data.admin.ch/eli/cc/2011/772/20250101> a schema:Legislation ;
+    schema:name "Verordnung über die Produktion und das Inverkehrbringen von Futtermitteln (Futtermittel-Verordnung, FMV)"@de ;
+    schema:alternateName "FMV"@de ;
+    schema:legislationIdentifier "916.307" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/2011/772> ;
+    schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S0> ;   # Federal Council
+    schema:legislationResponsible organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
+    schema:legislationDate "2011-10-26"^^xsd:date ;
+    schema:legislationDateVersion "2025-01-01"^^xsd:date ;
+    schema:validFrom "2025-01-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2011/772> .
+
+<https://fedlex.data.admin.ch/eli/cc/2005/478/20261201> a schema:Legislation ;
+    schema:name "Verordnung zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"@de ;
+    schema:alternateName "ChemRRV"@de ;
+    schema:legislationIdentifier "814.81" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/2005/478> ;
+    schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S0> ;   # Federal Council
+    schema:legislationResponsible organization:f86a274a-ba0b-580a-ac7f-46c672a1f390 ;
+    schema:legislationDate "2005-05-18"^^xsd:date ;
+    schema:legislationDateVersion "2026-12-01"^^xsd:date ;
+    schema:validFrom "2026-12-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2005/478> .
+
+<https://fedlex.data.admin.ch/eli/cc/2015/366/20260424> a schema:Legislation ;
+    schema:name "Verordnung über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV)"@de ;
+    schema:alternateName "ChemV"@de ;
+    schema:legislationIdentifier "813.11" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/2015/366> ;
+    schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S0> ;   # Federal Council
+    schema:legislationDate "2015-06-05"^^xsd:date ;
+    schema:legislationDateVersion "2026-04-24"^^xsd:date ;
+    schema:validFrom "2026-04-24"^^xsd:date ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2015/366> .
+
+<https://fedlex.data.admin.ch/eli/cc/2025/565/20261215> a schema:Legislation ;
+    schema:name "Pflanzenschutzmittelverordnung (PSMV)"@de ;
+    schema:alternateName "PSMV"@de ;
+    schema:legislationIdentifier "916.161" ;
+    schema:legislationConsolidates <https://fedlex.data.admin.ch/eli/cc/2025/565> ;
+    schema:legislationPassedBy <https://fedlex.data.admin.ch/vocabulary/legal-institution/S0> ;   # Federal Council
+    schema:legislationResponsible organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
+    schema:legislationDate "2025-08-20"^^xsd:date ;
+    schema:legislationDateVersion "2026-12-15"^^xsd:date ;
+    schema:validFrom "2026-12-15"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
+    schema:url <https://www.fedlex.admin.ch/eli/cc/2025/565> .
+
+
 # ==============================================================================
 # FOAG AND FOEN: DIRECTIVES, INSPECTION SECTIONS, ACTION PLAN
 # ==============================================================================
@@ -578,6 +745,53 @@ document:25680cbf-80c4-5829-ba3b-6fb9ee0dcd49 a schema:DigitalDocument ;
     schema:citation
         <https://fedlex.data.admin.ch/eli/cc/2018/673/20260101> ,
         <https://fedlex.data.admin.ch/eli/cc/2013/765/20260101> .
+
+# Key: document/blw-weisungen-dzv-2027
+# The URL still carries «2026» in the file name, but serves the 2027 edition (November 2026); the 2026 edition is no longer online.
+document:a6b0ff62-0401-57ad-91ab-189c660a88c9 a schema:DigitalDocument ;
+    schema:name "Weisungen und Erläuterungen 2027 zur Direktzahlungsverordnung (DZV)"@de ;
+    schema:alternateName "Weisungen DZV 2027"@de ;
+    schema:description "Verordnungstext der DZV mit den Weisungen und Erläuterungen des BLW an die Vollzugsinstanzen, Fassung November 2026. Normativ, soweit die DZV das BLW ermächtigt, den Inhalt festzulegen (z. B. Art. 59 Abs. 2: Überprüfung der floristischen Qualität und der Strukturen; Anhang 6 Bst. A Ziff. 2.2 Bst. a: Liegematten)."@de ;
+    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
+    schema:version "2027" ;
+    schema:datePublished "2026-11-01"^^xsd:date ;
+    schema:validFrom "2027-01-01"^^xsd:date ;
+    schema:validThrough "2027-12-31"^^xsd:date ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.blw.admin.ch/dam/de/sd-web/jgMQ64V3BzPZ/DZV%20de%20mit%20Weisungen%202026.pdf> ;
+    schema:citation
+        <https://fedlex.data.admin.ch/eli/cc/2013/765/20270101> ,
+        <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> .
+
+# Key: document/blw-weisungen-ekbv-2027
+document:9fdddf13-0e20-5a50-a4bd-7e88684b34ff a schema:DigitalDocument ;
+    schema:name "Weisungen und Erläuterungen 2027 zur Einzelkulturbeitragsverordnung (EKBV)"@de ;
+    schema:alternateName "Weisungen EKBV 2027"@de ;
+    schema:description "Verordnungstext der EKBV mit den Weisungen und Erläuterungen des BLW an die Vollzugsinstanzen, Fassung November 2026."@de ;
+    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
+    schema:version "2027" ;
+    schema:datePublished "2026-11-01"^^xsd:date ;
+    schema:validFrom "2027-01-01"^^xsd:date ;
+    schema:validThrough "2027-12-31"^^xsd:date ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.blw.admin.ch/dam/de/sd-web/2tYqGxpRl19m/EKBV%20mit%20Weisungen%202026%20de.pdf> ;
+    schema:citation
+        <https://fedlex.data.admin.ch/eli/cc/2013/873/20260101> .
+
+# Key: document/blw-weisungen-lbv-2027
+document:85f46a39-af30-5847-85fc-71a3bc6af692 a schema:DigitalDocument ;
+    schema:name "Weisungen und Erläuterungen 2027 zur Landwirtschaftlichen Begriffsverordnung (LBV)"@de ;
+    schema:alternateName "Weisungen LBV 2027"@de ;
+    schema:description "Weisungen und Erläuterungen des BLW an die Vollzugsinstanzen zur LBV, Fassung November 2026."@de ;
+    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
+    schema:version "2027" ;
+    schema:datePublished "2026-11-01"^^xsd:date ;
+    schema:validFrom "2027-01-01"^^xsd:date ;
+    schema:validThrough "2027-12-31"^^xsd:date ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.blw.admin.ch/dam/de/sd-web/ACMFjy9q6ih4/LBV%202026%20de.pdf> ;
+    schema:citation
+        <https://fedlex.data.admin.ch/eli/cc/1999/13/20260701> .
 
 # Key: document/blw-kontrollrubriken-2026
 # Publication date: end of August of the previous year (VKKL directives, Art. 9).
@@ -748,6 +962,83 @@ document:6cae1f1d-a2c7-5fe4-89c4-e3a35c5896de a schema:DigitalDocument ;
         <https://fedlex.data.admin.ch/eli/cc/2008/414/20230901> ,
         <https://fedlex.data.admin.ch/eli/cc/2008/416/20260201> ,
         <https://fedlex.data.admin.ch/eli/cc/2008/610/20250201> .
+
+# Key: document/blv-tw-kennzeichnung-klauentiere-2026-10-30
+document:5fc7bd69-1ad0-5516-bf2b-fe5a1160ea60 a schema:DigitalDocument ;
+    schema:name "Technische Weisungen über die Kennzeichnung von Klauentieren"@de ;
+    schema:alternateName "TW Kennzeichnung Klauentiere"@de ;
+    schema:description "Technische Weisungen des BLV zur Kennzeichnung von Klauentieren mit Ohrmarken (Art. 10 TSV), Stand 30. Oktober 2026."@de ;
+    schema:publisher organization:da9950a8-bece-50d0-a702-ce529326e218 ;
+    schema:version "2026-10-30" ;
+    schema:datePublished "2026-10-30"^^xsd:date ;
+    schema:validFrom "2026-10-30"^^xsd:date ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.blv.admin.ch/dam/de/sd-web/6BEO8kbtnpM9/tw-kennzeichnung-klauentiere-de.pdf> ;
+    schema:citation
+        <https://fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716/20261101> ,
+        <https://fedlex.data.admin.ch/eli/cc/2021/751/20260101> .
+
+# ==============================================================================
+# ÖLN REGULATIONS OF SECTOR ORGANISATIONS (ANHANG 1 ZIFF. 8 DZV)
+# ==============================================================================
+#
+# Specific ÖLN regulations of the organisations named in Anhang 1 Ziff. 8 DZV,
+# approved by the FOAG. Normative for the ÖLN through that delegation.
+
+# Key: document/sov-richtlinie-oeln-obst-beeren-2025
+# Latest edition found (December 2026); a 2026 edition was not published on swissfruit.ch.
+document:33e810bf-9623-5c1e-9a7c-bbfae781cd81 a schema:DigitalDocument ;
+    schema:name "Ökologischer Leistungsnachweis (ÖLN) im Obst- und Beerenbau in der Schweiz"@de ;
+    schema:alternateName "Richtlinie ÖLN Obst- und Beerenbau"@de ;
+    schema:description "ÖLN-Richtlinie für den Obst- und Beerenbau, erarbeitet vom Fachzentrum Anbau und Schutz der Kulturen im Obstbau und vom Schweizer Obstverband (Anhang 1 Ziff. 8.1.2 Bst. b DZV), Version 1.0 vom 22. November 2024."@de ;
+    schema:publisher organization:9ba36ead-7207-56da-8a8f-e7b7e3f093df ;
+    schema:version "1.0" ;
+    schema:datePublished "2024-11-22"^^xsd:date ;
+    schema:validFrom "2025-01-01"^^xsd:date ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.swissfruit.ch/wp-content/uploads/2024/12/Richtlinie-OeLN-im-Obst-und-Beerenbau-2025-DE.pdf> ;
+    schema:citation
+        <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> .
+
+# Key: document/kip-richtlinien-2026
+# Publisher: KIP is a coordination group of cantons, not a legal entity; copy published by the canton of Aargau.
+document:4aa9e7da-8979-5893-9e8b-f1f42bc4ed5d a schema:DigitalDocument ;
+    schema:name "KIP-Richtlinien zum ökologischen Leistungsnachweis (ÖLN)"@de ;
+    schema:alternateName "KIP-Richtlinien 2026"@de ;
+    schema:description "Richtlinien der Koordinationsgruppe Richtlinien Tessin und Deutschschweiz (KIP) zum ÖLN, erarbeitet mit AGRIDEA, dem Fachzentrum Anbau und Schutz der Kulturen im Obstbau, dem VSGP und VITISWISS, 13. Auflage, Januar 2026; gültig ab 1. Januar 2026 für 20 Kantone, vom BLW anerkannt (Anhang 1 Ziff. 8.2.1 Bst. b DZV). Enthält auch die ÖLN-Regelung im Weinbau (VITISWISS, Anhang 1 Ziff. 8.1.2 Bst. c DZV)."@de ;
+    schema:version "13" ;
+    schema:datePublished "2026-01-01"^^xsd:date ;
+    schema:validFrom "2026-01-01"^^xsd:date ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.ag.ch/media/kanton-aargau/dfr/dokumente/landwirtschaft/direktzahlungen-beitraege/beitragsvoraussetzungen/kip-richtlinien-2026.pdf> ;
+    schema:citation
+        <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> .
+
+# Key: document/vsgp-oeln-fruchtfolge-2025
+# Publisher VSGP: no UID found (association not in the commercial register), therefore no organisation entry.
+document:c452c9f2-30b4-591e-b5fc-7b67fd706d9e a schema:DigitalDocument ;
+    schema:name "ÖLN – Anforderungen im Gemüsebau: Fruchtfolge"@de ;
+    schema:alternateName "VSGP ÖLN Fruchtfolge"@de ;
+    schema:description "Fruchtfolgeregelung im Gemüsebau mit Tabelle der maximalen Belegungen (Anhang 1 Ziff. 8.1.2 Bst. a DZV), Verband Schweizer Gemüseproduzenten (VSGP), Ausgabe 2025."@de ;
+    schema:version "2025" ;
+    schema:validFrom "2025-01-01"^^xsd:date ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.gemuese.ch/media/3ckjp3qd/2025_fruchtfolgeregelung-mit-tabelle-d.pdf> ;
+    schema:citation
+        <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> .
+
+# Key: document/vsgp-oeln-bodenschutz-2025
+document:1e8674a5-eee6-5f09-b50d-f9e8f4e59b25 a schema:DigitalDocument ;
+    schema:name "ÖLN – Anforderungen im Gemüsebau: Bodenschutz"@de ;
+    schema:alternateName "VSGP ÖLN Bodenschutz"@de ;
+    schema:description "Bodenschutz im Gemüsebau (Art. 17 und Anhang 1 Ziff. 5 DZV), Verband Schweizer Gemüseproduzenten (VSGP), Ausgabe 2025."@de ;
+    schema:version "2025" ;
+    schema:validFrom "2025-01-01"^^xsd:date ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.gemuese.ch/media/scljzj42/2025_bodenschutz_d.pdf> ;
+    schema:citation
+        <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> .
 
 # ==============================================================================
 # BIO SUISSE
@@ -1523,3 +1814,17 @@ document:2cf01b77-22bd-5dfd-8a00-c2862109c813 a schema:DigitalDocument ;
     schema:citation
         document:db85c607-7e51-56c7-b14f-48bfe508fb9d ,
         document:8dda233a-5739-5841-a5e9-1625c3827f5c .
+
+# Key: document/sgap-sga-checkliste-technische-anforderungen-produktion-17
+# Checklist format, but binding as Anhang 2a of the Suisse Garantie sector regulation FGK.
+document:04bf4b92-618d-5f57-bec1-df96cc22c6a3 a schema:DigitalDocument ;
+    schema:name "Checkliste technische Anforderungen Produktion SwissGAP / Suisse Garantie (Früchte, Gemüse, Kartoffeln)"@de ;
+    schema:alternateName "Checkliste SGAP/SGA Produktion"@de ;
+    schema:description "Gemeinsame Checkliste der technischen Anforderungen an die erste Produktionsstufe, Version 17. Anhang 2a des Suisse Garantie Branchenreglements Früchte, Gemüse, Kartoffeln und technische Anforderungen von SwissGAP FGK; normativ über den Verweis im Branchenreglement."@de ;
+    schema:publisher organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
+    schema:publisher organization:f74498d5-7a3a-5486-9e79-e36ab0ca080a ;
+    schema:version "17" ;
+    schema:inLanguage "de" ;
+    schema:url <https://www.gemuese.ch/media/lcxlzgw5/checkliste-technische-anforderungen-produktion-1_1.pdf> ;
+    schema:citation
+        <https://fedlex.data.admin.ch/eli/cc/2013/765/20261124> .

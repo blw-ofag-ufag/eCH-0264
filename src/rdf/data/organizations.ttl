@@ -314,3 +314,21 @@ organization:dcd85e69-aee6-50b1-bf60-a0a53279ba9a a schema:Organization ;
         schema:addressCountry "CH"
     ] ;
     schema:url <https://www.urdinkel.ch/> .
+
+organization:9ba36ead-7207-56da-8a8f-e7b7e3f093df a schema:Organization ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "UID" ;
+        schema:value "CHE-105.971.331"
+    ] ;
+    schema:legalName "Schweizer Obstverband"@de ;
+    schema:name "Schweizer Obstverband"@de ;
+    schema:alternateName "SOV"@de ;
+    schema:address [
+        a schema:PostalAddress ;
+        schema:streetAddress "Baarerstrasse 88" ;
+        schema:postalCode "6300" ;
+        schema:addressLocality "Zug" ;
+        schema:addressCountry "CH"
+    ] ;
+    schema:url <https://www.swissfruit.ch/> .

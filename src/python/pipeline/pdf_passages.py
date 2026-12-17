@@ -360,11 +360,50 @@ def sections(pages):
     return out
 
 
+def toc_sections(pages):
+    """Fallback for documents without section numbers: split at the headings listed in the table of
+    contents («Fruchtfolge  12»), found in the body in the same order. Returns [] if fewer than five match."""
+    limit = max(4, len(pages) // 6)
+    entries = []
+    for page in pages[:limit]:
+        for line in page:
+            m = re.fullmatch(r"([A-ZÄÖÜ«][^.…]{2,90}?)\s*(\.{3,}|…+)?\s+(\d{1,3})", line.strip())
+            if m and not NUMBERED.match(line):
+                entries.append(m.group(1).strip())
+    if len(entries) < 5:
+        return []
+    flat = [(n, line.strip()) for n, page in enumerate(pages, 1) for line in page]
+    start = next((i for i, (n, _) in enumerate(flat) if n > limit), 0)
+    out, at = [], start
+    for title in entries:
+        hit = next((i for i in range(at, len(flat)) if flat[i][1] == title), None)
+        if hit is None:
+            continue
+        out.append({"key": f"Abschnitt {len(out) + 1}", "label": "", "head": title, "lines": [], "page": flat[hit][0],
+                    "toc": True, "at": hit})
+        at = hit + 1
+    if len(out) < 5:
+        return []
+    bounds = [s_["at"] for s_ in out] + [len(flat)]
+    for k, s_ in enumerate(out):
+        s_["lines"] = [line for _, line in flat[bounds[k] + 1:bounds[k + 1]]]
+    return out
+
+
+def page_sections(pages):
+    """Last fallback for documents without numbering and table of contents (checklists, fact sheets): one
+    passage per page."""
+    return [{"key": f"S. {n}", "label": "", "head": "", "lines": list(page), "page": n, "page_section": True}
+            for n, page in enumerate(pages, 1) if any(line.strip() for line in page)]
+
+
 def parent_key(key):
     head, _, tail = key.rpartition("/")
     prefix = head + "/" if head else ""
     if re.fullmatch(r"[\d.]+\.[a-z]", tail):
         return prefix + tail.rsplit(".", 1)[0]
+    if tail.startswith(("Abschnitt ", "S. ")):
+        return head or None
     if "." in tail:
         return prefix + tail.rsplit(".", 1)[0]
     return head or None
@@ -372,6 +411,10 @@ def parent_key(key):
 
 def citation(section, abbr):
     """E.g. «Kap. 2.4 Bst. f Reglement Natura-Beef», «Teil II Kap. 1.2.7 Bio Suisse Richtlinien 2026»."""
+    if section.get("toc"):
+        return f"Abschnitt «{section['head']}» {abbr}"
+    if section.get("page_section"):
+        return f"{section['key']} {abbr}"
     parts = []
     head = section["key"].split("/")[0]
     if head.startswith(("Teil ", "Anhang ")):
@@ -406,6 +449,9 @@ def main():
             print(f"  {url}: {error}", file=sys.stderr)
             continue
         found = sections(pages)
+        toc = toc_sections(pages)
+        if len(found) < 5 or len(toc) > 2 * len(found):  # no usable numbering: table of contents, else pages
+            found = toc or (found if len(found) >= 5 else page_sections(pages))
         keys = set()
         for position, section in enumerate(found, 1):
             key = section["key"]
