@@ -164,7 +164,8 @@ inspectionpoint:bf19be69-eaee-5d21-8f52-6a1df4bbc315 a eCH-0264:InspectionPoint 
         schema:value "7C5122A0884A6C29A49FF19E658D031A"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:5ea07872-9b8f-5d89-9204-8585dffe01d9 .
+    schema:isPartOf checklist:5ea07872-9b8f-5d89-9204-8585dffe01d9 ;
+    eCH-0264:checks condition:0bf6647d-4ec5-59fa-9077-d03a9791fb7b .
 
 inspectionpoint:cc5e855a-a2c3-57c1-9d2d-3deb3d8699f9 a eCH-0264:InspectionPoint ;
     schema:name "Jede Parzelle (Freiland und geschützter Anbau, inkl. Kurzpacht, ...) ist eindeutig identifizierbar. Dies kann z.B. erfolgen durch Parzellenplan oder Beschilderung."@de,
@@ -181,7 +182,8 @@ inspectionpoint:cc5e855a-a2c3-57c1-9d2d-3deb3d8699f9 a eCH-0264:InspectionPoint 
     ] ;
     schema:position 3 ;
     schema:isPartOf checklist:5ea07872-9b8f-5d89-9204-8585dffe01d9 ;
-    eCH-0264:checks condition:9b0f1442-62d6-506d-814f-c7afcbbee67b .
+    eCH-0264:checks
+        condition:db08c410-2542-5073-a42d-28e2092c6694 .
 
 inspectionpoint:a5268ef4-39c1-5bb1-9051-f69ee17638a4 a eCH-0264:InspectionPoint ;
     schema:name "Die für die Einhaltung der SwissGAP Anforderungen verlangten Dokumente entsprechen der aktuellen Version (Risikoanalysen, Verfahren, Formulare, etc.), sind eindeutig identifizierbar (Bezeichnung, Version) und sind den relevanten Mitarbeitern zugänglich."@de,
@@ -280,7 +282,8 @@ inspectionpoint:2db8f3b5-51c6-566c-83f5-cbb9212d242a a eCH-0264:InspectionPoint 
         schema:value "00F59BD4B78221F969BE837FFB5CF495"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:6f6a76af-cddb-59b0-8d67-6d02ff597799 .
+    schema:isPartOf checklist:6f6a76af-cddb-59b0-8d67-6d02ff597799 ;
+    eCH-0264:checks condition:7a669daa-7ec5-56a5-96fa-0f6c830aaeb9 .
 
 inspectionpoint:5a1569c3-1375-52b8-9e11-d30315c9e5e8 a eCH-0264:InspectionPoint ;
     schema:name "Bei festgestellten Risiken müssen Gewichtung und Eintrittswahrscheinlichkeit angegeben werden, sowie die Massnahmen zur Risikovorbeugung oder -kontrolle."@de,
@@ -296,7 +299,8 @@ inspectionpoint:5a1569c3-1375-52b8-9e11-d30315c9e5e8 a eCH-0264:InspectionPoint 
         schema:value "4BA61D827E266EB0FC8A7E0346A656A3"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:6f6a76af-cddb-59b0-8d67-6d02ff597799 .
+    schema:isPartOf checklist:6f6a76af-cddb-59b0-8d67-6d02ff597799 ;
+    eCH-0264:checks condition:ff276c92-112a-5688-86b1-913d001f6caf .
 
 inspectionpoint:da320db2-9fe1-56c9-99b4-84c155552d92 a eCH-0264:InspectionPoint ;
     schema:name "Die SwissGAP 'Risikoanalyse Wasser' beurteilt die Risiken der Wasserverwendung auf die Lebensmittelsicherheit. Sie liegt ausgefüllt vor und beinhaltet: Herkunft des Wassers und dessen Verwendung (Bewässerung, Pflanzenschutz, Wasserspeicher, Nachernte), Anfälligkeit auf Verunreinigungen (mikrobielle, chemische und physikalische), Bewässerungszeitpunkt, Art der Kultur (roh verzehrt?), Kontakt des Wasser mit der Kultur. Die Risikoanalyse beinhaltet ebenfalls die Umweltauswirkungen des betrieblichen Wassermanagements. Die Risikoanalyse wird bei Änderungen aktualisiert. Die Einrichtungen des Bewässerungssystems (z.B. Wasserquelle/-entnahmestelle, Pumpstation) können anhand des Betriebsplans lokalisiert werden."@de,
@@ -365,7 +369,9 @@ inspectionpoint:c7fe2846-124e-5d80-9013-f84d1c5af6e5 a eCH-0264:InspectionPoint 
         schema:value "AECAAE7E011D4A360F6942C312B38D7A"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:6f6a76af-cddb-59b0-8d67-6d02ff597799 .
+    schema:isPartOf checklist:6f6a76af-cddb-59b0-8d67-6d02ff597799 ;
+    eCH-0264:checks condition:50f9f1f7-7d86-51c4-a771-ac6e0e591f98 ,
+        condition:1576a3a9-8ad1-5f08-a2af-e1871c7e17d3 .
 
 inspectionpoint:3d05cc1e-f5d9-5525-8f11-8fe71c6fd1e1 a eCH-0264:InspectionPoint ;
     schema:name "Der Betrieb verfügt über - aus der Risikoanalyse entwickelte - Hygieneanweisungen (Vorbeugemassnahmen). Diese sind für Arbeitskräfte und Besucher sichtbar ausgehängt."@de,
@@ -398,7 +404,10 @@ inspectionpoint:e6c101e3-5a72-5141-bb24-bd0fe513cb78 a eCH-0264:InspectionPoint 
         schema:value "216BF7D1047E29D8F82F437D3DCC4B09"
     ] ;
     schema:position 8 ;
-    schema:isPartOf checklist:6f6a76af-cddb-59b0-8d67-6d02ff597799 .
+    schema:isPartOf checklist:6f6a76af-cddb-59b0-8d67-6d02ff597799 ;
+    eCH-0264:checks condition:eae368b7-5657-5588-baf9-3e5f3736a7ba ,
+        condition:3b3cd1da-b62c-56b3-8f17-cee04d68c42d ,
+        condition:2dc35012-e8dc-58f1-b21f-bac15461d3c2 .
 
 inspectionpoint:cc6d949c-d774-55c6-b2d4-1d83059fd26d a eCH-0264:InspectionPoint ;
     schema:name "Es liegt eine schriftliche Risikoanalyse zu Arbeitssicherheit und Gesundheitsschutz vor. Bei betrieblichen Änderungen wird sie aktualisiert. Beispiele für Gefahren sind u.a.: bewegliche Maschinenteile, Zapfwellen, elektrischer Strom, Lärmbelastung, Staub, Vibrationen, extreme Temperaturen, Leitern, Pflanzenschutzmittellager, Kraftstofflager, Güllebehälter etc."@de,
@@ -751,7 +760,8 @@ inspectionpoint:7020dd2b-bdac-507b-bc4b-58bde1f03cf1 a eCH-0264:InspectionPoint 
         schema:value "4462E049CA2E071FE9B173784727BAC4"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:91ca94b2-9c6e-5265-bc76-d0c22ee9bbf1 .
+    schema:isPartOf checklist:91ca94b2-9c6e-5265-bc76-d0c22ee9bbf1 ;
+    eCH-0264:checks condition:f00f5f69-cdc4-51a5-bbca-439e1395e30d .
 
 checklist:998cf7cb-315b-5a33-bbfc-42898325d6a7 a eCH-0264:Checklist ;
     schema:name "Bodenbegasung"@de,
@@ -783,7 +793,9 @@ inspectionpoint:5f457d07-8832-5cf7-80a1-b9dbb71d711f a eCH-0264:InspectionPoint 
         schema:value "264B2A5053B44F95A6351422C23AF4F5"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:998cf7cb-315b-5a33-bbfc-42898325d6a7 .
+    schema:isPartOf checklist:998cf7cb-315b-5a33-bbfc-42898325d6a7 ;
+    eCH-0264:checks condition:e407f422-7528-5097-a147-ec2218ad7766 ,
+        condition:acaa5aa7-9b08-5b79-8e9b-3dbc47047f70 .
 
 checklist:d32384c4-879d-5e9a-b0c6-72c7fb0a9251 a eCH-0264:Checklist ;
     schema:name "Nach chemischen Bodendesinfektion: Alle Wartezeiten vor dem Aussäen/Pflanzen gemäss Produktetikett sind aufgezeichnet und werden eingehalten."@de,
@@ -831,7 +843,9 @@ inspectionpoint:e2c31311-d59d-5324-841e-92e96627f99b a eCH-0264:InspectionPoint 
         schema:value "0279459067E801004F881C3BED820E31"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:96898a59-978f-5107-b73e-adedd9ebba3c .
+    schema:isPartOf checklist:96898a59-978f-5107-b73e-adedd9ebba3c ;
+    eCH-0264:checks condition:09040ec7-76fc-5b38-95b8-12e06b9151da ,
+        condition:f60bd2d5-5903-5f93-8385-f33f20809dc9 .
 
 inspectionpoint:1d1e761d-6694-5dca-aa16-796f999e27c4 a eCH-0264:InspectionPoint ;
     schema:name "Natürliche Substrate stammen nicht aus ausgewiesenen Naturschutzgebieten. Die Herkunft der eingesetzten Substrate kann belegt werden. Es wird angestrebt, die Torfmenge kontinuierlich zu verringern."@de,
@@ -1169,7 +1183,8 @@ inspectionpoint:8e7ebc6f-28f2-5fe9-9af7-81b436d1852f a eCH-0264:InspectionPoint 
         schema:value "0D169BB3C6F576D9E32347D77D366023"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:cea0d36f-194f-5d2f-970d-d9bccb3cf857 .
+    schema:isPartOf checklist:cea0d36f-194f-5d2f-970d-d9bccb3cf857 ;
+    eCH-0264:checks condition:753ec9bb-4dae-5ffe-9a65-1f9e17dcb9d4 .
 
 checklist:a5f2f7b4-cdff-5f3e-9d8b-b46898666dbc a eCH-0264:Checklist ;
     schema:name "Wassermanagement"@de,
@@ -1419,7 +1434,9 @@ inspectionpoint:184617d9-12c9-5948-8d4c-2db39dfc8c47 a eCH-0264:InspectionPoint 
         schema:value "287E777F5228BB7355E504ACE25327AE"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:d07b4b73-78fa-544a-a568-ff5c01a5b694 .
+    schema:isPartOf checklist:d07b4b73-78fa-544a-a568-ff5c01a5b694 ;
+    eCH-0264:checks condition:5cd631d0-6487-5182-be3f-76d21a74a183 ,
+        condition:972ad832-5060-5a94-9639-9c96997a446e .
 
 checklist:3cea5d27-80c7-5648-bf5d-7d2cfc9caa3b a eCH-0264:Checklist ;
     schema:name "Düngung"@de,
@@ -1808,7 +1825,8 @@ inspectionpoint:f3354e27-3a01-50ce-8938-b05257e9a6d1 a eCH-0264:InspectionPoint 
         schema:value "892418C578EFA6267616668104D7BFDB"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:a0ead08d-0f44-5015-baf9-bf2c7f8ce1ab .
+    schema:isPartOf checklist:a0ead08d-0f44-5015-baf9-bf2c7f8ce1ab ;
+    eCH-0264:checks condition:ae5aef73-57b4-5b71-aec1-7fb58b92894e .
 
 checklist:ab0cd159-a79e-5d2c-8f61-069f7edf6a69 a eCH-0264:Checklist ;
     schema:name "Pflanzenschutz"@de,
@@ -2265,7 +2283,8 @@ inspectionpoint:48849ab1-b102-5370-9636-c7aaaf9a6491 a eCH-0264:InspectionPoint 
         schema:value "78A941451CDAC9A078AE78956F0CEDD1"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:61b68759-ac34-5078-a2cc-5b00fde83d74 .
+    schema:isPartOf checklist:61b68759-ac34-5078-a2cc-5b00fde83d74 ;
+    eCH-0264:checks condition:10d880eb-4b30-50b6-ad69-3e4fd3da03f4 .
 
 inspectionpoint:4e5f1512-33e8-52af-b7ed-088fe642949f a eCH-0264:InspectionPoint ;
     schema:name "Das Pflanzenschutzgerät verfügt über ein integriertes Druckspülsystem für Pflanzenschutzmittelbehälter oder die leeren Behälter werden vor der Entsorgung dreimal ausgespült. Das Spülwasser der leeren Behälter wird in den Tank der Pflanzenschutzmittelspritze entleert."@de,
@@ -2435,7 +2454,8 @@ inspectionpoint:3d339d81-0cf7-550f-907a-d53388e6e9c4 a eCH-0264:InspectionPoint 
         schema:value "BB229B50298BD780FF38AE789AE7E313"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:8e2b3a1d-7c80-594c-9785-0f68eed9730a .
+    schema:isPartOf checklist:8e2b3a1d-7c80-594c-9785-0f68eed9730a ;
+    eCH-0264:checks condition:69d90fa4-636a-523d-8854-6e315e17efba .
 
 inspectionpoint:e58a8a20-3c94-5219-a7db-c6c8cb550dfb a eCH-0264:InspectionPoint ;
     schema:name "Ausreichende Belüftung (in begehbaren Räumen)."@de,
@@ -3007,7 +3027,8 @@ inspectionpoint:ab47bfa8-ef13-5e83-88bc-164cda8ef45e a eCH-0264:InspectionPoint 
         schema:value "850423032368B92A8A5CA6C06DE6AFCB"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:a21e2400-24ee-5330-820d-788590ad4080 .
+    schema:isPartOf checklist:a21e2400-24ee-5330-820d-788590ad4080 ;
+    eCH-0264:checks condition:2860c380-f88e-5c81-aeb0-a072543c95cf .
 
 inspectionpoint:8cbc4541-6bf3-5b7c-a8a9-be44d7d48bd6 a eCH-0264:InspectionPoint ;
     schema:name "Rauchen, Essen und Trinken sind in Produktions- und Lagerbereichen verboten. Bei den Erntearbeiten sind sie beschränkt auf ausgewiesene Bereiche. (Ausgenommen ist der Konsum von Trinkwasser)."@de,
@@ -3024,7 +3045,9 @@ inspectionpoint:8cbc4541-6bf3-5b7c-a8a9-be44d7d48bd6 a eCH-0264:InspectionPoint 
     ] ;
     schema:position 3 ;
     schema:isPartOf checklist:a21e2400-24ee-5330-820d-788590ad4080 ;
-    eCH-0264:checks condition:c29bd892-6d0a-52c2-92bb-c188d0e234ff .
+    eCH-0264:checks
+        condition:73a06bfc-7290-516a-b265-7413a01f24ec ,
+        condition:6aca3577-0ce5-5f5b-ba1a-1e1ac9318e76 .
 
 inspectionpoint:eb688fc5-449d-5a1d-b7ab-8885ce4e123b a eCH-0264:InspectionPoint ;
     schema:name "Die Arbeitskräfte tragen zweckmässige Arbeitskleider (z.B. Kittel, Schürzen, Ärmel, Handschuhe). Diese werden gereinigt, sobald sie so stark verschmutzt sind, dass sie zu einer Verunreinigung der Produkte führen können."@de,
@@ -3040,7 +3063,9 @@ inspectionpoint:eb688fc5-449d-5a1d-b7ab-8885ce4e123b a eCH-0264:InspectionPoint 
         schema:value "5522DBA4639172088A9B0167C6DA36CB"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:a21e2400-24ee-5330-820d-788590ad4080 .
+    schema:isPartOf checklist:a21e2400-24ee-5330-820d-788590ad4080 ;
+    eCH-0264:checks condition:7b9ebb47-7880-5c2f-b758-fb0c83545f88 ,
+        condition:a26949f0-6cf0-5d09-81ce-0afe9179872b .
 
 inspectionpoint:c854aa46-1e86-5615-aa55-978d2c62e796 a eCH-0264:InspectionPoint ;
     schema:name "Die Arbeitskräfte setzen die Hygieneanweisungen praktisch sichtbar um."@de,
@@ -3105,7 +3130,9 @@ inspectionpoint:1769505c-a97d-5be9-bcff-7ff41812f2d4 a eCH-0264:InspectionPoint 
         schema:value "6123BC8C744EDF180929AF2F3B2D8D1C"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:2246f0a1-bbab-5d58-937d-fd74c7b9cba1 .
+    schema:isPartOf checklist:2246f0a1-bbab-5d58-937d-fd74c7b9cba1 ;
+    eCH-0264:checks condition:66672d23-a257-59fa-82dc-8c9e27173fa2 ,
+        condition:b6f63128-9805-56d6-921e-eed3184420ca .
 
 inspectionpoint:46404fac-0709-512f-9264-9a68360a55fa a eCH-0264:InspectionPoint ;
     schema:name "Produkte, welche die Gesundheit gefährden, dürfen nicht in Verkehr gebracht werden. Solche und andere fehlerhaften Produkte sind klar identifiziert und werden angemessen isoliert. Das Verfahren über den Umgang mit solchen Produkten ist schriftlich definiert."@de,
@@ -3238,7 +3265,8 @@ inspectionpoint:ebf6e534-9b80-5808-ae85-0ca56b970dd6 a eCH-0264:InspectionPoint 
         schema:value "664D0B4C036A89DBAA866984A6CA546B"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:6b02fbd3-62be-55f5-913b-c47c5b3a8b9f .
+    schema:isPartOf checklist:6b02fbd3-62be-55f5-913b-c47c5b3a8b9f ;
+    eCH-0264:checks condition:0965789f-c8ff-53a8-b9e9-814d09cd3a5e .
 
 inspectionpoint:3743d235-126d-5aba-8b8e-deacba817956 a eCH-0264:InspectionPoint ;
     schema:name "Das Verpackungsmaterial inkl. wiederverwendbare Gebinde ist für die Verwendung geeignet und sauber gelagert."@de,
@@ -3371,7 +3399,8 @@ inspectionpoint:4b5e401f-1b93-5869-8f7b-4c09baf2f16f a eCH-0264:InspectionPoint 
         schema:value "6227021C9C57C57F75DCB7EB1A222251"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:9ac8e7ac-a34a-5aea-a525-54a168af67de .
+    schema:isPartOf checklist:9ac8e7ac-a34a-5aea-a525-54a168af67de ;
+    eCH-0264:checks condition:64332475-8d04-5925-99d0-6905aef51353 .
 
 inspectionpoint:5b59dddd-53dc-5af1-8904-516adeb800ff a eCH-0264:InspectionPoint ;
     schema:name "Verpackte Produkte werden bei konstanter Temperatur und Luftfeuchtigkeit gelagert (gem. Risikoanalyse). Dies ist dokumentiert. Dies gilt auch fürs CA-Lager"@de,
@@ -3387,7 +3416,9 @@ inspectionpoint:5b59dddd-53dc-5af1-8904-516adeb800ff a eCH-0264:InspectionPoint 
         schema:value "128A8C21761EB7AACA61B8998C9052AF"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:9ac8e7ac-a34a-5aea-a525-54a168af67de .
+    schema:isPartOf checklist:9ac8e7ac-a34a-5aea-a525-54a168af67de ;
+    eCH-0264:checks condition:8a4eca42-b8a6-55cd-87dd-5608d9d8c2a1 ,
+        condition:42d2b367-54bc-5fb3-9f50-e8d63986b642 .
 
 inspectionpoint:a0c7f773-7880-552a-b448-1a12fe11b44b a eCH-0264:InspectionPoint ;
     schema:name "Schädlinge werden in den Pack- und Lagerbereichen überwacht und reduziert. Notwendige Massnahmen der Schädlingsbekämpfung sind aufgezeichnet."@de,
@@ -3502,7 +3533,8 @@ inspectionpoint:112cbdd3-899d-5003-bc30-6f330fa56509 a eCH-0264:InspectionPoint 
         schema:value "07DA38AD00F774D1BD7E79D9DF541ED3"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:74f33be4-6b0b-5a3a-ae7b-ae2454005b73 .
+    schema:isPartOf checklist:74f33be4-6b0b-5a3a-ae7b-ae2454005b73 ;
+    eCH-0264:checks condition:a0cc0e6b-82d0-507a-97f9-b6072d036184 .
 
 inspectionpoint:bc0ee59f-002c-588e-82ce-83168f60c686 a eCH-0264:InspectionPoint ;
     schema:name "Organische Abfälle werden kompostiert oder vergärt und zur Bodenverbesserung verwendet. Die Kompostierungsmethode mindert die Gefahr einer Krankheitsübertragung."@de,
@@ -3552,8 +3584,9 @@ inspectionpoint:45a92884-1a28-5758-90dd-05f5827977cf a eCH-0264:InspectionPoint 
     ] ;
     schema:position 1 ;
     schema:isPartOf checklist:9df32ad4-df6c-5220-abf6-d05abaa808c8 ;
-    eCH-0264:checks condition:1c136d9a-3b84-551f-9745-f8c50c4c47ed ,
-        condition:6b784081-1d35-5485-8c87-57680b7f6455 .
+    eCH-0264:checks
+        condition:6b784081-1d35-5485-8c87-57680b7f6455 ,
+        condition:1635ac4f-b666-53ac-b81f-4a2cb9c62d8d .
 
 inspectionpoint:4cb3a978-a573-50ae-a7aa-c742f379b032 a eCH-0264:InspectionPoint ;
     schema:name "Abwasser (vom Reinigen der Pflanzenschutzmittelgeräte, Schutzanzügen, Kühlautomaten) wird so gesammelt und entsorgt, dass die Umwelt und die Sicherheit der Mitarbeiter geringstmöglich beeinflusst werden."@de,
@@ -3635,7 +3668,9 @@ inspectionpoint:476a98d0-5bb3-502d-bea5-7ce8dcfc3fb4 a eCH-0264:InspectionPoint 
         schema:value "8D20493322FB760C8876ACCED93A88A7"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:7728d1ad-c716-502b-9865-0154f7633d00 .
+    schema:isPartOf checklist:7728d1ad-c716-502b-9865-0154f7633d00 ;
+    eCH-0264:checks condition:82100f2f-c61b-5dca-a59d-a67d58a81de0 ,
+        condition:6af18294-9664-5fb6-a44c-18473dbb106a .
 
 inspectionpoint:55c1e3aa-a520-5815-9e84-95f3636587c5 a eCH-0264:InspectionPoint ;
     schema:name "Für alle Arbeitskräfte sind gut ersichtliche und verständliche Unfall- und Notfallverfahren vorhanden, die das Vorgehen in Not-Situationen beschreiben. Das Verfahren muss folgendes enthalten: - Betriebsadresse oder -koordinaten - die Ansprechperson - eine Liste der aktuellen Telefonnummern (Polizei, Feuerwehr, Arzt, Ambulanz) - Anweisung, wie Unfälle gemeldet werden sollen Sinnvollerweise sind folgende Infos zusätzlich enthalten: - Standorte von: Feuerlöscher, Notausgängen, Notfall-/ Hauptschalter für Strom, Wasser, Gas"@de,
@@ -3686,7 +3721,9 @@ inspectionpoint:24b26415-fcb6-5c54-b64d-ffeea2476682 a eCH-0264:InspectionPoint 
         schema:value "20CD438334C24A95EB938398A99C5474"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:7728d1ad-c716-502b-9865-0154f7633d00 .
+    schema:isPartOf checklist:7728d1ad-c716-502b-9865-0154f7633d00 ;
+    eCH-0264:checks condition:eb520267-0219-56a6-ac8b-bf49410013ae ,
+        condition:342ac924-f96b-5621-92e0-2f31014b5ae2 .
 
 checklist:b033e5f0-6caf-55ba-8b5d-13cb8ca9caaa a eCH-0264:Checklist ;
     schema:name "Persönliche Schutzausrüstung (PSA) und Schutzvorrichtungen"@de,
@@ -3787,7 +3824,8 @@ inspectionpoint:3dd14445-1a2c-5cf4-922d-cc02361421bc a eCH-0264:InspectionPoint 
         schema:value "743B710173892F40EBE61EBF17D21C91"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:b033e5f0-6caf-55ba-8b5d-13cb8ca9caaa .
+    schema:isPartOf checklist:b033e5f0-6caf-55ba-8b5d-13cb8ca9caaa ;
+    eCH-0264:checks condition:ab06c6a9-6213-50ae-bf17-7643aa3f2b3a .
 
 inspectionpoint:c901ea12-6420-5f40-9fe3-925a047e4bf5 a eCH-0264:InspectionPoint ;
     schema:name "Fahrzeuge zum Transport von Arbeitskräften müssen sicher sein. Wenn der Betrieb Fahrzeuge zum Transport von Arbeitskräften auf öffentlichen Strassen zur Verfügung stellt, müssen diese den nationalen Sicherheitsvorschriften entsprechen."@de,

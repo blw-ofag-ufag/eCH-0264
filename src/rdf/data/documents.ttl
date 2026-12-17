@@ -1815,15 +1815,17 @@ document:2cf01b77-22bd-5dfd-8a00-c2862109c813 a schema:DigitalDocument ;
         document:db85c607-7e51-56c7-b14f-48bfe508fb9d ,
         document:8dda233a-5739-5841-a5e9-1625c3827f5c .
 
-# Key: document/sgap-sga-checkliste-technische-anforderungen-produktion-17
+# Key: document/sgap-sga-checkliste-technische-anforderungen-produktion-2017-v3.1
 # Checklist format, but binding as Anhang 2a of the Suisse Garantie sector regulation FGK.
-document:04bf4b92-618d-5f57-bec1-df96cc22c6a3 a schema:DigitalDocument ;
-    schema:name "Checkliste technische Anforderungen Produktion SwissGAP / Suisse Garantie (Früchte, Gemüse, Kartoffeln)"@de ;
+document:8a916bc3-8c48-58c6-961c-1bf17833ac92 a schema:DigitalDocument ;
+    schema:name "Checkliste (Technische Anforderungen) SwissGAP Produktion und Suisse Garantie Produktion (Früchte, Gemüse, Kartoffeln)"@de ;
     schema:alternateName "Checkliste SGAP/SGA Produktion"@de ;
-    schema:description "Gemeinsame Checkliste der technischen Anforderungen an die erste Produktionsstufe, Version 17. Anhang 2a des Suisse Garantie Branchenreglements Früchte, Gemüse, Kartoffeln und technische Anforderungen von SwissGAP FGK; normativ über den Verweis im Branchenreglement."@de ;
+    schema:description "Gemeinsame Checkliste der technischen Anforderungen an die erste Produktionsstufe, Version 2017_V3.1 vom 1. Januar 2022. Anhang 2a des Suisse Garantie Branchenreglements Früchte, Gemüse, Kartoffeln und technische Anforderungen von SwissGAP FGK; normativ über den Verweis im Branchenreglement."@de ;
     schema:publisher organization:b797174c-e172-53b2-831a-b0f31ffa4c63 ;
     schema:publisher organization:f74498d5-7a3a-5486-9e79-e36ab0ca080a ;
-    schema:version "17" ;
+    schema:version "2017_V3.1" ;
+    schema:datePublished "2022-01-01"^^xsd:date ;
+    schema:validFrom "2022-01-01"^^xsd:date ;
     schema:inLanguage "de" ;
     schema:url <https://www.gemuese.ch/media/lcxlzgw5/checkliste-technische-anforderungen-produktion-1_1.pdf> ;
     schema:citation
