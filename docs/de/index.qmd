@@ -208,6 +208,9 @@ Jeder Begriff ist ein `skos:Concept` mit einer dauerhaften IRI im Namensraum `ht
 - eine Quellenangabe (`schema:citation`), bei Rechtsbegriffen die Fundstelle auf fedlex.admin.ch,
 - Beziehungen zu Ober-, Unter- und verwandten Begriffen (`skos:broader`, `skos:related`).
 
+In der Begriffsliste (Anhang C) nennt *Oberbegriff* den allgemeineren Begriff, dem ein Begriff untergeordnet ist, zum Beispiel «Kontrolle» für «Grundkontrolle».
+*Verwandt* nennt einen Begriff, der inhaltlich eng zusammenhängt, ohne über- oder untergeordnet zu sein, zum Beispiel «Mangel» und «Massnahme».
+
 Die Begriffe sind in thematische Sammlungen (`skos:Collection`) gegliedert: Akteure und Rollen; Kontrollobjekte und Identifikatoren; Regelwerke, Programme und Anforderungen; Kontrollpunkte; Kontrolle und Kontrollergebnis; Mängel, Massnahmen und Zertifizierung; Datenaustausch und Systeme.
 
 ## Grundsätze der Terminologiearbeit {#sec-glossary-principles}
@@ -220,7 +223,7 @@ Die Definitionen folgen den Grundsätzen der Terminologiearbeit gemäss ISO 704 
 - Begriffe derselben Familie werden nach demselben Prinzip definiert.
 - Informationen, die für das Verständnis wichtig, aber nicht Teil der Definition sind, stehen in den Anmerkungen.
 
-Wo im Material für denselben Sachverhalt unterschiedliche Begriffe verwendet werden, legt das Glossar eine Vorzugsbenennung fest und führt die übrigen als Synonyme, zum Beispiel «Mangel» mit den Synonymen «Beanstandung» und «Abweichung».
+Wo im Material für denselben Sachverhalt unterschiedliche Begriffe verwendet werden, legt das Glossar eine Vorzugsbenennung fest und führt die übrigen als Synonyme, zum Beispiel «Mangel» mit den Synonymen «Abweichung» und «Nichtkonformität».
 Uneinheitlich verwendete Begriffe wie «Teilbetrieb» werden mit einer Anmerkung auf die rechtlich definierten Begriffe verwiesen.
 
 ## Governance {#sec-governance}
