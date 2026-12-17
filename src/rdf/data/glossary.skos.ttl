@@ -277,9 +277,10 @@ term:uid a skos:Concept ;
         "Numéro d'identification des entreprises"@fr,
         "Numero d'identificazione delle imprese"@it ;
     schema:alternateName "UID"@de, "IDE"@fr, "IDI"@it ;
-    schema:description "Vom Bundesamt für Statistik vergebene, eindeutige Identifikationsnummer eines Unternehmens in der Schweiz im Format CHE-123.456.789."@de ;
-    skos:scopeNote "Die UID bezeichnet die rechtliche Einheit (Unternehmen), die BUR-Nummer die lokale Einheit (Standort)."@de ;
-    schema:citation "Glossar agridata.ch", <https://www.fedlex.admin.ch/eli/cc/2013/733/de#annex_1> .
+    schema:description "Vom Bundesamt für Statistik zugewiesene, unveränderliche Nummer im Format CHE-123.456.789, die eine rechtliche Einheit (UID-Einheit) im UID-Register eindeutig identifiziert."@de ;
+    skos:scopeNote "UID-Einheiten sind unter anderem Rechtsträger im Handelsregister sowie alle Unternehmen und Personen, die der Landwirtschafts-, Tierseuchen-, Tierschutz- oder Lebensmittelgesetzgebung unterworfen sind. Die UID bezeichnet die rechtliche Einheit, die BUR-Nummer die lokale Einheit (Standort); eine rechtliche Einheit kann mehrere lokale Einheiten haben."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2010/705/de#art_3>, <https://www.fedlex.admin.ch/eli/cc/2013/733/de#annex_1> ;
+    skos:related term:bur-nummer .
 
 term:bur-nummer a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
@@ -289,8 +290,9 @@ term:bur-nummer a skos:Concept ;
         "N RIS"@it ;
     schema:alternateName "Nummer im Betriebs- und Unternehmensregister"@de ;
     schema:description "Identifikationsnummer einer lokalen Einheit (Standort) im Betriebs- und Unternehmensregister (BUR), zum Beispiel eines Betriebs, einer Produktionsstätte oder einer Tierhaltung."@de ;
+    skos:scopeNote "Jede lokale Einheit hat eine eigene BUR-Nummer."@de ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/733/de#annex_1>, "Glossar agridata.ch" ;
-    skos:related term:uid .
+    skos:related term:uid, term:tvd-nummer .
 
 term:kt-id-b a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
@@ -315,9 +317,9 @@ term:tvd-nummer a skos:Concept ;
         "Numéro BDTA"@fr ;
     schema:alternateName "TVD ID"@de, "ID BDTA"@fr ;
     schema:description "Von der Identitas AG zugeteilte Identifikationsnummer einer Tierhaltung oder eines registrierten Fleischverarbeitungs- oder Fleischhandelsbetriebs in der Tierverkehrsdatenbank."@de ;
-    skos:scopeNote "Jede Tierhaltung hat eine eigene TVD-Nummer; bei Betriebszweiggemeinschaften können mehrere Tierhaltungen unter einer TVD-Nummer erfasst sein. In Systemen ausserhalb der Tierverkehrsdatenbank ist die TVD-Nummer nicht immer erfasst."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2021/751/de#art_15>, "Glossar agridata.ch" ;
-    skos:related term:tierhaltung .
+    skos:scopeNote "Jede Tierhaltung hat eine eigene TVD-Nummer; bei Betriebszweiggemeinschaften können mehrere Tierhaltungen unter einer TVD-Nummer erfasst sein. Seit der Erneuerung der Tierverkehrsdatenbank im Oktober 2026 entspricht jede TVD-Nummer einer BUR-Nummer; die TVD zeigt beide Nummern an und nimmt Meldungen auch mit der BUR-Nummer entgegen. Längerfristig soll die BUR-Nummer die TVD-Nummer ersetzen. In Systemen ausserhalb der Tierverkehrsdatenbank ist die TVD-Nummer nicht immer erfasst."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2021/751/de#art_15>, <https://tvd-bdta.ch/support/bur-nummer/>, "Glossar agridata.ch" ;
+    skos:related term:tierhaltung, term:bur-nummer .
 
 # ==============================================================================
 # RULE SETS, PROGRAMS AND REQUIREMENTS
