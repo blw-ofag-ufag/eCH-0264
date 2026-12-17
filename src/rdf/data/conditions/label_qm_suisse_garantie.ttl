@@ -6,9 +6,11 @@
 # Suisse Garantie Branchenreglemente FGK, Druschfrüchte and Eier/Legelinie (version 10), plus
 # Natura-Beef conditions not yet covered by natura_beef.ttl. Where the guidelines restate
 # legal or ÖLN rules (animal protection, TVD, veterinary medicines, ÖLN), the existing
-# conditions are reused and only extended with the label passage. Not recorded: the detailed
-# FGK requirements of Anhang 2a (not available as passages), certification and fee rules,
-# and rules addressed to marketers, collection points or processors.
+# conditions are reused and only extended with the label passage. The FGK requirements of
+# Anhang 2a (Checkliste SwissGAP / Suisse Garantie Produktion) reuse the SwissGAP FGK
+# conditions in label_swissgap.ttl; only checklist items without one are recorded here.
+# Not recorded: certification and fee rules, and rules addressed to marketers, collection
+# points or processors.
 
 @prefix condition:       <https://agriculture.ld.admin.ch/inspections/condition/> .
 @prefix passage:         <https://agriculture.ld.admin.ch/inspections/passage/> .
@@ -344,3 +346,48 @@ condition:187337bf-ed11-568a-af21-cb2d179d7082 a eCH-0264:Condition ;
     schema:name "Die Legehennen erhalten nur Futter, das in der Schweiz zu Mischfutter verarbeitet wurde."@de ;
     prov:wasDerivedFrom passage:f08a0b4c-558c-57b5-a756-83ec4b269919 ;
     eCH-0264:appliesTo program:a6a7b0b8-c25a-59fb-a95b-b2fbda5fe16c .
+
+condition:65fc6be3-37aa-5ade-9bac-9353b56328a4 a eCH-0264:Condition ;
+    schema:name "Sämtliche Aufzeichnungen sind zugänglich und mindestens fünf Jahre aufbewahrt."@de ;
+    schema:description "Elektronische Aufzeichnungen sind zugelassen."@de ;
+    prov:wasDerivedFrom passage:2cba93b5-5d05-51a1-a8d1-59d73c70c613 ;
+    eCH-0264:appliesTo program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb ,
+        program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:03c36f20-50d8-5921-b345-7ec88d945573 a eCH-0264:Condition ;
+    schema:name "Die angebauten Kartoffelsorten sind auf der Schweizer Sortenliste für Kartoffeln (swisspatat) aufgeführt oder befinden sich im Aufnahmeverfahren (Praxisversuche)."@de ;
+    prov:wasDerivedFrom passage:f2c19d14-a69a-5117-8b5f-eb8ab40765ac ;
+    eCH-0264:appliesTo program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .
+
+condition:7729cde2-ea4b-5a99-a158-de7dfbe69f08 a eCH-0264:Condition ;
+    schema:name "Bei Verwendung von importiertem Saat- oder Pflanzgut entstehen mindestens 80 Prozent des Zuwachses des Erntegutes (Frischgewicht) in der Schweiz."@de ;
+    schema:description "Die Verwendung von Schweizer Saat- und Pflanzgut ist erwünscht."@de ;
+    prov:wasDerivedFrom passage:c847b220-4483-50f7-a2de-e3a04671d24d ;
+    eCH-0264:appliesTo program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .
+
+condition:7f4913db-24c0-5f24-97b0-f1ee4adafbf2 a eCH-0264:Condition ;
+    schema:name "Bei Verwendung von importiertem Saat- oder Pflanzgut ist die minimale Anbauzeit gemäss der «Liste der Kulturdauer» (Agrosolution) eingehalten."@de ;
+    schema:description "Der Agricheck-Kontrollpunkt nennt für Nüsslisalat eine minimale Anbauzeit von 21 Tagen vom Pflanzdatum bis zum Erntebeginn; die Checkliste verweist nur allgemein auf die Liste der Kulturdauer."@de ;
+    prov:wasDerivedFrom passage:c847b220-4483-50f7-a2de-e3a04671d24d ;
+    eCH-0264:appliesTo program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .
+
+condition:49402149-3afe-5d0b-8de6-50ad4a5fbbd0 a eCH-0264:Condition ;
+    schema:name "Für zugekauftes Saat- und Pflanzgut liegt ein Nachweis «ohne GVO» (gentechnisch veränderte Organismen) vor."@de ;
+    prov:wasDerivedFrom passage:4c607c86-d458-5425-bab9-9e264d3c22c3 ;
+    eCH-0264:appliesTo program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .
+
+condition:beed370d-df68-5de5-8ad3-cfa7523384b9 a eCH-0264:Condition ;
+    schema:name "In Hochstammanlagen werden keine Herbizide eingesetzt, um die Stammbasis freizuhalten, ausser bei Jungbäumen bis und mit dem vierten Standjahr mit Blattherbiziden in einem Radius von 0,5 m um die Stammbasis."@de ;
+    prov:wasDerivedFrom passage:1ba2d634-a407-563e-a768-192340fdb6a1 ;
+    eCH-0264:appliesTo program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .
+
+condition:afbdc747-aa34-5b2e-a76b-fe6eea2ab654 a eCH-0264:Condition ;
+    schema:name "In Mittel- und Niederstammanlagen für Kern- und Steinobst einschliesslich Tafeltrauben werden mit Herbiziden höchstens 30 Prozent des Reihenabstandes oder höchstens 180 cm offen gehalten, ausser der Baumstreifen ist abgedeckt (z. B. mit Rinde oder Plastikfolie)."@de ;
+    schema:description "Der Agricheck-Kontrollpunkt spricht von Halbstamm- statt Mittelstammanlagen und verlangt zusätzlich, die Richtlinien zur Abschwemmung gemäss AGRIDEA-Merkblatt einzuhalten; diese Anforderung steht nicht in der Checkliste."@de ;
+    prov:wasDerivedFrom passage:1ba2d634-a407-563e-a768-192340fdb6a1 ;
+    eCH-0264:appliesTo program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .
+
+condition:8b2b6c07-9223-5355-8682-35be050fd2be a eCH-0264:Condition ;
+    schema:name "In extensiven Obstanlagen werden Herbizide höchstens auf einer Fläche mit 0,5 m Radius um die Stammbasis eingesetzt."@de ;
+    prov:wasDerivedFrom passage:1ba2d634-a407-563e-a768-192340fdb6a1 ;
+    eCH-0264:appliesTo program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .

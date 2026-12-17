@@ -57,7 +57,8 @@ condition:d1e21182-60f4-5b8d-90e2-63599ff53e9f a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:212cd2e3-6938-5da1-8827-7e92bdfd1da2 ,
         passage:2cba93b5-5d05-51a1-a8d1-59d73c70c613 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ,
+        program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .
 
 condition:9b0f1442-62d6-506d-814f-c7afcbbee67b a eCH-0264:Condition ;
     schema:name "Jede Parzelle und jedes Gewächshaus ist mit einem eindeutigen Code (z. B. Nummer, Flurname) gekennzeichnet, der in allen flächenbezogenen Aufzeichnungen verwendet wird."@de ;
@@ -66,11 +67,12 @@ condition:9b0f1442-62d6-506d-814f-c7afcbbee67b a eCH-0264:Condition ;
     eCH-0264:appliesTo program:9c9dc475-bb84-5783-a366-55b4083377a6 .
 
 condition:d02ee422-751b-5afa-bf04-f88cde814dc1 a eCH-0264:Condition ;
-    schema:name "In den für SwissGAP angemeldeten Sektoren (Früchte, Gemüse, Kartoffeln) sind sämtliche Kulturen nach den SwissGAP-Anforderungen produziert."@de ;
-    schema:description "Nach der SwissGAP-Checkliste gilt dies auch im geschützten Anbau und für Kulturen zur Direktvermarktung; ausgenommen sind Flächen zur Selbstversorgung (z. B. Hausgärten)."@de ;
+    schema:name "In den für das Label angemeldeten Sektoren (Früchte, Gemüse, Kartoffeln) sind sämtliche Kulturen nach den Anforderungen des Labels produziert."@de ;
+    schema:description "Nach der Checkliste SwissGAP Produktion / Suisse Garantie Produktion gilt dies auch im geschützten Anbau und für Kulturen zur Direktvermarktung; ausgenommen sind Flächen zur Selbstversorgung (z. B. Hausgärten)."@de ;
     prov:wasDerivedFrom passage:d14171a1-edc1-57c2-a411-0760fbb44199 ,
         passage:68ec2564-0e56-5050-8177-0cb8811ce840 ;
-    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .
 
 condition:db9564d0-d9a2-52cf-ba9a-e694dae82087 a eCH-0264:Condition ;
     schema:name "Bei Lohnarbeiten hält der Lohnunternehmer die von seinem Auftrag betroffenen SwissGAP-Kontrollpunkte ein, und die zugehörigen Aufzeichnungen liegen beim Betrieb vor."@de ;
@@ -1151,12 +1153,13 @@ condition:450cac4f-dea0-5dbf-8f8e-f1458d0ca9ba a eCH-0264:Condition ;
         program:9c9dc475-bb84-5783-a366-55b4083377a6 .
 
 condition:5932195f-1fba-51df-9f3b-0a602a3ea88f a eCH-0264:Condition ;
-    schema:name "Ohne Status als Vermarkter werden nur auf dem eigenen Betrieb angebaute Produkte unter SwissGAP verkauft."@de ;
-    schema:description "Als eigener Betrieb gelten nach der SwissGAP-Checkliste eigene, abgetauschte und zugepachtete Flächen einschliesslich Kurzpacht."@de ;
+    schema:name "Ohne Status als Vermarkter werden nur auf dem eigenen Betrieb angebaute Produkte als Labelware verkauft."@de ;
+    schema:description "Als eigener Betrieb gelten nach der Checkliste SwissGAP Produktion / Suisse Garantie Produktion eigene, abgetauschte und zugepachtete Flächen einschliesslich Kurzpacht."@de ;
     prov:wasDerivedFrom passage:d14171a1-edc1-57c2-a411-0760fbb44199 ,
         passage:c4ad0dc2-3133-5f79-8992-caa56f5f1b0c ,
         passage:7abe207d-415a-5406-bc8f-f0df7d83b3e0 ;
-    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .
 
 condition:c8bc2daa-a624-51a9-976d-9cc7b7981959 a eCH-0264:Condition ;
     schema:name "Zugekaufte Produkte werden nur als SwissGAP vermarktet, wenn sie von einem SwissGAP-anerkannten oder -zertifizierten Betrieb stammen."@de ;
@@ -1235,12 +1238,14 @@ condition:e407f422-7528-5097-a147-ec2218ad7766 a eCH-0264:Condition ;
     schema:name "Ausserhalb von Gewächshäusern und Anzuchtflächen werden keine chemischen Bodendesinfektionen durchgeführt."@de ;
     schema:description "SwissGAP Hortikultur verbietet chemische Bodendesinfektionen ausnahmslos."@de ;
     prov:wasDerivedFrom passage:3aaee61b-ab33-5d91-a3e6-819126f0c5ac ;
-    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .
 
 condition:acaa5aa7-9b08-5b79-8e9b-3dbc47047f70 a eCH-0264:Condition ;
     schema:name "Jede chemische Bodendesinfektion in Gewächshäusern oder auf Anzuchtflächen ist begründet und aufgezeichnet."@de ;
     prov:wasDerivedFrom passage:3aaee61b-ab33-5d91-a3e6-819126f0c5ac ;
-    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .
 
 condition:09040ec7-76fc-5b38-95b8-12e06b9151da a eCH-0264:Condition ;
     schema:name "Substrate werden nur mit zugelassenen Mitteln chemisch sterilisiert."@de ;

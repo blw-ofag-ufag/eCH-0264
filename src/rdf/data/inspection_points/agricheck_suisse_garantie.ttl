@@ -192,7 +192,8 @@ inspectionpoint:e5e79325-9b67-559c-be65-5dd5088cb2c3 a eCH-0264:InspectionPoint 
         schema:value "4AD23DEA59C569BF9057C23919D29A79"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:c1cf24fc-d4d0-51c1-ad05-9bee06d55c2d .
+    schema:isPartOf checklist:c1cf24fc-d4d0-51c1-ad05-9bee06d55c2d ;
+    eCH-0264:checks condition:d02ee422-751b-5afa-bf04-f88cde814dc1 .
 
 checklist:45d5da55-584d-52c8-9468-65be97463f52 a eCH-0264:Checklist ;
     schema:name "Flächen in Grenzzonen / Überbetriebliche Zusammenarbeit"@de,
@@ -274,7 +275,9 @@ inspectionpoint:67920fe8-0a76-5525-a6ae-9d7a2b78a592 a eCH-0264:InspectionPoint 
         schema:value "25BEA01E6E0EA77F9153CEABC76FA6E9"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:66c8ff1f-807a-53fd-ac53-b218d3d394ac .
+    schema:isPartOf checklist:66c8ff1f-807a-53fd-ac53-b218d3d394ac ;
+    eCH-0264:checks condition:65fc6be3-37aa-5ade-9bac-9353b56328a4 ,
+        condition:d1e21182-60f4-5b8d-90e2-63599ff53e9f .
 
 inspectionpoint:3035221c-4541-5fb0-8550-2eebecc50512 a eCH-0264:InspectionPoint ;
     schema:name "Sämtliche Aufzeichnungen müssen laufend, aber spätestens bis 1 Woche nach Ausführung einer Arbeit nachgeführt sein."@de,
@@ -516,7 +519,9 @@ inspectionpoint:b0f0e768-7b8c-5291-bade-494c51c54343 a eCH-0264:InspectionPoint 
         schema:value "C49722B1FE7734598394A8307B85027E"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:c73fd217-2d01-5c28-8da4-419e01c729ce .
+    schema:isPartOf checklist:c73fd217-2d01-5c28-8da4-419e01c729ce ;
+    eCH-0264:checks condition:e407f422-7528-5097-a147-ec2218ad7766 ,
+        condition:acaa5aa7-9b08-5b79-8e9b-3dbc47047f70 .
 
 checklist:9c41a26a-84a2-546c-955d-d3d5691a03ce a eCH-0264:Checklist ;
     schema:name "Ökologie"@de,
@@ -652,7 +657,8 @@ inspectionpoint:f53778d8-760d-51c8-a79a-f84e067bf284 a eCH-0264:InspectionPoint 
         schema:value "974DEBAB2DE2E7FAF3B06FDA0683ED4C"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:24fd35c3-92d2-57da-a1aa-73588c401082 .
+    schema:isPartOf checklist:24fd35c3-92d2-57da-a1aa-73588c401082 ;
+    eCH-0264:checks condition:03c36f20-50d8-5921-b345-7ec88d945573 .
 
 inspectionpoint:a90b0f6a-0393-54a9-b567-d6664bc03556 a eCH-0264:InspectionPoint ;
     schema:name "Die Verwendung von Schweizer Saat- und Pflanzgut ist erwünscht. Wenn importiertes Saat- oder Pflanzgut verwendet wird, muss zumindest 80% des Zuwachses des Erntegutes (Frischgewicht) in der Schweiz entstehen. Die minimale Anbauzeit für Nüsslisalat beträgt vom 'Pflanzdatum' bis 'Erntebeginn' 21 Tage."@de,
@@ -668,7 +674,9 @@ inspectionpoint:a90b0f6a-0393-54a9-b567-d6664bc03556 a eCH-0264:InspectionPoint 
         schema:value "36A448814A6A55484A7D405F0BCFA610"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:24fd35c3-92d2-57da-a1aa-73588c401082 .
+    schema:isPartOf checklist:24fd35c3-92d2-57da-a1aa-73588c401082 ;
+    eCH-0264:checks condition:7729cde2-ea4b-5a99-a158-de7dfbe69f08 ,
+        condition:7f4913db-24c0-5f24-97b0-f1ee4adafbf2 .
 
 checklist:7d2e1bee-67c6-5a3d-8abf-704cbef7d780 a eCH-0264:Checklist ;
     schema:name "Gentechnisch veränderte Organismen (GVO)"@de,
@@ -717,7 +725,8 @@ inspectionpoint:60cae54e-0802-5b7d-a18d-411647636d95 a eCH-0264:InspectionPoint 
         schema:value "DF301960BFB9218D70A8177B27616D6F"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:7d2e1bee-67c6-5a3d-8abf-704cbef7d780 .
+    schema:isPartOf checklist:7d2e1bee-67c6-5a3d-8abf-704cbef7d780 ;
+    eCH-0264:checks condition:49402149-3afe-5d0b-8de6-50ad4a5fbbd0 .
 
 checklist:c873dac9-7ca2-559e-a117-2998aac41545 a eCH-0264:Checklist ;
     schema:name "Düngung"@de,
@@ -800,7 +809,8 @@ inspectionpoint:82910d79-7049-5db2-a743-e984252eed88 a eCH-0264:InspectionPoint 
         schema:value "BC12FF4F6E0D3D7C7713E95D2C4ADB76"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:bbd9ec06-a411-5a92-9ea4-b06081856655 .
+    schema:isPartOf checklist:bbd9ec06-a411-5a92-9ea4-b06081856655 ;
+    eCH-0264:checks condition:37491b38-7d0d-58bd-89e0-d83d84fc09dc .
 
 inspectionpoint:51da0d6f-0477-5357-a00c-402603fa526f a eCH-0264:InspectionPoint ;
     schema:name "Früchte: Die Richtwerte der GRUD sind einzuhalten."@de,
@@ -1018,7 +1028,10 @@ inspectionpoint:fe391df5-eb9f-5a1e-9944-9303bdde706c a eCH-0264:InspectionPoint 
         schema:value "5856EE8139E1F78431123FC85089A921"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:66ec6f94-470f-5027-99bb-943d5c4e1997 .
+    schema:isPartOf checklist:66ec6f94-470f-5027-99bb-943d5c4e1997 ;
+    eCH-0264:checks condition:beed370d-df68-5de5-8ad3-cfa7523384b9 ,
+        condition:afbdc747-aa34-5b2e-a76b-fe6eea2ab654 ,
+        condition:8b2b6c07-9223-5355-8682-35be050fd2be .
 
 checklist:c3244a09-f5bb-51ef-b334-8382978450f4 a eCH-0264:Checklist ;
     schema:name "Aufzeichnungen Pflanzenschutzmittel (inkl. Nacherntebehandlungen)"@de,
@@ -1201,7 +1214,8 @@ inspectionpoint:f8285aba-2dd8-5ca0-9275-b024acb36871 a eCH-0264:InspectionPoint 
         schema:value "BF826BD708E27F7CF7EC0F881CF68B58"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:81b4962c-0edf-5f60-93f8-a2fd3999fa3c .
+    schema:isPartOf checklist:81b4962c-0edf-5f60-93f8-a2fd3999fa3c ;
+    eCH-0264:checks condition:5932195f-1fba-51df-9f3b-0a602a3ea88f .
 
 inspectionpoint:23c9cf47-4707-5240-915e-e5c76c90ae1b a eCH-0264:InspectionPoint ;
     schema:name "Jedes Produkt lässt sich zurück zum Lieferanten und vorwärts bis zum Abnehmer verfolgen."@de,

@@ -2381,7 +2381,11 @@ inspectionpoint:5bd9774f-7834-540a-a678-74c6403c9076 a eCH-0264:InspectionPoint 
         schema:name "02.3_85_v1, 01"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:717a1116-7364-595e-bd6f-8d3544d82b02 .
+    schema:isPartOf checklist:717a1116-7364-595e-bd6f-8d3544d82b02 ;
+    eCH-0264:checks condition:a3a6db49-e7c4-50de-b205-eae2c0d1f916 ,
+        condition:bcdfb3e0-44b2-5119-aad9-748f89152f0a ,
+        condition:6737c3bd-e2c9-5c9f-b3ac-321de3ab5e41 ,
+        condition:3ba5cc05-964a-5a25-aab0-39db2efd7e75 .
 
 inspectionpoint:97eb41b1-8f61-519e-b560-cd54be6046cd a eCH-0264:InspectionPoint ;
     schema:name "Die Sicherheit der Insektenprodukte für die Verwendung als (Herstellung von) Lebens- und Futtermitteln wird nicht durch tierische Nebenprodukte (TNP) gefährdet. Letztere werden korrekt verwendet / entsorgt."@de,
@@ -2651,7 +2655,10 @@ inspectionpoint:1c055b91-e61f-522f-96d6-6563367c8744 a eCH-0264:InspectionPoint 
         schema:name "02.41_v7, A, 03"
     ] ;
     schema:position 15 ;
-    schema:isPartOf checklist:ec7ed546-d78e-567c-aca0-2552b25181dc .
+    schema:isPartOf checklist:ec7ed546-d78e-567c-aca0-2552b25181dc ;
+    eCH-0264:checks condition:43bb1a04-da08-5b37-b9eb-c74a4f8b3d3f ,
+        condition:04020c2d-f0e4-5b6c-b7d1-8451a0e5b331 ,
+        condition:1b059238-1a1e-5a54-a50b-be000149ab02 .
 
 inspectionpoint:7d370231-7caf-5c9a-87c0-9044fb9eb8c0 a eCH-0264:InspectionPoint ;
     schema:name "Tierärztinnen und Tierärzte ohne BAB: Assistenz, Stellvertretung, Praktikum"@de,
@@ -2730,7 +2737,8 @@ inspectionpoint:56d14deb-22a4-594b-aad0-da1d255a09cf a eCH-0264:InspectionPoint 
         schema:name "02.41_v7, A, 05"
     ] ;
     schema:position 17 ;
-    schema:isPartOf checklist:ec7ed546-d78e-567c-aca0-2552b25181dc .
+    schema:isPartOf checklist:ec7ed546-d78e-567c-aca0-2552b25181dc ;
+    eCH-0264:checks condition:c61736a0-a99f-57e7-aea1-bebf5a98e23a .
 
 inspectionpoint:2f8bf343-ce66-589a-9a24-6c04b0b52970 a eCH-0264:InspectionPoint ;
     schema:name "Weiter- und Fortbildung"@de,
@@ -2746,7 +2754,8 @@ inspectionpoint:2f8bf343-ce66-589a-9a24-6c04b0b52970 a eCH-0264:InspectionPoint 
         schema:name "02.41_v7, A, 06"
     ] ;
     schema:position 18 ;
-    schema:isPartOf checklist:ec7ed546-d78e-567c-aca0-2552b25181dc .
+    schema:isPartOf checklist:ec7ed546-d78e-567c-aca0-2552b25181dc ;
+    eCH-0264:checks condition:1adfaee0-7e86-5a93-8377-23c42bf80dad .
 
 inspectionpoint:99296088-b807-5570-913b-c3889aa7153a a eCH-0264:InspectionPoint ;
     schema:name "Pharmaco- und Vaccinovigilance"@de,
@@ -2828,7 +2837,8 @@ inspectionpoint:20155f94-903d-551f-bac9-58f27222d246 a eCH-0264:InspectionPoint 
         schema:name "02.41_v7, B, 04"
     ] ;
     schema:position 25 ;
-    schema:isPartOf checklist:ec7ed546-d78e-567c-aca0-2552b25181dc .
+    schema:isPartOf checklist:ec7ed546-d78e-567c-aca0-2552b25181dc ;
+    eCH-0264:checks condition:ed49b9cb-324c-5841-ae3c-061c40e2e7f5 .
 
 inspectionpoint:117d7dee-423d-530d-b7eb-f6c326623567 a eCH-0264:InspectionPoint ;
     schema:name "Bezug und Weitervermittlung von AM"@de,
@@ -2899,7 +2909,9 @@ inspectionpoint:3d889de6-7ba6-51dd-8870-cc515d9cbdd1 a eCH-0264:InspectionPoint 
         schema:name "02.41_v7, B, 08"
     ] ;
     schema:position 29 ;
-    schema:isPartOf checklist:ec7ed546-d78e-567c-aca0-2552b25181dc .
+    schema:isPartOf checklist:ec7ed546-d78e-567c-aca0-2552b25181dc ;
+    eCH-0264:checks condition:b5f7cc0d-8802-512a-9179-7cba7f4b4e53 ,
+        condition:4d551117-13d0-51b7-80e2-46ca647e1f1c .
 
 inspectionpoint:93db1165-329c-5290-8fa1-da2187327802 a eCH-0264:InspectionPoint ;
     schema:name "Zu entsorgende AM: Lagerung und Entsorgung"@de,
@@ -3061,7 +3073,10 @@ inspectionpoint:da3a2bd2-d335-51da-b865-d835c5acfc8e a eCH-0264:InspectionPoint 
         schema:name "02.41_v7, C, 08"
     ] ;
     schema:position 39 ;
-    schema:isPartOf checklist:ec7ed546-d78e-567c-aca0-2552b25181dc .
+    schema:isPartOf checklist:ec7ed546-d78e-567c-aca0-2552b25181dc ;
+    eCH-0264:checks condition:30497071-dd1b-5dba-9808-4c0f91ad0eb1 ,
+        condition:0e17baeb-a1fd-5dfe-a03d-6cfa652fa1bc ,
+        condition:20f43b9f-43e6-5423-8ed1-f437fa0ae94e .
 
 inspectionpoint:ca3a17d2-65e3-5ba5-9f16-b64508a6307c a eCH-0264:InspectionPoint ;
     schema:name "Rezepte: Ausstellung und Dokumentation"@de,
@@ -3147,7 +3162,11 @@ inspectionpoint:1bfdf6eb-99fc-566e-9f3e-39fc4d75072d a eCH-0264:InspectionPoint 
         schema:name "02.41_v7, D, 02"
     ] ;
     schema:position 45 ;
-    schema:isPartOf checklist:ec7ed546-d78e-567c-aca0-2552b25181dc .
+    schema:isPartOf checklist:ec7ed546-d78e-567c-aca0-2552b25181dc ;
+    eCH-0264:checks condition:14c89a2b-10c1-55de-86c0-f3177ce5ae33 ,
+        condition:48f10900-b1c7-5544-865c-a6614077ea38 ,
+        condition:c9fc292a-f42f-552b-bd7a-18365a549a5e ,
+        condition:76150262-4800-5a3c-9291-b00e3be0723c .
 
 inspectionpoint:c7a63a45-f92c-5cb0-a95d-f97766ff8158 a eCH-0264:InspectionPoint ;
     schema:name "Lagerung von AM mit kontrollierten Substanzen und Rezeptblöcken"@de,
@@ -3163,7 +3182,9 @@ inspectionpoint:c7a63a45-f92c-5cb0-a95d-f97766ff8158 a eCH-0264:InspectionPoint 
         schema:name "02.41_v7, D, 03"
     ] ;
     schema:position 46 ;
-    schema:isPartOf checklist:ec7ed546-d78e-567c-aca0-2552b25181dc .
+    schema:isPartOf checklist:ec7ed546-d78e-567c-aca0-2552b25181dc ;
+    eCH-0264:checks condition:9eed224d-f070-5bd2-848f-b46dd4a7b889 ,
+        condition:deea50c7-fefe-52ca-9b52-c3877df12106 .
 
 inspectionpoint:db81e175-8290-57e5-b4a2-2bc928ba788e a eCH-0264:InspectionPoint ;
     schema:name "Rezepte für AM mit kontrollierten Substanzen (Verz. a und d)"@de,
@@ -3179,7 +3200,11 @@ inspectionpoint:db81e175-8290-57e5-b4a2-2bc928ba788e a eCH-0264:InspectionPoint 
         schema:name "02.41_v7, D, 04"
     ] ;
     schema:position 47 ;
-    schema:isPartOf checklist:ec7ed546-d78e-567c-aca0-2552b25181dc .
+    schema:isPartOf checklist:ec7ed546-d78e-567c-aca0-2552b25181dc ;
+    eCH-0264:checks condition:35f6e008-affb-5d79-a5b2-09b1a75d1e77 ,
+        condition:8ff7c7e4-3337-5610-b926-aebdbf601657 ,
+        condition:4f95f273-03cd-500d-8550-f6f46a590c82 ,
+        condition:435656d2-be82-57ab-870a-470a5abe12f5 .
 
 inspectionpoint:d311a878-b45f-50b2-b80b-44ddc0dd446c a eCH-0264:InspectionPoint ;
     schema:name "Entsorgung von AM mit kontrollierten Substanzen"@de,
@@ -3195,7 +3220,10 @@ inspectionpoint:d311a878-b45f-50b2-b80b-44ddc0dd446c a eCH-0264:InspectionPoint 
         schema:name "02.41_v7, D, 05"
     ] ;
     schema:position 48 ;
-    schema:isPartOf checklist:ec7ed546-d78e-567c-aca0-2552b25181dc .
+    schema:isPartOf checklist:ec7ed546-d78e-567c-aca0-2552b25181dc ;
+    eCH-0264:checks condition:48c57fcb-1cc3-5a97-9654-01d52669a01f ,
+        condition:c2bdea50-4a66-57fd-b7d5-c7a2d7e7c892 ,
+        condition:515f1773-b13c-5e12-8720-c5a7601f28e3 .
 
 inspectionpoint:29fa166b-0f9a-54fe-a4ef-f990adfebbb1 a eCH-0264:InspectionPoint ;
     schema:name "Besondere Buchführungspflicht für kontrollierte Substanzen"@de,
@@ -3211,7 +3239,12 @@ inspectionpoint:29fa166b-0f9a-54fe-a4ef-f990adfebbb1 a eCH-0264:InspectionPoint 
         schema:name "02.41_v7, D, 06"
     ] ;
     schema:position 49 ;
-    schema:isPartOf checklist:ec7ed546-d78e-567c-aca0-2552b25181dc .
+    schema:isPartOf checklist:ec7ed546-d78e-567c-aca0-2552b25181dc ;
+    eCH-0264:checks condition:898fb143-941c-5949-bd7e-e9549f9b52cc ,
+        condition:ace7faed-ce1e-5fc1-99d5-4f8ef732937c ,
+        condition:48f10900-b1c7-5544-865c-a6614077ea38 ,
+        condition:515f1773-b13c-5e12-8720-c5a7601f28e3 ,
+        condition:171c16e3-050a-5157-8021-41d051dc6430 .
 
 inspectionpoint:4245bc71-3af6-5fe2-a6b0-17e8d38304cb a eCH-0264:InspectionPoint ;
     schema:name "Wirkstoffe, deren Einsatz bei Nutztieren verboten ist"@de,

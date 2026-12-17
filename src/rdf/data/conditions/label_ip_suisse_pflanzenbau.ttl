@@ -226,8 +226,10 @@ condition:de8e5012-a35d-51c3-a576-51e2b03b3fd1 a eCH-0264:Condition ;
 
 condition:37491b38-7d0d-58bd-89e0-d83d84fc09dc a eCH-0264:Condition ;
     schema:name "Im Gemüsebau übersteigt keine einzelne Stickstoffgabe 60 kg Nitrat-Stickstoff pro Hektare."@de ;
-    prov:wasDerivedFrom passage:3a46f0bd-eb4a-5ecd-bfb2-eea72946a1f3 ;
-    eCH-0264:appliesTo program:790c527d-dade-5fbb-947f-c7843090eff6 .
+    prov:wasDerivedFrom passage:3a46f0bd-eb4a-5ecd-bfb2-eea72946a1f3 ,
+        passage:6c834ade-0170-5d52-a0de-a6b1d1da69e6 ;
+    eCH-0264:appliesTo program:790c527d-dade-5fbb-947f-c7843090eff6 ,
+        program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .
 
 condition:47b8a6e7-24e5-5522-bcfa-ab9f07301bcd a eCH-0264:Condition ;
     schema:name "Bei Spinat, ausser Winterspinat, ist vor der ersten Stickstoffdüngung mindestens eine Nmin-Untersuchung durchgeführt."@de ;
