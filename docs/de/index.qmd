@@ -209,7 +209,6 @@ Jeder Begriff ist ein `skos:Concept` mit einer dauerhaften IRI im Namensraum `ht
 - Beziehungen zu Ober-, Unter- und verwandten Begriffen (`skos:broader`, `skos:related`).
 
 In der Begriffsliste (Anhang C) nennt *Oberbegriff* den allgemeineren Begriff, dem ein Begriff untergeordnet ist, zum Beispiel «Kontrolle» für «Grundkontrolle».
-*Verwandt* nennt einen Begriff, der inhaltlich eng zusammenhängt, ohne über- oder untergeordnet zu sein, zum Beispiel «Mangel» und «Massnahme».
 
 Die Begriffe sind in thematische Sammlungen (`skos:Collection`) gegliedert: Akteure und Rollen; Kontrollobjekte und Identifikatoren; Regelwerke, Programme und Anforderungen; Kontrollpunkte; Kontrolle und Kontrollergebnis; Mängel, Massnahmen und Zertifizierung; Datenaustausch und Systeme.
 
