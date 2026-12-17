@@ -19,8 +19,8 @@
 eCH-0264:glossary a skos:ConceptScheme ;
     schema:name "Fachglossar Kontrollwesen"@de ;
     schema:description "Das Fachglossar Kontrollwesen definiert die Begriffe des landwirtschaftlichen Kontrollwesens der Schweiz, die für den Austausch und die Wiederverwendung von Kontrolldaten zwischen Bund, Kantonen, Kontrollstellen und Label-Organisationen benötigt werden. Es dient als Single Source of Truth für die semantische Interoperabilität und als Grundlage für das künftige logische Datenmodell von eCH-0264. Definitionen mit Quellenangabe wurden sinngemäss aus der genannten Quelle übernommen."@de ;
-    schema:version "0.1.0" ;
-    schema:dateModified "2026-09-23"^^xsd:date .
+    schema:version "0.2.0" ;
+    schema:dateModified "2026-12-17"^^xsd:date .
 
 # ==============================================================================
 # ACTORS AND ROLES
@@ -37,9 +37,10 @@ term:bewirtschafter a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:topConceptOf eCH-0264:glossary ;
     schema:name "Bewirtschafterin oder Bewirtschafter"@de ;
-    schema:alternateName "Betriebsleiterin"@de, "Betriebsleiter"@de, "Bewirtschafter/in"@de ;
+    schema:alternateName "Betriebsleiterin"@de, "Betriebsleiter"@de, "Bewirtschafter/in"@de, "Produzentin"@de, "Produzent"@de ;
     schema:description "Natürliche oder juristische Person oder Personengesellschaft, die einen Betrieb auf eigene Rechnung und Gefahr führt und damit das Geschäftsrisiko trägt."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/1999/13/de#art_2> ;
+    skos:scopeNote "Bewirtschafter und Produzent werden gleichbedeutend verwendet. Die Bezeichnungen Betriebsleiterin und Betriebsleiter werden oft ebenfalls so verwendet; wer einen Betrieb im Angestelltenverhältnis leitet, ist jedoch nicht Bewirtschafterin oder Bewirtschafter."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/1999/13/de#art_2>, "Weisungen und Erläuterungen 2027 zur Landwirtschaftlichen Begriffsverordnung" ;
     skos:related term:betrieb, term:datenproduzent .
 
 term:bewirtschafterwechsel a skos:Concept ;
@@ -47,9 +48,9 @@ term:bewirtschafterwechsel a skos:Concept ;
     skos:broader term:bewirtschafter ;
     schema:name "Bewirtschafterwechsel"@de ;
     schema:alternateName "Betriebsleiterwechsel"@de ;
-    schema:description "Übergang der Bewirtschaftung eines Betriebs von einer Bewirtschafterin oder einem Bewirtschafter auf eine andere Person."@de ;
+    schema:description "Änderung der Person oder der Personen, die einen Betrieb als Bewirtschafterin oder Bewirtschafter führen, zum Beispiel durch Übergabe oder Pacht des Betriebs oder durch den Ausstieg einer Mitbewirtschafterin oder eines Mitbewirtschafters."@de ;
     skos:scopeNote "Kontrollergebnisse müssen der zum Kontrollzeitpunkt verantwortlichen Person zugeordnet werden können, damit eine neue Bewirtschafterin oder ein neuer Bewirtschafter nicht mit Mängeln der Vorgängerin oder des Vorgängers konfrontiert wird."@de ;
-    schema:citation "Use-Case der Koordinationsgruppe Integrierte Produktion (KIP), AG Kontrolldaten 2026" .
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/de#art_88>, "Use-Case der Koordinationsgruppe Integrierte Produktion (KIP), AG Kontrolldaten 2026" .
 
 term:kontrollstelle a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
@@ -57,10 +58,10 @@ term:kontrollstelle a skos:Concept ;
     schema:name "Kontrollstelle"@de,
         "Organisation de contrôle"@fr,
         "Ente di controllo"@it ;
-    schema:alternateName "Kontrollorganisation"@de ;
-    schema:description "Organisation, die im Auftrag einer kantonalen Vollzugsbehörde oder einer Label-Organisation Kontrollen durchführt."@de ;
+    schema:alternateName "Kontrollorganisation"@de, "Inspektionsstelle"@de ;
+    schema:description "Öffentlich-rechtliche oder privatrechtliche Organisation, die Kontrollen auf Betrieben durchführt, im öffentlich-rechtlichen Bereich im Auftrag der zuständigen kantonalen Vollzugsbehörde, im privatrechtlichen Bereich im Auftrag einer Label-Organisation oder der Bewirtschafterin oder des Bewirtschafters."@de ;
     skos:scopeNote "Privatrechtliche Kontrollstellen, die öffentlich-rechtliche Kontrollen durchführen, regeln die Zusammenarbeit mit der kantonalen Vollzugsbehörde in einem schriftlichen Vertrag und müssen in der Regel nach SN EN ISO/IEC 17020 akkreditiert sein (Art. 7 VKKL). Ein Betrieb kann für verschiedene Bereiche mehrere Kontrollstellen haben."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_7> ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_7>, "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, Anhang 2 Ziff. 1.4" ;
     skos:related term:akkreditierung, term:kontrollperson, term:zertifizierungsstelle .
 
 term:zertifizierungsstelle a skos:Concept ;
@@ -68,16 +69,18 @@ term:zertifizierungsstelle a skos:Concept ;
     skos:broader term:organisation ;
     schema:name "Zertifizierungsstelle"@de ;
     schema:description "Organisation, die auf Grundlage von Kontrollergebnissen entscheidet, ob ein Zertifikat erteilt, aufrechterhalten, suspendiert oder entzogen wird."@de ;
-    skos:scopeNote "Kontroll- und Zertifizierungsstelle können dieselbe Organisation sein, zum Beispiel im Bio-Bereich."@de ;
+    skos:scopeNote "Kontroll- und Zertifizierungsstelle können dieselbe Organisation sein, zum Beispiel im Bio-Bereich. Zertifizierungsstellen werden nach ISO/IEC 17065 akkreditiert; für die Bio-Verordnung müssen sie zusätzlich vom BLW zugelassen sein."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/1997/2498_2498_2498/de#art_28> ;
     skos:related term:zertifikat .
 
 term:kontrollperson a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:topConceptOf eCH-0264:glossary ;
     schema:name "Kontrollperson"@de ;
-    schema:alternateName "Kontrolleurin"@de, "Kontrolleur"@de ;
-    schema:description "Natürliche Person, die im Auftrag einer Kontrollstelle Kontrollen durchführt."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_7> ;
+    schema:alternateName "Kontrolleurin"@de, "Kontrolleur"@de, "Inspektorin"@de, "Inspektor"@de ;
+    schema:description "Natürliche Person, die als Angestellte oder im Auftrag einer Kontrollstelle oder einer kantonalen Vollzugsbehörde Kontrollen durchführt und dafür über die erforderliche Qualifikation verfügt."@de ;
+    skos:scopeNote "Acontrol verwendet heute die Bezeichnung «Kontrolleur», private Standards wie SwissGAP «Inspektor»."@de ;
+    schema:citation "BLV, Technische Weisungen über die amtlichen Kontrollen in der Primärproduktion in Tierhaltungen, Ziff. 4", <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_7> ;
     skos:related term:kontrollstelle, term:qualifikation .
 
 term:qualifikation a skos:Concept ;
@@ -85,32 +88,37 @@ term:qualifikation a skos:Concept ;
     skos:topConceptOf eCH-0264:glossary ;
     schema:name "Qualifikation"@de ;
     schema:description "Nachgewiesene Befähigung einer Kontrollperson, Kontrollen in einem bestimmten Bereich durchzuführen."@de ;
-    skos:scopeNote "Die Qualifikation beeinflusst, ob eine andere Organisation ein Kontrollergebnis anerkennen kann, zum Beispiel bei Tierschutzkontrollen der Nachweis als amtliche Fachassistentin oder amtlicher Fachassistent. Verzeichnisse führen im öffentlichen Bereich das BLV und im privaten Bereich zum Beispiel SwissGAP oder Agrosolution."@de ;
-    schema:citation "AG Kontrolldaten, Sitzung vom 12.05.2026" ;
+    skos:scopeNote "Die Qualifikation beeinflusst, ob eine andere Organisation ein Kontrollergebnis anerkennen kann. Sie betrifft alle Kontrollbereiche, nicht nur das Veterinärwesen: Im Veterinärwesen ist zum Beispiel für Tierschutzkontrollen der Nachweis als amtliche Fachassistentin oder amtlicher Fachassistent nötig, SwissGAP legt Grundqualifikationen für Inspektorinnen und Inspektoren fest. Verzeichnisse führen im öffentlichen Bereich das BLV und im privaten Bereich zum Beispiel SwissGAP oder Agrosolution."@de ;
+    schema:citation "AG Kontrolldaten, Sitzung vom 12.05.2026", "BLV, Technische Weisungen über die amtlichen Kontrollen in der Primärproduktion in Tierhaltungen, Ziff. 4" ;
     skos:related term:kontrollperson .
 
 term:amtliche-fachassistenz a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
-    skos:broader term:qualifikation ;
+    skos:broader term:kontrollperson ;
     schema:name "Amtliche Fachassistentin oder amtlicher Fachassistent"@de ;
-    schema:description "Qualifikation für Personen, die im öffentlichen Veterinärwesen in einem bestimmten Fachbereich, zum Beispiel Tierschutz, amtliche Kontrollen durchführen."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2011/803/de> .
+    schema:alternateName "AFA"@de ;
+    schema:description "Kontrollperson im öffentlichen Veterinärwesen, die in der Fachrichtung Primärproduktion oder Tierschutz ausgebildet ist und unter der Aufsicht einer amtlichen Tierärztin oder eines amtlichen Tierarztes amtliche Kontrollen durchführt."@de ;
+    skos:scopeNote "Weitere Kontrollpersonen im öffentlichen Veterinärwesen sind amtliche Tierärztinnen und Tierärzte (ATA) sowie amtliche Fachexpertinnen und Fachexperten (AFE)."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2011/803/de>, "BLV, Technische Weisungen über die amtlichen Kontrollen in der Primärproduktion in Tierhaltungen, Ziff. 4 und 13" ;
+    skos:related term:qualifikation .
 
 term:kantonale-vollzugsbehoerde a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:organisation ;
     schema:name "Kantonale Vollzugsbehörde"@de ;
     schema:alternateName "Kantonale Vollzugsstelle"@de ;
-    schema:description "Kantonale Verwaltungseinheit, die für den Vollzug bestimmter Verordnungen zuständig ist und dafür Kontrollen in Auftrag gibt und deren Ergebnisse verwertet, zum Beispiel ein Landwirtschaftsamt oder ein Veterinäramt."@de ;
+    schema:description "Kantonale Verwaltungseinheit, die für den Vollzug bestimmter Verordnungen zuständig ist und dafür Kontrollen durchführt oder in Auftrag gibt und deren Ergebnisse verwertet, zum Beispiel ein Landwirtschaftsamt, ein Veterinärdienst oder ein kantonales Laboratorium."@de ;
     skos:scopeNote "Im Material wird zwischen «grünen» Kontrollen der Landwirtschaftsämter und «blauen» Kontrollen der Veterinärämter unterschieden."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_7> ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_7>, "BLV, Technische Weisungen über die amtlichen Kontrollen in der Primärproduktion in Tierhaltungen, Ziff. 8 und 12" ;
     skos:related term:kontrollkoordinationsstelle .
 
 term:kontrollkoordinationsstelle a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:organisation ;
     schema:name "Kontrollkoordinationsstelle"@de ;
+    schema:alternateName "KKS"@de ;
     schema:description "Vom Kanton bezeichnete Stelle, welche die Grundkontrollen auf den Betrieben koordiniert und den Kontrollstellen vor Beginn einer Kontrollperiode mitteilt, auf welchen Betrieben sie welche Bereiche wann und ob angemeldet oder unangemeldet zu kontrollieren haben."@de ;
+    skos:scopeNote "Die Koordination umfasst die Grundkontrollen nach der VKKL und nach Artikel 10 MNKPV. Die Vollzugsbehörden informieren die Kontrollkoordinationsstelle über geplante risikobasierte Kontrollen. Es genügt, wenn sie einen Prozentsatz unangemeldeter Kontrollen und als Termin einen Zeitraum vorgibt (Weisungen zur VKKL)."@de ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_8> ;
     skos:related term:kantonale-vollzugsbehoerde, term:kontrollkoordination .
 
@@ -118,9 +126,10 @@ term:label-organisation a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:organisation ;
     schema:name "Label-Organisation"@de ;
-    schema:alternateName "Labelorganisation"@de, "Labelinhaberin"@de ;
-    schema:description "Privatrechtliche Organisation, die in Richtlinien Anforderungen an Produktionspraktiken festlegt, die über die öffentlich-rechtlichen Anforderungen hinausgehen, und deren Einhaltung durch Kontrollen und Zertifizierung prüfen lässt."@de ;
-    skos:scopeNote "Beispiele sind Bio Suisse, IP-Suisse, Demeter und Mutterkuh Schweiz. Viele Label-Richtlinien setzen die Erfüllung öffentlich-rechtlicher Programme wie des ÖLN voraus."@de ;
+    schema:alternateName "Labelorganisation"@de ;
+    schema:description "Privatrechtliche Organisation, die in Richtlinien Anforderungen an Produkte oder Produktionspraktiken festlegt, deren Einhaltung zur Verwendung eines Labels berechtigt, und diese durch Kontrollen und Zertifizierung prüfen lässt."@de ;
+    skos:scopeNote "Beispiele sind Bio Suisse, IP-Suisse, Demeter und Mutterkuh Schweiz. Die Anforderungen gehen meist über die öffentlich-rechtlichen Anforderungen hinaus. Viele Label-Richtlinien setzen die Erfüllung öffentlich-rechtlicher Programme wie des ÖLN voraus."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2021/751/de#art_35> ;
     skos:related term:richtlinie, term:programm .
 
 term:herausgeberin a skos:Concept ;
@@ -128,7 +137,8 @@ term:herausgeberin a skos:Concept ;
     skos:broader term:organisation ;
     schema:name "Herausgeberin von Kontrollpunkten"@de ;
     schema:description "Organisation, die Kontrollpunkte festlegt, veröffentlicht und für deren Inhalt verantwortlich ist."@de ;
-    skos:scopeNote "Im Kontrollwesen gibt es vier Quellen von Kontrollpunkten: den Bund (BLW, BLV, BAFU), die kantonalen Veterinärämter, die kantonalen Landwirtschaftsämter und die Label-Organisationen."@de ;
+    skos:scopeNote "Kontrollpunkte geben der Bund (BLW, BLV, BAFU) für die öffentlich-rechtlichen Kontrollen sowie Label-Organisationen und andere privatrechtliche Organisationen wie SwissGAP für ihre Programme heraus. Kantone können zusätzliche kantonsspezifische Kontrollpunkte festlegen; eigene Datenkataloge der Kantone müssen inhaltlich den Vorgaben des BLW entsprechen (Art. 24 Abs. 3 ISLV)."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_9>, <https://www.fedlex.admin.ch/eli/cc/2013/733/de#art_24> ;
     skos:related term:kontrollpunkt .
 
 term:blw a skos:Concept ;
@@ -136,22 +146,27 @@ term:blw a skos:Concept ;
     skos:broader term:organisation ;
     schema:name "Bundesamt für Landwirtschaft"@de ;
     schema:alternateName "BLW"@de ;
-    schema:description "Bundesamt, das die Kontrollrubriken und Kontrollpunkte des Direktzahlungssystems festlegt, den Vollzug der VKKL überwacht und das System Acontrol betreibt."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_9> .
+    schema:description "Bundesamt im Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF), das für die Kontrollbereiche der Direktzahlungen, der biologischen Landwirtschaft und der pflanzlichen Lebensmittelsicherheit zuständig ist und das Informationssystem für Kontrolldaten Acontrol betreibt."@de ;
+    skos:scopeNote "Das BLW überwacht den Vollzug der VKKL in Zusammenarbeit mit dem BAFU und lässt die Zertifizierungsstellen nach der Bio-Verordnung zu."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/1998/3033_3033_3033/de#art_165_d>, <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_9>, "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, Tabelle 1" .
 
 term:blv a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:organisation ;
     schema:name "Bundesamt für Lebensmittelsicherheit und Veterinärwesen"@de ;
     schema:alternateName "BLV"@de ;
-    schema:description "Bundesamt, das die Kontrollrubriken und Kontrollpunkte für die Bereiche Tierschutz, Tiergesundheit und Lebensmittelsicherheit in der Primärproduktion festlegt."@de .
+    schema:description "Bundesamt im Eidgenössischen Departement des Innern (EDI), das auf Bundesebene für die Kontrollrubriken Hygiene in der tierischen Primärproduktion und in der Milchproduktion, Tierarzneimittel, Tiergesundheit, Tierverkehr, Tierschutz und Biosicherheit verantwortlich ist."@de ;
+    skos:scopeNote "Für die Lebensmittelsicherheit in der pflanzlichen Primärproduktion ist das BLW zuständig. Den Vollzug in den Kantonen verantworten die kantonalen Veterinärdienste."@de ;
+    schema:citation "BLV, Technische Weisungen über die amtlichen Kontrollen in der Primärproduktion in Tierhaltungen, Ziff. 7", "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, Tabelle 1" .
 
 term:bafu a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:organisation ;
     schema:name "Bundesamt für Umwelt"@de ;
     schema:alternateName "BAFU"@de ;
-    schema:description "Bundesamt, für das das BLW seit 2020 eine Kontrollrubrik zum Gewässerschutz in Acontrol führt."@de .
+    schema:description "Bundesamt im Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK), das für die Kontrollbereiche Gewässerschutz und Luftreinhaltung zuständig ist und dafür Listen mit Kontrollpunkten und Weisungen zu Grundkontrollen und risikobasierten Kontrollen erstellen kann."@de ;
+    skos:scopeNote "Das BLW führt die Kontrollbereiche des BAFU in Acontrol und überwacht den Vollzug der VKKL in Zusammenarbeit mit dem BAFU. Die Erfassung der Ergebnisse der Kontrollrubrik Gewässerschutz in Acontrol ist optional."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_9>, "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, Tabelle 1" .
 
 # ==============================================================================
 # INSPECTION OBJECTS AND IDENTIFIERS
@@ -161,8 +176,10 @@ term:kontrollobjekt a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:topConceptOf eCH-0264:glossary ;
     schema:name "Kontrollobjekt"@de ;
-    schema:description "Betrieb, Produktionsstätte oder Tierhaltung, auf die sich eine Kontrolle bezieht."@de ;
-    skos:scopeNote "Welches Kontrollobjekt massgeblich ist, hängt vom Kontrollbereich ab: Direktzahlungskontrollen beziehen sich meist auf den Betrieb, Tiergesundheitskontrollen auf die Tierhaltung."@de ;
+    schema:alternateName "Kontrollierte Betriebseinheit"@de ;
+    schema:description "Betriebseinheit, Tierhaltung oder Person, auf die sich eine Kontrolle bezieht, zum Beispiel ein Betrieb, eine Produktionsstätte, ein Sömmerungs- oder Gemeinschaftsweidebetrieb, eine Betriebsgemeinschaft oder eine Tierhaltung."@de ;
+    skos:scopeNote "Welches Kontrollobjekt massgeblich ist, hängt vom Kontrollbereich ab: Direktzahlungskontrollen beziehen sich meist auf den Betrieb, Tiergesundheitskontrollen auf die Tierhaltung. Kontrollergebnisse werden der Betriebseinheit zugeordnet, auf der die Kontrolle tatsächlich durchgeführt wurde. Veterinärkontrollen können auch bei nicht landwirtschaftlichen Unternehmen oder Personen erfasst werden."@de ;
+    schema:citation "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, Anhang 2 Ziff. 1.1" ;
     skos:related term:kontrolle .
 
 term:betrieb a skos:Concept ;
@@ -170,25 +187,43 @@ term:betrieb a skos:Concept ;
     skos:broader term:kontrollobjekt ;
     schema:name "Betrieb"@de ;
     schema:alternateName "Landwirtschaftsbetrieb"@de, "Ganzjahresbetrieb"@de ;
-    schema:description "Landwirtschaftliches Unternehmen, das Pflanzenbau, Nutztierhaltung oder beide Betriebszweige betreibt, eine oder mehrere Produktionsstätten umfasst, rechtlich, wirtschaftlich, organisatorisch und finanziell selbständig ist, ein eigenes Betriebsergebnis ausweist und während des ganzen Jahres bewirtschaftet wird."@de ;
+    schema:description "Landwirtschaftliches Unternehmen, das Pflanzenbau, Nutztierhaltung oder beide Betriebszweige betreibt, eine oder mehrere Produktionsstätten umfasst, rechtlich, wirtschaftlich, organisatorisch und finanziell selbständig sowie unabhängig von anderen Betrieben ist, ein eigenes Betriebsergebnis ausweist und während des ganzen Jahres bewirtschaftet wird."@de ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/1999/13/de#art_6> ;
     skos:related term:produktionsstaette, term:bewirtschafter .
+
+term:betriebsgemeinschaft a skos:Concept ;
+    skos:inScheme eCH-0264:glossary ;
+    skos:broader term:betrieb ;
+    schema:name "Betriebsgemeinschaft"@de ;
+    schema:description "Zusammenschluss von zwei oder mehr Betrieben zu einem einzigen Betrieb, dessen Bewirtschafterinnen und Bewirtschafter ihn gestützt auf einen schriftlichen Vertrag gemeinsam auf eigene Rechnung und Gefahr führen."@de ;
+    skos:scopeNote "In Acontrol sind Kontrollen einer Betriebsgemeinschaft auf Stufe Betriebsgemeinschaft oder Produktionsstätte zu erfassen."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/1999/13/de#art_10>, "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, Anhang 2 Ziff. 1.1" ;
+    skos:related term:teilbetrieb .
 
 term:soemmerungsbetrieb a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:kontrollobjekt ;
     schema:name "Sömmerungsbetrieb"@de ;
-    schema:description "Landwirtschaftliches Unternehmen, das der Sömmerung von Tieren dient, von den Betrieben der Bestösser örtlich getrennt ist, Sömmerungsweiden sowie die dafür nötigen Gebäude oder Einrichtungen aufweist und während der Sömmerung bewirtschaftet wird."@de ;
+    schema:description "Landwirtschaftliches Unternehmen, das der Sömmerung von Tieren dient, von den Betrieben der Bestösser örtlich getrennt ist, Sömmerungsweiden sowie die dafür nötigen Gebäude oder Einrichtungen aufweist, während der Sömmerung bewirtschaftet wird und von anderen Sömmerungsbetrieben unabhängig ist."@de ;
+    skos:scopeNote "Ein Sömmerungsbetrieb mit mehreren Stufen gilt als ein Sömmerungsbetrieb. Bio Suisse rechnet private Sömmerungsbetriebe zum Betrieb der Bewirtschafterin oder des Bewirtschafters und kontrolliert sie mit diesem."@de ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/1999/13/de#art_9> ;
     skos:related term:betrieb, term:kontrolleinheit .
+
+term:gemeinschaftsweidebetrieb a skos:Concept ;
+    skos:inScheme eCH-0264:glossary ;
+    skos:broader term:kontrollobjekt ;
+    schema:name "Gemeinschaftsweidebetrieb"@de ;
+    schema:description "Landwirtschaftliches Unternehmen, das der gemeinschaftlichen Weidehaltung von Tieren dient, Gemeinschaftsweiden sowie Gebäude oder Einrichtungen für die Weidehaltung aufweist und von einer öffentlich-rechtlichen Körperschaft, einer Allmendkorporation oder einer Personengesellschaft bewirtschaftet wird."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/1999/13/de#art_8> ;
+    skos:related term:soemmerungsbetrieb .
 
 term:produktionsstaette a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:kontrollobjekt ;
     schema:name "Produktionsstätte"@de ;
-    schema:description "Einheit von Land, Gebäuden und Einrichtungen, die räumlich als solche erkennbar und von anderen Produktionsstätten getrennt ist, auf der eine oder mehrere Personen tätig sind und die eine oder mehrere Tierhaltungen umfasst."@de ;
-    skos:scopeNote "Hat ein Betrieb Produktionsstätten in mehreren Kantonen, kontrollieren die kantonalen Vollzugsstellen in der Regel nur die Produktionsstätte im eigenen Kanton. Kontrollergebnisse müssen deshalb der Produktionsstätte zugeordnet werden können."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/1999/13/de#art_6> ;
+    schema:description "Einheit von Land, Gebäuden und Einrichtungen, die räumlich als solche erkennbar und von anderen Produktionsstätten getrennt ist und auf der eine oder mehrere Personen tätig sind."@de ;
+    skos:scopeNote "Eine Produktionsstätte kann eine oder mehrere Tierhaltungen umfassen, aber auch ohne Tierhaltung bestehen; das frühere Merkmal, dass sie Tierhaltungen umfasst, ist aufgehoben. Bei einer Grundkontrolle nach der VKKL sind alle Produktionsstätten eines Betriebs zu kontrollieren. Kontrollergebnisse werden der Betriebseinheit zugeordnet, auf der die Kontrolle durchgeführt wurde."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/1999/13/de#art_6>, "Weisungen und Erläuterungen 2027 zur Landwirtschaftlichen Begriffsverordnung, zu Art. 6 Abs. 2" ;
     skos:related term:betrieb, term:tierhaltung, term:bur-nummer .
 
 term:tierhaltung a skos:Concept ;
@@ -196,26 +231,35 @@ term:tierhaltung a skos:Concept ;
     skos:broader term:kontrollobjekt ;
     schema:name "Tierhaltung"@de ;
     schema:description "Stallungen und Einrichtungen, ohne Weideunterstände oder Weidstadel, zum regelmässigen Halten von Tieren auf einer Produktionsstätte oder auf einem Sömmerungs- oder Gemeinschaftsweidebetrieb."@de ;
-    skos:scopeNote "Tierhaltungen sind in der Tierverkehrsdatenbank mit einer TVD-Nummer registriert. Liegt eine Produktionsstätte in mehreren Kantonen, besteht in der Regel pro Standortkanton eine Tierhaltung."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/1999/13/de#art_11> ;
+    skos:scopeNote "Tierhaltungen sind in der Tierverkehrsdatenbank mit einer TVD-Nummer registriert. Liegt eine Produktionsstätte in mehreren Kantonen, besteht in der Regel pro Standortkanton eine Tierhaltung. Im Tierseuchenrecht und für die Tierverkehrsdatenbank ist der Begriff weiter gefasst und umfasst auch Wanderherden, Viehhandelsunternehmen, Schlachtbetriebe, Viehmärkte, nicht kommerzielle Tierhaltungen und Aquakulturbetriebe (Art. 6 Bst. o TSV)."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/1999/13/de#art_11>, <https://www.fedlex.admin.ch/eli/cc/1995/3716_3716_3716/de#art_6> ;
     skos:related term:produktionsstaette, term:tvd-nummer .
+
+term:tierhalter a skos:Concept ;
+    skos:inScheme eCH-0264:glossary ;
+    skos:topConceptOf eCH-0264:glossary ;
+    schema:name "Tierhalterin oder Tierhalter"@de ;
+    schema:alternateName "Tierhalter/in"@de ;
+    schema:description "Natürliche oder juristische Person, Personengesellschaft oder öffentlich-rechtliche Körperschaft, die eine Tierhaltung auf eigene Rechnung und Gefahr führt."@de ;
+    skos:scopeNote "Bei Veterinärkontrollen ist die Tierhalterin oder der Tierhalter verantwortlich. Sie oder er ist nicht immer zugleich Bewirtschafterin oder Bewirtschafter."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2021/751/de#art_2> ;
+    skos:related term:bewirtschafter, term:tierhaltung .
 
 term:teilbetrieb a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:kontrollobjekt ;
     schema:name "Teilbetrieb"@de ;
     schema:description "Organisatorisch abgegrenzter Teil eines Betriebs, der für eine Kontrolle, eine Programmteilnahme oder eine Zertifizierung gesondert betrachtet wird."@de ;
-    skos:scopeNote "Der Begriff wird im Kontrollwesen uneinheitlich verwendet. Für den Datenaustausch werden stattdessen die rechtlich definierten Begriffe Produktionsstätte und Tierhaltung verwendet."@de ;
-    skos:related term:produktionsstaette, term:tierhaltung .
+    skos:scopeNote "Der Begriff wird im Kontrollwesen uneinheitlich verwendet: für einen Betriebsteil im Sinne einer Produktionsstätte (Weisungen LBV) oder für einen Mitgliedsbetrieb einer Betriebsgemeinschaft (Bio Suisse). Für den Datenaustausch werden stattdessen die rechtlich definierten Begriffe Produktionsstätte, Tierhaltung und Betriebsgemeinschaft verwendet."@de ;
+    skos:related term:produktionsstaette, term:tierhaltung, term:betriebsgemeinschaft .
 
 term:kontrolleinheit a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:kontrollobjekt ;
     schema:name "Kontrolleinheit"@de ;
-    schema:alternateName "Kontrollierte Einheit"@de ;
     schema:description "Gesamtheit der Kontrollobjekte, die bei einer Kontrolle gemeinsam kontrolliert werden."@de ;
     skos:scopeNote "Beispiel: Bio Suisse betrachtet einen Heimbetrieb und einen privaten Sömmerungsbetrieb als gemeinsame Kontrolleinheit. Eine Kontrolleinheit kann damit mehrere Kontrollobjekte umfassen."@de ;
-    schema:citation "Biospezifische Hinweise und Anforderungen für die AG Kontrolldaten (Bio Suisse, bio.inspecta), 03.06.2026" .
+    schema:citation "Bio Suisse Richtlinien 2026, Teil II, Kap. 1.2.9.2", "Biospezifische Hinweise und Anforderungen für die AG Kontrolldaten (Bio Suisse, bio.inspecta), 03.06.2026" .
 
 term:identifikator a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
@@ -223,7 +267,8 @@ term:identifikator a skos:Concept ;
     schema:name "Identifikator"@de ;
     schema:alternateName "Identifikationsnummer"@de ;
     schema:description "Zeichenfolge, die ein Objekt innerhalb eines bestimmten Registers oder Systems eindeutig bezeichnet."@de ;
-    skos:scopeNote "Kontrolldaten enthalten keine Stammdaten von Betrieben und Personen, sondern nur Identifikatoren, die auf die Stammdaten in AGIS, im kantonalen Agrarinformationssystem, im Betriebs- und Unternehmensregister oder in der Tierverkehrsdatenbank verweisen."@de .
+    skos:scopeNote "Kontrolldaten enthalten keine Stammdaten von Betrieben und Personen, sondern nur Identifikatoren, die auf die Stammdaten in AGIS, im kantonalen Agrarinformationssystem, im Betriebs- und Unternehmensregister oder in der Tierverkehrsdatenbank verweisen. In Acontrol wird die kontrollierte Betriebseinheit mit einer kantonalen Betriebsnummer, einer AGIS-Nummer, einer TVD-Nummer, einer BUR-Nummer oder einer UID identifiziert."@de ;
+    schema:citation "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, Anhang 2 Ziff. 1.1" .
 
 term:uid a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
@@ -233,7 +278,8 @@ term:uid a skos:Concept ;
         "Numero d'identificazione delle imprese"@it ;
     schema:alternateName "UID"@de, "IDE"@fr, "IDI"@it ;
     schema:description "Vom Bundesamt für Statistik vergebene, eindeutige Identifikationsnummer eines Unternehmens in der Schweiz im Format CHE-123.456.789."@de ;
-    schema:citation "Glossar agridata.ch" .
+    skos:scopeNote "Die UID bezeichnet die rechtliche Einheit (Unternehmen), die BUR-Nummer die lokale Einheit (Standort)."@de ;
+    schema:citation "Glossar agridata.ch", <https://www.fedlex.admin.ch/eli/cc/2013/733/de#annex_1> .
 
 term:bur-nummer a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
@@ -242,41 +288,25 @@ term:bur-nummer a skos:Concept ;
         "No REE"@fr,
         "N RIS"@it ;
     schema:alternateName "Nummer im Betriebs- und Unternehmensregister"@de ;
-    schema:description "Identifikationsnummer eines Betriebs oder einer Produktionsstätte im Betriebs- und Unternehmensregister (BUR) des Bundesamts für Statistik."@de ;
-    schema:citation "Glossar agridata.ch" ;
+    schema:description "Identifikationsnummer einer lokalen Einheit (Standort) im Betriebs- und Unternehmensregister (BUR), zum Beispiel eines Betriebs, einer Produktionsstätte oder einer Tierhaltung."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/733/de#annex_1>, "Glossar agridata.ch" ;
     skos:related term:uid .
 
 term:kt-id-b a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:identifikator ;
     schema:name "Kantonale Betriebsidentifikationsnummer"@de ;
-    schema:alternateName "KT_ID_B"@de ;
+    schema:alternateName "KT_ID_B"@de, "Kantonale Betriebsnummer"@de ;
     schema:description "Identifikationsnummer eines Betriebs im kantonalen Agrarinformationssystem."@de ;
-    schema:citation "Glossar agridata.ch" .
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/733/de#annex_1>, "Glossar agridata.ch" .
 
 term:kt-id-p a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:identifikator ;
     schema:name "Kantonale Personenidentifikationsnummer"@de ;
-    schema:alternateName "KT_ID_P"@de ;
-    schema:description "Identifikationsnummer einer Person im kantonalen Agrarinformationssystem."@de ;
-    schema:citation "Glossar agridata.ch" .
-
-term:agis-id-b a skos:Concept ;
-    skos:inScheme eCH-0264:glossary ;
-    skos:broader term:identifikator ;
-    schema:name "AGIS-Betriebsidentifikationsnummer"@de ;
-    schema:alternateName "AGIS_ID_B"@de ;
-    schema:description "Identifikationsnummer eines Betriebs im Agrarpolitischen Informationssystem AGIS."@de ;
-    schema:citation "Glossar agridata.ch" .
-
-term:agis-id-p a skos:Concept ;
-    skos:inScheme eCH-0264:glossary ;
-    skos:broader term:identifikator ;
-    schema:name "AGIS-Personenidentifikationsnummer"@de ;
-    schema:alternateName "AGIS_ID_P"@de ;
-    schema:description "Identifikationsnummer einer Person im Agrarpolitischen Informationssystem AGIS."@de ;
-    schema:citation "Glossar agridata.ch" .
+    schema:alternateName "KT_ID_P"@de, "Kantonale Personennummer"@de ;
+    schema:description "Identifikationsnummer einer Bewirtschafterin oder eines Bewirtschafters oder einer Tierhalterin oder eines Tierhalters im kantonalen Agrarinformationssystem."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/733/de#annex_1>, "Glossar agridata.ch" .
 
 term:tvd-nummer a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
@@ -284,9 +314,9 @@ term:tvd-nummer a skos:Concept ;
     schema:name "TVD-Nummer"@de,
         "Numéro BDTA"@fr ;
     schema:alternateName "TVD ID"@de, "ID BDTA"@fr ;
-    schema:description "Identifikationsnummer einer Tierhaltung in der Tierverkehrsdatenbank."@de ;
-    skos:scopeNote "Einige Label-Organisationen identifizieren ihre Mitglieder heute nur über die TVD-Nummer. Nicht bei jeder Tierhaltung ist eine TVD-Nummer hinterlegt."@de ;
-    schema:citation "Glossar agridata.ch" ;
+    schema:description "Von der Identitas AG zugeteilte Identifikationsnummer einer Tierhaltung oder eines registrierten Fleischverarbeitungs- oder Fleischhandelsbetriebs in der Tierverkehrsdatenbank."@de ;
+    skos:scopeNote "Jede Tierhaltung hat eine eigene TVD-Nummer; bei Betriebszweiggemeinschaften können mehrere Tierhaltungen unter einer TVD-Nummer erfasst sein. In Systemen ausserhalb der Tierverkehrsdatenbank ist die TVD-Nummer nicht immer erfasst."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2021/751/de#art_15>, "Glossar agridata.ch" ;
     skos:related term:tierhaltung .
 
 # ==============================================================================
@@ -306,18 +336,19 @@ term:richtlinie a skos:Concept ;
     skos:broader term:regelwerk ;
     schema:name "Richtlinie"@de ;
     schema:alternateName "Label-Richtlinie"@de, "Reglement"@de ;
-    schema:description "Privatrechtliches Regelwerk einer Label-Organisation, das die Anforderungen für die Verwendung eines Labels festlegt."@de ;
-    skos:scopeNote "Label-Organisationen können Richtlinien unterjährig anpassen, insbesondere durch Lockerungen, befristete Ausnahmen oder die Aufhebung einzelner Anforderungen. Neue oder verschärfte Anforderungen werden in der Regel nicht unterjährig eingeführt."@de ;
+    schema:description "Regelwerk einer privatrechtlichen Organisation, das Anforderungen an die Produktion festlegt, zum Beispiel für die Verwendung eines Labels oder als vom BLW genehmigte Regelung für den ÖLN."@de ;
+    skos:scopeNote "Beispiel: Die ÖLN-Richtlinien des Schweizer Obstverbands gelten nach Genehmigung durch das BLW für den ÖLN (Art. 20 Abs. 2 DZV). Label-Organisationen können Richtlinien unterjährig anpassen, insbesondere durch Lockerungen, befristete Ausnahmen oder die Aufhebung einzelner Anforderungen. Neue oder verschärfte Anforderungen werden in der Regel nicht unterjährig eingeführt."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/de#art_20>, "Biospezifische Hinweise und Anforderungen für die AG Kontrolldaten (Bio Suisse, bio.inspecta), 03.06.2026" ;
     skos:related term:label-organisation .
 
 term:anforderung a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:topConceptOf eCH-0264:glossary ;
     schema:name "Anforderung"@de ;
-    schema:alternateName "Auflage"@de, "Vorgabe"@de ;
+    schema:alternateName "Bewirtschaftungsauflage"@de, "Vorgabe"@de ;
     schema:description "Einzelne verbindliche Vorgabe aus einem Regelwerk, die auf einem Kontrollobjekt einzuhalten ist."@de ;
     skos:scopeNote "«Wir kontrollieren nicht Betriebe, wir kontrollieren Anforderungen» (Kick-off AG Kontrolldaten, 09.02.2026). Anforderungen sind feiner als Kontrollpunkte und erlauben es, Kontrollpunkte verschiedener Herausgeberinnen zu vergleichen."@de ;
-    skos:related term:kontrollpunkt, term:regelwerk, term:sammel-kontrollpunkt .
+    skos:related term:kontrollpunkt, term:regelwerk .
 
 term:programm a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
@@ -331,15 +362,17 @@ term:direktzahlungsprogramm a skos:Concept ;
     skos:broader term:programm ;
     schema:name "Direktzahlungsprogramm"@de ;
     schema:alternateName "Direktzahlungsart"@de ;
-    schema:description "Öffentlich-rechtliches Programm nach der Direktzahlungsverordnung, für dessen Erfüllung ein Betrieb Direktzahlungen erhält, zum Beispiel Tierwohlbeiträge oder Biodiversitätsbeiträge."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/de> .
+    schema:description "Öffentlich-rechtliches Programm nach der Direktzahlungsverordnung, für dessen Erfüllung die Bewirtschafterin oder der Bewirtschafter Direktzahlungen erhält, zum Beispiel ein Tierwohlbeitrag oder der Biodiversitätsbeitrag."@de ;
+    skos:scopeNote "Die DZV spricht von Direktzahlungsarten. Für den ÖLN, den Biodiversitätsbeitrag und die Produktionssystembeiträge ist eine Anmeldung nötig (Art. 97 DZV)."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/de#art_2> .
 
 term:label-programm a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:programm ;
     schema:name "Label-Programm"@de ;
     schema:description "Privatrechtliches Programm einer Label-Organisation, dessen Erfüllung zur Verwendung eines Labels berechtigt."@de ;
-    skos:scopeNote "Label-Programme können gestaffelt sein: So setzt zum Beispiel Demeter die Erfüllung aller Anforderungen von Bio Suisse voraus."@de ;
+    skos:scopeNote "Label-Programme können gestaffelt sein: So setzt zum Beispiel Demeter grundsätzlich die Einhaltung der Richtlinien von Bio Suisse voraus."@de ;
+    schema:citation "Demeter-Richtlinien 2026" ;
     skos:related term:label-organisation .
 
 term:oeln a skos:Concept ;
@@ -347,41 +380,19 @@ term:oeln a skos:Concept ;
     skos:broader term:programm ;
     schema:name "Ökologischer Leistungsnachweis"@de ;
     schema:alternateName "ÖLN"@de ;
-    schema:description "Gesamtheit der ökologischen Anforderungen, die ein Betrieb als Voraussetzung für den Bezug von Direktzahlungen erfüllen muss."@de ;
-    skos:scopeNote "Der ÖLN gilt nicht bereits bei einem einzelnen Mangel als nicht erfüllt; massgeblich ist die Bewertung der Mängel nach dem anwendbaren Regelwerk."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/de#art_11> .
-
-term:bts a skos:Concept ;
-    skos:inScheme eCH-0264:glossary ;
-    skos:broader term:direktzahlungsprogramm ;
-    schema:name "Besonders tierfreundliche Stallhaltungssysteme"@de ;
-    schema:alternateName "BTS"@de ;
-    schema:description "Direktzahlungsprogramm des Tierwohls, das Beiträge für die Haltung von Nutztieren in besonders tierfreundlichen Stallhaltungssystemen ausrichtet."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/de> .
-
-term:raus a skos:Concept ;
-    skos:inScheme eCH-0264:glossary ;
-    skos:broader term:direktzahlungsprogramm ;
-    schema:name "Regelmässiger Auslauf im Freien"@de ;
-    schema:alternateName "RAUS"@de ;
-    schema:description "Direktzahlungsprogramm des Tierwohls, das Beiträge für den regelmässigen Auslauf von Nutztieren im Freien ausrichtet."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/de> .
-
-term:gmf a skos:Concept ;
-    skos:inScheme eCH-0264:glossary ;
-    skos:broader term:direktzahlungsprogramm ;
-    schema:name "Graslandbasierte Milch- und Fleischproduktion"@de ;
-    schema:alternateName "GMF"@de ;
-    schema:description "Direktzahlungsprogramm, das Beiträge für eine Milch- und Fleischproduktion ausrichtet, die überwiegend auf Wiesen- und Weidefutter beruht."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/de> .
+    schema:description "Gesamtheit der Anforderungen an die artgerechte Haltung der Nutztiere und an eine umweltschonende Bewirtschaftung, die auf dem gesamten Betrieb erfüllt sein müssen, damit Direktzahlungen ausgerichtet werden."@de ;
+    skos:scopeNote "Der ÖLN umfasst die Anforderungen nach den Artikeln 12–25 DZV. Mängel beim ÖLN führen in der Regel zu einer Kürzung der Direktzahlungen, nicht zum Wegfall aller Beiträge. Erreicht die Summe der Punkte aus Wiederholungsfällen 110 oder mehr, werden im Beitragsjahr keine Direktzahlungen ausgerichtet (Anhang 8 Ziff. 2.2.1 DZV)."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/1998/3033_3033_3033/de#art_70_a>, <https://www.fedlex.admin.ch/eli/cc/2013/765/de#art_11> .
 
 term:bff a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
-    skos:broader term:direktzahlungsprogramm ;
+    skos:topConceptOf eCH-0264:glossary ;
     schema:name "Biodiversitätsförderfläche"@de ;
     schema:alternateName "BFF"@de ;
-    schema:description "Landwirtschaftlich genutzte Fläche, die nach den Anforderungen der Direktzahlungsverordnung zur Förderung der Biodiversität bewirtschaftet wird und für die Biodiversitätsbeiträge ausgerichtet werden."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/de> .
+    schema:description "Fläche oder Baum eines Betriebs, die oder der nach den Anforderungen der Direktzahlungsverordnung zur Förderung der Biodiversität bewirtschaftet wird."@de ;
+    skos:scopeNote "Für einige BFF wird kein Biodiversitätsbeitrag ausgerichtet; sie werden aber an den erforderlichen Anteil an BFF im ÖLN angerechnet (Art. 14 und Anhang 1 Ziff. 3 DZV). Der Anteil muss mindestens 7 Prozent der landwirtschaftlichen Nutzfläche betragen, bei Spezialkulturen 3,5 Prozent."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/de#art_14> ;
+    skos:related term:oeln, term:direktzahlungsprogramm .
 
 term:programmteilnahme a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
@@ -390,6 +401,7 @@ term:programmteilnahme a skos:Concept ;
     schema:alternateName "Programmanmeldung"@de ;
     schema:description "Beteiligung eines Betriebs an einem Programm während eines bestimmten Zeitraums aufgrund einer Anmeldung."@de ;
     skos:scopeNote "Kontrollstellen müssen wissen, an welchen Programmen ein Betrieb teilnimmt, um die zutreffenden Kontrollpunkte zu bestimmen."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/de#art_97> ;
     skos:related term:programmerfuellung .
 
 term:vkkl a skos:Concept ;
@@ -398,23 +410,24 @@ term:vkkl a skos:Concept ;
     schema:name "Verordnung über die Koordination der Kontrollen auf Landwirtschaftsbetrieben"@de ;
     schema:alternateName "VKKL"@de, "SR 910.15"@de ;
     schema:description "Verordnung des Bundes, welche die allgemeinen Anforderungen an Grundkontrollen und risikobasierte Kontrollen, an Kontrollstellen und an die Koordination der Kontrollen auf Landwirtschaftsbetrieben regelt."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de> .
+    skos:scopeNote "Sie gilt für Kontrollen nach der Gewässerschutz-, der Direktzahlungs-, der Einzelkulturbeitrags- und der Luftreinhalte-Verordnung. Die Kontrollen nach Tierschutz-, Tierseuchen- und Lebensmittelrecht regelt die MNKPV; die Kontrollkoordinationsstelle koordiniert die Grundkontrollen nach beiden Verordnungen (Art. 8 VKKL)."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_1> .
 
 term:dzv a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:regelwerk ;
     schema:name "Direktzahlungsverordnung"@de ;
     schema:alternateName "DZV"@de, "SR 910.13"@de ;
-    schema:description "Verordnung des Bundes, welche die Direktzahlungen an die Landwirtschaft, den ökologischen Leistungsnachweis sowie die Kürzungen von Direktzahlungen bei Mängeln regelt."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/de> .
+    schema:description "Verordnung des Bundes, welche die Voraussetzungen, das Verfahren und die Höhe der Direktzahlungen an die Landwirtschaft, einschliesslich des ökologischen Leistungsnachweises, sowie die Kontrollen und die Kürzungen der Direktzahlungen regelt."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/de#art_1> .
 
 term:lbv a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:regelwerk ;
     schema:name "Landwirtschaftliche Begriffsverordnung"@de ;
     schema:alternateName "LBV"@de, "SR 910.91"@de ;
-    schema:description "Verordnung des Bundes, die landwirtschaftliche Begriffe wie Bewirtschafter, Betrieb, Produktionsstätte und Tierhaltung rechtlich definiert."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/1999/13/de> .
+    schema:description "Verordnung des Bundes, die landwirtschaftliche Begriffe wie Bewirtschafter, Betrieb, Produktionsstätte und Tierhaltung für das Landwirtschaftsrecht definiert und die Anerkennung von Betrieben regelt."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/1999/13/de#art_1> .
 
 term:bio-verordnung a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
@@ -429,8 +442,9 @@ term:mnkpv a skos:Concept ;
     skos:broader term:regelwerk ;
     schema:name "Verordnung über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände"@de ;
     schema:alternateName "MNKPV"@de, "SR 817.032"@de ;
-    schema:description "Verordnung des Bundes, welche die Kontrollen entlang der Lebensmittelkette einschliesslich der Primärproduktion regelt."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2020/459/de> .
+    schema:description "Verordnung des Bundes, welche die Umsetzung des mehrjährigen nationalen Kontrollplans sowie die Grundsätze und Zeitspannen der amtlichen Kontrollen entlang der Lebensmittelkette und bei Gebrauchsgegenständen regelt."@de ;
+    skos:scopeNote "Für Landwirtschaftsbetriebe gilt sie für die Kontrollen nach der Tierschutz-, der Tierarzneimittel-, der Primärproduktions-, der Milchprüfungs- und der Tierseuchenverordnung und regelt die Koordination mit der VKKL und die Erfassung der Ergebnisse in Acontrol (Art. 10–14)."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2020/459/de#art_1> .
 
 term:islv a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
@@ -451,8 +465,8 @@ term:kontrollbereich a skos:Concept ;
         "Domaine de contrôle"@fr,
         "Ambito di controllo"@it ;
     schema:description "Oberste Gliederungsebene der öffentlich-rechtlichen Kontrollpunkte, die ein Rechtsgebiet oder eine Gruppe von Programmen umfasst, zum Beispiel Lebensmittelsicherheit oder Tierwohl."@de ;
-    skos:scopeNote "Die Kontrollbereiche sind nummeriert (zum Beispiel 07 Ökologischer Leistungsnachweis) und bestimmen die Gliederung der Acontrol-Datenprodukte auf agridata.ch."@de ;
-    schema:citation <https://www.blw.admin.ch/de/anwendung-acontrol> .
+    skos:scopeNote "Die Kontrollbereiche sind nummeriert (zum Beispiel 07 Ökologischer Leistungsnachweis), jeweils einem Bundesamt zugeordnet (BLW, BLV oder BAFU) und bestimmen die Gliederung der Acontrol-Datenprodukte auf agridata.ch. Die MNKPV verwendet «Kontrollbereich» enger, für Bereiche wie Tierarzneimittel oder Tierschutz (Anhang 2 MNKPV), die in Acontrol Kontrollrubriken entsprechen."@de ;
+    schema:citation "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, Tabelle 1", <https://www.blw.admin.ch/de/anwendung-acontrol> .
 
 term:kontrollrubrik a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
@@ -462,8 +476,8 @@ term:kontrollrubrik a skos:Concept ;
         "Rubrica"@it ;
     schema:alternateName "Rubrik"@de ;
     schema:description "Thematische Sammlung von Kontrollpunkten innerhalb eines Kontrollbereichs, zum Beispiel «Tierarzneimittel» im Kontrollbereich Lebensmittelsicherheit."@de ;
-    skos:scopeNote "Das BLW veröffentlicht die öffentlich-rechtlichen Kontrollrubriken und Kontrollpunkte jeweils im Herbst mit Gültigkeit ab dem 1. Januar des Folgejahres. Kantonale Veterinärämter erstellen zusätzliche kantonsspezifische Rubriken direkt in Acontrol."@de ;
-    schema:citation <https://www.blw.admin.ch/de/anwendung-acontrol> .
+    skos:scopeNote "Das BLW stellt die öffentlich-rechtlichen Kontrollrubriken bei Bedarf einmal jährlich per Ende August den Kantonssystemen für das neue Kontrolljahr zu und schaltet sie spätestens im November in Acontrol auf. Rubriken oder Kontrollpunkte, die einzelne Kantone regionsspezifisch kontrollieren, sind dem BLW bis Ende Juli für das Folgejahr zu melden."@de ;
+    schema:citation "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, zu Art. 6 Bst. d" .
 
 term:punktegruppe a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
@@ -471,7 +485,9 @@ term:punktegruppe a skos:Concept ;
     schema:name "Punktegruppe"@de,
         "Groupe de points"@fr,
         "Gruppo di punti"@it ;
-    schema:description "Optionale Gliederungsebene innerhalb einer Kontrollrubrik, die zusammengehörende Kontrollpunkte bündelt, zum Beispiel «Schweinehaltung»."@de .
+    schema:description "Gliederungsebene zwischen Kontrollrubrik und Kontrollpunkt, die zusammengehörende Kontrollpunkte einer Kontrollrubrik bündelt."@de ;
+    skos:scopeNote "Die Kontrollergebnisse «nicht kontrolliert» und «nicht zutreffend» sowie der Schweregrad eines Mangels können auch für eine Punktegruppe erfasst werden."@de ;
+    schema:citation "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, zu Art. 6 Bst. d" .
 
 term:kontrollpunkt a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
@@ -481,7 +497,7 @@ term:kontrollpunkt a skos:Concept ;
         "Punto di controllo"@it ;
     schema:alternateName "Prüfpunkt"@de, "Checkpunkt"@de ;
     schema:description "Prüfgegenstand einer Kontrolle, der eine oder mehrere Anforderungen umfasst und für den bei einer Kontrolle genau ein Kontrollergebnis festgehalten wird."@de ;
-    skos:scopeNote "Das BLW und das BAFU können Listen mit Punkten und Beurteilungskriterien für Grundkontrollen und risikobasierte Kontrollen erstellen (Art. 9 Abs. 2 VKKL)."@de ;
+    skos:scopeNote "Das BLW und das BAFU können Listen mit Punkten und Beurteilungskriterien für Grundkontrollen und risikobasierte Kontrollen erstellen (Art. 9 Abs. 2 VKKL); die MNKPV spricht von Prüfpunkten (Art. 7 Abs. 3 MNKPV). Kontrollpunkte können in Punktegruppen gegliedert sein."@de ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_9> ;
     skos:related term:anforderung, term:herausgeberin, term:kontrollergebnis .
 
@@ -490,25 +506,17 @@ term:fokuskontrollpunkt a skos:Concept ;
     skos:broader term:kontrollpunkt ;
     schema:name "Fokuskontrollpunkt"@de ;
     schema:alternateName "FKP"@de ;
-    schema:description "Kontrollpunkt, der bei einer Grundkontrolle zwingend geprüft werden muss."@de ;
-    skos:scopeNote "Übrige Kontrollpunkte dürfen bei einer Grundkontrolle ebenfalls geprüft werden. Heute müssen nicht geprüfte Kontrollpunkte, die keine Fokuskontrollpunkte sind, nicht als «nicht kontrolliert» gekennzeichnet werden. Dadurch ist für Datenbezügerinnen und Datenbezüger nicht erkennbar, welche Kontrollpunkte tatsächlich geprüft wurden."@de ;
-    schema:citation "Austausch mit dem Fachbereich Direktzahlungsgrundlagen (FBDG), BLW, 2026" .
-
-term:sammel-kontrollpunkt a skos:Concept ;
-    skos:inScheme eCH-0264:glossary ;
-    skos:broader term:kontrollpunkt ;
-    schema:name "Sammel-Kontrollpunkt"@de ;
-    schema:description "Kontrollpunkt, der mehrere voneinander unabhängige Anforderungen zu einem einzigen Kontrollergebnis zusammenfasst."@de ;
-    skos:scopeNote "Beispiel: «BFF-Auflagen eingehalten» umfasst unter anderem das Abführen des Schnittguts sowie das Verbot von Mulchen und Steinbrechern. Für Label-Organisationen ist bei Sammel-Kontrollpunkten schwer erkennbar, ob ihre spezifischen Anforderungen geprüft wurden."@de ;
-    schema:citation "BLW-Workshop eCH-Standard Kontrolldaten, 14.10.2025" ;
-    skos:related term:anforderung .
+    schema:description "Kontrollpunkt des ÖLN oder eines Direktzahlungsprogramms, der bei einer Grundkontrolle zwingend geprüft werden muss, wenn er im Kontrollauftrag enthalten ist."@de ;
+    skos:scopeNote "Fokuskontrollpunkte sind die wichtigsten und kritischsten Kontrollpunkte. Für die übrigen Kontrollpunkte muss bei einer Grundkontrolle kein «nicht kontrolliert» erfasst werden; ein Mangel ausserhalb des Kontrollauftrags wird trotzdem erfasst. Dadurch ist für Datenbezügerinnen und Datenbezüger nicht erkennbar, welche Kontrollpunkte tatsächlich geprüft wurden."@de ;
+    schema:citation "Weisungen und Erläuterungen zur VKKL vom 1. Januar 2026, zu Art. 2 Abs. 1", "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, Tabelle 6" .
 
 term:kantonaler-kontrollpunkt a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:kontrollpunkt ;
     schema:name "Kantonsspezifischer Kontrollpunkt"@de ;
     schema:description "Kontrollpunkt, den eine kantonale Vollzugsbehörde zusätzlich zu den Kontrollpunkten des Bundes festlegt."@de ;
-    skos:scopeNote "Kantonsspezifische Kontrollpunkte der Veterinärämter werden in Acontrol geführt; jene der Landwirtschaftsämter, zum Beispiel zu Vernetzungs- und Landschaftsqualitätsprojekten, werden heute nicht an Acontrol übermittelt."@de .
+    skos:scopeNote "Die Kantone können für risikobasierte Kontrollen eigene Bereiche festlegen, als Kontrollpunkt oder als Kontrollrubrik (Weisungen zur VKKL, zu Art. 4 Abs. 1 Bst. d). Kontrollpunkte und Rubriken, die einzelne Kantone regionsspezifisch kontrollieren, sind dem BLW bis Ende Juli für das Folgejahr zu melden."@de ;
+    schema:citation "Weisungen und Erläuterungen zur VKKL vom 1. Januar 2026, zu Art. 4 Abs. 1 Bst. d", "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, Anhang 2 Ziff. 1.2" .
 
 term:moeglicher-mangel a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
@@ -516,7 +524,8 @@ term:moeglicher-mangel a skos:Concept ;
     schema:name "Möglicher Mangel"@de ;
     schema:alternateName "Mangeltyp"@de ;
     schema:description "Im Voraus festgelegte, typische Abweichung zu einem Kontrollpunkt, auf die bei der Erfassung eines Mangels verwiesen werden kann."@de ;
-    skos:scopeNote "Im Import-Schema von Acontrol ist zu jedem möglichen Mangel optional eine vorgeschlagene Massnahme hinterlegt."@de ;
+    skos:scopeNote "Im Import-Schema von Acontrol ist zu jedem möglichen Mangel optional eine vorgeschlagene Massnahme hinterlegt. Mögliche Mängel verwendet heute nur das BLW."@de ;
+    schema:citation "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, Tabelle 5", "Rückmeldungen der AG Kontrolldaten zum Entwurf 1.0.0-2, 2026" ;
     skos:related term:mangel, term:massnahme .
 
 term:gueltigkeitszeitraum a skos:Concept ;
@@ -547,7 +556,8 @@ term:kontrolle a skos:Concept ;
         "Controllo"@it ;
     schema:alternateName "Inspektion"@de, "Betriebskontrolle"@de ;
     schema:description "Überprüfung der Einhaltung von Anforderungen auf einem oder mehreren Kontrollobjekten durch eine Kontrollstelle an einem bestimmten Datum."@de ;
-    skos:scopeNote "Eine Kontrolle kann Betriebsbegehungen, die Einsicht in betriebliche Aufzeichnungen und Gespräche mit der Bewirtschafterin oder dem Bewirtschafter umfassen."@de ;
+    skos:scopeNote "Eine Kontrolle kann Betriebsbegehungen, die Einsicht in betriebliche Aufzeichnungen und Gespräche mit der Bewirtschafterin oder dem Bewirtschafter umfassen. In Acontrol wird eine Kontrolle über Kontrolldatum, Kontrollinhalt und Kontrollobjekt sowie einen technischen Schlüssel identifiziert."@de ;
+    schema:citation "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, Anhang 2 Ziff. 1" ;
     skos:related term:kontrollobjekt, term:kontrollstelle .
 
 term:oeffentlich-rechtliche-kontrolle a skos:Concept ;
@@ -556,8 +566,8 @@ term:oeffentlich-rechtliche-kontrolle a skos:Concept ;
     schema:name "Öffentlich-rechtliche Kontrolle"@de ;
     schema:alternateName "Amtliche Kontrolle"@de ;
     schema:description "Kontrolle, die im Auftrag einer Behörde gestützt auf Bundesrecht oder kantonales Recht durchgeführt wird."@de ;
-    skos:scopeNote "Rund ein Viertel der Bio-Kontrollen erfolgt im öffentlich-rechtlichen Auftrag."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de> ;
+    skos:scopeNote "Auch privatrechtliche Kontrollstellen können öffentlich-rechtliche Kontrollen durchführen (Art. 7 VKKL). Rund ein Viertel der Bio-Kontrollen erfolgt im öffentlich-rechtlichen Auftrag."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_7>, <https://www.fedlex.admin.ch/eli/cc/2020/459/de#art_3>, "AG Kontrolldaten, Sitzung vom 29.09.2026" ;
     skos:related term:privatrechtliche-kontrolle, term:rechtsnatur .
 
 term:privatrechtliche-kontrolle a skos:Concept ;
@@ -572,25 +582,44 @@ term:grundkontrolle a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:kontrolle ;
     schema:name "Grundkontrolle"@de ;
-    schema:description "Kontrolle, mit der überprüft wird, ob die Anforderungen auf dem ganzen Betrieb eingehalten werden, und die in einer vorgeschriebenen Mindesthäufigkeit durchgeführt wird, in der Regel mindestens einmal innerhalb von acht Jahren."@de ;
-    skos:scopeNote "Die Kantone können jedes Jahr bei höchstens 10 Prozent der Betriebe gestützt auf eine eigene Risikoeinschätzung auf eine Grundkontrolle verzichten."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_3> ;
+    schema:description "Kontrolle, mit der überprüft wird, ob die Anforderungen auf dem ganzen Betrieb eingehalten werden, und die in einer vorgeschriebenen Mindesthäufigkeit durchgeführt wird."@de ;
+    skos:scopeNote "Die Mindesthäufigkeit hängt vom Rechtsbereich ab: zum Beispiel beim Gewässerschutz auf Ganzjahresbetrieben zweimal und bei den Direktzahlungen einmal innerhalb von acht Jahren (Art. 3 VKKL), in der tierischen Primärproduktion je nach Betriebskategorie höchstens vier Jahre zwischen zwei Grundkontrollen (Anhang 1 MNKPV). Die Kantone können jedes Jahr bei höchstens 10 Prozent der Betriebe gestützt auf eine eigene Risikoeinschätzung auf eine Grundkontrolle verzichten. Grundkontrollen im ÖLN und bei den Direktzahlungsprogrammen werden mit den Fokuskontrollpunkten durchgeführt."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_2>, <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_3>, <https://www.fedlex.admin.ch/eli/cc/2020/459/de#art_3> ;
     skos:related term:kontrollgrund .
 
 term:risikobasierte-kontrolle a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:kontrolle ;
     schema:name "Risikobasierte Kontrolle"@de ;
+    schema:alternateName "Zusätzliche Kontrolle"@de ;
     schema:description "Kontrolle, die zusätzlich zu den Grundkontrollen aufgrund von Mängeln bei früheren Kontrollen, eines begründeten Verdachts, wesentlicher Änderungen auf dem Betrieb oder jährlich festgelegter Risikobereiche durchgeführt wird."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_4> ;
+    skos:scopeNote "Die MNKPV spricht von zusätzlichen Kontrollen (Art. 8 MNKPV). In Acontrol werden sie mit den Kontrollgründen Nachkontrolle, Zwischenkontrolle / Bereiche mit höherem Risiko, Änderung, Verdacht und Laboranalysen erfasst. Risikobasierte Kontrollen müssen nicht mit anderen Kontrollen koordiniert werden."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_4>, <https://www.fedlex.admin.ch/eli/cc/2020/459/de#art_8> ;
     skos:related term:kontrollgrund .
 
 term:nachkontrolle a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:risikobasierte-kontrolle ;
     schema:name "Nachkontrolle"@de ;
-    schema:description "Risikobasierte Kontrolle, die aufgrund von Mängeln bei einer früheren Kontrolle durchgeführt wird."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_5> .
+    schema:description "Risikobasierte Kontrolle, mit der festgestellt wird, ob die bei einer früheren Kontrolle festgestellten Mängel behoben worden sind."@de ;
+    skos:scopeNote "Für den ÖLN und die Direktzahlungsprogramme sind alle Kontrollpunkte der bemängelten Kontrollrubrik zu prüfen (Weisungen zur VKKL), nach den Weisungen Acontrol mindestens die Behebung der Mängel. In Acontrol ist «Nachkontrolle» zudem ein Massnahmentyp."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2020/459/de#art_3>, <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_4> .
+
+term:verdachtskontrolle a skos:Concept ;
+    skos:inScheme eCH-0264:glossary ;
+    skos:broader term:risikobasierte-kontrolle ;
+    schema:name "Verdachtskontrolle"@de ;
+    schema:description "Risikobasierte Kontrolle, die bei begründetem Verdacht auf Nichteinhaltung von Vorschriften durchgeführt wird."@de ;
+    skos:scopeNote "In Acontrol wird sie mit dem Kontrollgrund «Verdacht» erfasst. Ein begründeter Verdacht kann von der Kontrollperson, von Dritten oder aus Datenanalysen der Vollzugsstelle stammen (Weisungen zur VKKL)."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2020/459/de#art_3>, <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_4> .
+
+term:zwischenkontrolle a skos:Concept ;
+    skos:inScheme eCH-0264:glossary ;
+    skos:broader term:risikobasierte-kontrolle ;
+    schema:name "Zwischenkontrolle"@de ;
+    schema:description "Risikobasierte Kontrolle zwischen zwei Grundkontrollen, die durchgeführt wird, wenn der Kanton beim Betrieb ein erhöhtes individuelles Risiko festgelegt hat oder wenn bei einer Grundkontrolle wichtige Elemente nicht überprüft werden konnten."@de ;
+    skos:scopeNote "Der Begriff stammt aus der MNKPV. Acontrol fasst Zwischenkontrollen mit den jährlich festgelegten Bereichen mit höheren Risiken nach Artikel 4 Absatz 1 Buchstabe d VKKL im Kontrollgrund «Zwischenkontrolle / Bereiche mit höherem Risiko» zusammen."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2020/459/de#art_3>, <https://www.fedlex.admin.ch/eli/cc/2020/459/de#art_8> .
 
 term:kontrollgrund a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
@@ -598,9 +627,10 @@ term:kontrollgrund a skos:Concept ;
     schema:name "Kontrollgrund"@de,
         "Motif de contrôle"@fr,
         "Motivo del controllo"@it ;
-    schema:description "Anlass, aus dem die Kontrollpunkte einer Kontrollrubrik bei einer Kontrolle geprüft werden, nämlich eine Grundkontrolle, eine der Arten risikobasierter Kontrollen oder eine Zertifizierungskontrolle."@de ;
-    skos:scopeNote "In Acontrol kann seit der Einführung des risikobasierten Kontrollsystems 2020 ein Kontrollgrund pro Kontrollrubrik angegeben werden. Der Kontrollgrund ist von der Kontrollart zu unterscheiden."@de ;
-    skos:related term:kontrollart, term:kontrollumfang .
+    schema:description "Anlass, aus dem die Kontrollpunkte einer Kontrollrubrik bei einer Kontrolle geprüft werden, zum Beispiel eine Grundkontrolle, eine Nachkontrolle oder ein Verdacht."@de ;
+    skos:scopeNote "Acontrol verlangt einen Kontrollgrund pro Kontrollrubrik und unterscheidet die Kontrollgründe Grundkontrolle, Nachkontrolle, Zwischenkontrolle / Bereiche mit höherem Risiko, Änderung, Verdacht, Laboranalysen und Andere. Verwaltungs- und Schwerpunktkontrollen werden als Grundkontrollen erfasst. Der Kontrollgrund ist von der Kontrollart und der Kontrollmethode zu unterscheiden."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/733/de#annex_2>, "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, Tabelle 2" ;
+    skos:related term:kontrollart, term:kontrollmethode, term:kontrollumfang .
 
 term:kontrollart a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
@@ -608,40 +638,62 @@ term:kontrollart a skos:Concept ;
     schema:name "Kontrollart"@de,
         "Type de contrôle"@fr,
         "Tipo di controllo"@it ;
-    schema:description "Merkmal einer Kontrolle, das angibt, wo sie durchgeführt wird, nämlich als Vor-Ort-Kontrolle auf dem Kontrollobjekt oder als Bürokontrolle."@de ;
-    skos:scopeNote "Im Material wird «Kontrollart» teilweise auch für Werte wie Grundkontrolle oder Nachkontrolle verwendet. Diese Werte sind Kontrollgründe. Ob eine Kontrolle angemeldet war, ist davon unabhängig. Die Zuordnung zum Merkmal «Kontrollart» der Acontrol-Datenprodukte ist mit dem BLW abzustimmen."@de ;
-    skos:related term:kontrollgrund, term:unangemeldete-kontrolle .
+    schema:description "Merkmal einer Kontrolle, das angibt, ob sie der Bewirtschafterin oder dem Bewirtschafter im Voraus angekündigt wurde, nämlich angemeldete oder nicht angemeldete Kontrolle."@de ;
+    skos:scopeNote "Die Kontrollkoordinationsstelle teilt den Kontrollstellen vor Beginn einer Kontrollperiode mit, ob sie die Kontrollen angemeldet oder unangemeldet durchführen müssen; es genügt die Vorgabe eines Prozentsatzes unangemeldeter Kontrollen. Wo und wie kontrolliert wird, gibt die Kontrollmethode an; Werte wie Grundkontrolle oder Nachkontrolle sind Kontrollgründe."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/733/de#annex_2>, <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_8> ;
+    skos:related term:kontrollgrund, term:kontrollmethode .
 
-term:buerokontrolle a skos:Concept ;
+term:angemeldete-kontrolle a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:kontrollart ;
-    schema:name "Bürokontrolle"@de ;
-    schema:alternateName "Administrative Kontrolle"@de ;
-    schema:description "Kontrolle, die ohne Besuch des Kontrollobjekts anhand von Unterlagen und digital verfügbaren Daten durchgeführt wird."@de ;
-    skos:scopeNote "Bürokontrollen gewinnen an Bedeutung, zum Beispiel für Label-Organisationen, die öffentlich-rechtliche Kontrolldaten beziehen, und im Veterinärwesen."@de .
+    schema:name "Angemeldete Kontrolle"@de ;
+    schema:description "Kontrolle, die der Bewirtschafterin oder dem Bewirtschafter im Voraus angekündigt wird."@de ;
+    skos:scopeNote "Im Veterinärbereich sollen Grundkontrollen in der Regel höchstens zwei Arbeitstage im Voraus angekündigt werden."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/733/de#annex_2>, "BLV, Technische Weisungen über die amtlichen Kontrollen in der Primärproduktion in Tierhaltungen, Ziff. 22" ;
+    skos:related term:unangemeldete-kontrolle .
+
+term:verwaltungskontrolle a skos:Concept ;
+    skos:inScheme eCH-0264:glossary ;
+    skos:broader term:kontrollmethode ;
+    schema:name "Verwaltungskontrolle"@de ;
+    schema:alternateName "Bürokontrolle"@de, "Administrative Kontrolle"@de ;
+    schema:description "Kontrollmethode, bei der die administrativen Daten des Betriebs überprüft werden, ohne dass der Betrieb vor Ort besucht wird."@de ;
+    skos:scopeNote "In der tierischen Primärproduktion kann eine Verwaltungskontrolle unter bestimmten Bedingungen anstelle einer Grundkontrolle durchgeführt werden (Art. 12 MNKPV); in Acontrol wird sie mit dem Kontrollgrund «Grundkontrolle» erfasst. Verwaltungskontrollen sind von der Kontrollkoordination ausgenommen (Art. 11 Abs. 2 MNKPV). Die Weisungen zur VKKL sprechen von Kontrollen in den Räumlichkeiten der Kontroll- oder Vollzugsstelle. Verwaltungskontrollen gewinnen an Bedeutung, zum Beispiel für Label-Organisationen, die öffentlich-rechtliche Kontrolldaten beziehen."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2020/459/de#art_3> .
 
 term:vor-ort-kontrolle a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
-    skos:broader term:kontrollart ;
+    skos:broader term:kontrollmethode ;
     schema:name "Vor-Ort-Kontrolle"@de ;
-    schema:description "Kontrolle, bei der die Kontrollperson das Kontrollobjekt aufsucht."@de ;
+    schema:alternateName "Kontrolle auf dem Betrieb"@de ;
+    schema:description "Kontrollmethode, bei der die Kontrollperson das Kontrollobjekt aufsucht."@de ;
+    skos:scopeNote "Ein Ganzjahresbetrieb muss innerhalb von acht Jahren mindestens zweimal vor Ort kontrolliert werden (Art. 3 Abs. 4 VKKL)."@de ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_3> .
+
+term:probenahme-laboranalyse a skos:Concept ;
+    skos:inScheme eCH-0264:glossary ;
+    skos:broader term:kontrollmethode ;
+    schema:name "Probenahme und Laboranalyse"@de ;
+    schema:description "Kontrollmethode, bei der auf dem Kontrollobjekt Proben genommen und in einem Labor analysiert werden, zum Beispiel bei Kontrollen zu Pflanzenschutzmitteln."@de ;
+    skos:scopeNote "In Acontrol werden die Ergebnisse mit dem Kontrollgrund «Laboranalysen» erfasst. Die Laboratorien müssen nach SN EN ISO/IEC 17025 akkreditiert sein (Art. 7a Abs. 3 VKKL)."@de ;
+    schema:citation "Weisungen und Erläuterungen zur VKKL vom 1. Januar 2026, zu Art. 2 Abs. 3", <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_7_a>, "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, Tabelle 2" .
 
 term:unangemeldete-kontrolle a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
-    skos:broader term:kontrolle ;
+    skos:broader term:kontrollart ;
     schema:name "Unangemeldete Kontrolle"@de ;
-    schema:description "Kontrolle, die der Bewirtschafterin oder dem Bewirtschafter nicht im Voraus angekündigt wird."@de ;
-    skos:scopeNote "Mindestens 40 Prozent der jährlichen Grund- und risikobasierten Kontrollen für die Tierwohlbeiträge sind in jedem Kanton unangemeldet durchzuführen."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_3> .
+    schema:alternateName "Nicht angemeldete Kontrolle"@de ;
+    schema:description "Kontrolle, die der Bewirtschafterin oder dem Bewirtschafter in keiner Weise angekündigt wird, auch nicht kurzfristig per Telefon."@de ;
+    skos:scopeNote "Mindestens 40 Prozent der jährlichen Grundkontrollen und der jährlichen risikobasierten Kontrollen für die Tierwohlbeiträge sind in jedem Kanton unangemeldet durchzuführen (Art. 3 Abs. 5 und Art. 5 Abs. 6 VKKL). Im Tierschutz sind es mindestens 20 Prozent der Grundkontrollen und 40 Prozent aller Kontrollen (Art. 13 MNKPV). Die Technischen Weisungen des BLV fassen den Begriff enger: Die Tierhalterin oder der Tierhalter wird ohne vorherigen Kontakt unmittelbar vor dem Kontrollgang aufgesucht."@de ;
+    schema:citation "Weisungen und Erläuterungen zur VKKL vom 1. Januar 2026, zu Art. 3 Abs. 5", <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_3>, <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_5>, <https://www.fedlex.admin.ch/eli/cc/2020/459/de#art_13> .
 
 term:kontrollumfang a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:kontrolle ;
     schema:name "Kontrollumfang"@de ;
-    schema:description "Teil einer Kontrolle, der die aus einem bestimmten Kontrollgrund geprüfte Kontrollrubrik und die Ergebnisse zu deren Kontrollpunkten umfasst."@de ;
-    skos:scopeNote "Der Kontrollumfang legt ausdrücklich fest, welche Kontrollpunkte geprüft wurden. Damit wird das «Chüngeli-Problem» vermieden."@de ;
-    skos:related term:kontrollgrund, term:chuengeli-problem .
+    schema:description "Teil einer Kontrolle, der angibt, welche Kontrollrubriken, Punktegruppen oder Kontrollpunkte aus einem bestimmten Kontrollgrund geprüft wurden, mit den zugehörigen Kontrollergebnissen."@de ;
+    skos:scopeNote "Der Kontrollumfang legt ausdrücklich fest, welche Kontrollpunkte geprüft wurden. Damit wird das «Chüngeli-Problem» vermieden. In den Weisungen Acontrol und den Technischen Weisungen des BLV bezeichnet Kontrollumfang den je Kontrollgrund mindestens zu prüfenden Teil."@de ;
+    skos:related term:kontrollgrund, term:kontrollinhalt, term:chuengeli-problem .
 
 term:kontrolldatum a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
@@ -650,22 +702,33 @@ term:kontrolldatum a skos:Concept ;
         "Date de contrôle"@fr,
         "Data di controllo"@it ;
     schema:description "Datum, an dem eine Kontrolle durchgeführt wurde."@de ;
-    skos:scopeNote "Das Kontrolldatum bestimmt, welche Fassung der Kontrollpunkte und Regelwerke massgeblich war."@de .
+    skos:scopeNote "Das Kontrolldatum bestimmt, welche Fassung der Kontrollpunkte und Regelwerke massgeblich war."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/733/de#annex_2> .
+
+term:kontrollinhalt a skos:Concept ;
+    skos:inScheme eCH-0264:glossary ;
+    skos:broader term:kontrolle ;
+    schema:name "Kontrollinhalt"@de ;
+    schema:description "Gesamtheit der Kontrollrubriken, die bei einer Kontrolle geprüft werden."@de ;
+    skos:scopeNote "In Acontrol identifiziert der Kontrollinhalt zusammen mit Kontrolldatum und Kontrollobjekt eine Kontrolle."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/733/de#annex_2>, "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, Anhang 2 Ziff. 1.2" ;
+    skos:related term:kontrollrubrik, term:kontrollumfang .
 
 term:kontrollperiode a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:kontrolle ;
     schema:name "Kontrollperiode"@de ;
-    schema:description "Zeitraum, für den die Kontrollkoordinationsstelle den Kontrollstellen die durchzuführenden Kontrollen zuteilt, in der Regel ein Kalenderjahr."@de ;
+    schema:description "Zeitraum, für den die Kontrollkoordinationsstelle den Kontrollstellen die durchzuführenden Kontrollen zuteilt."@de ;
+    skos:scopeNote "In der Praxis ist dies ein Kalenderjahr; Acontrol spricht vom Kontrolljahr."@de ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_8> .
 
 term:kontrollkoordination a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:kontrolle ;
     schema:name "Kontrollkoordination"@de ;
-    schema:description "Abstimmung der Kontrollen verschiedener Vollzugsbehörden und Kontrollstellen, sodass ein Betrieb in der Regel nicht mehr als einmal pro Kalenderjahr kontrolliert wird."@de ;
-    skos:scopeNote "Die Koordination von Kontrollen ist Gegenstand der Begleitgruppe Landwirtschaftliche Kontrollen (BG LaKo) und nicht der AG Kontrolldaten. Standardisierte Kontrolldaten sind aber eine Voraussetzung für die Koordination."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_3> ;
+    schema:description "Abstimmung der Grundkontrollen verschiedener Vollzugsbehörden und Kontrollstellen, sodass ein Betrieb in der Regel nicht mehr als eine Grundkontrolle pro Kalenderjahr hat."@de ;
+    skos:scopeNote "Risikobasierte Kontrollen und Verwaltungskontrollen sind von der Koordination ausgenommen. Die Koordination von Kontrollen ist Gegenstand der Begleitgruppe Landwirtschaftliche Kontrollen (BG LaKo) und nicht der AG Kontrolldaten. Standardisierte Kontrolldaten sind aber eine Voraussetzung für die Koordination."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_3>, <https://www.fedlex.admin.ch/eli/cc/2020/459/de#art_11> ;
     skos:related term:kontrollkoordinationsstelle, term:bg-lako .
 
 term:kontrollergebnis a skos:Concept ;
@@ -674,24 +737,28 @@ term:kontrollergebnis a skos:Concept ;
     schema:name "Kontrollergebnis"@de,
         "Résultat du contrôle"@fr,
         "Risultato del controllo"@it ;
-    schema:alternateName "Kontrollresultat"@de, "Testpunkt-Resultat"@de ;
-    schema:description "Feststellung zu einem Kontrollpunkt bei einer Kontrolle, zum Beispiel «ohne Mangel», «Mangel», «nicht zutreffend» oder «nicht kontrolliert»."@de ;
-    skos:scopeNote "In Acontrol werden heute nur «Mangel», «nicht zutreffend» und «nicht kontrolliert» erfasst; ein fehlendes Ergebnis gilt als «ohne Mangel»."@de ;
-    skos:related term:kontrollpunkt, term:mangel .
+    schema:alternateName "Kontrollresultat"@de, "Testpunkt-Resultat"@de, "Befund"@de ;
+    schema:description "Feststellung zu einem Kontrollpunkt, einer Punktegruppe oder einer Kontrollrubrik bei einer Kontrolle, zum Beispiel «ohne Mangel», «Mangel», «nicht zutreffend» oder «nicht kontrolliert»."@de ;
+    skos:scopeNote "In Acontrol werden heute nur «Mangel», «nicht zutreffend» und «nicht kontrolliert» erfasst; ein fehlendes Ergebnis gilt als «keine Mängel festgestellt». «Ohne Mangel» ist weder in Acontrol noch in der ISLV als Wert definiert. Die Technischen Weisungen des BLV verwenden «erfüllt» und «nicht erfüllt»."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/733/de#annex_2>, "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, Anhang 2 Ziff. 2" ;
+    skos:related term:kontrollpunkt .
 
 term:nicht-zutreffend a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:kontrollergebnis ;
     schema:name "Nicht zutreffend"@de ;
-    schema:alternateName "NZ"@de ;
-    schema:description "Wert eines Kontrollergebnisses, der angibt, dass der Kontrollpunkt auf das Kontrollobjekt nicht anwendbar ist, zum Beispiel weil die betreffende Tierkategorie nicht gehalten wird."@de .
+    schema:alternateName "NZ"@de, "Nicht anwendbar"@de ;
+    schema:description "Wert eines Kontrollergebnisses, der angibt, dass ein Kontrollpunkt, eine Punktegruppe oder eine Kontrollrubrik auf das Kontrollobjekt nicht anwendbar ist, zum Beispiel weil die betreffende Tierkategorie nicht gehalten wird."@de ;
+    schema:citation "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, Tabelle 6" .
 
 term:nicht-kontrolliert a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:kontrollergebnis ;
     schema:name "Nicht kontrolliert"@de ;
     schema:alternateName "NK"@de ;
-    schema:description "Wert eines Kontrollergebnisses, der angibt, dass ein anwendbarer Kontrollpunkt bei der Kontrolle nicht geprüft wurde."@de .
+    schema:description "Wert eines Kontrollergebnisses, der angibt, dass ein Kontrollpunkt, eine Punktegruppe oder eine Kontrollrubrik, die für das Kontrollobjekt relevant ist, bei der Kontrolle nicht geprüft wurde."@de ;
+    skos:scopeNote "Bei Grundkontrollen mit Fokuskontrollpunkten muss für die übrigen Kontrollpunkte kein «nicht kontrolliert» erfasst werden. Im Veterinärbereich ist eine Begründung anzugeben."@de ;
+    schema:citation "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, Tabelle 6" .
 
 term:rubrikergebnis a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
@@ -700,32 +767,37 @@ term:rubrikergebnis a skos:Concept ;
         "Résultat rubrique"@fr,
         "Risultato rubrica"@it ;
     schema:alternateName "Rubrikergebnis"@de ;
-    schema:description "Zusammenfassendes Kontrollergebnis über alle geprüften Kontrollpunkte einer Kontrollrubrik bei einer Kontrolle."@de .
+    schema:description "Kontrollergebnis zu einer Kontrollrubrik als Ganzes, das entweder direkt erfasst oder aus den Ergebnissen ihrer Kontrollpunkte abgeleitet wird."@de ;
+    skos:scopeNote "Acontrol übernimmt den Schweregrad von Kontrollpunkten und Punktegruppen automatisch auf die Kontrollrubrik."@de ;
+    schema:citation "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, Tabellen 5 und 6" .
 
 term:chuengeli-problem a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:kontrollergebnis ;
     schema:name "Chüngeli-Problem"@de ;
     schema:description "Verfälschung von Kontrolldaten, die entsteht, wenn ein System Kontrollpunkten, für die kein Ergebnis übermittelt wurde, automatisch das Ergebnis «ohne Mangel» zuweist."@de ;
-    skos:scopeNote "Acontrol kennt Kontrollrubriken nur als Ganzes. Liefert ein Kanton nur einzelne Kontrollpunkte einer Rubrik, ergänzt Acontrol die übrigen mit «ohne Mangel». So entstehen zum Beispiel Ergebnisse zur Haltung von Straussen auf Betrieben, die nur Hühner halten. Vermeiden lässt sich dies nur, wenn jedes Kontrollergebnis ausdrücklich erfasst wird."@de ;
-    schema:citation "BLW-Workshop eCH-Standard Kontrolldaten, 14.10.2025" .
+    skos:scopeNote "Acontrol interpretiert Kontrollpunkte, Punktegruppen oder Rubriken ohne Kontrollergebnis als «keine Mängel festgestellt». Bei Grundkontrollen mit Fokuskontrollpunkten wird zu den übrigen Kontrollpunkten nach Weisung nichts erfasst. So entstehen zum Beispiel Ergebnisse zur Haltung von Straussen auf Betrieben, die nur Hühner halten. Vermeiden lässt sich dies nur, wenn jedes Kontrollergebnis ausdrücklich erfasst wird."@de ;
+    schema:citation "BLW-Workshop eCH-Standard Kontrolldaten, 14.10.2025", "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, Anhang 2 Ziff. 2" .
 
-term:erhebungsmethode a skos:Concept ;
+term:kontrollmethode a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:topConceptOf eCH-0264:glossary ;
-    schema:name "Erhebungsmethode"@de ;
-    schema:alternateName "Kontrollmethode"@de ;
-    schema:description "Verfahren, mit dem ein Kontrollergebnis ermittelt wird, nämlich Betriebsbegehung, Dokumentenprüfung, Befragung, Fernerkundung, Selbstdeklaration oder automatisierte Datenprüfung."@de ;
-    skos:scopeNote "Die VKKL erlaubt verschiedene Kontrollmethoden. Künftig können Kontrollergebnisse auch aus satellitengestützten Verfahren oder Selbstkontrollen stammen; für die Anerkennung durch Dritte muss erkennbar sein, wie ein Ergebnis entstanden ist."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_2> ;
-    skos:related term:nachweis .
+    schema:name "Kontrollmethode"@de ;
+    schema:alternateName "Erhebungsmethode"@de ;
+    schema:description "Verfahren, mit dem bei einer Kontrolle geprüft wird, ob Anforderungen eingehalten sind, zum Beispiel eine Vor-Ort-Kontrolle, eine Verwaltungskontrolle, eine Probenahme mit Laboranalyse, ein Gespräch mit der Bewirtschafterin oder dem Bewirtschafter oder die Prüfung von Aufzeichnungen und Dokumenten."@de ;
+    skos:scopeNote "Grundkontrollen und risikobasierte Kontrollen können mit verschiedenen Kontrollmethoden vorgenommen werden (Art. 2 Abs. 3 und Art. 4 Abs. 2 VKKL). Acontrol erfasst die Kontrollmethode heute nicht. Künftig können Kontrollergebnisse auch aus Fernerkundung oder Selbstdeklarationen stammen; für die Anerkennung durch Dritte muss erkennbar sein, wie ein Ergebnis entstanden ist."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_2>, <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_4>, "Weisungen und Erläuterungen zur VKKL vom 1. Januar 2026, zu Art. 2 Abs. 3" ;
+    skos:related term:nachweis, term:kontrollart .
 
 term:selbstdeklaration a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
-    skos:broader term:erhebungsmethode ;
+    skos:topConceptOf eCH-0264:glossary ;
     schema:name "Selbstdeklaration"@de ;
-    schema:alternateName "Selbstkontrolle"@de, "Selbstcheckliste"@de ;
-    schema:description "Erhebungsmethode, bei der die Bewirtschafterin oder der Bewirtschafter selbst Angaben zur Einhaltung von Anforderungen macht, die von einer Kontrollstelle geprüft werden können."@de .
+    schema:alternateName "Selbstcheckliste"@de ;
+    schema:description "Schriftliche Bestätigung der Bewirtschafterin oder des Bewirtschafters, bestimmte Anforderungen einzuhalten, auf die sich eine Kontrolle stützen kann, zum Beispiel zu den sozialen Anforderungen oder zu baulichen Änderungen seit der letzten Kontrolle."@de ;
+    skos:scopeNote "Selbstdeklarationen werden vor allem von Label-Organisationen verwendet; die Rechtsgrundlagen nennen sie nicht als Kontrollmethode. Aufzeichnungen wie der Feldkalender oder das Auslaufjournal werden bei einer Kontrolle geprüft; sie sind keine Selbstdeklaration. Im Lebensmittelrecht bezeichnet «Selbstkontrolle» etwas anderes, nämlich die Pflicht der Betriebe, selbst für die Einhaltung der Anforderungen zu sorgen (Art. 26 LMG)."@de ;
+    schema:citation "Bio Suisse Richtlinien 2026", "IP-SUISSE Richtlinien Gesamtbetrieb" ;
+    skos:related term:kontrollmethode, term:nachweis .
 
 term:nachweis a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
@@ -741,30 +813,34 @@ term:kontrollbericht a skos:Concept ;
     skos:broader term:nachweis ;
     schema:name "Kontrollbericht"@de ;
     schema:alternateName "Kontrollprotokoll"@de ;
-    schema:description "Dokument, das die Kontrollergebnisse und festgestellten Mängel einer Kontrolle für die Bewirtschafterin oder den Bewirtschafter und die Auftraggeberin zusammenfasst."@de ;
-    skos:scopeNote "Heute legen Bewirtschafterinnen und Bewirtschafter Kontrollberichte auf Papier oder als PDF vor, damit Label-Organisationen öffentlich-rechtliche Kontrollen berücksichtigen können. Strukturierte Kontrolldaten sollen dies ersetzen."@de .
+    schema:description "Dokument, das die Kontrollergebnisse, die festgestellten Mängel und die angeordneten Massnahmen einer Kontrolle für die Bewirtschafterin oder den Bewirtschafter zusammenfasst."@de ;
+    skos:scopeNote "Heute legen Bewirtschafterinnen und Bewirtschafter Kontrollberichte auf Papier oder als PDF vor, damit Label-Organisationen öffentlich-rechtliche Kontrollen berücksichtigen können. Strukturierte Kontrolldaten sollen dies ersetzen. Im Veterinärbereich erhält die Tierhalterin oder der Tierhalter den Kontrollbericht vor Ort oder innerhalb von 14 Arbeitstagen und kann dazu Stellung nehmen."@de ;
+    schema:citation "BLV, Technische Weisungen über die amtlichen Kontrollen in der Primärproduktion in Tierhaltungen, Ziff. 34" .
 
 term:kontrollstatus a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:kontrolle ;
     schema:name "Status der Kontrolle"@de ;
     schema:alternateName "Kontrollstatus"@de ;
-    schema:description "Bearbeitungsstand einer Kontrolle von der Erfassung der Ergebnisse über die Freigabe und die Massnahmen bis zu einem allfälligen Rekurs."@de ;
-    skos:scopeNote "Die Acontrol-Datenprodukte unterscheiden die Status «Ergebnisse freigegeben», «Massnahmen in Arbeit», «Massnahmen erfasst», «Entscheide freigegeben» und «Rekurs»."@de .
+    schema:description "Bearbeitungsstand einer Kontrolle von der Planung über die Erfassung und Freigabe der Ergebnisse und die Massnahmen bis zur Freigabe der Entscheide."@de ;
+    skos:scopeNote "Acontrol verlangt mindestens die Status «Ergebnisse freigegeben», «Rekurs» und «Entscheide freigegeben»; freiwillig sind «Geplant», «Ergebnisse in Arbeit», «Ergebnisse erfasst», «Ergebnisse abgeschlossen», «Massnahmen in Arbeit», «Massnahmen erfasst», «Abgebrochen» und «Eingestellt»."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/733/de#annex_2>, "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, Tabellen 3 und 4" .
 
 term:kontrolldaten a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:topConceptOf eCH-0264:glossary ;
     schema:name "Kontrolldaten"@de ;
-    schema:description "Daten, die bei der Planung, Durchführung und Auswertung von Kontrollen entstehen, nämlich Kontrollgrunddaten, Kontrollergebnisse, Mängel und Massnahmen."@de ;
+    schema:description "Daten, die bei der Planung, Durchführung und Auswertung von Kontrollen entstehen, nämlich Kontrollgrunddaten, Kontrollergebnisse sowie Informationen zu Massnahmen und Strafverfahren."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/733/de#annex_2> ;
     skos:related term:acontrol .
 
 term:kontrollgrunddaten a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:kontrolldaten ;
     schema:name "Kontrollgrunddaten"@de ;
-    schema:description "Kontrolldaten, die eine Kontrolle beschreiben, ohne deren Ergebnisse zu enthalten, zum Beispiel der Identifikator des Kontrollobjekts, das Kontrolldatum, die Kontrollstelle und der Kontrollgrund."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/733/de> .
+    schema:description "Kontrolldaten, die eine Kontrolle definieren und beschreiben, nämlich die Identifikation des Kontrollobjekts, der Kontrollinhalt, das Kontrolldatum, die Kontrollstelle, der Kontrollgrund, die Kontrollart und der Kontrollstatus."@de ;
+    skos:scopeNote "In Acontrol wird eine Kontrolle über Kontrolldatum, Kontrollinhalt, Kontrollobjekt und einen technischen Schlüssel identifiziert."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/733/de#annex_2>, "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, Anhang 2 Ziff. 1" .
 
 # ==============================================================================
 # DEFECTS, MEASURES AND CERTIFICATION
@@ -773,29 +849,50 @@ term:kontrollgrunddaten a skos:Concept ;
 term:mangel a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:topConceptOf eCH-0264:glossary ;
+    skos:broader term:kontrollergebnis ;
     schema:name "Mangel"@de,
         "Manquement"@fr,
         "Lacuna"@it ;
-    schema:alternateName "Beanstandung"@de, "Abweichung"@de, "Nichtkonformität"@de ;
-    schema:description "Bei einer Kontrolle festgestellte Nichteinhaltung einer oder mehrerer Anforderungen eines Kontrollpunkts."@de ;
-    skos:scopeNote "Ein Mangel beschreibt den festgestellten Sachverhalt. Wie schwer ein Mangel wiegt und welche Massnahme folgt, beurteilt jede zuständige Organisation nach ihrem Regelwerk. Eine blosse Datenabweichung ist nicht automatisch ein Mangel."@de ;
-    skos:related term:kontrollergebnis, term:massnahme, term:moeglicher-mangel .
+    schema:alternateName "Abweichung"@de, "Nichtkonformität"@de ;
+    schema:description "Kontrollergebnis, das festhält, dass eine oder mehrere Anforderungen eines Kontrollpunkts nicht eingehalten sind."@de ;
+    skos:scopeNote "Ein Mangel beschreibt den festgestellten Sachverhalt. Wie schwer ein Mangel wiegt und welche Massnahme folgt, beurteilt jede zuständige Organisation nach ihrem Regelwerk. Ein Mangel im Toleranzbereich bleibt ein Mangel, führt aber nicht zu einer Kürzung. Eine blosse Datenabweichung ist nicht automatisch ein Mangel. Im Lebensmittelrecht spricht die Vollzugsbehörde bei Mängeln eine Beanstandung aus (Art. 33 LMG)."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/733/de#annex_2>, "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, Tabelle 10" ;
+    skos:related term:massnahme, term:moeglicher-mangel .
+
+term:schweregrad a skos:Concept ;
+    skos:inScheme eCH-0264:glossary ;
+    skos:broader term:mangel ;
+    schema:name "Schweregrad"@de ;
+    schema:description "Merkmal eines Mangels, das angibt, ob er geringfügig, wesentlich oder schwerwiegend ist."@de ;
+    skos:scopeNote "In Acontrol ist der Schweregrad in den Rubriken Hygiene in der tierischen Primärproduktion, Milchhygiene, Tierarzneimittel, Tiergesundheit, Tierverkehr und Tierschutz zwingend anzugeben."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/733/de#annex_2>, "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, Tabelle 5" .
+
+term:wiederholungsfall a skos:Concept ;
+    skos:inScheme eCH-0264:glossary ;
+    skos:broader term:mangel ;
+    schema:name "Wiederholungsfall"@de ;
+    schema:alternateName "Wiederholung"@de ;
+    schema:description "Mangel, der beim selben Kontrollpunkt bereits in einer Kontrolle für das gleiche Beitragsjahr oder für eines der drei vorangehenden Beitragsjahre bei derselben Bewirtschafterin oder demselben Bewirtschafter festgestellt wurde."@de ;
+    skos:scopeNote "Wiederholungsfälle erhöhen die Kürzungen der Direktzahlungen. Acontrol erfasst die Wiederholung als erstmaligen Verstoss, erste Wiederholung oder zweite und weitere Wiederholung."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/de#annex_8>, "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, Tabelle 5" .
 
 term:meldepflicht a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
-    skos:broader term:mangel ;
+    skos:topConceptOf eCH-0264:glossary ;
     schema:name "Meldepflicht bei Mängeln"@de ;
-    schema:description "Pflicht einer Kontrollperson oder Kontrollstelle, einen festgestellten Verstoss der zuständigen Vollzugsbehörde zu melden, auch wenn der Verstoss nicht Gegenstand ihres Kontrollauftrags war."@de ;
-    skos:scopeNote "Stellt eine Bio-Kontrollstelle bei einer öffentlich-rechtlichen Kontrolle einen Mangel fest, meldet sie ihn heute teilweise per E-Mail an die zuständigen Kantone, weil die Schnittstelle zu Acontrol nicht alle nötigen Angaben abbildet."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_7> .
+    schema:description "Pflicht einer Kontrollperson, einen offensichtlichen Verstoss, den sie bei einer Kontrolle feststellt, der zuständigen Vollzugsbehörde zu melden, auch wenn die Einhaltung der betreffenden Bestimmung nicht zu ihrem Kontrollauftrag gehört."@de ;
+    skos:scopeNote "Die Pflicht gilt für Verstösse gegen die Verordnungen nach Artikel 1 Absatz 2 VKKL und Artikel 10 Absatz 1 MNKPV. Für Zertifizierungsstellen nach der Bio-Verordnung gilt zusätzlich Artikel 30e Bio-Verordnung. Kantonsspezifische Mängel, die eine Bio-Kontrollstelle feststellt, meldet sie heute teilweise per E-Mail an die Kantone, weil Acontrol sie nicht abbildet."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_7>, <https://www.fedlex.admin.ch/eli/cc/2020/459/de#art_15>, "AG Kontrolldaten, Sitzung vom 29.09.2026" ;
+    skos:related term:mangel, term:kontrollperson .
 
 term:massnahme a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:topConceptOf eCH-0264:glossary ;
     schema:name "Massnahme"@de ;
-    schema:alternateName "Sanktion"@de ;
+    schema:alternateName "Verwaltungsmassnahme"@de ;
     schema:description "Folge, die eine zuständige Organisation aufgrund eines oder mehrerer Mängel anordnet, zum Beispiel eine Kürzung von Direktzahlungen, eine Verwarnung, eine Auflage zur Mängelbehebung, eine Nachkontrolle oder eine Label-Sanktion."@de ;
-    skos:scopeNote "Die Acontrol-Datenprodukte enthalten heute keine Massnahmen. Verfügungen mit Sanktionen können besonders schützenswerte Personendaten sein und erfordern deshalb beim Austausch besonderen Schutz."@de ;
+    skos:scopeNote "Acontrol enthält Verwaltungsmassnahmen, Kürzungen und Rückforderungen sowie eingeleitete Strafverfahren. Diese Daten dürfen Dritten und für privatrechtliche Kontrollen nicht zugänglich gemacht werden (Art. 27 Abs. 5 und 9 ISLV). Massnahmen mit Strafcharakter heissen in der DZV Verwaltungssanktionen, bei Label-Organisationen Sanktionen. Verfügungen mit Sanktionen können besonders schützenswerte Personendaten sein."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/733/de#art_6>, "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, Tabelle 7" ;
     skos:related term:mangel .
 
 term:kuerzung-direktzahlungen a skos:Concept ;
@@ -803,25 +900,27 @@ term:kuerzung-direktzahlungen a skos:Concept ;
     skos:broader term:massnahme ;
     schema:name "Kürzung von Direktzahlungen"@de ;
     schema:alternateName "DZ-Kürzung"@de ;
-    schema:description "Öffentlich-rechtliche Massnahme, bei der die Direktzahlungen eines Betriebs aufgrund von Mängeln nach den Bestimmungen der Direktzahlungsverordnung reduziert werden."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/de> .
+    schema:description "Verwaltungssanktion, mit der der Kanton die Direktzahlungen einer Bewirtschafterin oder eines Bewirtschafters wegen Mängeln nach Anhang 8 der Direktzahlungsverordnung reduziert."@de ;
+    skos:scopeNote "Gekürzt wird mit Pauschalbeträgen, Beträgen pro Einheit, Prozentsätzen oder über Punkte. Die Kürzung eines Beitrags kann höher sein als der Beitrag und wird dann bei anderen Beiträgen abgezogen, höchstens bis zu den gesamten Direktzahlungen des Beitragsjahres. Mängel im Toleranzbereich führen zu keiner Kürzung."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/de#art_105> .
 
 term:sanktionspunkte a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
-    skos:broader term:massnahme ;
+    skos:topConceptOf eCH-0264:glossary ;
     schema:name "Sanktionspunkte"@de ;
     schema:alternateName "Punkte"@de ;
-    schema:description "Masszahl, mit der ein Regelwerk die Schwere eines Mangels bewertet und deren Summe über Art und Umfang einer Massnahme entscheidet."@de ;
-    skos:scopeNote "Beispiel aus dem Material: Der ÖLN gilt erst ab 110 Sanktionspunkten als nicht mehr erfüllt. Diese Angabe ist gegen das geltende Regelwerk zu prüfen."@de ;
-    schema:citation "Use-Case beef control (Mutterkuh Schweiz), AG Kontrolldaten 2026" .
+    schema:description "Masszahl, mit der ein Regelwerk einen Mangel bewertet und aus deren Summe die Höhe einer Kürzung oder der Wegfall von Beiträgen berechnet wird."@de ;
+    skos:scopeNote "Die DZV spricht von Punkten. Sie bewertet Mängel beim ÖLN, beim Tierschutz, bei der biologischen Landwirtschaft und bei den Tierwohlbeiträgen mit Punkten (Anhang 8 DZV). Beim ÖLN wird aus der Summe der Punkte minus 10 Punkte eine Kürzung pro Hektare berechnet. Erreichen die Punkte aus Wiederholungsfällen beim ÖLN oder beim Tierschutz 110 oder mehr, werden im Beitragsjahr keine Direktzahlungen ausgerichtet. In Acontrol werden Kürzungen in Franken oder in Punkten erfasst."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/765/de#annex_8>, "Use-Case beef control (Mutterkuh Schweiz), AG Kontrolldaten 2026" ;
+    skos:related term:massnahme, term:kuerzung-direktzahlungen, term:wiederholungsfall .
 
 term:programmerfuellung a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:programm ;
     schema:name "Programmerfüllung"@de ;
     schema:description "Gesamtbeurteilung, ob ein Betrieb die Anforderungen eines Programms während eines Zeitraums erfüllt."@de ;
-    skos:scopeNote "Ein Programm kann auch dann erfüllt sein, wenn bei Kontrollen einzelne Mängel festgestellt wurden. Für viele Label-Organisationen genügt die Programmerfüllung, um auf eine eigene Kontrolle zu verzichten."@de ;
-    schema:citation "Use-Case beef control (Mutterkuh Schweiz), AG Kontrolldaten 2026" ;
+    skos:scopeNote "Ein Programm kann auch dann erfüllt sein, wenn bei Kontrollen einzelne Mängel festgestellt wurden; SwissGAP toleriert zum Beispiel bei nicht kritischen Anforderungen bis 5 Prozent nicht erfüllte Anforderungen. Für viele Label-Organisationen genügt die Programmerfüllung, um auf eine eigene Kontrolle zu verzichten."@de ;
+    schema:citation "Use-Case beef control (Mutterkuh Schweiz), AG Kontrolldaten 2026", "SwissGAP Sanktionsreglement Früchte, Gemüse und Kartoffeln 2026, Ziff. 4.1" ;
     skos:related term:programmteilnahme, term:zertifikat .
 
 term:zertifizierung a skos:Concept ;
@@ -829,6 +928,8 @@ term:zertifizierung a skos:Concept ;
     skos:topConceptOf eCH-0264:glossary ;
     schema:name "Zertifizierung"@de ;
     schema:description "Verfahren, in dem eine Zertifizierungsstelle auf Grundlage von Kontrollergebnissen bestätigt, dass ein Kontrollobjekt die Anforderungen eines Programms erfüllt."@de ;
+    skos:scopeNote "Bei Landwirtschaftsbetrieben sprechen manche Label-Organisationen von Anerkennung statt Zertifizierung, zum Beispiel SwissGAP."@de ;
+    schema:citation "Reglement der Agro-Marketing Suisse AMS zur Garantiemarke Suisse Garantie (AMS-Dachreglement), Anhang 1" ;
     skos:related term:zertifizierungsstelle .
 
 term:zertifikat a skos:Concept ;
@@ -837,15 +938,16 @@ term:zertifikat a skos:Concept ;
     schema:name "Zertifikat"@de ;
     schema:alternateName "Zertifizierungsbestätigung"@de ;
     schema:description "Bestätigung einer Zertifizierungsstelle, dass ein Kontrollobjekt die Anforderungen eines Programms während eines Gültigkeitszeitraums erfüllt."@de ;
-    skos:scopeNote "Heute müssen Bewirtschafterinnen und Bewirtschafter bei Labelkontrollen Zertifikate etwa zum ÖLN, zu BTS oder zu GMF aus ihren Unterlagen heraussuchen und vorlegen."@de .
+    skos:scopeNote "Heute müssen Bewirtschafterinnen und Bewirtschafter bei Labelkontrollen Nachweise etwa zur Teilnahme am ÖLN oder an Tierwohlprogrammen aus ihren Unterlagen heraussuchen und vorlegen."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/1997/2498_2498_2498/de#art_30_a_ter> .
 
 term:akkreditierung a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:topConceptOf eCH-0264:glossary ;
     schema:name "Akkreditierung"@de ;
-    schema:description "Formelle Anerkennung der fachlichen Kompetenz einer Kontroll- oder Zertifizierungsstelle, Kontrollen nach einer bestimmten Norm durchzuführen."@de ;
-    skos:scopeNote "Privatrechtliche Kontrollstellen, die öffentlich-rechtliche Kontrollen durchführen, müssen mit wenigen Ausnahmen nach der Norm SN EN ISO/IEC 17020 akkreditiert sein."@de ;
-    schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_7> ;
+    schema:description "Formelle Bestätigung durch die Schweizerische Akkreditierungsstelle (SAS), dass eine Kontroll- oder Zertifizierungsstelle die Anforderungen einer bestimmten Norm erfüllt und für einen festgelegten Geltungsbereich fachlich kompetent ist."@de ;
+    skos:scopeNote "Kontrollstellen werden nach SN EN ISO/IEC 17020, Zertifizierungsstellen nach ISO/IEC 17065 akkreditiert. Privatrechtliche Kontrollstellen müssen für öffentlich-rechtliche Kontrollen nach der VKKL akkreditiert sein; ausgenommen sind die Kontrolle der Flächendaten, der Einzelkulturbeiträge und einzelner Direktzahlungsarten (Art. 7 Abs. 2 VKKL). Für Kontrollen nach Artikel 10 MNKPV gilt die Akkreditierungspflicht ohne diese Ausnahmen (Art. 9 Abs. 2 MNKPV)."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2018/673/de#art_7>, <https://www.fedlex.admin.ch/eli/cc/2020/459/de#art_9> ;
     skos:related term:kontrollstelle .
 
 term:rechtsnatur a skos:Concept ;
@@ -888,18 +990,19 @@ term:rechtliche-interoperabilitaet a skos:Concept ;
 
 term:stammdaten a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
-    skos:broader term:kontrolldaten ;
+    skos:topConceptOf eCH-0264:glossary ;
     schema:name "Stammdaten"@de ;
     schema:alternateName "Masterdaten"@de, "Referenzdaten"@de ;
-    schema:description "Kontrolldaten, die über viele Kontrollen hinweg unverändert gelten und auf die Bewegungsdaten verweisen, zum Beispiel Kontrollpunkte, Kontrollrubriken, Kontrollstellen und Codelisten."@de ;
-    skos:related term:bewegungsdaten, term:codeliste .
+    schema:description "Daten, die über viele Kontrollen hinweg unverändert gelten und auf die Transaktionsdaten verweisen, zum Beispiel Kontrollpunkte, Kontrollrubriken, Kontrollstellen und Codelisten."@de ;
+    skos:related term:transaktionsdaten, term:codeliste .
 
-term:bewegungsdaten a skos:Concept ;
+term:transaktionsdaten a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:kontrolldaten ;
-    schema:name "Bewegungsdaten"@de ;
-    schema:alternateName "Transaktionsdaten"@de ;
-    schema:description "Kontrolldaten, die bei einer einzelnen Kontrolle entstehen, zum Beispiel Kontrollergebnisse, Mängel und Massnahmen."@de ;
+    schema:name "Transaktionsdaten"@de ;
+    schema:alternateName "Bewegungsdaten"@de ;
+    schema:description "Kontrolldaten, die bei einer einzelnen Kontrolle entstehen, zum Beispiel Kontrollgrunddaten, Kontrollergebnisse und Massnahmen."@de ;
+    skos:scopeNote "Begriff aus dem Datenmanagement für Daten zu einzelnen Vorgängen, im Unterschied zu Stammdaten. Das Datenmodell von eCH-0264 unterscheidet damit Kontrollen und ihre Ergebnisse von den Kontrollpunkten und Regelwerken, auf die sie verweisen."@de ;
     skos:related term:stammdaten .
 
 term:codeliste a skos:Concept ;
@@ -914,32 +1017,27 @@ term:acontrol a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:topConceptOf eCH-0264:glossary ;
     schema:name "Acontrol"@de ;
-    schema:description "Informationssystem des Bundes, in dem die Daten der öffentlich-rechtlichen Kontrollen in der landwirtschaftlichen Primärproduktion zusammengeführt werden."@de ;
-    skos:scopeNote "Acontrol wird gemeinsam von BLW und BLV genutzt, seit 2009 betrieben und ab 2028 durch eine Nachfolgelösung abgelöst. Die Kantone liefern die Kontrolldaten aus ihren Systemen gemäss XSD-Schema und Merkmalskatalog."@de ;
-    schema:citation <https://www.blw.admin.ch/de/anwendung-acontrol> ;
+    schema:alternateName "Informationssystem für Kontrolldaten"@de ;
+    schema:description "Informationssystem des BLW für die Planung, Erfassung und Verwaltung von Kontrollen nach dem Landwirtschaftsgesetz und für die Auswertung der Kontrollergebnisse."@de ;
+    skos:scopeNote "Acontrol enthält Kontrollgrunddaten, Kontrollergebnisse sowie Informationen zu Verwaltungsmassnahmen und Strafverfahren. Die Kantone erfassen die Daten direkt oder laden sie aus ihren Informationssystemen hoch; dafür gelten der Merkmalskatalog und das XML-Schema (XSD). Acontrol wird gemeinsam von BLW und BLV genutzt und tauscht Daten mit AGIS und mit den Informationssystemen des BLV aus. Es soll durch eine Nachfolgelösung abgelöst werden."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/1998/3033_3033_3033/de#art_165_d>, <https://www.fedlex.admin.ch/eli/cc/2013/733/de#art_6>, <https://www.blw.admin.ch/de/anwendung-acontrol> ;
     skos:related term:kais .
 
 term:merkmalskatalog a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:broader term:acontrol ;
     schema:name "Merkmalskatalog Acontrol"@de ;
-    schema:description "Technische Vorgabe, die zusammen mit dem XSD-Schema und der Masterliste der Kontrollpunkte die Merkmale und Wertebereiche für den Datenimport in Acontrol festlegt."@de ;
-    schema:citation <https://www.blw.admin.ch/de/anwendung-acontrol> .
-
-term:acmobile a skos:Concept ;
-    skos:inScheme eCH-0264:glossary ;
-    skos:broader term:acontrol ;
-    schema:name "ACmobile"@de ;
-    schema:description "Mobile Anwendung zur Erfassung von Kontrollergebnissen auf dem Tablet, deren Checklisten auf den Kontrollrubriken von Acontrol beruhen."@de ;
-    schema:citation <https://www.blw.admin.ch/de/anwendung-acmobile> .
+    schema:description "Vorgabe des BLW zur Schnittstelle von Acontrol, die zusammen mit dem XML-Schema (XSD) festlegt, wie Kontrolldaten aus kantonalen Informationssystemen in Acontrol hochzuladen sind."@de ;
+    schema:citation "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, zu Art. 24 Abs. 1 Bst. c", <https://www.blw.admin.ch/de/anwendung-acontrol> .
 
 term:agis a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
     skos:topConceptOf eCH-0264:glossary ;
     schema:name "Agrarpolitisches Informationssystem"@de ;
-    schema:alternateName "AGIS"@de ;
-    schema:description "Informationssystem des Bundes, in dem die Kantone die Struktur- und Direktzahlungsdaten der Betriebe, Personen, Flächen und Tiere zusammenführen."@de ;
-    skos:scopeNote "AGIS führt die Stammdaten, auf die Kontrolldaten mit Identifikatoren verweisen. Im Glossar von agridata.ch wird AGIS als «Fachsystem der Kantone» bezeichnet; AGIS ist jedoch ein System des Bundes, das Daten aus den kantonalen Systemen erhält."@de ;
+    schema:alternateName "AGIS"@de, "Informationssystem für Betriebs-, Struktur- und Beitragsdaten"@de ;
+    schema:description "Informationssystem des BLW für den Vollzug des Landwirtschaftsgesetzes, das die von den Kantonen beschafften Betriebs-, Struktur- und Direktzahlungsdaten enthält."@de ;
+    skos:scopeNote "Acontrol kann die Betriebs-, Struktur- und Anmeldedaten aus AGIS beziehen; die AGIS-Nummer ist einer von mehreren zulässigen Identifikatoren der kontrollierten Betriebseinheit. Im Glossar von agridata.ch wird AGIS als «Fachsystem der Kantone» bezeichnet; AGIS ist jedoch ein System des Bundes, das Daten aus den kantonalen Systemen erhält."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/1998/3033_3033_3033/de#art_165_c>, <https://www.fedlex.admin.ch/eli/cc/2013/733/de#art_2> ;
     skos:related term:kais, term:identifikator .
 
 term:kais a skos:Concept ;
@@ -947,7 +1045,9 @@ term:kais a skos:Concept ;
     skos:topConceptOf eCH-0264:glossary ;
     schema:name "Kantonales Agrarinformationssystem"@de ;
     schema:alternateName "KAIS"@de ;
-    schema:description "Informationssystem eines Kantons, in dem Betriebs- und Strukturdaten erfasst und Kontrollergebnisse an Acontrol übermittelt werden, zum Beispiel GELAN, Acorda oder LAWIS."@de ;
+    schema:description "Informationssystem eines Kantons, in dem Betriebs- und Strukturdaten erfasst und Kontrolldaten an Acontrol übermittelt werden."@de ;
+    skos:scopeNote "Beispiele sind GELAN, Acorda und LAWIS."@de ;
+    schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/733/de#art_7> ;
     skos:related term:agis, term:acontrol .
 
 term:agridata a skos:Concept ;
@@ -955,8 +1055,8 @@ term:agridata a skos:Concept ;
     skos:topConceptOf eCH-0264:glossary ;
     schema:name "agridata.ch"@de ;
     schema:description "Nationaler Datenübertragungsdienst für den sicheren und standardisierten Austausch landwirtschaftlicher Daten mit Einverständnis der Datenproduzentinnen und Datenproduzenten."@de ;
-    skos:scopeNote "Über agridata.ch sind Acontrol-Datenprodukte pro Kontrollbereich verfügbar. Sie umfassen Kontrollen aus dem laufenden und den drei vorangehenden Kalenderjahren beziehungsweise seit dem letzten Bewirtschafterwechsel."@de ;
-    schema:citation <https://agridata.ch> ;
+    skos:scopeNote "Über agridata.ch sind Acontrol-Datenprodukte pro Kontrollbereich verfügbar. Sie umfassen Kontrollen aus dem laufenden und den drei vorangehenden Kalenderjahren beziehungsweise seit dem letzten Bewirtschafterwechsel. Informationen zu Verwaltungsmassnahmen und Strafverfahren dürfen Dritten nicht zugänglich gemacht werden (Art. 27 Abs. 9 ISLV)."@de ;
+    schema:citation <https://agridata.ch>, <https://www.fedlex.admin.ch/eli/cc/2013/733/de#art_27> ;
     skos:related term:once-only .
 
 term:maf a skos:Concept ;
@@ -964,8 +1064,9 @@ term:maf a skos:Concept ;
     skos:broader term:agridata ;
     schema:name "Meine Agrardatenfreigabe"@de ;
     schema:alternateName "MAF"@de ;
-    schema:description "Vorgängersystem von agridata.ch für die Freigabe landwirtschaftlicher Daten an Dritte."@de ;
-    schema:citation "Glossar agridata.ch" .
+    schema:description "Anwendung, mit der zum Beispiel Label-Organisationen mit dem Einverständnis ihrer Mitglieder deren Kontrolldaten beziehen können."@de ;
+    skos:scopeNote "Gemäss Glossar agridata.ch ist MAF das Vorgängersystem von agridata.ch."@de ;
+    schema:citation "Weisungen und Erläuterungen zum Informationssystem für Kontrolldaten (Acontrol) vom 1. Januar 2026, zu Art. 27 Abs. 9", "Glossar agridata.ch" .
 
 term:datenprodukt a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
@@ -1000,7 +1101,7 @@ term:datenproduzent a skos:Concept ;
     schema:name "Datenproduzentin oder Datenproduzent"@de,
         "Producteur de données"@fr ;
     schema:alternateName "Datenproduzent"@de ;
-    schema:description "Bewirtschafterin, Bewirtschafter oder Betrieb, deren oder dessen Daten nur mit Einverständnis weitergegeben werden dürfen."@de ;
+    schema:description "Bewirtschafterin oder Bewirtschafter, Tierhalterin oder Tierhalter, deren oder dessen Daten nur mit ihrem oder seinem Einverständnis an Dritte weitergegeben werden dürfen."@de ;
     schema:citation "Glossar agridata.ch" .
 
 term:einverstaendnis a skos:Concept ;
@@ -1010,8 +1111,8 @@ term:einverstaendnis a skos:Concept ;
         "Accord"@fr ;
     schema:alternateName "Einwilligung"@de, "Datenfreigabe"@de ;
     schema:description "Zustimmung einer Datenproduzentin oder eines Datenproduzenten zur Weitergabe bestimmter Daten an eine Datenbezügerin."@de ;
-    skos:scopeNote "Ein Einverständnis hat den Status offen, zugestimmt, abgelehnt, zurückgezogen oder annulliert. Die Weitergabe von Kontrolldaten für privatrechtliche Kontrollen setzt ein Einverständnis voraus, das über agridata.ch oder im Vertrag mit einer Label-Organisation erteilt wird."@de ;
-    schema:citation "Glossar agridata.ch" .
+    skos:scopeNote "Ein Einverständnis hat den Status offen, zugestimmt, abgelehnt, zurückgezogen oder annulliert. Die Bekanntgabe von Kontrollergebnissen für privatrechtliche Kontrollen setzt das Einverständnis der Bewirtschafterin oder des Bewirtschafters voraus (Art. 27 Abs. 5 ISLV)."@de ;
+    schema:citation "Glossar agridata.ch", <https://www.fedlex.admin.ch/eli/cc/2013/733/de#art_27> .
 
 term:once-only a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
@@ -1020,15 +1121,6 @@ term:once-only a skos:Concept ;
     schema:description "Grundsatz, nach dem Daten nur einmal erfasst werden müssen und danach mehrfach genutzt werden können."@de ;
     skos:scopeNote "Für das Kontrollwesen bedeutet dies, dass eine Anforderung nur einmal kontrolliert werden muss und das Ergebnis von allen berechtigten Organisationen anerkannt werden kann."@de ;
     schema:citation "Glossar agridata.ch" .
-
-term:agricheck a skos:Concept ;
-    skos:inScheme eCH-0264:glossary ;
-    skos:topConceptOf eCH-0264:glossary ;
-    schema:name "Agricheck"@de ;
-    schema:description "Webanwendung des BLW, mit der Bewirtschafterinnen und Bewirtschafter die öffentlich-rechtlichen und privatrechtlichen Kontrollpunkte abfragen können."@de ;
-    skos:scopeNote "Agricheck setzt eine Massnahme des Aktionsplans Kontrollen auf Landwirtschaftsbetrieben um und übernimmt die hierarchische Gliederung der Kontrollpunkte aus Acontrol."@de ;
-    schema:citation <https://blw-ofag-ufag.github.io/agricheck/> ;
-    skos:related term:kontrollpunkt .
 
 term:aktionsplan-kontrollen a skos:Concept ;
     skos:inScheme eCH-0264:glossary ;
@@ -1057,20 +1149,22 @@ collection:akteure a skos:Collection ;
     skos:member term:organisation, term:bewirtschafter, term:bewirtschafterwechsel, term:kontrollstelle,
         term:zertifizierungsstelle, term:kontrollperson, term:qualifikation, term:amtliche-fachassistenz,
         term:kantonale-vollzugsbehoerde, term:kontrollkoordinationsstelle, term:label-organisation,
-        term:herausgeberin, term:blw, term:blv, term:bafu, term:akkreditierung, term:bg-lako .
+        term:herausgeberin, term:blw, term:blv, term:bafu, term:akkreditierung, term:bg-lako,
+        term:tierhalter .
 
 collection:kontrollobjekte a skos:Collection ;
     schema:name "Kontrollobjekte und Identifikatoren"@de ;
     schema:description "Einheiten, auf die sich Kontrollen beziehen, und die Identifikatoren, mit denen sie bezeichnet werden."@de ;
     skos:member term:kontrollobjekt, term:betrieb, term:soemmerungsbetrieb, term:produktionsstaette,
         term:tierhaltung, term:teilbetrieb, term:kontrolleinheit, term:identifikator, term:uid,
-        term:bur-nummer, term:kt-id-b, term:kt-id-p, term:agis-id-b, term:agis-id-p, term:tvd-nummer .
+        term:bur-nummer, term:kt-id-b, term:kt-id-p, term:tvd-nummer,
+        term:betriebsgemeinschaft, term:gemeinschaftsweidebetrieb .
 
 collection:grundlagen a skos:Collection ;
     schema:name "Regelwerke, Programme und Anforderungen"@de ;
     schema:description "Rechtliche und privatrechtliche Grundlagen, aus denen sich die Anforderungen an die Betriebe ergeben."@de ;
     skos:member term:regelwerk, term:richtlinie, term:anforderung, term:programm, term:direktzahlungsprogramm,
-        term:label-programm, term:oeln, term:bts, term:raus, term:gmf, term:bff, term:programmteilnahme,
+        term:label-programm, term:oeln, term:bff, term:programmteilnahme,
         term:vkkl, term:dzv, term:lbv, term:bio-verordnung, term:mnkpv, term:islv, term:rechtsnatur,
         term:aktionsplan-kontrollen .
 
@@ -1078,7 +1172,7 @@ collection:kontrollpunkte a skos:Collection ;
     schema:name "Kontrollpunkte"@de ;
     schema:description "Gliederung und Eigenschaften der Kontrollpunkte als Stammdaten des Kontrollwesens."@de ;
     skos:member term:kontrollbereich, term:kontrollrubrik, term:punktegruppe, term:kontrollpunkt,
-        term:fokuskontrollpunkt, term:sammel-kontrollpunkt, term:kantonaler-kontrollpunkt,
+        term:fokuskontrollpunkt, term:kantonaler-kontrollpunkt,
         term:moeglicher-mangel, term:gueltigkeitszeitraum, term:kontrollpunkt-entsprechung, term:herausgeberin .
 
 collection:kontrolle a skos:Collection ;
@@ -1086,24 +1180,26 @@ collection:kontrolle a skos:Collection ;
     schema:description "Durchführung von Kontrollen und Erfassung ihrer Ergebnisse."@de ;
     skos:member term:kontrolle, term:oeffentlich-rechtliche-kontrolle, term:privatrechtliche-kontrolle,
         term:grundkontrolle, term:risikobasierte-kontrolle, term:nachkontrolle, term:kontrollgrund,
-        term:kontrollart, term:buerokontrolle, term:vor-ort-kontrolle, term:unangemeldete-kontrolle,
+        term:kontrollart, term:verwaltungskontrolle, term:vor-ort-kontrolle, term:unangemeldete-kontrolle,
         term:kontrollumfang, term:kontrolldatum, term:kontrollperiode, term:kontrollkoordination,
         term:kontrollergebnis, term:nicht-zutreffend, term:nicht-kontrolliert, term:rubrikergebnis,
-        term:chuengeli-problem, term:erhebungsmethode, term:selbstdeklaration, term:nachweis,
-        term:kontrollbericht, term:kontrollstatus .
+        term:chuengeli-problem, term:kontrollmethode, term:selbstdeklaration, term:nachweis,
+        term:kontrollbericht, term:kontrollstatus,
+        term:verdachtskontrolle, term:zwischenkontrolle, term:angemeldete-kontrolle, term:probenahme-laboranalyse, term:kontrollinhalt .
 
 collection:vollzug a skos:Collection ;
     schema:name "Mängel, Massnahmen und Zertifizierung"@de ;
     schema:description "Folgen von Kontrollergebnissen im öffentlich-rechtlichen und im privatrechtlichen Bereich."@de ;
     skos:member term:mangel, term:meldepflicht, term:massnahme, term:kuerzung-direktzahlungen,
-        term:sanktionspunkte, term:programmerfuellung, term:zertifizierung, term:zertifikat .
+        term:sanktionspunkte, term:programmerfuellung, term:zertifizierung, term:zertifikat,
+        term:schweregrad, term:wiederholungsfall .
 
 collection:datenaustausch a skos:Collection ;
     schema:name "Datenaustausch und Systeme"@de ;
     schema:description "Begriffe rund um Kontrolldaten, deren Austausch und die beteiligten Informationssysteme."@de ;
-    skos:member term:kontrolldaten, term:kontrollgrunddaten, term:stammdaten, term:bewegungsdaten,
+    skos:member term:kontrolldaten, term:kontrollgrunddaten, term:stammdaten, term:transaktionsdaten,
         term:codeliste, term:interoperabilitaet, term:semantische-interoperabilitaet,
         term:technische-interoperabilitaet, term:rechtliche-interoperabilitaet, term:acontrol,
-        term:merkmalskatalog, term:acmobile, term:agis, term:kais, term:agridata, term:maf,
+        term:merkmalskatalog, term:agis, term:kais, term:agridata, term:maf,
         term:datenprodukt, term:datenanbieter, term:datenbezueger, term:datenproduzent,
-        term:einverstaendnis, term:once-only, term:agricheck .
+        term:einverstaendnis, term:once-only .
