@@ -278,7 +278,7 @@ term:uid a skos:Concept ;
         "Numero d'identificazione delle imprese"@it ;
     schema:alternateName "UID"@de, "IDE"@fr, "IDI"@it ;
     schema:description "Vom Bundesamt für Statistik zugewiesene, unveränderliche Nummer im Format CHE-123.456.789, die eine rechtliche Einheit (UID-Einheit) im UID-Register eindeutig identifiziert."@de ;
-    skos:scopeNote "UID-Einheiten sind unter anderem Rechtsträger im Handelsregister sowie alle Unternehmen und Personen, die der Landwirtschafts-, Tierseuchen-, Tierschutz- oder Lebensmittelgesetzgebung unterworfen sind. Die UID bezeichnet die rechtliche Einheit, die BUR-Nummer die lokale Einheit (Standort); eine rechtliche Einheit kann mehrere lokale Einheiten haben."@de ;
+    skos:scopeNote "UID-Einheiten sind unter anderem Rechtsträger im Handelsregister sowie alle Unternehmen und Personen, die der Landwirtschafts-, Tierseuchen-, Tierschutz- oder Lebensmittelgesetzgebung unterworfen sind. Die UID bezeichnet die rechtliche Einheit, die BUR-Nummer die örtliche Einheit; eine rechtliche Einheit kann mehrere örtliche Einheiten haben."@de ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2010/705/de#art_3>, <https://www.fedlex.admin.ch/eli/cc/2013/733/de#annex_1> ;
     skos:related term:bur-nummer .
 
@@ -289,8 +289,8 @@ term:bur-nummer a skos:Concept ;
         "No REE"@fr,
         "N RIS"@it ;
     schema:alternateName "Nummer im Betriebs- und Unternehmensregister"@de ;
-    schema:description "Identifikationsnummer einer lokalen Einheit (Standort) im Betriebs- und Unternehmensregister (BUR), zum Beispiel eines Betriebs, einer Produktionsstätte oder einer Tierhaltung."@de ;
-    skos:scopeNote "Jede lokale Einheit hat eine eigene BUR-Nummer."@de ;
+    schema:description "Identifikationsnummer einer örtlichen Einheit im Betriebs- und Unternehmensregister (BUR), zum Beispiel eines Betriebs, einer Produktionsstätte oder einer Tierhaltung."@de ;
+    skos:scopeNote "Jede örtliche Einheit hat eine eigene BUR-Nummer."@de ;
     schema:citation <https://www.fedlex.admin.ch/eli/cc/2013/733/de#annex_1>, "Glossar agridata.ch" ;
     skos:related term:uid, term:tvd-nummer .
 
