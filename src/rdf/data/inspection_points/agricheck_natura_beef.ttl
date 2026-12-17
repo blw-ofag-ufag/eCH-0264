@@ -3,8 +3,7 @@
 # ==============================================================================
 #
 # Inspection points of Mutterkuh Schweiz as published on Agricheck/LINDAS
-# (graph https://lindas.admin.ch/foag/inspections). Pilot scope: the 10 of 20
-# points that concern exercise, GMF, drinking water and feeding.
+# (graph https://lindas.admin.ch/foag/inspections), all 20 points.
 #
 # Several points check conditions that are already checked by the FOAG
 # (RAUS, GMF): they reuse those conditions instead of defining new ones. This

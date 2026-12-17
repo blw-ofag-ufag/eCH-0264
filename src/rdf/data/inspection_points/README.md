@@ -2,12 +2,22 @@
 
 This folder contains checklists (`eCH-0264:Checklist`) and their inspection points (`eCH-0264:InspectionPoint`):
 
-| File | Content | Maintained |
+| File | Content | Origin |
 |---|---|---|
-| `acontrol_NN_<topic>.ttl` | FOAG Acontrol master list 2026: one file per rubric family (first two digits of the rubric, e.g. `acontrol_03_tierschutz.ttl`). Each rubric is a checklist. | by hand |
-| `agricheck_natura_beef.ttl` | Natura-Beef checklist of Mutterkuh Schweiz on Agricheck | by hand |
+| `acontrol_NN_<topic>.ttl` | FOAG Acontrol master list 2026: one file per rubric family (first two digits of the rubric, e.g. `acontrol_03_tierschutz.ttl`). Each rubric is a checklist. 910 inspection points. | derived once from the master list 2026 (see [No repetition](#no-repetition)) |
+| `agricheck_bio_suisse.ttl` | Bio Suisse (Knospe), 193 inspection points | imported once from Agricheck/LINDAS |
+| `agricheck_ip_suisse.ttl` | IP-SUISSE, 529 inspection points | imported once from Agricheck/LINDAS |
+| `agricheck_natura_beef.ttl` | Natura-Beef / Natura-Veal of Mutterkuh Schweiz, 20 inspection points | imported once from Agricheck/LINDAS |
+| `agricheck_qm_schweizer_fleisch.ttl` | QM-Schweizer Fleisch, 69 inspection points | imported once from Agricheck/LINDAS |
+| `agricheck_suisse_garantie.ttl` | Suisse Garantie, 53 inspection points | imported once from Agricheck/LINDAS |
+| `agricheck_swissgap.ttl` | SwissGAP, 184 inspection points | imported once from Agricheck/LINDAS |
 
-All files are maintained by hand and tracked in git. Nothing in `src/` is written automatically. The Acontrol files were derived once from the master list 2026 by a script that is kept in the git history only (commit 53885d7). Links from inspection points to conditions (`eCH-0264:checks`) are added directly to the inspection points.
+All files are tracked in git and maintained by hand from now on; nothing in `src/` is written automatically. The one-off scripts that derived them are not part of the repository:
+
+- **Acontrol:** derived from the master list 2026; repeated points were merged as described below.
+- **Agricheck:** imported from the LINDAS graph `https://lindas.admin.ch/foag/inspections`. Agricheck groups become checklists (`schema:isPartOf`). IRIs are UUIDv5 values of `checklist/agricheck/<key>` and `inspection-point/agricheck/<key>`, so a new import yields the same IRIs. Deviations from Agricheck are noted in the file header (e.g. the swapped names of two IP-SUISSE groups, reported as blw-ofag-ufag/agricheck#67).
+
+Links from inspection points to conditions (`eCH-0264:checks`) are added by hand, directly to the inspection points.
 
 An inspection point does not define requirements itself. It checks one or more conditions (`eCH-0264:checks`), which are defined in `../conditions/`.
 
@@ -21,7 +31,7 @@ flowchart LR
 
 ## No repetition
 
-Source systems repeat inspection points for technical reasons. The Acontrol master list 2026 has 2896 points in 143 rubrics; most repetitions differ only in the animal category or the suggested sanction. Here they are recorded once, 919 inspection points in total:
+Source systems repeat inspection points for technical reasons. The Acontrol master list 2026 has 2896 points in 143 rubrics; most repetitions differ only in the animal category or the suggested sanction. Here they are recorded once, 910 inspection points in total:
 
 - Within a rubric family, points with the **same name** are one inspection point if **all their descriptions are nearly the same** (similarity of at least 0.85 between every pair) and contain **the same numbers**. Different thresholds, areas or ages are different requirements and stay separate.
 - If one description contains the others, it is used. Otherwise the descriptions were merged by hand, or kept apart when they differ in content after all.
