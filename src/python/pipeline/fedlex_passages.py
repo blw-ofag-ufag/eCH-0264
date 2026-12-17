@@ -11,6 +11,7 @@ build/cache/fedlex.
 Usage: python fedlex_passages.py --output build/rdf/00-integrated.ttl
 """
 import argparse
+import json
 import re
 import sys
 import urllib.parse
@@ -55,30 +56,52 @@ def sparql(query):
     return [[c.strip('"') for c in re.findall(r'"[^"]*"|[^,]+', row)] for row in rows]
 
 
-def manifestation_url(version, lang):
-    """URL of the XML file of a version, via jolux:isExemplifiedBy."""
-    rows = sparql(f"PREFIX jolux: <{JOLUX}> SELECT ?f WHERE {{ <{version}/{lang}/xml> jolux:isExemplifiedBy ?f }}")
-    return rows[0][0] if rows else None
+# The endpoint needs several seconds per query, so lookups are batched (one query for all acts) and
+# cached: XML files by version (immutable), short titles in a JSON file keyed by work.
+def xml_path(version, lang):
+    return CACHE / (version.split("/eli/cc/")[1].replace("/", "_") + f"_{lang}.xml")
 
 
-def short_titles(work):
-    """Abbreviation of an act per language (jolux:titleShort), e.g. DZV / OPD / OPD."""
-    rows = sparql(f"""PREFIX jolux: <{JOLUX}>
-SELECT ?lang ?t WHERE {{ <{work}> jolux:isRealizedBy ?e . ?e jolux:titleShort ?t ; jolux:language ?l .
+def fetch_xml(versions):
+    """Downloads the XML files of all versions and languages that are not cached yet. One SPARQL query
+    finds their URLs (jolux:isExemplifiedBy)."""
+    missing = [(v, lang) for v in versions for lang in LANGS if not xml_path(v, lang).exists()]
+    if not missing:
+        return
+    values = " ".join(f"<{v}/{lang}/xml>" for v, lang in missing)
+    rows = sparql(f"PREFIX jolux: <{JOLUX}> SELECT ?m ?f WHERE {{ VALUES ?m {{ {values} }} ?m jolux:isExemplifiedBy ?f }}")
+    urls = {m: f for m, f in rows}
+    CACHE.mkdir(parents=True, exist_ok=True)
+    for v, lang in missing:
+        url = urls.get(f"{v}/{lang}/xml")
+        if url:
+            xml_path(v, lang).write_bytes(urllib.request.urlopen(url, timeout=180).read())
+
+
+def short_titles(works):
+    """Abbreviation of each act per language (jolux:titleShort), e.g. DZV / OPD / OPD: {work: {lang: title}}."""
+    path = CACHE / "short_titles.json"
+    cached = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    missing = [w for w in works if w not in cached]
+    if missing:
+        values = " ".join(f"<{w}>" for w in missing)
+        rows = sparql(f"""PREFIX jolux: <{JOLUX}>
+SELECT ?w ?lang ?t WHERE {{ VALUES ?w {{ {values} }} ?w jolux:isRealizedBy ?e . ?e jolux:titleShort ?t ; jolux:language ?l .
   BIND(LCASE(REPLACE(STR(?l), "^.*/", "")) AS ?lang) }}""")
-    codes = {"deu": "de", "fra": "fr", "ita": "it"}
-    return {codes.get(lang, lang): title for lang, title in rows if title}
+        codes = {"deu": "de", "fra": "fr", "ita": "it"}
+        for w in missing:
+            cached[w] = {}
+        for w, lang, title in rows:
+            if title:
+                cached[w][codes.get(lang, lang)] = title
+        CACHE.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(cached, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    return {w: cached[w] for w in works}
 
 
 def load_xml(version, lang):
-    path = CACHE / (version.split("/eli/cc/")[1].replace("/", "_") + f"_{lang}.xml")
-    if not path.exists():
-        url = manifestation_url(version, lang)
-        if not url:
-            return None
-        CACHE.mkdir(parents=True, exist_ok=True)
-        path.write_bytes(urllib.request.urlopen(url, timeout=180).read())
-    return ET.parse(path).getroot()
+    path = xml_path(version, lang)
+    return ET.parse(path).getroot() if path.exists() else None
 
 
 # ------------------------------------------------------------------ text
@@ -421,11 +444,13 @@ def main():
     documents = Graph().parse(DOCUMENTS, format="turtle")
     versions = sorted(str(s) for s in documents.subjects(RDF.type, SCHEMA.Legislation)
                       if re.search(r"/eli/cc/.+/\d{8}$", str(s)))
+    fetch_xml(versions)
+    all_titles = short_titles(sorted({v.rsplit("/", 1)[0] for v in versions}))
     abbreviations = {}
     for version in versions:
         work = version.rsplit("/", 1)[0]
         if work not in abbreviations:
-            titles = short_titles(work)
+            titles = all_titles[work]
             own = str(documents.value(URIRef(version), SCHEMA.alternateName) or "")
             sr = str(documents.value(URIRef(version), SCHEMA.legislationIdentifier) or "")
             fallback = titles.get("de") or own or f"SR {sr}"

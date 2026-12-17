@@ -37,6 +37,9 @@ NOT_NORMATIVE = {
     "25680cbf-80c4-5829-ba3b-6fb9ee0dcd49": "BLW, Weisungen VKKL: coordination of inspections, lists of inspection points",
     "ee251b1d-5f21-5dea-8001-59b1173d37c0": "BLW/BLV, Kontrollhandbuch Hygiene pflanzliche Primärproduktion: inspection manual",
     "140b22c8-d256-5772-9cb1-fc7dc14d03b9": "BLV, Technische Weisungen amtliche Kontrollen Primärproduktion: inspection points",
+    # The animal welfare control manuals cite only TSchG, TSchV and Nutz-HaustierV as a whole. There is no
+    # delegation norm: Art. 32 para. 1 TSchG and Art. 209 para. 1 TSchV only empower the FSVO to issue technical
+    # ordinances (done with the Nutz-HaustierV); Art. 208 para. 1 TSchV is a supervisory power over the cantons.
     "e20b9756-deda-5cca-872e-87d1f7e4d90b": "BLV, Tierschutz-Kontrollhandbuch Schweine: inspection manual",
     "6cae1f1d-a2c7-5fe4-89c4-e3a35c5896de": "BLV, Tierschutz-Kontrollhandbuch Rinder: inspection manual",
     "39980db8-e6ff-5c75-b316-041f76ac9612": "SwissGAP, Übersicht über die Kontrollpunkte FGK: inspection points",
@@ -360,6 +363,39 @@ def sections(pages):
     return out
 
 
+CHECKLIST_INDEX = re.compile(r"(?:^|(?<=[A-Z]))(\d{1,2})\.(\d{1,2})\.(\d{1,2})\s+(?:SGAP\s+)?", re.M)  # line start or after «F G K»
+CHECKLIST_NOISE = re.compile(
+    r"^(Krit\. Ja Nein|Bemerkungen|und Korrekturmassnahmen|Index Programme FGK.*|[Dd]okumente sowie Interpretationen|"
+    r"Stand:.*|(ÖLN\s+)?(SGA\s+)?(\+\+|\+-|\+)?\s*(F\s*)?(G\s*)?(K\s*)?|Kontrolleur:?)$")
+
+
+def checklist_sections(path):
+    """Fallback for checklists whose item numbers («1.4.4») are set in a small font and whose items run
+    bottom-up in the text stream (SwissGAP/Suisse Garantie). Reads the plain text, cuts it at the
+    three-level numbers and sorts the items by number. «1.4.0» and «1.0.0» are headings and get the
+    keys «1.4» and «1». Returns [] if fewer than 20 items are found."""
+    items = {}
+    for n, page in enumerate(pypdf.PdfReader(path).pages, 1):
+        text = page.extract_text() or ""
+        hits = list(CHECKLIST_INDEX.finditer(text))
+        for k, hit in enumerate(hits):
+            end = hits[k + 1].start() if k + 1 < len(hits) else len(text)
+            lines = [l.strip() for l in text[hit.end():end].splitlines()]
+            lines = [l for l in lines if l and not CHECKLIST_NOISE.match(l)]
+            numbers = [int(g) for g in hit.groups()]
+            while numbers and numbers[-1] == 0:
+                numbers.pop()
+            key = ".".join(map(str, numbers))
+            if not key or key in items:
+                continue
+            heading = len(numbers) < 3
+            items[key] = {"key": key, "label": key, "head": " ".join(lines[0].split()) if heading and lines else "",
+                          "lines": lines[1:] if heading else lines, "page": n}
+    if len(items) < 20:
+        return []
+    return [items[k] for k in sorted(items, key=lambda k: [int(x) for x in k.split(".")])]
+
+
 def toc_sections(pages):
     """Fallback for documents without section numbers: split at the headings listed in the table of
     contents («Fruchtfolge  12»), found in the body in the same order. Returns [] if fewer than five match."""
@@ -449,6 +485,8 @@ def main():
             print(f"  {url}: {error}", file=sys.stderr)
             continue
         found = sections(pages)
+        if len(found) < 5:                              # small-font item numbers of checklists
+            found = checklist_sections(CACHE / (str(document).rsplit("/", 1)[1] + ".pdf")) or found
         toc = toc_sections(pages)
         if len(found) < 5 or len(toc) > 2 * len(found):  # no usable numbering: table of contents, else pages
             found = toc or (found if len(found) >= 5 else page_sections(pages))
