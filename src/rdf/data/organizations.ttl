@@ -332,3 +332,33 @@ organization:9ba36ead-7207-56da-8a8f-e7b7e3f093df a schema:Organization ;
         schema:addressCountry "CH"
     ] ;
     schema:url <https://www.swissfruit.ch/> .
+
+organization:139a618b-d246-5235-b893-b62cfeb45ba7 a schema:Organization ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "UID" ;
+        schema:value "CHE-108.028.126"
+    ] ;
+    schema:legalName "Verband Schweizer Gemüseproduzenten VSGP"@de ;
+    schema:name "Verband Schweizer Gemüseproduzenten"@de ;
+    schema:alternateName "VSGP"@de ;
+    schema:address [
+        a schema:PostalAddress ;
+        schema:streetAddress "Belpstrasse 26" ;
+        schema:postalCode "3007" ;
+        schema:addressLocality "Bern" ;
+        schema:addressCountry "CH"
+    ] ;
+    schema:url <https://www.gemuese.ch/> .
+
+organization:6d778c35-c729-59b2-a88f-2c7a4f1b1364 a schema:Organization ;
+    schema:name "Koordinationsgruppe Integrierte Produktion"@de ;
+    schema:alternateName "KIP"@de ;
+    schema:address [
+        a schema:PostalAddress ;
+        schema:streetAddress "c/o AGRIDEA, Eschikon 28" ;
+        schema:postalCode "8315" ;
+        schema:addressLocality "Lindau" ;
+        schema:addressCountry "CH"
+    ] ;
+    schema:url <https://themes.agripedia.ch/koordinationsgruppe-integrierte-produktion-kip/> .
