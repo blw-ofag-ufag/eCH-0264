@@ -7,17 +7,6 @@
 # in Acontrol, the label organisations whose inspection points are published on
 # Agricheck/LINDAS (area «Labels»), and further providers of the programs in
 # programs.ttl.
-#
-# Identity: every organisation has a UID (enterprise identification number,
-# UIDG SR 431.03). The UID register of the FSO (https://www.uid.admin.ch) is the
-# single source of truth for name, address and legal form; the data are taken
-# from there (as of 10.11.2026; further providers: as of 3.12.2026).
-# Multilingual names, short names and references to other registers are added.
-#
-# IRI: https://agriculture.ld.admin.ch/inspections/organization/{uuid}
-# The UUID is a UUIDv5 (namespace URL) of
-# "https://agriculture.ld.admin.ch/inspections/organization/{UID}", so it can be
-# reproduced from the UID without the UID being part of the IRI.
 
 @prefix organization:    <https://agriculture.ld.admin.ch/inspections/organization/> .
 @prefix org:             <https://register.ld.admin.ch/opendataswiss/org/> .
