@@ -7,17 +7,6 @@
 # in Acontrol, the label organisations whose inspection points are published on
 # Agricheck/LINDAS (area «Labels»), and further providers of the programs in
 # programs.ttl.
-#
-# Identity: every organisation has a UID (enterprise identification number,
-# UIDG SR 431.03). The UID register of the FSO (https://www.uid.admin.ch) is the
-# single source of truth for name, address and legal form; the data are taken
-# from there (as of 10.11.2026; further providers: as of 3.12.2026).
-# Multilingual names, short names and references to other registers are added.
-#
-# IRI: https://agriculture.ld.admin.ch/inspections/organization/{uuid}
-# The UUID is a UUIDv5 (namespace URL) of
-# "https://agriculture.ld.admin.ch/inspections/organization/{UID}", so it can be
-# reproduced from the UID without the UID being part of the IRI.
 
 @prefix organization:    <https://agriculture.ld.admin.ch/inspections/organization/> .
 @prefix org:             <https://register.ld.admin.ch/opendataswiss/org/> .
@@ -314,3 +303,51 @@ organization:dcd85e69-aee6-50b1-bf60-a0a53279ba9a a schema:Organization ;
         schema:addressCountry "CH"
     ] ;
     schema:url <https://www.urdinkel.ch/> .
+
+organization:9ba36ead-7207-56da-8a8f-e7b7e3f093df a schema:Organization ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "UID" ;
+        schema:value "CHE-105.971.331"
+    ] ;
+    schema:legalName "Schweizer Obstverband"@de ;
+    schema:name "Schweizer Obstverband"@de ;
+    schema:alternateName "SOV"@de ;
+    schema:address [
+        a schema:PostalAddress ;
+        schema:streetAddress "Baarerstrasse 88" ;
+        schema:postalCode "6300" ;
+        schema:addressLocality "Zug" ;
+        schema:addressCountry "CH"
+    ] ;
+    schema:url <https://www.swissfruit.ch/> .
+
+organization:139a618b-d246-5235-b893-b62cfeb45ba7 a schema:Organization ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "UID" ;
+        schema:value "CHE-108.028.126"
+    ] ;
+    schema:legalName "Verband Schweizer Gemüseproduzenten VSGP"@de ;
+    schema:name "Verband Schweizer Gemüseproduzenten"@de ;
+    schema:alternateName "VSGP"@de ;
+    schema:address [
+        a schema:PostalAddress ;
+        schema:streetAddress "Belpstrasse 26" ;
+        schema:postalCode "3007" ;
+        schema:addressLocality "Bern" ;
+        schema:addressCountry "CH"
+    ] ;
+    schema:url <https://www.gemuese.ch/> .
+
+organization:6d778c35-c729-59b2-a88f-2c7a4f1b1364 a schema:Organization ;
+    schema:name "Koordinationsgruppe Integrierte Produktion"@de ;
+    schema:alternateName "KIP"@de ;
+    schema:address [
+        a schema:PostalAddress ;
+        schema:streetAddress "c/o AGRIDEA, Eschikon 28" ;
+        schema:postalCode "8315" ;
+        schema:addressLocality "Lindau" ;
+        schema:addressCountry "CH"
+    ] ;
+    schema:url <https://themes.agripedia.ch/koordinationsgruppe-integrierte-produktion-kip/> .

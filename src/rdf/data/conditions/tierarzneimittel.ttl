@@ -1,0 +1,443 @@
+# ==============================================================================
+# CONDITIONS: TIERARZNEIMITTEL
+# ==============================================================================
+#
+# Conditions from the veterinary medicines legislation: TAMV (due diligence of livestock keepers,
+# records, TAM agreement, medicated feed, retail in zoo and beekeeping shops), HMG (authorisation,
+# retail permit, mail order, wholesale, pharmacovigilance, advertising), AMBV (import by individuals,
+# definition of wholesale) and AWV (advertising). They apply to everyone, hence no appliesTo.
+# Deliberately not recorded: duties of veterinarians that leave no trace on the farm or shop (import
+# notifications, IS ABV reporting, FTVT training), rules for authorities, data fields of the checklists.
+# Anhang 1 Ziff. 3 and 4 TAMV have no text in the passage data; the conditions citing them follow the
+# official text (contract of at least one year, emergency service, three-year retention).
+
+@prefix condition:       <https://agriculture.ld.admin.ch/inspections/condition/> .
+@prefix passage:         <https://agriculture.ld.admin.ch/inspections/passage/> .
+@prefix program:         <https://agriculture.ld.admin.ch/inspections/program/> .
+@prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
+@prefix prov:            <http://www.w3.org/ns/prov#> .
+@prefix schema:          <http://schema.org/> .
+
+condition:54bea9e1-0edf-5fbd-b4c8-3604ba1ca9f7 a eCH-0264:Condition ;
+    schema:name "Jede Anwendung eines buchführungspflichtigen Tierarzneimittels bei Nutztieren ist im Behandlungsjournal festgehalten."@de ;
+    schema:description "Buchführungspflichtig sind verschreibungspflichtige Tierarzneimittel (Abgabekategorien A und B, Impfstoffe), Tierarzneimittel mit Absetzfrist, umgewidmete Arzneimittel, nicht zulassungspflichtige Tierarzneimittel (Formula magistralis), von Tierärztinnen und Tierärzten eingeführte Arzneimittel sowie alle Arzneimittel für Bienen."@de ;
+    prov:wasDerivedFrom passage:a14b81d4-ff68-5e04-9921-338b9c981516 ,
+        passage:1214499b-96eb-5fcb-8599-94518ab2e91e ,
+        passage:a4ea7631-c340-58a7-8e72-9d2c220949bb ,
+        passage:48aa47d6-2669-5b9a-873d-215494fd0ad3 ,
+        passage:75662d7f-237f-5560-997a-3eea3c5c1589 ,
+        passage:ae675bb4-edc5-564f-91e0-ae8cb894a80d ,
+        passage:12f22053-4573-5aad-ac2b-2b711e5304ed ,
+        passage:6eebee72-7c62-5f89-91c5-88df99b36a3d ,
+        passage:0b8b0768-b1e4-5227-a7b8-1a5c8f7e7b45 ,
+        passage:8648d0fe-6fa4-56e3-aa5a-150e1d7728e1 ,
+        passage:593ae00f-125e-58d9-94b5-1a40a9c57824 ,
+        passage:5aae475a-654a-5d6c-aeb7-d83df0ea9d3c ,
+        passage:c60ebbaa-4a4e-5c0f-8208-fac059637483 ,
+        passage:692d8833-6e3e-558f-8805-3fa3d71250fd .
+
+condition:04ee52f3-4999-5da4-ae94-980fe24fde44 a eCH-0264:Condition ;
+    schema:name "Jeder Eintrag im Behandlungsjournal enthält das Datum der ersten und der letzten Anwendung, die Kennzeichnung der behandelten Tiere oder Tiergruppe, die Indikation, den Handelsnamen und die Menge des Tierarzneimittels, die Absetzfristen, die Daten der Freigabe der gewonnenen Lebensmittel und den Namen der Person, die das Tierarzneimittel verschrieben, abgegeben oder verabreicht hat."@de ;
+    prov:wasDerivedFrom passage:1214499b-96eb-5fcb-8599-94518ab2e91e ,
+        passage:3ab7f64a-ab51-5a82-8cd3-88e32de384f2 ,
+        passage:1b3cebe8-26b4-5d74-bfb3-6267d2eacfec ,
+        passage:1f878ca5-b6d8-5240-ae54-1899213b906c ,
+        passage:bfe8af47-ef66-56d6-8482-d441edc459b5 ,
+        passage:9798e890-bd28-5b9b-a95d-f62a3db19161 ,
+        passage:ae8aba93-0d17-5a96-8c37-0dd0c5b651a9 ,
+        passage:e34db535-466d-54d6-bf2a-ee6bf67706ec ,
+        passage:228848d0-91cc-5026-9356-60c9d1846eba .
+
+condition:828020d0-6148-58dc-a45d-a8841310e1d4 a eCH-0264:Condition ;
+    schema:name "Jeder Eingang eines buchführungspflichtigen Arzneimittels auf Vorrat und jede Rückgabe oder Vernichtung ist in einer Inventarliste mit Datum, Handelsname, Menge in Konfektionseinheiten und Bezugsquelle beziehungsweise zurücknehmender Person festgehalten."@de ;
+    schema:description "Buchführungspflichtig sind verschreibungspflichtige Tierarzneimittel (Abgabekategorien A und B, Impfstoffe), Tierarzneimittel mit Absetzfrist, umgewidmete Arzneimittel, nicht zulassungspflichtige Tierarzneimittel (Formula magistralis), von Tierärztinnen und Tierärzten eingeführte Arzneimittel sowie alle Arzneimittel für Bienen."@de ;
+    prov:wasDerivedFrom passage:14d44064-cc38-5b25-b95c-442a6f0711b6 ,
+        passage:2a8bce34-52b0-54db-952f-5f5b5afca1d5 ,
+        passage:5960e315-6f61-5cc8-bdf7-b51091202970 ,
+        passage:f41af68d-8f1a-5123-a751-2cf8ea72f548 ,
+        passage:c1038326-2664-5ec4-a103-a8f042059670 ,
+        passage:48aa47d6-2669-5b9a-873d-215494fd0ad3 ,
+        passage:75662d7f-237f-5560-997a-3eea3c5c1589 ,
+        passage:ae675bb4-edc5-564f-91e0-ae8cb894a80d ,
+        passage:12f22053-4573-5aad-ac2b-2b711e5304ed ,
+        passage:6eebee72-7c62-5f89-91c5-88df99b36a3d ,
+        passage:0b8b0768-b1e4-5227-a7b8-1a5c8f7e7b45 ,
+        passage:8648d0fe-6fa4-56e3-aa5a-150e1d7728e1 ,
+        passage:593ae00f-125e-58d9-94b5-1a40a9c57824 ,
+        passage:5aae475a-654a-5d6c-aeb7-d83df0ea9d3c ,
+        passage:c60ebbaa-4a4e-5c0f-8208-fac059637483 ,
+        passage:23067169-7341-5363-bc20-83a855c9a7c1 .
+
+condition:29c933de-9626-56d8-af4b-e41ef788777d a eCH-0264:Condition ;
+    schema:name "Das Behandlungsjournal und die Inventarliste sind während mindestens drei Jahren aufbewahrt."@de ;
+    schema:description "Bei einem laufenden Verfahren bis zu dessen Abschluss."@de ;
+    prov:wasDerivedFrom passage:cd451a9c-583c-5d25-a43b-e1f43e3183ce ,
+        passage:1214499b-96eb-5fcb-8599-94518ab2e91e ,
+        passage:14d44064-cc38-5b25-b95c-442a6f0711b6 ,
+        passage:23067169-7341-5363-bc20-83a855c9a7c1 ,
+        passage:692d8833-6e3e-558f-8805-3fa3d71250fd .
+
+condition:f8f7b86a-cdf1-5dcb-8966-571eac51cd5c a eCH-0264:Condition ;
+    schema:name "Die Tierarzneimittel auf dem Betrieb sind hygienisch einwandfrei, sicher und geordnet aufbewahrt."@de ;
+    schema:description "Sicher heisst insbesondere: für Unbefugte, Kinder und Tiere nicht zugänglich."@de ;
+    prov:wasDerivedFrom passage:1488f1f9-c6b4-5928-b342-430d27d57893 .
+
+condition:ed49b9cb-324c-5841-ae3c-061c40e2e7f5 a eCH-0264:Condition ;
+    schema:name "Die Arzneimittel sind nach den Lagerungsvorschriften der Arzneimittelinformation und gegebenenfalls der Anwendungsanweisung gelagert."@de ;
+    prov:wasDerivedFrom passage:1488f1f9-c6b4-5928-b342-430d27d57893 ,
+        passage:fd97fefb-6ed3-5c9f-a4df-2ddc86e9de94 .
+
+condition:62883623-16e0-5cec-ac02-23e31582cfd9 a eCH-0264:Condition ;
+    schema:name "Die schriftlichen Anwendungsanweisungen sind aufbewahrt, solange sich das betreffende Tierarzneimittel auf dem Betrieb befindet."@de ;
+    prov:wasDerivedFrom passage:1488f1f9-c6b4-5928-b342-430d27d57893 .
+
+condition:e74bf9c4-cc1b-5253-9928-9910deeb5273 a eCH-0264:Condition ;
+    schema:name "Die Tierarzneimittel werden nach den Anweisungen der verschreibenden oder abgebenden Person eingesetzt."@de ;
+    prov:wasDerivedFrom passage:7e9b969b-0f21-5430-be47-abcba8d98b54 .
+
+condition:663518f7-5469-53bd-8927-b02da3518a4d a eCH-0264:Condition ;
+    schema:name "Fleisch, Milch, Eier und Honig von behandelten Tieren werden erst nach Ablauf der Absetzfrist des eingesetzten Tierarzneimittels als Lebensmittel verwendet."@de ;
+    schema:description "Milch aus der Absetzfrist darf an Nutztiere derselben Tierhaltung verfüttert werden; dies ist wie ein Arzneimitteleinsatz zu dokumentieren."@de ;
+    prov:wasDerivedFrom passage:a6c058da-ded6-5643-bebb-0eb2fadc78cb ,
+        passage:692d8833-6e3e-558f-8805-3fa3d71250fd ,
+        passage:75c92525-ddce-5882-b279-31779c349070 .
+
+condition:b5f7cc0d-8802-512a-9179-7cba7f4b4e53 a eCH-0264:Condition ;
+    schema:name "Es werden keine Arzneimittel mit abgelaufenem Verfalldatum angewendet oder abgegeben."@de ;
+    prov:wasDerivedFrom passage:fd97fefb-6ed3-5c9f-a4df-2ddc86e9de94 ,
+        passage:dff94fdd-ac39-55fa-9906-907d0d2b108a .
+
+condition:4d551117-13d0-51b7-80e2-46ca647e1f1c a eCH-0264:Condition ;
+    schema:name "Verfallene Arzneimittel sind als solche gekennzeichnet und getrennt von den übrigen Arzneimitteln gelagert."@de ;
+    prov:wasDerivedFrom passage:1488f1f9-c6b4-5928-b342-430d27d57893 ,
+        passage:fd97fefb-6ed3-5c9f-a4df-2ddc86e9de94 .
+
+condition:390520c2-f604-5a21-a304-7197ca5eb2fe a eCH-0264:Condition ;
+    schema:name "Jede Einzelpackung eines buchführungspflichtigen Arzneimittels trägt neben der Originaletikette eine zusätzliche Etikette mit Name und Adresse der abgebenden Person, Praxis oder Apotheke, dem Abgabedatum und dem Namen der Tierhalterin oder des Tierhalters."@de ;
+    prov:wasDerivedFrom passage:22a2d2be-e5de-5401-ad27-8e84881cabe1 ,
+        passage:f2bdcf09-7e97-526b-ad30-d4676c7ef101 ,
+        passage:5cc1c2ad-fba6-5a6a-9210-6daf5fb9e9e5 ,
+        passage:db44d21e-6926-5d03-abac-e7ac4869372f ,
+        passage:48aa47d6-2669-5b9a-873d-215494fd0ad3 ,
+        passage:75662d7f-237f-5560-997a-3eea3c5c1589 ,
+        passage:ae675bb4-edc5-564f-91e0-ae8cb894a80d ,
+        passage:12f22053-4573-5aad-ac2b-2b711e5304ed ,
+        passage:6eebee72-7c62-5f89-91c5-88df99b36a3d ,
+        passage:0b8b0768-b1e4-5227-a7b8-1a5c8f7e7b45 .
+
+condition:9920f18d-2caf-59d4-87f3-cd60c5cbca99 a eCH-0264:Condition ;
+    schema:name "Für buchführungspflichtige Arzneimittel, die auf Vorrat abgegeben wurden, die während der Anwendungsdauer nicht aufgebraucht werden oder die einer Langzeitbehandlung dienen, liegt eine schriftliche Anwendungsanweisung vor, die dem Arzneimittel eindeutig zugeordnet ist."@de ;
+    schema:description "Die Anwendungsanweisung nennt das zu behandelnde Tier oder die Tiergruppe, die Indikation, die Applikation, die Dosierung und Dauer der Anwendung, die Absetzfristen und weitere Angaben wie Lagerungsvorschriften. Sie steht auf der zusätzlichen Etikette oder liegt separat vor."@de ;
+    prov:wasDerivedFrom passage:beaa561b-d47a-566b-941f-3a6b4d0398ec ,
+        passage:75665a10-3c88-56cf-a29c-63f6ff1daa29 ,
+        passage:2b351fb4-ec2d-5e3c-8533-f2b7ed8fac8d ,
+        passage:e35d0982-37fe-5b44-b7ab-2d1b8f8964a1 ,
+        passage:ca328f7f-8bfd-5d5e-9589-2f9c263959a5 ,
+        passage:08961280-6d51-5032-adbb-abf1556d508a ,
+        passage:385735aa-f388-5cdb-b924-c50197aa308e ,
+        passage:15c23bbb-c6b4-5345-bd9d-5d095e4db3f9 ,
+        passage:f8ef5b9c-7241-520f-9f32-e5c94695deeb .
+
+condition:30bc0176-a4e0-54db-94fe-f408ff242ecd a eCH-0264:Condition ;
+    schema:name "Es werden nur in der Schweiz zugelassene Arzneimittel angewendet, ausser tierärztlich verschriebene oder abgegebene umgewidmete, eingeführte oder nach Formula magistralis hergestellte Arzneimittel."@de ;
+    prov:wasDerivedFrom passage:ae824f3a-ef08-5393-b998-b17026462203 ,
+        passage:b976f356-eef7-5054-8d61-f1b09d28adca ,
+        passage:07a18729-0685-5c0b-a9a4-75985c9c52b7 ,
+        passage:04bfb85c-ef2c-5263-9a75-94c7360303bc ,
+        passage:810b71f5-68c5-50f5-857e-f0fc3952d9ed .
+
+condition:d4f5f096-696f-5ab9-9fc3-10d416a36edc a eCH-0264:Condition ;
+    schema:name "Es sind keine Arzneimittel für Nutztiere vorhanden, die von der Tierhalterin oder dem Tierhalter selbst aus dem Ausland eingeführt wurden."@de ;
+    schema:description "Nicht zugelassene Tierarzneimittel für Nutztiere dürfen nur von Tierärztinnen und Tierärzten mit Meldung an oder Bewilligung des BLV eingeführt werden; Arzneimittel für Bienen nur mit Bewilligung des BLV."@de ;
+    prov:wasDerivedFrom passage:22aaabc1-443b-5f2f-845b-40348c99573e ,
+        passage:ad2eeaee-2de3-5e57-a1a9-7f98b0c68443 ,
+        passage:04bfb85c-ef2c-5263-9a75-94c7360303bc ,
+        passage:58173f93-7cac-551c-9155-f7184090c611 ,
+        passage:13834334-4405-5f5c-aec0-1540ed149374 ,
+        passage:52a3bff8-b1dd-5f69-8e41-15e7f823b214 ,
+        passage:d9642b32-5ac6-541d-ab11-3006056085ef .
+
+condition:18bf8a62-34e3-57fc-a53c-24618f7c5772 a eCH-0264:Condition ;
+    schema:name "Umgewidmete Arzneimittel werden nur auf Verschreibung oder nach Abgabe durch eine Tierärztin oder einen Tierarzt angewendet."@de ;
+    schema:description "Reihenfolge der Umwidmung: Tierarzneimittel für die gleiche Tierart mit anderer Indikation, für eine andere Tierart, Humanarzneimittel, zuletzt Arzneimittel nach Formula magistralis."@de ;
+    prov:wasDerivedFrom passage:07a18729-0685-5c0b-a9a4-75985c9c52b7 ,
+        passage:3ab229c3-9545-5e7d-bbac-b3ca2f7850ce ,
+        passage:0f683852-a53b-5639-afad-4c91914b4d04 ,
+        passage:beb360d9-916a-56de-b10f-27ed1e15fb3f ,
+        passage:810b71f5-68c5-50f5-857e-f0fc3952d9ed .
+
+condition:a2eb5726-13da-57cf-93cc-330445f1a6f7 a eCH-0264:Condition ;
+    schema:name "Für Nutztiere umgewidmete Arzneimittel enthalten nur Wirkstoffe, für die eine zulässige Höchstkonzentration für Rückstände festgelegt oder nicht erforderlich ist, oder homöopathische und anthroposophische Wirkstoffe ab der Potenzierung D6."@de ;
+    schema:description "Ausnahmen für Equiden (Art. 12 Abs. 3 TAMV) sowie für Kameliden und Gehegewild (Art. 12 Abs. 5 TAMV) mit einer Absetzfrist von sechs Monaten."@de ;
+    prov:wasDerivedFrom passage:c2091fd2-bf19-5281-b696-5b1b4084635a ,
+        passage:ce6e2174-6ab7-5273-aa4a-071130f90c4a ,
+        passage:48d737b3-ed19-54a5-a243-7123d0b3b9cb ,
+        passage:ae4e8a66-b672-5eb0-a86f-a1027bf4f3fc .
+
+condition:21ef35e4-ec58-5d75-9587-ddbf0920f980 a eCH-0264:Condition ;
+    schema:name "Bei Tierarzneimitteln, die für eine andere Tierart zugelassen sind, und bei Humanarzneimitteln wird mindestens eine Absetzfrist von 7 Tagen für Milch, 10 Tagen für Eier, 28 Tagen für essbares Gewebe und 500 Tagen geteilt durch die mittlere Wassertemperatur in °C für Fische eingehalten."@de ;
+    schema:description "Keine Absetzfrist bei Wirkstoffen nach Anhang 2 TAMV; bei Wirkstoffen ohne erforderliche Höchstkonzentration und Anwendung in der gleichen zoologischen Klasse gilt die längste für diese Klasse festgelegte Absetzfrist. Eine von der Tierärztin oder dem Tierarzt verlängerte Absetzfrist geht vor."@de ;
+    prov:wasDerivedFrom passage:44b5e544-150c-506a-a401-1de95cdc21e2 ,
+        passage:6cca1f1d-59c1-5794-8f68-c964b7a44f7d ,
+        passage:dd84c312-82b9-5e90-af68-3c4383bd77a2 ,
+        passage:d17c5203-6b64-547f-8241-dab19afb44d4 ,
+        passage:90cf3aba-bc29-53fa-98b9-00eaddc39af9 ,
+        passage:c7886e10-6534-594a-b295-99d14f6c74f2 ,
+        passage:f4d24e23-49ba-582d-aa51-6e13b0b08c10 ,
+        passage:ab031eaa-3519-57e7-92d8-d969d1138184 .
+
+condition:270d2a53-02b9-5e9d-9b27-1a9d78ad834d a eCH-0264:Condition ;
+    schema:name "Bei Bienen und bei Insekten, die zur Lebensmittelgewinnung oder Futtermittelproduktion bestimmt sind, werden nur für sie zugelassene Tierarzneimittel und keine umgewidmeten Arzneimittel angewendet."@de ;
+    schema:description "Auch alle Mittel zur Bekämpfung der Varroamilbe sind als Tierarzneimittel für Bienen zugelassen."@de ;
+    prov:wasDerivedFrom passage:5223819d-9588-522b-abb1-6e43aec8bf6b .
+
+condition:05f72226-753e-5fe3-ae75-7a5e8666983f a eCH-0264:Condition ;
+    schema:name "Bei Bienen und bei Insekten, die zur Lebensmittelgewinnung oder Futtermittelproduktion bestimmt sind, werden keine Arzneimittel nach Formula magistralis oder andere nicht zulassungspflichtige Arzneimittel angewendet."@de ;
+    prov:wasDerivedFrom passage:05c1d368-425b-53c6-a16e-e1849e2add3d ,
+        passage:b976f356-eef7-5054-8d61-f1b09d28adca .
+
+condition:db21c6ef-3d94-5f5c-890c-caa2024d3f5a a eCH-0264:Condition ;
+    schema:name "Nutztieren werden keine Stilbene, Stilbenderivate, Thyreostatika, Zartmacher, Stoffe mit östrogener, androgener oder gestagener Wirkung oder Betaagonisten zur Förderung der Mastleistung und keine vom EDI verbotenen pharmakologisch wirksamen Stoffe verabreicht."@de ;
+    schema:description "Vom EDI verboten sind namentlich Aristolochia spp., Chloramphenicol, Chloroform, Chlorpromazin, Colchicin, Dapson, Dimetridazol, Metronidazol, Nitrofurane und Ronidazol. Hormonelle Stoffe sind zulässig, soweit bei der Zulassung eines Tierarzneimittels eine Ausnahme gewährt wurde."@de ;
+    prov:wasDerivedFrom passage:44867eb4-eb53-506d-9ce4-639104010b54 ,
+        passage:a610849a-61ef-5d87-acb1-212c18ef0e38 ,
+        passage:b2de0c97-c369-5cea-9989-fb78a2af8481 ,
+        passage:5d92bdad-f695-5cd8-bf40-d5c1f735ff45 ,
+        passage:df323ce1-f317-53ae-a3ab-a17e68abfcb2 ,
+        passage:78953f58-706e-58f4-ae17-0b34792cd459 ,
+        passage:245303f2-a456-5c6d-9a75-416a768ac6fb .
+
+condition:00410cd1-c5fb-5e37-98c3-35d5c26855c6 a eCH-0264:Condition ;
+    schema:name "Bei Nutztieren sind keine Arzneimittel vorhanden, die als Betäubungsmittel gelten, ausser für eine unmittelbar vorgesehene Distanzimmobilisation von Gehegewild oder freilebendem Wild."@de ;
+    prov:wasDerivedFrom passage:d66281b4-938c-5991-8b6d-383be7881fcb .
+
+condition:1015120c-9887-5a0e-979f-ef8f392ae732 a eCH-0264:Condition ;
+    schema:name "Auf Betrieben, die verschreibungspflichtige Tierarzneimittel ohne vorgängigen Bestandesbesuch oder auf Vorrat beziehen, liegt eine schriftliche TAM-Vereinbarung mit einer Tierärztin, einem Tierarzt oder einer Tierarztpraxis vor."@de ;
+    prov:wasDerivedFrom passage:31782dac-7ddf-5d57-8970-6b99544622de ,
+        passage:713e5ce4-3e7a-53f6-9e6d-84713401ead3 ,
+        passage:16cae209-f584-57aa-a3bd-1b48f01a0f5c ,
+        passage:e3703294-9687-5c77-a6e7-da872e6c6215 ,
+        passage:5aae475a-654a-5d6c-aeb7-d83df0ea9d3c ,
+        passage:523af548-a63e-5541-a567-3aa9fd705114 ,
+        passage:c60ebbaa-4a4e-5c0f-8208-fac059637483 ,
+        passage:36b459c8-b049-5d05-bbf6-d20d52a1fae6 .
+
+condition:ed2f1074-a5d6-55a1-a111-928bb072ed2e a eCH-0264:Condition ;
+    schema:name "Für jede Nutztierart besteht höchstens eine TAM-Vereinbarung."@de ;
+    prov:wasDerivedFrom passage:ac025daa-3a93-581d-939d-224af0b4e080 .
+
+condition:c5aca20a-1f17-5ff0-88a3-ff6fa7970ac0 a eCH-0264:Condition ;
+    schema:name "Die TAM-Vereinbarung ist mit einer fachtechnisch verantwortlichen Tierärztin, einem fachtechnisch verantwortlichen Tierarzt oder einer Tierarztpraxis abgeschlossen, in der mindestens eine solche Person tätig ist."@de ;
+    prov:wasDerivedFrom passage:eebb15db-817d-5b26-a069-360a65872fad ,
+        passage:fffddbd3-222e-548f-8d99-8783a783104d ,
+        passage:37014738-9ddd-59f8-9625-02767979e36a .
+
+condition:ece3425d-ce4f-5a5a-bd08-c95709921d85 a eCH-0264:Condition ;
+    schema:name "Die TAM-Vereinbarung ist für mindestens ein Jahr abgeschlossen."@de ;
+    prov:wasDerivedFrom passage:b919274b-fe54-5e89-80c6-d1bc66a2628e ,
+        passage:5686fdf9-2a4f-5405-ac63-d65e8592c5de .
+
+condition:1bb2a31a-fb61-5341-a92b-e4620eef3c5f a eCH-0264:Condition ;
+    schema:name "Die TAM-Vereinbarung legt die Anzahl der jährlichen Betriebsbesuche fest."@de ;
+    prov:wasDerivedFrom passage:713e5ce4-3e7a-53f6-9e6d-84713401ead3 ,
+        passage:b919274b-fe54-5e89-80c6-d1bc66a2628e ,
+        passage:2d991936-3125-5231-8141-74b2cadb20d4 ,
+        passage:5686fdf9-2a4f-5405-ac63-d65e8592c5de .
+
+condition:b9db88e7-828b-5c71-b4b1-31ed17beed88 a eCH-0264:Condition ;
+    schema:name "Die TAM-Vereinbarung gewährleistet einen lückenlosen tierärztlichen Notfalldienst."@de ;
+    prov:wasDerivedFrom passage:b919274b-fe54-5e89-80c6-d1bc66a2628e ,
+        passage:5686fdf9-2a4f-5405-ac63-d65e8592c5de .
+
+condition:7f2af540-7cf3-579c-b7eb-42ab69e74044 a eCH-0264:Condition ;
+    schema:name "Im Rahmen der TAM-Vereinbarung finden mindestens einmal pro Jahr Betriebsbesuche statt, bei Ferkelaufzucht ab 200, Mutterschweinen ab 50, Mastschweinen ab 100 und Kälbermast ab 25 Plätzen mindestens zweimal pro Jahr und bei Mastschweinen oder Mastkälbern mit Einstallprophylaxe mit Antibiotika und mehr als vier Einstallungen pro Jahr mindestens viermal pro Jahr."@de ;
+    schema:description "Bei Mastschweinen und Mastkälbern möglichst bei jeder Einstallung. Die kantonale Behörde kann zusätzliche Besuche vorschreiben."@de ;
+    prov:wasDerivedFrom passage:713e5ce4-3e7a-53f6-9e6d-84713401ead3 ,
+        passage:b919274b-fe54-5e89-80c6-d1bc66a2628e ,
+        passage:2d991936-3125-5231-8141-74b2cadb20d4 ,
+        passage:36b459c8-b049-5d05-bbf6-d20d52a1fae6 .
+
+condition:8c7952ea-fc63-5ed8-9555-c94c7906d5a3 a eCH-0264:Condition ;
+    schema:name "Über jeden Betriebsbesuch im Rahmen der TAM-Vereinbarung liegt ein Protokoll zur aktuellen Gesundheitssituation im Bestand, zu den seit dem letzten Besuch festgestellten Problemen, Behandlungen und Nachkontrollen, zu den Indikationen für Prophylaxe und Therapien sowie zu den Aufzeichnungen und der Ablage der Tierarzneimittel vor."@de ;
+    prov:wasDerivedFrom passage:56c68d33-314b-5b68-bd20-ec1bad76304a ,
+        passage:70937f20-398a-5c38-aa6b-86ffb7cb039a ,
+        passage:69b18dea-1767-5d6f-ae11-9ab2009dc79a ,
+        passage:efa5e97f-f628-519b-a8db-6f19728b1e20 ,
+        passage:eeaf7946-c0b9-5265-b40c-a7dff51f5a16 ,
+        passage:cd451a9c-583c-5d25-a43b-e1f43e3183ce .
+
+condition:e4629ddf-f4a4-5b5f-94fb-c9d65e55a6c1 a eCH-0264:Condition ;
+    schema:name "Die TAM-Vereinbarung und die Protokolle der Betriebsbesuche sind während mindestens drei Jahren aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:cd451a9c-583c-5d25-a43b-e1f43e3183ce ,
+        passage:b03433f4-049b-54e9-8a7a-5e6d7c30ff58 .
+
+condition:ef74a30b-7ceb-5af7-a408-fcd476cbd5d5 a eCH-0264:Condition ;
+    schema:name "Auf Betrieben ohne TAM-Vereinbarung sind Tierarzneimittel nur in der Menge vorhanden, die für die Behandlung und Nachbehandlung der von der aktuellen Indikation betroffenen Tiere notwendig ist."@de ;
+    prov:wasDerivedFrom passage:6713462d-d770-57f8-bc1b-6c38415a3239 .
+
+condition:e6abb48f-264b-539c-89b8-93b2e65cc213 a eCH-0264:Condition ;
+    schema:name "Die auf Vorrat bezogenen Tierarzneimittel entsprechen im Verhältnis zur Bestandesgrösse höchstens dem Bedarf von vier Monaten zur Prophylaxe, drei Monaten zur Behandlung, drei Monaten zur Schmerzausschaltung bei der Enthornung oder Frühkastration und zwölf Monaten zur Parasitenbekämpfung."@de ;
+    prov:wasDerivedFrom passage:16cae209-f584-57aa-a3bd-1b48f01a0f5c ,
+        passage:e53783b8-470c-53c3-9f59-bcd49ac06815 ,
+        passage:bb40e355-b09f-59aa-b1b6-ee269e17cae8 ,
+        passage:89ed7c6f-f2ca-53e2-9c45-c8c459242c12 ,
+        passage:2e7e7729-f458-5f2b-8607-ee27027a6c34 .
+
+condition:b31eb835-72a3-5e8d-86ad-f76a3eb89554 a eCH-0264:Condition ;
+    schema:name "Es sind keine Arzneimittel mit antimikrobiellen Wirkstoffen zur Prophylaxe auf Vorrat vorhanden."@de ;
+    prov:wasDerivedFrom passage:e53783b8-470c-53c3-9f59-bcd49ac06815 ,
+        passage:577d357b-3ec1-5a64-80e8-816341870a0b .
+
+condition:d5edfd3e-849a-5d22-9e5b-b158e236829d a eCH-0264:Condition ;
+    schema:name "Es sind keine Arzneimittel mit Cephalosporinen der 3. und 4. Generation, Makroliden oder Fluorochinolonen auf Vorrat vorhanden."@de ;
+    prov:wasDerivedFrom passage:bb40e355-b09f-59aa-b1b6-ee269e17cae8 ,
+        passage:4157062f-38a2-5296-95db-ace8c0f82c3a ,
+        passage:de854cc6-fdaf-5b70-9d75-0db3b8006417 ,
+        passage:9f2882e7-6c8a-5d5b-bf3e-361d2fd3c793 ,
+        passage:7f69e62e-349f-5ec8-bf78-37c895168992 .
+
+condition:a108077f-6f8d-5426-a464-1b1cf319319b a eCH-0264:Condition ;
+    schema:name "Auf Betrieben, die auf betriebseigenen technischen Anlagen Futtermitteln Arzneimittel beimischen oder Fütterungsarzneimittel verabreichen, liegt eine schriftliche Vereinbarung mit einer fachtechnisch verantwortlichen Tierärztin, einem fachtechnisch verantwortlichen Tierarzt oder einer Tierarztpraxis mit einer solchen Person vor."@de ;
+    schema:description "Die Vereinbarung kann Teil der TAM-Vereinbarung sein."@de ;
+    prov:wasDerivedFrom passage:ad89b346-b004-50af-8d74-8b2aabed4613 ,
+        passage:1f2ed453-d690-5d75-a809-f136fab1240a ,
+        passage:924f1741-89c0-5632-8e41-eb9ab05c1bb3 ,
+        passage:9136b168-678e-5f05-b7ba-f98c6c6c9f9b ,
+        passage:2868545b-7e3f-539b-b39e-39e498c73573 .
+
+condition:4bc284de-57db-596a-a587-cd54b461bb13 a eCH-0264:Condition ;
+    schema:name "Auf Betrieben, die auf technischen Anlagen mehr als eine Tagesration Fütterungsarzneimittel für den eigenen Tierbestand herstellen, liegt eine Herstellungsbewilligung der Swissmedic vor."@de ;
+    schema:description "Keine Bewilligung braucht, wer höchstens eine Tagesration herstellt oder Tierarzneimittel manuell im Trog der Ration beimischt."@de ;
+    prov:wasDerivedFrom passage:3a9773c0-108f-5f92-8c49-d8063e487a0c ,
+        passage:565ca7d5-59af-52c7-a609-7ad2213eb6bc ,
+        passage:b66f9aa9-8c29-524f-8847-4d82867b36d1 ,
+        passage:9c92691c-734d-57fe-bb6f-5aa2dbee02af .
+
+condition:4a8f2646-53f7-5421-8b32-62a626d95ac5 a eCH-0264:Condition ;
+    schema:name "Auf Betrieben, die auf betriebseigenen technischen Anlagen Futtermitteln Arzneimittel beimischen oder Fütterungsarzneimittel verabreichen, ergibt die Anlage eine homogene Mischung, erlaubt die verschreibungsgemässe Verabreichung und ist leicht zu reinigen."@de ;
+    prov:wasDerivedFrom passage:9b114b50-5894-532f-8eca-2b5c62a47f3f ,
+        passage:5dea08a4-1914-5bb1-8b27-3d08ee7dbacf ,
+        passage:6238f00c-d6be-5815-89f0-bd48bb47f642 ,
+        passage:bf329a07-8e09-559e-a656-d5e683096166 ,
+        passage:6cba243e-c757-5a9f-a09a-e0be5a8ee76f .
+
+condition:8286eb6c-9de7-5952-9f94-d8d1dd0bac92 a eCH-0264:Condition ;
+    schema:name "Auf Betrieben, die auf betriebseigenen technischen Anlagen Futtermitteln Arzneimittel beimischen oder Fütterungsarzneimittel verabreichen, werden nur Arzneimittel-Vormischungen verwendet, die nach der Tierarzneimittelinformation zur Mischung im vorgesehenen Verarbeitungsprozess geeignet sind."@de ;
+    prov:wasDerivedFrom passage:49c8a699-b054-547d-9eaa-bb867f133ea7 .
+
+condition:7f0d838c-4474-58a4-9144-484216f8848e a eCH-0264:Condition ;
+    schema:name "Auf Betrieben, die auf betriebseigenen technischen Anlagen Futtermitteln Arzneimittel beimischen oder Fütterungsarzneimittel verabreichen, sind die Arbeitsanweisungen, Verfahrensbeschreibungen und Protokolle über die relevanten Vorgänge in einem Dokumentationssystem erfasst."@de ;
+    schema:description "Dazu gehören namentlich die Bedienungsanleitung, die Arbeitsanweisungen für das Zumischen und die Reinigung, der Reinigungsplan und die Reinigungsprotokolle."@de ;
+    prov:wasDerivedFrom passage:339041ac-d109-5c8b-9742-62acc1efd62f .
+
+condition:40201833-1892-5704-bb5d-f0812a4e8597 a eCH-0264:Condition ;
+    schema:name "Auf Betrieben, die auf betriebseigenen technischen Anlagen Futtermitteln Arzneimittel beimischen oder Fütterungsarzneimittel verabreichen, sind Funktionalität und Hygiene der Anlage vor und nach jeder Verabreichung sichergestellt."@de ;
+    prov:wasDerivedFrom passage:bf2a5b45-777f-5a24-a7ef-4bc90add3b56 .
+
+condition:a10e0f0a-564f-5757-b232-87eb6ee24709 a eCH-0264:Condition ;
+    schema:name "Auf Betrieben, die auf betriebseigenen technischen Anlagen Futtermitteln Arzneimittel beimischen oder Fütterungsarzneimittel verabreichen, wird die Anlage regelmässig nach den Angaben des Herstellers von einer Fachperson gewartet und die Wartung dokumentiert."@de ;
+    prov:wasDerivedFrom passage:109b38dd-231e-5906-93d2-40c853731949 .
+
+condition:72f56c2d-e72f-5efa-a913-11ee3e4242da a eCH-0264:Condition ;
+    schema:name "Für jede orale Gruppentherapie mit einem Fütterungsarzneimittel oder einer Arzneimittel-Vormischung liegt das Rezept einer fachtechnisch verantwortlichen Tierärztin oder eines fachtechnisch verantwortlichen Tierarztes auf dem elektronischen Rezeptformular mit der Anwendungsanweisung vor."@de ;
+    schema:description "Als Tiergruppe gelten ab 20 Schweine, 10 andere Klauentiere, 50 Stück Geflügel, 50 Kaninchen, 10 Fische, 10 Bienenvölker oder 10 andere Tiere. Mit antimikrobiellen Wirkstoffen ist das elektronische Rezeptformular im Informationssystem Antibiotika in der Veterinärmedizin (IS ABV) zu verwenden."@de ;
+    prov:wasDerivedFrom passage:c5901fb8-bf4c-5d69-ab0f-e9585862bfef ,
+        passage:ebe2d2a8-1bb9-58a3-b884-1b245dbd61a8 ,
+        passage:1223e6d0-3161-50ab-9916-030381092c70 ,
+        passage:8c24f62f-2289-50fc-8e9a-a12d9da51552 ,
+        passage:23622228-e7d7-5fa3-8232-e42060ec76ff ,
+        passage:058a0951-ff76-5628-8b4f-57a55cd76d51 .
+
+condition:4790041d-e5ae-52fd-bcbb-b089b92f9ace a eCH-0264:Condition ;
+    schema:name "Auf Betrieben, die auf betriebseigenen technischen Anlagen Futtermitteln Arzneimittel beimischen oder Fütterungsarzneimittel verabreichen, sind die Vereinbarung mit der fachtechnisch verantwortlichen Tierärztin oder dem fachtechnisch verantwortlichen Tierarzt, das Dokumentationssystem und die Rezepte während mindestens drei Jahren aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:cd451a9c-583c-5d25-a43b-e1f43e3183ce ,
+        passage:1f2ed453-d690-5d75-a809-f136fab1240a ,
+        passage:339041ac-d109-5c8b-9742-62acc1efd62f .
+
+condition:2235ec54-afea-5267-be8b-9aa21505a0f8 a eCH-0264:Condition ;
+    schema:name "Für die Abgabe von Arzneimitteln liegt eine gültige kantonale Bewilligung vor."@de ;
+    prov:wasDerivedFrom passage:c4caa586-38bf-5d8e-915e-a7b826152261 ,
+        passage:739f6d60-4dcd-5d96-bb09-dd195d20ec9a ,
+        passage:f78a799e-1883-5b2f-aa4a-d7b887f0ef1d .
+
+condition:8065cfee-ce38-5487-b6e3-15e35635628c a eCH-0264:Condition ;
+    schema:name "Für den Umgang mit Arzneimitteln besteht ein der Art und Grösse des Betriebs angepasstes Qualitätssicherungssystem."@de ;
+    schema:description "Dazu gehören geregelte und den Mitarbeitenden bekannte Organisation, Verantwortlichkeiten und Abläufe."@de ;
+    prov:wasDerivedFrom passage:db806eca-d4cf-55b0-b1a6-e29218e4c762 .
+
+condition:e5effb44-ec69-5d62-8900-75bcff29b325 a eCH-0264:Condition ;
+    schema:name "In Zoo- und Imkerfachgeschäften hat die Inhaberin oder der Inhaber der Bewilligung zur Abgabe von Tierarzneimitteln den vom BLV genehmigten Kurs absolviert."@de ;
+    prov:wasDerivedFrom passage:739f6d60-4dcd-5d96-bb09-dd195d20ec9a ,
+        passage:f78a799e-1883-5b2f-aa4a-d7b887f0ef1d .
+
+condition:ec248744-70a2-59d8-91c0-4a8d053b2d64 a eCH-0264:Condition ;
+    schema:name "In Zoo- und Imkerfachgeschäften werden nur Arzneimittel gelagert und abgegeben, die Swissmedic für die Abgabe in diesen Geschäften festgelegt hat."@de ;
+    prov:wasDerivedFrom passage:6782438e-d0cc-50f8-bfc1-f54bc1441a66 ,
+        passage:6679e453-c600-55b0-b810-2736c19fe988 ,
+        passage:e4985431-dc21-5c04-bdb1-9c86066a712d .
+
+condition:ba112069-6037-5b50-81ef-67e049a49ef0 a eCH-0264:Condition ;
+    schema:name "Die gelagerten und abgegebenen Arzneimittel sind von Swissmedic zugelassen."@de ;
+    prov:wasDerivedFrom passage:ae824f3a-ef08-5393-b998-b17026462203 .
+
+condition:12fac881-0b97-5fac-bd2f-ef3cef2ca346 a eCH-0264:Condition ;
+    schema:name "Arzneimittel werden nur von Betrieben bezogen, die über eine Grosshandelsbewilligung der Swissmedic verfügen."@de ;
+    prov:wasDerivedFrom passage:1423a496-e3a9-5c6e-b891-abb6907a08ff ,
+        passage:5bf5e6e8-20d4-5de2-bede-4fdd34fe97b5 .
+
+condition:880d9d93-2f1f-57f8-bf37-04f564b8d0f4 a eCH-0264:Condition ;
+    schema:name "Ohne Grosshandelsbewilligung werden keine Arzneimittel an Personen weitergegeben, die ihrerseits mit Arzneimitteln handeln."@de ;
+    prov:wasDerivedFrom passage:1423a496-e3a9-5c6e-b891-abb6907a08ff ,
+        passage:5bf5e6e8-20d4-5de2-bede-4fdd34fe97b5 .
+
+condition:82b28efc-5520-5739-9b53-ae036db6ca48 a eCH-0264:Condition ;
+    schema:name "Die Lieferscheine aller bezogenen Arzneimittel und die Belege über jede Rückgabe oder Vernichtung sind chronologisch geordnet während mindestens drei Jahren aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:e11bca2e-637f-5210-8160-c2322d434ea9 ,
+        passage:cd451a9c-583c-5d25-a43b-e1f43e3183ce ,
+        passage:593ae00f-125e-58d9-94b5-1a40a9c57824 .
+
+condition:2594af57-bb1d-501b-8ff8-ed240ffc2757 a eCH-0264:Condition ;
+    schema:name "Bei jeder Abgabe von Arzneimitteln für Nutztiere sind Handelsname, Menge in Konfektionseinheiten oder Dosis, Abgabedatum sowie Name und Adresse der Tierhalterin oder des Tierhalters festgehalten."@de ;
+    schema:description "Abgabeberechtigte Personen ohne Verschreibungsrecht halten zusätzlich die tierärztliche Verschreibung fest."@de ;
+    prov:wasDerivedFrom passage:30791a49-217b-564f-b806-5fdf3d831b78 ,
+        passage:9acf59d8-ba55-56e6-8fed-8aea1601573e ,
+        passage:e4e3cfdd-521a-5364-b907-e09651c9277d ,
+        passage:67560e2d-700b-584e-a729-14db9749b96c ,
+        passage:29d182b4-0471-5a87-8320-31807cab9ab9 ,
+        passage:798ba923-b939-5594-b964-15035dfb2df0 ,
+        passage:a14b81d4-ff68-5e04-9921-338b9c981516 ,
+        passage:593ae00f-125e-58d9-94b5-1a40a9c57824 .
+
+condition:788cc1d7-30d4-5ebb-accc-b77609ba7258 a eCH-0264:Condition ;
+    schema:name "Zoofachgeschäfte versenden keine Arzneimittel."@de ;
+    prov:wasDerivedFrom passage:962d3a5c-f971-55a7-bb55-3c597a0482b1 ,
+        passage:739f6d60-4dcd-5d96-bb09-dd195d20ec9a .
+
+condition:842cc105-68a7-5393-b463-eb3a72993e60 a eCH-0264:Condition ;
+    schema:name "Imkerfachgeschäfte versenden ohne Rezept nur Arzneimittel zur Parasitenbekämpfung bei Bienen."@de ;
+    prov:wasDerivedFrom passage:f78a799e-1883-5b2f-aa4a-d7b887f0ef1d ,
+        passage:962d3a5c-f971-55a7-bb55-3c597a0482b1 .
+
+condition:4c4b1a17-bec8-55a8-a811-d81026f7c297 a eCH-0264:Condition ;
+    schema:name "Beim Versand von Arzneimitteln ist eine sachgemässe Beratung sichergestellt."@de ;
+    prov:wasDerivedFrom passage:9d0a9084-1e79-564d-9c43-6dff626df6d1 .
+
+condition:9ace19c4-ccd1-5082-a904-1a0ad7105b72 a eCH-0264:Condition ;
+    schema:name "Schwerwiegende oder bisher nicht bekannte unerwünschte Wirkungen und Qualitätsmängel von Arzneimitteln werden Swissmedic gemeldet."@de ;
+    prov:wasDerivedFrom passage:85ee954e-7544-577d-8e9d-97b3995e4c95 .
+
+condition:4d977888-08f8-5ebf-8601-6bc27a826633 a eCH-0264:Condition ;
+    schema:name "Die Werbung für Arzneimittel ist nicht irreführend und verleitet nicht zu einem übermässigen, missbräuchlichen oder unzweckmässigen Einsatz."@de ;
+    prov:wasDerivedFrom passage:2a03171b-cbdf-5ab9-a397-c2cff74b99a4 ,
+        passage:3a442a7c-3ef4-5cc9-a657-5dbb7be4902d ,
+        passage:9a9e1aa0-59f0-5d98-a3bf-aeae5e843f6b ,
+        passage:675032d9-ee6e-5d87-b71d-96244591506e .
+
+condition:dcf6897c-5c64-5320-ae1c-40e90c9e9159 a eCH-0264:Condition ;
+    schema:name "Für verschreibungspflichtige Arzneimittel wird keine Publikumswerbung gemacht."@de ;
+    prov:wasDerivedFrom passage:f3c128d1-c587-5830-802e-e7e9d7144808 ,
+        passage:f2e36a84-73fe-5c3f-acdd-f862ca0f1be4 .
+
+condition:7f97a46b-f6df-5f00-8077-fdbe91dfc913 a eCH-0264:Condition ;
+    schema:name "Alle Angaben in der Publikumswerbung stimmen mit der von Swissmedic genehmigten Arzneimittelinformation überein."@de ;
+    prov:wasDerivedFrom passage:4f858ea4-ef2c-5937-bdc2-243b0839da13 .

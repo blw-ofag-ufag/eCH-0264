@@ -44,6 +44,15 @@ jobs:
       - name: Set up dependencies
         run: make setup
 
+      # Downloaded Fedlex XML, PDFs and Fedlex short titles. Files are named by version or document IRI,
+      # so an older cache stays valid; only documents added to documents.ttl are downloaded.
+      - name: Cache downloaded source documents
+        uses: actions/cache@v4
+        with:
+          path: build/cache
+          key: source-documents-${{ hashFiles('src/rdf/data/documents.ttl') }}
+          restore-keys: source-documents-
+
       - name: Build processed RDF graph
         run: make build
 

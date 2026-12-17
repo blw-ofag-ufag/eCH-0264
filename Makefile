@@ -141,7 +141,7 @@ $(RDF_DIR) $(LOG_DIR) $(IMG_DIR) $(BUILD_DIR):
 	@mkdir -p $@
 
 # 2. Fetch, Query, and Transform source data sequentially
-$(FETCHED_DATA): $(PIPELINE_SCRIPTS) $(PREFIXES) src/python/utils/turtle_serializer.py | $(RDF_DIR) $(LOG_DIR) $(VENV)/.requirements-installed.stamp
+$(FETCHED_DATA): $(PIPELINE_SCRIPTS) src/rdf/data/documents.ttl $(PREFIXES) src/python/utils/turtle_serializer.py | $(RDF_DIR) $(LOG_DIR) $(VENV)/.requirements-installed.stamp
 	@printf "$(BOLD)[*] Running data integration pipelines...$(NC)\n"
 	@printf "$(GREY)"; \
 	rm -f $(FETCHED_DATA); \

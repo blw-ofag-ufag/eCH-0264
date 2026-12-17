@@ -1,0 +1,519 @@
+# ==============================================================================
+# CONDITIONS: LABEL: IP-SUISSE PFLANZENBAU UND WIESENMILCH
+# ==============================================================================
+#
+# Conditions of the IP-SUISSE crop programmes (Richtlinien Pflanzenbau; Tafelkernobst,
+# Steinobst, Mostobst, Beeren, Baumnüsse) and of IP-SUISSE Wiesenmilch (Richtlinien
+# Tierhaltung Kap. 5.5, Leitfaden Wiesenmilch), as checked by the Agricheck label points.
+# Where a guideline restates a federal requirement (Verzicht auf PSM, ÖLN soil analyses),
+# the existing condition is reused and cites the label passage. Not recorded: recommendations,
+# irrigation and Altlasten clauses (no inspection point), the IG Dinkel rules (document not
+# available) and the individual Wiesenmilch point-system options (only the point thresholds).
+
+@prefix condition:       <https://agriculture.ld.admin.ch/inspections/condition/> .
+@prefix passage:         <https://agriculture.ld.admin.ch/inspections/passage/> .
+@prefix program:         <https://agriculture.ld.admin.ch/inspections/program/> .
+@prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
+@prefix prov:            <http://www.w3.org/ns/prov#> .
+@prefix schema:          <http://schema.org/> .
+
+condition:48e2ff23-8718-5fd6-ae09-a6f0d269f23e a eCH-0264:Condition ;
+    schema:name "Die gesamte Anbaufläche der Kultur auf dem Betrieb wird nach den IP-SUISSE Labelanforderungen für diese Kultur bewirtschaftet."@de ;
+    schema:description "Die Regelung für Flächen in der Grenzzone steht in den IP-SUISSE Richtlinien Gesamtbetrieb."@de ;
+    prov:wasDerivedFrom passage:c9f455f8-2c36-5be5-8de4-dcb8725f5dda ,
+        passage:9741db26-a4e8-52ed-8cdc-40992ab9eb6a ,
+        passage:bc0fc2fb-6c67-5f3d-814b-04be7ce8d9dd ,
+        passage:0893578d-9bda-5c52-aaf8-a494d792a6d5 ,
+        passage:5169d43f-5a91-5ac5-8b2a-25b4ab750d53 ,
+        passage:70af9507-e65f-59fc-96dc-3a1534968575 ,
+        passage:7241cbee-c4ad-589f-926c-ef98781823df ,
+        passage:bcb9d636-5db4-5e7a-ad1b-d113deb4db3a ,
+        passage:5e9f7a14-f4cc-5fcc-b3f9-8ed03efb0560 ,
+        passage:4aca9197-2122-5c03-abe9-9c424815b7a0 ;
+    eCH-0264:appliesTo program:7e6198c3-7e79-5d3e-bc1f-54998b878b79 ,
+        program:49570c40-f35c-5593-89c3-8156373ff650 ,
+        program:8a888602-3ccd-50bd-a540-e5136853d06d ,
+        program:4c9daaa8-15e9-5bf3-877c-252c3a8bbb68 ,
+        program:549522b6-427a-524e-ad5c-6cf00e9c0316 ,
+        program:e2eff5de-d2df-5011-ae06-04bbf3417dea ,
+        program:2fa88342-ef85-549f-bfc4-28cf20498f8c ,
+        program:a5eb9875-c036-5e01-9a16-481bda20ece0 ,
+        program:4c8d7538-bc88-5f3a-a71d-2d4b6a2d2136 ,
+        program:a66ca10e-d8a9-53e7-84f5-84024f9fe58b .
+
+condition:99ecb09e-d9e0-51b9-9d30-0faa7d7ff025 a eCH-0264:Condition ;
+    schema:name "Die gesamte Anbaufläche einer Sorte wird nach den IP-SUISSE Labelanforderungen bewirtschaftet."@de ;
+    schema:description "Bei Kartoffeln sind Saatkartoffeln und Frühkartoffeln unter Folie ausgenommen."@de ;
+    prov:wasDerivedFrom passage:94f151e3-db37-553f-baa7-b38bf7990d29 ,
+        passage:6892a240-d2bc-5a42-af4c-279f985bfc34 ;
+    eCH-0264:appliesTo program:6632fccc-370d-5328-a259-114bfae32f32 ,
+        program:e72c946f-affc-5f43-9607-17909a05a55c .
+
+condition:2518f764-1159-5395-8703-26820b14d2b8 a eCH-0264:Condition ;
+    schema:name "Für die Labelkultur wird nur zertifiziertes Saatgut verwendet."@de ;
+    prov:wasDerivedFrom passage:a85d26b6-be88-5dd2-99ad-bf7fdf144c23 ,
+        passage:e28f9780-4884-54e6-b532-bcf7eaa600c4 ,
+        passage:0893578d-9bda-5c52-aaf8-a494d792a6d5 ,
+        passage:61966e54-27a1-50ba-bf2a-cdacbcbdf497 ;
+    eCH-0264:appliesTo program:a0b8e2e3-7d8b-5685-9d39-90569009b761 ,
+        program:8a888602-3ccd-50bd-a540-e5136853d06d ,
+        program:4c9daaa8-15e9-5bf3-877c-252c3a8bbb68 ,
+        program:a5eb9875-c036-5e01-9a16-481bda20ece0 .
+
+condition:e4ecbd19-fd5d-5f53-9eec-7b5291b277c3 a eCH-0264:Condition ;
+    schema:name "Für die Labelkultur wird nur zertifiziertes oder von IP-SUISSE bewilligtes Saatgut verwendet."@de ;
+    prov:wasDerivedFrom passage:025e1ee3-1b45-5ca1-ac84-620cb57cd391 ,
+        passage:6522454b-ab42-584a-9429-ea2b3d81f8ba ,
+        passage:cda4ba6b-d619-51aa-892d-c1b09a1c3d65 ;
+    eCH-0264:appliesTo program:49570c40-f35c-5593-89c3-8156373ff650 ,
+        program:549522b6-427a-524e-ad5c-6cf00e9c0316 ,
+        program:2fa88342-ef85-549f-bfc4-28cf20498f8c .
+
+condition:95d2ecf9-c379-59d1-840c-3c34f147e283 a eCH-0264:Condition ;
+    schema:name "Lieferschein oder Rechnung sowie Sacketikette des verwendeten Saatguts sind aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:a85d26b6-be88-5dd2-99ad-bf7fdf144c23 ,
+        passage:025e1ee3-1b45-5ca1-ac84-620cb57cd391 ,
+        passage:e28f9780-4884-54e6-b532-bcf7eaa600c4 ,
+        passage:0893578d-9bda-5c52-aaf8-a494d792a6d5 ,
+        passage:6522454b-ab42-584a-9429-ea2b3d81f8ba ,
+        passage:cda4ba6b-d619-51aa-892d-c1b09a1c3d65 ,
+        passage:61966e54-27a1-50ba-bf2a-cdacbcbdf497 ;
+    eCH-0264:appliesTo program:a0b8e2e3-7d8b-5685-9d39-90569009b761 ,
+        program:49570c40-f35c-5593-89c3-8156373ff650 ,
+        program:8a888602-3ccd-50bd-a540-e5136853d06d ,
+        program:4c9daaa8-15e9-5bf3-877c-252c3a8bbb68 ,
+        program:549522b6-427a-524e-ad5c-6cf00e9c0316 ,
+        program:2fa88342-ef85-549f-bfc4-28cf20498f8c ,
+        program:a5eb9875-c036-5e01-9a16-481bda20ece0 .
+
+condition:29c0951d-1241-5391-ae5f-bbde302a2852 a eCH-0264:Condition ;
+    schema:name "Es wird kein mit chemisch-synthetischen Mitteln gebeiztes Saatgut verwendet."@de ;
+    schema:description "Thermische Behandlung, Elektronenbehandlung und andere nicht chemisch-synthetische Beizungen sind zulässig."@de ;
+    prov:wasDerivedFrom passage:88654e97-34ef-55fb-b209-3b7dfee37f59 ,
+        passage:61e2957d-e34e-50e7-aa52-ecc711ee69ac ,
+        passage:c3120ce1-f350-59f8-abb1-6e2f55f4f98b ;
+    eCH-0264:appliesTo program:afb3cc3b-7c4d-5d70-a0c0-71971bbe5f6c ,
+        program:7e6198c3-7e79-5d3e-bc1f-54998b878b79 ,
+        program:2fa88342-ef85-549f-bfc4-28cf20498f8c .
+
+condition:7e7ea3da-259d-5fa4-806c-df1baa76d4f0 a eCH-0264:Condition ;
+    schema:name "Zwischen zwei Anbauten derselben Getreideart auf derselben Parzelle liegt eine Anbaupause von mindestens einem Jahr."@de ;
+    schema:description "Brotweizen, Hartweizen und Futterweizen gelten als dieselbe Kultur."@de ;
+    prov:wasDerivedFrom passage:54aa4647-1bff-59a5-ac80-23207bcd5df6 ,
+        passage:58d1697a-ad74-539b-a218-09c0ada8243a ,
+        passage:95c9d712-2a15-55b5-a618-25a227301bda ;
+    eCH-0264:appliesTo program:a0b8e2e3-7d8b-5685-9d39-90569009b761 .
+
+condition:9ec1c20a-1582-596a-8dd9-20c9961a4d45 a eCH-0264:Condition ;
+    schema:name "Zwischen Mais und Mais auf derselben Parzelle liegt eine Anbaupause von mindestens einem Jahr."@de ;
+    schema:description "Gilt auch für Zuckermais im Gemüsebau."@de ;
+    prov:wasDerivedFrom passage:90ed1647-f875-5cdc-86cb-38be0993a29b ,
+        passage:bf12bda5-f69b-5ecf-ba99-063ac66434d8 ;
+    eCH-0264:appliesTo program:49570c40-f35c-5593-89c3-8156373ff650 ,
+        program:790c527d-dade-5fbb-947f-c7843090eff6 .
+
+condition:62b910b3-3ac8-5151-bd76-7178e094f12a a eCH-0264:Condition ;
+    schema:name "Zwischen Raps und Raps auf derselben Parzelle liegt eine Anbaupause von mindestens drei Jahren."@de ;
+    prov:wasDerivedFrom passage:c746362f-d77b-5098-be5e-ffebe4515a01 ;
+    eCH-0264:appliesTo program:8a888602-3ccd-50bd-a540-e5136853d06d .
+
+condition:e2524136-a18d-5ebf-8513-8cba6bc64d15 a eCH-0264:Condition ;
+    schema:name "Zwischen Sonnenblumen und nachfolgendem Raps auf derselben Parzelle liegt eine Anbaupause von mindestens zwei Jahren."@de ;
+    prov:wasDerivedFrom passage:c746362f-d77b-5098-be5e-ffebe4515a01 ;
+    eCH-0264:appliesTo program:8a888602-3ccd-50bd-a540-e5136853d06d .
+
+condition:e82532d9-62fd-50ce-8c85-6af562047239 a eCH-0264:Condition ;
+    schema:name "Zwischen Sonnenblumen und Sonnenblumen auf derselben Parzelle liegt eine Anbaupause von mindestens drei Jahren."@de ;
+    prov:wasDerivedFrom passage:0893578d-9bda-5c52-aaf8-a494d792a6d5 ,
+        passage:e751f0e5-5fee-5100-9696-d4c5ef18cd0d ;
+    eCH-0264:appliesTo program:4c9daaa8-15e9-5bf3-877c-252c3a8bbb68 ,
+        program:549522b6-427a-524e-ad5c-6cf00e9c0316 .
+
+condition:fde1f929-cbcf-55d0-b7e6-da6f00855a79 a eCH-0264:Condition ;
+    schema:name "Zwischen Raps und nachfolgenden Sonnenblumen auf derselben Parzelle liegt eine Anbaupause von mindestens zwei Jahren."@de ;
+    prov:wasDerivedFrom passage:0893578d-9bda-5c52-aaf8-a494d792a6d5 ,
+        passage:e751f0e5-5fee-5100-9696-d4c5ef18cd0d ;
+    eCH-0264:appliesTo program:4c9daaa8-15e9-5bf3-877c-252c3a8bbb68 ,
+        program:549522b6-427a-524e-ad5c-6cf00e9c0316 .
+
+condition:4276f0ef-3abb-5053-b608-db3f04d781ce a eCH-0264:Condition ;
+    schema:name "Zwischen Rüben und Rüben auf derselben Parzelle liegt eine Anbaupause von mindestens drei Jahren."@de ;
+    prov:wasDerivedFrom passage:184c4565-f4e8-5dd7-a436-cf221a7f631f ;
+    eCH-0264:appliesTo program:e2eff5de-d2df-5011-ae06-04bbf3417dea .
+
+condition:4513601d-d371-5f0a-93bd-9191f1d90ca4 a eCH-0264:Condition ;
+    schema:name "Zwischen Kartoffeln und Kartoffeln auf derselben Parzelle liegt eine Anbaupause von mindestens drei Jahren, auch zwischen Hauptkultur und Frühkartoffeln."@de ;
+    prov:wasDerivedFrom passage:45ea616e-482b-59e5-bfec-d236dde97f65 ;
+    eCH-0264:appliesTo program:6632fccc-370d-5328-a259-114bfae32f32 .
+
+condition:7d99f878-8061-5219-9ac5-88a206866f24 a eCH-0264:Condition ;
+    schema:name "Zwischen Quinoa und Quinoa auf derselben Parzelle liegt eine Anbaupause von mindestens drei Jahren."@de ;
+    prov:wasDerivedFrom passage:b1e7ed8c-6445-5cb2-8431-00d15ff6efe8 ;
+    eCH-0264:appliesTo program:2fa88342-ef85-549f-bfc4-28cf20498f8c .
+
+condition:12009e6d-c8a3-52c9-a9f0-49b372d54d1d a eCH-0264:Condition ;
+    schema:name "Zwischen Lein und Lein auf derselben Parzelle liegt eine Anbaupause von mindestens sechs Jahren."@de ;
+    prov:wasDerivedFrom passage:65174d63-7b14-514e-81b0-aba457dc83eb ;
+    eCH-0264:appliesTo program:a5eb9875-c036-5e01-9a16-481bda20ece0 .
+
+condition:f92a6ab4-1e8e-591c-9420-a1b3c8283242 a eCH-0264:Condition ;
+    schema:name "Im Gemüsebau liegt zwischen zwei Kulturen derselben Pflanzenfamilie auf derselben Parzelle eine Anbaupause von mindestens drei Jahren."@de ;
+    schema:description "Abweichende Anbaupausen gelten für Karotten, Bohnen, Erbsen und Kefen, Rhabarber und Zuckermais. Die ÖLN-Regelung zur Anbauhäufigkeit im Gemüsebau gilt zusätzlich."@de ;
+    prov:wasDerivedFrom passage:bf12bda5-f69b-5ecf-ba99-063ac66434d8 ;
+    eCH-0264:appliesTo program:790c527d-dade-5fbb-947f-c7843090eff6 .
+
+condition:6d0a3535-0f0d-5d7c-aa7a-b6f206a3b679 a eCH-0264:Condition ;
+    schema:name "Zwischen Karotten und anderen Doldenblütlern auf derselben Parzelle liegt eine Anbaupause von mindestens drei Jahren."@de ;
+    schema:description "Bei Pariserkarotten genügt eine Anbaupause von zwei Jahren zu Doldenblütlern."@de ;
+    prov:wasDerivedFrom passage:8ca43b9c-543c-5c12-b6bd-d099d78d7764 ;
+    eCH-0264:appliesTo program:790c527d-dade-5fbb-947f-c7843090eff6 .
+
+condition:671b3a37-1aaa-5063-a2f8-224e4a0a2081 a eCH-0264:Condition ;
+    schema:name "Zwischen Raps oder Sonnenblumen und Karotten auf derselben Parzelle liegt eine Anbaupause von mindestens drei Jahren."@de ;
+    prov:wasDerivedFrom passage:8ca43b9c-543c-5c12-b6bd-d099d78d7764 ;
+    eCH-0264:appliesTo program:790c527d-dade-5fbb-947f-c7843090eff6 .
+
+condition:ac9edd10-53ec-5fe9-9521-5628ae63015c a eCH-0264:Condition ;
+    schema:name "Zwischen Raps, Soja oder Sonnenblumen und Korbblütlern als Gemüsehauptkultur auf derselben Parzelle liegt eine Anbaupause von mindestens drei Jahren."@de ;
+    prov:wasDerivedFrom passage:bf12bda5-f69b-5ecf-ba99-063ac66434d8 ;
+    eCH-0264:appliesTo program:790c527d-dade-5fbb-947f-c7843090eff6 .
+
+condition:7914f902-9f53-56f8-8209-0200dfc7efbb a eCH-0264:Condition ;
+    schema:name "Zwischen Bohnen und Bohnen, Soja, Ackerbohnen, Sonnenblumen oder Raps auf derselben Parzelle liegt eine Anbaupause von mindestens zwei Jahren."@de ;
+    prov:wasDerivedFrom passage:bf12bda5-f69b-5ecf-ba99-063ac66434d8 ;
+    eCH-0264:appliesTo program:790c527d-dade-5fbb-947f-c7843090eff6 .
+
+condition:2c3d5f58-e9e2-55a8-bc5f-d518f95b4102 a eCH-0264:Condition ;
+    schema:name "Vor Bohnen wird auf derselben Parzelle kein Frühlingsspinat als Vorkultur angebaut."@de ;
+    prov:wasDerivedFrom passage:bf12bda5-f69b-5ecf-ba99-063ac66434d8 ;
+    eCH-0264:appliesTo program:790c527d-dade-5fbb-947f-c7843090eff6 .
+
+condition:bcff7557-955f-54c2-9a18-8bfa915bca29 a eCH-0264:Condition ;
+    schema:name "Zwischen Erbsen oder Kefen auf derselben Parzelle liegt eine Anbaupause von mindestens acht Jahren."@de ;
+    prov:wasDerivedFrom passage:bf12bda5-f69b-5ecf-ba99-063ac66434d8 ;
+    eCH-0264:appliesTo program:790c527d-dade-5fbb-947f-c7843090eff6 .
+
+condition:a3d8090e-f3f9-54e4-860b-23a186b042c3 a eCH-0264:Condition ;
+    schema:name "Bei Neuanlagen von Rhabarber liegt am gleichen Standort eine Anbaupause von mindestens sieben Jahren."@de ;
+    prov:wasDerivedFrom passage:bf12bda5-f69b-5ecf-ba99-063ac66434d8 ;
+    eCH-0264:appliesTo program:790c527d-dade-5fbb-947f-c7843090eff6 .
+
+condition:a9cc2f3e-d7fa-5795-bf4b-7d91b7308bfb a eCH-0264:Condition ;
+    schema:name "Auf mindestens 10 Aren des Betriebs wird eine Buntbrache, eine Rotationsbrache, ein Saum auf Ackerfläche, ein Ackerschonstreifen oder ein Nützlingsstreifen auf offener Ackerfläche bewirtschaftet."@de ;
+    schema:description "Die für den ÖLN angelegten Biodiversitätsförderflächen auf Ackerland werden angerechnet."@de ;
+    prov:wasDerivedFrom passage:5f93e45c-cdd1-5691-93bd-f3c7d6617971 ,
+        passage:fb56b0fa-6335-5922-bb14-7030d382eece ,
+        passage:505d9285-3ae9-5ebf-9a94-ca252e07ea1f ;
+    eCH-0264:appliesTo program:e2eff5de-d2df-5011-ae06-04bbf3417dea ,
+        program:6632fccc-370d-5328-a259-114bfae32f32 ,
+        program:790c527d-dade-5fbb-947f-c7843090eff6 .
+
+condition:ff347574-0051-5234-bec4-0a9ed1ccbca0 a eCH-0264:Condition ;
+    schema:name "Auf einer Fläche von mindestens 5 Prozent der Emmer- und Einkornfläche ist im offenen Ackerland eine Buntbrache, eine Rotationsbrache oder ein Saum auf Ackerfläche angelegt."@de ;
+    prov:wasDerivedFrom passage:3d3d28bd-5335-5daa-a4d3-8cbae457b4eb ;
+    eCH-0264:appliesTo program:7e6198c3-7e79-5d3e-bc1f-54998b878b79 .
+
+condition:9a0d772c-b4c1-5521-a23d-037be64018a8 a eCH-0264:Condition ;
+    schema:name "Emmer und Einkorn werden mit höchstens 40 kg Stickstoff pro Hektare gedüngt."@de ;
+    schema:description "Die angepasste Düngung liegt bei 30 kg N pro Hektare."@de ;
+    prov:wasDerivedFrom passage:9771b4f5-8215-5901-91b8-3743a275d35d ;
+    eCH-0264:appliesTo program:7e6198c3-7e79-5d3e-bc1f-54998b878b79 .
+
+condition:de8e5012-a35d-51c3-a576-51e2b03b3fd1 a eCH-0264:Condition ;
+    schema:name "Für Gemüseparzellen im Gewächshaus oder Hochtunnel liegt eine Bodenanalyse vor, die höchstens zwei Jahre alt ist."@de ;
+    prov:wasDerivedFrom passage:3a46f0bd-eb4a-5ecd-bfb2-eea72946a1f3 ;
+    eCH-0264:appliesTo program:790c527d-dade-5fbb-947f-c7843090eff6 .
+
+condition:37491b38-7d0d-58bd-89e0-d83d84fc09dc a eCH-0264:Condition ;
+    schema:name "Im Gemüsebau übersteigt keine einzelne Stickstoffgabe 60 kg Nitrat-Stickstoff pro Hektare."@de ;
+    prov:wasDerivedFrom passage:3a46f0bd-eb4a-5ecd-bfb2-eea72946a1f3 ,
+        passage:6c834ade-0170-5d52-a0de-a6b1d1da69e6 ;
+    eCH-0264:appliesTo program:790c527d-dade-5fbb-947f-c7843090eff6 ,
+        program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .
+
+condition:47b8a6e7-24e5-5522-bcfa-ab9f07301bcd a eCH-0264:Condition ;
+    schema:name "Bei Spinat, ausser Winterspinat, ist vor der ersten Stickstoffdüngung mindestens eine Nmin-Untersuchung durchgeführt."@de ;
+    prov:wasDerivedFrom passage:3a46f0bd-eb4a-5ecd-bfb2-eea72946a1f3 ;
+    eCH-0264:appliesTo program:790c527d-dade-5fbb-947f-c7843090eff6 .
+
+condition:680830e5-f142-5c1e-a5ae-4806cf180cc2 a eCH-0264:Condition ;
+    schema:name "Bei Zuckerrüben wird mit Blattdüngern höchstens 900 g Reinkupfer pro Hektare und Jahr ausgebracht."@de ;
+    prov:wasDerivedFrom passage:2795e331-30dc-5d3d-a539-203614f514d8 ;
+    eCH-0264:appliesTo program:e2eff5de-d2df-5011-ae06-04bbf3417dea .
+
+condition:3b624975-cc44-5adb-9f44-db4866c932d4 a eCH-0264:Condition ;
+    schema:name "Für jede Obstfläche von höchstens 3 ha liegt eine Bodenanalyse vor, die höchstens fünf Jahre alt ist."@de ;
+    prov:wasDerivedFrom passage:fd163b78-5435-5298-a52e-6742eec337e2 ,
+        passage:ae640266-146b-5cc3-9d37-b194036991f9 ;
+    eCH-0264:appliesTo program:e72c946f-affc-5f43-9607-17909a05a55c ,
+        program:a66ca10e-d8a9-53e7-84f5-84024f9fe58b .
+
+condition:cefb0402-16b1-5731-819a-4640f956915b a eCH-0264:Condition ;
+    schema:name "Im Getreide werden keine Vorauflaufherbizide eingesetzt, ausser bei starkem Druck von Ackerfuchsschwanz oder Raygras."@de ;
+    prov:wasDerivedFrom passage:179bdaea-594b-5d10-907a-23bd202f453c ;
+    eCH-0264:appliesTo program:a0b8e2e3-7d8b-5685-9d39-90569009b761 .
+
+condition:f6b71b75-ca9b-526c-a6f3-87da0904b6f0 a eCH-0264:Condition ;
+    schema:name "Von der Ernte der Vorkultur bis zur Ernte des Getreides wird kein Glyphosat eingesetzt."@de ;
+    schema:description "Zwischen der Ernte der Vorkultur und der Saat ist Glyphosat bei Direktsaat, Mulchsaat oder zur Bekämpfung von Problemunkräutern zulässig."@de ;
+    prov:wasDerivedFrom passage:179bdaea-594b-5d10-907a-23bd202f453c ;
+    eCH-0264:appliesTo program:a0b8e2e3-7d8b-5685-9d39-90569009b761 .
+
+condition:524d1f4a-8b87-5640-a9ce-9c62ce569faf a eCH-0264:Condition ;
+    schema:name "Von der Ernte der Vorkultur bis zur Ernte der Labelkultur werden keine chemisch-synthetischen Herbizide eingesetzt, auch nicht zur Einzelstockbehandlung."@de ;
+    schema:description "Bei Getreide ohne chemisch-synthetische Pflanzenschutzmittel ist Glyphosat zwischen der Ernte der Vorkultur und der Saat bei Direktsaat, Mulchsaat oder zur Bekämpfung von Problemunkräutern zulässig."@de ;
+    prov:wasDerivedFrom passage:67ccbbe4-14a9-5fbd-aa54-c2fb082741c2 ,
+        passage:b92ea36a-044b-55a6-84f1-67d26f1e99c0 ;
+    eCH-0264:appliesTo program:afb3cc3b-7c4d-5d70-a0c0-71971bbe5f6c ,
+        program:7e6198c3-7e79-5d3e-bc1f-54998b878b79 .
+
+condition:fb6081e5-3105-5ca0-b3c4-a260f36ef41e a eCH-0264:Condition ;
+    schema:name "Von der Saat bis zur Ernte der Sonnenblumen werden keine chemisch-synthetischen Herbizide eingesetzt, auch nicht zur Einzelstockbehandlung."@de ;
+    prov:wasDerivedFrom passage:0893578d-9bda-5c52-aaf8-a494d792a6d5 ;
+    eCH-0264:appliesTo program:4c9daaa8-15e9-5bf3-877c-252c3a8bbb68 .
+
+condition:06656c2f-2888-5b7f-b235-935f7e644753 a eCH-0264:Condition ;
+    schema:name "Im Mais werden keine Vorauflaufherbizide eingesetzt."@de ;
+    schema:description "Gilt auch für Zuckermais im Gemüsebau."@de ;
+    prov:wasDerivedFrom passage:e5434dd3-58db-55ac-945d-e9ded8689e35 ,
+        passage:0824a66b-8255-5bc4-9647-3fe4aaa32a98 ;
+    eCH-0264:appliesTo program:49570c40-f35c-5593-89c3-8156373ff650 ,
+        program:790c527d-dade-5fbb-947f-c7843090eff6 .
+
+condition:631e2db0-a56d-5c4b-8061-5cc5bb49b1ef a eCH-0264:Condition ;
+    schema:name "Im Speisemais werden keine Herbizide mit den Wirkstoffen Dicamba, MCPA, MCPB oder 2,4-D eingesetzt."@de ;
+    prov:wasDerivedFrom passage:e5434dd3-58db-55ac-945d-e9ded8689e35 ;
+    eCH-0264:appliesTo program:49570c40-f35c-5593-89c3-8156373ff650 .
+
+condition:c3decb0b-87be-59a6-b535-82950dbad1f6 a eCH-0264:Condition ;
+    schema:name "Es werden keine Herbizide mit dem Wirkstoff Bentazon eingesetzt."@de ;
+    prov:wasDerivedFrom passage:0db9ad29-86ef-522a-89a9-506ec3493c1c ,
+        passage:e3f264d9-508f-5b10-a124-2f364acd68d9 ;
+    eCH-0264:appliesTo program:6632fccc-370d-5328-a259-114bfae32f32 ,
+        program:a5eb9875-c036-5e01-9a16-481bda20ece0 .
+
+condition:45131377-8d02-5e5f-8051-7188819d907f a eCH-0264:Condition ;
+    schema:name "Pro Kartoffelsorte wird auf der gesamten Fläche entweder das Unkraut ohne Herbizide reguliert oder das Kraut nicht-chemisch beseitigt."@de ;
+    schema:description "Herbizidlose Unkrautregulierung: mechanisch, ohne Bandbehandlung. Nicht-chemische Krautbeseitigung: thermisch, mechanisch, elektrisch oder mit nicht chemisch-synthetisierten Fettsäuren. Beim Programm Kartoffeln herbizidlos sind beide Massnahmen erfüllt."@de ;
+    prov:wasDerivedFrom passage:0db9ad29-86ef-522a-89a9-506ec3493c1c ;
+    eCH-0264:appliesTo program:6632fccc-370d-5328-a259-114bfae32f32 .
+
+condition:aff19eab-56aa-5080-8827-902903f72d9b a eCH-0264:Condition ;
+    schema:name "In Kartoffeln werden chemisch-synthetische Insektizide nur gegen den Kartoffelkäfer eingesetzt, und nur nach zwei erfolglosen Behandlungen mit Bacillus thuringiensis und mit Sonderbewilligung von IP-SUISSE."@de ;
+    schema:description "Mit Sonderbewilligung zulässig sind Chlorantraniliprol und Spinosad."@de ;
+    prov:wasDerivedFrom passage:0db9ad29-86ef-522a-89a9-506ec3493c1c ;
+    eCH-0264:appliesTo program:6632fccc-370d-5328-a259-114bfae32f32 .
+
+condition:50f6a8a9-fafc-5d78-932d-08369c21fd98 a eCH-0264:Condition ;
+    schema:name "In Kartoffeln werden keine kupferhaltigen Fungizide eingesetzt."@de ;
+    prov:wasDerivedFrom passage:0db9ad29-86ef-522a-89a9-506ec3493c1c ;
+    eCH-0264:appliesTo program:6632fccc-370d-5328-a259-114bfae32f32 .
+
+condition:c86395ca-6b97-5246-a42c-0a535f68180d a eCH-0264:Condition ;
+    schema:name "Labelkartoffeln sind getrennt von der übrigen Ware gelagert."@de ;
+    prov:wasDerivedFrom passage:8bb7d2c2-eab5-5fe4-aca1-95032bd54843 ;
+    eCH-0264:appliesTo program:6632fccc-370d-5328-a259-114bfae32f32 .
+
+condition:bb1d5a6e-4051-5c49-9f63-36122dfe6bf1 a eCH-0264:Condition ;
+    schema:name "Jedes Gebinde mit Labelkartoffeln ist mit einer IP-SUISSE Etikette mit Produzentenname und Sorte gekennzeichnet."@de ;
+    prov:wasDerivedFrom passage:8bb7d2c2-eab5-5fe4-aca1-95032bd54843 ;
+    eCH-0264:appliesTo program:6632fccc-370d-5328-a259-114bfae32f32 .
+
+condition:6a5f9ae8-60ac-5c63-acfa-16fa3f9dde9e a eCH-0264:Condition ;
+    schema:name "Im Gemüsebau werden keine Herbizide mit den Wirkstoffen Bentazon, Dicamba, MCPA, MCPB oder 2,4-D eingesetzt."@de ;
+    prov:wasDerivedFrom passage:0824a66b-8255-5bc4-9647-3fe4aaa32a98 ,
+        passage:80b4ee33-201f-5465-af31-6edf701b7f25 ;
+    eCH-0264:appliesTo program:790c527d-dade-5fbb-947f-c7843090eff6 .
+
+condition:87d1d76c-3f7d-5b76-b749-13c67a5818a6 a eCH-0264:Condition ;
+    schema:name "Im Gemüsebau werden keine Insektizide mit den Wirkstoffen Cypermethrin, Deltamethrin, Imidacloprid oder Thiamethoxam eingesetzt."@de ;
+    prov:wasDerivedFrom passage:0824a66b-8255-5bc4-9647-3fe4aaa32a98 ,
+        passage:80b4ee33-201f-5465-af31-6edf701b7f25 ;
+    eCH-0264:appliesTo program:790c527d-dade-5fbb-947f-c7843090eff6 .
+
+condition:aaa85796-6ca0-5deb-95ae-f000c7766773 a eCH-0264:Condition ;
+    schema:name "In Freilandgemüsekulturen werden Insektizide nur nach Erreichen der Schadschwelle eingesetzt, ermittelt mit Behandlungsempfehlungen oder eigenen Auszählungen."@de ;
+    schema:description "Gilt auch, wenn keine offizielle Schadschwelle vorliegt."@de ;
+    prov:wasDerivedFrom passage:0824a66b-8255-5bc4-9647-3fe4aaa32a98 ;
+    eCH-0264:appliesTo program:790c527d-dade-5fbb-947f-c7843090eff6 .
+
+condition:b3c2f52e-f399-5385-9e44-8282ef8a783d a eCH-0264:Condition ;
+    schema:name "Jede Insektizidbehandlung im Freilandgemüse ist vor der Applikation mit Begründung, Schaderreger und Befallsstärke im Feldkalender eingetragen."@de ;
+    prov:wasDerivedFrom passage:9b54f56f-9f36-5fae-acce-4102b9ec199c ,
+        passage:0824a66b-8255-5bc4-9647-3fe4aaa32a98 ;
+    eCH-0264:appliesTo program:790c527d-dade-5fbb-947f-c7843090eff6 .
+
+condition:d7c44cc7-bcbf-533a-981b-961b117c8bda a eCH-0264:Condition ;
+    schema:name "In Gewächshausgemüsekulturen werden keine Insektizide eingesetzt, ausser mit Sonderbewilligung der regionalen Anbauberatung."@de ;
+    prov:wasDerivedFrom passage:0824a66b-8255-5bc4-9647-3fe4aaa32a98 ;
+    eCH-0264:appliesTo program:790c527d-dade-5fbb-947f-c7843090eff6 .
+
+condition:89360450-b4db-5851-ae73-6ea354f35a19 a eCH-0264:Condition ;
+    schema:name "Bei Karotten werden Insektizide gegen die Möhrenfliege nur nach Erreichen der Schadschwelle und nach Absprache mit der regionalen Anbauberatung eingesetzt."@de ;
+    prov:wasDerivedFrom passage:80b4ee33-201f-5465-af31-6edf701b7f25 ;
+    eCH-0264:appliesTo program:790c527d-dade-5fbb-947f-c7843090eff6 .
+
+condition:3a8f0ce3-91ae-524f-9d40-1d96a1a47b0d a eCH-0264:Condition ;
+    schema:name "Bei Karotten werden keine kupferhaltigen Fungizide eingesetzt."@de ;
+    prov:wasDerivedFrom passage:80b4ee33-201f-5465-af31-6edf701b7f25 ;
+    eCH-0264:appliesTo program:790c527d-dade-5fbb-947f-c7843090eff6 .
+
+condition:fe0d8b8d-f460-5b4e-9c39-197e3f260140 a eCH-0264:Condition ;
+    schema:name "Bei Sellerie, Kreuzblütlern und Randen wird pro Spritzung höchstens 150 g Reinkupfer pro Hektare eingesetzt."@de ;
+    prov:wasDerivedFrom passage:0824a66b-8255-5bc4-9647-3fe4aaa32a98 ;
+    eCH-0264:appliesTo program:790c527d-dade-5fbb-947f-c7843090eff6 .
+
+condition:747d0673-586d-5900-ac40-de79f430e7dc a eCH-0264:Condition ;
+    schema:name "Bei Nüsslisalat, Süsskartoffeln und Zuckermais werden keine Insektizide eingesetzt."@de ;
+    prov:wasDerivedFrom passage:0824a66b-8255-5bc4-9647-3fe4aaa32a98 ;
+    eCH-0264:appliesTo program:790c527d-dade-5fbb-947f-c7843090eff6 .
+
+condition:dc991da5-698f-5ce6-aae1-ccebfaf8aba9 a eCH-0264:Condition ;
+    schema:name "Bei Nüsslisalat, Süsskartoffeln und Zuckermais werden keine Fungizide eingesetzt."@de ;
+    prov:wasDerivedFrom passage:0824a66b-8255-5bc4-9647-3fe4aaa32a98 ;
+    eCH-0264:appliesTo program:790c527d-dade-5fbb-947f-c7843090eff6 .
+
+condition:1f1917d6-679f-55d2-9a91-2f9acc5a7959 a eCH-0264:Condition ;
+    schema:name "Bei beheizten Gemüsekulturen im Gewächshaus stammen mindestens 50 Prozent der Energie für Strom oder Heizung aus erneuerbaren Quellen."@de ;
+    prov:wasDerivedFrom passage:3ed5c299-f0b5-559f-99bf-f4c9074a6eaa ;
+    eCH-0264:appliesTo program:790c527d-dade-5fbb-947f-c7843090eff6 .
+
+condition:e0029af3-4979-5871-a441-513a5a1f6b65 a eCH-0264:Condition ;
+    schema:name "Ausser in Junganlagen werden in den Baumstreifen höchstens zwei Behandlungen pro Jahr mit Blattherbiziden durchgeführt."@de ;
+    schema:description "Junganlagen: von der Pflanzung bis und mit drittem Anbaujahr (Tafelkernobst) beziehungsweise fünftem Anbaujahr (Steinobst). Alternative (Variante 2): Teilnahme am Beitrag für den Verzicht auf Herbizide in Dauerkulturen nach Art. 71a DZV."@de ;
+    prov:wasDerivedFrom passage:2b954e59-3db5-56cf-af33-9f5ca159998b ,
+        passage:0f95bb1b-9ca1-543e-b268-bd25e30ed6aa ;
+    eCH-0264:appliesTo program:e72c946f-affc-5f43-9607-17909a05a55c ,
+        program:a5525489-5c30-50b6-91db-3ae3e63c36e8 .
+
+condition:12eefee1-39c1-5b2f-9894-b0815ca05fc0 a eCH-0264:Condition ;
+    schema:name "In den Obstanlagen werden keine Bodenherbizide eingesetzt."@de ;
+    schema:description "Alternative (Variante 2): Teilnahme am Beitrag für den Verzicht auf Herbizide in Dauerkulturen nach Art. 71a DZV."@de ;
+    prov:wasDerivedFrom passage:2b954e59-3db5-56cf-af33-9f5ca159998b ,
+        passage:0f95bb1b-9ca1-543e-b268-bd25e30ed6aa ;
+    eCH-0264:appliesTo program:e72c946f-affc-5f43-9607-17909a05a55c ,
+        program:a5525489-5c30-50b6-91db-3ae3e63c36e8 .
+
+condition:6d3cbe73-10f7-5bf5-8e36-9e61ff6c0e16 a eCH-0264:Condition ;
+    schema:name "In den Fahrgassen der Obstanlagen werden keine Wuchsstoffe eingesetzt."@de ;
+    schema:description "Alternative (Variante 2): Teilnahme am Beitrag für den Verzicht auf Herbizide in Dauerkulturen nach Art. 71a DZV."@de ;
+    prov:wasDerivedFrom passage:2b954e59-3db5-56cf-af33-9f5ca159998b ,
+        passage:0f95bb1b-9ca1-543e-b268-bd25e30ed6aa ;
+    eCH-0264:appliesTo program:e72c946f-affc-5f43-9607-17909a05a55c ,
+        program:a5525489-5c30-50b6-91db-3ae3e63c36e8 .
+
+condition:9214be0f-303e-5171-a43a-00c9a2c14e15 a eCH-0264:Condition ;
+    schema:name "Während der Vegetationsperiode sind die von Echtem Mehltau befallenen Triebe entfernt und aus der Anlage geräumt."@de ;
+    prov:wasDerivedFrom passage:56ad8c58-8e35-55cb-b8ce-1c697b78d6e8 ;
+    eCH-0264:appliesTo program:e72c946f-affc-5f43-9607-17909a05a55c .
+
+condition:48703eab-7f8d-5eb1-b4d8-87c8a513f90f a eCH-0264:Condition ;
+    schema:name "Fruchtmumien sind spätestens beim Rückschnitt entfernt."@de ;
+    prov:wasDerivedFrom passage:56ad8c58-8e35-55cb-b8ce-1c697b78d6e8 ;
+    eCH-0264:appliesTo program:e72c946f-affc-5f43-9607-17909a05a55c .
+
+condition:11e9f598-7796-54a5-88ba-2b0f62a38a3f a eCH-0264:Condition ;
+    schema:name "Das Laub ist im Herbst aus der Reihe entfernt und zerkleinert, bei späten Sorten spätestens im Frühjahr gemulcht."@de ;
+    prov:wasDerivedFrom passage:56ad8c58-8e35-55cb-b8ce-1c697b78d6e8 ;
+    eCH-0264:appliesTo program:e72c946f-affc-5f43-9607-17909a05a55c .
+
+condition:a5b2d055-4249-531d-922c-555470f8713d a eCH-0264:Condition ;
+    schema:name "In Kernobstanlagen ab 0,5 ha wird der Apfelwickler ohne synthetische Insektizide bekämpft."@de ;
+    schema:description "Zulässig sind die Verwirrungstechnik und natürliche Insektizide, z. B. Granuloseviren."@de ;
+    prov:wasDerivedFrom passage:03068755-33d5-5134-a740-8133a71bc905 ;
+    eCH-0264:appliesTo program:e72c946f-affc-5f43-9607-17909a05a55c .
+
+condition:21eb36f6-4e5a-5b85-b4e5-be6f6d59f745 a eCH-0264:Condition ;
+    schema:name "Vom Spätwinter bis zur Blüte wird der Birnenblattsauger mit Kaolin-Produkten bekämpft."@de ;
+    prov:wasDerivedFrom passage:03068755-33d5-5134-a740-8133a71bc905 ;
+    eCH-0264:appliesTo program:e72c946f-affc-5f43-9607-17909a05a55c .
+
+condition:a325916e-3053-504a-a318-0d0beb7a384a a eCH-0264:Condition ;
+    schema:name "Ab dem 30. Juni wird der Birnenblattsauger nur mit Seifenpräparaten oder ähnlichen Mitteln bekämpft."@de ;
+    prov:wasDerivedFrom passage:03068755-33d5-5134-a740-8133a71bc905 ;
+    eCH-0264:appliesTo program:e72c946f-affc-5f43-9607-17909a05a55c .
+
+condition:4a9b304f-edc9-581b-a22c-a6ce709b803c a eCH-0264:Condition ;
+    schema:name "In Niederstammanlagen mit Steinobst wird mindestens eine vorbeugende Massnahme gegen Schädlinge angewendet: Flugüberwachung mit Fallen, Verwirrungstechnik oder Granuloseviren."@de ;
+    schema:description "Die zulässigen Massnahmen sind je Art (Aprikosen und Pfirsiche, Kirschen, Zwetschgen und Pflaumen) in den Richtlinien aufgezählt."@de ;
+    prov:wasDerivedFrom passage:b7f7e8f4-d40a-55d9-9730-19592d3a502b ;
+    eCH-0264:appliesTo program:a5525489-5c30-50b6-91db-3ae3e63c36e8 .
+
+condition:a9c6f9df-f4e0-59ea-8d2a-78fd13fb702a a eCH-0264:Condition ;
+    schema:name "Pro Hochstamm-Kernobstbaum bestehen auf dem Betrieb höchstens 0,8 Aren Niederstamm-Kernobstanlagen."@de ;
+    schema:description "Entspricht einem Hochstammanteil von mindestens 60 Prozent."@de ;
+    prov:wasDerivedFrom passage:d2a10fe7-7095-592d-9a85-539ad152c5fc ;
+    eCH-0264:appliesTo program:4bf733d1-218e-5bbf-9809-afb5f83ca5c4 .
+
+condition:e73081d1-dcc3-5e22-b940-3a4c367bac04 a eCH-0264:Condition ;
+    schema:name "Werden Beerenkulturen mit einer anderen Methode als Tröpfchenbewässerung oder Micro Jet bewässert, wird dafür kein Trinkwasser verwendet."@de ;
+    schema:description "Ausgenommen sind die Anwachsphase und der Frostschutz."@de ;
+    prov:wasDerivedFrom passage:5f055f42-dbe4-52bd-885e-5044bf897bb7 ;
+    eCH-0264:appliesTo program:4c8d7538-bc88-5f3a-a71d-2d4b6a2d2136 .
+
+condition:08b8a5dd-ca62-5d39-ac2e-9832104a4c7c a eCH-0264:Condition ;
+    schema:name "Werden Beeren im Freiland oder Tunnel weder mit Reihendüngung noch mit Fertigation gedüngt, wird ein Teil organischer Dünger eingesetzt."@de ;
+    prov:wasDerivedFrom passage:f149834d-91be-5a28-942a-399382c6fbb0 ;
+    eCH-0264:appliesTo program:4c8d7538-bc88-5f3a-a71d-2d4b6a2d2136 .
+
+condition:1d24365a-531e-556a-b6cb-eddb7a060ceb a eCH-0264:Condition ;
+    schema:name "In Substratkulturen von Beeren erfolgt die Düngung über Fertigation."@de ;
+    prov:wasDerivedFrom passage:f149834d-91be-5a28-942a-399382c6fbb0 ;
+    eCH-0264:appliesTo program:4c8d7538-bc88-5f3a-a71d-2d4b6a2d2136 .
+
+condition:332aa517-cd98-5220-b0da-8916b8f3b0d5 a eCH-0264:Condition ;
+    schema:name "Bei nicht aufgespanntem Witterungsschutz werden Pflanzenschutzmittel in Beerenkulturen mit präziser Applikationstechnik oder mit Antidriftdüsen ausgebracht."@de ;
+    prov:wasDerivedFrom passage:c972965b-d4b9-5246-9f8a-3e00dea4761a ;
+    eCH-0264:appliesTo program:4c8d7538-bc88-5f3a-a71d-2d4b6a2d2136 .
+
+condition:4cd1978d-6a93-5121-adea-b712f9ebd0bb a eCH-0264:Condition ;
+    schema:name "Bei beheizten Beerenkulturen wird beim Strom oder bei der Heizung ein Teil erneuerbare Energie eingesetzt."@de ;
+    prov:wasDerivedFrom passage:5e9f7a14-f4cc-5fcc-b3f9-8ed03efb0560 ;
+    eCH-0264:appliesTo program:4c8d7538-bc88-5f3a-a71d-2d4b6a2d2136 .
+
+condition:53beb25e-5723-5726-8bcd-7c9271ce7041 a eCH-0264:Condition ;
+    schema:name "Ab dem sechsten Anbaujahr werden in der Reihe und unter den Bäumen von Baumnussanlagen keine chemisch-synthetischen Herbizide eingesetzt."@de ;
+    schema:description "Nicht dauerhaft begrünte Flächen werden mechanisch, mit Pelargonsäure, Hochdruckwasser oder Brenner unkrautfrei gehalten."@de ;
+    prov:wasDerivedFrom passage:c7cbaba5-8558-5fca-8d47-42d60851e165 ;
+    eCH-0264:appliesTo program:a66ca10e-d8a9-53e7-84f5-84024f9fe58b .
+
+condition:e3bee4a1-d5ca-54cc-8e9d-e4ee7db4380e a eCH-0264:Condition ;
+    schema:name "Ab Mitte Juni wird in Baumnussanlagen höchstens jedes zweite Jahr eine Behandlung mit synthetischen Fungiziden durchgeführt."@de ;
+    schema:description "Die übrigen Fungizidbehandlungen ab Mitte Juni erfolgen mit Mitteln, die für den biologischen Landbau zugelassen sind."@de ;
+    prov:wasDerivedFrom passage:4e9ec705-b5e1-523b-891c-fa8a736e8610 ;
+    eCH-0264:appliesTo program:a66ca10e-d8a9-53e7-84f5-84024f9fe58b .
+
+condition:a4f0a5cd-1ed1-506e-8c5e-c92550a6b394 a eCH-0264:Condition ;
+    schema:name "Den Milchkühen wird kein Soja verfüttert."@de ;
+    schema:description "Gilt auch für die Komponenten des Kraftfutters und für totale Mischrationen."@de ;
+    prov:wasDerivedFrom passage:a45cff8f-bbfa-555b-b775-3dd9fe95ff93 ,
+        passage:2d48d31c-bdbe-54e2-a551-0676f3ef13b2 ;
+    eCH-0264:appliesTo program:c4c86204-754c-5ac5-a76d-fc9e5b9a0a56 .
+
+condition:83ed93eb-3e7f-502c-a04c-664f5d6cdace a eCH-0264:Condition ;
+    schema:name "Alle Milchkühe werden nach den Anforderungen des RAUS-Programms gehalten."@de ;
+    schema:description "Nachweis über einen gültigen RAUS-Kontrollbericht für die Kategorie Milchkühe."@de ;
+    prov:wasDerivedFrom passage:b97acf63-9d07-5fe1-aaa7-7987b7b5085e ,
+        passage:becc878f-da8d-586c-bd74-3e5389393fdd ;
+    eCH-0264:appliesTo program:c4c86204-754c-5ac5-a76d-fc9e5b9a0a56 .
+
+condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 a eCH-0264:Condition ;
+    schema:name "Im Punktesystem IP-SUISSE Wiesenmilch erreicht der Betrieb mindestens 40 Punkte."@de ;
+    schema:description "Die 13 Indikatoren und ihre Bewertung sind im Leitfaden IP-SUISSE Wiesenmilch beschrieben; insgesamt sind 94 Punkte möglich."@de ;
+    prov:wasDerivedFrom passage:c91cd519-5c14-5627-a87c-ce6d58200df7 ,
+        passage:e2ba9966-9765-5fc7-813a-9277925e722e ,
+        passage:6beedae2-6198-51b7-963c-9b596f1cef2b ,
+        passage:3d526a5f-f8e0-5d05-a967-d8d03231671b ,
+        passage:d17dd8ce-6174-5acb-a9bb-e05358656792 ,
+        passage:4d661d7b-e572-5283-a7a2-783c4b277f6f ,
+        passage:e0291351-9dd4-550b-b813-e087c4bde12d ;
+    eCH-0264:appliesTo program:c4c86204-754c-5ac5-a76d-fc9e5b9a0a56 .
+
+condition:fe7aac21-4577-5ab2-9088-63d254986a01 a eCH-0264:Condition ;
+    schema:name "In den Indikatoren Weideanteil, Grünfutteranteil, Anteil betriebseigenes Wiesenfutter und Kraftfuttereinsatz erreicht der Betrieb zusammen mindestens 20 Punkte."@de ;
+    prov:wasDerivedFrom passage:c91cd519-5c14-5627-a87c-ce6d58200df7 ,
+        passage:e2ba9966-9765-5fc7-813a-9277925e722e ,
+        passage:6beedae2-6198-51b7-963c-9b596f1cef2b ,
+        passage:3d526a5f-f8e0-5d05-a967-d8d03231671b ,
+        passage:d17dd8ce-6174-5acb-a9bb-e05358656792 ;
+    eCH-0264:appliesTo program:c4c86204-754c-5ac5-a76d-fc9e5b9a0a56 .

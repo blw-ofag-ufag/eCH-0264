@@ -1,0 +1,1399 @@
+# ==============================================================================
+# CONDITIONS: LABEL: SWISSGAP
+# ==============================================================================
+#
+# Conditions of SwissGAP Früchte, Gemüse, Kartoffeln (FGK) and SwissGAP Hortikultur, behind the Agricheck
+# SwissGAP checklist (FGK). Sources: Checkliste (Technische Anforderungen) SwissGAP Produktion / Suisse Garantie
+# Produktion 2017_V3.1 for FGK, SwissGAP Konzept FGK, Logoreglement and SwissGAP Hortikultur. Conditions shared by
+# both programs cite the passages of both; where the FGK checklist states a different rule, FGK has its own condition.
+# A few FGK conditions without a checklist item still rest on the Hortikultur passage (schema:description says so).
+# Not recorded: residue monitoring, document control, food waste, soil type, forklifts, specifications for packaging
+# and service providers, cooperation on water use and labelling law (no item in the checklist), and the Leitbild.
+
+@prefix condition:       <https://agriculture.ld.admin.ch/inspections/condition/> .
+@prefix passage:         <https://agriculture.ld.admin.ch/inspections/passage/> .
+@prefix program:         <https://agriculture.ld.admin.ch/inspections/program/> .
+@prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
+@prefix prov:            <http://www.w3.org/ns/prov#> .
+@prefix schema:          <http://schema.org/> .
+
+condition:4f94ff53-d68d-551c-938e-ee5f8dae2602 a eCH-0264:Condition ;
+    schema:name "Mindestens einmal pro Kalenderjahr ist eine vollständige Selbstkontrolle anhand der SwissGAP-Checkliste für alle angemeldeten Kulturen und Standorte durchgeführt."@de ;
+    prov:wasDerivedFrom passage:5a4f7eb7-6e02-543f-9cfd-8956a7560f0c ,
+        passage:a9f217aa-fe91-5f5b-8647-cc86fdc9c162 ,
+        passage:eb5a473a-4225-513d-b080-c7f23abdd1be ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:0e095b22-aafc-514a-8dc3-f9e43d70eb38 a eCH-0264:Condition ;
+    schema:name "In der Selbstkontrolle ist bei jedem mit «Nein» beantworteten Kontrollpunkt der Mangel kommentiert."@de ;
+    prov:wasDerivedFrom passage:5a4f7eb7-6e02-543f-9cfd-8956a7560f0c ,
+        passage:949c45cf-39ca-5260-8a5c-a921f6a8ec73 ,
+        passage:a9f217aa-fe91-5f5b-8647-cc86fdc9c162 ,
+        passage:eb5a473a-4225-513d-b080-c7f23abdd1be ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:52aa9490-dcd9-5691-b20d-8d4b6d1a085f a eCH-0264:Condition ;
+    schema:name "Die ausgefüllten Checklisten der Selbstkontrolle sind mindestens fünf Jahre aufbewahrt."@de ;
+    schema:description "Elektronisch auf Agrosolution ausgefüllte Checklisten werden dort aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:5a4f7eb7-6e02-543f-9cfd-8956a7560f0c ,
+        passage:2cba93b5-5d05-51a1-a8d1-59d73c70c613 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:fe73ca7d-60c4-500a-b53b-513e679693ad a eCH-0264:Condition ;
+    schema:name "Sind in der Selbstkontrolle nicht 100 Prozent der kritischen und mindestens 95 Prozent der nicht kritischen Muss-Kriterien erfüllt, sind Korrekturmassnahmen festgelegt und umgesetzt."@de ;
+    schema:description "Die Erfüllungsgrade sind im Inspektions- und Zertifizierungskonzept FGK definiert."@de ;
+    prov:wasDerivedFrom passage:8f34906d-7139-5d6f-a775-4e69d6623d92 ,
+        passage:b4961d16-14f1-514e-8830-eb9accc4a705 ,
+        passage:86c7bab0-3699-5843-bb09-f538164dbd66 ,
+        passage:285d4c73-0989-5c79-a20c-711f3a9b5ac4 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:d1e21182-60f4-5b8d-90e2-63599ff53e9f a eCH-0264:Condition ;
+    schema:name "Bei neu angemeldeten Betrieben liegen bei der ersten Inspektion vollständige Aufzeichnungen über mindestens die letzten drei Monate vor."@de ;
+    schema:description "Die Aufbewahrungsdauer der Aufzeichnungen unterscheidet sich: in SwissGAP Hortikultur mindestens 2 Jahre, nach der Checkliste SwissGAP Produktion mindestens 5 Jahre."@de ;
+    prov:wasDerivedFrom passage:212cd2e3-6938-5da1-8827-7e92bdfd1da2 ,
+        passage:2cba93b5-5d05-51a1-a8d1-59d73c70c613 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ,
+        program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .
+
+condition:9b0f1442-62d6-506d-814f-c7afcbbee67b a eCH-0264:Condition ;
+    schema:name "Jede Parzelle und jedes Gewächshaus ist mit einem eindeutigen Code (z. B. Nummer, Flurname) gekennzeichnet, der in allen flächenbezogenen Aufzeichnungen verwendet wird."@de ;
+    schema:description "Eine Beschilderung ist nicht nötig, wenn die Flächen anhand eines Plans eindeutig identifizierbar sind."@de ;
+    prov:wasDerivedFrom passage:c5478a2d-e3f3-5d03-92ec-9d2972a0c892 ;
+    eCH-0264:appliesTo program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:d02ee422-751b-5afa-bf04-f88cde814dc1 a eCH-0264:Condition ;
+    schema:name "In den für das Label angemeldeten Sektoren (Früchte, Gemüse, Kartoffeln) sind sämtliche Kulturen nach den Anforderungen des Labels produziert."@de ;
+    schema:description "Nach der Checkliste SwissGAP Produktion / Suisse Garantie Produktion gilt dies auch im geschützten Anbau und für Kulturen zur Direktvermarktung; ausgenommen sind Flächen zur Selbstversorgung (z. B. Hausgärten)."@de ;
+    prov:wasDerivedFrom passage:d14171a1-edc1-57c2-a411-0760fbb44199 ,
+        passage:68ec2564-0e56-5050-8177-0cb8811ce840 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .
+
+condition:db9564d0-d9a2-52cf-ba9a-e694dae82087 a eCH-0264:Condition ;
+    schema:name "Bei Lohnarbeiten hält der Lohnunternehmer die von seinem Auftrag betroffenen SwissGAP-Kontrollpunkte ein, und die zugehörigen Aufzeichnungen liegen beim Betrieb vor."@de ;
+    schema:description "Der auftraggebende Betrieb ist dafür verantwortlich; eine Vereinbarung mit dem Lohnunternehmer ist ein mögliches Mittel."@de ;
+    prov:wasDerivedFrom passage:80e33f39-6b11-5cf0-b572-faa720592e60 ,
+        passage:dae43164-875e-58c2-82f9-99828e49ec77 ,
+        passage:924c2d1f-928e-5efe-bc01-46716fca8ad6 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:8d384a5b-559d-51d3-9d11-6686711a2033 a eCH-0264:Condition ;
+    schema:name "Eine namentlich bezeichnete Person der Betriebsleitung ist für die Arbeitssicherheit und die sozialen Belange der Arbeitskräfte verantwortlich."@de ;
+    schema:description "Sofern nichts anderes festgelegt ist, ist dies die Betriebsleiterin oder der Betriebsleiter."@de ;
+    prov:wasDerivedFrom passage:aa3f5c7d-a9d8-5b9b-92de-0570c9e3813b ,
+        passage:bbc5cfa8-3605-59f6-bf0d-aae25a2378b1 ,
+        passage:0b5566c5-dc2d-5a7e-87a4-5e03d46789ab ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:ca202dd9-4c9a-5253-ae07-c447826d6e29 a eCH-0264:Condition ;
+    schema:name "Die Person, die über Art und Menge der eingesetzten Düngemittel entscheidet, kann ihre Fachkompetenz mit einer Aus- oder Weiterbildung, einem Fachkurs oder Praxiserfahrung nachweisen."@de ;
+    schema:description "SwissGAP Hortikultur verlangt ohne Kurs- oder Ausbildungsnachweis 2 Jahre Praxiserfahrung. Bestimmt eine kantonale Beratung oder eine Düngemittelfirma die Mittel, gilt der Nachweis als erbracht."@de ;
+    prov:wasDerivedFrom passage:96cc8e92-3112-5951-9452-40234b8a37de ,
+        passage:98663f5d-a553-579a-90be-c78557e2e39a ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:7ba4f651-69a4-5ea9-a49f-c9ec49decc50 a eCH-0264:Condition ;
+    schema:name "Die auf dem Betrieb für den Pflanzenschutz verantwortliche Person besitzt die Fachbewilligung für die Verwendung von Pflanzenschutzmitteln."@de ;
+    schema:description "Die Fachbewilligung deckt die Schulung zum integrierten Pflanzenschutz ab. Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:90ba17f3-79e8-5412-8af7-20c29545bddd ,
+        passage:96cc8e92-3112-5951-9452-40234b8a37de ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:d100c5ce-bdd3-5be2-a90a-418bba1dbfb7 a eCH-0264:Condition ;
+    schema:name "Alle Arbeitskräfte einschliesslich Betriebsleitung sind in den Hygieneanweisungen des Betriebs geschult."@de ;
+    schema:description "SwissGAP Hortikultur verlangt eine jährliche Wiederholung der Schulung."@de ;
+    prov:wasDerivedFrom passage:0b4e14af-f264-54c9-911f-ea5409d4286e ,
+        passage:672933a0-bc79-559b-a70f-da3a21e12ca8 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:fef76f6c-522f-5016-b4cc-571b37edf684 a eCH-0264:Condition ;
+    schema:name "Alle Arbeitskräfte einschliesslich Betriebsleitung sind in den Gesundheits- und Sicherheitsverfahren des Betriebs geschult."@de ;
+    schema:description "SwissGAP Hortikultur verlangt eine jährliche Wiederholung der Schulung."@de ;
+    prov:wasDerivedFrom passage:0b4e14af-f264-54c9-911f-ea5409d4286e ,
+        passage:df250581-0cbe-5a36-983e-713e17992158 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:c8fd4f2d-8ef4-57a2-bcfd-ffaac048187e a eCH-0264:Condition ;
+    schema:name "Arbeitskräfte, die Pflanzenschutzmittel, Biozide, Desinfektionsmittel oder andere gefährliche Stoffe anwenden oder gefährliche Maschinen bedienen, haben dafür eine nachgewiesene Instruktion oder Schulung erhalten."@de ;
+    prov:wasDerivedFrom passage:80164e27-f17e-59af-bc8d-3f2293390086 ,
+        passage:e5b754e9-ee23-5231-95f0-c67fec903a71 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:bc771ed6-d463-5cb8-8e86-8d83001552cb a eCH-0264:Condition ;
+    schema:name "Für alle Arbeitskräfte liegen die für ihren Verantwortungsbereich nötigen Ausbildungs- und Schulungsnachweise mit Datum, Thema, Instruktor und Teilnehmenden vor."@de ;
+    prov:wasDerivedFrom passage:c753eb74-ad0d-5e82-a1cc-2e87c13b0e2a ,
+        passage:672933a0-bc79-559b-a70f-da3a21e12ca8 ,
+        passage:df250581-0cbe-5a36-983e-713e17992158 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:b7bcc12f-d8c3-5d13-89bb-bfa85427e090 a eCH-0264:Condition ;
+    schema:name "Bei Arbeiten auf dem Feld und an Sortier- und Abpacklinien ist pro 50 Angestellte mindestens eine Person mit Erste-Hilfe-Ausbildung anwesend."@de ;
+    schema:description "Als ausgebildet gelten Personen mit einem Nothelferkurs der letzten fünf Jahre; die Agricheck-Checkliste SwissGAP FGK verlangt eine Auffrischung alle fünf Jahre."@de ;
+    prov:wasDerivedFrom passage:5cf9b339-080c-5fc9-8025-e95c11becc32 ,
+        passage:72ac50ea-2de2-520e-bfc2-2b444812f8a0 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:b7aef497-cdcb-548e-bb91-aff76fdfdd54 a eCH-0264:Condition ;
+    schema:name "Herkunft und Verwendung des Bewässerungswassers und des übrigen vor der Ernte verwendeten Wassers sind dokumentiert und bezüglich Anfälligkeit auf chemische und physikalische Verunreinigungen beurteilt."@de ;
+    schema:description "Bei Trinkwasser aus dem öffentlichen Netz gilt der Nachweis durch den Wasserversorger als erbracht. Die Agricheck-Checkliste SwissGAP FGK fasst dies in der «Risikoanalyse Wasser» zusammen und verlangt zusätzlich die Beurteilung mikrobieller Verunreinigungen."@de ;
+    prov:wasDerivedFrom passage:5952a22d-7c8b-54ee-b771-322ac36594bd ,
+        passage:9fe34245-b783-58ac-9033-932f61c1541d ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:7e08ae20-9c47-5aff-9cd7-80b1cf5c01c9 a eCH-0264:Condition ;
+    schema:name "Eine Gefahrenanalyse zu den Umweltauswirkungen des betrieblichen Wassermanagements liegt vor und ist bei Änderungen überprüft."@de ;
+    schema:description "SwissGAP Hortikultur verlangt zusätzlich eine jährliche Überprüfung. Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:6c278ae7-8c3e-5cc6-8c19-30ea5c8c59e3 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:74e6fd65-074b-5f6b-8332-f8ceaafbfecd a eCH-0264:Condition ;
+    schema:name "Im Betriebsplan sind die Einrichtungen des Bewässerungssystems für Freilandkulturen (z. B. Wasserentnahmestelle, Pumpstation, Reservoir) eingezeichnet."@de ;
+    prov:wasDerivedFrom passage:eac4a65f-8a64-5b0c-b41b-92777f95c43a ,
+        passage:54306bd4-c664-51a0-87df-cfc2f104e10a ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:ab053f9c-b7ed-53e5-9e64-a488a506cad8 a eCH-0264:Condition ;
+    schema:name "Für die Bewässerung wird kein unbehandeltes Abwasser verwendet."@de ;
+    schema:description "SwissGAP Hortikultur schliesst auch behandeltes Abwasser aus; nach der Agricheck-Checkliste SwissGAP FGK ist aufbereitetes Abwasser mit Analysen gemäss Risikoanalyse Wasser zulässig."@de ;
+    prov:wasDerivedFrom passage:2904011b-eb45-5951-9856-8f605544ab90 ,
+        passage:2bd3d19c-1c08-5cf6-8699-d8dc6b7af0ba ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:a2a1e955-e8d7-5431-bb2a-b5a66a243339 a eCH-0264:Condition ;
+    schema:name "Vor der Ausbringung organischer Dünger, die nicht von zertifizierten Herstellern stammen, ist eine Gefahrenanalyse durchgeführt, die Art und Herkunft des Düngers, Herstellungsmethode, Unkrautsamen, Schwermetallgehalte sowie Zeitpunkt und Art der Ausbringung berücksichtigt."@de ;
+    schema:description "Der Text steht in der Passage zu Kap. 5.1.3; er gehört zum folgenden Kontrollpunkt 5.1.4."@de ;
+    prov:wasDerivedFrom passage:3697a819-21d6-528c-9967-7ac6c452f34c ,
+        passage:e37422c8-cc9b-57d5-9709-68d8ae6d2a06 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:f94d1280-33f8-597f-82c3-28e2ca4df342 a eCH-0264:Condition ;
+    schema:name "Eine schriftliche Risikoanalyse zu Arbeitssicherheit und Gesundheitsschutz liegt vor und ist bei Änderungen, die Sicherheit und Gesundheit der Arbeitskräfte betreffen, überprüft."@de ;
+    schema:description "Betriebe mit Angestellten sind einer Branchenlösung (z. B. AgriTop) angeschlossen oder setzen eine andere von der EKAS anerkannte Lösung um."@de ;
+    prov:wasDerivedFrom passage:bbc5cfa8-3605-59f6-bf0d-aae25a2378b1 ,
+        passage:95d72824-ed63-5dc9-a376-229e78079804 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:13f9410b-4dab-5cf7-90ac-7dcc31fb25bd a eCH-0264:Condition ;
+    schema:name "Gesundheits- und Arbeitsverfahren decken mindestens die in der Risikoanalyse zur Arbeitssicherheit ermittelten Gefahren ab."@de ;
+    schema:description "Der Text steht in der Passage zu Kap. 14.1.1; er gehört zum folgenden Kontrollpunkt 14.1.2. Bei Teilnahme an einer Branchenlösung ist dieser Bereich abgedeckt. Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:bbc5cfa8-3605-59f6-bf0d-aae25a2378b1 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:5549bd66-634c-5c6b-b4f4-e5c50eda2dfc a eCH-0264:Condition ;
+    schema:name "Hygieneanweisungen sind sichtbar angebracht, mit Symbolen oder in den vorherrschenden Sprachen der Arbeitskräfte."@de ;
+    schema:description "Kap. 14.1.2, in der Passage zu Kap. 14.1.1 enthalten."@de ;
+    prov:wasDerivedFrom passage:bbc5cfa8-3605-59f6-bf0d-aae25a2378b1 ,
+        passage:ac64f1d6-ebb6-586c-a465-cd055c734a6c ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:4584e86f-30ae-58d6-97ed-b0f06abb6015 a eCH-0264:Condition ;
+    schema:name "Die ausgehängten Hygieneanweisungen weisen auf das Händewaschen hin."@de ;
+    schema:description "Kap. 14.1.2, in der Passage zu Kap. 14.1.1 enthalten."@de ;
+    prov:wasDerivedFrom passage:bbc5cfa8-3605-59f6-bf0d-aae25a2378b1 ,
+        passage:46052e06-a042-5896-8127-7408c70caef0 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:c29bd892-6d0a-52c2-92bb-c188d0e234ff a eCH-0264:Condition ;
+    schema:name "Die ausgehängten Hygieneanweisungen enthalten Einschränkungen für Rauchen, Essen und Trinken in bestimmten Bereichen."@de ;
+    schema:description "Kap. 14.1.2, in der Passage zu Kap. 14.1.1 enthalten."@de ;
+    prov:wasDerivedFrom passage:bbc5cfa8-3605-59f6-bf0d-aae25a2378b1 ;
+    eCH-0264:appliesTo program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:1cd0c87d-bc14-5486-8cfe-3de8b9225899 a eCH-0264:Condition ;
+    schema:name "In der Nähe der Arbeitsstätte stehen den Arbeitskräften Toiletten in gutem hygienischem Zustand zur Verfügung."@de ;
+    schema:description "Kap. 14.4.3, in der Passage zu Kap. 14.4.2 enthalten. Im Freiland gelten Toiletten innerhalb von 500 m als in der Nähe; die Ausnahmen für die Erreichbarkeit mit einem Fahrzeug unterscheiden sich zwischen FGK und Hortikultur."@de ;
+    prov:wasDerivedFrom passage:8f95b02e-c501-5873-a8f2-d81d10752068 ,
+        passage:1283d0b8-eff4-598e-9d08-2288b4ab32e0 ,
+        passage:9587160a-972e-564c-bfd0-ed972be78f02 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:723581f3-aae5-5b6a-a496-f56d0810792c a eCH-0264:Condition ;
+    schema:name "Bei den Toiletten bestehen Möglichkeiten zum Händewaschen."@de ;
+    schema:description "Kap. 14.4.3, in der Passage zu Kap. 14.4.2 enthalten."@de ;
+    prov:wasDerivedFrom passage:8f95b02e-c501-5873-a8f2-d81d10752068 ,
+        passage:9587160a-972e-564c-bfd0-ed972be78f02 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:5ce615f4-9cc5-5281-b51e-0d5a6a4013b7 a eCH-0264:Condition ;
+    schema:name "Verpackungsmaterial für Konsumenten ist sauber und trocken gelagert und vor Nagetieren, Schädlingen, Vögeln sowie physischen und chemischen Gefahren geschützt."@de ;
+    prov:wasDerivedFrom passage:b0acdda4-036a-5b60-b611-c032c32bec26 ,
+        passage:fe66c92f-2d10-545e-8700-13c6f76f0c21 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:af2e2678-f785-5bb8-a509-207b8cdcc1ca a eCH-0264:Condition ;
+    schema:name "Ein schriftliches Verfahren legt fest, dass fehlerhafte Produkte klar gekennzeichnet und angemessen isoliert werden, mit eindeutig bestimmten verantwortlichen Personen."@de ;
+    schema:description "Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:c2875c84-855e-560c-bec7-d2914f52dfbc ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:0baadf95-1a53-5762-87fb-9f27d6d1c060 a eCH-0264:Condition ;
+    schema:name "Ein Verfahren für Rückruf oder Rücknahme von Produkten liegt vor, mit möglichen Auslösern, der entscheidenden Person, dem Vorgehen zur Benachrichtigung der Abnehmer und der Methode zur Bestimmung der betroffenen Charge."@de ;
+    schema:description "Die Agricheck-Checkliste SwissGAP FGK verlangt zusätzlich einen jährlich dokumentierten Probelauf, sofern kein realer Fall eingetreten ist; SwissGAP Hortikultur verlangt keinen Test. Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:982803d4-7500-58af-9ab3-778d1f9f86a4 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:283d7c74-5ad3-57c1-863c-6b9b3f304896 a eCH-0264:Condition ;
+    schema:name "Für zugekauftes Saatgut und Vermehrungsmaterial liegen Pflanzenpässe, Saatgutetiketten, Packungen oder Rechnungen mit Sortenname, Chargennummer und Lieferant vor."@de ;
+    schema:description "Kap. 2.2.1, in der Passage zu Kap. 1.5.1 enthalten."@de ;
+    prov:wasDerivedFrom passage:982803d4-7500-58af-9ab3-778d1f9f86a4 ,
+        passage:8633631d-15c4-510d-8ba2-d12343be680f ,
+        passage:a935bacd-cc49-5040-9013-8476ac62d73a ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:84a706a7-3262-5340-9cc4-061d7d06e991 a eCH-0264:Condition ;
+    schema:name "Für vom Lieferanten behandeltes zugekauftes Saatgut oder Vermehrungsmaterial (z. B. Beizung) liegen Informationen zu den verwendeten Produkten vor."@de ;
+    prov:wasDerivedFrom passage:f0508389-4eba-53d7-a955-f5bd1dc67c48 ,
+        passage:b2d7730f-a213-5f98-b763-158b620af6b8 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:15026947-8ebf-5114-ab8b-b88d563113bb a eCH-0264:Condition ;
+    schema:name "Bei Eigenvermehrung wird die Gesundheit des Pflanzguts mit Kontrollgängen auf Schädlinge und Krankheiten überwacht."@de ;
+    prov:wasDerivedFrom passage:276ae7a9-db55-5df3-ac68-9c9f6e1407e3 ,
+        passage:04c9d14c-c9bf-53f2-ae6d-81bb88bdf3a2 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:4bca2c87-fe12-522c-a969-c61b9ed6d268 a eCH-0264:Condition ;
+    schema:name "Bei Eigenvermehrung ist ein festgestellter Befall des Pflanzguts dokumentiert."@de ;
+    prov:wasDerivedFrom passage:276ae7a9-db55-5df3-ac68-9c9f6e1407e3 ,
+        passage:04c9d14c-c9bf-53f2-ae6d-81bb88bdf3a2 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:1d9fc92e-a86c-52f8-8553-1a1f997ea7ee a eCH-0264:Condition ;
+    schema:name "Bei Eigenvermehrung sind Pflanzenschutzmittelbehandlungen während der Anzucht wie die übrigen Pflanzenschutzmittelanwendungen aufgezeichnet."@de ;
+    prov:wasDerivedFrom passage:3f1bc7a8-9c49-5149-a479-3b85f9679c6f ,
+        passage:6e1e7349-1189-5ba9-8b6c-efc81a82af65 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:88523010-b280-5a4e-98e5-54d812bc2492 a eCH-0264:Condition ;
+    schema:name "Im Freiland schonen die eingesetzten Bodenbearbeitungstechniken die Bodenstruktur und minimieren die Bodenverdichtung."@de ;
+    schema:description "Sichtbare starke Bodenverdichtungen gelten als nicht erfüllt."@de ;
+    prov:wasDerivedFrom passage:2be52f1d-c5cf-5db0-a716-3a37c4e7e388 ,
+        passage:f05782c3-9dab-5af2-a02f-6de42106ff67 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:856640ca-53cf-546f-a7f5-9585e2215d8f a eCH-0264:Condition ;
+    schema:name "Für Substrate natürlicher Herkunft liegt eine Bestätigung vor, dass sie nicht aus Naturschutzgebieten stammen."@de ;
+    schema:description "Lieferpapiere, Lieferantenvereinbarungen und generelle Bestätigungen des Lieferanten gelten als Nachweis."@de ;
+    prov:wasDerivedFrom passage:2f243659-5e41-5600-8cb0-fe789a1ee0c3 ,
+        passage:3c57561d-fa0b-5c16-832e-d163d8044cce ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:3381646f-50cf-5249-bed4-011a969a6316 a eCH-0264:Condition ;
+    schema:name "Werden Substrate ausserhalb des Betriebs verwertet, ist dies mit Lieferscheinen oder Rechnungen belegt."@de ;
+    schema:description "Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:d3d7a625-cfab-5eac-8b32-549b02b3c588 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:92ead6b2-913a-5b49-aaae-229cdb95b4a6 a eCH-0264:Condition ;
+    schema:name "Düngergaben und Düngungszeitpunkt stützen sich auf Boden- oder Substratanalysen, Salzgehaltsmessungen oder Düngungsnormen."@de ;
+    prov:wasDerivedFrom passage:2e650703-dbe7-5588-87be-2f0c8a33fe9d ,
+        passage:ee3203d3-c367-5fd3-b971-d3147d72c2f4 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:da2b0370-546a-5d8a-9621-b3e089d1a623 a eCH-0264:Condition ;
+    schema:name "Der Nährstoffgehalt (N, P, K) aller ausgebrachten Dünger ist anhand von Herstellerangaben, Standardwerten oder Analysen bekannt."@de ;
+    prov:wasDerivedFrom passage:f3aa8306-0251-5b87-bb08-46317453a666 ,
+        passage:758f4818-3b25-5399-acb6-90db2b024c36 ,
+        passage:46e7036f-574a-5413-bbae-cb210b41613e ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:b4c6615a-8fad-585b-bba1-cb466af470c7 a eCH-0264:Condition ;
+    schema:name "Für zugekaufte anorganische Dünger ist der Gehalt an Schwermetallen anhand von Referenzwerten oder Angaben des Lieferanten belegt."@de ;
+    schema:description "Für in der Schweiz zugelassene Handelsdünger gilt dies als erfüllt. Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:3697a819-21d6-528c-9967-7ac6c452f34c ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:bc2f48c3-bf9f-5c52-ac0d-623355471860 a eCH-0264:Condition ;
+    schema:name "Jede Anwendung von Düngemitteln und Biostimulatoren ist aufgezeichnet."@de ;
+    schema:description "Der Einleitungssatz zu Kap. 5.2 steht in der Passage zu Kap. 5.1.3. Bei gemischten Kulturen mit identischen Behandlungen können Kulturgruppen zusammengefasst werden."@de ;
+    prov:wasDerivedFrom passage:3697a819-21d6-528c-9967-7ac6c452f34c ,
+        passage:d403ae6b-1b6c-5b3b-9695-07ec08a50825 ,
+        passage:57400bfe-67f8-5fed-9181-bbc49708f301 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:88d49dd0-6c70-59ef-a9ea-da14c151dd68 a eCH-0264:Condition ;
+    schema:name "In den Aufzeichnungen zur Düngung ist für jede Anwendung die Parzelle oder der Kultursatz im Gewächshaus sowie die Kultur festgehalten."@de ;
+    prov:wasDerivedFrom passage:d403ae6b-1b6c-5b3b-9695-07ec08a50825 ,
+        passage:57400bfe-67f8-5fed-9181-bbc49708f301 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:f9cc15de-1dc1-5918-a195-037d44ca9970 a eCH-0264:Condition ;
+    schema:name "In den Aufzeichnungen zur Düngung ist für jede Anwendung das Datum (Tag, Monat, Jahr) festgehalten."@de ;
+    prov:wasDerivedFrom passage:a43cec84-0ec3-5781-932d-989c691ba6e9 ,
+        passage:9ed614d1-259e-504e-b42d-b5152f1a49fb ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:66a24cbb-0a9f-54ae-9823-9882e28442a9 a eCH-0264:Condition ;
+    schema:name "In den Aufzeichnungen zur Düngung sind für jede Anwendung Handelsname und Nährstoffgehalt des Düngers festgehalten."@de ;
+    prov:wasDerivedFrom passage:d757c79e-5ecf-5005-9676-ac6a5d6ca083 ,
+        passage:3f7af3c8-30b7-5c88-8c49-b81b8674cbec ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:19307bce-52e4-5741-82ed-62eac3d8dafd a eCH-0264:Condition ;
+    schema:name "In den Aufzeichnungen zur Düngung ist für jede Anwendung die ausgebrachte Menge in Gewicht oder Volumen festgehalten."@de ;
+    prov:wasDerivedFrom passage:9ddc5650-17d5-5ddf-a48e-a2824cd918e0 ,
+        passage:57c76daf-3bfe-592f-8731-89ee8fa74925 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:18de2f60-3260-5433-b484-be309e7165be a eCH-0264:Condition ;
+    schema:name "In den Aufzeichnungen zur Düngung ist der Name der anwendenden Person festgehalten."@de ;
+    schema:description "Bringt immer dieselbe Person den Dünger aus, genügt eine einmalige pauschale Angabe."@de ;
+    prov:wasDerivedFrom passage:276e1c85-301f-5f00-b5f9-93a003d59651 ,
+        passage:8eb2b60f-692c-565e-a4f7-af2e06cccb84 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:8a62d7b6-4061-5a6d-8328-d840b3ccd06b a eCH-0264:Condition ;
+    schema:name "Für den Düngemitteleinsatz sind die eingesetzten kg Stickstoff und kg Phosphor je Hektare und Jahr (organische und anorganische Dünger) berechnet."@de ;
+    schema:description "In SwissGAP Hortikultur eine Empfehlung. Bei kleineren Strukturen (z. B. Gewächshäusern) kann eine kleinere Bezugsfläche gewählt werden. Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:802f7cc6-dcad-54ba-b60c-8d808c796151 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:cf15f94b-1055-5583-a1d5-d5bf6485233a a eCH-0264:Condition ;
+    schema:name "Für anorganische Dünger liegt mindestens ein jährliches Inventar vor."@de ;
+    schema:description "SwissGAP Hortikultur und die Checkliste SwissGAP Produktion verlangen zusätzlich eine laufende Dokumentation von Zukauf und Verbrauch; die Agricheck-Checkliste SwissGAP FGK lässt alternativ eine vierteljährliche Aktualisierung des Inventars zu."@de ;
+    prov:wasDerivedFrom passage:08fc0864-ecf1-5c81-8c17-dc3a16f7188b ,
+        passage:363025fc-8db9-5364-ac6f-4693fab51ce1 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:afe53ff3-e7ac-51bb-bbb5-a1a2878cb21b a eCH-0264:Condition ;
+    schema:name "Düngemittel und Biostimulatoren sind getrennt von geernteten und verpackten Produkten gelagert."@de ;
+    prov:wasDerivedFrom passage:e77f3921-03e6-5f9c-9f9c-a07a047f15ab ,
+        passage:33c953fe-d7a6-5cbb-8346-cba1aa26abd1 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:c9211c80-7b30-5d67-9979-a90237939315 a eCH-0264:Condition ;
+    schema:name "Düngemittel und Biostimulatoren sind getrennt von Pflanzenschutzmitteln gelagert, ausser solche, die zusammen mit Pflanzenschutzmitteln ausgebracht und wie diese in geschlossenen Behältern aufbewahrt werden."@de ;
+    schema:description "SwissGAP Hortikultur verlangt einen getrennten Raum oder eine durch eine robuste Wand oder einen Gang abgetrennte Abteilung; die Agricheck-Checkliste SwissGAP FGK akzeptiert eine physische Barriere wie eine Blache."@de ;
+    prov:wasDerivedFrom passage:e77f3921-03e6-5f9c-9f9c-a07a047f15ab ,
+        passage:2b55d95d-fba7-5763-a293-6132dba9d708 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:fc6be7c8-592a-565c-a940-b2dc9ed58cdf a eCH-0264:Condition ;
+    schema:name "Ausser Kalkdüngern auf dem Feld sind anorganische Dünger vor Regen geschützt gelagert."@de ;
+    schema:description "SwissGAP Hortikultur verlangt eine Lagerung unter Dach; die Agricheck-Checkliste SwissGAP FGK lässt auch eine Abdeckung mit Folie oder Blache oder die Lagerung in Säcken zu."@de ;
+    prov:wasDerivedFrom passage:694902a5-2e5f-5a49-ab90-ad099e4148a7 ,
+        passage:6b025b2e-e531-5147-bc10-60673e1c6e6d ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:d29f534e-9197-598d-931d-0f7d8be24030 a eCH-0264:Condition ;
+    schema:name "Anorganische Dünger sind in gut belüfteten Räumen ohne starke Kondenswasserbildung gelagert."@de ;
+    prov:wasDerivedFrom passage:694902a5-2e5f-5a49-ab90-ad099e4148a7 ,
+        passage:d226d016-8a9c-5b36-8b45-71ede9138c34 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:5d75544a-30fb-591f-86eb-149841db67a5 a eCH-0264:Condition ;
+    schema:name "Anorganische Dünger sind an einer Stelle gelagert, die frei von Abfall und von Brutstätten von Nagetieren ist."@de ;
+    prov:wasDerivedFrom passage:498255a4-a483-5dc7-a4b7-73aaad970b2a ,
+        passage:f565a86b-6b11-517d-b188-13e982eb0031 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:a8aa7e7b-cc91-507b-814b-e1028ee0b0e1 a eCH-0264:Condition ;
+    schema:name "Flüssigdünger sind in einer Auffangwanne oder hinter einer undurchlässigen Barriere gelagert, die mindestens 110 Prozent des Volumens des grössten Behälters fasst."@de ;
+    prov:wasDerivedFrom passage:3c8ca4fb-8c7f-5bcf-9955-d28033ae23c6 ,
+        passage:03f7baf6-e0f1-5caf-bbcf-adedc8617a83 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:7fcf7dc8-5b0c-536e-85f5-47717413e752 a eCH-0264:Condition ;
+    schema:name "Organische Dünger wie Mist und Kompost sind auf einer dafür vorgesehenen Fläche gelagert."@de ;
+    schema:description "SwissGAP Hortikultur verlangt dafür mindestens 25 m Abstand zu einer Wasserquelle oder entsprechende bauliche Massnahmen."@de ;
+    prov:wasDerivedFrom passage:3c8ca4fb-8c7f-5bcf-9955-d28033ae23c6 ,
+        passage:92093c5c-7451-5414-bca2-815bab95953e ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:c38b95e7-501e-515b-b4bb-724bf0b45e8a a eCH-0264:Condition ;
+    schema:name "Soweit erforderlich, liegen Bewilligungen für die Wasserentnahme, die betriebliche Wassernutzung und Wasserspeicherbecken vor."@de ;
+    schema:description "Bei Trinkwasser aus dem öffentlichen Netz gilt der Nachweis durch den Wasserversorger als erbracht."@de ;
+    prov:wasDerivedFrom passage:8a4bf926-952b-5110-b922-972490b778e8 ,
+        passage:4be14ddf-d7bc-5295-91df-3b8eaab34f3f ,
+        passage:0529d819-eebc-5990-9248-55b34cae99aa ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:c523f97e-f41b-5265-81d6-bbb8241a8655 a eCH-0264:Condition ;
+    schema:name "Behördliche Einschränkungen der Wasserentnahme sind eingehalten."@de ;
+    prov:wasDerivedFrom passage:8a4bf926-952b-5110-b922-972490b778e8 ,
+        passage:0529d819-eebc-5990-9248-55b34cae99aa ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:9033fce4-e906-5fd9-b58c-bc9bb69d478e a eCH-0264:Condition ;
+    schema:name "Wo es wirtschaftlich und praktisch durchführbar ist, wird Wasser (z. B. von Dachflächen und Gewächshäusern) gesammelt oder wiederverwendet."@de ;
+    schema:description "Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:7bf0e7ba-45bd-59b5-8f9a-b24f6f1062b7 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:6d5e7794-6e68-5a3e-b097-83d334b001d0 a eCH-0264:Condition ;
+    schema:name "Wasserspeicherbecken sind in gutem Zustand."@de ;
+    schema:description "Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:4be14ddf-d7bc-5295-91df-3b8eaab34f3f ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:5dd1651a-93a2-55ee-b212-b1d52646cf32 a eCH-0264:Condition ;
+    schema:name "Wasserspeicherbecken sind zur Vorbeugung von Unfällen gesichert, z. B. eingezäunt."@de ;
+    schema:description "Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:4be14ddf-d7bc-5295-91df-3b8eaab34f3f ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:fb66c237-c748-5a40-ba24-3dd321255d5b a eCH-0264:Condition ;
+    schema:name "Im Freiland erfolgen die Wassergaben aufgrund von Messwerten wie Niederschlagsmessungen, Tensiometern oder Verdunstungsmessern."@de ;
+    schema:description "In Gewächshäusern kann auf Erfahrungswerte abgestützt werden."@de ;
+    prov:wasDerivedFrom passage:fec7e4bf-f748-5d02-8a22-c06e1c28eb79 ,
+        passage:9814b0e7-2a7b-5be0-8f22-945dabfe91c8 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:567316ed-8807-50e7-9914-a058185becdc a eCH-0264:Condition ;
+    schema:name "Der Wasserverbrauch für Bewässerung und Bewässerungsdüngung ist gemessen oder geschätzt aufgezeichnet."@de ;
+    schema:description "Kap. 6.3.2, in der Passage zu Kap. 6.3.1 enthalten."@de ;
+    prov:wasDerivedFrom passage:536dee98-526a-5849-929d-e81b1b372d7e ,
+        passage:dd086bb6-47db-5b93-9231-8e35a4d099d0 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:8e551c78-9210-5dca-8eff-bcef19ca06f4 a eCH-0264:Condition ;
+    schema:name "Der gesamte Wasserverbrauch des Betriebs einschliesslich des nicht für die Bewässerung verwendeten Wassers ist gemessen oder geschätzt aufgezeichnet."@de ;
+    schema:description "Die Agricheck-Checkliste SwissGAP FGK verlangt mindestens die jährliche Gesamtmenge in m3."@de ;
+    prov:wasDerivedFrom passage:2b6ec236-2c44-5478-b103-9ae83b0208f8 ,
+        passage:dd086bb6-47db-5b93-9231-8e35a4d099d0 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:9912c67b-3864-5a5b-a5b4-3215a67869c0 a eCH-0264:Condition ;
+    schema:name "Wasseranalysen sind entsprechend den in der Risikoanalyse Wasser festgestellten Risiken durchgeführt."@de ;
+    schema:description "SwissGAP Hortikultur regelt dies für das nach der Ernte verwendete Wasser. Bei Trinkwasser aus dem öffentlichen Netz ist der Punkt erfüllt."@de ;
+    prov:wasDerivedFrom passage:1eb09bc7-1edc-5608-93b5-2aaeaeb91249 ,
+        passage:0e7a92c4-5645-5afc-8547-a38eec5d56a9 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:c3e7dd7d-0909-5d64-bb35-97b857e66a9b a eCH-0264:Condition ;
+    schema:name "Eigene Wasseranalysen sind von einem nach ISO 17025 akkreditierten Labor durchgeführt."@de ;
+    prov:wasDerivedFrom passage:1eb09bc7-1edc-5608-93b5-2aaeaeb91249 ,
+        passage:e28fcd3c-ab9f-5d03-b900-c7bba7edc711 ,
+        passage:837cc784-8f45-5ecd-a1c2-f6c6bb51ba8c ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:0b102525-eebe-5dd4-96f4-f3bd44f16bbb a eCH-0264:Condition ;
+    schema:name "Ergeben Wasseranalysen Abweichungen von den Grenzwerten, sind die getroffenen Massnahmen und ihre Ergebnisse aufgezeichnet."@de ;
+    prov:wasDerivedFrom passage:80e502b2-ea94-5e59-8d93-58408b350264 ,
+        passage:235ae786-d47b-5b72-86fb-1b2ff13ff9d7 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:470cc0f7-96b9-5894-b39d-dd85b797c4ee a eCH-0264:Condition ;
+    schema:name "Der Betriebsleitung sind die relevanten Schädlinge, Krankheiten und Unkräuter der angebauten Kulturen bekannt."@de ;
+    schema:description "Eine mündliche Auskunft genügt. Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:a1d7fc28-f1c9-5acd-8015-b3acae0661f6 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:22c678f2-61ca-5267-8787-0195e84d2979 a eCH-0264:Condition ;
+    schema:name "Für die Hauptkulturen liegt ein Massnahmenplan zum integrierten Pflanzenschutz vor, der die wirtschaftlich bedeutenden Schädlinge und Krankheiten sowie die geplanten vorbeugenden, biologischen, biotechnischen und chemischen Massnahmen festhält."@de ;
+    schema:description "Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:322b766c-fe27-502b-9637-e2e776758d6b ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:7e70ae9f-0076-5b96-983d-c307c9ff7595 a eCH-0264:Condition ;
+    schema:name "Pflanzenschutzbehandlungen erfolgen nach dem Prinzip der Schadschwelle, sofern Schadschwellen bestehen."@de ;
+    schema:description "Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:322b766c-fe27-502b-9637-e2e776758d6b ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:c916276f-d13c-5121-9621-34af37d54a20 a eCH-0264:Condition ;
+    schema:name "Nach Kulturende sind die Kulturprobleme und getroffenen Massnahmen ausgewertet und der Massnahmenplan bei Bedarf angepasst."@de ;
+    schema:description "Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:322b766c-fe27-502b-9637-e2e776758d6b ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:1c3e46fb-3d57-5415-8d0d-8dc02df154f6 a eCH-0264:Condition ;
+    schema:name "Bei Freilandkulturen sind Bodenpflege und Unkrautregulierung pro Kultur oder Parzelle geplant und die ergriffenen Massnahmen dokumentiert."@de ;
+    schema:description "Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:322b766c-fe27-502b-9637-e2e776758d6b ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:2bebbee9-f377-5619-89ca-55012867619b a eCH-0264:Condition ;
+    schema:name "Wenn ein Schädlingsbefall den wirtschaftlichen Wert einer Kultur beeinträchtigen kann, werden gezielte Bekämpfungsmethoden angewendet, wobei nicht chemische Verfahren wenn möglich in Betracht gezogen werden."@de ;
+    prov:wasDerivedFrom passage:306c7e56-ae28-56ee-9b95-21de9d23b178 ,
+        passage:bb26c372-3128-550d-a271-4b0e269f5bcb ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:861bf881-3ac8-51a7-ae43-e06c477fdfa0 a eCH-0264:Condition ;
+    schema:name "Der Betrieb verfügt über das aktuelle Pflanzenschutzmittelverzeichnis des Bundes als Ausdruck, der höchstens aus dem Vorjahr stammt, oder über einen Zugriff auf www.psm.admin.ch."@de ;
+    prov:wasDerivedFrom passage:d7c8bfdc-93d4-5d03-89b5-f9659d1ce061 ,
+        passage:12be4f7e-0420-573c-b6e2-f36f05a06b7e ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:a2864967-f711-5433-8be7-50f9a5acad81 a eCH-0264:Condition ;
+    schema:name "Rechnungen oder Lieferscheine der verwendeten Pflanzenschutz- und Nacherntebehandlungsmittel sind aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:ac49d346-789b-55f4-8d6d-a6efa941b58f ,
+        passage:ac560397-f6fe-593b-9a94-166001e467a1 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:4b31b7a2-87d3-59be-ba13-9c53af803761 a eCH-0264:Condition ;
+    schema:name "In den Aufzeichnungen zu Pflanzenschutzmittelanwendungen sind für jede Anwendung die behandelte Kultur und Sorte festgehalten, bei Nacherntebehandlungen das behandelte Erzeugnis und die Charge."@de ;
+    prov:wasDerivedFrom passage:99ea8b86-8823-556d-930e-c730696a1575 ,
+        passage:e8b39f62-fca0-55c3-8f49-97445894e9c8 ,
+        passage:bce854f5-657a-5ce9-8a4e-7a0abd75a0ad ,
+        passage:b191b5c2-2662-59e4-953f-4b565453bae5 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:e3483c06-49f9-5086-856e-d89f14e7f1e6 a eCH-0264:Condition ;
+    schema:name "In den Aufzeichnungen zu Pflanzenschutzmittelanwendungen ist für jede Anwendung die Parzelle, das Gewächshaus oder der Anwendungsort festgehalten."@de ;
+    prov:wasDerivedFrom passage:58406e2b-d81f-5cf4-9ee1-313ac2f99d63 ,
+        passage:e8b39f62-fca0-55c3-8f49-97445894e9c8 ,
+        passage:d057a8be-7e6b-5195-9846-cb7764e5b4cd ,
+        passage:ea839d18-d6aa-5fe3-bdf4-a294e22ca3a4 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:fa993927-3056-566e-9447-102873b54988 a eCH-0264:Condition ;
+    schema:name "In den Aufzeichnungen zu Pflanzenschutzmittelanwendungen ist für jede Anwendung das Datum (Tag, Monat, Jahr) festgehalten."@de ;
+    prov:wasDerivedFrom passage:a5a9944b-ce4c-5ff9-9458-db56040049b6 ,
+        passage:e8b39f62-fca0-55c3-8f49-97445894e9c8 ,
+        passage:4e72b24e-6d87-53ca-aba1-b2d9e9fd7055 ,
+        passage:cddd8d53-f759-5b62-86fa-bbaadde1e97f ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:89bff402-bc5c-5343-8339-3651419535f5 a eCH-0264:Condition ;
+    schema:name "In den Aufzeichnungen zu Pflanzenschutzmittelanwendungen sind für jede Anwendung Handelsname und Wirkstoff des Mittels festgehalten."@de ;
+    schema:description "Ist der Wirkstoff anhand von Listen dokumentiert (z. B. im Inventar oder im Pflanzenschutzmittelverzeichnis), genügt der vollständige Handelsname. Die Agricheck-Checkliste SwissGAP FGK verlangt zusätzlich die Zulassungsnummer (W-Nummer)."@de ;
+    prov:wasDerivedFrom passage:1be83bff-fdfe-569f-bbb9-943fcb4ba145 ,
+        passage:e8b39f62-fca0-55c3-8f49-97445894e9c8 ,
+        passage:84641b1d-827b-50c0-ba02-cd92d23e6525 ,
+        passage:7e55b201-0625-5df6-911f-d803118b23f1 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:8dae5b2e-ecb5-5393-8a8b-81c66729fceb a eCH-0264:Condition ;
+    schema:name "In den Aufzeichnungen zu Pflanzenschutzmittelanwendungen ist für jede Anwendung der Hauptgrund (Schädling, Krankheit oder Unkraut) festgehalten."@de ;
+    schema:description "Nach der Agricheck-Checkliste SwissGAP FGK ist bei Nacherntebehandlungen zur Keimhemmung und mit 1-MCP keine Angabe nötig."@de ;
+    prov:wasDerivedFrom passage:f8a23b7c-1cd3-5945-80ee-3e9c001f524f ,
+        passage:e8b39f62-fca0-55c3-8f49-97445894e9c8 ,
+        passage:dc4888b2-f820-5900-ae84-69506377a92e ,
+        passage:fb93ea69-ac0e-597d-9c3a-519c03650576 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:2e0b2179-4bc1-5327-9612-e88dfb7a7570 a eCH-0264:Condition ;
+    schema:name "In den Aufzeichnungen zu Pflanzenschutzmittelanwendungen ist für jede Anwendung die Aufwandmenge oder Konzentration festgehalten."@de ;
+    prov:wasDerivedFrom passage:da5fbe9e-dcbb-5ef6-8ac3-bf696f3d73b6 ,
+        passage:e8b39f62-fca0-55c3-8f49-97445894e9c8 ,
+        passage:be76972a-b0d5-57c3-ae28-221570f19cd8 ,
+        passage:cf92eee3-7f03-56f2-99bb-7616aadccd51 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:f6bcec2b-ddb7-552d-9df6-5c206b741066 a eCH-0264:Condition ;
+    schema:name "In den Aufzeichnungen zu Pflanzenschutzmittelanwendungen ist der Name der anwendenden Person festgehalten."@de ;
+    schema:description "Wendet immer dieselbe Person die Mittel an, genügt eine pauschale Angabe."@de ;
+    prov:wasDerivedFrom passage:cc69c280-10f2-516c-93f6-c9a7c7fa52a6 ,
+        passage:e8b39f62-fca0-55c3-8f49-97445894e9c8 ,
+        passage:0d217192-c8ea-51f2-9f34-97084f597c18 ,
+        passage:e8b9ee6f-f2d5-55a6-8f7c-110054ff992b ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:457828e2-1be9-5987-9cee-c1151a2645ae a eCH-0264:Condition ;
+    schema:name "In den Aufzeichnungen zu Pflanzenschutzmittelanwendungen ist für jede Anwendung das Gerät oder die Anwendungstechnik festgehalten."@de ;
+    schema:description "Kap. 8.2.8, in der Passage zu Kap. 8.2.7 enthalten. Wird immer dasselbe Gerät verwendet, genügt eine pauschale Angabe."@de ;
+    prov:wasDerivedFrom passage:cc69c280-10f2-516c-93f6-c9a7c7fa52a6 ,
+        passage:e8b39f62-fca0-55c3-8f49-97445894e9c8 ,
+        passage:4f92b12c-46a3-517d-a309-4b1fd26f2974 ,
+        passage:30a37a21-02d6-5627-a1cd-8ac18a1ac3b1 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:4d7fe430-d0e2-54c4-be39-98fa37b23fb0 a eCH-0264:Condition ;
+    schema:name "In den Aufzeichnungen zu Pflanzenschutzmittelanwendungen ist die fachlich verantwortliche Person festgehalten."@de ;
+    schema:description "Ist immer dieselbe Person verantwortlich, genügt eine pauschale Angabe."@de ;
+    prov:wasDerivedFrom passage:ff2d50d9-a81f-5ee9-bb2e-1a7689f62032 ,
+        passage:b502496b-11e4-571b-acaf-928f217a571c ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:b02f0291-26a8-51ba-be86-f3cc8e7c56e1 a eCH-0264:Condition ;
+    schema:name "Für den Pflanzenschutzmitteleinsatz ist die eingesetzte Wirkstoffmenge in kg je Kultur oder Kulturgruppe, Hektare und Jahr berechnet."@de ;
+    schema:description "In SwissGAP Hortikultur eine Empfehlung. Bei kleineren Strukturen kann eine kleinere Bezugsfläche gewählt werden. Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:71fcc022-885c-576d-b768-f16aa4f2c39e ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:aa8569f8-766d-554c-aea3-244d1088a975 a eCH-0264:Condition ;
+    schema:name "Bei Anwendung anderer Substanzen als Pflanzenschutzmittel oder Dünger (z. B. Pflanzenstärkungsmittel, Bodenverbesserer) sind Bezeichnung der Substanz, Kultur, Parzelle und Anwendungsdatum aufgezeichnet."@de ;
+    schema:description "Die Agricheck-Checkliste SwissGAP FGK verlangt zusätzlich die Menge."@de ;
+    prov:wasDerivedFrom passage:ba3c5008-60a1-5c4b-a1f5-5467e0207411 ,
+        passage:3b0d431e-c16b-53e3-bf87-0e0483e18c12 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:79f555f8-0fa5-57fb-a250-e90d4409433c a eCH-0264:Condition ;
+    schema:name "Für zugekaufte andere Substanzen als Pflanzenschutzmittel oder Dünger sind Handelsname und Wirkstoff, Inhaltsstoff oder Hauptbestandteil belegt."@de ;
+    schema:description "Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:ba3c5008-60a1-5c4b-a1f5-5467e0207411 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:e04059e2-00d7-51e3-85ef-3f6230167cf5 a eCH-0264:Condition ;
+    schema:name "Für Pflanzenschutzmittel liegt mindestens ein jährliches Inventar vor."@de ;
+    schema:description "SwissGAP Hortikultur und die Checkliste SwissGAP Produktion verlangen zusätzlich eine laufende Dokumentation von Zukauf und Verbrauch; die Agricheck-Checkliste SwissGAP FGK lässt alternativ eine vierteljährliche Aktualisierung des Inventars zu."@de ;
+    prov:wasDerivedFrom passage:7f534c7e-3fd3-5804-8500-7196d49174c9 ,
+        passage:a61569f4-d341-5b8e-9158-bea24fe29259 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:0bd99e54-575f-52ac-a86c-62345f57617c a eCH-0264:Condition ;
+    schema:name "Pflanzenschutzmittel sind ausser während laufender Arbeiten unter Verschluss gelagert."@de ;
+    prov:wasDerivedFrom passage:09564653-07d4-5e5b-9bd8-10fc4adbd6d5 ,
+        passage:4ff632c9-b925-5d98-be36-bf6c9632653b ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:259fe50c-683e-5033-a515-1eb4c578887a a eCH-0264:Condition ;
+    schema:name "Der Zugang zum Pflanzenschutzmittellager ist auf Personen mit einer Instruktion im Umgang mit Pflanzenschutzmitteln beschränkt."@de ;
+    prov:wasDerivedFrom passage:a5376a34-00a8-57e7-949d-d184a87c38ad ,
+        passage:4ff632c9-b925-5d98-be36-bf6c9632653b ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:994074dd-0526-5217-9068-649ef63596b5 a eCH-0264:Condition ;
+    schema:name "Pflanzenschutzmittel sind in der Originalverpackung gelagert oder, bei beschädigter Originalverpackung, in einem Gebinde mit allen Angaben der Originalverpackung."@de ;
+    prov:wasDerivedFrom passage:09564653-07d4-5e5b-9bd8-10fc4adbd6d5 ,
+        passage:ef362130-a1aa-5043-afb8-408cca42cd6c ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:12aef25d-dda2-5763-95a6-b910fff07afa a eCH-0264:Condition ;
+    schema:name "Zum Abmessen und Anmischen von Pflanzenschutzmitteln sind geeignete Messgeräte (z. B. Messbecher, Waagen), Utensilien (z. B. Eimer) und ein Wasseranschluss vorhanden."@de ;
+    schema:description "Vom Lieferanten mitgelieferte Messeinrichtungen gelten als kalibriert."@de ;
+    prov:wasDerivedFrom passage:09564653-07d4-5e5b-9bd8-10fc4adbd6d5 ,
+        passage:7ca49ec1-5010-5b02-a4d8-0738e9cd23fa ,
+        passage:39d60d10-aa7c-5868-9c23-8a6cfe877ada ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:0bd1a901-12e0-5974-8cb1-9cd6fca7161e a eCH-0264:Condition ;
+    schema:name "Begehbare Pflanzenschutzmittellager sind gut belüftet."@de ;
+    schema:description "Die Lagerung in einem Schrank erfüllt die Anforderung."@de ;
+    prov:wasDerivedFrom passage:17451ba8-6bf0-55ca-ae22-b987f68e669e ,
+        passage:dc1bf7cf-1936-57aa-ba60-dfbd7dab937f ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:03904042-3fe0-53f5-b1dd-5a9bf418d865 a eCH-0264:Condition ;
+    schema:name "Das Pflanzenschutzmittellager ist robust gebaut und bietet ausreichend Platz für alle Pflanzenschutz- und Nacherntebehandlungsmittel."@de ;
+    prov:wasDerivedFrom passage:b81cbd38-6f46-5170-83ea-e551e7aec873 ,
+        passage:2de3527c-18f9-5ccc-996f-e9787b4bc67d ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:95ef7bec-075f-5e61-bad2-db7e4bfd3457 a eCH-0264:Condition ;
+    schema:name "Das Pflanzenschutzmittellager ist so beleuchtet, dass alle Etiketten gut lesbar sind."@de ;
+    prov:wasDerivedFrom passage:14a7ff32-206e-58b2-aabd-fcd6fddaeead ,
+        passage:4f7315e8-9cb0-56a6-b7b7-d1a5d35efb65 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:41935b14-28f7-5e64-8c87-6c49b882323f a eCH-0264:Condition ;
+    schema:name "Die Regale im Pflanzenschutzmittellager sind aus nicht absorbierendem Material wie Metall, Hartplastik oder mit undurchlässiger Auflage."@de ;
+    prov:wasDerivedFrom passage:c1456d82-758d-5c48-a31d-ee6d8ef0b921 ,
+        passage:64ec23b2-a6bf-59cf-9a8c-aa8812859762 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:35a0eb58-e5b1-54ba-a653-eccb6aee00ee a eCH-0264:Condition ;
+    schema:name "Das Pflanzenschutzmittellager verfügt über Auffangwannen oder eine Einfassung, die mindestens 110 Prozent des Volumens des grössten Flüssigkeitsbehälters fasst."@de ;
+    prov:wasDerivedFrom passage:0d8c07f3-7ec0-56b3-a3ef-59b0d25f896f ,
+        passage:7be5cdb5-99b2-5c3d-82c5-a708b16443e6 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:7c2facc6-c8e2-52c1-af7d-6563aa4a80d7 a eCH-0264:Condition ;
+    schema:name "Pflanzenschutzmittel in Pulver- oder Granulatform sind oberhalb flüssiger Pflanzenschutzmittel gelagert, ausser jede Etage hat eine eigene Auffangwanne."@de ;
+    prov:wasDerivedFrom passage:2702fccf-fd06-5364-a56b-2b90ce5dc8c5 ,
+        passage:0c87c549-333e-5b3e-83c1-623df9396936 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:c604e536-ca47-5d22-a6a0-c39747a9fc60 a eCH-0264:Condition ;
+    schema:name "Pflanzenschutzmittel, die nicht für die Kulturen des Betriebs bestimmt sind (z. B. für den Hausgarten), sind im Lager gekennzeichnet und getrennt aufbewahrt."@de ;
+    prov:wasDerivedFrom passage:4f01ba21-ce09-58ff-a0b8-3b2ef8a05289 ,
+        passage:6676eff7-9f68-5626-ba7f-1184f6d40b73 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:77c879d5-a057-5968-9dcf-4bbc0eec72c4 a eCH-0264:Condition ;
+    schema:name "Innerhalb von 10 m vom Pflanzenschutzmittellager und von den Anmischplätzen ist ein gut sichtbarer, dauerhafter Notfallplan angebracht."@de ;
+    prov:wasDerivedFrom passage:e3579097-ee5f-560d-9fee-a84a36f6a3ff ,
+        passage:f7832bcb-c416-59d6-b911-8ab37a7e865d ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:51426cb0-4204-5f8a-bf2a-db8b94bdabc2 a eCH-0264:Condition ;
+    schema:name "Innerhalb von 10 m vom Pflanzenschutzmittellager und von den Anmischplätzen sind eine Möglichkeit zum Auswaschen der Augen und ausreichend sauberes Wasser vorhanden."@de ;
+    prov:wasDerivedFrom passage:22e91a2f-7603-57f7-8866-af2c9c521e63 ,
+        passage:f2b3f843-2ab7-5b44-8852-b7bfc4bf57e0 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:41c803b5-2c8a-5ca9-8abe-bfbbf8d6382b a eCH-0264:Condition ;
+    schema:name "Für gesundheitsgefährdende Mittel sind Sicherheitsdatenblätter oder gleichwertige Informationen zur sicheren Handhabung sofort verfügbar."@de ;
+    schema:description "Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:e9b969fc-528e-577e-bcae-b1640fb6bca3 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:81c11335-e485-54b8-8b26-afcd880155db a eCH-0264:Condition ;
+    schema:name "Im Freiland werden keine Pflanzenschutzmittel ausgebracht, wenn die Witterung die Wirksamkeit beeinträchtigen oder Abdrift auf Nachbarkulturen bewirken kann."@de ;
+    schema:description "Die Agricheck-Checkliste SwissGAP FGK verlangt zusätzlich eine Aufzeichnung des Wetters, wenn es Wirksamkeit oder Abdrift beeinflussen kann."@de ;
+    prov:wasDerivedFrom passage:c5aa8213-66a4-5792-adb6-fb21ad859a22 ,
+        passage:cbbc3d8e-2ab8-5c42-8f82-e7ca012b75d1 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:a4830c2f-f0a6-5ed1-810f-d16d77f62f64 a eCH-0264:Condition ;
+    schema:name "Abdrift von Pflanzenschutzmitteln von eigenen Parzellen auf angrenzende Kulturen wird mit Applikationstechnik, Barrieren oder Pufferstreifen vermieden."@de ;
+    schema:description "Kap. 8.4.5, in der Passage zu Kap. 8.4.4 enthalten."@de ;
+    prov:wasDerivedFrom passage:c5aa8213-66a4-5792-adb6-fb21ad859a22 ,
+        passage:4b299d54-423a-55a0-88db-8f33b79010b6 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:08df7f7b-8822-5adf-bb80-7a5b1595cb45 a eCH-0264:Condition ;
+    schema:name "Abdrift von Pflanzenschutzmitteln von angrenzenden Parzellen auf eigene Kulturen wird vermieden, z. B. durch Absprache mit Nachbarn oder Pufferzonen."@de ;
+    schema:description "Nicht anwendbar, wenn keine Gefahr besteht. Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:0f99c155-c9eb-5e6a-9c1e-ca62188376e6 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:e48b6635-585e-5037-b0af-2af1bb0576f0 a eCH-0264:Condition ;
+    schema:name "Behandelte Kulturen werden erst nach Ablauf der Wiederbetretungsfrist der Etikette, ohne solche Angabe erst nach dem Antrocknen des Mittels auf den Pflanzen, wieder betreten."@de ;
+    schema:description "SwissGAP Hortikultur verlangt zusätzlich ein dokumentiertes Verfahren."@de ;
+    prov:wasDerivedFrom passage:858adcc6-074e-54a6-8c4a-f57ab662a36a ,
+        passage:983d43f1-0fd0-5405-9fa8-b269c28ec168 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:f72a629a-dd78-57b0-8410-bd73190d6e30 a eCH-0264:Condition ;
+    schema:name "Arbeitskräfte, die mit Pflanzenschutzmitteln umgehen, können sich jährlich freiwillig einem Gesundheitscheck unterziehen."@de ;
+    prov:wasDerivedFrom passage:4104ce52-ab4a-5148-b13d-58ba106cfa46 ,
+        passage:469a9c72-9369-5429-864c-113e68aaf803 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:20855a17-2c2a-5d76-884d-d1415535a464 a eCH-0264:Condition ;
+    schema:name "Arbeitskräfte, die einen Gesundheitscheck wünschen, sind dafür von der Arbeit freigestellt."@de ;
+    prov:wasDerivedFrom passage:4104ce52-ab4a-5148-b13d-58ba106cfa46 ,
+        passage:469a9c72-9369-5429-864c-113e68aaf803 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:fa5eab59-1576-51f2-8d6a-f455ba45a1b3 a eCH-0264:Condition ;
+    schema:name "Leere Pflanzenschutzmittelbehälter werden vor der Entsorgung mit einem integrierten Druckspülsystem oder dreimal von Hand ausgespült."@de ;
+    prov:wasDerivedFrom passage:f45e6f13-0a75-51d7-9c76-4f159b061194 ,
+        passage:cc6818b7-140f-53d9-b2cb-665628a0ec42 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:8a08ba2b-9079-5f90-8be5-0d8dcaf024e7 a eCH-0264:Condition ;
+    schema:name "Das Spülwasser leerer Pflanzenschutzmittelbehälter wird in den Tank der Pflanzenschutzspritze entleert."@de ;
+    prov:wasDerivedFrom passage:f45e6f13-0a75-51d7-9c76-4f159b061194 ,
+        passage:cc6818b7-140f-53d9-b2cb-665628a0ec42 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:befb0082-d032-5657-a510-3915331c3f1b a eCH-0264:Condition ;
+    schema:name "Leere Pflanzenschutzmittelbehälter werden nur zur Aufbewahrung und zum Transport des ursprünglichen Mittels verwendet."@de ;
+    prov:wasDerivedFrom passage:163bc29a-79a6-5c61-bc9b-6823296e9191 ,
+        passage:30201a00-ff0a-5048-97ed-aa65ac7b18df ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:5b5bafef-e787-5c4d-9512-ed550fc1469b a eCH-0264:Condition ;
+    schema:name "Leere Pflanzenschutzmittelbehälter sind bis zur Entsorgung in Abfallbehältern oder im Pflanzenschutzmittelraum, für Unberechtigte unzugänglich, zwischengelagert."@de ;
+    prov:wasDerivedFrom passage:32f41fbf-c43d-554b-a0a2-70e66339ac0a ,
+        passage:0386dbda-62bb-58ff-a81b-6ed334bc5c5c ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:a79fbb33-262d-55a9-9eff-fae9a5ee6e6b a eCH-0264:Condition ;
+    schema:name "Leere Pflanzenschutzmittelbehälter werden über die Kehrichtabfuhr der Gemeinde, durch direkte Lieferung an eine Kehrichtverbrennungsanlage oder durch Rückgabe an den Lieferanten entsorgt."@de ;
+    schema:description "Die Checkliste SwissGAP Produktion nennt für FGK nur die Entsorgung mit dem Hauskehricht."@de ;
+    prov:wasDerivedFrom passage:cb61e305-182f-5814-acd0-be51e44af809 ,
+        passage:cc4d24e1-a1c7-5989-8924-c073f34fee17 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:46f2439a-7aa4-5221-9c43-86f47d87d7c5 a eCH-0264:Condition ;
+    schema:name "Nicht mehr verwendbare Pflanzenschutzmittel werden über den Lieferanten oder ein ausgewiesenes Entsorgungsunternehmen entsorgt."@de ;
+    prov:wasDerivedFrom passage:2fc56cf7-0bee-58d4-938b-7d88dae3e9ee ,
+        passage:d2c8f81a-fad3-5763-8c6c-361c43f9578a ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:05dda432-93df-532a-ab5b-f319b95435f0 a eCH-0264:Condition ;
+    schema:name "Applikationsgeräte für Dünger und Pflanzenschutzmittel, Bewässerungssysteme und Waagen sind funktionstüchtig."@de ;
+    prov:wasDerivedFrom passage:644a9b73-8664-508d-b0a5-47a979b6006a ,
+        passage:4787d114-821b-5394-97cd-6502852a24ff ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:8f9e9cf9-c347-5ecf-bede-67fa8daf4d8d a eCH-0264:Condition ;
+    schema:name "Reparaturen an Applikationsgeräten für Dünger und Pflanzenschutzmittel, an Bewässerungssystemen und Waagen sind aufgezeichnet."@de ;
+    prov:wasDerivedFrom passage:644a9b73-8664-508d-b0a5-47a979b6006a ,
+        passage:4787d114-821b-5394-97cd-6502852a24ff ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:346ebaa3-c586-55a4-ad6e-c501e176c635 a eCH-0264:Condition ;
+    schema:name "Die Geräte zur Ausbringung von Düngern und Pflanzenschutzmitteln und die Waagen sind innerhalb der letzten 12 Monate kalibriert."@de ;
+    prov:wasDerivedFrom passage:644a9b73-8664-508d-b0a5-47a979b6006a ,
+        passage:4787d114-821b-5394-97cd-6502852a24ff ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:53dbd4a0-bf66-5aff-97a2-4b6e17c214c8 a eCH-0264:Condition ;
+    schema:name "Pflanzenschutzgeräte, Rückenspritzen und Messbecher sind so gelagert, dass weder geerntete Produkte noch Verpackungsmaterialien verunreinigt werden."@de ;
+    prov:wasDerivedFrom passage:21b22b17-6346-5df7-a85c-1777efe8dfca ,
+        passage:91b763ca-40d4-53aa-9ee1-2ec435cb0781 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:182a5cbc-ae50-5c97-8b67-cc83d7d617fd a eCH-0264:Condition ;
+    schema:name "Die im Betrieb anfallenden Abfallstoffe (z. B. Papier, Karton, Kunststoffe, Öl) sind im Abfallkonzept der Gemeinde oder des Betriebs erfasst."@de ;
+    prov:wasDerivedFrom passage:772203f3-1fda-5e25-89ed-5fbd18930a19 ,
+        passage:ee8938d6-a5ac-5404-a34b-257eb84f886a ,
+        passage:396132ff-b087-58d9-9a9b-4788e5c28e26 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:e1b160a8-ee98-5829-898d-75e48ce50518 a eCH-0264:Condition ;
+    schema:name "Produktions- und Lagergebäude sind frei von Abfall, ausgenommen kleine Mengen in dafür bestimmten Bereichen und Abfälle des laufenden Arbeitstags."@de ;
+    prov:wasDerivedFrom passage:3617d9a6-d467-524c-b7bf-6fd1c250ac6e ,
+        passage:b2d8200f-56ab-5d3c-91b6-17fe1934e551 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:1c136d9a-3b84-551f-9745-f8c50c4c47ed a eCH-0264:Condition ;
+    schema:name "Auffangvorrichtungen bei Treibstoff- und Öltanks fassen mindestens 110 Prozent des Volumens des grössten Behälters."@de ;
+    prov:wasDerivedFrom passage:9847648c-3fe7-51ab-b13b-a06c04a84c03 ;
+    eCH-0264:appliesTo program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:08b3d8a7-7de2-572c-81c8-d8219f764c5a a eCH-0264:Condition ;
+    schema:name "Organische Abfälle werden so kompostiert, dass keine Gefahr der Übertragung von Krankheiten, Schädlingen oder Beikräutern besteht, oder über die Grünabfuhr oder andere Abnehmer entsorgt."@de ;
+    schema:description "Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:f7c65e07-32af-5e7b-9774-bdde86ff028a ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:892b926d-9040-53c5-8950-454bcf9be004 a eCH-0264:Condition ;
+    schema:name "Spül- und Reinigungswasser von Pflanzenschutzgeräten, Schutzanzügen und Kühlautomaten gelangt weder in Oberflächengewässer noch in die Kanalisation."@de ;
+    schema:description "Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:5a31d65f-c0cd-51c2-bc00-c9cd67fcfc58 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:748e1e5b-060f-5372-95bc-7af2f8603f07 a eCH-0264:Condition ;
+    schema:name "Der Betrieb trägt auf den Freilandflächen mit Hecken, Baumgruppen, extensiven Flächen oder ähnlichen Elementen zum Schutz und zur Förderung der Biodiversität bei."@de ;
+    schema:description "Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:51ea5b5d-9304-5c81-9da5-36ca175ab021 ,
+        passage:09e07376-815a-5caf-8ee2-db49b2d22c19 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:59bf726a-1c9f-56fd-a03c-3bdc5eb5beb2 a eCH-0264:Condition ;
+    schema:name "Unproduktive Standorte wie nasse Gebiete oder nährstoffarme Böden sind von der Produktionsfläche ausgeschieden und als naturnahe Flächen bewirtschaftet."@de ;
+    schema:description "Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:8115b6b9-cd66-53d1-8112-7344e76f5eeb ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:95954e56-2fef-537f-8dc9-a6816c3df253 a eCH-0264:Condition ;
+    schema:name "Der Betrieb setzt mindestens eine Massnahme zur Verringerung der Treibhausgasemissionen um, z. B. pfluglosen Anbau, Düngung nach Düngungsplan, Kompostierung oder Fruchtfolge mit Deckfrüchten."@de ;
+    schema:description "Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:6de1d793-fac2-56ba-aef2-90341e8564e3 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:528d7868-23be-509a-bcf8-9b46764d1263 a eCH-0264:Condition ;
+    schema:name "Unfall- und Notfallverfahren sind für Arbeitskräfte und Besucher gut sichtbar ausgehängt, in den vorherrschenden Sprachen der Arbeitskräfte oder mit Piktogrammen."@de ;
+    prov:wasDerivedFrom passage:8eee072b-0404-5e1d-ad17-5ead7d4577d0 ,
+        passage:d7f0b725-5b94-5971-90b4-0c23ed61fc48 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:67dfd56f-7e4d-5f4a-9699-92be1d53096c a eCH-0264:Condition ;
+    schema:name "Die Unfall- und Notfallverfahren enthalten mindestens Betriebsadresse oder Koordinaten, die verantwortliche Person und die aktuellen Telefonnummern von Polizei, Feuerwehr, Arzt und Ambulanz."@de ;
+    schema:description "SwissGAP Hortikultur verlangt zusätzlich die Standorte der Hauptschalter für Strom, Wasser und Gas; die Agricheck-Checkliste SwissGAP FGK zusätzlich eine Anweisung zum Melden von Unfällen."@de ;
+    prov:wasDerivedFrom passage:8eee072b-0404-5e1d-ad17-5ead7d4577d0 ,
+        passage:d7f0b725-5b94-5971-90b4-0c23ed61fc48 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:7d16bd06-25db-552a-b5b0-24b6485af602 a eCH-0264:Condition ;
+    schema:name "Beim Eingang zum Pflanzenschutzmittellager weisen dauerhafte und lesbare Warnschilder auf die Gefahren hin."@de ;
+    schema:description "Die Agricheck-Checkliste SwissGAP FGK verlangt solche Schilder zusätzlich bei Treibstoff- und Gastanks."@de ;
+    prov:wasDerivedFrom passage:0df7ac3f-c63c-5391-bba4-e15291fd6dc0 ,
+        passage:fc67f306-1a89-5a42-b6b5-3b0e2c3029c2 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:a562a19c-bdfb-5846-8492-e5bad1e6e078 a eCH-0264:Condition ;
+    schema:name "Vollständige Erste-Hilfe-Kästen sind in der Nähe der Arbeitsplätze und bei Feldarbeiten vorhanden und zugänglich."@de ;
+    prov:wasDerivedFrom passage:69593807-23ff-5c73-b6e9-f81df302e223 ,
+        passage:55fa3332-2418-5c47-a753-af496e8c1fc2 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:f638d94a-d106-53d6-b853-57e5039c2f41 a eCH-0264:Condition ;
+    schema:name "Fahrzeuge, die der Betrieb für den Transport von Arbeitskräften auf öffentlichen Strassen bereitstellt, sind für den Strassenverkehr zugelassen."@de ;
+    schema:description "Kap. 14.2.3, in der Passage zu Kap. 14.2.2 enthalten."@de ;
+    prov:wasDerivedFrom passage:69593807-23ff-5c73-b6e9-f81df302e223 ,
+        passage:40a82fa1-6b88-5d2d-a1f3-70c92dd19528 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:2713a0fd-ed51-5ca1-9443-567b222274e2 a eCH-0264:Condition ;
+    schema:name "Den Arbeitskräften steht die für ihre Arbeiten nötige Schutzausrüstung zur Verfügung (z. B. Gummistiefel, wasserdichte Kleidung, Schutzanzüge, Handschuhe, Atem-, Gehör- und Augenschutz), entsprechend den Gebrauchsanweisungen der verwendeten Mittel."@de ;
+    prov:wasDerivedFrom passage:c9123eca-fdc9-5fb3-83fa-65bde1f09bfd ,
+        passage:a760ca40-cfa5-5403-aad0-bfe5cb2f7ded ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:bb458a52-bb15-5839-af6d-117a438d116f a eCH-0264:Condition ;
+    schema:name "Die Schutzausrüstung ist in gutem Zustand."@de ;
+    prov:wasDerivedFrom passage:c9123eca-fdc9-5fb3-83fa-65bde1f09bfd ,
+        passage:ace2720c-941c-5110-b040-6873690c1374 ,
+        passage:a760ca40-cfa5-5403-aad0-bfe5cb2f7ded ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:e0da2608-2469-5d26-bca1-4471436799a1 a eCH-0264:Condition ;
+    schema:name "Die Arbeitskräfte benutzen die vorgesehene Schutzausrüstung."@de ;
+    schema:description "Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:c9123eca-fdc9-5fb3-83fa-65bde1f09bfd ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:4b3dcf5e-ec3c-5775-9fcd-3de0e729d370 a eCH-0264:Condition ;
+    schema:name "Schutzkleidung wird nach der Benutzung getrennt von privater Kleidung gereinigt."@de ;
+    prov:wasDerivedFrom passage:ace2720c-941c-5110-b040-6873690c1374 ,
+        passage:3870b201-c835-583b-bd01-61d95994976b ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:1df2f58d-143c-5879-a112-6ad2d0c01ebd a eCH-0264:Condition ;
+    schema:name "Einwegschutzausrüstung wird nur einmal benutzt."@de ;
+    prov:wasDerivedFrom passage:ace2720c-941c-5110-b040-6873690c1374 ,
+        passage:3870b201-c835-583b-bd01-61d95994976b ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:94cad2e7-a220-558f-b2a3-e2262331e627 a eCH-0264:Condition ;
+    schema:name "Schutzkleidung und Schutzausrüstung sind an einem gut belüfteten Ort getrennt von Pflanzenschutzmitteln gelagert."@de ;
+    prov:wasDerivedFrom passage:ace2720c-941c-5110-b040-6873690c1374 ,
+        passage:3870b201-c835-583b-bd01-61d95994976b ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:457f5d33-301f-5072-9f85-964fc18dc5a5 a eCH-0264:Condition ;
+    schema:name "Wird Schutzkleidung nicht über der persönlichen Kleidung getragen, steht den Arbeitskräften ein Umkleideraum zur Verfügung."@de ;
+    schema:description "Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:5f3f47ef-d817-55f0-8296-5bb8bf283114 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:7d1fd15e-3749-5603-a3f3-b61c0c07567e a eCH-0264:Condition ;
+    schema:name "Mindestens einmal pro Jahr findet nachweislich ein Treffen zwischen Betriebsleitung und Arbeitskräften zu Gesundheit und Sicherheit am Arbeitsplatz und zu sozialen Belangen statt."@de ;
+    schema:description "Die Agricheck-Checkliste SwissGAP FGK verlangt regelmässige Treffen, die auch im Rahmen von Schulungen, Arbeitsvergaben oder Mitarbeitergesprächen stattfinden können."@de ;
+    prov:wasDerivedFrom passage:8f95b02e-c501-5873-a8f2-d81d10752068 ,
+        passage:462ac198-a0a7-549f-aa06-e09a549eaf62 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:87ebfd66-b0e0-5a2a-9e04-9fcc3dd07aa8 a eCH-0264:Condition ;
+    schema:name "Werden auf dem Betrieb Mahlzeiten eingenommen, stehen den Arbeitskräften ein Platz zum Aufbewahren der Lebensmittel und ein Ess- oder Pausenraum zur Verfügung."@de ;
+    prov:wasDerivedFrom passage:45a6e17f-8f22-58f6-b345-f9e9988b24c6 ,
+        passage:efbd82c5-12d1-566c-a14e-19cea93c561c ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:f4f2b428-65d4-5b9c-b07c-0db59cfadf12 a eCH-0264:Condition ;
+    schema:name "Den Arbeitskräften steht Trinkwasser zur Verfügung."@de ;
+    schema:description "SwissGAP Hortikultur verlangt, dass es kostenlos und uneingeschränkt zur Verfügung steht."@de ;
+    prov:wasDerivedFrom passage:45a6e17f-8f22-58f6-b345-f9e9988b24c6 ,
+        passage:efbd82c5-12d1-566c-a14e-19cea93c561c ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:10e216cf-0b07-5c6c-a77d-fe58de6cb929 a eCH-0264:Condition ;
+    schema:name "Wohnen Arbeitskräfte auf dem Betrieb, entsprechen Unterkünfte und sanitäre Einrichtungen normalen schweizerischen Verhältnissen."@de ;
+    schema:description "Die Agricheck-Checkliste SwissGAP FGK nennt als Mindestausstattung Dach, Fenster und Türen, Trinkwasser, hygienische Kochgelegenheit, Toiletten und Abflüsse."@de ;
+    prov:wasDerivedFrom passage:b38923b6-4b10-5613-b848-48cb4ee6f37f ,
+        passage:564558f1-05a4-5941-b68f-360d329c40af ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:e82085f9-39c9-5438-b4e8-1c810c3f64ea a eCH-0264:Condition ;
+    schema:name "Ein Beschwerdeformular für interne und externe Beschwerden zu allen Belangen des Standards ist vorhanden."@de ;
+    prov:wasDerivedFrom passage:41bb0604-c30c-5403-b951-2b112f0e0d98 ,
+        passage:b9896879-14f4-5710-9686-006204d71bb9 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:9db0dc9f-c89f-5177-98db-ceb79d5c5b08 a eCH-0264:Condition ;
+    schema:name "Eingegangene Beschwerden und die daraufhin getroffenen Massnahmen sind aufgezeichnet."@de ;
+    prov:wasDerivedFrom passage:41bb0604-c30c-5403-b951-2b112f0e0d98 ,
+        passage:68d045aa-8120-559b-ab29-ff400deb04fc ,
+        passage:b9896879-14f4-5710-9686-006204d71bb9 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:b9d28634-80f9-5aca-a92d-9f47e65c646c a eCH-0264:Condition ;
+    schema:name "Die Arbeitskräfte sind über ihre Rechte im Zusammenhang mit dem Standard und über Möglichkeit und Art der Beschwerde beim Arbeitgeber informiert."@de ;
+    schema:description "Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:68d045aa-8120-559b-ab29-ff400deb04fc ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:e68cc7c0-12c8-507b-b9d3-750cf7f28ddc a eCH-0264:Condition ;
+    schema:name "Der Zeitrahmen für die Behandlung von Beschwerden ist geregelt."@de ;
+    schema:description "Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:68d045aa-8120-559b-ab29-ff400deb04fc ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:dc2514cb-d5f0-5f56-8e2e-02ab0e0ea715 a eCH-0264:Condition ;
+    schema:name "Logo und Wortmarke SwissGAP erscheinen nicht auf dem Produkt und nicht auf der Verbraucherverpackung."@de ;
+    schema:description "Auf Produkt oder Verbraucherverpackung zulässig ist nur die Abkürzung SGAP mit der SwissGAP-Nummer (z. B. SGAP 12345), bei Hortikultur zudem die GGN-Nummer."@de ;
+    prov:wasDerivedFrom passage:6cac0929-5fa8-558d-8623-d8fa69c55a0c ,
+        passage:6f08709d-93b5-53c4-9076-fe295fa690e9 ,
+        passage:78b52b2e-310e-5b4d-977f-8b567613bda8 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:22b24959-3b59-5b74-b3d8-6cb400754f33 a eCH-0264:Condition ;
+    schema:name "Anerkannte, nicht zertifizierte Produzenten verwenden das SwissGAP-Logo nicht."@de ;
+    schema:description "Das Logo ist zertifizierten Betrieben für die geschäftliche Kommunikation (Business to Business) vorbehalten."@de ;
+    prov:wasDerivedFrom passage:bd3e9d0c-124b-5e15-b483-14b6222ec4b6 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:450cac4f-dea0-5dbf-8f8e-f1458d0ca9ba a eCH-0264:Condition ;
+    schema:name "Zertifizierte SwissGAP-Ware ist auf Lieferscheinen und Rechnungen mit «SwissGAP» oder «SGAP» beim Artikel oder mit einer zutreffenden Pauschaldeklaration deklariert."@de ;
+    schema:description "SwissGAP Hortikultur verlangt zusätzlich die GGN-Nummer auf den Lieferpapieren."@de ;
+    prov:wasDerivedFrom passage:8aa539fd-f9d0-5133-a492-5f50c723cd3d ,
+        passage:b13140a8-d6a1-5add-bbd0-6d62de9a7cd6 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:5932195f-1fba-51df-9f3b-0a602a3ea88f a eCH-0264:Condition ;
+    schema:name "Ohne Status als Vermarkter werden nur auf dem eigenen Betrieb angebaute Produkte als Labelware verkauft."@de ;
+    schema:description "Als eigener Betrieb gelten nach der Checkliste SwissGAP Produktion / Suisse Garantie Produktion eigene, abgetauschte und zugepachtete Flächen einschliesslich Kurzpacht."@de ;
+    prov:wasDerivedFrom passage:d14171a1-edc1-57c2-a411-0760fbb44199 ,
+        passage:c4ad0dc2-3133-5f79-8992-caa56f5f1b0c ,
+        passage:7abe207d-415a-5406-bc8f-f0df7d83b3e0 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .
+
+condition:c8bc2daa-a624-51a9-976d-9cc7b7981959 a eCH-0264:Condition ;
+    schema:name "Zugekaufte Produkte werden nur als SwissGAP vermarktet, wenn sie von einem SwissGAP-anerkannten oder -zertifizierten Betrieb stammen."@de ;
+    schema:description "In SwissGAP Hortikultur gibt es nur zertifizierte Betriebe. Produkte mit gültigem GLOBALG.A.P.-Zertifikat können bei Vermarktern ebenfalls unter SwissGAP vermarktet werden."@de ;
+    prov:wasDerivedFrom passage:c4ad0dc2-3133-5f79-8992-caa56f5f1b0c ,
+        passage:d36aa029-c0cd-5a38-8967-3c42c7cd0cda ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:ebadce94-49e2-5264-9b2c-ca8a518682f0 a eCH-0264:Condition ;
+    schema:name "Aufzeichnungen erlauben, jedes SwissGAP-Produkt bis zum Anbaubetrieb oder letzten zertifizierten Lieferanten zurück und bis zum ersten Abnehmer zu verfolgen."@de ;
+    prov:wasDerivedFrom passage:1d949041-8baa-5aa7-884a-c96c9edafa14 ,
+        passage:9db8dab8-f6d4-5269-b5f8-695f21c7fb25 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:62ff4f6a-7356-5f30-a0a5-960d12eaab2a a eCH-0264:Condition ;
+    schema:name "Die verkaufte Menge an SwissGAP-Ware übersteigt die auf dem Betrieb produzierte und zugekaufte Menge nicht, unter Berücksichtigung von Lagerbeständen und Verlusten."@de ;
+    schema:description "Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
+    prov:wasDerivedFrom passage:62304a46-a3f9-5e42-bf77-266e9d022d1d ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:71b72f13-0e1d-5f6c-b41a-fe83b3ca46f0 a eCH-0264:Condition ;
+    schema:name "Für alle Produkte im Betrieb ist jederzeit ersichtlich, ob es sich um SwissGAP-Ware handelt."@de ;
+    prov:wasDerivedFrom passage:9a3222ef-b944-531d-acb6-0e33d08437ca ,
+        passage:9adac3df-a43f-5a12-a892-9a2c8b89848b ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:8c06e012-be95-5161-a0e3-c2e45dbe73ea a eCH-0264:Condition ;
+    schema:name "SwissGAP-Ware ist von anderer Ware getrennt."@de ;
+    prov:wasDerivedFrom passage:9a3222ef-b944-531d-acb6-0e33d08437ca ,
+        passage:9adac3df-a43f-5a12-a892-9a2c8b89848b ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+
+condition:db08c410-2542-5073-a42d-28e2092c6694 a eCH-0264:Condition ;
+    schema:name "Jede Parzelle im Freiland und im geschützten Anbau, einschliesslich Kurzpacht, ist eindeutig identifizierbar, z. B. anhand eines Parzellenplans oder einer Beschilderung."@de ;
+    prov:wasDerivedFrom passage:c3931690-c412-59ae-b45f-156ed8a3a3cc ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:73a06bfc-7290-516a-b265-7413a01f24ec a eCH-0264:Condition ;
+    schema:name "In Produktions- und Lagerbereichen wird weder geraucht noch gegessen oder getrunken, ausgenommen Trinkwasser."@de ;
+    prov:wasDerivedFrom passage:dd9ccd6f-ab00-5c1e-a453-01b820d2e1c3 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:6aca3577-0ce5-5f5b-ba1a-1e1ac9318e76 a eCH-0264:Condition ;
+    schema:name "Bei den Erntearbeiten wird nur in ausgewiesenen Bereichen geraucht, gegessen und getrunken, ausgenommen Trinkwasser."@de ;
+    prov:wasDerivedFrom passage:dd9ccd6f-ab00-5c1e-a453-01b820d2e1c3 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:1635ac4f-b666-53ac-b81f-4a2cb9c62d8d a eCH-0264:Condition ;
+    schema:name "Auffangvorrichtungen bei Treibstoff- und Öltanks fassen mindestens 100 Prozent des Volumens des grössten Tanks."@de ;
+    schema:description "SwissGAP Hortikultur verlangt 110 Prozent."@de ;
+    prov:wasDerivedFrom passage:c8a7dc6f-9d22-51e3-b02c-710b18602ca7 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:0bf6647d-4ec5-59fa-9077-d03a9791fb7b a eCH-0264:Condition ;
+    schema:name "Sämtliche Aufzeichnungen sind laufend, spätestens eine Woche nach Ausführung der Arbeit, nachgeführt."@de ;
+    prov:wasDerivedFrom passage:618a33c2-0112-51ec-87c2-cffac25d6150 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:7a669daa-7ec5-56a5-96fa-0f6c830aaeb9 a eCH-0264:Condition ;
+    schema:name "Die SwissGAP-Gefahrenanalyse Standorte liegt für alle Standorte vor, auch für neue, erstmals landwirtschaftlich genutzte Parzellen."@de ;
+    schema:description "Bei der Selbstkontrolle festgestellte Änderungen der Gefahren lösen eine neue Gefahrenanalyse aus."@de ;
+    prov:wasDerivedFrom passage:668ce357-326a-5b76-9ee5-a8fc8af3390f ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:ff276c92-112a-5688-86b1-913d001f6caf a eCH-0264:Condition ;
+    schema:name "In der Gefahrenanalyse Standorte sind für jedes festgestellte Risiko Gewichtung, Eintrittswahrscheinlichkeit und Massnahmen zur Vorbeugung oder Kontrolle angegeben."@de ;
+    prov:wasDerivedFrom passage:e224e743-070b-5474-a61b-ed138268ed57 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:e407f422-7528-5097-a147-ec2218ad7766 a eCH-0264:Condition ;
+    schema:name "Ausserhalb von Gewächshäusern und Anzuchtflächen werden keine chemischen Bodendesinfektionen durchgeführt."@de ;
+    schema:description "SwissGAP Hortikultur verbietet chemische Bodendesinfektionen ausnahmslos."@de ;
+    prov:wasDerivedFrom passage:3aaee61b-ab33-5d91-a3e6-819126f0c5ac ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .
+
+condition:acaa5aa7-9b08-5b79-8e9b-3dbc47047f70 a eCH-0264:Condition ;
+    schema:name "Jede chemische Bodendesinfektion in Gewächshäusern oder auf Anzuchtflächen ist begründet und aufgezeichnet."@de ;
+    prov:wasDerivedFrom passage:3aaee61b-ab33-5d91-a3e6-819126f0c5ac ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
+        program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .
+
+condition:09040ec7-76fc-5b38-95b8-12e06b9151da a eCH-0264:Condition ;
+    schema:name "Substrate werden nur mit zugelassenen Mitteln chemisch sterilisiert."@de ;
+    schema:description "SwissGAP Hortikultur verbietet die chemische Sterilisation von Substraten."@de ;
+    prov:wasDerivedFrom passage:77e6c89b-4301-5749-855b-fbbaca5c795f ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:f60bd2d5-5903-5f93-8385-f33f20809dc9 a eCH-0264:Condition ;
+    schema:name "Jede chemische Sterilisation von Substraten ist mit Ort, Datum, Mittel, Methode, anwendender Person und Wartezeit vor dem Säen oder Pflanzen aufgezeichnet."@de ;
+    prov:wasDerivedFrom passage:77e6c89b-4301-5749-855b-fbbaca5c795f ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:753ec9bb-4dae-5ffe-9a65-1f9e17dcb9d4 a eCH-0264:Condition ;
+    schema:name "Es werden keine gentechnisch veränderten Produktionsverfahren eingesetzt."@de ;
+    prov:wasDerivedFrom passage:b48f5556-9404-5616-b439-13764e3a2327 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:f00f5f69-cdc4-51a5-bbca-439e1395e30d a eCH-0264:Condition ;
+    schema:name "Einjährige Freilandkulturen werden in einer Fruchtfolge angebaut."@de ;
+    prov:wasDerivedFrom passage:b93742e6-eefd-5c27-b913-62097d5dce91 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:ae5aef73-57b4-5b71-aec1-7fb58b92894e a eCH-0264:Condition ;
+    schema:name "Gülle und Mist werden nur vor dem Pflanzen oder Säen, bei Baumkulturen vor dem Abblühen oder nach der Ernte ausgebracht, nicht während der Kultur- und Reifezeit."@de ;
+    schema:description "Die Agricheck-Checkliste SwissGAP FGK verlangt zusätzlich mindestens 60 Tage zwischen Ausbringung und Ernte; die Checkliste SwissGAP Produktion 2017_V3.1 nennt keine Frist."@de ;
+    prov:wasDerivedFrom passage:56c587aa-58d4-56ec-81b1-bdb222a40500 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:10d880eb-4b30-50b6-ad69-3e4fd3da03f4 a eCH-0264:Condition ;
+    schema:name "Pflanzenschutzmittelkonzentrate werden in geschlossenen Behältern transportiert."@de ;
+    prov:wasDerivedFrom passage:282f9838-7532-5cdf-ab61-1166b096b9f3 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:69d90fa4-636a-523d-8854-6e315e17efba a eCH-0264:Condition ;
+    schema:name "Pflanzenschutzmittel sind entsprechend den Angaben auf der Verpackung vor extremen Temperaturen geschützt gelagert."@de ;
+    prov:wasDerivedFrom passage:642e5e43-d25d-5dfb-82dd-8d84fe5efa91 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:50f9f1f7-7d86-51c4-a771-ac6e0e591f98 a eCH-0264:Condition ;
+    schema:name "Eine auf den Betrieb zugeschnittene Hygiene-Risikoanalyse liegt vor, die Produktion und Produktionsumfeld, Ernte, inner- und ausserbetriebliche Transporte und die Handhabung der Produkte nach der Ernte unter Berücksichtigung der technischen Ausstattung und der Kulturen abdeckt."@de ;
+    prov:wasDerivedFrom passage:9724ca11-8698-578e-bfaf-e5f1dc27fcb4 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:1576a3a9-8ad1-5f08-a2af-e1871c7e17d3 a eCH-0264:Condition ;
+    schema:name "Die Hygiene-Risikoanalyse ist nach Änderungen des Betriebs aktualisiert."@de ;
+    prov:wasDerivedFrom passage:9724ca11-8698-578e-bfaf-e5f1dc27fcb4 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:7b9ebb47-7880-5c2f-b758-fb0c83545f88 a eCH-0264:Condition ;
+    schema:name "Die Arbeitskräfte tragen zweckmässige Arbeitskleider (z. B. Kittel, Schürzen, Ärmel, Handschuhe)."@de ;
+    prov:wasDerivedFrom passage:faa606ba-7c01-563a-b397-22bd42e174d9 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:a26949f0-6cf0-5d09-81ce-0afe9179872b a eCH-0264:Condition ;
+    schema:name "Die Arbeitskleider sind nicht so stark verschmutzt, dass sie die Produkte verunreinigen können."@de ;
+    prov:wasDerivedFrom passage:faa606ba-7c01-563a-b397-22bd42e174d9 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:66672d23-a257-59fa-82dc-8c9e27173fa2 a eCH-0264:Condition ;
+    schema:name "Hilfsstoffe wie Dünger und Pflanzenschutzmittel stammen ausschliesslich aus sicheren Quellen."@de ;
+    schema:description "Massnahme gegen eine mutwillige Verseuchung der Produkte."@de ;
+    prov:wasDerivedFrom passage:3e0d368e-4fc8-5bd9-9642-880ac17db081 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:b6f63128-9805-56d6-921e-eed3184420ca a eCH-0264:Condition ;
+    schema:name "Unbefugte Personen und andere Auffälligkeiten auf dem Betrieb werden der Betriebsleitung gemeldet."@de ;
+    schema:description "Massnahme gegen eine mutwillige Verseuchung der Produkte; die Betriebsleitung leitet gegebenenfalls Massnahmen ein."@de ;
+    prov:wasDerivedFrom passage:3e0d368e-4fc8-5bd9-9642-880ac17db081 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:eae368b7-5657-5588-baf9-3e5f3736a7ba a eCH-0264:Condition ;
+    schema:name "Werden auf dem Betrieb Allergene (z. B. Sellerie, Nüsse) angebaut, gerüstet, gewaschen, sortiert oder abgepackt oder allergene Produkte verarbeitet, ist eine Gefahrenanalyse Allergene durchgeführt."@de ;
+    prov:wasDerivedFrom passage:468918c5-1972-5443-aa9a-c5bbd5a1849e ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:3b3cd1da-b62c-56b3-8f17-cee04d68c42d a eCH-0264:Condition ;
+    schema:name "Ergibt die Gefahrenanalyse Allergene eine Gefahr der Kreuzkontamination, sind die Allergene nach schweizerischem Lebensmittelrecht deklariert."@de ;
+    prov:wasDerivedFrom passage:468918c5-1972-5443-aa9a-c5bbd5a1849e ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:2dc35012-e8dc-58f1-b21f-bac15461d3c2 a eCH-0264:Condition ;
+    schema:name "Ergibt die Gefahrenanalyse Allergene eine Gefahr der Kreuzkontamination, sind die Abnehmer darüber informiert."@de ;
+    prov:wasDerivedFrom passage:468918c5-1972-5443-aa9a-c5bbd5a1849e ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:2860c380-f88e-5c81-aeb0-a072543c95cf a eCH-0264:Condition ;
+    schema:name "Für den Umgang mit Glasbruch und gebrochenem durchsichtigem Hartplastik in Glashäusern, bei der Produkthandhabung und im Lager liegen schriftliche Anweisungen vor."@de ;
+    prov:wasDerivedFrom passage:d1ecb0c5-6584-5917-a879-09571e3f8b07 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:0965789f-c8ff-53a8-b9e9-814d09cd3a5e a eCH-0264:Condition ;
+    schema:name "Gebinde für Produkte, die für andere Zwecke als die Aufbewahrung von Produkten verwendet wurden, sind vor ihrer Wiederverwendung im Lebensmittelbereich sauber."@de ;
+    schema:description "Grundsätzlich werden Gebinde für Produkte nur zur Aufbewahrung von Produkten genutzt."@de ;
+    prov:wasDerivedFrom passage:a8f93c36-b772-5761-84fb-3c4e4499392d ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:5cd631d0-6487-5182-be3f-76d21a74a183 a eCH-0264:Condition ;
+    schema:name "Wasser, das für die Endbehandlung der Produkte wiederverwendet wird, ist vorher gefiltert und desinfiziert."@de ;
+    schema:description "Als Endbehandlung gilt eine Behandlung, nach der der Betrieb die Produkte vor dem Verkauf nicht mehr wäscht."@de ;
+    prov:wasDerivedFrom passage:b2ac0f22-cb0e-53a8-b084-9bd7451e5a14 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:972ad832-5060-5a94-9639-9c96997a446e a eCH-0264:Condition ;
+    schema:name "Bei wiederverwendetem Wasser für die Endbehandlung der Produkte sind pH-Wert und Konzentration der Desinfektionsmittel regelmässig überwacht und aufgezeichnet."@de ;
+    prov:wasDerivedFrom passage:b2ac0f22-cb0e-53a8-b084-9bd7451e5a14 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:64332475-8d04-5925-99d0-6905aef51353 a eCH-0264:Condition ;
+    schema:name "Glühbirnen und Lampen über den Produkten (Lager, Verarbeitungs- und Packlinien, Speditionsbereich) sind Sicherheitsbirnen oder so geschützt, dass bei Glasbruch keine Lebensmittel verunreinigt werden."@de ;
+    prov:wasDerivedFrom passage:8d7fd08a-4e71-5b86-9a3e-7f6fbf645671 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:8a4eca42-b8a6-55cd-87dd-5608d9d8c2a1 a eCH-0264:Condition ;
+    schema:name "Verpackte küchenfertige Frischprodukte und Produkte im CA-Lager sind gemäss Risikoanalyse bei konstanter Temperatur und Luftfeuchtigkeit gelagert."@de ;
+    prov:wasDerivedFrom passage:6cfe365b-5c89-57c5-9ad0-729555775c81 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:42d2b367-54bc-5fb3-9f50-e8d63986b642 a eCH-0264:Condition ;
+    schema:name "Temperatur und Luftfeuchtigkeit bei der Lagerung verpackter küchenfertiger Frischprodukte und im CA-Lager sind dokumentiert."@de ;
+    prov:wasDerivedFrom passage:6cfe365b-5c89-57c5-9ad0-729555775c81 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:a0cc0e6b-82d0-507a-97f9-b6072d036184 a eCH-0264:Condition ;
+    schema:name "Reste von Verpackungsmaterial und andere nicht vom Produkt stammende Abfälle sind vom Feld entfernt."@de ;
+    prov:wasDerivedFrom passage:fbf13eed-dfc7-5edd-8b3a-7d4f11df25f9 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:82100f2f-c61b-5dca-a59d-a67d58a81de0 a eCH-0264:Condition ;
+    schema:name "Betriebsbesucher und Dienstleister sind über Sicherheitsvorkehrungen und Hygieneanforderungen informiert."@de ;
+    prov:wasDerivedFrom passage:a294b887-db09-5bfa-81d6-857e01fd3407 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:6af18294-9664-5fb6-a44c-18473dbb106a a eCH-0264:Condition ;
+    schema:name "Die Verhaltensregeln für Betriebsbesucher sind an einem gut sichtbaren Ort angebracht."@de ;
+    prov:wasDerivedFrom passage:a294b887-db09-5bfa-81d6-857e01fd3407 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:eb520267-0219-56a6-ac8b-bf49410013ae a eCH-0264:Condition ;
+    schema:name "Bei Treibstoff- und Öltanks sind Rauchverbotsschilder angebracht."@de ;
+    prov:wasDerivedFrom passage:0a775aa1-d080-5a35-a162-ede1493f9bbb ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:342ac924-f96b-5621-92e0-2f31014b5ae2 a eCH-0264:Condition ;
+    schema:name "Auf dem Betrieb sind Handfeuerlöscher vorhanden."@de ;
+    prov:wasDerivedFrom passage:0a775aa1-d080-5a35-a162-ede1493f9bbb ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+
+condition:ab06c6a9-6213-50ae-bf17-7643aa3f2b3a a eCH-0264:Condition ;
+    schema:name "An allen Maschinen sind die Schutzvorrichtungen vorhanden."@de ;
+    prov:wasDerivedFrom passage:703b03ee-1143-517a-a788-c08c194b26c2 ;
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .

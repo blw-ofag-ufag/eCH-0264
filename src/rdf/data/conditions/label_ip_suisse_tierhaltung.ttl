@@ -1,0 +1,636 @@
+# ==============================================================================
+# CONDITIONS: LABEL: IP-SUISSE TIERHALTUNG UND GESAMTBETRIEB
+# ==============================================================================
+#
+# Conditions behind the IP-SUISSE label inspection points for animal husbandry
+# (Agricheck checklists "Tierhaltung Grundanforderung", animal programmes, "Gesamtbetrieb"
+# and "Allgemeine Labelanforderungen"). Sources: IP-SUISSE Richtlinien Gesamtbetrieb
+# (Stufe 1 and 2a) and IP-SUISSE Richtlinien Tierhaltung incl. annexes. Requirements that
+# restate BTS/RAUS, animal protection, veterinary medicines or ÖLN reuse the existing
+# conditions; only stricter or additional label requirements are recorded here.
+# Not recorded: recommendations, rules for feed manufacturers, transport, marketing and
+# fees, and label rules no inspection point of this checklist refers to.
+
+@prefix condition:       <https://agriculture.ld.admin.ch/inspections/condition/> .
+@prefix passage:         <https://agriculture.ld.admin.ch/inspections/passage/> .
+@prefix program:         <https://agriculture.ld.admin.ch/inspections/program/> .
+@prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
+@prefix prov:            <http://www.w3.org/ns/prov#> .
+@prefix schema:          <http://schema.org/> .
+
+condition:e4be0666-4111-541f-8f4f-5b46ed2ceb7d a eCH-0264:Condition ;
+    schema:name "Werden gemäss Suisse-Bilanz netto mehr als 90 Prozent der anfallenden organischen Nährstoffe vom Betrieb weggeführt, gehen diese vollständig an Biogasanlagen, Kompostieranlagen oder Betriebe, die den ÖLN erfüllen."@de ;
+    schema:description "Organische Nährstoffe sind z. B. Gülle, Mist, Kompost und vergärtes Material."@de ;
+    prov:wasDerivedFrom passage:a9632fe1-3dab-544c-b8cb-d89ce5baf863 ;
+    eCH-0264:appliesTo program:867f3168-13b3-54e9-930a-43be60bdc4d6 .
+
+condition:9f4975b0-5e66-50c1-889b-a276bb1bb4eb a eCH-0264:Condition ;
+    schema:name "Auf dem Betrieb werden keine gentechnisch veränderten Pflanzen angebaut."@de ;
+    prov:wasDerivedFrom passage:bdd4df9a-cd04-517b-93f9-b9f1aac57e98 ;
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+
+condition:5ffba734-5474-5e27-ac11-49343c8d56dc a eCH-0264:Condition ;
+    schema:name "Auf dem Betrieb werden keine mit gentechnischen Verfahren gezüchteten Tiere gehalten."@de ;
+    prov:wasDerivedFrom passage:bdd4df9a-cd04-517b-93f9-b9f1aac57e98 ;
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+
+condition:e6e0312e-8e27-5235-a34c-83158bf7cc27 a eCH-0264:Condition ;
+    schema:name "Zur Fleisch- oder Milchproduktion werden keine Klone und keine Tiere genutzt oder gehalten, die unter ihren Eltern, Grosseltern oder Urgrosseltern einen Klon haben."@de ;
+    schema:description "Ausgenommen sind Tiere aus einer Besamung oder einem Embryotransfer vor dem 1. Januar 2019 und deren Nachkommen."@de ;
+    prov:wasDerivedFrom passage:bdd4df9a-cd04-517b-93f9-b9f1aac57e98 ;
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+
+condition:0575410b-fdeb-5971-b4f6-9d57821829e2 a eCH-0264:Condition ;
+    schema:name "Die eingesetzten Futtermittel enthalten keine deklarationspflichtigen Anteile an gentechnisch veränderten Organismen (GVO-Anteil unter 0,9 Prozent in Einzel- und Mischfuttermitteln)."@de ;
+    prov:wasDerivedFrom passage:ca0ce2e4-9180-58d6-a704-3486a1e9ef97 ,
+        passage:0d84e804-2813-58b2-bcd8-83339a658767 ;
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+
+condition:cae636ab-7a53-5016-9868-3f43c9934781 a eCH-0264:Condition ;
+    schema:name "Palmöl und Palmfett werden weder als Einzelfuttermittel noch als Komponente von Mischfuttermitteln eingesetzt."@de ;
+    schema:description "Zulässig sind kleine Mengen für das Coating von Futterzusatzstoffen sowie Nebenprodukte der Nahrungsmittelindustrie, die Palmöl oder Palmfett enthalten können; diese erfüllen die NDPE-Kriterien und den RSPO-Standard."@de ;
+    prov:wasDerivedFrom passage:ca0ce2e4-9180-58d6-a704-3486a1e9ef97 ,
+        passage:0d84e804-2813-58b2-bcd8-83339a658767 ,
+        passage:ccebb0a6-cacf-538f-bba5-234aa3d85bef ;
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+
+condition:e1e8e850-2a89-5899-bf85-bfbaf794cf7e a eCH-0264:Condition ;
+    schema:name "Eingesetztes Soja in Einzel- und Mischfuttermitteln stammt aus nachhaltigem, verantwortungsvollem Anbau nach den Kriterien des Soja Netzwerks Schweiz."@de ;
+    prov:wasDerivedFrom passage:ca0ce2e4-9180-58d6-a704-3486a1e9ef97 ,
+        passage:0d84e804-2813-58b2-bcd8-83339a658767 ;
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+
+condition:92c4ac1f-30f9-5cb1-ab6a-f2c754deef54 a eCH-0264:Condition ;
+    schema:name "Für zugekaufte Futtermittel und Futter-Rohkomponenten liegen Nachweise der Verkäufer mit der Bestätigung «QM» oder «QM-SF» vor (Lieferschein, Etikette oder elektronisches Dokument)."@de ;
+    prov:wasDerivedFrom passage:ca0ce2e4-9180-58d6-a704-3486a1e9ef97 ;
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+
+condition:7364eb61-40b6-592a-a1b7-8b4030965c32 a eCH-0264:Condition ;
+    schema:name "Tiere der Rinder-, Schweine-, Schaf-, Ziegen- und Pferdegattung, Hausgeflügel und Kaninchen sind in der Schweiz oder im Fürstentum Liechtenstein geboren beziehungsweise geschlüpft und gehalten worden."@de ;
+    schema:description "Eingeführte Tiere gelten als in der Schweiz geboren, wenn ihre überwiegende Gewichtszunahme im schweizerischen Zollgebiet erfolgte oder sie dort den überwiegenden Teil ihres Lebens verbracht haben. Beim Hausgeflügel gilt diese Gleichstellung nur für Zuchttiere."@de ;
+    prov:wasDerivedFrom passage:094276b0-5d91-59e0-b240-2163e788841a ;
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+
+condition:fcec0792-5525-58c3-b177-6a8aa5654573 a eCH-0264:Condition ;
+    schema:name "Die Tiere werden ohne Unterbruch auf einem anerkannten QM-Betrieb gehalten: Kälber, Kaninchen, Mastschweine und Mastgeflügel während der gesamten Mastdauer, Kühe, Bankvieh, Schlachtschweine und Eber während mindestens 5 Monaten, Schafe und Ziegen während mindestens 3 Monaten."@de ;
+    prov:wasDerivedFrom passage:839b452b-9f93-5c9b-8c69-7ecde2ed34cd ;
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+
+condition:d4598d72-dbb3-5769-8907-54a987519e86 a eCH-0264:Condition ;
+    schema:name "Auf Betrieben mit Schweinehaltung wird ein Besucherjournal geführt."@de ;
+    prov:wasDerivedFrom passage:5aae475a-654a-5d6c-aeb7-d83df0ea9d3c ;
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+
+condition:0a572790-dbae-5cee-a6d5-06783c4f6b8e a eCH-0264:Condition ;
+    schema:name "Für die Ställe der Mastschweine, Mastkälber und des Bankviehs liegt ein Stallplan vor."@de ;
+    prov:wasDerivedFrom passage:5aae475a-654a-5d6c-aeb7-d83df0ea9d3c ;
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+
+condition:c5dba584-2abf-56ab-9c36-c7cb2fd1257b a eCH-0264:Condition ;
+    schema:name "Angebunden gehaltene Tiere der Rindergattung erhalten an mindestens 90 Tagen während der Vegetationszeit und an mindestens 30 Tagen vom 1. November bis 30. April Auslauf auf einer Weide oder einem Laufhof."@de ;
+    schema:description "Tiere der Rindergattung, die frei in Gruppen gehalten werden, sind von dieser Anforderung nicht betroffen."@de ;
+    prov:wasDerivedFrom passage:849da628-7a25-5081-888f-dc56569bbd44 ;
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+
+condition:c478612f-ec83-5d08-9962-7864083af501 a eCH-0264:Condition ;
+    schema:name "Kälber, die den Geburtsbetrieb vor dem 57. Lebenstag verlassen, sind auf dem Geburtsbetrieb mindestens 14 Tage vor dem Verlassen intranasal mit einem Lebendimpfstoff gegen fieberhafte Atemwegserkrankungen geimpft."@de ;
+    schema:description "Ausgenommen sind Kälber für die Mutter- und Ammenkuhhaltung, die vor dem 21. Lebenstag verstellt werden, Kälber, die mit dem Muttertier, in Notfällen, auf einen Sömmerungsbetrieb oder an einen zweiten Standort desselben Betriebs verstellt werden."@de ;
+    prov:wasDerivedFrom passage:849da628-7a25-5081-888f-dc56569bbd44 ;
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+
+condition:9163e5af-be26-51ab-a264-7485cc8018f1 a eCH-0264:Condition ;
+    schema:name "Kälber, die vor dem 57. Lebenstag auf den Betrieb gelangt sind, sind innerhalb von 28 Tagen nach der Einstallung ein zweites Mal gegen Atemwegserkrankungen geimpft."@de ;
+    prov:wasDerivedFrom passage:849da628-7a25-5081-888f-dc56569bbd44 ;
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+
+condition:c3fafe15-ac63-5a29-8c06-8156585921a7 a eCH-0264:Condition ;
+    schema:name "Die Impfungen von Kälbern gegen Atemwegserkrankungen sind im Behandlungsjournal mit Impfdatum und Impfstoff dokumentiert."@de ;
+    prov:wasDerivedFrom passage:849da628-7a25-5081-888f-dc56569bbd44 ;
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+
+condition:46961929-aed9-5c57-97ec-63a59db33aa4 a eCH-0264:Condition ;
+    schema:name "Der Perforationsanteil im Liegebereich der Schweine beträgt in vor dem 1. Oktober 2008 erbauten Ställen höchstens 5 Prozent und in später erbauten Ställen höchstens 2 Prozent."@de ;
+    schema:description "Absätze innerhalb der Liegefläche sind höchstens 2 cm hoch."@de ;
+    prov:wasDerivedFrom passage:488439c0-4e9d-5dad-b1c3-4c5d91e69306 ;
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+
+condition:72e9e4ae-dc8c-59df-9f15-4ef4f5f0c1e4 a eCH-0264:Condition ;
+    schema:name "Auf demselben Betrieb werden alle Tiere einer Tierkategorie nach den Labelanforderungen gehalten."@de ;
+    schema:description "Als derselbe Betrieb gilt die öffentlich-rechtlich anerkannte Betriebseinheit, auch bei örtlich getrennten Ställen. Als Tierkategorien gelten die Kategorien nach Anhang 1 der Richtlinien Tierhaltung sowie alle Nutzgeflügelkategorien."@de ;
+    prov:wasDerivedFrom passage:db1a337c-eaea-50ea-aa68-88b6655db673 ,
+        passage:0697dd02-9080-5f6a-a17f-8c573dafa727 ,
+        passage:8dd23d4b-d475-57eb-81b4-06bc2a297737 ,
+        passage:1926e88d-6c5c-585a-9385-ad0a50ebfc7c ,
+        passage:34617e33-e508-5b24-ba98-94e59ede1bd1 ,
+        passage:3c8073f9-71c7-5fb6-abf3-2722dbae6a4a ;
+    eCH-0264:appliesTo program:bfc1d45a-968a-5645-96cb-5f397e6fa9d0 .
+
+condition:6113de1f-8d1a-5e29-bbb4-0a90427bc7fb a eCH-0264:Condition ;
+    schema:name "In allen Produktionsstätten der Schweinezucht und -mast, die im Verantwortungsbereich der Produzentin oder des Produzenten liegen oder wirtschaftlich mit ihr oder ihm verbunden sind, werden die Schweine nach den Labelanforderungen gehalten."@de ;
+    prov:wasDerivedFrom passage:db1a337c-eaea-50ea-aa68-88b6655db673 ;
+    eCH-0264:appliesTo program:6078f246-fc66-5535-9520-b66022f48468 ,
+        program:cd333606-0b4e-5252-8526-428cdfcd81c5 .
+
+condition:de83281d-cac7-584f-b500-7ce8d8c00ab8 a eCH-0264:Condition ;
+    schema:name "Die Labeltiere sind in der Schweiz geboren, aufgezogen und ausgemästet."@de ;
+    schema:description "Eingeführte Tiere gelten als gleichgestellt, wenn zum Zeitpunkt des Verkaufs die überwiegende Gewichtszunahme in der Schweiz erfolgt ist oder sie den überwiegenden Teil ihres Lebens in der Schweiz verbracht haben."@de ;
+    prov:wasDerivedFrom passage:836e0a49-7d1c-515a-9369-d755fb9b4536 ;
+    eCH-0264:appliesTo program:bfc1d45a-968a-5645-96cb-5f397e6fa9d0 .
+
+condition:0d586f8b-8eac-542c-afa1-876455d2ffc4 a eCH-0264:Condition ;
+    schema:name "Vor der Schlachtung werden die Tiere mindestens so lange auf Labelbetrieben gehalten: Mastkälber 70 Tage auf dem Mastbetrieb; Ferkel, Mastschweine, Kaninchen, Lämmer und Geflügel das ganze Leben; Bankvieh und Swiss Black Angus 5 Monate; Weidemasttiere 6 Monate; Swiss-Black-Angus-Mutterkühe und Kühe 12 Monate."@de ;
+    prov:wasDerivedFrom passage:a1f0bb8b-f1fc-571c-8943-27806ef38512 ,
+        passage:0a7269a4-4e1c-525b-9136-9ea4df12d582 ;
+    eCH-0264:appliesTo program:bfc1d45a-968a-5645-96cb-5f397e6fa9d0 .
+
+condition:e9fbd313-cbfd-5528-8af0-8087ab92be0a a eCH-0264:Condition ;
+    schema:name "Es werden kein Harnstoff und keine Harnstoffderivate verfüttert."@de ;
+    prov:wasDerivedFrom passage:c237cd50-6692-5da6-8414-ea1ee30086f9 ;
+    eCH-0264:appliesTo program:bfc1d45a-968a-5645-96cb-5f397e6fa9d0 .
+
+condition:c7f70705-1dcf-566f-9b55-1eb0af1c6e9c a eCH-0264:Condition ;
+    schema:name "Es werden keine Präparate mit dem Wirkstoff PMSG eingesetzt."@de ;
+    schema:description "PMSG-Präparate werden vor allem zur Brunstsynchronisation von Muttersauen eingesetzt."@de ;
+    prov:wasDerivedFrom passage:ccebb0a6-cacf-538f-bba5-234aa3d85bef ;
+    eCH-0264:appliesTo program:bfc1d45a-968a-5645-96cb-5f397e6fa9d0 .
+
+condition:8f19b75a-e321-5edb-b521-6671ab04b1fa a eCH-0264:Condition ;
+    schema:name "Die eingesetzten Futtermittel sind auf den Produkteetiketten oder, bei loser Ware, auf Lieferscheinen und Rechnungen mit «IP-SUISSE» oder «IPS» ausgezeichnet."@de ;
+    prov:wasDerivedFrom passage:0d84e804-2813-58b2-bcd8-83339a658767 ,
+        passage:c60ebbaa-4a4e-5c0f-8208-fac059637483 ;
+    eCH-0264:appliesTo program:bfc1d45a-968a-5645-96cb-5f397e6fa9d0 .
+
+condition:8871dcc6-7ed5-58e4-b8bc-b9f3b304c73c a eCH-0264:Condition ;
+    schema:name "Kranke oder verletzte Tiere, ausgenommen Geflügel, können in einer leeren Bucht oder einer anderen Einrichtung von den anderen Tieren getrennt gehalten werden."@de ;
+    prov:wasDerivedFrom passage:523af548-a63e-5541-a567-3aa9fd705114 ;
+    eCH-0264:appliesTo program:bfc1d45a-968a-5645-96cb-5f397e6fa9d0 .
+
+condition:8b624f13-70ce-5a07-b33d-4904b7d93b6b a eCH-0264:Condition ;
+    schema:name "Kranke oder verletzte Tiere werden an einem trockenen, windgeschützten Ort mit ausreichend Einstreu gehalten."@de ;
+    prov:wasDerivedFrom passage:523af548-a63e-5541-a567-3aa9fd705114 ;
+    eCH-0264:appliesTo program:bfc1d45a-968a-5645-96cb-5f397e6fa9d0 .
+
+condition:113662ea-e895-54da-a23e-1fe819833d59 a eCH-0264:Condition ;
+    schema:name "Krankenbuchten für Schweine bieten Platz für mindestens zwei Tiere und erreichen pro Tier mindestens folgende Liege- und Gesamtfläche: Schweine 25–60 kg 0,4 m² und 1,3 m², 60–110 kg 0,6 m² und 1,6 m², 110–130 kg 0,75 m² und 2,25 m², Sauen 1,2 m² und 3,3 m², Aufzuchtferkel 0,25 m² und 0,4 m²."@de ;
+    prov:wasDerivedFrom passage:523af548-a63e-5541-a567-3aa9fd705114 ;
+    eCH-0264:appliesTo program:6078f246-fc66-5535-9520-b66022f48468 ,
+        program:cd333606-0b4e-5252-8526-428cdfcd81c5 .
+
+condition:3f5f1e80-24f0-5a90-a8ab-d00337140bdc a eCH-0264:Condition ;
+    schema:name "Genesene Tiere werden spätestens 14 Tage nach der Genesung wieder in einer Gruppe mit Auslauf gehalten."@de ;
+    prov:wasDerivedFrom passage:523af548-a63e-5541-a567-3aa9fd705114 ;
+    eCH-0264:appliesTo program:bfc1d45a-968a-5645-96cb-5f397e6fa9d0 .
+
+condition:7a536c53-9dce-5382-8b4b-05651c0bc99d a eCH-0264:Condition ;
+    schema:name "Die Einzelhaltung und die Haltung ohne Auslauf kranker oder verletzter Tiere sind im Journal für Spezialfälle aufgezeichnet."@de ;
+    prov:wasDerivedFrom passage:523af548-a63e-5541-a567-3aa9fd705114 ,
+        passage:ce4820b9-b1f6-572a-9d53-21a775360a71 ;
+    eCH-0264:appliesTo program:bfc1d45a-968a-5645-96cb-5f397e6fa9d0 .
+
+condition:ff50cd91-b0c7-5a0f-ab01-712cded29d75 a eCH-0264:Condition ;
+    schema:name "Alle abgesetzten Ferkel sind mit doppelfarbigen Label-Ohrmarken markiert."@de ;
+    prov:wasDerivedFrom passage:7b95359f-d474-52f5-99f0-98a84887dac7 ,
+        passage:c5ffacd4-1e23-5406-a81f-c1adbcb6b6a1 ;
+    eCH-0264:appliesTo program:6078f246-fc66-5535-9520-b66022f48468 ,
+        program:cd333606-0b4e-5252-8526-428cdfcd81c5 .
+
+condition:a97f4d9f-8408-503b-a3fd-e8a539f1adef a eCH-0264:Condition ;
+    schema:name "Für alle Schweineställe des Betriebs, einschliesslich weiterer Standorte, liegen ein aktueller Stallplan und die dazugehörige Checkliste vor."@de ;
+    schema:description "Die Vermessungsunterlagen werden von IP-SUISSE, dem Kontrolldienst STS, der Aniterra AG oder der KUT AG erstellt und bei Neu- oder Umbauten angepasst."@de ;
+    prov:wasDerivedFrom passage:7161477d-6321-58e4-bb6e-caef8d267b24 ,
+        passage:9fb219b8-b2a2-5eca-b2e6-e94ab0bb9194 ,
+        passage:5aae475a-654a-5d6c-aeb7-d83df0ea9d3c ;
+    eCH-0264:appliesTo program:6078f246-fc66-5535-9520-b66022f48468 ,
+        program:cd333606-0b4e-5252-8526-428cdfcd81c5 .
+
+condition:9cceafc9-4125-59fd-a8f6-40462297dd1b a eCH-0264:Condition ;
+    schema:name "Den Schweinen steht immer eine bodendeckend eingestreute, trockene, nicht perforierte Liegefläche zur Verfügung, deren Einstreu zu mindestens 50 Prozent aus Stroh, Heu, Riedstreue oder ähnlichem Material mit einer Schnittlänge von mindestens 5 cm besteht."@de ;
+    schema:description "Bei abgesetzten Ferkeln ist alternativ eine mindestens 5 cm dicke Einstreu aus Strohpresswürfeln, Komposteinstreu oder Ähnlichem zulässig, wenn zusätzlich Raufen oder Strohkörbe mit ungeschnittenem Stroh, Heu oder Emd angebracht sind. Bei Freilandhaltung wird als Einstreu Stroh verwendet."@de ;
+    prov:wasDerivedFrom passage:7161477d-6321-58e4-bb6e-caef8d267b24 ,
+        passage:9fb219b8-b2a2-5eca-b2e6-e94ab0bb9194 ,
+        passage:ce4820b9-b1f6-572a-9d53-21a775360a71 ;
+    eCH-0264:appliesTo program:6078f246-fc66-5535-9520-b66022f48468 ,
+        program:cd333606-0b4e-5252-8526-428cdfcd81c5 .
+
+condition:f533bf13-b664-5a15-a056-6e2c0c02128c a eCH-0264:Condition ;
+    schema:name "Besteht die Einstreu im Liegebereich aus Material, das kürzer als 5 bis 10 cm ist, steht den Schweinen dauernd Langmaterial wie Langstroh, Grassilage oder Heu in einer Raufe von mindestens 40 cm Breite und mindestens 5 cm Raufenlänge pro Tier zur Verfügung."@de ;
+    prov:wasDerivedFrom passage:7161477d-6321-58e4-bb6e-caef8d267b24 ,
+        passage:9fb219b8-b2a2-5eca-b2e6-e94ab0bb9194 ;
+    eCH-0264:appliesTo program:6078f246-fc66-5535-9520-b66022f48468 ,
+        program:cd333606-0b4e-5252-8526-428cdfcd81c5 .
+
+condition:a2cc891b-a71f-571c-93ab-cec03f849314 a eCH-0264:Condition ;
+    schema:name "Pro 12 Schweine bei Trocken- oder Breifütterung und pro 24 Schweine bei Flüssigfütterung ist mindestens eine funktionstüchtige Tränkestelle vorhanden."@de ;
+    prov:wasDerivedFrom passage:7161477d-6321-58e4-bb6e-caef8d267b24 ,
+        passage:9fb219b8-b2a2-5eca-b2e6-e94ab0bb9194 ;
+    eCH-0264:appliesTo program:6078f246-fc66-5535-9520-b66022f48468 ,
+        program:cd333606-0b4e-5252-8526-428cdfcd81c5 .
+
+condition:5c1b714f-2c0c-51e1-b124-6f93e9b8634d a eCH-0264:Condition ;
+    schema:name "Für Mastschweine, Galtsauen und Eber steht bei Temperaturen über 25 °C eine Kühlung zur Verfügung, zum Beispiel Erdwärmetauscher, Zuluftkühlung, Bodenkühlung, Vernebelung oder Berieselung."@de ;
+    prov:wasDerivedFrom passage:7161477d-6321-58e4-bb6e-caef8d267b24 ,
+        passage:9fb219b8-b2a2-5eca-b2e6-e94ab0bb9194 ;
+    eCH-0264:appliesTo program:6078f246-fc66-5535-9520-b66022f48468 ,
+        program:cd333606-0b4e-5252-8526-428cdfcd81c5 .
+
+condition:20e726f0-16ab-5ac0-b19c-e39428bf9580 a eCH-0264:Condition ;
+    schema:name "Mastschweinen und Remonten steht pro Tier mindestens folgender eingestreuter Liegebereich zur Verfügung: 0,40 m² bei 25–60 kg, 0,60 m² bei 60–110 kg und 0,75 m² bei 110–130 kg Lebendgewicht."@de ;
+    schema:description "Massgebend ist die begehbare Fläche. Ein Fress- und Trinkbereich wird vom Liegebereich abgezogen, wenn das Tier-Fressplatz-Verhältnis 1:1 überschreitet, nachts kein Fütterungsunterbruch von mindestens acht Stunden besteht, mehr als fünfmal täglich gefüttert wird oder sich Tränken im Liegebereich befinden. In Ställen mit Schiebewänden gelten abgestufte Werte ab 0,32 m² (25–40 kg)."@de ;
+    prov:wasDerivedFrom passage:9fb219b8-b2a2-5eca-b2e6-e94ab0bb9194 ;
+    eCH-0264:appliesTo program:cd333606-0b4e-5252-8526-428cdfcd81c5 .
+
+condition:eb7bc6b3-ec16-511a-9514-544996123320 a eCH-0264:Condition ;
+    schema:name "Mastschweinen und Remonten steht pro Tier mindestens folgende Gesamtfläche aus Liegebereich und Auslauf zur Verfügung: 0,85 m² bei 25–60 kg, 1,25 m² bei 60–110 kg und 1,40 m² bei 110–130 kg Lebendgewicht, bei Neuproduzenten sowie Neu- und Umbauten 1,30 m², 1,60 m² beziehungsweise 1,90 m²."@de ;
+    schema:description "Die Auslauffläche umfasst mindestens 0,45 m² (25–60 kg) beziehungsweise 0,65 m² (ab 60 kg) pro Tier. Ein gedeckter Auslauf zählt nur, wenn er höchstens auf drei Seiten von Wänden umschlossen und mindestens eine Seite vollkommen offen ist."@de ;
+    prov:wasDerivedFrom passage:9fb219b8-b2a2-5eca-b2e6-e94ab0bb9194 ;
+    eCH-0264:appliesTo program:cd333606-0b4e-5252-8526-428cdfcd81c5 .
+
+condition:bb20fab9-2910-5215-ae29-662210153068 a eCH-0264:Condition ;
+    schema:name "Mastschweine und Remonten haben permanent Zugang zum Auslauf."@de ;
+    prov:wasDerivedFrom passage:9fb219b8-b2a2-5eca-b2e6-e94ab0bb9194 ;
+    eCH-0264:appliesTo program:cd333606-0b4e-5252-8526-428cdfcd81c5 .
+
+condition:3c0eeb85-74b4-58eb-b91c-7751e9082b86 a eCH-0264:Condition ;
+    schema:name "Zuchtschweinen steht pro Tier mindestens folgender eingestreuter Liegebereich zur Verfügung: Eber 3,00 m²; nicht säugende Sauen über einem halben Jahr 1,20 m² bei bis zu 6, 1,10 m² bei 7–20 und 1,00 m² bei über 20 Tieren pro Bucht; abgesetzte Ferkel 0,15 m² unter 15 kg, 0,25 m² bei 15–25 kg und 0,32 m² bei 25–40 kg."@de ;
+    prov:wasDerivedFrom passage:a65415f1-3479-51bd-a24a-ccf4f81de986 ,
+        passage:0f26262e-27a3-5a23-afb9-fa6491b8f2bb ;
+    eCH-0264:appliesTo program:6078f246-fc66-5535-9520-b66022f48468 .
+
+condition:a93498ce-5622-5633-874f-2f32feae4a6c a eCH-0264:Condition ;
+    schema:name "Zuchtschweinen steht pro Tier mindestens folgende Gesamtfläche zur Verfügung: Eber 7,00 m²; nicht säugende Sauen über einem halben Jahr 2,5 m²; abgesetzte Ferkel 0,20 m² unter 15 kg, 0,35 m² bei 15–25 kg und 0,77 m² bei 25–40 kg; bei Neuproduzenten sowie Neu- und Umbauten Eber 10,00 m², nicht säugende Sauen 3,30 m² bei bis zu 6, 3,20 m² bei 7–20 und 3,10 m² bei über 20 Tieren pro Bucht, abgesetzte Ferkel 0,30 m², 0,40 m² beziehungsweise 1,22 m²."@de ;
+    schema:description "Bei Neuaufnahmen sowie Neu- und Umbauten gelten die Werte für Neuproduzenten für alle Schweine des Betriebs."@de ;
+    prov:wasDerivedFrom passage:a65415f1-3479-51bd-a24a-ccf4f81de986 ,
+        passage:0f26262e-27a3-5a23-afb9-fa6491b8f2bb ;
+    eCH-0264:appliesTo program:6078f246-fc66-5535-9520-b66022f48468 .
+
+condition:e0d3cef5-23de-5f69-ba6b-94db4530d87b a eCH-0264:Condition ;
+    schema:name "Abferkelbuchten umfassen mindestens 6,00 m², davon 4,50 m² Festboden, 3,00 m² eingestreute Liegefläche und 1,00 m² eingestreutes Ferkelnest, bei Neuproduzenten sowie Neu- und Umbauten mindestens 6,50 m², davon 4,60 m² Festboden, 3,30 m² eingestreute Liegefläche und 1,00 m² Ferkelnest."@de ;
+    schema:description "Für das Gruppensäugen gelten mindestens 10,00 m², davon 9,00 m² Festboden, 6,60 m² eingestreute Liegefläche und 2,00 m² Ferkelnest."@de ;
+    prov:wasDerivedFrom passage:0f26262e-27a3-5a23-afb9-fa6491b8f2bb ;
+    eCH-0264:appliesTo program:6078f246-fc66-5535-9520-b66022f48468 .
+
+condition:59d65d98-4235-5c52-9e9f-3f9c760b1e24 a eCH-0264:Condition ;
+    schema:name "Bei Neuproduzenten sowie in neu- oder umgebauten Ställen werden Muttersauen nicht fixiert, ausser kurzzeitig mit einer mobilen Einrichtung während der Behandlung der Sau oder der Ferkel oder der Entnahme von Ferkeln."@de ;
+    prov:wasDerivedFrom passage:0f26262e-27a3-5a23-afb9-fa6491b8f2bb ;
+    eCH-0264:appliesTo program:6078f246-fc66-5535-9520-b66022f48468 .
+
+condition:2f780700-0286-52f2-bcf9-2c6f348d87f6 a eCH-0264:Condition ;
+    schema:name "Bei Neuproduzenten sowie in neu- oder umgebauten Ställen sind in den Buchten keine fest installierten Fixationsmöglichkeiten vorhanden oder sie sind unbrauchbar gemacht."@de ;
+    prov:wasDerivedFrom passage:0f26262e-27a3-5a23-afb9-fa6491b8f2bb ;
+    eCH-0264:appliesTo program:6078f246-fc66-5535-9520-b66022f48468 .
+
+condition:27012c61-dd7e-56ae-b61f-166553ca00b2 a eCH-0264:Condition ;
+    schema:name "Die Säugezeit beträgt für jedes Ferkel mindestens 24 Tage."@de ;
+    prov:wasDerivedFrom passage:cdd6b0fb-6073-5e06-91c6-f0af900eb24c ;
+    eCH-0264:appliesTo program:6078f246-fc66-5535-9520-b66022f48468 .
+
+condition:5292fc83-9026-5690-bc15-8b8fc2dcef06 a eCH-0264:Condition ;
+    schema:name "Das Absetzdatum ist im Stalljournal oder auf dem Sauenblatt eingetragen."@de ;
+    prov:wasDerivedFrom passage:cdd6b0fb-6073-5e06-91c6-f0af900eb24c ;
+    eCH-0264:appliesTo program:6078f246-fc66-5535-9520-b66022f48468 .
+
+condition:30299bb4-6151-5aaf-821a-4356f182e2e6 a eCH-0264:Condition ;
+    schema:name "Männliche Ferkel werden nur chirurgisch unter Narkose und Schmerzausschaltung kastriert, sofern sie nicht als Eber gemästet oder gegen Ebergeruch geimpft werden."@de ;
+    prov:wasDerivedFrom passage:fea901d1-9c3e-58d4-a5ed-ead0d35b9a83 ;
+    eCH-0264:appliesTo program:6078f246-fc66-5535-9520-b66022f48468 .
+
+condition:e3febc27-a3a6-5b15-8d93-12c4d11f1fd6 a eCH-0264:Condition ;
+    schema:name "Kastriert die Produzentin oder der Produzent selbst, erfolgt die Narkose mit der Inhalationsmethode mit einem amtlich bewilligten Gerät nach Absolvierung eines Kurses."@de ;
+    prov:wasDerivedFrom passage:fea901d1-9c3e-58d4-a5ed-ead0d35b9a83 ;
+    eCH-0264:appliesTo program:6078f246-fc66-5535-9520-b66022f48468 .
+
+condition:5a1a491e-5e45-508d-bef3-fc8e30a519a2 a eCH-0264:Condition ;
+    schema:name "Ferkel werden vor dem 14. Lebenstag kastriert, ausser die Kastration erfolgt durch die Bestandestierärztin oder den Bestandestierarzt."@de ;
+    prov:wasDerivedFrom passage:fea901d1-9c3e-58d4-a5ed-ead0d35b9a83 ;
+    eCH-0264:appliesTo program:6078f246-fc66-5535-9520-b66022f48468 .
+
+condition:c6296af6-a4c6-5b1a-bae0-d513a6e9b80d a eCH-0264:Condition ;
+    schema:name "Das Kastrationsdatum ist im Stalljournal eingetragen."@de ;
+    prov:wasDerivedFrom passage:fea901d1-9c3e-58d4-a5ed-ead0d35b9a83 ;
+    eCH-0264:appliesTo program:6078f246-fc66-5535-9520-b66022f48468 .
+
+condition:c177bbd0-d28a-50aa-bdc6-9c9b3b98d4c3 a eCH-0264:Condition ;
+    schema:name "Bei Freilandhaltung stehen den Schweinen Unterstände mit einer trockenen, windgeschützten Fläche zur Verfügung, die vor Kälte, Wind und Nässe schützen."@de ;
+    prov:wasDerivedFrom passage:ce4820b9-b1f6-572a-9d53-21a775360a71 ;
+    eCH-0264:appliesTo program:d3197f38-bf45-5250-b2f1-665fcbfac81b .
+
+condition:bd7306b6-768a-5782-bcd9-a10e163bb0a1 a eCH-0264:Condition ;
+    schema:name "Bei Freilandhaltung steht pro Tier mindestens folgende Liegefläche im Unterstand zur Verfügung: abgesetzte Ferkel 0,15 m² unter 15 kg und 0,25 m² unter 25 kg, Mastschweine 0,40 m² bei 25–60 kg, 0,60 m² bei 60–110 kg und 1,20 m² über 110 kg, nicht säugende Zuchtsauen und Eber 1,20 m², Muttersauen mit Ferkeln 4,00 m²."@de ;
+    schema:description "Für die Beschattung gelten pro Tier dieselben Mindestflächen."@de ;
+    prov:wasDerivedFrom passage:ce4820b9-b1f6-572a-9d53-21a775360a71 ;
+    eCH-0264:appliesTo program:d3197f38-bf45-5250-b2f1-665fcbfac81b .
+
+condition:ebfc7ad1-6380-59dc-9d63-f11dbad2a8cf a eCH-0264:Condition ;
+    schema:name "Bei Freilandhaltung steht pro Tier mindestens folgender Naturbodenauslauf zur Verfügung: 200 m² für abgesetzte Ferkel, Mastschweine und Eber, 300 m² für nicht säugende Zuchtsauen und 400 m² für Muttersauen mit Ferkeln."@de ;
+    schema:description "Für Muttersauen mit Ferkeln genügen bei einer Belegdauer bis 2 Monate 200 m² und bis 3 Monate 300 m² pro Tier."@de ;
+    prov:wasDerivedFrom passage:ce4820b9-b1f6-572a-9d53-21a775360a71 ;
+    eCH-0264:appliesTo program:d3197f38-bf45-5250-b2f1-665fcbfac81b .
+
+condition:265dbaea-23bf-5182-a091-6398dca9c8d9 a eCH-0264:Condition ;
+    schema:name "Bei Freilandhaltung werden pro Parzelle höchstens 150 Schweine gehalten."@de ;
+    prov:wasDerivedFrom passage:ce4820b9-b1f6-572a-9d53-21a775360a71 ;
+    eCH-0264:appliesTo program:d3197f38-bf45-5250-b2f1-665fcbfac81b .
+
+condition:e0fdbad0-a290-5d4b-888b-510e18829c4c a eCH-0264:Condition ;
+    schema:name "Bei Freilandhaltung werden alle abgesetzten Ferkel, Mastschweine, Remonten und nicht säugenden Zuchtsauen in Gruppen gehalten, ausgenommen kranke oder verletzte Tiere, deren Einzelhaltung im Stalljournal vermerkt ist."@de ;
+    prov:wasDerivedFrom passage:ce4820b9-b1f6-572a-9d53-21a775360a71 ;
+    eCH-0264:appliesTo program:d3197f38-bf45-5250-b2f1-665fcbfac81b .
+
+condition:18ce678d-78aa-5fe9-92c4-e067f216d869 a eCH-0264:Condition ;
+    schema:name "Bei Freilandhaltung stehen auf der Weide vom 1. März bis 31. Oktober allen Tieren Schattenplätze und Möglichkeiten zum Suhlen zur Verfügung."@de ;
+    prov:wasDerivedFrom passage:ce4820b9-b1f6-572a-9d53-21a775360a71 ;
+    eCH-0264:appliesTo program:d3197f38-bf45-5250-b2f1-665fcbfac81b .
+
+condition:ab3a489b-c225-536a-a838-a53e45d24ead a eCH-0264:Condition ;
+    schema:name "Bei Freilandhaltung sind die Parzellen so gewählt, dass Boden- und Gewässerschutz gewährleistet sind."@de ;
+    prov:wasDerivedFrom passage:ce4820b9-b1f6-572a-9d53-21a775360a71 ;
+    eCH-0264:appliesTo program:d3197f38-bf45-5250-b2f1-665fcbfac81b .
+
+condition:b53cd04a-537a-5fcc-9859-39b4d8cb97e0 a eCH-0264:Condition ;
+    schema:name "Die Freilandhaltung der Schweine ist in die Fruchtfolge des Betriebs integriert."@de ;
+    prov:wasDerivedFrom passage:ce4820b9-b1f6-572a-9d53-21a775360a71 ;
+    eCH-0264:appliesTo program:d3197f38-bf45-5250-b2f1-665fcbfac81b .
+
+condition:e438dc47-68cf-5e98-98e2-237176aeeb86 a eCH-0264:Condition ;
+    schema:name "Zwischen zwei Belegungen derselben Parzelle mit Freilandschweinen liegt ein Unterbruch von mindestens 2 Jahren."@de ;
+    prov:wasDerivedFrom passage:ce4820b9-b1f6-572a-9d53-21a775360a71 ;
+    eCH-0264:appliesTo program:d3197f38-bf45-5250-b2f1-665fcbfac81b .
+
+condition:e9b64867-e0a9-5f3b-adf4-9d1be9f3e5a8 a eCH-0264:Condition ;
+    schema:name "Die Weiden für Freilandschweine sind doppelt umzäunt, mit einem Abstand von mindestens 1 m zwischen Weidezaun und Schutzzaun."@de ;
+    prov:wasDerivedFrom passage:ce4820b9-b1f6-572a-9d53-21a775360a71 ;
+    eCH-0264:appliesTo program:d3197f38-bf45-5250-b2f1-665fcbfac81b .
+
+condition:46598f30-3afe-558d-8209-e9a0f26a7213 a eCH-0264:Condition ;
+    schema:name "Ein Plan der Weidefläche für Freilandschweine liegt vor, aus dem die Grösse der Parzelle, Standort und Grösse der Liegeflächen, der Schattenplätze und einer allfälligen Suhle sowie nahe Oberflächengewässer ersichtlich sind."@de ;
+    prov:wasDerivedFrom passage:ce4820b9-b1f6-572a-9d53-21a775360a71 ;
+    eCH-0264:appliesTo program:d3197f38-bf45-5250-b2f1-665fcbfac81b .
+
+condition:ac33405d-a7bf-54af-b5c7-1aa5e3e99169 a eCH-0264:Condition ;
+    schema:name "Die Einstreu der Mastkälber ist sauber und trocken und besteht zu mindestens 50 Prozent aus Streue, Stroh, Häckselstroh, Strohpresswürfeln, Rapsstroh oder Komposteinstreu."@de ;
+    prov:wasDerivedFrom passage:a17630e5-d7ff-50ad-b390-9426cdd790ec ;
+    eCH-0264:appliesTo program:9ba62cf3-6138-5ba4-9ce5-6093ab7d518d .
+
+condition:62888022-5b1b-5622-92e0-c988cd0c6f87 a eCH-0264:Condition ;
+    schema:name "Hochboxen für Mastkälber sind eingestreut, zum Beispiel mit Häckselstroh."@de ;
+    prov:wasDerivedFrom passage:a17630e5-d7ff-50ad-b390-9426cdd790ec ;
+    eCH-0264:appliesTo program:9ba62cf3-6138-5ba4-9ce5-6093ab7d518d .
+
+condition:0fb9c81f-5d95-5ae6-ac63-1585b9b68f68 a eCH-0264:Condition ;
+    schema:name "Jedem Mastkalb werden während seines Lebens mindestens 1000 Liter Vollmilch über eine Saugvorrichtung vertränkt, zugekauften Mastkälbern während der Ausmast mindestens 700 Liter."@de ;
+    schema:description "Während der ersten 8 Lebenswochen wird das Kalb mit Vollmilch gefüttert. Standardisierte Vollmilch, Schotte und Schottenkonzentrate sind nicht zulässig, Magermilch ist erlaubt."@de ;
+    prov:wasDerivedFrom passage:309c8974-180a-531b-9391-797e42202316 ;
+    eCH-0264:appliesTo program:9ba62cf3-6138-5ba4-9ce5-6093ab7d518d .
+
+condition:8e4e5f43-a4bb-5a0a-96f5-234c6b6c6fc9 a eCH-0264:Condition ;
+    schema:name "Den Mastkälbern steht sauberes, grob strukturiertes Heu zur freien Aufnahme in einer Raufe oder einer eigens dafür vorgesehenen Krippe zur Verfügung, örtlich getrennt von der Tränkestelle."@de ;
+    schema:description "Das Heu wird mindestens einmal täglich nach der Tränke frisch angeboten."@de ;
+    prov:wasDerivedFrom passage:309c8974-180a-531b-9391-797e42202316 ;
+    eCH-0264:appliesTo program:9ba62cf3-6138-5ba4-9ce5-6093ab7d518d .
+
+condition:2c90c6ba-8bc9-51ed-81a8-e707c3c01546 a eCH-0264:Condition ;
+    schema:name "Die Mastkälber haben jederzeit Zugang zu einer offenen Wasserstelle mit frischem Wasser; Wasser wird nicht über eine Saugvorrichtung verabreicht."@de ;
+    prov:wasDerivedFrom passage:309c8974-180a-531b-9391-797e42202316 ;
+    eCH-0264:appliesTo program:9ba62cf3-6138-5ba4-9ce5-6093ab7d518d .
+
+condition:25daf6e2-1801-5318-9c37-f60311cc73bc a eCH-0264:Condition ;
+    schema:name "Tiere in Liegeboxen werden nur auf Liegematten gehalten, die im DLG-Fokustest BTS Rindvieh bewilligt sind."@de ;
+    schema:description "Die Liegefläche ist auch bei Liegematten regelmässig und ausreichend eingestreut."@de ;
+    prov:wasDerivedFrom passage:a64adddc-90e5-59ea-adff-5b733b73351b ;
+    eCH-0264:appliesTo program:d31e0560-2722-566e-8982-e541a948bc32 .
+
+condition:b6fe5398-ee23-551f-881f-bd8e676f9951 a eCH-0264:Condition ;
+    schema:name "Während der Vegetationsperiode sind die Weidemasttiere täglich mindestens 8 Stunden auf der Weide."@de ;
+    prov:wasDerivedFrom passage:b6c6cf58-cfa5-530e-85c8-2681f7135b29 ;
+    eCH-0264:appliesTo program:3877415b-db78-5efa-a407-97684d09a502 .
+
+condition:5b4e80a4-e10c-5e07-9e29-2efe7084113a a eCH-0264:Condition ;
+    schema:name "Die Tiere haben permanent Zugang zu einem Auslauf."@de ;
+    schema:description "Bei Swiss Black Angus gilt dies für Mutterkühe, Kälber und abgesetzte Masttiere; für Masttiere genügt ein dauernder Zugang zu einem Laufhof oder einer Weide."@de ;
+    prov:wasDerivedFrom passage:b6c6cf58-cfa5-530e-85c8-2681f7135b29 ,
+        passage:5294fa74-eac3-5e42-bc33-509ff6da23b5 ;
+    eCH-0264:appliesTo program:3877415b-db78-5efa-a407-97684d09a502 ,
+        program:b35796f2-cce1-5949-b3d5-97e5038b3b1e .
+
+condition:caa47fa4-2f86-537f-926d-e66d527b7205 a eCH-0264:Condition ;
+    schema:name "Den Tieren wird kein Soja verfüttert."@de ;
+    schema:description "Bei Swiss Black Angus gilt das Sojaverbot für die Mutterkühe; wird auf demselben Betrieb Grossvieh BTS & RAUS gehalten, wird allen Tieren dieser Tierkategorie kein Soja verfüttert. Bei IP-SUISSE Wiesenmilch gilt es für die Milchkühe, bei Schaf- und Ziegenwiesenmilch für die Milchschafe und Milchziegen."@de ;
+    prov:wasDerivedFrom passage:5803a462-2697-5c2a-a91f-78180b4dce80 ,
+        passage:5294fa74-eac3-5e42-bc33-509ff6da23b5 ,
+        passage:4fff30e9-7ccc-57e0-88f0-ad09792d14e5 ,
+        passage:a45cff8f-bbfa-555b-b775-3dd9fe95ff93 ,
+        passage:b5c57f01-1591-593f-8f28-fe1e91715b7e ;
+    eCH-0264:appliesTo program:3877415b-db78-5efa-a407-97684d09a502 ,
+        program:b35796f2-cce1-5949-b3d5-97e5038b3b1e ,
+        program:c4c86204-754c-5ac5-a76d-fc9e5b9a0a56 ,
+        program:3c4130a3-0834-5ea2-881b-03dd79f869e2 .
+
+condition:dc676f25-e299-5ba6-9a82-7a13dac91c6c a eCH-0264:Condition ;
+    schema:name "Als Väter werden nur Angusstiere eingesetzt, die vom Schweizerischen Fleischrinderherdebuch anerkannt sind."@de ;
+    prov:wasDerivedFrom passage:ac2eb987-b738-521d-9f8c-f5b90c412672 ;
+    eCH-0264:appliesTo program:b35796f2-cce1-5949-b3d5-97e5038b3b1e .
+
+condition:bcd7d22d-d6cf-5d07-9a11-ef6e6d28e0c0 a eCH-0264:Condition ;
+    schema:name "Die Legehennen sind nach den BTS-Anforderungen aufgezogen."@de ;
+    prov:wasDerivedFrom passage:836e0a49-7d1c-515a-9369-d755fb9b4536 ;
+    eCH-0264:appliesTo program:1e21962a-99af-5a13-95e0-22f1d3821620 .
+
+condition:60661628-c23f-5de3-a863-81f939d583c7 a eCH-0264:Condition ;
+    schema:name "Der Lieferschein des Junghennenlieferanten mit der Bestätigung der BTS-Aufzucht liegt vor."@de ;
+    prov:wasDerivedFrom passage:c60ebbaa-4a4e-5c0f-8208-fac059637483 ;
+    eCH-0264:appliesTo program:1e21962a-99af-5a13-95e0-22f1d3821620 .
+
+condition:d8283a23-9375-583f-af0f-4a86b18a3759 a eCH-0264:Condition ;
+    schema:name "Für jeden Legehennenstall und Wintergarten liegen eine Stallskizze oder ein Grundrissplan und eine Besatzdichte-Berechnung vor, die von einer Behörde oder einer akkreditierten Kontrollorganisation erstellt oder bestätigt sind."@de ;
+    schema:description "Betriebe ohne Vermessungsunterlagen lassen diese in der nächsten Leerphase durch eine Behörde oder eine akkreditierte Kontrollorganisation erstellen."@de ;
+    prov:wasDerivedFrom passage:c60ebbaa-4a4e-5c0f-8208-fac059637483 ;
+    eCH-0264:appliesTo program:1e21962a-99af-5a13-95e0-22f1d3821620 .
+
+condition:3b2c0059-b84c-5d58-8fcc-e2d872a950aa a eCH-0264:Condition ;
+    schema:name "Die Berichte der letzten BTS- und RAUS-Kontrolle oder eine Teilnahmebescheinigung liegen vor."@de ;
+    prov:wasDerivedFrom passage:c60ebbaa-4a4e-5c0f-8208-fac059637483 ;
+    eCH-0264:appliesTo program:1e21962a-99af-5a13-95e0-22f1d3821620 .
+
+condition:6a29b794-40ba-58ad-92dc-336d3db274ff a eCH-0264:Condition ;
+    schema:name "Die Leistungsdaten (Legeleistung und Tierverluste) sind tagesaktuell aufgezeichnet."@de ;
+    prov:wasDerivedFrom passage:c60ebbaa-4a4e-5c0f-8208-fac059637483 ;
+    eCH-0264:appliesTo program:1e21962a-99af-5a13-95e0-22f1d3821620 .
+
+condition:5b0feaf7-c884-569e-9747-06bb2995fa2e a eCH-0264:Condition ;
+    schema:name "Der Einsatz von Bioziden, zum Beispiel gegen Vogelmilben, ist tagesaktuell mit den verwendeten Mitteln aufgezeichnet."@de ;
+    prov:wasDerivedFrom passage:c60ebbaa-4a4e-5c0f-8208-fac059637483 ;
+    eCH-0264:appliesTo program:1e21962a-99af-5a13-95e0-22f1d3821620 .
+
+condition:310326e6-3c55-5b98-bfc3-8eda7a76d4b5 a eCH-0264:Condition ;
+    schema:name "In Stall und Wintergarten sind keine Elektrodrähte oder anderen elektrisierenden Vorrichtungen installiert."@de ;
+    prov:wasDerivedFrom passage:72ba8d21-0554-58b7-8ae3-6db83d518ee7 ;
+    eCH-0264:appliesTo program:1e21962a-99af-5a13-95e0-22f1d3821620 .
+
+condition:12d6cd2c-f8fa-593c-9ee4-00e3eed9c661 a eCH-0264:Condition ;
+    schema:name "Die Schnäbel der Legehennen werden nur mit einer Sonderbewilligung von IP-SUISSE prophylaktisch gekürzt (touchiert)."@de ;
+    schema:description "Die Sonderbewilligung setzt einen von GalloSuisse bewilligten Antrag voraus."@de ;
+    prov:wasDerivedFrom passage:72ba8d21-0554-58b7-8ae3-6db83d518ee7 ;
+    eCH-0264:appliesTo program:1e21962a-99af-5a13-95e0-22f1d3821620 .
+
+condition:9fbafa68-8294-5b6e-a42c-7b02d8f2b7a4 a eCH-0264:Condition ;
+    schema:name "Im Aussenklimabereich stehen pro 100 Tiere mindestens 1,5 Laufmeter erhöhte Sitzmöglichkeiten zur Verfügung."@de ;
+    schema:description "Sandbadumrandungen zählen mit, wenn sie ab begehbarem Boden mindestens 37 cm hoch und höchstens 6 cm breit sind."@de ;
+    prov:wasDerivedFrom passage:72ba8d21-0554-58b7-8ae3-6db83d518ee7 ;
+    eCH-0264:appliesTo program:1e21962a-99af-5a13-95e0-22f1d3821620 .
+
+condition:0a2cbe8a-ef9d-5a0e-a8d9-102baab89055 a eCH-0264:Condition ;
+    schema:name "Im Aussenklimabereich sind mindestens von Anfang Mai bis Ende September Tränken im Umfang von 10 Prozent der nach Tierschutzverordnung für den Stall geforderten Tränken in Betrieb."@de ;
+    prov:wasDerivedFrom passage:72ba8d21-0554-58b7-8ae3-6db83d518ee7 ;
+    eCH-0264:appliesTo program:1e21962a-99af-5a13-95e0-22f1d3821620 .
+
+condition:605f9782-049b-5193-896d-f30f33035167 a eCH-0264:Condition ;
+    schema:name "Pro 100 Tiere steht ein Sandbad von mindestens 0,5 m² mit einer Füllhöhe von mindestens 5 cm zur Verfügung."@de ;
+    prov:wasDerivedFrom passage:72ba8d21-0554-58b7-8ae3-6db83d518ee7 ;
+    eCH-0264:appliesTo program:1e21962a-99af-5a13-95e0-22f1d3821620 .
+
+condition:f650cef3-6653-5584-845b-f5f6f7e860d7 a eCH-0264:Condition ;
+    schema:name "Pro Legehenne stehen mindestens 2,5 m² Weidefläche in Form von Grünland zur Verfügung, oder mindestens 1,25 m², wenn eine ungedeckte Auslauffläche nach den RAUS-Anforderungen während der vorgeschriebenen Zeit durchgehend zugänglich ist."@de ;
+    prov:wasDerivedFrom passage:72ba8d21-0554-58b7-8ae3-6db83d518ee7 ;
+    eCH-0264:appliesTo program:1e21962a-99af-5a13-95e0-22f1d3821620 .
+
+condition:f431f202-a3f7-5dc5-afc3-9ac339c0f9ab a eCH-0264:Condition ;
+    schema:name "Pro Legehenne sind jederzeit mindestens 1,25 m² Weidefläche zugänglich."@de ;
+    schema:description "Teilflächen können zur Regeneration der Grasnarbe ausgezäunt werden; sobald die genutzte Fläche die Qualitätsanforderungen nicht mehr erfüllt, wird die geschonte Teilfläche zugänglich gemacht."@de ;
+    prov:wasDerivedFrom passage:72ba8d21-0554-58b7-8ae3-6db83d518ee7 ;
+    eCH-0264:appliesTo program:1e21962a-99af-5a13-95e0-22f1d3821620 .
+
+condition:9ae7fecd-cfd4-5a90-b745-18ec7fd108e9 a eCH-0264:Condition ;
+    schema:name "Mindestens 80 Prozent der jeweils zugänglichen Weidefläche weisen eine intakte und geschlossene Grasnarbe auf."@de ;
+    prov:wasDerivedFrom passage:72ba8d21-0554-58b7-8ae3-6db83d518ee7 ;
+    eCH-0264:appliesTo program:1e21962a-99af-5a13-95e0-22f1d3821620 .
+
+condition:03be1b54-1bba-5fc4-91f0-d82752c96be0 a eCH-0264:Condition ;
+    schema:name "Der Weidezugang der Legehennen wird nur zwischen dem 1. Dezember und dem 31. März, in den Bergzonen I bis IV ab dem 1. November, durch den Zugang zu einer ungedeckten Auslauffläche ersetzt."@de ;
+    schema:description "In der Freilandeierproduktion ist der Ersatz zudem während der Vegetationsruhe zulässig."@de ;
+    prov:wasDerivedFrom passage:72ba8d21-0554-58b7-8ae3-6db83d518ee7 ;
+    eCH-0264:appliesTo program:1e21962a-99af-5a13-95e0-22f1d3821620 .
+
+condition:dd3efd57-4c20-5b3a-92bd-b9fdc429c3c8 a eCH-0264:Condition ;
+    schema:name "Der Weidezugang der Legehennen wird nur bei starkem oder anhaltendem Niederschlag, starkem Wind, Schnee oder Minustemperaturen, bei Tieren unter 24 Alterswochen, auf behördliche Anordnung, bei Krankheit oder während einer Wurmbehandlung eingeschränkt."@de ;
+    schema:description "Bei anderen Einschränkungsgründen werden ein Eintrag im Auslaufjournal vorgenommen und die Geschäftsstelle IP-SUISSE informiert."@de ;
+    prov:wasDerivedFrom passage:72ba8d21-0554-58b7-8ae3-6db83d518ee7 ;
+    eCH-0264:appliesTo program:1e21962a-99af-5a13-95e0-22f1d3821620 .
+
+condition:31693f3a-5836-5a6a-bfd9-abb16bde87be a eCH-0264:Condition ;
+    schema:name "Der Abstand zwischen den Auslauföffnungen des Aussenklimabereichs und den ersten Strukturelementen auf der Weide sowie zwischen den Elementen beträgt, gemessen ab der Grenze des Schattenwurfs, höchstens 20 m."@de ;
+    prov:wasDerivedFrom passage:72ba8d21-0554-58b7-8ae3-6db83d518ee7 ;
+    eCH-0264:appliesTo program:1e21962a-99af-5a13-95e0-22f1d3821620 .
+
+condition:3f73d927-e071-55a2-9bc8-803aa37062d7 a eCH-0264:Condition ;
+    schema:name "Auf der Weide stehen pro 100 Legehennen mindestens 2 m² Schutz- und Schattenfläche zur Verfügung, in Elementen von je mindestens 2 m²."@de ;
+    schema:description "Jüngere Bäume mit einem Kronendurchmesser unter 1,60 m zählen als Element mit 1 m² Schattenfläche. Werden Teilflächen ausgezäunt, sind die Strukturen zusätzlich im zugänglichen Bereich vorhanden."@de ;
+    prov:wasDerivedFrom passage:72ba8d21-0554-58b7-8ae3-6db83d518ee7 ;
+    eCH-0264:appliesTo program:1e21962a-99af-5a13-95e0-22f1d3821620 .
+
+condition:af60602f-93db-54b4-8a8b-3565d645872b a eCH-0264:Condition ;
+    schema:name "Die Schatten- und Schutzelemente sind innerhalb der ersten 1,25 m² Weidefläche pro Legehenne verteilt."@de ;
+    prov:wasDerivedFrom passage:72ba8d21-0554-58b7-8ae3-6db83d518ee7 ;
+    eCH-0264:appliesTo program:1e21962a-99af-5a13-95e0-22f1d3821620 .
+
+condition:fd3b7963-e08c-536d-9ebd-1c0404819b06 a eCH-0264:Condition ;
+    schema:name "Ein Luftbild mit Skizze der Weide liegt vor, auf dem die Weidefläche, die künstlichen und die auf dem Luftbild nicht erkennbaren natürlichen Strukturelemente sowie die Strukturierung der ersten 1,25 m² Weidefläche pro Tier eingezeichnet sind."@de ;
+    prov:wasDerivedFrom passage:72ba8d21-0554-58b7-8ae3-6db83d518ee7 ;
+    eCH-0264:appliesTo program:1e21962a-99af-5a13-95e0-22f1d3821620 .
+
+condition:5b7306cb-a317-5249-8e72-c4dd7e14bf0a a eCH-0264:Condition ;
+    schema:name "Medizinalfutter wird nur auf tierärztliche Verschreibung eingesetzt."@de ;
+    prov:wasDerivedFrom passage:e8124e63-3eb4-5b97-9953-8565f533ed55 ,
+        passage:e075bc11-6358-5948-81c5-30c74714cab7 ,
+        passage:aae4d4eb-527f-5d5a-9731-6330ddf42029 ;
+    eCH-0264:appliesTo program:1e21962a-99af-5a13-95e0-22f1d3821620 ,
+        program:e551b79d-80ee-5347-a518-739bd743cc4d ,
+        program:7ed7b856-dc58-580d-974f-1ef325582663 .
+
+condition:f102d719-1dcd-5c48-9ba8-de1725688b30 a eCH-0264:Condition ;
+    schema:name "Werden auf einem Betrieb mehrere Mastpoulet-Ställe betrieben, werden alle Mastpoulets nach demselben Haltungsstandard gehalten."@de ;
+    prov:wasDerivedFrom passage:34617e33-e508-5b24-ba98-94e59ede1bd1 ,
+        passage:3c8073f9-71c7-5fb6-abf3-2722dbae6a4a ;
+    eCH-0264:appliesTo program:e551b79d-80ee-5347-a518-739bd743cc4d ,
+        program:7ed7b856-dc58-580d-974f-1ef325582663 .
+
+condition:74947ddd-3c8c-5531-a4b7-e3e55a2d73c1 a eCH-0264:Condition ;
+    schema:name "Die Mastküken sind in der Schweiz geschlüpft und aufgezogen."@de ;
+    prov:wasDerivedFrom passage:8140bbf5-d4eb-5480-8b35-a72aa03d0ad5 ,
+        passage:afc4a8c9-e47f-5f0a-b6b5-2c410a546b5e ;
+    eCH-0264:appliesTo program:e551b79d-80ee-5347-a518-739bd743cc4d ,
+        program:7ed7b856-dc58-580d-974f-1ef325582663 .
+
+condition:5e570811-c604-59d7-a80d-dc5ff9c1e1bb a eCH-0264:Condition ;
+    schema:name "Es werden nur die für das IP-SUISSE-Programm zugelassenen halbextensiven Hybridlinien eingesetzt: Hubbard JA 957, Hubbard JA 987, Hubbard JA 987k, Hubbard Red Bro und provisorisch JA 787."@de ;
+    prov:wasDerivedFrom passage:10feec17-b58a-5ec2-bb33-91555d64753a ,
+        passage:9e3975f9-ce26-5f36-ab94-333c1d6a990b ;
+    eCH-0264:appliesTo program:e551b79d-80ee-5347-a518-739bd743cc4d ,
+        program:7ed7b856-dc58-580d-974f-1ef325582663 .
+
+condition:94e88ca9-1650-5057-8dd6-b7fa5cef1c3b a eCH-0264:Condition ;
+    schema:name "Im Aussenklimabereich stehen von Anfang Mai bis Ende September an den Tagen mit Zugang zum Aussenklimabereich Tränken mit einer Länge von mindestens 6 m zur Verfügung, bei Neubauten mindestens 10 Prozent der nach Tierschutzverordnung für den Stall geforderten Tränken."@de ;
+    prov:wasDerivedFrom passage:7ec47b56-b307-5183-b103-19c77dbf6b2e ,
+        passage:c94d5dd0-e75e-51b6-98e7-f4b436b5d24a ;
+    eCH-0264:appliesTo program:e551b79d-80ee-5347-a518-739bd743cc4d ,
+        program:7ed7b856-dc58-580d-974f-1ef325582663 .
+
+condition:a8438789-be02-5bcb-9035-1cafc2ea8405 a eCH-0264:Condition ;
+    schema:name "Ab dem 22. Lebenstag steht den Mastpoulets eine Weide zur Verfügung."@de ;
+    prov:wasDerivedFrom passage:448c670c-2abd-5aba-ad2d-c5dfac3aeeec ;
+    eCH-0264:appliesTo program:7ed7b856-dc58-580d-974f-1ef325582663 .
+
+condition:ace67dbb-5546-5fba-857f-906c71c278ee a eCH-0264:Condition ;
+    schema:name "Haben die Mastpoulets Zugang zum Aussenklimabereich, haben sie gleichzeitig Zugang zur Weide."@de ;
+    schema:description "Ausnahmen sind gefrorener oder nasser Boden und starker Wind nach den RAUS-Bestimmungen sowie der Tag der Verladung zum Schlachthof."@de ;
+    prov:wasDerivedFrom passage:448c670c-2abd-5aba-ad2d-c5dfac3aeeec ;
+    eCH-0264:appliesTo program:7ed7b856-dc58-580d-974f-1ef325582663 .
+
+condition:c79d8a01-3f6e-5084-86cb-ab28716df569 a eCH-0264:Condition ;
+    schema:name "Die Weidefläche ist mindestens doppelt so gross wie die Innenfläche des zugehörigen Stalls."@de ;
+    prov:wasDerivedFrom passage:448c670c-2abd-5aba-ad2d-c5dfac3aeeec ,
+        passage:93c7f67f-b25b-53f2-8e5e-5e2fdc9663f5 ;
+    eCH-0264:appliesTo program:7ed7b856-dc58-580d-974f-1ef325582663 ,
+        program:0af539a9-f394-59b7-8a89-eca8b36a6808 .
+
+condition:e12dc223-5c42-5f86-94dd-8a225c998126 a eCH-0264:Condition ;
+    schema:name "Eine aktuelle Skizze der Mastpoulet-Weide mit Angabe der Fläche sowie der Schatten- und Schutzelemente liegt vor."@de ;
+    prov:wasDerivedFrom passage:448c670c-2abd-5aba-ad2d-c5dfac3aeeec ;
+    eCH-0264:appliesTo program:7ed7b856-dc58-580d-974f-1ef325582663 .
+
+condition:e9a6713e-86a9-551e-91be-0f8f9e49b964 a eCH-0264:Condition ;
+    schema:name "Auf der Mastpoulet-Weide stehen mindestens 2 Schatten- und Schutzelemente von je mindestens 2 m² und insgesamt mindestens 5 m² pro 1000 Tiere zur Verfügung, mit einem Abstand zwischen den Elementen von mindestens 5 m und höchstens 20 m."@de ;
+    schema:description "Natürliche und künstliche Elemente sind zulässig. Die Elemente ermöglichen den Tieren, auch weiter vom Stall entfernte Weidebereiche aufzusuchen."@de ;
+    prov:wasDerivedFrom passage:448c670c-2abd-5aba-ad2d-c5dfac3aeeec ;
+    eCH-0264:appliesTo program:7ed7b856-dc58-580d-974f-1ef325582663 .
+
+condition:4929e631-3d7e-51ba-b22a-36173c759383 a eCH-0264:Condition ;
+    schema:name "Die Weide ist mit Gräsern und Kräutern bewachsen."@de ;
+    prov:wasDerivedFrom passage:448c670c-2abd-5aba-ad2d-c5dfac3aeeec ,
+        passage:72ba8d21-0554-58b7-8ae3-6db83d518ee7 ;
+    eCH-0264:appliesTo program:7ed7b856-dc58-580d-974f-1ef325582663 ,
+        program:1e21962a-99af-5a13-95e0-22f1d3821620 .
+
+condition:733aee9c-5be5-5b8d-b6ed-520e14e2da30 a eCH-0264:Condition ;
+    schema:name "Mastkaninchen werden während ihres ganzen Lebens in Gruppen gehalten, auf dem Zuchtbetrieb in der Familiengruppe mit der Zibbe und nach dem Absetzen ausschliesslich in Mastgruppen."@de ;
+    prov:wasDerivedFrom passage:14ed4828-a521-5a49-8223-c086263670f6 ;
+    eCH-0264:appliesTo program:11d78046-5bf6-51ff-96ab-e23bcb6ae9dc .
+
+condition:73a57d7e-5b8e-531b-acea-bd201f552010 a eCH-0264:Condition ;
+    schema:name "Zugekaufte Jungtiere stammen ausschliesslich aus IP-SUISSE-Zuchtbetrieben der Integration Schweizer Kaninchen."@de ;
+    prov:wasDerivedFrom passage:14ed4828-a521-5a49-8223-c086263670f6 ,
+        passage:1926e88d-6c5c-585a-9385-ad0a50ebfc7c ;
+    eCH-0264:appliesTo program:11d78046-5bf6-51ff-96ab-e23bcb6ae9dc .
+
+condition:017b6d64-9e07-5a06-9be9-93027c749f39 a eCH-0264:Condition ;
+    schema:name "Bei Einzelhaltung stehen jeder Zibbe und jedem Rammler mindestens 0,78 m² Gesamtfläche zur Verfügung, davon 0,20 m² eingestreute und 0,20 m² erhöhte Fläche, sowie zusätzlich 0,10 m² für die Nestkammer."@de ;
+    schema:description "Die Werte gelten für mittelschwere Rassen von 3,5 bis 5,5 kg Lebendgewicht; für andere Rassen werden die Flächen vorgängig mit IP-SUISSE abgesprochen."@de ;
+    prov:wasDerivedFrom passage:63223fc3-b1fb-5f15-b9ec-7ddd5bfc3330 ,
+        passage:5c8cdf73-cf72-5531-97c5-635b2a94e255 ;
+    eCH-0264:appliesTo program:d1ff5c0f-db76-501d-abf8-a8228a13f289 .
+
+condition:cbab93e8-dcd5-52c2-868e-b733d0687ffe a eCH-0264:Condition ;
+    schema:name "Bei Gruppenhaltung stehen jeder Zibbe mindestens 1,50 m² Gesamtfläche zur Verfügung, davon 0,40 m² eingestreute und 0,50 m² erhöhte Fläche, sowie zusätzlich 0,10 m² für die Nestkammer."@de ;
+    schema:description "Steht die Nestkammer in der Box, verbleibt der Zibbe die minimale Gesamtfläche; die Decke der Nestkammer zählt nicht als erhöhte Fläche."@de ;
+    prov:wasDerivedFrom passage:4dc4cd84-f2f6-586e-bdc0-ed513e691765 ,
+        passage:5c8cdf73-cf72-5531-97c5-635b2a94e255 ;
+    eCH-0264:appliesTo program:d1ff5c0f-db76-501d-abf8-a8228a13f289 .
