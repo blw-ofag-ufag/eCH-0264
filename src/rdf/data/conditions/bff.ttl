@@ -18,6 +18,7 @@
 @prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
 @prefix prov:            <http://www.w3.org/ns/prov#> .
 @prefix schema:          <http://schema.org/> .
+@prefix cultivationtype: <https://agriculture.ld.admin.ch/crops/cultivationtype/> .
 
 condition:aa91a75e-e109-5076-baf9-a504c2d4fe37 a eCH-0264:Condition ;
     schema:name "Auf Biodiversitätsförderflächen werden keine Dünger ausgebracht."@de ;
@@ -157,7 +158,10 @@ condition:d19b19af-c2dc-5231-88e5-3c7b07d82ae7 a eCH-0264:Condition ;
     eCH-0264:appliesTo program:1c18554f-d1c0-523c-83da-aa80b25c3dfb ,
         program:4e9eeea4-e5c2-5cb2-8dcc-d151a3996553 ,
         program:792a4fc7-30f9-5ef2-bb0c-6a83eb19f1cf ,
-        program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+        program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:9 ,
+        cultivationtype:611 ,
+        cultivationtype:612 .
 
 condition:e57065be-bdc9-52e4-9b74-a4a50f366044 a eCH-0264:Condition ;
     schema:name "Die Fläche wird nur zwischen dem 1. September und dem 30. November und nur bei günstigen Bodenverhältnissen beweidet."@de ;
@@ -170,7 +174,10 @@ condition:e57065be-bdc9-52e4-9b74-a4a50f366044 a eCH-0264:Condition ;
     eCH-0264:appliesTo program:1c18554f-d1c0-523c-83da-aa80b25c3dfb ,
         program:4e9eeea4-e5c2-5cb2-8dcc-d151a3996553 ,
         program:792a4fc7-30f9-5ef2-bb0c-6a83eb19f1cf ,
-        program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+        program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:9 ,
+        cultivationtype:611 ,
+        cultivationtype:612 .
 
 condition:0ec4a9b3-7d33-562c-b945-f6c37e232b27 a eCH-0264:Condition ;
     schema:name "Die Vegetation wird nur mit Bewilligung des Kantons für eine Neuansaat entfernt."@de ;
@@ -185,7 +192,8 @@ condition:ca7b39f5-9cf0-556f-9993-79ba2140820a a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:4d0cdadb-c746-543a-8f35-09da60db3052 ,
         passage:c9c9f6c6-8347-5e3f-880c-03cfa5614be6 ;
     eCH-0264:appliesTo program:4e9eeea4-e5c2-5cb2-8dcc-d151a3996553 ,
-        program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+        program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:612 .
 
 condition:cc6b9e83-e3d6-5e54-8999-3e539ce7eddf a eCH-0264:Condition ;
     schema:name "Auf extensiv genutzten Wiesen ist die angemeldete Fläche um eine Are pro gedüngten Baum reduziert."@de ;
@@ -217,7 +225,9 @@ condition:407ed44c-a80a-5406-af5a-2d048a461647 a eCH-0264:Condition ;
         passage:96278ec8-5c65-54ec-a712-60c59f9549c2 ;
     eCH-0264:appliesTo program:596a0609-8f63-5092-9b79-53101c2f0d30 ,
         program:0e93d145-72fa-5d6b-b91e-b0033d71129b ,
-        program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+        program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:617 ,
+        cultivationtype:635 .
 
 condition:75a1a076-d67d-5a7f-98a1-8604f9b5b39a a eCH-0264:Condition ;
     schema:name "Der Pflanzenbestand ist nicht breitflächig artenarm: Intensive Wiesenpflanzen dominieren höchstens 20 Prozent und Zeigerpflanzen für Übernutzung oder Lägerflächen höchstens 10 Prozent der Fläche."@de ;
@@ -307,7 +317,10 @@ condition:d1ddaf56-1d51-5d10-8a54-ec3dcbfa011d a eCH-0264:Condition ;
     eCH-0264:appliesTo program:7f25dea6-b4cd-592a-9051-6ff1f664de32 ,
         program:492f856c-e371-551a-8e4b-287004858b4a ,
         program:849ee47e-2d35-59b7-8b1d-b92d306378e0 ,
-        program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+        program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:556 ,
+        cultivationtype:557 ,
+        cultivationtype:559 .
 
 condition:ee845486-40f2-5f2e-974e-c6f5bc4f19f4 a eCH-0264:Condition ;
     schema:name "Die Buntbrache besteht mindestens zwei und höchstens acht Jahre am gleichen Standort und mindestens bis zum 15. Februar des auf das Beitragsjahr folgenden Jahres."@de ;
@@ -316,7 +329,8 @@ condition:ee845486-40f2-5f2e-974e-c6f5bc4f19f4 a eCH-0264:Condition ;
         passage:b92e9bff-f954-5594-ab20-0fb676cb2364 ,
         passage:407dd8eb-1850-528c-9794-3a186a16a036 ;
     eCH-0264:appliesTo program:7f25dea6-b4cd-592a-9051-6ff1f664de32 ,
-        program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+        program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:556 .
 
 condition:85f11ab5-53eb-50d4-84e7-188ba8d8b750 a eCH-0264:Condition ;
     schema:name "Die Buntbrache wird ab dem zweiten Standjahr nur zwischen dem 1. Oktober und dem 15. März und nur zur Hälfte geschnitten."@de ;
@@ -329,7 +343,8 @@ condition:42fa183b-1e57-586d-8789-0b1f6f5f505a a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:1f447372-5f51-50c2-b622-ce9a95fa821b ,
         passage:a0df9182-ce32-5ff0-b8a8-74babe1f16b0 ;
     eCH-0264:appliesTo program:492f856c-e371-551a-8e4b-287004858b4a ,
-        program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+        program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:557 .
 
 condition:b2491c8d-6403-51ae-ad84-5200b3eafc4b a eCH-0264:Condition ;
     schema:name "Die Rotationsbrache besteht bis zum 15. Februar des auf das Beitragsjahr folgenden Jahres oder, als zwei- oder dreijährige Rotationsbrache, bis zum 15. September des zweiten oder dritten Beitragsjahres."@de ;
@@ -342,7 +357,8 @@ condition:4b719346-64ec-5a24-8937-3f715095252a a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:835de0bc-9833-5dd0-b269-dfdcdf474df3 ,
         passage:a0df9182-ce32-5ff0-b8a8-74babe1f16b0 ;
     eCH-0264:appliesTo program:492f856c-e371-551a-8e4b-287004858b4a ,
-        program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+        program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:557 .
 
 condition:4c6cec50-5567-5cf5-85b7-2ef406b0160d a eCH-0264:Condition ;
     schema:name "Der Ackerschonstreifen ist streifenförmig über die gesamte Länge der Ackerkultur oder ganzflächig angelegt und mit Getreide, Hirse, Raps, Sonnenblumen, Körnerleguminosen oder Lein angesät."@de ;
@@ -351,7 +367,12 @@ condition:4c6cec50-5567-5cf5-85b7-2ef406b0160d a eCH-0264:Condition ;
         passage:55c87aa7-fe8e-5c6d-b541-ac168d874e99 ,
         passage:eb9c651d-5197-5bf2-82a3-5f75439a0c74 ;
     eCH-0264:appliesTo program:3a77ac2b-61ae-5b0d-8d9d-bd5e392602db ,
-        program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+        program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:555 ,
+        cultivationtype:564 ,
+        cultivationtype:565 ,
+        cultivationtype:571 ,
+        cultivationtype:950 .
 
 condition:5c93d897-ae39-58ad-9510-c060a994e7f5 a eCH-0264:Condition ;
     schema:name "Auf dem Ackerschonstreifen werden keine stickstoffhaltigen Dünger ausgebracht."@de ;
@@ -365,14 +386,24 @@ condition:e0510dee-a805-5f98-9d33-065b4bec5d40 a eCH-0264:Condition ;
         passage:60f824c7-8afa-58a4-b81c-9f43fc955c37 ,
         passage:eb9c651d-5197-5bf2-82a3-5f75439a0c74 ;
     eCH-0264:appliesTo program:3a77ac2b-61ae-5b0d-8d9d-bd5e392602db ,
-        program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+        program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:555 ,
+        cultivationtype:564 ,
+        cultivationtype:565 ,
+        cultivationtype:571 ,
+        cultivationtype:950 .
 
 condition:c9b6e08f-4f78-59d1-b626-e364f15b238c a eCH-0264:Condition ;
     schema:name "Der Ackerschonstreifen ist auf derselben Fläche in mindestens zwei aufeinanderfolgenden Hauptkulturen angelegt."@de ;
     prov:wasDerivedFrom passage:fef0399f-3e3f-571e-afdd-be39debcdcb0 ,
         passage:eb9c651d-5197-5bf2-82a3-5f75439a0c74 ;
     eCH-0264:appliesTo program:3a77ac2b-61ae-5b0d-8d9d-bd5e392602db ,
-        program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+        program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:555 ,
+        cultivationtype:564 ,
+        cultivationtype:565 ,
+        cultivationtype:571 ,
+        cultivationtype:950 .
 
 condition:d1c0e615-34f5-51b5-b212-64b7d82e6332 a eCH-0264:Condition ;
     schema:name "Der Saum auf Ackerfläche ist durchschnittlich höchstens 12 m breit."@de ;
@@ -391,7 +422,8 @@ condition:62a8488b-7edc-542c-947c-985b896536fd a eCH-0264:Condition ;
         passage:9679fdf3-7850-5fce-8f91-39cb84715ebf ,
         passage:0c75ea5e-dd35-553a-bb7c-baaca6fadba0 ;
     eCH-0264:appliesTo program:849ee47e-2d35-59b7-8b1d-b92d306378e0 ,
-        program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+        program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:559 .
 
 condition:60412f9d-6fec-59ec-bc44-d23ac4e8cb94 a eCH-0264:Condition ;
     schema:name "Die angemeldeten Bäume sind Kernobst-, Steinobst-, Nuss- oder Edelkastanienbäume."@de ;
@@ -427,7 +459,8 @@ condition:fafa246b-4372-5f5e-8868-e3d9d5a3e634 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:46d09f55-8860-53b3-912b-e458dd3605a5 ,
         passage:8c7ed40c-2ed2-57d6-8ae7-194c0dac60ae ;
     eCH-0264:appliesTo program:309fae3e-a96e-55b2-9dcf-e301c5c10ecb ,
-        program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+        program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:921 .
 
 condition:3f1ef096-dada-5f51-8bcc-db6c6134229c a eCH-0264:Condition ;
     schema:name "Um den Stamm werden keine Herbizide eingesetzt, ausser bei Bäumen, die jünger als fünf Jahre sind."@de ;
@@ -444,14 +477,16 @@ condition:fa9496b3-204f-580a-83c4-5c8492f04b36 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:6cb168f1-666d-5554-802b-1a691275636a ,
         passage:8c7ed40c-2ed2-57d6-8ae7-194c0dac60ae ;
     eCH-0264:appliesTo program:309fae3e-a96e-55b2-9dcf-e301c5c10ecb ,
-        program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+        program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:921 .
 
 condition:f6d788e8-4582-5949-981a-d2ea8edd7e0d a eCH-0264:Condition ;
     schema:name "Quarantäneorganismen sind gemäss den Anordnungen der kantonalen Pflanzenschutzstellen bekämpft."@de ;
     prov:wasDerivedFrom passage:6576b45d-7c0a-5add-9c6e-951d165d9a0d ,
         passage:8c7ed40c-2ed2-57d6-8ae7-194c0dac60ae ;
     eCH-0264:appliesTo program:309fae3e-a96e-55b2-9dcf-e301c5c10ecb ,
-        program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+        program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:921 .
 
 condition:0d08a567-c9c6-5ecf-a83a-fa8927551ab9 a eCH-0264:Condition ;
     schema:name "Die Fläche mit Hochstamm-Feldobstbäumen umfasst mindestens 20 Aren und mindestens 10 Bäume."@de ;
@@ -496,7 +531,8 @@ condition:bc9aa85b-23ca-5056-a127-643f7f150749 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:9457105b-ccf2-5d70-b3e3-e8c92abb7162 ,
         passage:ec10bf6f-d22e-50a0-b6a4-ad6be6f53e0d ;
     eCH-0264:appliesTo program:23272f57-ecb2-5076-86fb-a7a84bab9cd2 ,
-        program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+        program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:717 .
 
 condition:c8a53ab2-5407-5445-b6f4-76ba0be40888 a eCH-0264:Condition ;
     schema:name "Organisches Material wird höchstens jährlich und nur in jeder zweiten Fahrgasse oberflächlich eingearbeitet."@de ;
@@ -542,13 +578,15 @@ condition:32a67c15-330f-5cac-9150-86bbbec74bba a eCH-0264:Condition ;
     schema:name "Nützlingsstreifen auf offener Ackerfläche sind auf einer Breite von 3 bis 6 m angesät."@de ;
     prov:wasDerivedFrom passage:daacc0ea-8bbb-58e4-a0c5-37a5dc86c665 ,
         passage:32390b08-920a-559e-ba31-42e701eb4bbe ;
-    eCH-0264:appliesTo program:a63f7da1-e8c4-5e84-9ca5-ff20f5236e58 .
+    eCH-0264:appliesTo program:a63f7da1-e8c4-5e84-9ca5-ff20f5236e58 ;
+    eCH-0264:concerns cultivationtype:572 .
 
 condition:aeecf426-edd2-5609-ab17-601aad842cb4 a eCH-0264:Condition ;
     schema:name "Nützlingsstreifen in Dauerkulturen sind zwischen den Reihen angesät."@de ;
     prov:wasDerivedFrom passage:daacc0ea-8bbb-58e4-a0c5-37a5dc86c665 ,
         passage:0ef078a5-6418-5048-8644-b45c901286a9 ;
-    eCH-0264:appliesTo program:a63f7da1-e8c4-5e84-9ca5-ff20f5236e58 .
+    eCH-0264:appliesTo program:a63f7da1-e8c4-5e84-9ca5-ff20f5236e58 ;
+    eCH-0264:concerns cultivationtype:1023 .
 
 condition:c1aedf04-a2a7-548e-8dcf-958690702874 a eCH-0264:Condition ;
     schema:name "Einjährige Nützlingsstreifen auf offener Ackerfläche sind jährlich, mehrjährige und solche in Dauerkulturen jedes fünfte Jahr neu angesät."@de ;
@@ -567,13 +605,15 @@ condition:cdd4b459-1f29-5292-a5e5-0c9520be106e a eCH-0264:Condition ;
         passage:d5e56674-6068-588f-bf5c-680f070ce84a ,
         passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ;
     eCH-0264:appliesTo program:a63f7da1-e8c4-5e84-9ca5-ff20f5236e58 ,
-        program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+        program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:572 .
 
 condition:b3f4cb7e-648f-5d9a-a4c8-b567455f2d2b a eCH-0264:Condition ;
     schema:name "Nützlingsstreifen in Dauerkulturen bedecken während vier aufeinanderfolgenden Jahren am selben Ort mindestens 5 Prozent der Fläche der Dauerkultur."@de ;
     prov:wasDerivedFrom passage:4b88d514-977d-5e32-86f9-ad91c88d811f ,
         passage:2a32ea83-4926-5f35-9021-068e389a265f ;
-    eCH-0264:appliesTo program:a63f7da1-e8c4-5e84-9ca5-ff20f5236e58 .
+    eCH-0264:appliesTo program:a63f7da1-e8c4-5e84-9ca5-ff20f5236e58 ;
+    eCH-0264:concerns cultivationtype:1023 .
 
 condition:e0f7cb39-0898-57d9-9342-10e7bd123b99 a eCH-0264:Condition ;
     schema:name "In Nützlingsstreifen wird weder gedüngt noch werden Pflanzenschutzmittel eingesetzt."@de ;
@@ -586,12 +626,14 @@ condition:e0f7cb39-0898-57d9-9342-10e7bd123b99 a eCH-0264:Condition ;
 condition:b38e18cc-d222-5492-8fe2-53236c0dc810 a eCH-0264:Condition ;
     schema:name "In den Reihen der Dauerkultur mit einem Nützlingsstreifen werden zwischen dem 15. Mai und dem 15. September nur Insektizide nach der Bio-Verordnung ohne Spinosad ausgebracht."@de ;
     prov:wasDerivedFrom passage:6664cfed-f98a-5b2e-85e1-f171c80d88fe ;
-    eCH-0264:appliesTo program:a63f7da1-e8c4-5e84-9ca5-ff20f5236e58 .
+    eCH-0264:appliesTo program:a63f7da1-e8c4-5e84-9ca5-ff20f5236e58 ;
+    eCH-0264:concerns cultivationtype:1023 .
 
 condition:52fc91f4-163f-5ec2-abb5-2627dc457384 a eCH-0264:Condition ;
     schema:name "Nützlingsstreifen auf offener Ackerfläche werden nicht befahren."@de ;
     prov:wasDerivedFrom passage:6b72ba9a-933d-581c-b6f7-88296536b94a ;
-    eCH-0264:appliesTo program:a63f7da1-e8c4-5e84-9ca5-ff20f5236e58 .
+    eCH-0264:appliesTo program:a63f7da1-e8c4-5e84-9ca5-ff20f5236e58 ;
+    eCH-0264:concerns cultivationtype:572 .
 
 condition:a8075ca4-0755-505b-8e9a-2b6c4e9df797 a eCH-0264:Condition ;
     schema:name "Mehrjährige Nützlingsstreifen auf offener Ackerfläche werden ab dem zweiten Standjahr nur zwischen dem 1. Oktober und dem 1. März und höchstens zur Hälfte geschnitten."@de ;
@@ -599,27 +641,31 @@ condition:a8075ca4-0755-505b-8e9a-2b6c4e9df797 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:b4d8a53d-2811-567b-a694-735b77bfe6f1 ,
         passage:44e10f85-a417-5082-9cec-2a7159839a34 ,
         passage:c49a907b-ca4b-53da-95ff-e86a1b1acb04 ;
-    eCH-0264:appliesTo program:a63f7da1-e8c4-5e84-9ca5-ff20f5236e58 .
+    eCH-0264:appliesTo program:a63f7da1-e8c4-5e84-9ca5-ff20f5236e58 ;
+    eCH-0264:concerns cultivationtype:572 .
 
 condition:5177c7e5-9316-57f1-be63-6851eacefd53 a eCH-0264:Condition ;
     schema:name "Nützlingsstreifen in Dauerkulturen werden alternierend zur Hälfte geschnitten, mit mindestens sechs Wochen zwischen zwei Schnitten derselben Fläche."@de ;
     prov:wasDerivedFrom passage:b4d8a53d-2811-567b-a694-735b77bfe6f1 ,
         passage:81ed8969-1a79-5c93-a7e5-7c44822e25a9 ,
         passage:8563f683-21f4-5588-97f4-63cd70f8e8ac ;
-    eCH-0264:appliesTo program:a63f7da1-e8c4-5e84-9ca5-ff20f5236e58 .
+    eCH-0264:appliesTo program:a63f7da1-e8c4-5e84-9ca5-ff20f5236e58 ;
+    eCH-0264:concerns cultivationtype:1023 .
 
 condition:fc67f076-cfed-555d-a3b6-ec127b75ca2f a eCH-0264:Condition ;
     schema:name "Der Abstand zwischen zwei angerechneten einheimischen standortgerechten Einzelbäumen beträgt mindestens 10 m."@de ;
     schema:description "Einzelbäume und Alleen sind in den Jahren 2026 und 2027 noch an den Anteil an Biodiversitätsförderflächen anrechenbar."@de ;
     prov:wasDerivedFrom passage:a5810eb5-24df-5c52-a999-396c0f038d87 ,
         passage:a50c40d4-6178-5615-bad4-0cce3f1ccd6f ;
-    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;
+    eCH-0264:concerns cultivationtype:924 .
 
 condition:aa51e8bc-0b3e-5de4-8aa7-2c2166fb303a a eCH-0264:Condition ;
     schema:name "Unter angerechneten einheimischen standortgerechten Einzelbäumen wird in einem Radius von mindestens 3 m kein Dünger ausgebracht."@de ;
     prov:wasDerivedFrom passage:a5810eb5-24df-5c52-a999-396c0f038d87 ,
         passage:12bfaea8-e0c8-533e-a219-c0f27ca0cc35 ;
-    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;
+    eCH-0264:concerns cultivationtype:924 .
 
 condition:717f61ca-f0fb-5181-aefc-c440e9cb6d08 a eCH-0264:Condition ;
     schema:name "Auf regionsspezifischen Biodiversitätsförderflächen sind die von der kantonalen Naturschutzfachstelle festgelegten Auflagen eingehalten."@de ;
@@ -628,4 +674,5 @@ condition:717f61ca-f0fb-5181-aefc-c440e9cb6d08 a eCH-0264:Condition ;
         passage:f2702014-e31a-5bb9-ab18-2fe109c991a4 ,
         passage:eafe72e4-5014-5f40-866f-f5b668d821e7 ;
     eCH-0264:appliesTo program:afc15239-f781-5744-847a-61a02ab24bf6 ,
-        program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c .
+        program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;
+    eCH-0264:concerns cultivationtype:908 .

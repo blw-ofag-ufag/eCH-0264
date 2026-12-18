@@ -1,0 +1,79 @@
+# ==============================================================================
+# LANDWIRTSCHAFTLICHE ZONE
+# ==============================================================================
+#
+# Agricultural zones of AGIS, each with its region (skos:broader).
+# See README.md for sources and organisation.
+
+@prefix codelist:        <https://agriculture.ld.admin.ch/eCH-0264/1/codelist/> .
+@prefix zone:            <https://agriculture.ld.admin.ch/eCH-0264/1/zone/> .
+@prefix region:          <https://agriculture.ld.admin.ch/eCH-0264/1/region/> .
+@prefix schema:          <http://schema.org/> .
+@prefix skos:            <http://www.w3.org/2004/02/skos/core#> .
+
+codelist:Zone a schema:CategoryCodeSet ;
+    schema:name "Landwirtschaftliche Zone"@de ;
+    schema:description "Zonen des landwirtschaftlichen Produktionskatasters nach der Landwirtschaftlichen Zonen-Verordnung (SR 912.1). Ein Betrieb gehört zur Zone, in der der grösste Teil seiner Fläche liegt."@de ;
+    schema:hasCategoryCode zone:31,
+        zone:41,
+        zone:51,
+        zone:52,
+        zone:53,
+        zone:54,
+        zone:61 .
+
+zone:31 a schema:CategoryCode ;
+    schema:inCodeSet codelist:Zone ;
+    schema:codeValue "31" ;
+    schema:name "Talzone"@de,
+        "Zone de plaine"@fr ;
+    schema:description "Zone des Talgebiets mit den günstigsten Produktionsbedingungen."@de ;
+    skos:broader region:01 .
+
+zone:41 a schema:CategoryCode ;
+    schema:inCodeSet codelist:Zone ;
+    schema:codeValue "41" ;
+    schema:name "Hügelzone"@de,
+        "Zone des collines"@fr ;
+    schema:description "Zone des Talgebiets zwischen der Talzone und dem Berggebiet."@de ;
+    skos:broader region:01 .
+
+zone:51 a schema:CategoryCode ;
+    schema:inCodeSet codelist:Zone ;
+    schema:codeValue "51" ;
+    schema:name "Bergzone I"@de,
+        "Zone de montagne I"@fr ;
+    schema:description "Erste von vier Zonen des Berggebiets, mit den geringsten Erschwernissen."@de ;
+    skos:broader region:02 .
+
+zone:52 a schema:CategoryCode ;
+    schema:inCodeSet codelist:Zone ;
+    schema:codeValue "52" ;
+    schema:name "Bergzone II"@de,
+        "Zone de montagne II"@fr ;
+    schema:description "Zweite von vier Zonen des Berggebiets."@de ;
+    skos:broader region:02 .
+
+zone:53 a schema:CategoryCode ;
+    schema:inCodeSet codelist:Zone ;
+    schema:codeValue "53" ;
+    schema:name "Bergzone III"@de,
+        "Zone de montagne III"@fr ;
+    schema:description "Dritte von vier Zonen des Berggebiets."@de ;
+    skos:broader region:02 .
+
+zone:54 a schema:CategoryCode ;
+    schema:inCodeSet codelist:Zone ;
+    schema:codeValue "54" ;
+    schema:name "Bergzone IV"@de,
+        "Zone de montagne IV"@fr ;
+    schema:description "Vierte von vier Zonen des Berggebiets, mit den grössten Erschwernissen."@de ;
+    skos:broader region:02 .
+
+zone:61 a schema:CategoryCode ;
+    schema:inCodeSet codelist:Zone ;
+    schema:codeValue "61" ;
+    schema:name "Sömmerungsgebiet"@de,
+        "Région d'estivage"@fr ;
+    schema:description "Traditionell alpwirtschaftlich genutzte Fläche; als Zone geführt, obwohl sie ein Gebiet ist."@de ;
+    skos:broader region:03 .

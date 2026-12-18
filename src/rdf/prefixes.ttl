@@ -19,6 +19,21 @@
 @prefix certstatus:      <https://agriculture.ld.admin.ch/eCH-0264/1/certificate-status/> .
 @prefix example:         <https://agriculture.ld.admin.ch/eCH-0264/1/example/> .
 
+# Farm features (src/rdf/data/farm_features/): the lists and one namespace per list
+@prefix codelist:        <https://agriculture.ld.admin.ch/eCH-0264/1/codelist/> .
+@prefix farmtype:        <https://agriculture.ld.admin.ch/eCH-0264/1/farmtype/> .
+@prefix operationtype:   <https://agriculture.ld.admin.ch/eCH-0264/1/operationtype/> .
+@prefix animalgroup:     <https://agriculture.ld.admin.ch/eCH-0264/1/animalgroup/> .
+@prefix animalcategory:  <https://agriculture.ld.admin.ch/eCH-0264/1/animalcategory/> .
+@prefix zone:            <https://agriculture.ld.admin.ch/eCH-0264/1/zone/> .
+@prefix region:          <https://agriculture.ld.admin.ch/eCH-0264/1/region/> .
+@prefix activity:        <https://agriculture.ld.admin.ch/eCH-0264/1/activity/> .
+@prefix housing:         <https://agriculture.ld.admin.ch/eCH-0264/1/housing/> .
+
+# Lists of other eCH standards that farm features refer to
+@prefix cultivationtype: <https://agriculture.ld.admin.ch/crops/cultivationtype/> .   # eCH-0265, crops
+@prefix genus:           <https://agriculture.ld.admin.ch/eCH-0309/1/genus/> .         # eCH-0309, livestock species
+
 # Instance namespaces (data of the inspection domain). The eCH-0264 namespace
 # above is reserved for classes, properties and shapes; instances live under
 # https://agriculture.ld.admin.ch/inspections/{class}/{uuid}.

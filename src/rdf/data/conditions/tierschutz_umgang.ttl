@@ -15,27 +15,37 @@
 @prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
 @prefix prov:            <http://www.w3.org/ns/prov#> .
 @prefix schema:          <http://schema.org/> .
+@prefix farmtype:        <https://agriculture.ld.admin.ch/eCH-0264/1/farmtype/> .
+@prefix operationtype:   <https://agriculture.ld.admin.ch/eCH-0264/1/operationtype/> .
+@prefix animalgroup:     <https://agriculture.ld.admin.ch/eCH-0264/1/animalgroup/> .
+@prefix animalcategory:  <https://agriculture.ld.admin.ch/eCH-0264/1/animalcategory/> .
+@prefix activity:        <https://agriculture.ld.admin.ch/eCH-0264/1/activity/> .
 
 condition:139479d3-6504-5ae7-8085-5ddd58dda7ea a eCH-0264:Condition ;
     schema:name "Den Tieren werden nicht ungerechtfertigt Schmerzen, Leiden oder Schäden zugefügt, sie werden nicht ungerechtfertigt in Angst versetzt und ihre Würde wird nicht in anderer Weise missachtet."@de ;
     prov:wasDerivedFrom passage:0292982d-9200-5879-acaa-9bc4956efd46 ,
-        passage:b952a1b5-b651-5204-bfae-95503b6e1ad1 .
+        passage:b952a1b5-b651-5204-bfae-95503b6e1ad1 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:9fffa78a-595d-5afa-b961-165abe60fdce a eCH-0264:Condition ;
     schema:name "Tiere werden nicht auf Augen oder Geschlechtsteile geschlagen, und ihr Schwanz wird nicht gebrochen oder gequetscht."@de ;
-    prov:wasDerivedFrom passage:31d26463-07e2-5890-8467-8c6ecc71a5dc .
+    prov:wasDerivedFrom passage:31d26463-07e2-5890-8467-8c6ecc71a5dc ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:4b7e6087-ae68-5561-a20a-744307fce5ac a eCH-0264:Condition ;
     schema:name "Den Tieren steht die für ihr Wohlergehen notwendige Beschäftigung zur Verfügung."@de ;
-    prov:wasDerivedFrom passage:806da755-c486-5084-a162-33298fa46895 .
+    prov:wasDerivedFrom passage:806da755-c486-5084-a162-33298fa46895 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:0de90060-6c3b-51ce-8081-21ffc36c7669 a eCH-0264:Condition ;
     schema:name "Den Tieren wird die für ihr Wohlergehen notwendige Bewegungsfreiheit gewährt."@de ;
-    prov:wasDerivedFrom passage:806da755-c486-5084-a162-33298fa46895 .
+    prov:wasDerivedFrom passage:806da755-c486-5084-a162-33298fa46895 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:b4968c8d-2108-5fc3-b46a-8f48f01c52c5 a eCH-0264:Condition ;
     schema:name "Unterkünfte und Gehege sind so gebaut, eingerichtet und so geräumig, dass sich die Tiere darin arttypisch verhalten können."@de ;
-    prov:wasDerivedFrom passage:35bc794c-ebcf-53fe-867c-4151792b2554 .
+    prov:wasDerivedFrom passage:35bc794c-ebcf-53fe-867c-4151792b2554 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:1b817b06-d709-5c14-a63e-4d14518d8ae7 a eCH-0264:Condition ;
     schema:name "Unterkünfte und Gehege erfüllen die Mindestanforderungen an Abmessungen und höchstzulässige Belegung nach den Anhängen 1 und 2 der Tierschutzverordnung."@de ;
@@ -45,136 +55,169 @@ condition:1b817b06-d709-5c14-a63e-4d14518d8ae7 a eCH-0264:Condition ;
         passage:b0781978-dcf1-59fd-98c2-c3e27652db0f ,
         passage:9eba71e3-92f6-5e5f-af0e-d994cc32dfba ,
         passage:bc20d87f-c00c-5a62-8e53-7eda13ba79ea ,
-        passage:ada01a1f-5d76-5b18-b661-672786e68ae6 .
+        passage:ada01a1f-5d76-5b18-b661-672786e68ae6 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:78f1ed68-4f59-59d4-8e78-b2ff6e46d67c a eCH-0264:Condition ;
     schema:name "Tiere sozial lebender Arten haben angemessene Sozialkontakte mit Artgenossen."@de ;
-    prov:wasDerivedFrom passage:c9b0420a-34de-5d63-80f6-0b8b5c3d4909 .
+    prov:wasDerivedFrom passage:c9b0420a-34de-5d63-80f6-0b8b5c3d4909 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:fd3c93f4-afe5-58f3-a180-8369c440f3db a eCH-0264:Condition ;
     schema:name "Bei Gruppenhaltung sind, soweit nötig, Ausweich- und Rückzugsmöglichkeiten vorhanden."@de ;
     prov:wasDerivedFrom passage:9fa2fdc5-1706-55c7-b906-c26fca0dd3c6 ,
-        passage:5018abb0-bfe8-5470-8045-9515ca404207 .
+        passage:5018abb0-bfe8-5470-8045-9515ca404207 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:55653155-b2fe-5731-837d-777734b0ffc9 a eCH-0264:Condition ;
     schema:name "Soweit die Haltung das arttypische Körperpflegeverhalten der Tiere einschränkt, wird es durch Pflege ersetzt."@de ;
-    prov:wasDerivedFrom passage:fd4e59ad-0f73-5652-9eec-a7832a3df42a .
+    prov:wasDerivedFrom passage:fd4e59ad-0f73-5652-9eec-a7832a3df42a ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:33abf253-54c7-535e-80cc-61cfe8228763 a eCH-0264:Condition ;
     schema:name "Der Vorgang des Tötens wird von der ausführenden Person bis zum Eintritt des Todes überwacht."@de ;
-    prov:wasDerivedFrom passage:4ef7025a-2e85-5134-b59c-fda2f92bc6f6 .
+    prov:wasDerivedFrom passage:4ef7025a-2e85-5134-b59c-fda2f92bc6f6 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:986c451b-060d-503a-a581-373453ee3683 a eCH-0264:Condition ;
     schema:name "Es werden keine Tiere gezüchtet, bei denen zu erwarten ist, dass erblich bedingt Körperteile oder Organe für den arttypischen Gebrauch fehlen oder umgestaltet sind und ihnen dadurch Schmerzen, Leiden oder Schäden entstehen."@de ;
     prov:wasDerivedFrom passage:c225a240-be3b-5cbf-adcf-9c8a22cefa2f ,
         passage:f9a454d2-324f-5c37-bd23-aa1905ac87b3 ,
-        passage:40a51f47-7cc6-541a-afac-54418ba531eb .
+        passage:40a51f47-7cc6-541a-afac-54418ba531eb ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:f20154b0-382f-5b25-8605-5577baf71225 a eCH-0264:Condition ;
     schema:name "Es werden keine Tiere mit Abweichungen vom arttypischen Verhalten gezüchtet, die das Zusammenleben mit Artgenossen erheblich erschweren oder verunmöglichen."@de ;
     prov:wasDerivedFrom passage:88b45ece-8d74-52a4-a2ec-6f52ba963246 ,
-        passage:40a51f47-7cc6-541a-afac-54418ba531eb .
+        passage:40a51f47-7cc6-541a-afac-54418ba531eb ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:79cec004-8564-578a-8a57-28f6d4e3c9e8 a eCH-0264:Condition ;
     schema:name "Zuchtziele mit eingeschränkten Organ- oder Sinnesfunktionen oder Abweichungen vom arttypischen Verhalten werden nur verfolgt, wenn diese ohne belastende Massnahmen bei Pflege, Haltung oder Fütterung, ohne Eingriffe am Tier und ohne regelmässige medizinische Pflege kompensiert werden können."@de ;
-    prov:wasDerivedFrom passage:8f834371-db12-505f-825f-0532b869eca7 .
+    prov:wasDerivedFrom passage:8f834371-db12-505f-825f-0532b869eca7 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:42c8411b-5927-5625-bb0d-dd2205af3d06 a eCH-0264:Condition ;
     schema:name "Es sind zumutbare Massnahmen getroffen, damit sich die Tiere nicht übermässig vermehren."@de ;
-    prov:wasDerivedFrom passage:59078b0f-c9a5-5af9-a3f1-8baeca98b616 .
+    prov:wasDerivedFrom passage:59078b0f-c9a5-5af9-a3f1-8baeca98b616 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:1cf7913d-4e3d-53e6-8c8f-66928d394e7b a eCH-0264:Condition ;
     schema:name "Haushunde und Hauskatzen werden nicht gezielt mit Wildtieren verpaart."@de ;
-    prov:wasDerivedFrom passage:4bb10ffe-7150-589c-9a65-74d089891c2f .
+    prov:wasDerivedFrom passage:4bb10ffe-7150-589c-9a65-74d089891c2f ;
+    eCH-0264:concerns animalgroup:Pets .
 
 condition:6936124c-2732-5a34-b823-2ce3c5e39e5e a eCH-0264:Condition ;
     schema:name "Hunde mit einem Übermass an Aggressionsverhalten oder Ängstlichkeit sind von der Zucht ausgeschlossen."@de ;
     prov:wasDerivedFrom passage:31292e86-9f92-5fae-b61d-5b126260237a ,
-        passage:3c6351d9-4c2c-5552-ba69-85ae6b94a2de .
+        passage:3c6351d9-4c2c-5552-ba69-85ae6b94a2de ;
+    eCH-0264:concerns animalgroup:Pets .
 
 condition:bbf6bbd4-8e83-5a8a-aa72-bd6c8427a62b a eCH-0264:Condition ;
     schema:name "Hundewelpen werden frühestens im Alter von 56 Tagen von der Mutter oder der Amme getrennt."@de ;
-    prov:wasDerivedFrom passage:0c7f468b-167f-5be9-b684-84c52939fd67 .
+    prov:wasDerivedFrom passage:0c7f468b-167f-5be9-b684-84c52939fd67 ;
+    eCH-0264:concerns animalgroup:Pets .
 
 condition:816cf21c-2762-59b2-879a-3f6d8b3bdb3f a eCH-0264:Condition ;
     schema:name "Hunde haben täglich ausreichend Kontakt mit Menschen und, soweit möglich, mit anderen Hunden."@de ;
     prov:wasDerivedFrom passage:02598f10-5136-5278-9718-82d5824818e5 ,
-        passage:f9cf92c0-2e37-5a09-9eb3-0f53e3783538 .
+        passage:f9cf92c0-2e37-5a09-9eb3-0f53e3783538 ;
+    eCH-0264:concerns animalgroup:Pets .
 
 condition:d3e8bfe9-8bc7-5978-a6d7-3d4cee53ef13 a eCH-0264:Condition ;
     schema:name "Hunde, die länger als drei Monate in Boxen oder Zwingern gehalten werden, haben Sicht-, Hör- und Geruchkontakt zu einem Hund in einem angrenzenden Gehege, ausser sie haben tagsüber während mindestens fünf Stunden ausserhalb des Geheges Kontakt mit Menschen oder anderen Hunden."@de ;
-    prov:wasDerivedFrom passage:e0dee430-7835-50f2-a2bd-b11ae5f4456b .
+    prov:wasDerivedFrom passage:e0dee430-7835-50f2-a2bd-b11ae5f4456b ;
+    eCH-0264:concerns animalgroup:Pets .
 
 condition:697bda4b-cee8-58ad-abd6-672e99020c92 a eCH-0264:Condition ;
     schema:name "Aufzucht, Erziehung und Umgang gewährleisten die Sozialisierung der Hunde gegenüber Artgenossen und Menschen sowie ihre Gewöhnung an die Umwelt."@de ;
-    prov:wasDerivedFrom passage:1feef79a-7950-57b1-a833-d7edfe07919b .
+    prov:wasDerivedFrom passage:1feef79a-7950-57b1-a833-d7edfe07919b ;
+    eCH-0264:concerns animalgroup:Pets .
 
 condition:bb4bb442-2485-5cf0-9e0e-741705ff2727 a eCH-0264:Condition ;
     schema:name "Hunde werden täglich im Freien und entsprechend ihrem Bedürfnis ausgeführt oder haben, wenn dies nicht möglich ist, täglich Auslauf; Zwinger und Laufkette gelten nicht als Auslauf."@de ;
     prov:wasDerivedFrom passage:3de883cf-8f16-5dce-afd7-b11b8b413470 ,
-        passage:5d16b688-bafa-5aee-8ed5-b1a3b187afae .
+        passage:5d16b688-bafa-5aee-8ed5-b1a3b187afae ;
+    eCH-0264:concerns animalgroup:Pets .
 
 condition:ba105ea4-e8fa-56c9-bcfb-598a379a3192 a eCH-0264:Condition ;
     schema:name "Angebunden gehaltene Hunde können sich tagsüber mindestens fünf Stunden frei bewegen und in der übrigen Zeit an einer Laufkette in einem Bereich von mindestens 20 m²."@de ;
-    prov:wasDerivedFrom passage:98e2a14d-35c5-5416-84a5-f76d05265e73 .
+    prov:wasDerivedFrom passage:98e2a14d-35c5-5416-84a5-f76d05265e73 ;
+    eCH-0264:concerns animalgroup:Pets .
 
 condition:711d1b42-1745-5009-a7c6-85cb8a4289de a eCH-0264:Condition ;
     schema:name "Hunde werden nicht mit einem Zughalsband angebunden."@de ;
-    prov:wasDerivedFrom passage:98e2a14d-35c5-5416-84a5-f76d05265e73 .
+    prov:wasDerivedFrom passage:98e2a14d-35c5-5416-84a5-f76d05265e73 ;
+    eCH-0264:concerns animalgroup:Pets .
 
 condition:8b8686e7-a2dd-5e8f-a9a9-c673a0e1a490 a eCH-0264:Condition ;
     schema:name "Für Hunde, die im Freien gehalten werden, sind eine Unterkunft und ein geeigneter Liegeplatz vorhanden; ausgenommen sind Herdenschutzhunde, während sie eine Herde bewachen."@de ;
-    prov:wasDerivedFrom passage:cb3c6ebc-a21e-5db5-ac6d-14aed8586103 .
+    prov:wasDerivedFrom passage:cb3c6ebc-a21e-5db5-ac6d-14aed8586103 ;
+    eCH-0264:concerns animalgroup:Pets .
 
 condition:9928d982-dae3-5d7d-bd21-7b77173cbcab a eCH-0264:Condition ;
     schema:name "Hunden steht geeignetes Liegematerial zur Verfügung."@de ;
-    prov:wasDerivedFrom passage:4b335c59-5082-57a9-9f48-3d07f3641584 .
+    prov:wasDerivedFrom passage:4b335c59-5082-57a9-9f48-3d07f3641584 ;
+    eCH-0264:concerns animalgroup:Pets .
 
 condition:4fd27e1a-5895-52d5-82d1-b695b96f00b4 a eCH-0264:Condition ;
     schema:name "Hunde werden nicht auf perforierten Böden gehalten."@de ;
-    prov:wasDerivedFrom passage:277944b4-5224-5201-8ced-32deb97127a1 .
+    prov:wasDerivedFrom passage:277944b4-5224-5201-8ced-32deb97127a1 ;
+    eCH-0264:concerns animalgroup:Pets .
 
 condition:3887720c-165e-59d5-aaf6-613a97001a7f a eCH-0264:Condition ;
     schema:name "Bei Box- und Zwingerhaltung sind für jeden Hund eine erhöhte Liegefläche und eine Rückzugsmöglichkeit vorhanden."@de ;
     schema:description "In begründeten Fällen, namentlich bei kranken oder alten Tieren, kann auf die Rückzugsmöglichkeit verzichtet werden."@de ;
-    prov:wasDerivedFrom passage:f67384c7-80b2-5c5d-ad06-c4ef29f18b19 .
+    prov:wasDerivedFrom passage:f67384c7-80b2-5c5d-ad06-c4ef29f18b19 ;
+    eCH-0264:concerns animalgroup:Pets .
 
 condition:4ec9d90d-09ee-5e41-aa39-481ebb8aa342 a eCH-0264:Condition ;
     schema:name "Nebeneinander liegende Zwinger oder Boxen für Hunde sind mit geeigneten Sichtblenden versehen."@de ;
-    prov:wasDerivedFrom passage:8f3dee27-020e-5f23-af3c-116ca42fb4d9 .
+    prov:wasDerivedFrom passage:8f3dee27-020e-5f23-af3c-116ca42fb4d9 ;
+    eCH-0264:concerns animalgroup:Pets .
 
 condition:1e112f93-11f7-51f2-87e4-358a64d13c56 a eCH-0264:Condition ;
     schema:name "Zur Korrektur des Verhaltens von Hunden werden keine Strafschüsse, Zughalsbänder ohne Stopp, Stachelhalsbänder oder andere Führhilfen mit nach innen vorstehenden Elementen verwendet und keine übermässige Härte angewendet."@de ;
     prov:wasDerivedFrom passage:a867de7e-e084-5645-bc2e-98b366a908aa ,
         passage:fadc3604-317b-5700-8029-ab19e32044f1 ,
         passage:0bdd8cb4-3d9b-59cd-a962-3d0cfb369e12 ,
-        passage:4ab4ff4f-2a54-5a13-8f9f-f7d2d69eba71 .
+        passage:4ab4ff4f-2a54-5a13-8f9f-f7d2d69eba71 ;
+    eCH-0264:concerns animalgroup:Pets .
 
 condition:017d3bbe-4da6-5b5e-b804-9619db9d5d8f a eCH-0264:Condition ;
     schema:name "Bei Hunden werden keine Geräte verwendet, die elektrisieren, sehr unangenehme akustische Signale aussenden oder mittels chemischer Stoffe wirken."@de ;
     schema:description "Ausnahme: von der kantonalen Behörde zu therapeutischen Zwecken bewilligte Verwendung."@de ;
-    prov:wasDerivedFrom passage:ab954c5b-5956-5ccc-8851-d3d20c697bb8 .
+    prov:wasDerivedFrom passage:ab954c5b-5956-5ccc-8851-d3d20c697bb8 ;
+    eCH-0264:concerns animalgroup:Pets .
 
 condition:ccf4dc2c-f6ab-5256-abd2-1d4e0b4f698e a eCH-0264:Condition ;
     schema:name "Einzeln gehaltene Katzen haben täglich Umgang mit Menschen oder Sichtkontakt mit Artgenossen."@de ;
-    prov:wasDerivedFrom passage:7e82a9af-ca28-5d0c-8728-17f0347c6542 .
+    prov:wasDerivedFrom passage:7e82a9af-ca28-5d0c-8728-17f0347c6542 ;
+    eCH-0264:concerns animalgroup:Pets .
 
 condition:a9f7490d-4d81-595d-ba67-778eb45ba867 a eCH-0264:Condition ;
     schema:name "Aquarien sind nicht allseitig direkt einsehbar und bieten zumindest in Teilen Sichtschutz und Rückzugsmöglichkeiten für die Fische."@de ;
-    prov:wasDerivedFrom passage:e20d2f77-923e-5851-94c0-ae4328d86654 .
+    prov:wasDerivedFrom passage:e20d2f77-923e-5851-94c0-ae4328d86654 ;
+    eCH-0264:concerns animalgroup:AquaticAnimals ,
+        animalgroup:Pets .
 
 condition:1f6685d8-4568-57f5-bf83-90dcd3930ce8 a eCH-0264:Condition ;
     schema:name "In Aquarien und Teichen ist die Wasserqualität den Bedürfnissen der Fische angepasst."@de ;
-    prov:wasDerivedFrom passage:24f25908-7688-5ff2-80b1-fbf7b6419549 .
+    prov:wasDerivedFrom passage:24f25908-7688-5ff2-80b1-fbf7b6419549 ;
+    eCH-0264:concerns animalgroup:AquaticAnimals ,
+        animalgroup:Pets .
 
 condition:e25eafbe-4d80-55ee-8f2b-d01c3cfef88a a eCH-0264:Condition ;
     schema:name "In Innenaquarien wird ein Tag-Nacht-Rhythmus eingehalten."@de ;
-    prov:wasDerivedFrom passage:d64f9877-b291-5cb8-b9c0-86edef7a48ba .
+    prov:wasDerivedFrom passage:d64f9877-b291-5cb8-b9c0-86edef7a48ba ;
+    eCH-0264:concerns animalgroup:AquaticAnimals ,
+        animalgroup:Pets .
 
 condition:108f20a3-db3e-52a5-b880-d183fd70dc7d a eCH-0264:Condition ;
     schema:name "Gehege für wehrhafte oder giftige Reptilien, grosse Riesenschlangen und grosse Echsen sind mit Sicherheitsverschlüssen wie Schlössern oder Verschlussriegeln ausgerüstet."@de ;
     schema:description "In öffentlich zugänglichen Tierhaltungen sind diese Gehege zudem mit Sicherheitsglas sowie Schlupfkästen oder Absperranlagen versehen."@de ;
-    prov:wasDerivedFrom passage:383609ad-0bbb-5224-a50f-7f145ef0e373 .
+    prov:wasDerivedFrom passage:383609ad-0bbb-5224-a50f-7f145ef0e373 ;
+    eCH-0264:concerns animalgroup:WildAnimals .
 
 condition:12d7028f-c27d-5c06-808e-71ece3598d23 a eCH-0264:Condition ;
     schema:name "Für eine gewerbsmässige Wildtierhaltung liegt eine kantonale Bewilligung vor."@de ;
@@ -183,13 +226,23 @@ condition:12d7028f-c27d-5c06-808e-71ece3598d23 a eCH-0264:Condition ;
         passage:5db763e0-f472-55b4-af30-9094d7008e38 ,
         passage:d56d14ff-65fd-547b-9b38-362ccf2fe4f8 ,
         passage:42f99288-71a4-5d85-b310-7a5d19d6eb62 ,
-        passage:a9092f44-a791-574a-b595-596780ad3e5a .
+        passage:a9092f44-a791-574a-b595-596780ad3e5a ;
+    eCH-0264:concerns animalgroup:FarmedGame ,
+        animalgroup:WildAnimals ,
+        animalcategory:1877 ,
+        animalcategory:1878 ,
+        animalcategory:1888 .
 
 condition:a394fa1a-3ed9-5e8e-aa20-d600cd50cf69 a eCH-0264:Condition ;
     schema:name "Für das private Halten der in Artikel 89 TSchV genannten Wildtierarten liegt eine kantonale Bewilligung vor."@de ;
     schema:description "Unter anderem Säugetiere (ausser Kleinnager und einheimische Insektenfresser), Grosspapageien, Greifvögel, Fische, die in Freiheit über 1 m lang werden, bestimmte Schildkröten und Giftschlangen."@de ;
     prov:wasDerivedFrom passage:ef8fffa4-9cc6-5fb6-82f0-fccea4b9f447 ,
-        passage:a9092f44-a791-574a-b595-596780ad3e5a .
+        passage:a9092f44-a791-574a-b595-596780ad3e5a ;
+    eCH-0264:concerns animalgroup:FarmedGame ,
+        animalgroup:WildAnimals ,
+        animalcategory:1877 ,
+        animalcategory:1878 ,
+        animalcategory:1888 .
 
 condition:dbda4cdf-4110-58d5-8d12-b9ec233c35f4 a eCH-0264:Condition ;
     schema:name "Für ein Tierheim mit mehr als fünf Pflegeplätzen, einen gewerbsmässigen Tierbetreuungsdienst für mehr als fünf Tiere pro Tag oder eine Zucht, die mehr als die in Artikel 101 TSchV festgelegte Anzahl Tiere pro Jahr abgibt, liegt eine kantonale Bewilligung vor."@de ;
@@ -197,7 +250,8 @@ condition:dbda4cdf-4110-58d5-8d12-b9ec233c35f4 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:75bb0248-f685-5d8b-82a5-dba3713477eb ,
         passage:a59abc39-f5fc-5446-b389-55f1cb2838fb ,
         passage:1ca44602-ffc1-56fd-8cdc-46efdfb1bcb5 ,
-        passage:c748dafc-7303-5825-b268-d98721e66bd3 .
+        passage:c748dafc-7303-5825-b268-d98721e66bd3 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:da9ad410-2910-58a5-b807-2428394d7f7f a eCH-0264:Condition ;
     schema:name "Für den gewerbsmässigen Handel mit Tieren und für das Verwenden lebender Tiere zur Werbung liegt eine kantonale Bewilligung vor."@de ;
@@ -205,17 +259,20 @@ condition:da9ad410-2910-58a5-b807-2428394d7f7f a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:4286eed2-807e-545a-a412-fc1b4c0ea51d ,
         passage:74a3f1b9-7d19-5411-8267-d8bbc936199e ,
         passage:fbe54a8c-bfc2-504c-acfe-535bda6bea16 ,
-        passage:a763b05f-ac3e-539f-ab6d-516bea7da886 .
+        passage:a763b05f-ac3e-539f-ab6d-516bea7da886 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:be276542-244a-5521-b728-b8b8088d7eb2 a eCH-0264:Condition ;
     schema:name "Die mit einer Tierschutzbewilligung verbundenen Bedingungen und Auflagen sind eingehalten."@de ;
     prov:wasDerivedFrom passage:65436be4-4502-535a-a812-817f8cfa7773 ,
         passage:9c8605a6-94f4-5661-a34e-2523ff414a29 ,
-        passage:96e482c2-536a-54cb-a408-7045dda9cb69 .
+        passage:96e482c2-536a-54cb-a408-7045dda9cb69 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:3e90c5a1-8636-5bf6-af0b-8b3bd81dbbcf a eCH-0264:Condition ;
     schema:name "Bei bewilligtem Handel oder bewilligter Werbung mit Tieren sind wesentliche Änderungen betreffend Zahl oder Art der Tiere, Art ihres Einsatzes, Räume, Gehege, Einrichtungen oder Tierpflege im Voraus der kantonalen Behörde gemeldet."@de ;
-    prov:wasDerivedFrom passage:0d4ff1af-129b-523b-ab40-74e1230965a0 .
+    prov:wasDerivedFrom passage:0d4ff1af-129b-523b-ab40-74e1230965a0 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:409000f4-f7a6-5109-9974-996424ccd701 a eCH-0264:Condition ;
     schema:name "In Tierheimen und bei anderer gewerbsmässiger Betreuung von Tieren werden die Tiere unter der Verantwortung einer Tierpflegerin oder eines Tierpflegers betreut."@de ;
@@ -223,64 +280,110 @@ condition:409000f4-f7a6-5109-9974-996424ccd701 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:0e7ad94a-3032-5afa-9024-f363abca2149 ,
         passage:214a5a8c-28d9-596a-a0f8-6e80d08e51f7 ,
         passage:54f9e2bd-e291-52af-87d2-6890e322b03d ,
-        passage:81b9289d-bbb7-5327-a3d2-db856a9fcd1b .
+        passage:81b9289d-bbb7-5327-a3d2-db856a9fcd1b ;
+    eCH-0264:concerns operationtype:CommercialAnimalKeeping .
 
 condition:db0b7917-f8bc-5db9-9b21-304df1d71756 a eCH-0264:Condition ;
     schema:name "Bei Handel und Werbung mit Tieren verfügt die für die Betreuung der Tiere verantwortliche Person über die in Artikel 103 TSchV verlangte Ausbildung."@de ;
     prov:wasDerivedFrom passage:84ea2f44-7bf2-5e56-82c7-155b32b10dcb ,
-        passage:f7f12905-c3fa-5554-b08e-a408a2568576 .
+        passage:f7f12905-c3fa-5554-b08e-a408a2568576 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:23c276f0-7796-51cf-b365-f1b34d0abba3 a eCH-0264:Condition ;
     schema:name "In bewilligungspflichtigen Tierhaltungen entsprechen Räume, Gehege und Einrichtungen der Art und Zahl der Tiere sowie dem Zweck des Betriebs."@de ;
     prov:wasDerivedFrom passage:6a31f4a2-e588-58e7-84fb-bce2cd915fcd ,
         passage:4de00505-43d2-5201-8b24-4467bedda8bf ,
-        passage:eae07052-bcc9-599b-913d-a7dd4f5ebe35 .
+        passage:eae07052-bcc9-599b-913d-a7dd4f5ebe35 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:374ad1d6-352c-5bf0-b509-bb1351fc9520 a eCH-0264:Condition ;
     schema:name "In bewilligungspflichtigen Wildtierhaltungen sind die Tiere, soweit nötig, durch bauliche oder andere Massnahmen gegen Störung durch Personen, übermässigen Lärm und Abgase geschützt."@de ;
-    prov:wasDerivedFrom passage:ee77024f-24e1-539d-ac88-3edace073be9 .
+    prov:wasDerivedFrom passage:ee77024f-24e1-539d-ac88-3edace073be9 ;
+    eCH-0264:concerns animalgroup:FarmedGame ,
+        animalgroup:WildAnimals ,
+        animalcategory:1877 ,
+        animalcategory:1878 ,
+        animalcategory:1888 .
 
 condition:24ea8f29-c40e-593a-aa6f-ae9f2cd5d08e a eCH-0264:Condition ;
     schema:name "In bewilligungspflichtigen Wildtierhaltungen ist eine regelmässige tierärztliche Überwachung nachgewiesen."@de ;
     schema:description "Ausgenommen sind nicht langfristig betriebene Tierschauen ohne festen Standort, kleine private Tierhaltungen und die Besatzfischzucht."@de ;
-    prov:wasDerivedFrom passage:03a9ef29-c6ae-5def-8ef0-9330e70d1d78 .
+    prov:wasDerivedFrom passage:03a9ef29-c6ae-5def-8ef0-9330e70d1d78 ;
+    eCH-0264:concerns animalgroup:FarmedGame ,
+        animalgroup:WildAnimals ,
+        animalcategory:1877 ,
+        animalcategory:1878 ,
+        animalcategory:1888 .
 
 condition:8eeb3480-b882-5f38-9e78-11560ed26112 a eCH-0264:Condition ;
     schema:name "In bewilligungspflichtigen Tierheimen, Tierbetreuungsdiensten und Heimtierzuchten wird die Tätigkeit in geeigneter Weise dokumentiert."@de ;
     prov:wasDerivedFrom passage:2cb54467-b778-5476-a10d-3d87fe7b89dd ,
-        passage:fb779e97-5681-5982-9ef7-49b99ac2e031 .
+        passage:fb779e97-5681-5982-9ef7-49b99ac2e031 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:033978cf-b8a5-560e-a583-b1ef733704c8 a eCH-0264:Condition ;
     schema:name "Wer gewerbsmässig Heimtiere, Nutzhunde oder Wildtiere züchtet, führt eine Bestandeskontrolle über Zuchttiere, Geburts- oder Schlüpfdaten, Nachkommen und Abgänge mit Ursache."@de ;
     schema:description "Für Hunde, Katzen und Grosspapageien sind Name, Identifikation und Geburts- oder Schlüpfdatum aller Zuchttiere und Nachkommen anzugeben, für die übrigen Arten Anzahl und Herkunft der Zuchttiere und Anzahl der Jungtiere."@de ;
     prov:wasDerivedFrom passage:6588e16d-2a78-5122-9c4b-d21ef6793c78 ,
         passage:07beb1cb-8b5c-5e45-bf18-7f343d8b02e4 ,
-        passage:905481ed-e92b-5a9a-aeed-b36a783f43ba .
+        passage:905481ed-e92b-5a9a-aeed-b36a783f43ba ;
+    eCH-0264:concerns animalgroup:FarmedGame ,
+        animalgroup:Pets ,
+        animalgroup:WildAnimals ,
+        animalcategory:1877 ,
+        animalcategory:1878 ,
+        animalcategory:1888 .
 
 condition:d7d485f3-b5cb-57e4-87ce-b6630dd210da a eCH-0264:Condition ;
     schema:name "Betriebe, die mit Tieren handeln, führen für bewilligungspflichtige Wildtierarten, Hauskaninchen, Haushunde und Hauskatzen eine Tierbestandeskontrolle über Zu- und Abgänge mit Datum, Anzahl, Grund des Zugangs, Herkunft und Grund des Abgangs."@de ;
-    prov:wasDerivedFrom passage:babba885-068c-5978-8f8e-3cd12686e0ee .
+    prov:wasDerivedFrom passage:babba885-068c-5978-8f8e-3cd12686e0ee ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:f5d9d05d-f0ff-54d5-9539-b36263068de0 a eCH-0264:Condition ;
     schema:name "Bei der Gruppenzusammensetzung von Wildtieren sind die Sozialstruktur der Art und die Verträglichkeit der Individuen berücksichtigt."@de ;
-    prov:wasDerivedFrom passage:544da1e7-f97a-5321-b58b-3388175a4a93 .
+    prov:wasDerivedFrom passage:544da1e7-f97a-5321-b58b-3388175a4a93 ;
+    eCH-0264:concerns animalgroup:FarmedGame ,
+        animalgroup:WildAnimals ,
+        animalcategory:1877 ,
+        animalcategory:1878 ,
+        animalcategory:1888 .
 
 condition:c0b61566-ef7a-52ad-a673-7afd91117412 a eCH-0264:Condition ;
     schema:name "Gehege für Wildtiere sind mit den der Art entsprechenden Funktions- und Klimabereichen ausgestattet."@de ;
-    prov:wasDerivedFrom passage:cfebbc67-0b7c-54c4-a38e-bd8a7a4a95a4 .
+    prov:wasDerivedFrom passage:cfebbc67-0b7c-54c4-a38e-bd8a7a4a95a4 ;
+    eCH-0264:concerns animalgroup:FarmedGame ,
+        animalgroup:WildAnimals ,
+        animalcategory:1877 ,
+        animalcategory:1878 ,
+        animalcategory:1888 .
 
 condition:e0bbd209-f878-5be4-833e-0fb87f81b6c5 a eCH-0264:Condition ;
     schema:name "Bei der Fütterung von Wildtieren sind die arttypischen Merkmale der Nahrungsaufnahme (variierendes Futterangebot, Futterbeschaffung, Futterbearbeitung, Dauer der Futteraufnahme) nachgebildet."@de ;
     prov:wasDerivedFrom passage:4f202cd3-ebb1-59af-8442-aa6360518916 ,
-        passage:0011eb50-ed80-5cdb-af18-a9147462769d .
+        passage:0011eb50-ed80-5cdb-af18-a9147462769d ;
+    eCH-0264:concerns animalgroup:FarmedGame ,
+        animalgroup:WildAnimals ,
+        animalcategory:1877 ,
+        animalcategory:1878 ,
+        animalcategory:1888 .
 
 condition:43b913b6-6139-5534-b394-abe765221517 a eCH-0264:Condition ;
     schema:name "Bei Gestaltung und Betrieb von Wildtiergehegen werden Möglichkeiten zur Lebensraumbereicherung genutzt, zum Beispiel Fremdgerüche oder neue Objekte zur Bearbeitung."@de ;
-    prov:wasDerivedFrom passage:08242e6e-2c28-5317-b14d-eee7ac3923ec .
+    prov:wasDerivedFrom passage:08242e6e-2c28-5317-b14d-eee7ac3923ec ;
+    eCH-0264:concerns animalgroup:FarmedGame ,
+        animalgroup:WildAnimals ,
+        animalcategory:1877 ,
+        animalcategory:1878 ,
+        animalcategory:1888 .
 
 condition:1d10ae19-b694-5134-a2f7-21faf2ffc954 a eCH-0264:Condition ;
     schema:name "Gehege für Wildtiere werden so gewartet und betrieben, dass die besonderen klimatischen und hygienischen Ansprüche der Tierart berücksichtigt sind."@de ;
-    prov:wasDerivedFrom passage:45754746-49a8-503b-9d82-b1011e87fee8 .
+    prov:wasDerivedFrom passage:45754746-49a8-503b-9d82-b1011e87fee8 ;
+    eCH-0264:concerns animalgroup:FarmedGame ,
+        animalgroup:WildAnimals ,
+        animalcategory:1877 ,
+        animalcategory:1878 ,
+        animalcategory:1888 .
 
 condition:6ef0240b-93b9-5b74-945e-3d3de1458094 a eCH-0264:Condition ;
     schema:name "Enthornungen und Kastrationen werden schonend und fachgerecht durchgeführt, einschliesslich Vorbereitung des Tieres, korrekter Dosierung und Verabreichung der Tierarzneimittel und Überwachung des Tieres."@de ;
@@ -288,276 +391,354 @@ condition:6ef0240b-93b9-5b74-945e-3d3de1458094 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:114a2717-e8e7-5944-8a86-3355d2cbc5f3 ,
         passage:0292982d-9200-5879-acaa-9bc4956efd46 ,
         passage:589645d3-2da2-5b02-949b-ea932983ddef ,
-        passage:b0ab2e5d-1191-55fd-806d-3a5b8ffb491c .
+        passage:b0ab2e5d-1191-55fd-806d-3a5b8ffb491c ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        animalgroup:Goats ,
+        animalgroup:Pigs ,
+        animalgroup:Sheep .
 
 condition:182377e2-1387-59b0-8cb9-c2797e0fadf0 a eCH-0264:Condition ;
     schema:name "An Heimtieren werden keine operativen Eingriffe zur Erleichterung der Haltung vorgenommen, wie Zahnresektion, Coupieren der Flügel oder Entfernen von Sekretdrüsen."@de ;
     schema:description "Ausgenommen sind Eingriffe zur Verhütung der Fortpflanzung und das Entfernen der Afterkrallen."@de ;
-    prov:wasDerivedFrom passage:27d7bf5f-f2a8-53ae-9d70-6239df0728e9 .
+    prov:wasDerivedFrom passage:27d7bf5f-f2a8-53ae-9d70-6239df0728e9 ;
+    eCH-0264:concerns animalgroup:Pets .
 
 condition:4eb4e298-6d0d-5d3a-8345-cbaaaa5c65b0 a eCH-0264:Condition ;
     schema:name "Bei Hauskatzen und anderen Katzenartigen werden die Krallen nicht amputiert."@de ;
-    prov:wasDerivedFrom passage:ec2eb235-f013-5b57-8d7f-d9a05d972dc9 .
+    prov:wasDerivedFrom passage:ec2eb235-f013-5b57-8d7f-d9a05d972dc9 ;
+    eCH-0264:concerns animalgroup:Pets .
 
 condition:9dd544a0-5315-59bc-a49b-2b3680b4f917 a eCH-0264:Condition ;
     schema:name "Bei Hunden werden Rute und Ohren nicht coupiert, und es werden keine Kippohren operativ erzeugt."@de ;
-    prov:wasDerivedFrom passage:35913d42-591a-5c68-99be-954772e58e2d .
+    prov:wasDerivedFrom passage:35913d42-591a-5c68-99be-954772e58e2d ;
+    eCH-0264:concerns animalgroup:Pets .
 
 condition:1071e30d-c3d3-58af-9abc-570c5c54bf1c a eCH-0264:Condition ;
     schema:name "Bei Hunden werden die Stimmorgane nicht zerstört."@de ;
-    prov:wasDerivedFrom passage:15cec1c0-6f40-5473-a1bf-50bf5d0158e9 .
+    prov:wasDerivedFrom passage:15cec1c0-6f40-5473-a1bf-50bf5d0158e9 ;
+    eCH-0264:concerns animalgroup:Pets .
 
 condition:7c524c19-7cd0-5dca-8792-1341042aea4e a eCH-0264:Condition ;
     schema:name "Bei Laufvögeln wird der Schnabel nicht coupiert, es werden keine Hilfsmittel angebracht, die das Schliessen des Schnabels verhindern, und es werden keine Federn von lebenden Tieren gewonnen."@de ;
-    prov:wasDerivedFrom passage:b456a520-8eb2-5526-aa35-4b11f1b1e1c0 .
+    prov:wasDerivedFrom passage:b456a520-8eb2-5526-aa35-4b11f1b1e1c0 ;
+    eCH-0264:concerns animalcategory:1877 ,
+        animalcategory:1878 ,
+        animalcategory:1888 .
 
 condition:b689be63-e712-550c-a69d-d6782d4d5ee0 a eCH-0264:Condition ;
     schema:name "Für Enten und Gänse ist eine Schwimmgelegenheit vorhanden."@de ;
-    prov:wasDerivedFrom passage:f467226e-e730-586b-897f-e3e303101173 .
+    prov:wasDerivedFrom passage:f467226e-e730-586b-897f-e3e303101173 ;
+    eCH-0264:concerns animalcategory:1871 ,
+        animalcategory:1872 ,
+        animalcategory:1904 .
 
 condition:4f6e7f08-9b36-5601-82cf-eb653100931b a eCH-0264:Condition ;
     schema:name "Tiertransporte werden schonend und ohne unnötige Verzögerung durchgeführt."@de ;
     prov:wasDerivedFrom passage:97a1c426-078f-51f0-a305-6d93097dc82d ,
-        passage:eb7654e0-0e4c-5f86-bb7e-3568be4568ad .
+        passage:eb7654e0-0e4c-5f86-bb7e-3568be4568ad ;
+    eCH-0264:concerns activity:AnimalTransport .
 
 condition:335232e3-b6d5-5594-af4a-679d49e6be37 a eCH-0264:Condition ;
     schema:name "Die Fahrzeit ab Verladeplatz beträgt höchstens sechs Stunden."@de ;
     schema:description "Ausnahmen nach Art. 162 TSchV, z. B. für Küken, die innert 48 Stunden nach dem Schlüpfen am Bestimmungsort sind."@de ;
     prov:wasDerivedFrom passage:97a1c426-078f-51f0-a305-6d93097dc82d ,
-        passage:08c133ac-8ec4-5e2e-9b51-680f1ff2a85a .
+        passage:08c133ac-8ec4-5e2e-9b51-680f1ff2a85a ;
+    eCH-0264:concerns activity:AnimalTransport .
 
 condition:fd8a0ac7-91a3-5b20-a580-eee1322fe3d6 a eCH-0264:Condition ;
     schema:name "Die Dauer des Transports einschliesslich Fahrzeit beträgt höchstens acht Stunden."@de ;
     schema:description "Nach einem Unterbruch von über zwei Stunden mit Mindestmassen nach Anhang 1, Wasser, Fütterung und angepasstem Klima beginnt die Berechnung neu."@de ;
     prov:wasDerivedFrom passage:6de2d229-d703-51ea-a83c-311d1f0c07b2 ,
-        passage:956c2e6a-19df-5a2c-8daa-6f37d88eba50 .
+        passage:956c2e6a-19df-5a2c-8daa-6f37d88eba50 ;
+    eCH-0264:concerns activity:AnimalTransport .
 
 condition:e3fd94de-9a4a-5e0b-97ae-0cd440853853 a eCH-0264:Condition ;
     schema:name "Die für den Transport und die Ablieferung der Tiere notwendigen Dokumente sind vorhanden."@de ;
     prov:wasDerivedFrom passage:263c67c2-d278-51e2-af3d-6f0b515638e1 ,
-        passage:2b4a7ebf-4399-5537-acd2-f5f3613775e6 .
+        passage:2b4a7ebf-4399-5537-acd2-f5f3613775e6 ;
+    eCH-0264:concerns activity:AnimalTransport .
 
 condition:f85de9b4-e87c-597c-9f82-aac90653c183 a eCH-0264:Condition ;
     schema:name "Verletzungen und Krankheiten der Tiere vor dem Abtransport sowie auf dem Transport erlittene Verletzungen sind schriftlich festgehalten, bei Klauentieren im Begleitdokument."@de ;
     prov:wasDerivedFrom passage:baa66fec-978d-539d-a4d8-695ac34c56f5 ,
-        passage:55bc17f7-6513-56b9-b5c0-4d50efd2fcce .
+        passage:55bc17f7-6513-56b9-b5c0-4d50efd2fcce ;
+    eCH-0264:concerns activity:AnimalTransport .
 
 condition:bd5dab51-52bf-564a-be4e-9a264daf4339 a eCH-0264:Condition ;
     schema:name "Bei Klauentieren und bei Tieren, die zur Schlachtung transportiert werden, sind Fahrzeit und Dauer des Transports mit Belade- und Entladezeit schriftlich festgehalten, bei Klauentieren im Begleitdokument."@de ;
     prov:wasDerivedFrom passage:234612b4-935d-5614-b91c-f1f37a68a337 ,
-        passage:0c950dc3-8e56-5607-8087-2ce3dcda50d9 .
+        passage:0c950dc3-8e56-5607-8087-2ce3dcda50d9 ;
+    eCH-0264:concerns activity:AnimalTransport .
 
 condition:d4b499e2-463e-51f1-a4b7-1ed44df21821 a eCH-0264:Condition ;
     schema:name "Es werden nur Tiere transportiert, bei denen zu erwarten ist, dass sie den Transport ohne Schaden überstehen."@de ;
     schema:description "Hochträchtige, frisch geborene, abhängige Jung- und geschwächte Tiere nur mit besonderen Vorsichtsmassnahmen; verletzte und kranke Tiere nur zur Behandlung oder Schlachtung."@de ;
     prov:wasDerivedFrom passage:08f11fa5-d54c-5859-8c27-f353e1c1c0f8 ,
         passage:895009d3-8a9d-594d-99dc-e9abc907dfad ,
-        passage:8fdfeea5-aa79-59c3-851a-014ffb9d4e34 .
+        passage:8fdfeea5-aa79-59c3-851a-014ffb9d4e34 ;
+    eCH-0264:concerns activity:AnimalTransport .
 
 condition:07141bc0-a356-505d-9313-cb348a827492 a eCH-0264:Condition ;
     schema:name "Nach der Ankunft werden die Tiere ohne Verzug ausgeladen und, soweit nötig, untergebracht, getränkt, gefüttert und gepflegt."@de ;
-    prov:wasDerivedFrom passage:d5d86659-4131-5583-aace-dd92ec843e67 .
+    prov:wasDerivedFrom passage:d5d86659-4131-5583-aace-dd92ec843e67 ;
+    eCH-0264:concerns activity:AnimalTransport .
 
 condition:cb0bffa7-17fd-5644-a433-12a5422de7e7 a eCH-0264:Condition ;
     schema:name "Tiere werden nur von fachkundigen oder ausreichend instruierten Personen geführt, getrieben, ein- und ausgeladen und dabei schonend behandelt."@de ;
     prov:wasDerivedFrom passage:6014050c-aa8a-5f99-a38d-5d94da75c37f ,
-        passage:ad508036-38a0-56eb-b1e6-c663256973f3 .
+        passage:ad508036-38a0-56eb-b1e6-c663256973f3 ;
+    eCH-0264:concerns activity:AnimalTransport .
 
 condition:e94b3628-0865-5d3f-bcf6-c9b86d6ddf26 a eCH-0264:Condition ;
     schema:name "Einhufer und Klauentiere, die nicht in Behältern transportiert werden, werden ab einer Ladebrückenhöhe von 25 cm über gleitsichere Rampen ein- und ausgeladen, die nicht zu steil sind und ab 10 Grad Gefälle Querleisten aufweisen."@de ;
     prov:wasDerivedFrom passage:93961545-9235-539e-b71a-044260369ea4 ,
         passage:d71ae0c5-0324-5efc-a5b8-1092640a3b6d ,
         passage:56c815ce-5153-5fbb-a5e8-a57fb1ec6df6 ,
-        passage:ad508036-38a0-56eb-b1e6-c663256973f3 .
+        passage:ad508036-38a0-56eb-b1e6-c663256973f3 ;
+    eCH-0264:concerns animalgroup:Camelids ,
+        animalgroup:Cattle ,
+        animalgroup:Equids ,
+        animalgroup:FarmedGame ,
+        animalgroup:Goats ,
+        animalgroup:Pigs ,
+        animalgroup:Sheep ,
+        activity:AnimalTransport .
 
 condition:1af632e0-35f8-566a-b475-68263460a7ea a eCH-0264:Condition ;
     schema:name "Die Tiere haben im Transportmittel genügend Raum; für Nutztiere ist der Mindestraumbedarf nach Anhang 4 TSchV eingehalten."@de ;
     prov:wasDerivedFrom passage:e980d8e2-b96d-5c48-9659-9a69c00a032c ,
         passage:11f499d1-3b70-523d-a35d-717ecb1a9815 ,
-        passage:8fdfeea5-aa79-59c3-851a-014ffb9d4e34 .
+        passage:8fdfeea5-aa79-59c3-851a-014ffb9d4e34 ;
+    eCH-0264:concerns activity:AnimalTransport .
 
 condition:4b721388-0774-5750-9368-6e5889b6e366 a eCH-0264:Condition ;
     schema:name "Gewerbsmässig für den Tiertransport verwendete Fahrzeuge tragen vorne und hinten gut sichtbar die Aufschrift «Lebende Tiere» oder eine Angabe mit gleicher Bedeutung."@de ;
-    prov:wasDerivedFrom passage:bc42c54c-36f9-52b2-836c-54f15a41222f .
+    prov:wasDerivedFrom passage:bc42c54c-36f9-52b2-836c-54f15a41222f ;
+    eCH-0264:concerns activity:AnimalTransport .
 
 condition:1e91af82-216b-5bc7-b51d-4e4cf4c9cbf3 a eCH-0264:Condition ;
     schema:name "Auf Fahrzeugen, die gewerbsmässig für Nutztiere (ausgenommen Geflügel) verwendet werden, ist die verfügbare Ladefläche in Quadratmetern von aussen deutlich sichtbar angegeben."@de ;
-    prov:wasDerivedFrom passage:1eb5e610-4c59-55a9-8238-5b1e31cc7a55 .
+    prov:wasDerivedFrom passage:1eb5e610-4c59-55a9-8238-5b1e31cc7a55 ;
+    eCH-0264:concerns activity:AnimalTransport .
 
 condition:9494c40d-5168-5aa8-9b07-deaeca6fc4f2 a eCH-0264:Condition ;
     schema:name "Veranstaltungen mit Tieren sind so geplant und durchgeführt, dass die Tiere keinen Risiken über die in der Natur der Veranstaltung liegenden hinaus ausgesetzt sind und Schmerzen, Leiden, Schäden und Überanstrengung vermieden werden."@de ;
-    prov:wasDerivedFrom passage:96cb6a8d-d3a9-5c20-8a32-6bbb508d6e1c .
+    prov:wasDerivedFrom passage:96cb6a8d-d3a9-5c20-8a32-6bbb508d6e1c ;
+    eCH-0264:concerns farmtype:13 .
 
 condition:3d9e2557-016f-55f1-a4bd-5cc392f5b54e a eCH-0264:Condition ;
     schema:name "Bei Veranstaltungen mit Tieren liegt eine aktuelle Liste vor, die für jede teilnehmende Person die Adresse, die mitgeführten Tierarten sowie Anzahl und, wenn vorhanden, Identifikation der Tiere enthält."@de ;
     prov:wasDerivedFrom passage:7edb2784-7d2d-52ca-88c4-bbd2628623bd ,
         passage:73afe94d-ed83-5834-9fee-a81ace607f25 ,
-        passage:61bdeedd-b688-532f-a911-b9592f07d30b .
+        passage:61bdeedd-b688-532f-a911-b9592f07d30b ;
+    eCH-0264:concerns farmtype:13 .
 
 condition:08d4f403-744b-5ea7-bcdc-373ecbf63397 a eCH-0264:Condition ;
     schema:name "Der Ablauf von Veranstaltungen ermöglicht den Tieren angemessene Ruhe- und Erholungsphasen."@de ;
-    prov:wasDerivedFrom passage:1cdb4d7e-d9d3-58b2-8e69-bfac43e56aa5 .
+    prov:wasDerivedFrom passage:1cdb4d7e-d9d3-58b2-8e69-bfac43e56aa5 ;
+    eCH-0264:concerns farmtype:13 .
 
 condition:bffe8a66-1827-5ce1-9827-05f1ef16b628 a eCH-0264:Condition ;
     schema:name "An Veranstaltungen werden mit der Situation überforderte Tiere geeignet untergebracht und versorgt."@de ;
-    prov:wasDerivedFrom passage:251e72bc-30c7-5d69-8a80-9b93fd209383 .
+    prov:wasDerivedFrom passage:251e72bc-30c7-5d69-8a80-9b93fd209383 ;
+    eCH-0264:concerns farmtype:13 .
 
 condition:ec2d3ca8-6083-54ab-90be-c3c8d4328739 a eCH-0264:Condition ;
     schema:name "Werden die Tiere von der Veranstalterin betreut, sind ausreichend viele geeignete Betreuungspersonen und eine fachkundige, während der ganzen Veranstaltung erreichbare verantwortliche Person bezeichnet."@de ;
-    prov:wasDerivedFrom passage:534b3135-271e-5aba-ac27-0d3109a4e904 .
+    prov:wasDerivedFrom passage:534b3135-271e-5aba-ac27-0d3109a4e904 ;
+    eCH-0264:concerns farmtype:13 .
 
 condition:7054c7de-db35-5881-a611-d978e75ad87e a eCH-0264:Condition ;
     schema:name "An Veranstaltungen nehmen nur gesunde Tiere teil."@de ;
-    prov:wasDerivedFrom passage:6ff78aa5-b173-5dc2-870a-918746521edc .
+    prov:wasDerivedFrom passage:6ff78aa5-b173-5dc2-870a-918746521edc ;
+    eCH-0264:concerns animalgroup:Animals ,
+        activity:AnimalEvents .
 
 condition:a01177ba-cf34-5ba5-8c94-0e743a65acbd a eCH-0264:Condition ;
     schema:name "An Veranstaltungen nehmen keine Tiere teil, die aufgrund unzulässiger Zuchtziele gezüchtet wurden."@de ;
-    prov:wasDerivedFrom passage:b5850ec0-fed3-59a1-b32b-f8fadd5077eb .
+    prov:wasDerivedFrom passage:b5850ec0-fed3-59a1-b32b-f8fadd5077eb ;
+    eCH-0264:concerns animalgroup:Animals ,
+        activity:AnimalEvents .
 
 condition:1d3cda53-01d2-59fb-9441-a5c06ee0cebc a eCH-0264:Condition ;
     schema:name "Jungtiere, die noch gesäugt werden, werden nur gemeinsam mit dem Muttertier ausgestellt."@de ;
-    prov:wasDerivedFrom passage:0f97ff7f-d275-53e4-b1cc-71f173a8fd60 .
+    prov:wasDerivedFrom passage:0f97ff7f-d275-53e4-b1cc-71f173a8fd60 ;
+    eCH-0264:concerns animalgroup:Animals ,
+        activity:AnimalEvents .
 
 condition:ecd46051-306d-5aa7-bf32-42fff911f163 a eCH-0264:Condition ;
     schema:name "An Veranstaltungen werden keine für das Publikum zugänglichen Gehege mit Kaninchen, Kleinnagern oder Küken betrieben."@de ;
-    prov:wasDerivedFrom passage:d0d2eddf-f358-5a75-88f2-affe0f1fae15 .
+    prov:wasDerivedFrom passage:d0d2eddf-f358-5a75-88f2-affe0f1fae15 ;
+    eCH-0264:concerns farmtype:13 .
 
 condition:5978d7e3-daeb-5f25-841e-0cb5a735b8e3 a eCH-0264:Condition ;
     schema:name "Tiere werden nicht zur Schaustellung, zur Werbung, zu Filmaufnahmen oder zu ähnlichen Zwecken verwendet, wenn damit für das Tier offensichtlich Schmerzen, Leiden oder Schäden verbunden sind."@de ;
-    prov:wasDerivedFrom passage:51d401b6-282a-558c-ac3d-2862fe1fbb6d .
+    prov:wasDerivedFrom passage:51d401b6-282a-558c-ac3d-2862fe1fbb6d ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:b5f75e95-a563-56b7-b3bc-542de654515d a eCH-0264:Condition ;
     schema:name "Im Hinblick auf Ausstellungen werden am Tier keine Handlungen vorgenommen oder unterlassen, die ihm Schmerzen oder Schäden zufügen oder sein Wohlergehen auf andere Weise beeinträchtigen."@de ;
-    prov:wasDerivedFrom passage:912196ad-3ae4-50c0-bcdb-a45ef155c6b3 .
+    prov:wasDerivedFrom passage:912196ad-3ae4-50c0-bcdb-a45ef155c6b3 ;
+    eCH-0264:concerns animalgroup:Animals ,
+        activity:AnimalEvents .
 
 condition:9198c365-f48d-593e-9efd-582e859f197a a eCH-0264:Condition ;
     schema:name "An Wettbewerben und sportlichen Anlässen werden bei den Tieren keine Stoffe oder Erzeugnisse eingesetzt, die nach den Listen der Sportverbände oder des BLV verboten sind."@de ;
-    prov:wasDerivedFrom passage:0c08a231-37cf-5aac-afab-56c19c0b3f71 .
+    prov:wasDerivedFrom passage:0c08a231-37cf-5aac-afab-56c19c0b3f71 ;
+    eCH-0264:concerns animalgroup:Animals ,
+        activity:AnimalEvents .
 
 condition:b5e20eab-5d70-5423-ae62-31da8213a8fa a eCH-0264:Condition ;
     schema:name "Gehege und Transportbehälter für Fische und Panzerkrebse weisen eine Wasserqualität auf, die den Ansprüchen der jeweiligen Tierart genügt."@de ;
     prov:wasDerivedFrom passage:9d969542-ed30-5cf6-a7ab-39b3f47115be ,
-        passage:da0d41ae-83e3-513d-b33f-c8de6fcc7c4b .
+        passage:da0d41ae-83e3-513d-b33f-c8de6fcc7c4b ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .
 
 condition:09fc5660-a828-589f-8408-5514dd1047bd a eCH-0264:Condition ;
     schema:name "Bei der gewerbsmässigen Haltung von Forellen- und Karpfenartigen beträgt die Sauerstoffsättigung 60 bis 200 Prozent, der gelöste Sauerstoff im Tierbereich mindestens 5,0 mg/l (Forellenartige) bzw. 3,5 mg/l (Karpfenartige), der Ammoniakgehalt höchstens 0,01 bzw. 0,02 mg/l, der Nitritgehalt höchstens 1,5 mg/l, der pH-Wert 5,5 bis 9,0 und die Temperatur höchstens 22 bzw. 30 °C."@de ;
     prov:wasDerivedFrom passage:5704926d-45b7-547b-93d8-0d39ff0ba4e4 ,
-        passage:4491233c-f3d1-50c9-a5a0-cb02e3dcae69 .
+        passage:4491233c-f3d1-50c9-a5a0-cb02e3dcae69 ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .
 
 condition:2462511d-e160-5bd0-88d1-fd504c513842 a eCH-0264:Condition ;
     schema:name "Beim Transport von Forellen- und Karpfenartigen beträgt die Sauerstoffsättigung 60 bis 200 Prozent, der gelöste Sauerstoff mindestens 5,0 mg/l (Forellenartige) bzw. 3,5 mg/l (Karpfenartige), der Ammoniakgehalt höchstens 0,02 bzw. 0,04 mg/l, der Nitritgehalt höchstens 1,5 mg/l, der pH-Wert 5,5 bis 9,0 und die Temperatur höchstens 16 bzw. 24 °C."@de ;
     prov:wasDerivedFrom passage:5704926d-45b7-547b-93d8-0d39ff0ba4e4 ,
-        passage:4491233c-f3d1-50c9-a5a0-cb02e3dcae69 .
+        passage:4491233c-f3d1-50c9-a5a0-cb02e3dcae69 ;
+    eCH-0264:concerns animalgroup:AquaticAnimals ,
+        activity:AnimalTransport .
 
 condition:76013b41-11fa-5784-839b-2ca75e74e6cd a eCH-0264:Condition ;
     schema:name "Bei der Haltung beträgt die Besatzdichte höchstens 80 kg Fisch pro Kubikmeter Wasser bei Forellenartigen und höchstens 100 kg/m³ bei Karpfenartigen."@de ;
     schema:description "Unter begründeten Voraussetzungen darf die Besatzdichte für Forellenartige pro Becken für höchstens 14 Tage am Stück auf 100 kg/m³ erhöht werden. Der Besatz ist so zu wählen, dass alle Parameter der Wasserqualität langfristig eingehalten werden."@de ;
     prov:wasDerivedFrom passage:5704926d-45b7-547b-93d8-0d39ff0ba4e4 ,
-        passage:4491233c-f3d1-50c9-a5a0-cb02e3dcae69 .
+        passage:4491233c-f3d1-50c9-a5a0-cb02e3dcae69 ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .
 
 condition:28c35613-e8a0-5a75-b6f7-714bb99c0402 a eCH-0264:Condition ;
     schema:name "Beim Transport beträgt die Besatzdichte höchstens 250 kg Fisch pro Kubikmeter Wasser bei Forellenartigen und höchstens 500 kg/m³ bei Karpfenartigen."@de ;
     prov:wasDerivedFrom passage:5704926d-45b7-547b-93d8-0d39ff0ba4e4 ,
-        passage:4491233c-f3d1-50c9-a5a0-cb02e3dcae69 .
+        passage:4491233c-f3d1-50c9-a5a0-cb02e3dcae69 ;
+    eCH-0264:concerns animalgroup:AquaticAnimals ,
+        activity:AnimalTransport .
 
 condition:8063d631-f9af-5605-a5f1-3f83e165dfd1 a eCH-0264:Condition ;
     schema:name "Beim Umsetzen von Forellen- und Karpfenartigen beträgt die Temperaturdifferenz höchstens 3 °C in kälteres und höchstens 5 °C in wärmeres Wasser."@de ;
     prov:wasDerivedFrom passage:5704926d-45b7-547b-93d8-0d39ff0ba4e4 ,
         passage:4491233c-f3d1-50c9-a5a0-cb02e3dcae69 ,
-        passage:da0d41ae-83e3-513d-b33f-c8de6fcc7c4b .
+        passage:da0d41ae-83e3-513d-b33f-c8de6fcc7c4b ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .
 
 condition:abbacf93-49c6-5394-a7a0-e2e2358250ce a eCH-0264:Condition ;
     schema:name "Ein Futterentzug dauert bei Forellenartigen höchstens 100 und bei Karpfenartigen höchstens 280 Tagesgrade (Wassertemperatur in °C mal Anzahl Tage)."@de ;
     schema:description "Unter begründeten Voraussetzungen, z. B. bei laichreifen Tieren, darf der Futterentzug bei Forellenartigen auf höchstens 200 Tagesgrade verlängert werden."@de ;
     prov:wasDerivedFrom passage:5704926d-45b7-547b-93d8-0d39ff0ba4e4 ,
         passage:4491233c-f3d1-50c9-a5a0-cb02e3dcae69 ,
-        passage:5f065224-bfd9-5d44-a3b8-258b1d19e1ef .
+        passage:5f065224-bfd9-5d44-a3b8-258b1d19e1ef ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .
 
 condition:a1edd9bb-a0c9-5f39-930a-f90316e0f639 a eCH-0264:Condition ;
     schema:name "Bei der kurzfristigen Hälterung gefangener Fische entspricht die Wasserqualität dank regelmässigem Wasserwechsel derjenigen des Herkunftsgewässers."@de ;
-    prov:wasDerivedFrom passage:7c985843-82aa-59a3-bd28-87fdb14f4a29 .
+    prov:wasDerivedFrom passage:7c985843-82aa-59a3-bd28-87fdb14f4a29 ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .
 
 condition:6eed1124-7ec3-5bb8-b4ee-3b25828b1800 a eCH-0264:Condition ;
     schema:name "Fische sind nicht über längere Zeit übermässigen Erschütterungen ausgesetzt."@de ;
-    prov:wasDerivedFrom passage:ce8c6e96-060a-5c13-b001-66b53c0bbf5c .
+    prov:wasDerivedFrom passage:ce8c6e96-060a-5c13-b001-66b53c0bbf5c ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .
 
 condition:be7d5318-1423-5661-a0ab-e6ecbebc4a78 a eCH-0264:Condition ;
     schema:name "Der Umgang mit Fischen und Panzerkrebsen ist auf das unerlässliche Mass beschränkt und belastet die Tiere nicht unnötig."@de ;
-    prov:wasDerivedFrom passage:caad9998-8414-544a-b08c-fdc46095af1c .
+    prov:wasDerivedFrom passage:caad9998-8414-544a-b08c-fdc46095af1c ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .
 
 condition:76d9ea2e-8aa2-5545-98ae-0e3d46a1acfe a eCH-0264:Condition ;
     schema:name "Das Sortieren von Speise- oder Besatzfischen und Panzerkrebsen und die Gewinnung von Fortpflanzungsprodukten erfolgen durch Personen mit den notwendigen Kenntnissen und mit geeigneten Einrichtungen und Methoden."@de ;
-    prov:wasDerivedFrom passage:3d63a1a7-9c6f-533d-95f7-315122a85126 .
+    prov:wasDerivedFrom passage:3d63a1a7-9c6f-533d-95f7-315122a85126 ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .
 
 condition:b14db847-c9b3-5645-8f0e-00a09b7265e1 a eCH-0264:Condition ;
     schema:name "Fische und Panzerkrebse sind während des Sortierens immer im Wasser oder mindestens ausreichend befeuchtet."@de ;
-    prov:wasDerivedFrom passage:62fc85b8-6f75-5ddf-8a70-d8c995e54731 .
+    prov:wasDerivedFrom passage:62fc85b8-6f75-5ddf-8a70-d8c995e54731 ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .
 
 condition:36217d2e-0a5a-52be-9412-f7ff4f7bef45 a eCH-0264:Condition ;
     schema:name "Aquatische Panzerkrebse werden nicht ausserhalb des Wassers gehalten."@de ;
-    prov:wasDerivedFrom passage:03150dd7-825e-5a51-bfb1-707a677e509a .
+    prov:wasDerivedFrom passage:03150dd7-825e-5a51-bfb1-707a677e509a ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .
 
 condition:0d0cdf72-feb9-56f1-bd6d-a06a6001c97a a eCH-0264:Condition ;
     schema:name "Wer gewerbsmässig Speisefische, Besatzfische oder Panzerkrebse züchtet oder hält, verfügt über eine fachspezifische berufsunabhängige Ausbildung nach Artikel 197 TSchV."@de ;
     prov:wasDerivedFrom passage:70c195a3-772d-5a7d-a778-dcf61aa27d03 ,
         passage:ab69de9e-9a31-507c-8783-11032a127be4 ,
-        passage:fd5520b7-e6f3-583f-9667-4022fe65683a .
+        passage:fd5520b7-e6f3-583f-9667-4022fe65683a ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .
 
 condition:3a6d4d94-4d89-5c4f-aa65-993583aa31c1 a eCH-0264:Condition ;
     schema:name "Wer nicht gewerbsmässig Speisefische, Besatzfische oder Panzerkrebse fängt, markiert, züchtet, tötet oder Speise- oder Besatzfische hält, verfügt über einen Sachkundenachweis."@de ;
     schema:description "Sachkundenachweis nach Art. 5a der Verordnung zum Bundesgesetz über die Fischerei oder nach Art. 198 TSchV. Fangen und Töten ohne Sachkundenachweis ist erlaubt, wo der Kanton für das Angeln in öffentlichen Gewässern kein Patent oder nur ein Kurzpatent bis zu einem Monat verlangt."@de ;
     prov:wasDerivedFrom passage:5360a4c1-7a4f-53aa-8222-9b2714e087e1 ,
-        passage:34828b41-965a-51b7-9cc6-9f632499c211 .
+        passage:34828b41-965a-51b7-9cc6-9f632499c211 ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .
 
 condition:a3c5ec64-47f8-5402-9b48-0dac32b831dc a eCH-0264:Condition ;
     schema:name "Fische und Panzerkrebse werden schonend gefangen, mit Fangmethoden und -geräten, die den Tieren keine unnötigen Schäden zufügen."@de ;
-    prov:wasDerivedFrom passage:337ad96c-57db-5b55-b2f8-0ad04c338fd1 .
+    prov:wasDerivedFrom passage:337ad96c-57db-5b55-b2f8-0ad04c338fd1 ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .
 
 condition:e03d9b64-ed2b-50a3-af34-e882098be09d a eCH-0264:Condition ;
     schema:name "Zum Verzehr bestimmte Fische werden unverzüglich getötet."@de ;
-    prov:wasDerivedFrom passage:60bff487-cbe5-5b77-a2f2-78d12384e91a .
+    prov:wasDerivedFrom passage:60bff487-cbe5-5b77-a2f2-78d12384e91a ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .
 
 condition:c00c392c-e2a8-5387-8637-4daaca9ec26b a eCH-0264:Condition ;
     schema:name "Wer Anlagen betreibt, in die fangreife Fische für die Angelfischerei eingesetzt werden, betreut die Anglerinnen und Angler und informiert sie über die Tierschutzbestimmungen."@de ;
-    prov:wasDerivedFrom passage:bec52571-033c-5f3d-b9d7-6c649ce8e6cc .
+    prov:wasDerivedFrom passage:bec52571-033c-5f3d-b9d7-6c649ce8e6cc ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .
 
 condition:2eb62b13-1fe6-5ba0-8dd2-7250784089de a eCH-0264:Condition ;
     schema:name "In stehende Gewässer zum Wiederfang eingesetzte fangreife Fische werden erst nach einer Schonfrist von mindestens einem Tag befischt."@de ;
-    prov:wasDerivedFrom passage:79c638a4-650d-5b6c-9552-51a887564638 .
+    prov:wasDerivedFrom passage:79c638a4-650d-5b6c-9552-51a887564638 ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .
 
 condition:706b07b3-f801-5918-9ec5-a39eb9d0b696 a eCH-0264:Condition ;
     schema:name "Es wird nicht mit der Absicht geangelt, die Fische wieder freizulassen."@de ;
-    prov:wasDerivedFrom passage:587f1ef7-ab96-5985-9b57-3128e4d5f444 .
+    prov:wasDerivedFrom passage:587f1ef7-ab96-5985-9b57-3128e4d5f444 ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .
 
 condition:0ec7cf49-2905-5476-b12f-58d8817c1a68 a eCH-0264:Condition ;
     schema:name "Es werden keine lebenden Köderfische verwendet."@de ;
     schema:description "Ausnahmen regelt die Verordnung zum Bundesgesetz über die Fischerei (Art. 3 und 5b)."@de ;
     prov:wasDerivedFrom passage:b2116c96-af81-51ab-bf9d-4ed9c59950bf ,
-        passage:64449d46-d5c4-55ac-ae75-0abe3f61c418 .
+        passage:64449d46-d5c4-55ac-ae75-0abe3f61c418 ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .
 
 condition:3ab554ed-08e2-5edb-b263-5b9caf0aa197 a eCH-0264:Condition ;
     schema:name "Es werden keine Angeln mit Widerhaken verwendet."@de ;
     schema:description "Ausnahmen regelt die Verordnung zum Bundesgesetz über die Fischerei (Art. 3 und 5b)."@de ;
     prov:wasDerivedFrom passage:9d27ec07-453e-5bfe-851a-1d7ea137c1c8 ,
-        passage:64449d46-d5c4-55ac-ae75-0abe3f61c418 .
+        passage:64449d46-d5c4-55ac-ae75-0abe3f61c418 ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .
 
 condition:d74eae15-7fc7-5442-9303-b729277857d7 a eCH-0264:Condition ;
     schema:name "Fische werden nur durch stumpfen, kräftigen Schlag auf den Kopf, Genickbruch, Elektrizität oder mechanische Zerstörung des Gehirns betäubt, Panzerkrebse nur durch Elektrizität."@de ;
     schema:description "Das BLV kann weitere Betäubungsmethoden zulassen."@de ;
     prov:wasDerivedFrom passage:2f12b78c-9692-5e89-aafa-7805b7f66e1d ,
-        passage:bf92e677-3407-5436-829a-3c937624ec9c .
+        passage:bf92e677-3407-5436-829a-3c937624ec9c ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .
 
 condition:306bd329-b9bd-5614-a35f-b9915ea4f13a a eCH-0264:Condition ;
     schema:name "Fische werden nach der Betäubung entblutet oder ausgenommen, ausser die elektrische Betäubung führt gleichzeitig zum Tod."@de ;
     prov:wasDerivedFrom passage:8db578b4-56a3-52f9-915b-1139e714bd7f ,
         passage:451613bb-8694-54e5-b76a-064a0fed7c6d ,
         passage:569de309-6713-528c-b203-368f2c2119f3 ,
-        passage:39a60bb3-dacb-5da7-af05-ead06d1aa176 .
+        passage:39a60bb3-dacb-5da7-af05-ead06d1aa176 ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .
 
 condition:ef0209b7-0127-5f3c-87fe-cd17f7741e40 a eCH-0264:Condition ;
     schema:name "Panzerkrebse werden gleichzeitig mit oder unmittelbar nach der Betäubung getötet."@de ;
     prov:wasDerivedFrom passage:7560c0b7-62a8-5c36-af77-91d038ffee1b ,
-        passage:337944b3-9e23-5985-81f4-9ce1bf393448 .
+        passage:337944b3-9e23-5985-81f4-9ce1bf393448 ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .
 
 condition:f5250414-792c-5a3e-ac14-0d1a4747efe3 a eCH-0264:Condition ;
     schema:name "Bei der Elektrobetäubung von Fischen und Panzerkrebsen wird der Betäubungserfolg anhand der Leitsymptome überprüft, und Tiere mit Anzeichen von Empfindungs- und Wahrnehmungsvermögen werden unverzüglich fachgerecht getötet."@de ;
@@ -565,19 +746,23 @@ condition:f5250414-792c-5a3e-ac14-0d1a4747efe3 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:6f8943e4-77df-50d3-a8a3-100ecacd53ad ,
         passage:7707f62c-61f0-58b3-b763-304e4a1f4a97 ,
         passage:a12c17b4-0572-5907-bdec-38a51957c04c ,
-        passage:0e33b633-6297-5b9d-b84f-4eecdcdcda97 .
+        passage:0e33b633-6297-5b9d-b84f-4eecdcdcda97 ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .
 
 condition:15b54373-62ae-5be7-bd0b-d62f3de372a5 a eCH-0264:Condition ;
     schema:name "Für Elektrobetäubungsanlagen und -geräte für Fische liegt der Nachweis einer technischen Abnahme im Betrieb durch eine Expertin oder einen Experten vor."@de ;
     prov:wasDerivedFrom passage:8a433791-8da5-5bef-b62f-bc57e0962efa ,
-        passage:f2398ccc-5f56-5c04-8a57-38340911a1dc .
+        passage:f2398ccc-5f56-5c04-8a57-38340911a1dc ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .
 
 condition:7022247f-b8c1-5505-843d-7a57f1a03fc4 a eCH-0264:Condition ;
     schema:name "Die Ergebnisse der Testdurchläufe zur betriebsspezifischen Einstellung der Betäubungsparameter einer Fischbetäubungsanlage sind dokumentiert und werden drei Jahre aufbewahrt."@de ;
     prov:wasDerivedFrom passage:0c50b6c1-f56d-5962-bfcb-954669b79340 ,
-        passage:f85e8b32-5561-5dea-b0bd-35bb54c27a18 .
+        passage:f85e8b32-5561-5dea-b0bd-35bb54c27a18 ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .
 
 condition:0db7d652-41f5-5eb5-a715-3090c8c81f55 a eCH-0264:Condition ;
     schema:name "In Betrieben, die Fische oder Panzerkrebse betäuben, sind die Wartung der Betäubungsgeräte und -anlagen, die Prüfung ihrer Funktionsfähigkeit und die Behebung von Mängeln dokumentiert."@de ;
     prov:wasDerivedFrom passage:8258ab9c-59a9-5f38-9e10-bd5a56a15c72 ,
-        passage:0e33b633-6297-5b9d-b84f-4eecdcdcda97 .
+        passage:0e33b633-6297-5b9d-b84f-4eecdcdcda97 ;
+    eCH-0264:concerns animalgroup:AquaticAnimals .

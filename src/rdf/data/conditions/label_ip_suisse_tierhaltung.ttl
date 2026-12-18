@@ -17,12 +17,16 @@
 @prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
 @prefix prov:            <http://www.w3.org/ns/prov#> .
 @prefix schema:          <http://schema.org/> .
+@prefix animalgroup:     <https://agriculture.ld.admin.ch/eCH-0264/1/animalgroup/> .
+@prefix activity:        <https://agriculture.ld.admin.ch/eCH-0264/1/activity/> .
+@prefix housing:         <https://agriculture.ld.admin.ch/eCH-0264/1/housing/> .
 
 condition:e4be0666-4111-541f-8f4f-5b46ed2ceb7d a eCH-0264:Condition ;
     schema:name "Werden gemäss Suisse-Bilanz netto mehr als 90 Prozent der anfallenden organischen Nährstoffe vom Betrieb weggeführt, gehen diese vollständig an Biogasanlagen, Kompostieranlagen oder Betriebe, die den ÖLN erfüllen."@de ;
     schema:description "Organische Nährstoffe sind z. B. Gülle, Mist, Kompost und vergärtes Material."@de ;
     prov:wasDerivedFrom passage:a9632fe1-3dab-544c-b8cb-d89ce5baf863 ;
-    eCH-0264:appliesTo program:867f3168-13b3-54e9-930a-43be60bdc4d6 .
+    eCH-0264:appliesTo program:867f3168-13b3-54e9-930a-43be60bdc4d6 ;
+    eCH-0264:concerns activity:FertilizerTransfer .
 
 condition:9f4975b0-5e66-50c1-889b-a276bb1bb4eb a eCH-0264:Condition ;
     schema:name "Auf dem Betrieb werden keine gentechnisch veränderten Pflanzen angebaut."@de ;
@@ -32,19 +36,22 @@ condition:9f4975b0-5e66-50c1-889b-a276bb1bb4eb a eCH-0264:Condition ;
 condition:5ffba734-5474-5e27-ac11-49343c8d56dc a eCH-0264:Condition ;
     schema:name "Auf dem Betrieb werden keine mit gentechnischen Verfahren gezüchteten Tiere gehalten."@de ;
     prov:wasDerivedFrom passage:bdd4df9a-cd04-517b-93f9-b9f1aac57e98 ;
-    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:e6e0312e-8e27-5235-a34c-83158bf7cc27 a eCH-0264:Condition ;
     schema:name "Zur Fleisch- oder Milchproduktion werden keine Klone und keine Tiere genutzt oder gehalten, die unter ihren Eltern, Grosseltern oder Urgrosseltern einen Klon haben."@de ;
     schema:description "Ausgenommen sind Tiere aus einer Besamung oder einem Embryotransfer vor dem 1. Januar 2019 und deren Nachkommen."@de ;
     prov:wasDerivedFrom passage:bdd4df9a-cd04-517b-93f9-b9f1aac57e98 ;
-    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:0575410b-fdeb-5971-b4f6-9d57821829e2 a eCH-0264:Condition ;
     schema:name "Die eingesetzten Futtermittel enthalten keine deklarationspflichtigen Anteile an gentechnisch veränderten Organismen (GVO-Anteil unter 0,9 Prozent in Einzel- und Mischfuttermitteln)."@de ;
     prov:wasDerivedFrom passage:ca0ce2e4-9180-58d6-a704-3486a1e9ef97 ,
         passage:0d84e804-2813-58b2-bcd8-83339a658767 ;
-    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:cae636ab-7a53-5016-9868-3f43c9934781 a eCH-0264:Condition ;
     schema:name "Palmöl und Palmfett werden weder als Einzelfuttermittel noch als Komponente von Mischfuttermitteln eingesetzt."@de ;
@@ -52,67 +59,92 @@ condition:cae636ab-7a53-5016-9868-3f43c9934781 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:ca0ce2e4-9180-58d6-a704-3486a1e9ef97 ,
         passage:0d84e804-2813-58b2-bcd8-83339a658767 ,
         passage:ccebb0a6-cacf-538f-bba5-234aa3d85bef ;
-    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:e1e8e850-2a89-5899-bf85-bfbaf794cf7e a eCH-0264:Condition ;
     schema:name "Eingesetztes Soja in Einzel- und Mischfuttermitteln stammt aus nachhaltigem, verantwortungsvollem Anbau nach den Kriterien des Soja Netzwerks Schweiz."@de ;
     prov:wasDerivedFrom passage:ca0ce2e4-9180-58d6-a704-3486a1e9ef97 ,
         passage:0d84e804-2813-58b2-bcd8-83339a658767 ;
-    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:92c4ac1f-30f9-5cb1-ab6a-f2c754deef54 a eCH-0264:Condition ;
     schema:name "Für zugekaufte Futtermittel und Futter-Rohkomponenten liegen Nachweise der Verkäufer mit der Bestätigung «QM» oder «QM-SF» vor (Lieferschein, Etikette oder elektronisches Dokument)."@de ;
     prov:wasDerivedFrom passage:ca0ce2e4-9180-58d6-a704-3486a1e9ef97 ;
-    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:7364eb61-40b6-592a-a1b7-8b4030965c32 a eCH-0264:Condition ;
     schema:name "Tiere der Rinder-, Schweine-, Schaf-, Ziegen- und Pferdegattung, Hausgeflügel und Kaninchen sind in der Schweiz oder im Fürstentum Liechtenstein geboren beziehungsweise geschlüpft und gehalten worden."@de ;
     schema:description "Eingeführte Tiere gelten als in der Schweiz geboren, wenn ihre überwiegende Gewichtszunahme im schweizerischen Zollgebiet erfolgte oder sie dort den überwiegenden Teil ihres Lebens verbracht haben. Beim Hausgeflügel gilt diese Gleichstellung nur für Zuchttiere."@de ;
     prov:wasDerivedFrom passage:094276b0-5d91-59e0-b240-2163e788841a ;
-    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        animalgroup:Equids ,
+        animalgroup:Goats ,
+        animalgroup:Pigs ,
+        animalgroup:Poultry ,
+        animalgroup:Rabbits ,
+        animalgroup:Sheep .
 
 condition:fcec0792-5525-58c3-b177-6a8aa5654573 a eCH-0264:Condition ;
     schema:name "Die Tiere werden ohne Unterbruch auf einem anerkannten QM-Betrieb gehalten: Kälber, Kaninchen, Mastschweine und Mastgeflügel während der gesamten Mastdauer, Kühe, Bankvieh, Schlachtschweine und Eber während mindestens 5 Monaten, Schafe und Ziegen während mindestens 3 Monaten."@de ;
     prov:wasDerivedFrom passage:839b452b-9f93-5c9b-8c69-7ecde2ed34cd ;
-    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        animalgroup:Goats ,
+        animalgroup:Pigs ,
+        animalgroup:Poultry ,
+        animalgroup:Rabbits ,
+        animalgroup:Sheep .
 
 condition:d4598d72-dbb3-5769-8907-54a987519e86 a eCH-0264:Condition ;
     schema:name "Auf Betrieben mit Schweinehaltung wird ein Besucherjournal geführt."@de ;
     prov:wasDerivedFrom passage:5aae475a-654a-5d6c-aeb7-d83df0ea9d3c ;
-    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:0a572790-dbae-5cee-a6d5-06783c4f6b8e a eCH-0264:Condition ;
     schema:name "Für die Ställe der Mastschweine, Mastkälber und des Bankviehs liegt ein Stallplan vor."@de ;
     prov:wasDerivedFrom passage:5aae475a-654a-5d6c-aeb7-d83df0ea9d3c ;
-    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        animalgroup:Pigs .
 
 condition:c5dba584-2abf-56ab-9c36-c7cb2fd1257b a eCH-0264:Condition ;
     schema:name "Angebunden gehaltene Tiere der Rindergattung erhalten an mindestens 90 Tagen während der Vegetationszeit und an mindestens 30 Tagen vom 1. November bis 30. April Auslauf auf einer Weide oder einem Laufhof."@de ;
     schema:description "Tiere der Rindergattung, die frei in Gruppen gehalten werden, sind von dieser Anforderung nicht betroffen."@de ;
     prov:wasDerivedFrom passage:849da628-7a25-5081-888f-dc56569bbd44 ;
-    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        housing:Tethered .
 
 condition:c478612f-ec83-5d08-9962-7864083af501 a eCH-0264:Condition ;
     schema:name "Kälber, die den Geburtsbetrieb vor dem 57. Lebenstag verlassen, sind auf dem Geburtsbetrieb mindestens 14 Tage vor dem Verlassen intranasal mit einem Lebendimpfstoff gegen fieberhafte Atemwegserkrankungen geimpft."@de ;
     schema:description "Ausgenommen sind Kälber für die Mutter- und Ammenkuhhaltung, die vor dem 21. Lebenstag verstellt werden, Kälber, die mit dem Muttertier, in Notfällen, auf einen Sömmerungsbetrieb oder an einen zweiten Standort desselben Betriebs verstellt werden."@de ;
     prov:wasDerivedFrom passage:849da628-7a25-5081-888f-dc56569bbd44 ;
-    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:9163e5af-be26-51ab-a264-7485cc8018f1 a eCH-0264:Condition ;
     schema:name "Kälber, die vor dem 57. Lebenstag auf den Betrieb gelangt sind, sind innerhalb von 28 Tagen nach der Einstallung ein zweites Mal gegen Atemwegserkrankungen geimpft."@de ;
     prov:wasDerivedFrom passage:849da628-7a25-5081-888f-dc56569bbd44 ;
-    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:c3fafe15-ac63-5a29-8c06-8156585921a7 a eCH-0264:Condition ;
     schema:name "Die Impfungen von Kälbern gegen Atemwegserkrankungen sind im Behandlungsjournal mit Impfdatum und Impfstoff dokumentiert."@de ;
     prov:wasDerivedFrom passage:849da628-7a25-5081-888f-dc56569bbd44 ;
-    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:46961929-aed9-5c57-97ec-63a59db33aa4 a eCH-0264:Condition ;
     schema:name "Der Perforationsanteil im Liegebereich der Schweine beträgt in vor dem 1. Oktober 2008 erbauten Ställen höchstens 5 Prozent und in später erbauten Ställen höchstens 2 Prozent."@de ;
     schema:description "Absätze innerhalb der Liegefläche sind höchstens 2 cm hoch."@de ;
     prov:wasDerivedFrom passage:488439c0-4e9d-5dad-b1c3-4c5d91e69306 ;
-    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 .
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:72e9e4ae-dc8c-59df-9f15-4ef4f5f0c1e4 a eCH-0264:Condition ;
     schema:name "Auf demselben Betrieb werden alle Tiere einer Tierkategorie nach den Labelanforderungen gehalten."@de ;
@@ -397,7 +429,8 @@ condition:25daf6e2-1801-5318-9c37-f60311cc73bc a eCH-0264:Condition ;
     schema:name "Tiere in Liegeboxen werden nur auf Liegematten gehalten, die im DLG-Fokustest BTS Rindvieh bewilligt sind."@de ;
     schema:description "Die Liegefläche ist auch bei Liegematten regelmässig und ausreichend eingestreut."@de ;
     prov:wasDerivedFrom passage:a64adddc-90e5-59ea-adff-5b733b73351b ;
-    eCH-0264:appliesTo program:d31e0560-2722-566e-8982-e541a948bc32 .
+    eCH-0264:appliesTo program:d31e0560-2722-566e-8982-e541a948bc32 ;
+    eCH-0264:concerns housing:LooseHousing .
 
 condition:b6fe5398-ee23-551f-881f-bd8e676f9951 a eCH-0264:Condition ;
     schema:name "Während der Vegetationsperiode sind die Weidemasttiere täglich mindestens 8 Stunden auf der Weide."@de ;

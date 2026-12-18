@@ -1,0 +1,706 @@
+# ==============================================================================
+# TIERKATEGORIE
+# ==============================================================================
+#
+# Animal categories of AGIS, each with its animal group (skos:broader).
+# See README.md for sources and organisation.
+
+@prefix codelist:        <https://agriculture.ld.admin.ch/eCH-0264/1/codelist/> .
+@prefix animalcategory:  <https://agriculture.ld.admin.ch/eCH-0264/1/animalcategory/> .
+@prefix animalgroup:     <https://agriculture.ld.admin.ch/eCH-0264/1/animalgroup/> .
+@prefix schema:          <http://schema.org/> .
+@prefix skos:            <http://www.w3.org/2004/02/skos/core#> .
+
+codelist:AnimalCategory a schema:CategoryCodeSet ;
+    schema:name "Tierkategorie"@de ;
+    schema:description "Tierkategorien der landwirtschaftlichen Strukturdatenerhebung, wie sie im Agrarpolitischen Informationssystem (AGIS) geführt werden."@de ;
+    schema:hasCategoryCode animalcategory:1110,
+        animalcategory:1123,
+        animalcategory:1124,
+        animalcategory:1128,
+        animalcategory:1129,
+        animalcategory:1141,
+        animalcategory:1142,
+        animalcategory:1143,
+        animalcategory:1144,
+        animalcategory:1150,
+        animalcategory:1222,
+        animalcategory:1223,
+        animalcategory:1224,
+        animalcategory:1225,
+        animalcategory:1262,
+        animalcategory:1263,
+        animalcategory:1264,
+        animalcategory:1265,
+        animalcategory:1351,
+        animalcategory:1352,
+        animalcategory:1354,
+        animalcategory:1356,
+        animalcategory:1358,
+        animalcategory:1461,
+        animalcategory:1462,
+        animalcategory:1464,
+        animalcategory:1466,
+        animalcategory:1468,
+        animalcategory:1571,
+        animalcategory:1572,
+        animalcategory:1575,
+        animalcategory:1578,
+        animalcategory:1581,
+        animalcategory:1582,
+        animalcategory:1585,
+        animalcategory:1586,
+        animalcategory:1611,
+        animalcategory:1615,
+        animalcategory:1621,
+        animalcategory:1631,
+        animalcategory:1635,
+        animalcategory:1639,
+        animalcategory:1751,
+        animalcategory:1753,
+        animalcategory:1754,
+        animalcategory:1755,
+        animalcategory:1757,
+        animalcategory:1761,
+        animalcategory:1762,
+        animalcategory:1763,
+        animalcategory:1861,
+        animalcategory:1862,
+        animalcategory:1863,
+        animalcategory:1871,
+        animalcategory:1872,
+        animalcategory:1876,
+        animalcategory:1877,
+        animalcategory:1878,
+        animalcategory:1882,
+        animalcategory:1883,
+        animalcategory:1884,
+        animalcategory:1886,
+        animalcategory:1887,
+        animalcategory:1888,
+        animalcategory:1890,
+        animalcategory:1902,
+        animalcategory:1903,
+        animalcategory:1904,
+        animalcategory:1971 .
+
+animalcategory:1110 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1110" ;
+    schema:name "Rindergattung und Wasserbüffel, Milchkühe"@de,
+        "Bovins et buffles d'Asie, vaches laitières"@fr,
+        "Specie bovina e bufali, vacche da latte"@it ;
+    schema:description "Tierkategorie 1110 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 1."@de ;
+    skos:broader animalgroup:Cattle .
+
+animalcategory:1123 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1123" ;
+    schema:name "Rindergattung und Wasserbüffel, Tiere über 730 Tage alt, weiblich"@de,
+        "Bovins et buffles d'Asie, animaux de plus de 730 jours, femelles"@fr,
+        "Specie bovina e bufali, animali oltre 730 giorni di età, sesso femminile"@it ;
+    schema:description "Tierkategorie 1123 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,6."@de ;
+    skos:broader animalgroup:Cattle .
+
+animalcategory:1124 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1124" ;
+    schema:name "Rindergattung und Wasserbüffel, Tiere über 730 Tage alt, männlich"@de,
+        "Bovins et buffles d'Asie, animaux de plus de 730 jours, mâles"@fr,
+        "Specie bovina e bufali, animali oltre 730 giorni di età, sesso maschile"@it ;
+    schema:description "Tierkategorie 1124 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,6."@de ;
+    skos:broader animalgroup:Cattle .
+
+animalcategory:1128 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1128" ;
+    schema:name "Rindergattung und Wasserbüffel, Tiere 365-730 Tage alt, weiblich"@de,
+        "Bovins et buffles d'Asie, animaux de 365-730 jours, femelles"@fr,
+        "Specie bovina e bufali, animali oltre 365 fino a 730 giorni di età, sesso femminile"@it ;
+    schema:description "Tierkategorie 1128 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,4."@de ;
+    skos:broader animalgroup:Cattle .
+
+animalcategory:1129 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1129" ;
+    schema:name "Rindergattung und Wasserbüffel, Tiere 365-730 Tage alt, männlich"@de,
+        "Bovins et buffles d'Asie, animaux de 365-730 jours, mâles"@fr,
+        "Specie bovina e bufali, animali oltre 365 fino a 730 giorni di età, sesso maschile"@it ;
+    schema:description "Tierkategorie 1129 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,4."@de ;
+    skos:broader animalgroup:Cattle .
+
+animalcategory:1141 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1141" ;
+    schema:name "Rindergattung und Wasserbüffel, Tiere 160-365 Tage alt, weiblich"@de,
+        "Bovins et buffles d'Asie, animaux de 160-365 jours, femelles"@fr,
+        "Specie bovina e bufali, animali oltre 160 fino a 365 giorni di età, sesso femminile"@it ;
+    schema:description "Tierkategorie 1141 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,33."@de ;
+    skos:broader animalgroup:Cattle .
+
+animalcategory:1142 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1142" ;
+    schema:name "Rindergattung und Wasserbüffel, Tiere bis 160 Tage alt, weiblich"@de,
+        "Bovins et buffles d'Asie, animaux jusqu'à 160 jours, femelles"@fr,
+        "Specie bovina e bufali, animali fino a 160 giorni di età, sesso femminile"@it ;
+    schema:description "Tierkategorie 1142 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,13."@de ;
+    skos:broader animalgroup:Cattle .
+
+animalcategory:1143 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1143" ;
+    schema:name "Rindergattung und Wasserbüffel, Tiere 160-365 Tage alt, männlich"@de,
+        "Bovins et buffles d'Asie, animaux de 160-365 jours, mâles"@fr,
+        "Specie bovina e bufali, animali oltre 160 fino a 365 giorni di età, sesso maschile"@it ;
+    schema:description "Tierkategorie 1143 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,33."@de ;
+    skos:broader animalgroup:Cattle .
+
+animalcategory:1144 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1144" ;
+    schema:name "Rindergattung und Wasserbüffel, Tiere bis 160 Tage alt, männlich"@de,
+        "Bovins et buffles d'Asie, animaux jusqu'à 160 jours, mâles"@fr,
+        "Specie bovina e bufali, animali fino a 160 giorni di età, sesso maschile"@it ;
+    schema:description "Tierkategorie 1144 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,13."@de ;
+    skos:broader animalgroup:Cattle .
+
+animalcategory:1150 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1150" ;
+    schema:name "Rindergattung und Wasserbüffel, Andere Kühe"@de,
+        "Bovins et buffles d'Asie, autres vaches"@fr,
+        "Specie bovina e bufali, altre vacche"@it ;
+    schema:description "Tierkategorie 1150 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 1."@de ;
+    skos:broader animalgroup:Cattle .
+
+animalcategory:1222 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1222" ;
+    schema:name "Pferdegattung: weibliche und kastrierte männliche Tiere, über 900 Tage alt, Widerristhöhe ab 148 cm"@de,
+        "Équidés : animaux femelles et mâles castrés, âgés de plus de 900 jours, hauteur au garrot supérieure à 148 cm"@fr,
+        "Animali della specie equina: animali di sesso femminile e di sesso maschile castrati, di età superiore a 900 giorni, altezza al garrese superiore a 148 cm"@it ;
+    schema:description "Tierkategorie 1222 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,7."@de ;
+    skos:broader animalgroup:Equids .
+
+animalcategory:1223 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1223" ;
+    schema:name "Pferdegattung: Hengste über 900 Tage alt, Widerristhöhe ab 148 cm"@de,
+        "Équidés : étalons âgés de plus de 900 jours, hauteur au garrot supérieure à 148 cm"@fr,
+        "Animali della specie equina: stalloni, di età superiore a 900 giorni, altezza al garrese superiore a 148 cm"@it ;
+    schema:description "Tierkategorie 1223 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,7."@de ;
+    skos:broader animalgroup:Equids .
+
+animalcategory:1224 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1224" ;
+    schema:name "Pferdegattung: Jungtiere über 180 Tage bis 900 Tage alt, Widerristhöhe ab 148 cm"@de,
+        "Équidés : jeunes animaux âgés de plus de 180 jours et de moins de 900 jours, hauteur au garrot supérieure à 148 cm"@fr,
+        "Animali della specie equina: animali giovani, di età compresa tra 180 e 900 giorni, altezza al garrese superiore a 148 cm"@it ;
+    schema:description "Tierkategorie 1224 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,5."@de ;
+    skos:broader animalgroup:Equids .
+
+animalcategory:1225 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1225" ;
+    schema:name "Pferdegattung: Fohlen bis 180 Tage alt, Widerristhöhe ab 148 cm"@de,
+        "Équidés : poulains âgés de moins de 180 jours, hauteur au garrot supérieure à 148 cm"@fr,
+        "Animali della specie equina: puledri, di età inferiore a 180 giorni, altezza al garrese superiore a 148 cm"@it ;
+    schema:description "Tierkategorie 1225 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,3."@de ;
+    skos:broader animalgroup:Equids .
+
+animalcategory:1262 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1262" ;
+    schema:name "Pferdegattung: weibliche und kastrierte männliche Tiere, über 900 Tage alt, Widerristhöhe bis 148 cm"@de,
+        "Équidés : animaux femelles et mâles castrés, âgés de plus de 900 jours, hauteur au garrot inférieure à 148 cm"@fr,
+        "Animali della specie equina: animali di sesso femminile e di sesso maschile castrati, di età superiore a 900 giorni, altezza al garrese inferiore a 148 cm"@it ;
+    schema:description "Tierkategorie 1262 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,35."@de ;
+    skos:broader animalgroup:Equids .
+
+animalcategory:1263 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1263" ;
+    schema:name "Pferdegattung: Hengste über 900 Tage alt, Widerristhöhe bis 148 cm"@de,
+        "Équidés : étalons âgés de plus de 900 jours, hauteur au garrot inférieure à 148 cm"@fr,
+        "Animali della specie equina: stalloni, di età superiore a 900 giorni, altezza al garrese inferiore a 148 cm"@it ;
+    schema:description "Tierkategorie 1263 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,35."@de ;
+    skos:broader animalgroup:Equids .
+
+animalcategory:1264 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1264" ;
+    schema:name "Pferdegattung: Jungtiere über 180 Tage bis 900 Tage alt, Widerristhöhe bis 148 cm"@de,
+        "Équidés : jeunes animaux âgés de plus de 180 jours et de moins de 900 jours, hauteur au garrot inférieure à 148 cm"@fr,
+        "Animali della specie equina: animali giovani, di età compresa tra 180 e 900 giorni, altezza al garrese inferiore a 148 cm"@it ;
+    schema:description "Tierkategorie 1264 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,25."@de ;
+    skos:broader animalgroup:Equids .
+
+animalcategory:1265 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1265" ;
+    schema:name "Pferdegattung: Fohlen bis 180 Tage alt, Widerristhöhe bis 148 cm"@de,
+        "Équidés : poulains âgés de moins de 180 jours, hauteur au garrot inférieure à 148 cm"@fr,
+        "Animali della specie equina: puledri, di età inferiore a 180 giorni, altezza al garrese inferiore a 148 cm"@it ;
+    schema:description "Tierkategorie 1265 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,15."@de ;
+    skos:broader animalgroup:Equids .
+
+animalcategory:1351 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1351" ;
+    schema:name "Milchschafe"@de,
+        "Brebis laitières"@fr,
+        "Pecore lattifere"@it ;
+    schema:description "Tierkategorie 1351 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,25."@de ;
+    skos:broader animalgroup:Sheep .
+
+animalcategory:1352 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1352" ;
+    schema:name "Andere Schafe über 365 Tage alt, weiblich"@de,
+        "Autres moutons de plus de 365 jours, femelles"@fr,
+        "Altri ovini oltre 365 giorni di età, femmine"@it ;
+    schema:description "Tierkategorie 1352 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,17."@de ;
+    skos:broader animalgroup:Sheep .
+
+animalcategory:1354 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1354" ;
+    schema:name "Andere Schafe über 365 Tage alt, männlich"@de,
+        "Autres moutons de plus de 365 jours, mâles"@fr,
+        "Altri ovini oltre 365 giorni di età, maschi"@it ;
+    schema:description "Tierkategorie 1354 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,17."@de ;
+    skos:broader animalgroup:Sheep .
+
+animalcategory:1356 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1356" ;
+    schema:name "Jungschafe über 180 bis 365 Tage alt"@de,
+        "Jeunes moutons de plus de 180 à 365 jours"@fr,
+        "Ovini giovani oltre 180 fino a 365 giorni di età"@it ;
+    schema:description "Tierkategorie 1356 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,06."@de ;
+    skos:broader animalgroup:Sheep .
+
+animalcategory:1358 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1358" ;
+    schema:name "Lämmer bis 180 Tage alt"@de,
+        "Agneaux jusqu'à 180 jours"@fr,
+        "Agnelli fino a 180 giorni di età"@it ;
+    schema:description "Tierkategorie 1358 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,03."@de ;
+    skos:broader animalgroup:Sheep .
+
+animalcategory:1461 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1461" ;
+    schema:name "Milchziegen"@de,
+        "Chèvres laitières"@fr,
+        "Capre lattifere"@it ;
+    schema:description "Tierkategorie 1461 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,2."@de ;
+    skos:broader animalgroup:Goats .
+
+animalcategory:1462 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1462" ;
+    schema:name "Andere Ziegen über 365 Tage alt, weiblich"@de,
+        "Autres chèvres de plus de 365 jours, femelles"@fr,
+        "Altri caprini oltre 365 giorni di età, femmine"@it ;
+    schema:description "Tierkategorie 1462 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,17."@de ;
+    skos:broader animalgroup:Goats .
+
+animalcategory:1464 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1464" ;
+    schema:name "Andere Ziegen über 365 Tage alt, männlich"@de,
+        "Autres chèvres de plus de 365 jours, mâles"@fr,
+        "Altri caprini oltre 365 giorni di età, maschi"@it ;
+    schema:description "Tierkategorie 1464 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,17."@de ;
+    skos:broader animalgroup:Goats .
+
+animalcategory:1466 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1466" ;
+    schema:name "Jungziegen über 180 Tage bis 365 Tage alt"@de,
+        "Chevreaux de plus de 180 à 365 jours"@fr,
+        "Caprini giovani oltre 180 fino a 365 giorni di età"@it ;
+    schema:description "Tierkategorie 1466 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,06."@de ;
+    skos:broader animalgroup:Goats .
+
+animalcategory:1468 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1468" ;
+    schema:name "Zicklein bis 180 Tage alt"@de,
+        "Cabris jusqu’à 180 jours"@fr,
+        "Capretti fino a 180 giorni di età"@it ;
+    schema:description "Tierkategorie 1468 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,03."@de ;
+    skos:broader animalgroup:Goats .
+
+animalcategory:1571 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1571" ;
+    schema:name "Bisons über 900 Tage alt"@de,
+        "Bisons âgés de plus de 900 jours"@fr,
+        "Bisonti di età superiore a 900 giorni"@it ;
+    schema:description "Tierkategorie 1571 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 1."@de ;
+    skos:broader animalgroup:FarmedGame .
+
+animalcategory:1572 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1572" ;
+    schema:name "Bisons unter 900 Tage alt"@de,
+        "Bisons âgés de moins de 900 jours"@fr,
+        "Bisonti di età inferiore a 900 giorni"@it ;
+    schema:description "Tierkategorie 1572 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,4."@de ;
+    skos:broader animalgroup:FarmedGame .
+
+animalcategory:1575 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1575" ;
+    schema:name "Damhirsche jeden Alters"@de,
+        "Daims de tout âge"@fr,
+        "Daini di ogni età"@it ;
+    schema:description "Tierkategorie 1575 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,1."@de ;
+    skos:broader animalgroup:FarmedGame .
+
+animalcategory:1578 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1578" ;
+    schema:name "Rothirsche jeden Alters"@de,
+        "Cerfs rouges de tout âge"@fr,
+        "Cervi di ogni età"@it ;
+    schema:description "Tierkategorie 1578 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,2."@de ;
+    skos:broader animalgroup:FarmedGame .
+
+animalcategory:1581 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1581" ;
+    schema:name "Lamas über 2-jährig"@de,
+        "Lamas de plus de deux ans"@fr,
+        "Lama di oltre 2 anni"@it ;
+    schema:description "Tierkategorie 1581 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,17."@de ;
+    skos:broader animalgroup:Camelids .
+
+animalcategory:1582 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1582" ;
+    schema:name "Lamas unter 2-jährig"@de,
+        "Lamas de moins de deux ans"@fr,
+        "Lama fino a 2 anni"@it ;
+    schema:description "Tierkategorie 1582 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,11."@de ;
+    skos:broader animalgroup:Camelids .
+
+animalcategory:1585 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1585" ;
+    schema:name "Alpakas über 2-jährig"@de,
+        "Alpagas de plus de deux ans"@fr,
+        "Alpaca di oltre 2 anni"@it ;
+    schema:description "Tierkategorie 1585 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,11."@de ;
+    skos:broader animalgroup:Camelids .
+
+animalcategory:1586 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1586" ;
+    schema:name "Alpakas unter 2-jährig"@de,
+        "Alpagas de moins de deux ans"@fr,
+        "Alpaca fino a 2 anni"@it ;
+    schema:description "Tierkategorie 1586 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,07."@de ;
+    skos:broader animalgroup:Camelids .
+
+animalcategory:1611 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1611" ;
+    schema:name "Säugende Zuchtsauen"@de,
+        "Truies allaitantes"@fr,
+        "Scrofe riproduttrici in lattazione"@it ;
+    schema:description "Tierkategorie 1611 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,55."@de ;
+    skos:broader animalgroup:Pigs .
+
+animalcategory:1615 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1615" ;
+    schema:name "Nicht säugende Zuchtsauen über 6 Monate alt (ca. 3 Umtriebe pro Platz)"@de,
+        "Truies non allaitantes de plus de 6 mois (env. 3 rotations par place)"@fr,
+        "Scrofe riproduttrici, non in lattazione, di oltre 6 mesi (ca. 3 cicli per posta)"@it ;
+    schema:description "Tierkategorie 1615 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,26."@de ;
+    skos:broader animalgroup:Pigs .
+
+animalcategory:1621 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1621" ;
+    schema:name "Zuchteber"@de,
+        "Verrats d'élevage"@fr,
+        "Verri riproduttori"@it ;
+    schema:description "Tierkategorie 1621 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,25."@de ;
+    skos:broader animalgroup:Pigs .
+
+animalcategory:1631 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1631" ;
+    schema:name "Abgesetzte Ferkel"@de,
+        "Porcelets sevrés"@fr,
+        "Suinetti svezzati"@it ;
+    schema:description "Tierkategorie 1631 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,06."@de ;
+    skos:broader animalgroup:Pigs .
+
+animalcategory:1635 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1635" ;
+    schema:name "Saugferkel (im Faktor der Mutter eingerechnet)"@de,
+        "Porcelets allaités (inclus dans le coefficient des truies)"@fr,
+        "Lattonzoli (compresi nel coefficiente della madre)"@it ;
+    schema:description "Tierkategorie 1635 der landwirtschaftlichen Strukturdatenerhebung (AGIS). Ohne GVE-Faktor."@de ;
+    skos:broader animalgroup:Pigs .
+
+animalcategory:1639 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1639" ;
+    schema:name "Remonten und Mastschweine (ca. 3 Umtriebe pro Platz)"@de,
+        "Porcs de renouvellement et porcs à l'engrais (env. 3 rotations par place)"@fr,
+        "Rimonte e suini da ingrasso (ca. 3 cicli per posta)"@it ;
+    schema:description "Tierkategorie 1639 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,17."@de ;
+    skos:broader animalgroup:Pigs .
+
+animalcategory:1751 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1751" ;
+    schema:name "Zuchthennen und Zuchthähne (Bruteierproduktion für Mastlinien)"@de,
+        "Poules et coqs d'élevage (production d'oeufs à couver, souches engraissement)"@fr,
+        "Galline e galli da allevamento (produzione di uova da cova per razze da allevamento)"@it ;
+    schema:description "Tierkategorie 1751 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,01."@de ;
+    skos:broader animalgroup:Poultry .
+
+animalcategory:1753 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1753" ;
+    schema:name "Legehennen"@de,
+        "Poules pondeuses"@fr,
+        "Galline ovaiole"@it ;
+    schema:description "Tierkategorie 1753 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,01."@de ;
+    skos:broader animalgroup:Poultry .
+
+animalcategory:1754 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1754" ;
+    schema:name "Zuchthennen und Zuchthähne (Bruteierproduktion für Legelinien)"@de,
+        "Poules et coqs d'élevage (production d'oeufs à couver, souches ponte)"@fr,
+        "Galline e galli da allevamento (produzione di uova da cova per razze da ovaiole)"@it ;
+    schema:description "Tierkategorie 1754 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,01."@de ;
+    skos:broader animalgroup:Poultry .
+
+animalcategory:1755 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1755" ;
+    schema:name "Junghennen, Junghähne und Küken (ohne Mastpoulets)"@de,
+        "Jeunes poules, jeunes coqs et poussins (sans les poulets de chair)"@fr,
+        "Pulcini, galletti e pollastrelle (senza polli da ingrasso)"@it ;
+    schema:description "Tierkategorie 1755 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,004."@de ;
+    skos:broader animalgroup:Poultry .
+
+animalcategory:1757 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1757" ;
+    schema:name "Mastpoulets jeden Alters"@de,
+        "Poulets de chair de tout âge"@fr,
+        "Polli da ingrasso di ogni età"@it ;
+    schema:description "Tierkategorie 1757 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,004."@de ;
+    skos:broader animalgroup:Poultry .
+
+animalcategory:1761 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1761" ;
+    schema:name "Truten jeden Alters (ca. 3 Umtriebe pro Platz)"@de,
+        "Dindes de tout âge (env. 3 rotations par place)"@fr,
+        "Tacchini di ogni età (ca. 3 cicli per posta)"@it ;
+    schema:description "Tierkategorie 1761 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,015."@de ;
+    skos:broader animalgroup:Poultry .
+
+animalcategory:1762 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1762" ;
+    schema:name "Trutenvormast (ca. 6 Umtriebe pro Jahr)"@de,
+        "Dindes pour le préengraissement (env. 6 rotations par année)"@fr,
+        "Ingrasso preparatorio di tacchini (ca. 6 cicli l'anno)"@it ;
+    schema:description "Tierkategorie 1762 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,005."@de ;
+    skos:broader animalgroup:Poultry .
+
+animalcategory:1763 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1763" ;
+    schema:name "Trutenausmast"@de,
+        "Dindes pour l'engraissement complet"@fr,
+        "Ingrasso di tacchini"@it ;
+    schema:description "Tierkategorie 1763 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,028."@de ;
+    skos:broader animalgroup:Poultry .
+
+animalcategory:1861 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1861" ;
+    schema:name "Kaninchen, Produzierende Zibben"@de,
+        "Lapins, lapines reproductrices"@fr,
+        "Conigli, coniglie da riproduzione"@it ;
+    schema:description "Tierkategorie 1861 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,034."@de ;
+    skos:broader animalgroup:Rabbits .
+
+animalcategory:1862 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1862" ;
+    schema:name "Jungtiere (Mast bzw. Aufzucht), Alter: ca. 35 bis 120 Tage (5 Umtriebe pro Platz und Jahr)"@de,
+        "Jeunes animaux (engraissement ou renouvellement), âge: de 35 à 120 jours (5 rotations par place et par année)"@fr,
+        "Animali giovani (ingrasso o allevamento), di età compresa tra circa 35 a 120 giorni (5 cicli per posta e anno)"@it ;
+    schema:description "Tierkategorie 1862 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,011."@de ;
+    skos:broader animalgroup:Rabbits .
+
+animalcategory:1863 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1863" ;
+    schema:name "Andere Kaninchen"@de,
+        "Autres lapins"@fr,
+        "Altri conigli"@it ;
+    schema:description "Tierkategorie 1863 der landwirtschaftlichen Strukturdatenerhebung (AGIS). Ohne GVE-Faktor."@de ;
+    skos:broader animalgroup:Rabbits .
+
+animalcategory:1871 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1871" ;
+    schema:name "Enten (ohne Zierenten)"@de,
+        "Canards (sans les canards d'ornement)"@fr,
+        "Anitre (escl. le razze ornamentali)"@it ;
+    schema:description "Tierkategorie 1871 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,008."@de ;
+    skos:broader animalgroup:Poultry .
+
+animalcategory:1872 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1872" ;
+    schema:name "Gänse"@de,
+        "Oies"@fr,
+        "Oche"@it ;
+    schema:description "Tierkategorie 1872 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,012."@de ;
+    skos:broader animalgroup:Poultry .
+
+animalcategory:1876 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1876" ;
+    schema:name "Wachteln"@de,
+        "Cailles"@fr,
+        "Quaglie"@it ;
+    schema:description "Tierkategorie 1876 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,004."@de ;
+    skos:broader animalgroup:Poultry .
+
+animalcategory:1877 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1877" ;
+    schema:name "Strausse bis 13 Monate"@de,
+        "Autruches jusqu'à 13 mois"@fr,
+        "Struzzi fino a 13 mesi"@it ;
+    schema:description "Tierkategorie 1877 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,14."@de ;
+    skos:broader animalgroup:Poultry .
+
+animalcategory:1878 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1878" ;
+    schema:name "Strausse älter als 13 Monate"@de,
+        "Autruches de plus de 13 mois"@fr,
+        "Struzzi di oltre 13 mesi"@it ;
+    schema:description "Tierkategorie 1878 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,26."@de ;
+    skos:broader animalgroup:Poultry .
+
+animalcategory:1882 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1882" ;
+    schema:name "Bienenstände / Bienenvölker"@de,
+        "ruchers / colonies d’abeilles"@fr,
+        "apiari / colonie"@it ;
+    schema:description "Tierkategorie 1882 der landwirtschaftlichen Strukturdatenerhebung (AGIS). Ohne GVE-Faktor."@de ;
+    skos:broader animalgroup:Bees .
+
+animalcategory:1883 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1883" ;
+    schema:name "Hundezucht"@de,
+        "Elevage de chiens"@fr,
+        "Allevamento di cani"@it ;
+    schema:description "Tierkategorie 1883 der landwirtschaftlichen Strukturdatenerhebung (AGIS). Ohne GVE-Faktor."@de ;
+    skos:broader animalgroup:Pets .
+
+animalcategory:1884 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1884" ;
+    schema:name "Pelztiere aller Art (Nerz)"@de,
+        "Animaux à fourrure de toute espèce (vison)"@fr,
+        "Animali da pelliccia di tutte le specie (visoni)"@it ;
+    schema:description "Tierkategorie 1884 der landwirtschaftlichen Strukturdatenerhebung (AGIS). Ohne GVE-Faktor."@de ;
+    skos:broader animalgroup:OtherAnimals .
+
+animalcategory:1886 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1886" ;
+    schema:name "Übrige Nutztiere"@de,
+        "Autres animaux de rente"@fr,
+        "Altri animali da reddito"@it ;
+    schema:description "Tierkategorie 1886 der landwirtschaftlichen Strukturdatenerhebung (AGIS). Ohne GVE-Faktor."@de ;
+    skos:broader animalgroup:OtherAnimals .
+
+animalcategory:1887 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1887" ;
+    schema:name "Perlhühner"@de,
+        "Pintades"@fr,
+        "Fraone"@it ;
+    schema:description "Tierkategorie 1887 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,004."@de ;
+    skos:broader animalgroup:Poultry .
+
+animalcategory:1888 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1888" ;
+    schema:name "Emus"@de,
+        "Emeus"@fr,
+        "Emù"@it ;
+    schema:description "Tierkategorie 1888 der landwirtschaftlichen Strukturdatenerhebung (AGIS). GVE-Faktor 0,14."@de ;
+    skos:broader animalgroup:Poultry .
+
+animalcategory:1890 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1890" ;
+    schema:name "Übriges Geflügel (Rebhühner, Pfauen, Fasane, usw.)"@de,
+        "Autres volailles (perdrix, paons, faisans, etc.)"@fr,
+        "Altro pollame (pernici, pavoni, fagiani, ecc.)"@it ;
+    schema:description "Tierkategorie 1890 der landwirtschaftlichen Strukturdatenerhebung (AGIS). Ohne GVE-Faktor."@de ;
+    skos:broader animalgroup:Poultry .
+
+animalcategory:1902 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1902" ;
+    schema:name "Wollschweine"@de,
+        "Porcs laineux"@fr,
+        "Maiali lanosi"@it ;
+    schema:description "Tierkategorie 1902 der landwirtschaftlichen Strukturdatenerhebung (AGIS). Ohne GVE-Faktor."@de ;
+    skos:broader animalgroup:Pigs .
+
+animalcategory:1903 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1903" ;
+    schema:name "Mini-Pigs"@de,
+        "Mini-Pigs (cochons nains)"@fr,
+        "Minipig"@it ;
+    schema:description "Tierkategorie 1903 der landwirtschaftlichen Strukturdatenerhebung (AGIS). Ohne GVE-Faktor."@de ;
+    skos:broader animalgroup:Pigs .
+
+animalcategory:1904 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1904" ;
+    schema:name "Zierenten"@de,
+        "Canards d'ornement"@fr,
+        "Anatre ornamentali"@it ;
+    schema:description "Tierkategorie 1904 der landwirtschaftlichen Strukturdatenerhebung (AGIS). Ohne GVE-Faktor."@de ;
+    skos:broader animalgroup:Poultry .
+
+animalcategory:1971 a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalCategory ;
+    schema:codeValue "1971" ;
+    schema:name "Andere Tiere"@de,
+        "Autres animaux"@fr,
+        "Altri animali"@it ;
+    schema:description "Tierkategorie 1971 der landwirtschaftlichen Strukturdatenerhebung (AGIS). Ohne GVE-Faktor."@de ;
+    skos:broader animalgroup:OtherAnimals .
