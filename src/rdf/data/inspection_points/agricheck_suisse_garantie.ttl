@@ -119,20 +119,6 @@ inspectionpoint:ba174488-ca64-582e-a872-7b67aa0ed79e a eCH-0264:InspectionPoint 
     eCH-0264:checks condition:32fb8c4f-2d78-5918-9cbc-85aca26feb73 ,
         condition:310ac50f-6e0a-5d8b-8f21-3f327ace5097 .
 
-inspectionpoint:e7a36828-7e6a-5741-880e-b57c0f61c656 a eCH-0264:InspectionPoint ;
-    schema:name "Sektorielle Erfüllung"@de,
-        "Rempli pour tout le secteur"@fr ;
-    schema:description "Alle Hennen auf dem Betrieb erfüllen die Suisse Garantie Bedingungen"@de,
-        "Toutes les poules de l’exploitation remplissent les exigences Suisse Garantie"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "B3A2CF324826FC66839483546480AB06"
-    ] ;
-    schema:position 6 ;
-    schema:isPartOf checklist:01f03dec-8c2e-55d2-907c-e38231af806b ;
-    eCH-0264:checks condition:4829e69a-a800-5474-a56a-302ea745113d .
-
 checklist:ee67c734-a7df-5df1-a0a3-360d1e537e91 a eCH-0264:Checklist ;
     schema:name "Gemüse, Kartoffel, Obst"@de,
         "Légumes, pommes de terre, fruits"@fr,
@@ -1039,16 +1025,22 @@ inspectionpoint:9c4d323f-7e13-5473-8f50-7c0d13892767 a eCH-0264:InspectionPoint 
 inspectionpoint:5590c1c8-6e27-5479-8aa0-77b18123b641 a eCH-0264:InspectionPoint ;
     schema:name "Sektorielle Erfüllung"@de,
         "Rempli pour le secteur entier"@fr ;
-    schema:description "Pro Sektor erfüllen alle Kulturen die Richtlinien von Suisse Garantie"@de,
-        "Toutes les cultures, par secteur de production doivent remplir les directives Suisse Garantie"@fr ;
+    schema:description "Pro Sektor erfüllen alle Kulturen die Richtlinien von Suisse Garantie\n\nAlle Hennen auf dem Betrieb erfüllen die Suisse Garantie Bedingungen"@de,
+        "Toutes les cultures, par secteur de production doivent remplir les directives Suisse Garantie\n\nToutes les poules de l’exploitation remplissent les exigences Suisse Garantie"@fr ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
         schema:value "B3A2CF324826FC66839483546480AA13"
+    ], [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "B3A2CF324826FC66839483546480AB06"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:e7bd6f4c-5805-5d3e-b78d-747774603aef ;
-    eCH-0264:checks condition:31b25d46-32f9-5f47-9154-9acc9875cd9f .
+    schema:isPartOf checklist:e7bd6f4c-5805-5d3e-b78d-747774603aef ,
+        checklist:01f03dec-8c2e-55d2-907c-e38231af806b ;
+    eCH-0264:checks condition:31b25d46-32f9-5f47-9154-9acc9875cd9f ,
+        condition:4829e69a-a800-5474-a56a-302ea745113d .
 
 inspectionpoint:23f3bdb0-ac96-5750-820d-c9c8bee10411 a eCH-0264:InspectionPoint ;
     schema:name "Sortenliste swiss granum"@de,

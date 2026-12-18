@@ -32,6 +32,12 @@ checklist:39ce49fe-b015-5137-ac7d-d98e92fd1fe0 a eCH-0264:Checklist ;
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
         schema:value "84EA1092A8794BB0AFD2B7A486619C7G"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "DE7B7C6AAFE204AD38F83F21F72A9C2C" ;
+        schema:name "006"
     ] ;
     schema:position 24 ;
     schema:publisher organization:44bc823f-d365-5659-84b8-50ecdd093924 ;
@@ -250,25 +256,6 @@ inspectionpoint:e4be986e-dabd-5837-96f9-a03d7806b94e a eCH-0264:InspectionPoint 
     schema:position 2 ;
     schema:isPartOf checklist:39ce49fe-b015-5137-ac7d-d98e92fd1fe0 ;
     eCH-0264:checks condition:1780a6bf-8549-57f8-a15d-1b73e58b2a14 .
-
-inspectionpoint:137ee0c3-6767-57e3-8a63-56739499a665 a eCH-0264:InspectionPoint ;
-    schema:name "Einhaltung der gesetzlichen Anforderungen"@de,
-        "Conformité aux exigences légales"@fr,
-        "Disposizioni della legislazione in vigore"@it ;
-    schema:description "Keine Hinweise auf Nichteinhaltung der gesetzlichen Anforderungen"@de,
-        "Pas d'indications de non-conformité aux exigences légales"@fr,
-        "Nessun segno di infrazione alle disposizioni della legislazione in vigore"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "006"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "DE7B7C6AAFE204AD38F83F21F72A9C2C"
-    ] ;
-    schema:position 6 ;
-    schema:isPartOf checklist:39ce49fe-b015-5137-ac7d-d98e92fd1fe0 .
 
 inspectionpoint:853f25d9-bf67-5d88-b923-f38822588ad9 a eCH-0264:InspectionPoint ;
     schema:name "Einstreu, Sauberkeit"@de,

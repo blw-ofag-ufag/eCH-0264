@@ -74,25 +74,21 @@ checklist:2d4308c3-5d67-5850-b1fc-8e566a69223a a eCH-0264:Checklist ;
         schema:propertyID "Agricheck key" ;
         schema:value "B73973D0C143AEF8E07CF50AF50A108A" ;
         schema:name "2"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "08395F364B49FC2CBC7FFA93A42BB8F7" ;
+        schema:name "10"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "5CA4A58A33885575BC2169D3A1841D03" ;
+        schema:name "3"
     ] ;
     schema:position 1 ;
     schema:isPartOf checklist:5746b3b6-e735-51bc-b14f-55e9ea0bf63c .
-
-inspectionpoint:2604649c-0389-5afa-b728-cea028830ec2 a eCH-0264:InspectionPoint ;
-    schema:name "Der Betrieb verfügt über das 'Leitbild SwissGAP' und beachtet die darin aufgeführten Punkte."@de,
-        "L’exploitation utilise les 'Lignes directrices SwissGAP' et respecte les points énumérés."@fr,
-        "L'azienda dispone delle 'Linee guida SwissGAP' e rispetta i punti in esse elencati."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "3"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "5CA4A58A33885575BC2169D3A1841D03"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:2d4308c3-5d67-5850-b1fc-8e566a69223a .
 
 inspectionpoint:0976c0ae-bee0-5ec4-9a90-983dfaf4328c a eCH-0264:InspectionPoint ;
     schema:name "Die Anforderungen an den Betriebszweig Obst- und Beerenbau, den Betriebszweig Gemüsebau, bzw. Kartoffelbau müssen im einzelnen Betriebszweig bei ALLEN Kulturen (auch im geschützten Anbau und bei Kulturen zur Direktvermarktung) eingehalten werden. Ausnahme: Flächen zur Selbstversorgung (z.B. Hausgärten)."@de,
@@ -162,22 +158,6 @@ inspectionpoint:cc5e855a-a2c3-57c1-9d2d-3deb3d8699f9 a eCH-0264:InspectionPoint 
     schema:position 7 ;
     schema:isPartOf checklist:2d4308c3-5d67-5850-b1fc-8e566a69223a ;
     eCH-0264:checks condition:db08c410-2542-5073-a42d-28e2092c6694 .
-
-inspectionpoint:a5268ef4-39c1-5bb1-9051-f69ee17638a4 a eCH-0264:InspectionPoint ;
-    schema:name "Die für die Einhaltung der SwissGAP Anforderungen verlangten Dokumente entsprechen der aktuellen Version (Risikoanalysen, Verfahren, Formulare, etc.), sind eindeutig identifizierbar (Bezeichnung, Version) und sind den relevanten Mitarbeitern zugänglich."@de,
-        "Les documents exigés pour le respect des exigences SwissGAP correspondent à la version actuelle (analyses des risques, procédures, formulaires, etc.), sont clairement identifiables (désignation, version) et sont accessibles aux collaborateurs concernés."@fr,
-        "I documenti richiesti per il rispetto dei requisiti SwissGAP (analisi dei rischi, procedure, formulari, ecc.) corrispondono alla versione attuale, sono chiaramente identificabili (titolo, versione) e accessibili ai collaboratori rilevanti."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "10"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "08395F364B49FC2CBC7FFA93A42BB8F7"
-    ] ;
-    schema:position 8 ;
-    schema:isPartOf checklist:2d4308c3-5d67-5850-b1fc-8e566a69223a .
 
 inspectionpoint:aa461e6e-63c8-5759-906f-794f7f3bc279 a eCH-0264:InspectionPoint ;
     schema:name "Jeder Betrieb nimmt jährlich eine Selbstkontrolle vor. Die datierten Checklisten liegen vor. Die mit 'Nein' beantworteten Punkte werden in der Checkliste kommentiert. Die mit 'nicht anwendbar (N/A)' beantworteten Punkte müssen nur dann kommentiert werden, wenn der Grund dafür nicht offensichtlich ist."@de,
@@ -621,6 +601,12 @@ checklist:e8f6af5d-a3b8-5e14-83e3-d1b31f61ee61 a eCH-0264:Checklist ;
         schema:propertyID "Agricheck key" ;
         schema:value "F4144271BA2DB85E643222B2429F687F" ;
         schema:name "38"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "3A07FFAC0F7E239CC0050CDFF9EA5A1F" ;
+        schema:name "41"
     ] ;
     schema:position 3 ;
     schema:isPartOf checklist:5746b3b6-e735-51bc-b14f-55e9ea0bf63c .
@@ -659,22 +645,6 @@ inspectionpoint:7619bb22-bcfc-559d-a47d-e13112e4391d a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:e8f6af5d-a3b8-5e14-83e3-d1b31f61ee61 ;
     eCH-0264:checks condition:16ef95d6-019b-5004-b5cd-6bb52ecf1e13 ,
         condition:fb552f3a-6ba9-5aad-a856-640230012d94 .
-
-inspectionpoint:76af0383-2857-5871-8a89-b0c6c3d30ca1 a eCH-0264:InspectionPoint ;
-    schema:name "Für alle Parzellen ist die Bodenart festgehalten."@de,
-        "Le type de sol est déterminé pour toutes les parcelles."@fr,
-        "Per tutte le parcelle è registrato il tipo di suolo."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "41"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "3A07FFAC0F7E239CC0050CDFF9EA5A1F"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:e8f6af5d-a3b8-5e14-83e3-d1b31f61ee61 .
 
 inspectionpoint:7020dd2b-bdac-507b-bc4b-58bde1f03cf1 a eCH-0264:InspectionPoint ;
     schema:name "Bei einjährigen Freilandkulturen gibt es eine Fruchtfolge."@de,
@@ -1039,6 +1009,12 @@ checklist:a5f2f7b4-cdff-5f3e-9d8b-b46898666dbc a eCH-0264:Checklist ;
         schema:propertyID "Agricheck key" ;
         schema:value "F9C266EF4D1C11E223171B389844E50B" ;
         schema:name "70"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "736F77D01ADA9127DCEFDEC785980E32" ;
+        schema:name "73"
     ] ;
     schema:position 6 ;
     schema:isPartOf checklist:5746b3b6-e735-51bc-b14f-55e9ea0bf63c .
@@ -1077,22 +1053,6 @@ inspectionpoint:8b7175cb-3a75-56f9-b5cf-2b9614bdc3ae a eCH-0264:InspectionPoint 
     schema:position 2 ;
     schema:isPartOf checklist:a5f2f7b4-cdff-5f3e-9d8b-b46898666dbc ;
     eCH-0264:checks condition:9033fce4-e906-5fd9-b58c-bc9bb69d478e .
-
-inspectionpoint:c399d765-9b0a-5284-b06e-4022c9216c46 a eCH-0264:InspectionPoint ;
-    schema:name "Der Betrieb nimmt an einer überbetrieblichen Wassernutzungszusammenarbeit teil oder ist betreffend der nachhaltigen Wassernutzung in Kontakt mit Behörden."@de,
-        "L'entreprise participe à une collaboration interentreprises pour l'utilisation de l'eau ou est en contact avec les autorités pour l'utilisation durable de l'eau."@fr,
-        "L’azienda partecipa a un consorzio interaziendale inerente all'uso dell’acqua oppure è in contatto con le autorità in merito a un uso sostenibile delle risorse idriche."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "73"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "736F77D01ADA9127DCEFDEC785980E32"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:a5f2f7b4-cdff-5f3e-9d8b-b46898666dbc .
 
 inspectionpoint:d1535a7b-c6ad-54ee-84d0-d2df2f246850 a eCH-0264:InspectionPoint ;
     schema:name "Die Wassergaben erfolgen auf Grund von Messwerten (Regenmesser und Bodenkarten, bei Substratkulturen Entwässerungsrinnen, Verdunstungsmesser und/oder Tensiometer). In Gewächshäusern kann auf Erfahrungswerte abgestützt werden."@de,
@@ -2545,95 +2505,42 @@ checklist:b89dc67e-4552-54f5-b14e-7a83b827e141 a eCH-0264:Checklist ;
         "Analisi dei residui"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "164"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "D269E0204527AE11B531AEC7CE434417" ;
+        schema:name "164"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "D269E0204527AE11B531AEC7CE434417"
+        schema:value "1D12840C8AB93C614D9891B1F36A1747" ;
+        schema:name "166"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "76C3BC8DC76B452CA2ED1B8442909E82" ;
+        schema:name "165"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "7C264F08097F2A864463D9EECC9BBAA4" ;
+        schema:name "168"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "C3179E5A94AD9C86A1B0F95BE2F9B6A4" ;
+        schema:name "169"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "F9F0D6E8A4C6ABD0977EE11992B23C9C" ;
+        schema:name "167"
     ] ;
     schema:position 9 ;
     schema:isPartOf checklist:ab0cd159-a79e-5d2c-8f61-069f7edf6a69 .
-
-inspectionpoint:2ba532f3-feaa-572f-923e-481f39911b37 a eCH-0264:InspectionPoint ;
-    schema:name "Die Mindestanzahl Rückstandsanalysen gemäss den Vorgaben des risikobasierten SwissGAP-Rückstandsmonitorings werden gemacht."@de,
-        "L’exploitation effectue le nombre minimal d’analyses de résidus prescrit par les consignes du monitoring des résidus de SwissGAP basé sur les risques."@fr,
-        "Viene effettuato il numero minimo di analisi dei residui secondo le disposizioni del monitoraggio dei residui SwissGAP basato sul rischio."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "165"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "76C3BC8DC76B452CA2ED1B8442909E82"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:b89dc67e-4552-54f5-b14e-7a83b827e141 .
-
-inspectionpoint:02dae2d1-bc1c-5f75-9cc6-2d8e80c73cda a eCH-0264:InspectionPoint ;
-    schema:name "Die Probeentnahme erfolgt: 1. gemäss Vorgehen für die Probenahme 2. durch eine vom Betrieb unabhängige Person 3. bei versandbereiter Ware."@de,
-        "Le prélèvement d’échantillons se fait: 1. conformément à la procédure de prélèvement des échantillons 2. par une personne indépendante de l’exploitation 3. sur les produits prêts pour l’expédition"@fr,
-        "Il prelievo del campione avviene: 1. secondo la procedura per il prelievo dei campioni 2. da una persona indipendente dall'azienda 3. su merce pronta per la spedizione."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "166"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "1D12840C8AB93C614D9891B1F36A1747"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:b89dc67e-4552-54f5-b14e-7a83b827e141 .
-
-inspectionpoint:06eeb2f5-8ffb-5e55-8cbb-c8effecfc198 a eCH-0264:InspectionPoint ;
-    schema:name "Die Analysen erfolgen durch ein SwissGAP-anerkanntes Labor."@de,
-        "Les analyses sont effectuées dans un laboratoire reconnu par SwissGAP."@fr,
-        "Le analisi sono effettuate da un laboratorio riconosciuto da SwissGAP."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "167"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "F9F0D6E8A4C6ABD0977EE11992B23C9C"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:b89dc67e-4552-54f5-b14e-7a83b827e141 .
-
-inspectionpoint:1590b009-5c94-5066-b775-2bf5907ea220 a eCH-0264:InspectionPoint ;
-    schema:name "Ein Massnahmeplan liegt vor und wird eingehalten, der das Vorgehen regelt bei: - einer Überschreitung der Rückstandshöchstmengen - einer Überschreitung der definierten Mehrfachrückstände - Rückständen von in der Kultur nicht zugelassenen Wirkstoffen."@de,
-        "Il existe un plan de mesures qui est respecté et qui règle la procédure en cas de: - dépassement des quantités maximales de résidus - dépassement des résidus multiples définis - résidus de matières actives non autorisés dans la culture."@fr,
-        "È presente un piano d'azione che viene rispettato e che regola la procedura in caso di: - superamento dei limiti massimi di residui - superamento dei residui multipli definiti - residui di principi attivi non autorizzati nella coltura."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "168"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "7C264F08097F2A864463D9EECC9BBAA4"
-    ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:b89dc67e-4552-54f5-b14e-7a83b827e141 .
-
-inspectionpoint:2912b597-7a3a-5702-8f03-0de1ca2b97ea a eCH-0264:InspectionPoint ;
-    schema:name "Die Rückstandshöchstmengen (MRL) des Ziellandes liegen vor. Bei Export wurden die Produzenten über allenfalls strengere Bestimmungen der Rückstandshöchstmengen im Zielland informiert."@de,
-        "Les limites maximales de résidus (MRL) du pays de destination sont disponibles. En cas d'exportation, les producteurs ont été informés des éventuelles dispositions plus strictes concernant les limites maximales de résidus dans le pays de destination."@fr,
-        "I limiti massimi di residui (LMR) del paese di destinazione sono noti. In caso di esportazione, i produttori sono stati informati su eventuali normative più severe riguardanti i limiti massimi di residui nel paese di destinazione."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "169"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "C3179E5A94AD9C86A1B0F95BE2F9B6A4"
-    ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:b89dc67e-4552-54f5-b14e-7a83b827e141 .
 
 inspectionpoint:618e9048-fce6-5909-8c65-5985b5c03ef2 a eCH-0264:InspectionPoint ;
     schema:name "Pflanzenschutzgeräte (inkl. Nacherntebehandlungen), Düngerstreuer, Bewässerungssysteme, Wiegevorrichtungen und Thermometer sind funktionstüchtig. Reparaturen sind aufgezeichnet. Die Kalibrierung/Eichung (Feldtest, Referenzgewicht, etc.) wird jährlich durchgeführt, wobei erklärt werden kann, wie diese vorgenommen werden. PSM-Geräte: gemäss ÖLN alle drei Jahre Spritzentest bei anerkannten Prüfstellen (nur für zapfwellengetriebene oder selbstfahrende Geräte)."@de,
@@ -2694,12 +2601,15 @@ checklist:a21e2400-24ee-5330-820d-788590ad4080 a eCH-0264:Checklist ;
         "Istruzioni igieniche e attuazione pratica"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "175"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "D143803B5BFB81591A9C0BF82D846E94" ;
+        schema:name "175"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "D143803B5BFB81591A9C0BF82D846E94"
+        schema:value "5BE9E23462378408C72C4074B593E94F" ;
+        schema:name "180"
     ] ;
     schema:position 1 ;
     schema:isPartOf checklist:68295eae-dab7-5728-bf45-70731d098aaf .
@@ -2774,34 +2684,21 @@ inspectionpoint:eb688fc5-449d-5a1d-b7ab-8885ce4e123b a eCH-0264:InspectionPoint 
     eCH-0264:checks condition:7b9ebb47-7880-5c2f-b758-fb0c83545f88 ,
         condition:a26949f0-6cf0-5d09-81ce-0afe9179872b .
 
-inspectionpoint:c854aa46-1e86-5615-aa55-978d2c62e796 a eCH-0264:InspectionPoint ;
-    schema:name "Die Arbeitskräfte setzen die Hygieneanweisungen praktisch sichtbar um."@de,
-        "Les travailleurs appliquent visiblement les règles d’hygiène."@fr,
-        "Nella pratica il personale applica visibilmente le istruzioni igieniche ."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "180"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "5BE9E23462378408C72C4074B593E94F"
-    ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:a21e2400-24ee-5330-820d-788590ad4080 .
-
 checklist:2246f0a1-bbab-5d58-937d-fd74c7b9cba1 a eCH-0264:Checklist ;
     schema:name "Lebensmittelsicherheit"@de,
         "Sécurité alimentaire"@fr,
         "Sicurezza alimentare"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "181"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "156ED9512DE67CF023A5F87AAFFD372F" ;
+        schema:name "181"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "156ED9512DE67CF023A5F87AAFFD372F"
+        schema:value "77079FA90257C709B76A4A3E2CF7C7BA" ;
+        schema:name "185"
     ] ;
     schema:position 2 ;
     schema:isPartOf checklist:68295eae-dab7-5728-bf45-70731d098aaf .
@@ -2858,22 +2755,6 @@ inspectionpoint:46404fac-0709-512f-9264-9a68360a55fa a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:2246f0a1-bbab-5d58-937d-fd74c7b9cba1 ;
     eCH-0264:checks condition:0e8af560-dbd5-5cb9-a2ba-1e576fcd6700 ,
         condition:af2e2678-f785-5bb8-a509-207b8cdcc1ca .
-
-inspectionpoint:ffc116a4-231b-5e99-a540-b55a86d19ebc a eCH-0264:InspectionPoint ;
-    schema:name "Für Materialien und Dienstleistungen, die für die Lebensmittelsicherheit relevant sind, liegen aktuelle Spezifikationen vor. Dies betrifft z.B.: - Verpackungsmaterial (Endverpackung) - Lizenzen / Qualifikationen für Dienstleister (z.B. Labors, Schädlingsbekämpfungsunternehmen)"@de,
-        "Des spécifications actuelles sont disponibles pour les matériaux et les services qui sont pertinents pour la sécurité alimentaire. Cela concerne par exemple : - Matériel d'emballage (emballage final) - Licences / qualifications pour les prestataires de services (p. ex. laboratoires, entreprises de lutte contre les nuisibles)."@fr,
-        "Per i materiali e i servizi rilevanti per la sicurezza alimentare, sono disponibili specifici documenti aggiornati. Questo riguarda, per esempio: Materiale d'imballaggio (imballaggio finale) Licenze / qualifiche per i fornitori di servizi (per esempio laboratori, ditte di disinfestazione)"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "185"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "77079FA90257C709B76A4A3E2CF7C7BA"
-    ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:2246f0a1-bbab-5d58-937d-fd74c7b9cba1 .
 
 checklist:deb611f9-6146-595b-91d9-5047393947e4 a eCH-0264:Checklist ;
     schema:name "Sanitäre Anlagen"@de,
@@ -3048,12 +2929,15 @@ checklist:9ac8e7ac-a34a-5aea-a525-54a168af67de a eCH-0264:Checklist ;
         "Linee di lavorazione, aree di stoccaggio (superiori a 2 giorni lavorativi), celle frigorifere"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "196"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "EC5DCA39464088219DF1B40654013A24" ;
+        schema:name "196"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "EC5DCA39464088219DF1B40654013A24"
+        schema:value "97E0ABE0765991E164966EEFF92E579B" ;
+        schema:name "202"
     ] ;
     schema:position 6 ;
     schema:isPartOf checklist:68295eae-dab7-5728-bf45-70731d098aaf .
@@ -3144,22 +3028,6 @@ inspectionpoint:a0c7f773-7880-552a-b448-1a12fe11b44b a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:9ac8e7ac-a34a-5aea-a525-54a168af67de ;
     eCH-0264:checks condition:1b0501f9-e8c8-552f-8003-ccdfc8e2d7dc .
 
-inspectionpoint:88b4b0e9-2e1b-5303-beef-cd8ef93a1c6b a eCH-0264:InspectionPoint ;
-    schema:name "In geschlossenen Räumen verwendete Transportmittel (z.B. Stapler) vermeiden eine Produktverunreinigung durch Rauchemissionen. Gabelstapler und andere angetriebene Transportfahrzeuge sind elektrisch oder mit Gas betrieben."@de,
-        "Dans les locaux fermés, les moyens de transport (par ex. chariots élévateurs) ne doivent pas contaminer les produits par des émissions de fumée. Les chariots élévateurs et autres véhicules de transport motorisés fonctionnent à l’électricité ou au gaz."@fr,
-        "I mezzi di trasporto utilizzati in ambienti chiusi (per esempio carrelli elevatori) evitano contaminazioni dei prodotti causa di emissioni di fumo. I carrelli elevatori e altri veicoli di trasporto motorizzati sono elettrici o a gas."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "202"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "97E0ABE0765991E164966EEFF92E579B"
-    ] ;
-    schema:position 6 ;
-    schema:isPartOf checklist:9ac8e7ac-a34a-5aea-a525-54a168af67de .
-
 checklist:1d613e9a-27c1-5b9c-b987-38b79e7d85e0 a eCH-0264:Checklist ;
     schema:name "Abfall und umweltmanagement"@de,
         "Gestion des dechets et de l’environnement"@fr,
@@ -3181,6 +3049,12 @@ checklist:1d613e9a-27c1-5b9c-b987-38b79e7d85e0 a eCH-0264:Checklist ;
         schema:propertyID "Agricheck key" ;
         schema:value "CE7AEAB948778A2C47C1F13D004ED35C" ;
         schema:name "209"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "EE71CD4C00C3A63EA7C2DF2E03716489" ;
+        schema:name "212"
     ] ;
     schema:position 11 ;
     schema:isPartOf checklist:5746b3b6-e735-51bc-b14f-55e9ea0bf63c .
@@ -3288,22 +3162,6 @@ inspectionpoint:4cb3a978-a573-50ae-a7aa-c742f379b032 a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:1d613e9a-27c1-5b9c-b987-38b79e7d85e0 ;
     eCH-0264:checks condition:892b926d-9040-53c5-8950-454bcf9be004 ,
         condition:4f0365b3-38f4-5ca8-b2d7-7969147f57d5 .
-
-inspectionpoint:8e772a48-4355-5ca0-a768-5aea720d8c24 a eCH-0264:InspectionPoint ;
-    schema:name "Lebensmittelabfälle (= auf dem Betrieb produzierte oder vorhandene Lebensmittel, die nicht für den menschlichen Verzehr oder Futtermittel genutzt werden) werden entweder im Boden eingearbeitet, recycliert, kompostiert, in einer Biogasanlage verwertet oder auf andere geeignete Weise entsorgt."@de,
-        "Les déchets alimentaires (= denrées alimentaires produites ou présentes sur l'exploitation qui ne sont pas utilisées pour la consommation humaine ou animale) sont soit incorporés dans le sol, soit recyclés, soit compostés, soit valorisés dans une installation de biogaz, soit éliminés d'une autre manière appropriée."@fr,
-        "I rifiuti alimentari (= prodotti alimentari prodotti o presenti nell'azienda che non sono destinati al consumo umano o come mangimi) sono incorporati al suolo, riciclati, compostati, utilizzati in un impianto di biogas o smaltiti in altro modo adeguato."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "212"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "EE71CD4C00C3A63EA7C2DF2E03716489"
-    ] ;
-    schema:position 7 ;
-    schema:isPartOf checklist:1d613e9a-27c1-5b9c-b987-38b79e7d85e0 .
 
 checklist:5acd5a4b-3d06-5aa2-abc4-5e6a38fb3e99 a eCH-0264:Checklist ;
     schema:name "Arbeitssicherheit, soziale belange"@de,
@@ -3637,6 +3495,12 @@ checklist:9bdf6b65-32fe-5ab6-9d41-673bb97051c3 a eCH-0264:Checklist ;
         schema:propertyID "Agricheck key" ;
         schema:value "F9068B6E034EB870DDA5B34CD5189446" ;
         schema:name "239"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "5CA840B2E499B9187A075845C66B365C" ;
+        schema:name "243"
     ] ;
     schema:position 13 ;
     schema:isPartOf checklist:5746b3b6-e735-51bc-b14f-55e9ea0bf63c .
@@ -3762,22 +3626,6 @@ inspectionpoint:f5f23f2a-a5b9-595a-bad8-0b75fe728dea a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:9bdf6b65-32fe-5ab6-9d41-673bb97051c3 ;
     eCH-0264:checks condition:dc2514cb-d5f0-5f56-8e2e-02ab0e0ea715 ,
         condition:22b24959-3b59-5b74-b3d8-6cb400754f33 .
-
-inspectionpoint:16c1656f-5f8f-5b25-b4cb-a55126664903 a eCH-0264:InspectionPoint ;
-    schema:name "Die Kennzeichnung auf der Endverpackung entspricht dem Schweizerischen Lebensmittelgesetz. Die Überprüfung erfolgt durch die kantonale Lebensmittelkontrolle. Im Falle von Exporten sind die Deklarationsvorschriften des Empfangslandes einzuhalten. Kundenspezifische Anforderungen werden eingehalten."@de,
-        "L’étiquetage sur l’emballage final est conforme à la loi sur les denrées alimentaires. L’inspection est effectuée par l’autorité cantonale d’inspection des denrées alimentaires. En cas d’exportation, les règles de déclaration du pays destinataire doivent être respectées. Les exigences spécifiques au client sont respectées."@fr,
-        "L'etichettatura sulla confezione finale è conforme alla legge svizzera sugli alimenti. La verifica è effettuata dal controllo cantonale delle derrate alimentari. In caso di esportazioni, devono essere rispettate le normative di dichiarazione del paese di destinazione. Le richieste specifiche del cliente sono rispettate."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "243"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "5CA840B2E499B9187A075845C66B365C"
-    ] ;
-    schema:position 8 ;
-    schema:isPartOf checklist:9bdf6b65-32fe-5ab6-9d41-673bb97051c3 .
 
 inspectionpoint:12c7ad87-8367-5a94-92c2-495d3acec298 a eCH-0264:InspectionPoint ;
     schema:name "Ausgelieferte, mangelhafte Ware kann nach einem dokumentierten Verfahren zurückgerufen / zurückgezogen werden. In einem jährlich dokumentierten Probelauf sind berücksichtigt: - mögliche Ursachen, die einen Warenrückruf auslösen - verantwortliche Person, die über einen Warenrückruf entscheidet - Vorgehen zur Identifikation der entsprechenden Charge/Menge - Vorgehen zur Benachrichtigung der Abnehmer und der Zertifzierungsstelle In Jahren mit einem dokumentierten realen Fall, muss kein zusätzlicher Probelauf durchgeführt werden."@de,

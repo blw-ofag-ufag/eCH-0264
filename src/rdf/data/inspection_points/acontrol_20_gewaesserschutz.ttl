@@ -13,56 +13,54 @@
 @prefix xsd:             <http://www.w3.org/2001/XMLSchema#> .
 
 inspectionpoint:68dddc2a-652b-57a0-840b-e1caf56c7d94 a eCH-0264:InspectionPoint ;
-    schema:name "Güllebehälter"@de,
-        "Réservoirs à lisier"@fr,
-        "Serbatoio del colaticcio"@it ;
-    schema:description "Kein sichtbarer Gülle-Austritt; Sichtbare Leitungen ohne Risse, Löcher etc.; Kein Rost an Stahlbändern von Holzgüllesilos; Keine Güllespuren bei Elementsilos (Beton, Stahl, etc.); Schieberung: keine sichtbaren Verluste; Keine anderen Mängel sichtbar."@de,
-        "Aucune fuite de lisier visible. Les conduites visibles ne présentent pas de fissures, pas de trous, etc. Pas de rouille sur l'armature en acier du réservoir à lisier en bois placé au-dessus du sol. Aucune trace de lisier sur les éléments préfabriqués du réservoir à lisier placé au-dessus du sol (béton, acier, etc.). Vanne?: pas de fuite visible. Aucun autre manquement visible."@fr,
-        "Nessuna fuoriuscita di colaticcio visibile; Condotti visibili senza fessure, buchi ecc.; Assenza di ruggine sui nastri d'acciaio dei silos in legno per colaticcio; Nessuna traccia di colaticcio sui silos in elementi prefabbricati (calcestruzzo, acciaio ecc.); Valvola: nessuna perdita visibile; Nessun altro difetto visibile."@it ;
+    schema:name "Güllelager: Dichtheit und Abdeckung"@de,
+        "Stockage du lisier: étanchéité et couverture"@fr,
+        "Deposito del liquame: tenuta stagna e copertura"@it ;
+    schema:description "Kein sichtbarer Gülle-Austritt; Sichtbare Leitungen ohne Risse, Löcher etc.; Kein Rost an Stahlbändern von Holzgüllesilos; Keine Güllespuren bei Elementsilos (Beton, Stahl, etc.); Schieberung: keine sichtbaren Verluste; Keine anderen Mängel sichtbar.\n\nEinrichtungen für die Lagerung von Gülle und flüssigen Vergärungsprodukten sind mit einer dauerhaft wirksamen Abdeckung zur Begrenzung der Ammoniak- und Geruchsemissionen ausgestattet. Als dauerhaft wirksame Abdeckungen gelten feste Konstruktionen oder Schwimmfolien. Öffnungen in der Abdeckung sollen auf ein Minimum reduziert sein. Natürliche Schwimmdecken oder Strohhäckselaufschichtungen sind ungeeignet."@de,
+        "Aucune fuite de lisier visible. Les conduites visibles ne présentent pas de fissures, pas de trous, etc. Pas de rouille sur l'armature en acier du réservoir à lisier en bois placé au-dessus du sol. Aucune trace de lisier sur les éléments préfabriqués du réservoir à lisier placé au-dessus du sol (béton, acier, etc.). Vanne?: pas de fuite visible. Aucun autre manquement visible.\n\nLes installations destinées au stockage du lisier et des produits de fermentation liquides sont équipées d'une couverture durablement efficace pour limiter les émissions d'ammoniac et d'odeurs. Les constructions fixes ou les bâches flottantes sont considérées comme des couvertures durablement efficaces. Le nombre d'ouvertures dans la couverture doivent être réduites au minimum. Les couvertures naturelles (croûtes flottantes ou couvertures de paille hachée) ne conviennent pas."@fr,
+        "Nessuna fuoriuscita di colaticcio visibile; Condotti visibili senza fessure, buchi ecc.; Assenza di ruggine sui nastri d'acciaio dei silos in legno per colaticcio; Nessuna traccia di colaticcio sui silos in elementi prefabbricati (calcestruzzo, acciaio ecc.); Valvola: nessuna perdita visibile; Nessun altro difetto visibile.\n\nGli impianti per il deposito di colaticcio e di prodotti della fermentazione liquidi sono dotati di una copertura permanentemente efficace che limiti le emissioni di ammoniaca e di odori. Sono considerate coperture permanentemente efficaci le costruzioni fisse o le lamine galleggianti. Nella copertura le aperture devono essere ridotte al minimo. Le coperture galleggianti naturali o gli strati di trinciato di paglia non sono adatti."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "E8C0AFF40B5F46B88BB46223CD3B6B27" ;
         schema:name "20.01_2021, 1, 01"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "B1903DC2E92442F7B77104DF40C59DF8" ;
+        schema:name "30.01_2024, 01"
     ] ;
     schema:position 2 ;
     schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
-    eCH-0264:checks condition:2da5b71f-6f5c-5346-9cfe-aa2131e313aa .
+    eCH-0264:checks condition:2da5b71f-6f5c-5346-9cfe-aa2131e313aa ,
+        condition:34c4f299-ddaf-5916-ba9a-9fd4cad06295 ,
+        condition:e80c5071-fd15-5532-abe8-242faefd281c .
 
 inspectionpoint:4c1b04aa-f1f4-5c41-b8cb-d13a2c73e638 a eCH-0264:InspectionPoint ;
-    schema:name "Mistlagerung"@de,
-        "Entreposage de fumier"@fr,
-        "Deposito di letame"@it ;
-    schema:description "Keine sichtbaren Mist-Ablagerungen neben Lagerfläche; Kein sichtbarer Mistsaft-Austritt."@de,
-        "Pas de fumier entreposé à côté de la fumière. Aucune fuite visible de jus de fumier."@fr,
-        "Nessun deposito di letame visibile accanto al letamaio; Nessuna fuoriuscita di percolato da letame visibile."@it ;
+    schema:name "Mistlagerung auf dem Hof und Zwischenlagerung auf dem Feld"@de,
+        "Stockage du fumier à la ferme et entreposage au champ"@fr,
+        "Deposito del letame in azienda e temporaneo in campo"@it ;
+    schema:description "Keine sichtbaren Mist-Ablagerungen neben Lagerfläche; Kein sichtbarer Mistsaft-Austritt.\n\nMist ist abgedeckt; Der Abstand von 10m zum Gewässer ist eingehalten; Kein Mistwasser sichtbar; Kein Geflügelmist gelagert. Mist wird auf düngbarer Fläche gelagert; Mist wird auf nicht drainierten Flächen gelagert; Mist wird bei der Zwischenlagerung nicht kompostiert."@de,
+        "Pas de fumier entreposé à côté de la fumière. Aucune fuite visible de jus de fumier.\n\nLe fumier entreposé temporairement est recouvert. La distance de 10 m par rapport aux eaux est respectée. Pas de jus de fumier visible. Pas de dépôt de fientes de volaille. Le fumier est entreposé sur des surfaces fertilisables. Le fumier est entreposé sur un sol non drainé. Le fumier n'est pas composté lors de l'entreposage temporaire."@fr,
+        "Nessun deposito di letame visibile accanto al letamaio; Nessuna fuoriuscita di percolato da letame visibile.\n\nIl letame è coperto; La distanza di 10 m rispetto alle acque naturali è rispettata; Nessun percolato da letame visibile; Nessun deposito di escrementi di pollame. Il letame è depositato sulla superficie fertilizzabile; Il letame è depositato su una superficie non drenata; Per lo stoccaggio a titolo provvisorio il letame non viene compostato."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "6689B1DE24174F3680F00E546CB4099F" ;
         schema:name "20.01_2021, 1, 02"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
-    eCH-0264:checks condition:d480ea6f-acaf-54a4-9617-abbeb636ede7 ,
-        condition:5eac7dfa-a8dd-5bd2-aa61-3c8a2f58451a .
-
-inspectionpoint:cdf614d5-f0df-5717-980f-fb9dd683107e a eCH-0264:InspectionPoint ;
-    schema:name "Mist wird zwischengelagert"@de,
-        "Entreposage temporaire de fumier sur une parcelle"@fr,
-        "Stoccaggio provvisorio di letame"@it ;
-    schema:description "Mist ist abgedeckt; Der Abstand von 10m zum Gewässer ist eingehalten; Kein Mistwasser sichtbar; Kein Geflügelmist gelagert. Mist wird auf düngbarer Fläche gelagert; Mist wird auf nicht drainierten Flächen gelagert; Mist wird bei der Zwischenlagerung nicht kompostiert."@de,
-        "Le fumier entreposé temporairement est recouvert. La distance de 10 m par rapport aux eaux est respectée. Pas de jus de fumier visible. Pas de dépôt de fientes de volaille. Le fumier est entreposé sur des surfaces fertilisables. Le fumier est entreposé sur un sol non drainé. Le fumier n'est pas composté lors de l'entreposage temporaire."@fr,
-        "Il letame è coperto; La distanza di 10 m rispetto alle acque naturali è rispettata; Nessun percolato da letame visibile; Nessun deposito di escrementi di pollame. Il letame è depositato sulla superficie fertilizzabile; Il letame è depositato su una superficie non drenata; Per lo stoccaggio a titolo provvisorio il letame non viene compostato."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "40076C1A1A5E42A89C3093C34F514E1C" ;
         schema:name "20.01_2021, 1, 03"
     ] ;
-    schema:position 4 ;
+    schema:position 3 ;
     schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
-    eCH-0264:checks condition:50d49742-e8ca-511e-b0d3-01f23c298f2c ,
+    eCH-0264:checks condition:d480ea6f-acaf-54a4-9617-abbeb636ede7 ,
+        condition:5eac7dfa-a8dd-5bd2-aa61-3c8a2f58451a ,
+        condition:50d49742-e8ca-511e-b0d3-01f23c298f2c ,
         condition:c57bbd08-4b0c-577b-afb3-6d610271fab0 .
 
 inspectionpoint:8f4c9da3-8eef-5ce1-afaf-de2ddd450c19 a eCH-0264:InspectionPoint ;
@@ -85,129 +83,89 @@ inspectionpoint:8f4c9da3-8eef-5ce1-afaf-de2ddd450c19 a eCH-0264:InspectionPoint 
         condition:d76cd424-4640-5113-a963-f7dba4fe9aa5 .
 
 inspectionpoint:6fa4094d-62f8-52d9-8579-cf5d0ec1d54b a eCH-0264:InspectionPoint ;
-    schema:name "Laufhof"@de,
-        "Aire d'exercice"@fr,
-        "Area d'esercizio"@it ;
-    schema:description "Permanent zugänglicher Laufhof für Rinder und Schweine: Belag hat keine sichtbaren Mängel (z.B. Risse, Löcher), Entwässerung in Güllelager; Abfluss von verschmutztem Abwasser ist unterbunden (z.B. mit Randabschluss, genügendes Gefälle zum Einlaufschacht zur Güllegrube, Entwässerung in die Güllegrube usw.); Wegfliessen bzw. Einleitung von verschmutztem Abwasser in Oberflächengewässer bzw. Regenabwasserleitung nicht möglich. Übrige Laufhöfe (nicht permanente Laufhöfe und permanente Laufhöfe für andere Nutztiere ausser Geflügel; Kälberiglus auf Sömmerungsbetrieben, falls diese max. 2 Monate genutzt werden und bei denen ein permanenter Zugang auf die Weide vorhanden ist): Kein Morast und keine Kotansammlung; Entwässerung breitflächig über die bewachsene Bodenschicht oder in Güllebehälter; Kein punktueller Abfluss von Gülle oder Urin ins Gelände, in Oberflächengewässer oder in Regenabwasserleitungen möglich."@de,
-        "Aire d'exercice accessible en permanence pour bovins et porcins Le revêtement ne présente pas de détérioration visible (p. ex.?fissures ou trous), les eaux sont évacuées dans un réservoir à lisier. Des mesures sont prises pour que les eaux à évacuer ne s'écoulent pas hors de l'aire d'exercice (p. ex. bordure, pente suffisante vers l'orifice conduisant à la fosse à lisier, évacuation des eaux dans la fosse à lisier, etc.) Pas d'écoulement possible d'eaux à évacuer vers des eaux de surface ou vers une conduite d'eaux pluviales. Autres aires d'exercices (les aires d'exercice non permanentes et les aires d'exercice permanentes pour les autres animaux de rente sauf la volaille, les huttes (igloos) pour les veaux sur les exploitations d'estivage s'ils sont utilisés au max. 2 mois et s'ils disposent d'un accès permanent à un pâturage) Pas de bourbier ni d'accumulation d'excréments. Évacuation des eaux soit sur un terrain végétalisé suffisamment grand soit dans le réservoir à lisier. Aucune possibilité d'écoulement ponctuel de lisier ou d'urine dans le terrain alentour, dans des eaux de surface ou dans des conduites d'eaux pluviales."@fr,
-        "Area d'esercizio con accesso permanente per bovini e suini Il rivestimento non presenta deterioramenti visibili (p. es. fessure, buchi), le acque sono smaltite nella fossa del colaticcio; Impedimento della fuoriuscita di acque sporche (p. es. con cordolo perimetrale, sufficiente pendenza al pozzetto di scolo della fossa per il colaticcio, smaltimento delle acque nella fossa per il colaticcio ecc.); Il deflusso o l'immissione di acque inquinate nelle acque di superficie o nella canalizzazione delle acque pluviali non sono possibili; Altre aree d'esercizio (aree di uscita permanente o non permanente per altri animali ad esclusione del pollame, igloo per vitelli in zona di estivazione purché siano utilizzati per 2 mesi al massimo e che ci sia un accesso permanente ad un pascolo) Assenza di pantano o di accumulo di escrementi; Smaltimento delle acque su ampia superficie di terreno ricoperto da vegetazione o nella fossa del colaticcio; Nessun scarico puntuale di colaticcio o urina nel terreno, nelle acque di superficie o nelle canalizzazioni delle acque pluviali possibile."@it ;
+    schema:name "Laufhof, Umschlag- und Waschplatz: Belag und Entwässerung"@de,
+        "Aire d'exercice, places de transbordement et de lavage"@fr,
+        "Corte, piazzali di trasbordo e di lavaggio"@it ;
+    schema:description "Permanent zugänglicher Laufhof für Rinder und Schweine: Belag hat keine sichtbaren Mängel (z.B. Risse, Löcher), Entwässerung in Güllelager; Abfluss von verschmutztem Abwasser ist unterbunden (z.B. mit Randabschluss, genügendes Gefälle zum Einlaufschacht zur Güllegrube, Entwässerung in die Güllegrube usw.); Wegfliessen bzw. Einleitung von verschmutztem Abwasser in Oberflächengewässer bzw. Regenabwasserleitung nicht möglich. Übrige Laufhöfe (nicht permanente Laufhöfe und permanente Laufhöfe für andere Nutztiere ausser Geflügel; Kälberiglus auf Sömmerungsbetrieben, falls diese max. 2 Monate genutzt werden und bei denen ein permanenter Zugang auf die Weide vorhanden ist): Kein Morast und keine Kotansammlung; Entwässerung breitflächig über die bewachsene Bodenschicht oder in Güllebehälter; Kein punktueller Abfluss von Gülle oder Urin ins Gelände, in Oberflächengewässer oder in Regenabwasserleitungen möglich.\n\nUmschlagplatz, Gülleentnahmeplatz: Kein Einlauf in Oberflächengewässer, Regenabwasserleitung und Sickerschacht möglich. Waschplatz: ohne sichtbare Mängel wie z.B. Risse, Löcher; der Waschplatz entwässert in ein Güllelager."@de,
+        "Aire d'exercice accessible en permanence pour bovins et porcins Le revêtement ne présente pas de détérioration visible (p. ex.?fissures ou trous), les eaux sont évacuées dans un réservoir à lisier. Des mesures sont prises pour que les eaux à évacuer ne s'écoulent pas hors de l'aire d'exercice (p. ex. bordure, pente suffisante vers l'orifice conduisant à la fosse à lisier, évacuation des eaux dans la fosse à lisier, etc.) Pas d'écoulement possible d'eaux à évacuer vers des eaux de surface ou vers une conduite d'eaux pluviales. Autres aires d'exercices (les aires d'exercice non permanentes et les aires d'exercice permanentes pour les autres animaux de rente sauf la volaille, les huttes (igloos) pour les veaux sur les exploitations d'estivage s'ils sont utilisés au max. 2 mois et s'ils disposent d'un accès permanent à un pâturage) Pas de bourbier ni d'accumulation d'excréments. Évacuation des eaux soit sur un terrain végétalisé suffisamment grand soit dans le réservoir à lisier. Aucune possibilité d'écoulement ponctuel de lisier ou d'urine dans le terrain alentour, dans des eaux de surface ou dans des conduites d'eaux pluviales.\n\nPlace de transvasement, place de prélèvement de lisier: aucune possibilité de dé-versement des eaux à évacuer dans les eaux de surface, les conduites d'eaux plu-viales et les puits drainants. Place de lavage : le revêtement ne présente pas de détérioration visible, par ex. fissures ou trous, les eaux de la place de lavage sont évacuées dans un réservoir à lisier."@fr,
+        "Area d'esercizio con accesso permanente per bovini e suini Il rivestimento non presenta deterioramenti visibili (p. es. fessure, buchi), le acque sono smaltite nella fossa del colaticcio; Impedimento della fuoriuscita di acque sporche (p. es. con cordolo perimetrale, sufficiente pendenza al pozzetto di scolo della fossa per il colaticcio, smaltimento delle acque nella fossa per il colaticcio ecc.); Il deflusso o l'immissione di acque inquinate nelle acque di superficie o nella canalizzazione delle acque pluviali non sono possibili; Altre aree d'esercizio (aree di uscita permanente o non permanente per altri animali ad esclusione del pollame, igloo per vitelli in zona di estivazione purché siano utilizzati per 2 mesi al massimo e che ci sia un accesso permanente ad un pascolo) Assenza di pantano o di accumulo di escrementi; Smaltimento delle acque su ampia superficie di terreno ricoperto da vegetazione o nella fossa del colaticcio; Nessun scarico puntuale di colaticcio o urina nel terreno, nelle acque di superficie o nelle canalizzazioni delle acque pluviali possibile.\n\nArea di travaso e area di prelievo del colaticcio: nessun dilavamento in acque superficiali, in canali di scolo per le acque meteoriche o in pozzi di infiltrazione. Area di lavaggio senza carenze visibili (ad esempio fessure o buchi), l'acqua di lavaggio confluisce nella fossa del colaticcio."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "68E645D820D64200B0F729301611685A" ;
         schema:name "20.01_2021, 1, 05"
-    ] ;
-    schema:position 6 ;
-    schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
-    eCH-0264:checks condition:2388faef-9699-5270-a9cd-d7bc2d3cbbad ,
-        condition:af73e9ef-6818-57a1-873b-e6e1e2c06ddd .
-
-inspectionpoint:4485378c-7969-5f30-bd7b-d0c298b75a6e a eCH-0264:InspectionPoint ;
-    schema:name "Umschlagplatz (Beladen, Entladen von Gülle, Mist, Silage, Mineraldünger, flüssige Dünger etc.) und Gülleentnahmeplatz sowie Waschplatz (ohne Waschen von Spritzen) auf dem Hof"@de,
-        "Places de transvasement (lisier, fumier, fourrage ensilé, engrais minéraux, engrais liquides, etc.), place de prélèvement de lisier, place de lavage (à l'exception du lavage des pulvérisateurs) sur le site de la ferme"@fr,
-        "Area di travaso (riempimento, svuotamento di colaticcio, letame, silo, concimi minerali ecc), area di prelievo del colaticcio o area di lavaggio (tranne irroratrici) sull'azienda"@it ;
-    schema:description "Umschlagplatz, Gülleentnahmeplatz: Kein Einlauf in Oberflächengewässer, Regenabwasserleitung und Sickerschacht möglich. Waschplatz: ohne sichtbare Mängel wie z.B. Risse, Löcher; der Waschplatz entwässert in ein Güllelager."@de,
-        "Place de transvasement, place de prélèvement de lisier: aucune possibilité de dé-versement des eaux à évacuer dans les eaux de surface, les conduites d'eaux plu-viales et les puits drainants. Place de lavage : le revêtement ne présente pas de détérioration visible, par ex. fissures ou trous, les eaux de la place de lavage sont évacuées dans un réservoir à lisier."@fr,
-        "Area di travaso e area di prelievo del colaticcio: nessun dilavamento in acque superficiali, in canali di scolo per le acque meteoriche o in pozzi di infiltrazione. Area di lavaggio senza carenze visibili (ad esempio fessure o buchi), l'acqua di lavaggio confluisce nella fossa del colaticcio."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "61F78E9426B1499F9A60C763F57999B7" ;
         schema:name "20.01_2021, 1, 06"
     ] ;
-    schema:position 7 ;
+    schema:position 6 ;
     schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
-    eCH-0264:checks condition:7914f350-00dc-5ccb-8e8d-5b002dae40ea ,
-        condition:036c5976-7e12-5211-83e2-f9b72fd0921c .
+    eCH-0264:checks condition:2388faef-9699-5270-a9cd-d7bc2d3cbbad ,
+        condition:af73e9ef-6818-57a1-873b-e6e1e2c06ddd ,
+        condition:036c5976-7e12-5211-83e2-f9b72fd0921c ,
+        condition:7914f350-00dc-5ccb-8e8d-5b002dae40ea .
 
 inspectionpoint:1edddc4e-2c55-5302-8fba-8e727ced59cd a eCH-0264:InspectionPoint ;
-    schema:name "Lagerung PSM"@de,
-        "Entreposage de PPh"@fr,
-        "Stoccaggio di prodotti fitosanitari"@it ;
-    schema:description "Boden oder geeignete Auffangwanne ohne Risse, Löcher etc.; Kein Bodenablauf/kein Abfluss in öffentliche Kanalisation; Absorbierendes Material vorhanden (z. B. Sägemehl, Ölbinder); Überdacht; Lagerung der PSM in Originalbehältern oder gleichwertigen, korrekt gekennzeichneten Behältern; Lagerung gemäss Anforderungen der jeweiligen Sicherheitsdatenblätter (z.B. entzündliche PSM in feuerresistentem Lagerraum oder 'schrank). Lagerraum oder 'schrank ist abschliessbar."@de,
-        "Le sol ou la cuve de rétention appropriée ne présente pas de fissure, de trou, etc. Pas d'orifice d'écoulement au sol / pas d'écoulement dans les égouts publics. Présence de matériaux absorbants (p. ex. sciure, agent liant les huiles). Local doté d'un toit. Entreposage dans les emballages d'origine ou dans des récipients équivalents, cor-rectement étiquetés. Entreposage conforme aux exigences des fiches de données de sécurité (p. ex. PPh inflammables stockés dans un local ou une armoire résistants au feu). Le local ou l'armoire d'entreposage peuvent être fermés à clé."@fr,
-        "Il pavimento o l'apposita vasca non presentano fessure, buchi ecc.; Nessun scarico nel suolo o nella canalizzazione. Materiale assorbente a disposizione (p. es. segatura, leganti per olio); Locale coperto; I prodotti fitosanitari devono essere stoccati nei contenitori originali o in contenitori equipollenti e muniti di etichetta corretta; Stoccaggio conforme ai requisiti di cui nelle schede informative di sicurezza (p. es. prodotti fitosanitari infiammabili in un magazzino/armadio refrattario). Il magazzino o l'armadio possono essere chiusi a chiave."@it ;
+    schema:name "Pflanzenschutzmittel: Lager, Geräteabstellplatz, Befüllplatz"@de,
+        "Produits phytosanitaires: local, pulvérisateurs, remplissage"@fr,
+        "Prodotti fitosanitari: deposito, irroratrici, riempimento"@it ;
+    schema:description "Boden oder geeignete Auffangwanne ohne Risse, Löcher etc.; Kein Bodenablauf/kein Abfluss in öffentliche Kanalisation; Absorbierendes Material vorhanden (z. B. Sägemehl, Ölbinder); Überdacht; Lagerung der PSM in Originalbehältern oder gleichwertigen, korrekt gekennzeichneten Behältern; Lagerung gemäss Anforderungen der jeweiligen Sicherheitsdatenblätter (z.B. entzündliche PSM in feuerresistentem Lagerraum oder 'schrank). Lagerraum oder 'schrank ist abschliessbar.\n\nGeräte werden während Niederschlägen im Unterstand, unter Dach oder mit einer mobilen Abdeckung (z.B. Plane) geparkt.\n\nFalls Spritz- und Sprühgeräte auf dem Hof befüllt oder gereinigt werden: Hof verfügt über einen fixen oder mobilen Platz (Blache, Auffangwanne) zum Befüllen und Reini-gen der Geräte oder der Landwirt hat Zugang zu einer Gemeinschaftsanlage oder zu einem geeigneten Platz (Befüll- und Waschpatz); Stationärer bzw. mobiler Platz hat keine Löcher, Risse, etc. und weist eine ausrei-chende Grösse für das zu reinigende Gerät auf. Mobile Plätze sind witterungsbeständig und verfügen über eine Randbordüre von mind. 15 cm. Das Reinigungswasser wird ins Hofdüngerlager geleitet, in einem Sammelbehälter gesammelt oder in ein Spezialsystem eingeleitet. Falls Behandlungsanlagen vorhanden sind: Keine Verluste bei Sammelbehältern und Leitungen sichtbar. Falls PSM-Reinigungswasser in ehemalige Hofdüngeranlagen (ohne Güllezufuhr) gelagert wird: Gültige Bescheinigung über die Dichtheit der Hofdüngeranlage liegt vor. Einwandige oberirdische Sammelbehälter verfügen über eine überdachte Rückhalte-wanne. Bei stationären Befüllplätzen ohne Waschplatzfunktion: ' Befüllplatz weist keine Risse, Löcher etc. auf, ist abflusslos, vollständig über-dacht und verfügt über eine intakte Randbordüre. Die Infrastruktur für Aufnahme von verschüttetem Material (z. B. Pumpe, Nasssauger oder Bindemittel/Sägemehl und Behälter) ist vorhanden."@de,
+        "Le sol ou la cuve de rétention appropriée ne présente pas de fissure, de trou, etc. Pas d'orifice d'écoulement au sol / pas d'écoulement dans les égouts publics. Présence de matériaux absorbants (p. ex. sciure, agent liant les huiles). Local doté d'un toit. Entreposage dans les emballages d'origine ou dans des récipients équivalents, cor-rectement étiquetés. Entreposage conforme aux exigences des fiches de données de sécurité (p. ex. PPh inflammables stockés dans un local ou une armoire résistants au feu). Le local ou l'armoire d'entreposage peuvent être fermés à clé.\n\nEn cas de précipitations, les appareils sont rangés dans un abri ou sous un toit ou recouverts d'une protection amovible (une bâche, p. ex.).\n\nSi un pulvérisateur ou un atomiseur est rempli ou nettoyé sur le site bâti de l'exploitation : l'exploitation dispose d'une aire individuelle fixe ou amovible (bâche ou bassin souple, cuve ou bac de rétention) pour le remplissage et le nettoyage des appareils ou a accès à une installation collective ou à une autre aire appropriée (place pour le remplissage et le nettoyage). L'aire fixe ou amovible ne présente ni trous, ni fissures, ni d'autres manquements et a une dimension adaptée à la taille de l'appareil nettoyé. Les aires ou bassins amovibles sont résistants aux conditions atmosphériques et disposent d'une bordure de 15 cm au minimum. L'eau de nettoyage est collectée dans un réservoir à lisier ou un réservoir de stock-age dédié ou aboutit dans un système de traitement. Si un système de traitement est utilisé, il n'y a pas de pertes visibles sur les con-duites et les dispositifs de stockage. Si l'eau de nettoyage est entreposée dans un ancien réservoir à lisier (qui n'est plus alimenté par du lisier) : une attestation valide de l'étanchéité du réservoir est dispo-nible. Les réservoirs dédiés à paroi simple placés au-dessus du sol disposent d'un bac de rétention sous toit. L'aire de remplissage fixe sans fonction d'aire de nettoyage ne présente ni trous, ni fissures, etc. , ne permet pas l'écoulement de l'eau, est sous couvert intégral et dispose d'une bordure intacte. Le matériel nécessaire à l'absorption de PPh renver-sés est disponible (par ex. pompe, aspirateur à liquide, liant/sciure et récipient)."@fr,
+        "Il pavimento o l'apposita vasca non presentano fessure, buchi ecc.; Nessun scarico nel suolo o nella canalizzazione. Materiale assorbente a disposizione (p. es. segatura, leganti per olio); Locale coperto; I prodotti fitosanitari devono essere stoccati nei contenitori originali o in contenitori equipollenti e muniti di etichetta corretta; Stoccaggio conforme ai requisiti di cui nelle schede informative di sicurezza (p. es. prodotti fitosanitari infiammabili in un magazzino/armadio refrattario). Il magazzino o l'armadio possono essere chiusi a chiave.\n\nIn caso di precipitazioni, gli apparecchi sono collocati al riparo sotto una tettoia o coperti con una copertura mobile (p. es. con un telone).\n\nSe un'irroratrice o un atomizzatore è riempito o lavato sull'azienda, l'azienda dispone di un'apposita area fissa o mobile (telone o vasca molle, bacino di raccolta) oppure l'agricoltore ha accesso ad un impianto comune o a un'area idonea. L'area fissa o mobile non presenta buchi, fessure ecc. e la capienza è sufficiente per gli apparecchi interessati. Le aree mobili sono resistenti agli agenti atmosferici e hanno un bordo di almeno 15 cm. L'acqua di lavaggio confluisce nella fossa per il colaticcio, in un apposito bacino di stoccaggio o on un sistema di trattamento. Se c'è un sistema di trattamento questo non presenta perdite visibili sui condotti o nelle vasche di stoccaggio. Se l'acqua di lavaggio confluisce in una vecchia vasca per il colaticcio non più utilizzata deve essere presentata la prova che la vasca è impermeabile (attestato). Le vasche a pareti semplici posate sul suolo dispongono di un bacino di ritenzione coperto. L'area di riempimento fissa, senza funzione di lavaggio, non presenta fessure, buchi, ecc., non permette il deflusso dell'acqua, è interamente coperta e dispone di un bordo intatto. Il materiale per l'assorbimento di PFS rovesciati (ad es. pompa, aspiratore di liquidi, legante, segatura e recipienti) è presente."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "A47DF080332844CFBF73406C87DA6988" ;
         schema:name "20.01_2021, 2, 01"
-    ] ;
-    schema:position 8 ;
-    schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
-    eCH-0264:checks condition:2a4f81b1-0034-5cc4-9688-e00c1121abd0 ,
-        condition:f1553e6a-5645-5692-92ff-10433236ec05 ,
-        condition:221b5ebe-0891-5eef-8c2e-3ac9c00e9b55 .
-
-inspectionpoint:a59a858c-74f1-5aff-ae00-b4ec32b1b4d0 a eCH-0264:InspectionPoint ;
-    schema:name "Abstellplatz für Spritz- und Sprühgeräte"@de,
-        "Aire de rangement des pulvérisateurs et atomiseurs"@fr,
-        "Area usata per il riempimento e il lavaggio di irroratrici e atomizzatori"@it ;
-    schema:description "Geräte werden während Niederschlägen im Unterstand, unter Dach oder mit einer mobilen Abdeckung (z.B. Plane) geparkt."@de,
-        "En cas de précipitations, les appareils sont rangés dans un abri ou sous un toit ou recouverts d'une protection amovible (une bâche, p. ex.)."@fr,
-        "In caso di precipitazioni, gli apparecchi sono collocati al riparo sotto una tettoia o coperti con una copertura mobile (p. es. con un telone)."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "72D2C34AE10D48A9B12B45D6A3384324" ;
         schema:name "20.01_2021, 2, 02"
-    ] ;
-    schema:position 9 ;
-    schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
-    eCH-0264:checks condition:6aefe9c6-16a1-50c4-a40a-68e88fbbfb5a .
-
-inspectionpoint:f684e4b2-46df-5c27-9a5f-2a52d84cd525 a eCH-0264:InspectionPoint ;
-    schema:name "Platz für das Befüllen und die Reinigung (auf dem Hof) der Spritz- und Sprühgeräte"@de,
-        "Aire de remplissage et de nettoyage des pulvérisateurs et des atomiseurs"@fr,
-        "Area usata per il riempimento e il lavaggio in azienda di irroratrici e atomizzatori"@it ;
-    schema:description "Falls Spritz- und Sprühgeräte auf dem Hof befüllt oder gereinigt werden: Hof verfügt über einen fixen oder mobilen Platz (Blache, Auffangwanne) zum Befüllen und Reini-gen der Geräte oder der Landwirt hat Zugang zu einer Gemeinschaftsanlage oder zu einem geeigneten Platz (Befüll- und Waschpatz); Stationärer bzw. mobiler Platz hat keine Löcher, Risse, etc. und weist eine ausrei-chende Grösse für das zu reinigende Gerät auf. Mobile Plätze sind witterungsbeständig und verfügen über eine Randbordüre von mind. 15 cm. Das Reinigungswasser wird ins Hofdüngerlager geleitet, in einem Sammelbehälter gesammelt oder in ein Spezialsystem eingeleitet. Falls Behandlungsanlagen vorhanden sind: Keine Verluste bei Sammelbehältern und Leitungen sichtbar. Falls PSM-Reinigungswasser in ehemalige Hofdüngeranlagen (ohne Güllezufuhr) gelagert wird: Gültige Bescheinigung über die Dichtheit der Hofdüngeranlage liegt vor. Einwandige oberirdische Sammelbehälter verfügen über eine überdachte Rückhalte-wanne. Bei stationären Befüllplätzen ohne Waschplatzfunktion: ' Befüllplatz weist keine Risse, Löcher etc. auf, ist abflusslos, vollständig über-dacht und verfügt über eine intakte Randbordüre. Die Infrastruktur für Aufnahme von verschüttetem Material (z. B. Pumpe, Nasssauger oder Bindemittel/Sägemehl und Behälter) ist vorhanden."@de,
-        "Si un pulvérisateur ou un atomiseur est rempli ou nettoyé sur le site bâti de l'exploitation : l'exploitation dispose d'une aire individuelle fixe ou amovible (bâche ou bassin souple, cuve ou bac de rétention) pour le remplissage et le nettoyage des appareils ou a accès à une installation collective ou à une autre aire appropriée (place pour le remplissage et le nettoyage). L'aire fixe ou amovible ne présente ni trous, ni fissures, ni d'autres manquements et a une dimension adaptée à la taille de l'appareil nettoyé. Les aires ou bassins amovibles sont résistants aux conditions atmosphériques et disposent d'une bordure de 15 cm au minimum. L'eau de nettoyage est collectée dans un réservoir à lisier ou un réservoir de stock-age dédié ou aboutit dans un système de traitement. Si un système de traitement est utilisé, il n'y a pas de pertes visibles sur les con-duites et les dispositifs de stockage. Si l'eau de nettoyage est entreposée dans un ancien réservoir à lisier (qui n'est plus alimenté par du lisier) : une attestation valide de l'étanchéité du réservoir est dispo-nible. Les réservoirs dédiés à paroi simple placés au-dessus du sol disposent d'un bac de rétention sous toit. L'aire de remplissage fixe sans fonction d'aire de nettoyage ne présente ni trous, ni fissures, etc. , ne permet pas l'écoulement de l'eau, est sous couvert intégral et dispose d'une bordure intacte. Le matériel nécessaire à l'absorption de PPh renver-sés est disponible (par ex. pompe, aspirateur à liquide, liant/sciure et récipient)."@fr,
-        "Se un'irroratrice o un atomizzatore è riempito o lavato sull'azienda, l'azienda dispone di un'apposita area fissa o mobile (telone o vasca molle, bacino di raccolta) oppure l'agricoltore ha accesso ad un impianto comune o a un'area idonea. L'area fissa o mobile non presenta buchi, fessure ecc. e la capienza è sufficiente per gli apparecchi interessati. Le aree mobili sono resistenti agli agenti atmosferici e hanno un bordo di almeno 15 cm. L'acqua di lavaggio confluisce nella fossa per il colaticcio, in un apposito bacino di stoccaggio o on un sistema di trattamento. Se c'è un sistema di trattamento questo non presenta perdite visibili sui condotti o nelle vasche di stoccaggio. Se l'acqua di lavaggio confluisce in una vecchia vasca per il colaticcio non più utilizzata deve essere presentata la prova che la vasca è impermeabile (attestato). Le vasche a pareti semplici posate sul suolo dispongono di un bacino di ritenzione coperto. L'area di riempimento fissa, senza funzione di lavaggio, non presenta fessure, buchi, ecc., non permette il deflusso dell'acqua, è interamente coperta e dispone di un bordo intatto. Il materiale per l'assorbimento di PFS rovesciati (ad es. pompa, aspiratore di liquidi, legante, segatura e recipienti) è presente."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "E17DD21DC4864905A5B308919B92C478" ;
         schema:name "20.01_2021, 2, 03"
     ] ;
-    schema:position 10 ;
+    schema:position 8 ;
     schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
-    eCH-0264:checks condition:2be47476-fde2-57ba-9808-dbafe21c9d05 ,
-        condition:4f0365b3-38f4-5ca8-b2d7-7969147f57d5 .
+    eCH-0264:checks condition:2a4f81b1-0034-5cc4-9688-e00c1121abd0 ,
+        condition:f1553e6a-5645-5692-92ff-10433236ec05 ,
+        condition:221b5ebe-0891-5eef-8c2e-3ac9c00e9b55 ,
+        condition:2be47476-fde2-57ba-9808-dbafe21c9d05 ,
+        condition:4f0365b3-38f4-5ca8-b2d7-7969147f57d5 ,
+        condition:6aefe9c6-16a1-50c4-a40a-68e88fbbfb5a .
 
 inspectionpoint:d5316dc2-5c74-515c-b92a-e2ceffba47ca a eCH-0264:InspectionPoint ;
-    schema:name "Lagerung von Treibstoffen und Fetten, Motorenöl, Hydrauliköl, Diesel, Heizöl (bei Mengen des Einzelgebindes > 20l), AdBlue"@de,
-        "Entreposage de carburant et de graisses, d'huile de moteur, d'huile hydraulique, de diesel et d'huile de chauffage (lorsque le volume de l'un des récipients est supérieur à 20 l), AdBlue"@fr,
-        "Stoccaggio di carburanti e grassi, olio per motori, olio idraulico, diesel, olio da riscaldamento (per quantità del singolo contenitore > 20l), AdBlue"@it ;
-    schema:description "Bauliche Massnahme, die Abfluss verhindert oder Auffangwanne mit mindestens 100% des grössten Gebindes vorhanden; Absorbierendes Material vorhanden (z. B. Sägemehl, Ölbinder); Kein sichtbarer Austritt von Flüssigkeit aus Auffangwanne."@de,
-        "Les éléments de construction empêchent tout écoulement ou la cuve de rétention peut contenir 100 % du contenu du récipient le plus grand. Présence de matériaux absorbants (sciure, agent liant les huiles, p. ex.). La cuve de rétention ne présente pas de fuite visible."@fr,
-        "Misura edile che contenga eventuali perdite o vasca di contenimento di volume almeno pari al contenitore più grande presente; Materiale assorbente a disposizione (p. es. segatura, leganti per oli); Nessuna fuoriuscita visibile di liquidi dall'apposita vasca."@it ;
+    schema:name "Treibstoffe und Öle: Lagerung und Betankungsplatz"@de,
+        "Carburants et huiles: stockage et place de ravitaillement"@fr,
+        "Carburanti e oli: deposito e piazzale di rifornimento"@it ;
+    schema:description "Bauliche Massnahme, die Abfluss verhindert oder Auffangwanne mit mindestens 100% des grössten Gebindes vorhanden; Absorbierendes Material vorhanden (z. B. Sägemehl, Ölbinder); Kein sichtbarer Austritt von Flüssigkeit aus Auffangwanne.\n\nPlatz hat keine Löcher, Risse etc.; Nicht überdachte Plätze entwässern in eine Güllegrube, einen Sammelschacht oder über einen Ölabscheider in die Schmutzwasserkanalisation."@de,
+        "Les éléments de construction empêchent tout écoulement ou la cuve de rétention peut contenir 100 % du contenu du récipient le plus grand. Présence de matériaux absorbants (sciure, agent liant les huiles, p. ex.). La cuve de rétention ne présente pas de fuite visible.\n\nL'aire ne présente ni trous, ni fissures, etc. Lorsque l'aire est dépourvue d'un toit, l'eau est évacuée dans une fosse à lisier ou dans un réservoir dédié sans écoulement ou dans les égouts publics après un séparateur d'huile."@fr,
+        "Misura edile che contenga eventuali perdite o vasca di contenimento di volume almeno pari al contenitore più grande presente; Materiale assorbente a disposizione (p. es. segatura, leganti per oli); Nessuna fuoriuscita visibile di liquidi dall'apposita vasca.\n\nL'area non presenta buchi, fessure ecc. Le acque delle aree non coperte defluiscono nella fossa dei liquami o in un pozzo di raccolta o dopo un separatore d'olio nella canalizzazione."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "F260E490C9A9429AB16B259A792CECD7" ;
         schema:name "20.01_2021, 2, 04"
-    ] ;
-    schema:position 11 ;
-    schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
-    eCH-0264:checks condition:6b784081-1d35-5485-8c87-57680b7f6455 ,
-        condition:221b5ebe-0891-5eef-8c2e-3ac9c00e9b55 .
-
-inspectionpoint:15a7d717-7475-502b-81dd-cd5621443adc a eCH-0264:InspectionPoint ;
-    schema:name "Betankungsplatz (stationäre Pumpen)"@de,
-        "Aire du poste de ravitaillement en carburant (pompe stationnaire)"@fr,
-        "Area di rifornimento (pompe fisse)"@it ;
-    schema:description "Platz hat keine Löcher, Risse etc.; Nicht überdachte Plätze entwässern in eine Güllegrube, einen Sammelschacht oder über einen Ölabscheider in die Schmutzwasserkanalisation."@de,
-        "L'aire ne présente ni trous, ni fissures, etc. Lorsque l'aire est dépourvue d'un toit, l'eau est évacuée dans une fosse à lisier ou dans un réservoir dédié sans écoulement ou dans les égouts publics après un séparateur d'huile."@fr,
-        "L'area non presenta buchi, fessure ecc. Le acque delle aree non coperte defluiscono nella fossa dei liquami o in un pozzo di raccolta o dopo un separatore d'olio nella canalizzazione."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "A67390F5517947AD943B0A4D68AFAC6A" ;
         schema:name "20.01_2021, 2, 05"
     ] ;
-    schema:position 12 ;
+    schema:position 11 ;
     schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
-    eCH-0264:checks condition:19783bb6-c3bd-567f-881f-64efc2067a09 ,
+    eCH-0264:checks condition:6b784081-1d35-5485-8c87-57680b7f6455 ,
+        condition:221b5ebe-0891-5eef-8c2e-3ac9c00e9b55 ,
+        condition:19783bb6-c3bd-567f-881f-64efc2067a09 ,
         condition:1a10f0b3-56ab-57bd-93e2-f29b5f2aa7c4 .
 
 inspectionpoint:0c047c06-d640-5ee4-b373-512e26cbc12c a eCH-0264:InspectionPoint ;
