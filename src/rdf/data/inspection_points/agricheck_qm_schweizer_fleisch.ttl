@@ -42,6 +42,24 @@ checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d a eCH-0264:Checklist ;
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
         schema:value "634C54B0492F9F2037ED5BD76082F73B"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "76E3786027DD14B2641C472FB0AF3119" ;
+        schema:name "2.3"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "7F481CD6C33621DC25A213C3A581E0D4" ;
+        schema:name "2.2"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "9D64E2937F2AD51B130DF0CD08583E35" ;
+        schema:name "11"
     ] ;
     schema:position 1 ;
     schema:isPartOf checklist:7b322e0d-3b56-5f16-b82e-cccbb17a77ac .
@@ -64,39 +82,6 @@ inspectionpoint:10514a3c-98dc-51d2-968f-d8c6c75c0ef4 a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
     eCH-0264:checks condition:f8fcdae1-04a3-502e-9b59-1198b70149ba ,
         condition:44e33988-b709-5d99-baf0-4e50ee260b0c .
-
-inspectionpoint:00585f4f-2cc0-51a5-bdbd-019a81f1a1cb a eCH-0264:InspectionPoint ;
-    schema:name "Primärkontrolle"@de,
-        "Contrôle primaire"@fr ;
-    schema:description "Primärkontrolle: Kontrollbericht kann vorgelegt werden UND ist nicht älter als 4 Jahre"@de,
-        "Contrôle primaire: Un rapport de contrôle peut être présenté ET ne datant pas de plus de 4 ans"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "2.2"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "7F481CD6C33621DC25A213C3A581E0D4"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d .
-
-inspectionpoint:0d88adcc-648b-5396-88f1-15961ab8c7fd a eCH-0264:InspectionPoint ;
-    schema:name "Keine Kontrolle mit TS-Mängel in vergangenen 12 Mte."@de,
-        "Aucun défaut dans l'élevage n'a été constaté lors d'autres inspections de l'exploitation au cours des douze derniers mois"@fr ;
-    schema:description "Der Betriebsleiter bestätigt, dass in den vergangenen 12 Monaten bei anderen Betriebskontrollen keine Mängel bei der Tierhaltung festgestellt wurden"@de ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "2.3"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "76E3786027DD14B2641C472FB0AF3119"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d .
 
 inspectionpoint:147dbcbf-b3a9-52d2-b9e3-0f97bc4d40bb a eCH-0264:InspectionPoint ;
     schema:name "Kennzeichnung"@de,
@@ -620,23 +605,6 @@ inspectionpoint:aeb15cd7-c1c2-5623-86b8-4a3960cf0953 a eCH-0264:InspectionPoint 
         condition:8115c8af-9bc3-5f3c-9771-a9d411e27269 ,
         condition:5ee8c9cf-65e4-595c-a67e-636fdebe7232 .
 
-inspectionpoint:d8b42662-a6d5-5aa1-8b4f-8b7dda743d53 a eCH-0264:InspectionPoint ;
-    schema:name "Tierschutz-Kontrolle"@de,
-        "Contrôle de la protection des animaux"@fr ;
-    schema:description "Tierschutz-Kontrolle: Kontrollbericht kann vorgelegt werden UND ist nicht älter als 4 Jahre"@de,
-        "Contrôle de la protection des animaux: Un rapport de contrôle peut être présenté ET ne datant pas de plus de 4 ans"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "9D64E2937F2AD51B130DF0CD08583E35"
-    ] ;
-    schema:position 31 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d .
-
 inspectionpoint:20609a96-7331-57bd-bc37-fefecfaf1997 a eCH-0264:InspectionPoint ;
     schema:name "Belegung"@de,
         "Occupations"@fr ;
@@ -872,17 +840,25 @@ inspectionpoint:e0e5edc9-de0f-54f2-8403-cb5e499915b4 a eCH-0264:InspectionPoint 
         "Détention individuelle"@fr ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.10.1"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "24B200DD4B3351A5B88236AA63BBDF42" ;
+        schema:name "11.10.1"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "24B200DD4B3351A5B88236AA63BBDF42"
+        schema:value "F0810071FE761C2908698F9B9FD6239E" ;
+        schema:name "11.6.1"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:068293db-b8d9-59a0-83c2-83347310bc30 ;
+    schema:isPartOf checklist:068293db-b8d9-59a0-83c2-83347310bc30 ,
+        checklist:e8c8b444-3e50-5b6c-8b83-2463c419322c ;
     eCH-0264:checks condition:45ffaed3-b106-5555-8a55-25c8196d9718 ,
-        condition:811ecef3-4605-56a2-9a26-aabfd1f6dbc4 .
+        condition:811ecef3-4605-56a2-9a26-aabfd1f6dbc4 ,
+        condition:a8c5f9f8-0e93-56fb-8d9c-cda1a6d6320e ,
+        condition:ea8b91cc-f90f-5bbd-b409-b83fa9172415 ;
+    schema:description "Einzelhaltung von Ebern und Mastschweinen"@de,
+        "Détention individuelle des jeunes verrats et des porcs à l‘engrais"@fr .
 
 inspectionpoint:3fd9199c-d0b0-54aa-a986-7e1d61610645 a eCH-0264:InspectionPoint ;
     schema:name "Fütterung und Beschäftigung"@de,
@@ -917,22 +893,6 @@ inspectionpoint:b3e88f9a-25bc-5a40-9c81-a510cf236cc9 a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:068293db-b8d9-59a0-83c2-83347310bc30 ;
     eCH-0264:checks condition:0f27dbc7-4245-55af-9af3-3d5d7331d881 ,
         condition:245e9d6a-d056-53b2-9931-52c87cecde36 .
-
-inspectionpoint:8f4ec55c-8464-55e7-b374-b5ddf8dcf34e a eCH-0264:InspectionPoint ;
-    schema:name "Einstreu"@de,
-        "Litière"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.10.5"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "CA9B43C768013EF07C609B2E56F3833C"
-    ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:068293db-b8d9-59a0-83c2-83347310bc30 ;
-    eCH-0264:checks condition:d87f93ff-a5eb-5706-b8ad-185d9f6ed5e3 .
 
 checklist:1d2fddeb-9c6b-58f8-b713-f42ac69f4ddd a eCH-0264:Checklist ;
     schema:name "Rindvieh"@de,
@@ -1149,16 +1109,21 @@ inspectionpoint:b62f0d6d-dcd7-521c-9f79-a79829948e28 a eCH-0264:InspectionPoint 
         "Litière en ordre (propre)"@fr ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.8.1"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "B4F8C43D50F73ADE074C3A97628C87ED" ;
+        schema:name "11.8.1"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "B4F8C43D50F73ADE074C3A97628C87ED"
+        schema:value "CA9B43C768013EF07C609B2E56F3833C" ;
+        schema:name "11.10.5"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:a26e9529-572e-5195-b91e-fdb3b1f6aeed ;
-    eCH-0264:checks condition:112cbd3c-caca-5c34-bb30-4d5cdeb5d7d5 .
+    schema:isPartOf checklist:a26e9529-572e-5195-b91e-fdb3b1f6aeed ,
+        checklist:068293db-b8d9-59a0-83c2-83347310bc30 ;
+    eCH-0264:checks condition:112cbd3c-caca-5c34-bb30-4d5cdeb5d7d5 ,
+        condition:d87f93ff-a5eb-5706-b8ad-185d9f6ed5e3 .
 
 inspectionpoint:45b80347-9dc8-599c-baa1-53ebc656f85e a eCH-0264:InspectionPoint ;
     schema:name "Raufutter Jungtiere"@de,
@@ -1264,25 +1229,6 @@ inspectionpoint:fc610116-021d-5b9d-bdc7-44350a1c154a a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:e8c8b444-3e50-5b6c-8b83-2463c419322c ;
     eCH-0264:checks condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a ,
         condition:c198b52a-7464-5c86-8f36-4abc14ab1f6f .
-
-inspectionpoint:61a2f78a-f47b-5760-9646-03de468dee0d a eCH-0264:InspectionPoint ;
-    schema:name "Einzelhaltung"@de,
-        "Détention individuelle"@fr ;
-    schema:description "Einzelhaltung von Ebern und Mastschweinen"@de,
-        "Détention individuelle des jeunes verrats et des porcs à l‘engrais"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.6.1"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "F0810071FE761C2908698F9B9FD6239E"
-    ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:e8c8b444-3e50-5b6c-8b83-2463c419322c ;
-    eCH-0264:checks condition:ea8b91cc-f90f-5bbd-b409-b83fa9172415 ,
-        condition:a8c5f9f8-0e93-56fb-8d9c-cda1a6d6320e .
 
 inspectionpoint:b699fa33-a8e3-5939-aec7-fa261f30ba6d a eCH-0264:InspectionPoint ;
     schema:name "Kastenstände Deckzeit"@de,

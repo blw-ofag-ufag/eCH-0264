@@ -21,27 +21,26 @@ flowchart LR
 
 ## No repetition
 
-Source systems repeat inspection points for technical reasons. The Acontrol master list 2026 has 2896 points in 143 rubrics; most repetitions differ only in the animal category or the suggested sanction. Here they are recorded once, 850 inspection points in total:
+Source systems repeat inspection points for technical reasons. The Acontrol master list 2026 has 2896 points in 143 rubrics; most repetitions differ only in the animal category or the suggested sanction. Here the checklists of the FOAG have 334 inspection points, and all source points are kept as identifiers, so results from Acontrol can still be mapped. Suggested sanctions, possible defects and focus points are not taken over yet.
 
-- Within a rubric family, points with the **same name** are one inspection point if **all their descriptions are nearly the same** (similarity of at least 0.85 between every pair) and contain **the same numbers**. Different thresholds, areas or ages are different requirements and stay separate.
-- If one description contains the others, it is used. Otherwise the descriptions were merged by hand, or kept apart when they differ in content after all.
-- An inspection point that occurs in several rubrics belongs to all their checklists (`schema:isPartOf`).
-- Suggested sanctions, possible defects and focus points are not taken over yet.
-- All source points are kept as identifiers, so results from Acontrol can still be mapped.
+An inspection point is a guide for the inspector: it bundles conditions that one person can check at one time in one place. It carries no requirement of its own. These rules follow from this:
 
-An inspection point is a guide for the inspector: it bundles conditions that one person can check at one time in one place. It carries no requirement of its own. Three rules follow from this:
+- **Every inspection point checks at least one condition.** Data fields and collective points of the source systems that check nothing are not inspection points. Their identifiers are kept on the checklist they belonged to.
+- **Same conditions, one point.** Two inspection points of the same checklist that check exactly the same conditions are one inspection point.
+- **One point per topic.** Within a top checklist, a topic is one inspection point, however many sub-checklists it belongs to. «Beleuchtung» is one point for all species of «Tierschutz» and checks the conditions of all of them. Which conditions an inspector sees on a given farm follows from the programs and farm features of the conditions (`eCH-0264:appliesTo`, `eCH-0264:concerns`), not from the inspection point.
+- **Bundled by place and time.** In the checklists of the FOAG, points that are checked together are one point: the records at the desk, the stable interior, feeding and water, the outdoor run, a room or station of a plant. A bundle has about three to eight conditions and a name of its own in German, French and Italian («Auslauf und Weide», «Tierarzneimittel: Lagerung und Aufzeichnungen»). The label checklists are not bundled yet.
+- **No more than about 20 points per checklist.** A checklist is what is inspected in one go.
 
-- **Same conditions, one point.** Two inspection points of the same checklist that check exactly the same conditions are one inspection point. If their names differ, the merged point gets a name that covers both («Temperaturkontrolle Kühlraum, Tiefkühlraum», «Aufzeichnungen Pflanzenschutz vollständig (Ort, Datum, Mittel, Aufwandmenge)»), their descriptions are joined, and all source identifiers are kept.
-- **No foreign conditions.** An inspection point that belongs to several checklists checks in each of them only the conditions that concern that checklist. Where a shared point also checked conditions of another program or animal group, it is split: «Auslauffläche entspricht den allgemeinen Anforderungen und den Mindestmassen» is one point per RAUS rubric, each with the minimum areas of its own species.
-- **No more than about 20 points per checklist.** A checklist is what is inspected in one go. Larger checklists should be bundled further; 12 still are (see "Open points").
+A merged point keeps the identifiers of all source points and the joined descriptions of the source. Its name is new where the source names differed.
 
 Inspection points of different publishers that check the same facts are not merged: they belong to different checklists. They point to the **same conditions** instead. Natura-Beef point 003 «Letzte RAUS-Kontrolle», for instance, checks the same conditions as the FOAG section 12.20. Query `src/sparql/examples/04_conditions_checked_by_several_publishers.rq` lists these overlaps.
 
 ## Open points
 
-- 12 checklists have more than 20 inspection points: «Tierärztliche Privatapotheke» (55), «Schlachtbetrieb - Infrastruktur» (53), «Schlachtbetrieb - Prozesse» (52), «IP SUISSE GEMÜSE» (47), «QM Schweizer Fleisch: Allgemein» (42), «IPS LEGEHENNEN» (37), «TNP» (30), «IPS ZUCHTSCHWEINE» (26), «Schlachtbetrieb - Selbstkontrolle» (24), IP-Suisse «Gemüse» (23), «Bio Tierhaltung - allgemein» (22) and the laying hen checklist of Bio Suisse (21). Bundling them needs new point names and a decision on which conditions belong together.
-- 181 inspection points check no condition (collective points and data fields of the source systems).
-- The names of merged points in French and Italian were written for this dataset and are not reviewed by a native speaker.
+- The bundles and their names were proposed with the help of language models and are not reviewed by inspectors. The names in French and Italian are not reviewed by a native speaker.
+- Five checklists have more than 20 inspection points: «QM Schweizer Fleisch: Allgemein» (39), «IPS LEGEHENNEN» (35), «IPS ZUCHTSCHWEINE» (23), «Schlachtbetrieb - Infrastruktur» (22) and «IP SUISSE GEMÜSE» (21).
+- The label checklists (IP-Suisse, Bio Suisse, SwissGAP, QM Schweizer Fleisch, Suisse Garantie, Natura-Beef) are not bundled by place and time: 789 of the 1,123 inspection points are theirs.
+- A few topic points carry many conditions because they span many species or area types, e.g. «Mindestabmessungen und Belegung von Ställen und Gehegen» (33) and «Eingriffe am Tier» (31).
 
 ## Hierarchy of checklists
 

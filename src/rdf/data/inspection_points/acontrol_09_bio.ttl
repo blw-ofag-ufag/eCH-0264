@@ -171,17 +171,29 @@ checklist:24a063c9-9054-5c84-aaaa-89a132db24c5 a eCH-0264:Checklist ;
     schema:validThrough "2026-12-31"^^xsd:date .
 
 inspectionpoint:dbda263c-a616-5499-945c-94f91e3b4090 a eCH-0264:InspectionPoint ;
-    schema:name "Gesamter Betrieb wird biologisch bewirtschaftet"@de,
-        "L'ensemble de l'exploitation est exploité selon les règles de la production biologique"@fr,
-        "L'intera azienda è gestita secondo i principi dell'agricoltura biologica"@it ;
-    schema:description "Alle betriebseigene Flächen werden biologisch bewirtschaftet, oder Ausnahmen ausschliesslich gemäss Bio-V Art. 7 oder Art. 9"@de,
-        "Toutes les surfaces appartenant à l'exploitation sont exploitées selon les règles de la production biologique ou, pour les exceptions, uniquement conformément à l'O bio art. 7 ou art. 9"@fr,
-        "Tutte le superfici proprie dell'azienda sono gestite biologicamente, o deroghe esclusivamente secondo l'art. 7 o l'art. 9 O sull'agricoltura biologica."@it ;
+    schema:name "Gesamtbetrieblichkeit, Flächenabtausch und Umstellungsflächen"@de,
+        "Globalité de l'exploitation, échange et nouvelles surfaces"@fr,
+        "Globalità aziendale, scambio e nuove superfici"@it ;
+    schema:description "Alle betriebseigene Flächen werden biologisch bewirtschaftet, oder Ausnahmen ausschliesslich gemäss Bio-V Art. 7 oder Art. 9\n\nFlächenabtausch nur mit Biobetrieb, Partnerbetrieb ist erfasst\n\nNeue Umstellungs-Flächen: Meldung an Kontrollstelle"@de,
+        "Toutes les surfaces appartenant à l'exploitation sont exploitées selon les règles de la production biologique ou, pour les exceptions, uniquement conformément à l'O bio art. 7 ou art. 9\n\nEchange de parcelles uniquement avec exploitations bio, l'exploitation partenaire est saisie\n\nNouvelles surfaces de reconversion : annonce au service de contrôle"@fr,
+        "Tutte le superfici proprie dell'azienda sono gestite biologicamente, o deroghe esclusivamente secondo l'art. 7 o l'art. 9 O sull'agricoltura biologica.\n\nScambio di superfici solo con aziende bio, l'azienda partner è registrata.\n\nNuove superfici di riconversione: notifica all'ente di controllo."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBCE61D05E0532D0E870A0EAF" ;
         schema:name "09.01_2017, 01"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBCE71D05E0532D0E870A0EAF" ;
+        schema:name "09.01_2017, 02"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBCEC1D05E0532D0E870A0EAF" ;
+        schema:name "09.01_2017, 07"
     ] ;
     schema:position 1 ;
     schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 ;
@@ -189,56 +201,54 @@ inspectionpoint:dbda263c-a616-5499-945c-94f91e3b4090 a eCH-0264:InspectionPoint 
         condition:5d290578-9587-538b-906a-3ca32c50550e ,
         condition:99026a51-3940-5215-9553-1a1812375c78 ,
         condition:10314c4c-7fe9-5f38-895a-3e5c98f9507a ,
-        condition:ed4e9faf-bee0-5105-9bbe-60cb848fd405 .
-
-inspectionpoint:7ac73f55-64aa-5d9d-b691-9fdaeab98295 a eCH-0264:InspectionPoint ;
-    schema:name "Flächenabtausch nur mit Biobetrieb"@de,
-        "Echange de parcelles uniquement avec exploitations bio"@fr,
-        "Scambio di superfici solo con aziende bio"@it ;
-    schema:description "Flächenabtausch nur mit Biobetrieb, Partnerbetrieb ist erfasst"@de,
-        "Echange de parcelles uniquement avec exploitations bio, l'exploitation partenaire est saisie"@fr,
-        "Scambio di superfici solo con aziende bio, l'azienda partner è registrata."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBCE71D05E0532D0E870A0EAF" ;
-        schema:name "09.01_2017, 02"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 ;
-    eCH-0264:checks condition:5f66a6fe-0d78-5a98-bbf9-2b096f33352b .
+        condition:ed4e9faf-bee0-5105-9bbe-60cb848fd405 ,
+        condition:5f66a6fe-0d78-5a98-bbf9-2b096f33352b ,
+        condition:84cf12d7-6c0f-5441-8950-07d58722df92 .
 
 inspectionpoint:9907bab2-2f99-5e2c-a1da-ec40eeeebd5d a eCH-0264:InspectionPoint ;
-    schema:name "Biobetrieb anerkannt"@de,
-        "Exploitation bio reconnue"@fr,
-        "Azienda bio riconosciuta"@it ;
-    schema:description "Biobetrieb von Kanton und BLW anerkannt, Warenfluss und Buchhaltung getrennt"@de,
-        "L'exploitation bio est reconnue par le canton et l'OFAG, flux des marchandises et comptabilité séparée"@fr,
-        "Azienda bio riconosciuta da Cantone e UFAG, flusso delle merci e contabilità separati."@it ;
+    schema:name "Anerkennung, Buchhaltung und getrennter Warenfluss"@de,
+        "Reconnaissance, comptabilité et flux de marchandises séparé"@fr,
+        "Riconoscimento, contabilità e flusso separato delle merci"@it ;
+    schema:description "Biobetrieb von Kanton und BLW anerkannt, Warenfluss und Buchhaltung getrennt\n\nDem Kontrollverfahren unterstellte Tätigkeit von anderen Tätigkeiten durch getrennten Warenfluss/separate Buchhaltung abgegrenzt"@de,
+        "L'exploitation bio est reconnue par le canton et l'OFAG, flux des marchandises et comptabilité séparée\n\nL'activité concernée par la procédure de contrôle est dissociée des autres activités par la séparation du flux des marchandises et de la comptabilité"@fr,
+        "Azienda bio riconosciuta da Cantone e UFAG, flusso delle merci e contabilità separati.\n\nL'attività sottoposta alla procedura di controllo è delimitata dalle altre attività attraverso un flusso delle merci separato / una contabilità separata."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBCE81D05E0532D0E870A0EAF" ;
         schema:name "09.01_2017, 03"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBCEA1D05E0532D0E870A0EAF" ;
+        schema:name "09.01_2017, 05"
     ] ;
     schema:position 3 ;
     schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 ;
     eCH-0264:checks condition:093fa4dc-5004-5da3-b221-101b3fb56320 ,
         condition:0195dec2-92bd-5238-9e4f-729909879a2c ,
-        condition:7dbb244d-aae6-56dd-a27b-b9508c2474fb .
+        condition:7dbb244d-aae6-56dd-a27b-b9508c2474fb ,
+        condition:06911a46-71d8-5bea-b057-4d9c62bd479c .
 
 inspectionpoint:11cc694c-87ce-5efb-a2aa-d750da851f52 a eCH-0264:InspectionPoint ;
-    schema:name "Bewilligung für schrittweise Umstellung vorhanden"@de,
-        "Une autorisation pour reconversion progressive est disponible"@fr,
-        "Autorizzazione per una riconversione graduale disponibile"@it ;
-    schema:description "Umstellungsplan vorhanden und erfüllt; Bewilligung für schrittweise Umstellung vorhanden, Auflagen erfüllt"@de,
-        "Le plan de reconversion est disponible et respecté ; l'autorisation pour reconversion progressive est disponible, les exigences sont respectées"@fr,
-        "Piano di conversione disponibile e rispettato; autorizzazione per una riconversione graduale disponibile, oneri adempiuti."@it ;
+    schema:name "Schrittweise Umstellung: Plan, Abgrenzung und Abdrift"@de,
+        "Reconversion par étapes: plan, délimitation et dérive"@fr,
+        "Conversione graduale: piano, delimitazione e deriva"@it ;
+    schema:description "Umstellungsplan vorhanden und erfüllt; Bewilligung für schrittweise Umstellung vorhanden, Auflagen erfüllt\n\n-"@de,
+        "Le plan de reconversion est disponible et respecté ; l'autorisation pour reconversion progressive est disponible, les exigences sont respectées\n\n-"@fr,
+        "Piano di conversione disponibile e rispettato; autorizzazione per una riconversione graduale disponibile, oneri adempiuti.\n\n-"@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBCE91D05E0532D0E870A0EAF" ;
         schema:name "09.01_2017, 04"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBCEB1D05E0532D0E870A0EAF" ;
+        schema:name "09.01_2017, 06"
     ] ;
     schema:position 4 ;
     schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 ;
@@ -250,108 +260,32 @@ inspectionpoint:11cc694c-87ce-5efb-a2aa-d750da851f52 a eCH-0264:InspectionPoint 
         condition:958ff19e-7730-5ce2-a986-2b537af06d25 ,
         condition:8fab229b-0bea-5abf-a922-c8cdc04cf859 .
 
-inspectionpoint:044d0715-e0a6-54f3-96b6-870fd38ab683 a eCH-0264:InspectionPoint ;
-    schema:name "Verarbeitung / Handelstätigkeit: getrennter Warenfluss"@de,
-        "Transformation/activité commerciale : flux de marchandises séparés"@fr,
-        "Trasformazione / attività commerciale: flusso di merci separato"@it ;
-    schema:description "Dem Kontrollverfahren unterstellte Tätigkeit von anderen Tätigkeiten durch getrennten Warenfluss/separate Buchhaltung abgegrenzt"@de,
-        "L'activité concernée par la procédure de contrôle est dissociée des autres activités par la séparation du flux des marchandises et de la comptabilité"@fr,
-        "L'attività sottoposta alla procedura di controllo è delimitata dalle altre attività attraverso un flusso delle merci separato / una contabilità separata."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBCEA1D05E0532D0E870A0EAF" ;
-        schema:name "09.01_2017, 05"
-    ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 ;
-    eCH-0264:checks condition:06911a46-71d8-5bea-b057-4d9c62bd479c .
-
-inspectionpoint:ad6e40a3-8c58-5ac3-85e4-aba4a91eb466 a eCH-0264:InspectionPoint ;
-    schema:name "Massnahmen gegen Abdrift getroffen, keine Spuren von Abdrift feststellbar"@de,
-        "Exécution des mesures contre la dérive, pas de trace de dérive constatée"@fr,
-        "Provvedimenti contro la deriva adottati, nessuna traccia di deriva rilevabile"@it ;
-    schema:description "-"@de,
-        "-"@fr,
-        "-"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBCEB1D05E0532D0E870A0EAF" ;
-        schema:name "09.01_2017, 06"
-    ] ;
-    schema:position 6 ;
-    schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 ;
-    eCH-0264:checks condition:c8e3571d-c24a-58c4-b2b3-1c761a8a715e .
-
-inspectionpoint:b13c24b4-7911-5439-af37-e1bd0645867a a eCH-0264:InspectionPoint ;
-    schema:name "Neue Umstellungs-Flächen gemeldet"@de,
-        "Nouvelles surfaces de reconversion annoncées"@fr,
-        "Nuove superfici di riconversione notificate"@it ;
-    schema:description "Neue Umstellungs-Flächen: Meldung an Kontrollstelle"@de,
-        "Nouvelles surfaces de reconversion : annonce au service de contrôle"@fr,
-        "Nuove superfici di riconversione: notifica all'ente di controllo."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBCEC1D05E0532D0E870A0EAF" ;
-        schema:name "09.01_2017, 07"
-    ] ;
-    schema:position 7 ;
-    schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 ;
-    eCH-0264:checks condition:84cf12d7-6c0f-5441-8950-07d58722df92 .
-
 inspectionpoint:1ba06c1a-0c66-5684-9a35-1d57ccaa0536 a eCH-0264:InspectionPoint ;
-    schema:name "Hofdüngerlieferant erfüllt ÖLN"@de,
-        "Le fournisseur d'engrais de ferme fournit les PER"@fr,
-        "Adempimento della PER da parte del fornitore di concime aziendale"@it ;
-    schema:description "Hofdüngerlieferant erfüllt ÖLN, Kontrolle über Hoduflu"@de,
-        "Le fournisseur d'engrais de ferme fournit les PER, contrôle par le biais d'Hoduflu"@fr,
-        "Il fornitore di concime aziendale adempie le esigenze PER, controllo attraverso HODUFLU."@it ;
+    schema:name "Düngung: zugelassene Dünger, Nährstoffmenge und Herkunft"@de,
+        "Fumure: engrais autorisés, quantités et provenance"@fr,
+        "Concimazione: concimi ammessi, quantità e provenienza"@it ;
+    schema:description "Hofdüngerlieferant erfüllt ÖLN, Kontrolle über Hoduflu\n\nZugelassene Dünger anwendungskonform eingesetzt (Bedarfsnachweis P, K, Ca vorhanden, '), weitere Vorschriften gemäss Anhang 2 der WBF-Bio-Verordnung eingehalten\n\nSchwermetall-Höchstgehalte sind nicht überschritten"@de,
+        "Le fournisseur d'engrais de ferme fournit les PER, contrôle par le biais d'Hoduflu\n\nEngrais admis utilisés conformément à l'usage (preuve du besoin, P, K, Ca disponible, ') ; les autres prescriptions de l'annexe 2 de l'ordonnance du DEFR sur l'agriculture biologique sont respectées\n\nLes teneurs maximales en métaux lourds ne sont pas dépassées"@fr,
+        "Il fornitore di concime aziendale adempie le esigenze PER, controllo attraverso HODUFLU.\n\nImpiego dei concimi autorizzati conforme alle prescrizioni d'applicazione (prova del fabbisogno di P, K, Ca disponibile), altre prescrizioni secondo l'allegato 2 O del DEFR sull'agricoltura biologica.\n\nIl tenore massimo in metalli pesanti non è superato."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBCEF1D05E0532D0E870A0EAF" ;
         schema:name "09.02_2018, 09.02.1, 01"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
-    eCH-0264:checks condition:f1d2acdf-026f-5e8e-9b59-5a0a23d2fd54 .
-
-inspectionpoint:877f9a3f-0b36-57e0-887d-6147d0314aa6 a eCH-0264:InspectionPoint ;
-    schema:name "Max. Menge ausgebrachter Nährstoffe eingehalten (2,5 DGVE/ha düngbare Fläche)"@de,
-        "La quantité maximale d'éléments fertilisants épandus est respectée (2,5 UGBF/ha de surface fertilisable)"@fr,
-        "Quantità massima di sostanze nutritive sparse rispettata (2,5 UBGF/ha superficie concimabile)"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBCF01D05E0532D0E870A0EAF" ;
         schema:name "09.02_2018, 09.02.1, 02"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
-    eCH-0264:checks condition:d8df71ef-bcf8-56c0-95ea-deb462314356 .
-
-inspectionpoint:114b08f0-05ff-5215-8d0a-e9a828ef1caa a eCH-0264:InspectionPoint ;
-    schema:name "Nur zugelassene N-Dünger eingesetzt"@de,
-        "Uniquement utilisation d'engrais N autorisé"@fr,
-        "Impiego esclusivo di concimi N autorizzati"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBCF11D05E0532D0E870A0EAF" ;
         schema:name "09.02_2018, 09.02.1, 03"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
-    eCH-0264:checks condition:52437b36-d3d1-59b1-a916-488a7aee4c39 ,
-        condition:3299d0d0-520f-5aab-bf64-2036a437cae6 .
-
-inspectionpoint:ccaad456-0c8a-5125-b73c-78c51d698ddd a eCH-0264:InspectionPoint ;
-    schema:name "Nur zugelassene Dünger, Bodenverbesserungsmittel und Kompost eingesetzt"@de,
-        "Uniquement des engrais, amendements et composts autorisés utilisés"@fr,
-        "Utilizzati solo concimi, ammendanti e compost autorizzati"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBCF21D05E0532D0E870A0EAF" ;
@@ -360,12 +294,29 @@ inspectionpoint:ccaad456-0c8a-5125-b73c-78c51d698ddd a eCH-0264:InspectionPoint 
     [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBCF41D05E0532D0E870A0EAF" ;
+        schema:name "09.02_2018, 09.02.1, 06"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBCF51D05E0532D0E870A0EAF" ;
+        schema:name "09.02_2018, 09.02.1, 07"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBCF61D05E0532D0E870A0EAF" ;
         schema:name "09.02_2018, 09.02.1, 08"
     ] ;
-    schema:position 4 ;
+    schema:position 1 ;
     schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
-    eCH-0264:checks condition:3299d0d0-520f-5aab-bf64-2036a437cae6 .
+    eCH-0264:checks condition:f1d2acdf-026f-5e8e-9b59-5a0a23d2fd54 ,
+        condition:3299d0d0-520f-5aab-bf64-2036a437cae6 ,
+        condition:52437b36-d3d1-59b1-a916-488a7aee4c39 ,
+        condition:52eda960-7dc9-55c2-bf02-d80e536242fb ,
+        condition:574a5010-62b5-5700-90f0-07e7bbfbeea4 ,
+        condition:d8df71ef-bcf8-56c0-95ea-deb462314356 .
 
 inspectionpoint:18d7dd15-33d8-5f79-aef5-f030ca03203b a eCH-0264:InspectionPoint ;
     schema:name "Nur zugelassene Dünger, Bodenverbesserungsmittel, Kompost und Pflanzenschutzmittel gelagert"@de,
@@ -396,86 +347,36 @@ inspectionpoint:18d7dd15-33d8-5f79-aef5-f030ca03203b a eCH-0264:InspectionPoint 
         "Aucun produit phytosanitaire, herbicide, régulateur de croissance ou produits de défanage non autorisé n'est stocké dans la ferme (en cas de produits stockés, la preuve doit être apportée qu'ils ne sont pas utilisés)"@fr,
         "Nessun immagazzinamento in azienda di PF, erbicidi, regolatori della crescita o prodotti per il disseccamento non autorizzati (in caso di immagazzinamento va dimostrato che non vengono utilizzati)."@it .
 
-inspectionpoint:7345a9de-8814-5fe9-86c0-1fca70826ca3 a eCH-0264:InspectionPoint ;
-    schema:name "Dünger anwendungskonform eingesetzt"@de,
-        "Engrais utilisé conformément à l'usage"@fr,
-        "Impiego dei concimi conforme alle prescrizioni d'applicazione"@it ;
-    schema:description "Zugelassene Dünger anwendungskonform eingesetzt (Bedarfsnachweis P, K, Ca vorhanden, '), weitere Vorschriften gemäss Anhang 2 der WBF-Bio-Verordnung eingehalten"@de,
-        "Engrais admis utilisés conformément à l'usage (preuve du besoin, P, K, Ca disponible, ') ; les autres prescriptions de l'annexe 2 de l'ordonnance du DEFR sur l'agriculture biologique sont respectées"@fr,
-        "Impiego dei concimi autorizzati conforme alle prescrizioni d'applicazione (prova del fabbisogno di P, K, Ca disponibile), altre prescrizioni secondo l'allegato 2 O del DEFR sull'agricoltura biologica."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBCF41D05E0532D0E870A0EAF" ;
-        schema:name "09.02_2018, 09.02.1, 06"
-    ] ;
-    schema:position 6 ;
-    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
-    eCH-0264:checks condition:3299d0d0-520f-5aab-bf64-2036a437cae6 ,
-        condition:574a5010-62b5-5700-90f0-07e7bbfbeea4 .
-
-inspectionpoint:0293497b-c7f2-575c-a4d9-54384a713af9 a eCH-0264:InspectionPoint ;
-    schema:name "Zugeführtes Gärgut ist Verordnungskonform"@de,
-        "Le digestat apporté est conforme à l'ordonnance"@fr,
-        "Apporto di prodotti ottenuti dalla fermentazione conforme alle disposizioni d'ordinanza"@it ;
-    schema:description "Schwermetall-Höchstgehalte sind nicht überschritten"@de,
-        "Les teneurs maximales en métaux lourds ne sont pas dépassées"@fr,
-        "Il tenore massimo in metalli pesanti non è superato."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBCF51D05E0532D0E870A0EAF" ;
-        schema:name "09.02_2018, 09.02.1, 07"
-    ] ;
-    schema:position 7 ;
-    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
-    eCH-0264:checks condition:52eda960-7dc9-55c2-bf02-d80e536242fb ,
-        condition:3299d0d0-520f-5aab-bf64-2036a437cae6 .
-
 inspectionpoint:55b1868c-78ec-594c-884a-13a9560f7000 a eCH-0264:InspectionPoint ;
-    schema:name "Nur PSM eingesetzt, die gemäss Anhang 1 WBF-Bio-V zugelassen sind"@de,
-        "Uniquement utilisation de PPh autorisés en vertu de l'annexe 1 de l'O bio DEFR"@fr,
-        "Impiego esclusivo di PF autorizzati giusta l'allegato 1 O del DEFR sull'agricoltura biologica"@it ;
+    schema:name "Pflanzenschutz: zugelassene Mittel und Anwendung"@de,
+        "Protection des plantes: produits autorisés et utilisation"@fr,
+        "Protezione dei vegetali: prodotti ammessi e impiego"@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBCF91D05E0532D0E870A0EAF" ;
         schema:name "09.02_2018, 09.02.2, 01"
-    ] ;
-    schema:position 10 ;
-    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
-    eCH-0264:checks condition:01606e57-9016-525a-8f4d-e0c5e0691d9e .
-
-inspectionpoint:d55d8043-2f89-53a6-9894-1f73b3f873b2 a eCH-0264:InspectionPoint ;
-    schema:name "Gemäss Anhang 1 WBF-Bio-V zugelassene PSM richtig angewendet"@de,
-        "Utilisation correcte des PPh autorisés en vertu de l'annexe 1 O bio DEFR"@fr,
-        "Corretta applicazione dei PF autorizzati secondo l'allegato 1 O del DEFR sull'agricoltura biologica"@it ;
-    schema:description "Zugelassene PSM richtig angewendet (Indikation vorhanden, richtige Konzentration, Wartefristen)"@de,
-        "Les PPh autorisés sont utilisés correctement (indication disponible, concentration correcte, délais d'attente)"@fr,
-        "Corretta applicazione dei PF autorizzati (indicazione presente, concentrazione giusta, termini d'attesa)."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBCFA1D05E0532D0E870A0EAF" ;
         schema:name "09.02_2018, 09.02.2, 02"
-    ] ;
-    schema:position 11 ;
-    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
-    eCH-0264:checks condition:a1b12c16-2bc9-56a1-bd3c-4985f1fc37c0 .
-
-inspectionpoint:570061de-d068-534c-8aaa-5704fa98e5a2 a eCH-0264:InspectionPoint ;
-    schema:name "Keine Herbizide, Wachstumsregulatoren und Welkemittel eingesetzt"@de,
-        "Pas d'utilisation d'herbicides, de régulateurs de croissance ni de produits de défanage"@fr,
-        "Nessun impiego di erbicidi, regolatori della crescita e prodotti per il disseccamento"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBCFC1D05E0532D0E870A0EAF" ;
         schema:name "09.02_2018, 09.02.2, 04"
     ] ;
-    schema:position 13 ;
+    schema:position 10 ;
     schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
-    eCH-0264:checks condition:a2243a5a-3810-55a0-8f6d-de0696877794 .
+    eCH-0264:checks condition:01606e57-9016-525a-8f4d-e0c5e0691d9e ,
+        condition:a1b12c16-2bc9-56a1-bd3c-4985f1fc37c0 ,
+        condition:a2243a5a-3810-55a0-8f6d-de0696877794 ;
+    schema:description "Zugelassene PSM richtig angewendet (Indikation vorhanden, richtige Konzentration, Wartefristen)"@de,
+        "Les PPh autorisés sont utilisés correctement (indication disponible, concentration correcte, délais d'attente)"@fr,
+        "Corretta applicazione dei PF autorizzati (indicazione presente, concentrazione giusta, termini d'attesa)."@it .
 
 inspectionpoint:ac973f3e-269a-5fad-ba63-14fea6827604 a eCH-0264:InspectionPoint ;
     schema:name "Angaben zur Ausbringungsmethode der PSM sowie Inventar Zukauf von PSM und Dünger vorhanden und vollständig"@de,
@@ -492,82 +393,61 @@ inspectionpoint:ac973f3e-269a-5fad-ba63-14fea6827604 a eCH-0264:InspectionPoint 
     eCH-0264:checks condition:4abfbd02-8a77-5055-a0f4-f7553b91be07 .
 
 inspectionpoint:9731aeb6-19bf-56d5-bedd-59865c01d42c a eCH-0264:InspectionPoint ;
-    schema:name "Saat- und Pflanzgutjournal vorhanden und nachgeführt"@de,
-        "Journal des semences et des plants disponible et mis à jour"@fr,
-        "Registro di sementi e materiale vegetale disponibile e aggiornato"@it ;
+    schema:name "Saat- und Pflanzgut: Journal und biologische Herkunft"@de,
+        "Semences et plants: journal et origine biologique"@fr,
+        "Sementi e materiale vegetale: registro e origine biologica"@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBCFF1D05E0532D0E870A0EAF" ;
         schema:name "09.03_2017, 01"
-    ] ;
-    schema:position 8 ;
-    schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 ;
-    eCH-0264:checks condition:4abfbd02-8a77-5055-a0f4-f7553b91be07 .
-
-inspectionpoint:d1b4e7fc-d6da-50cf-bd30-9fbc886c3f36 a eCH-0264:InspectionPoint ;
-    schema:name "Verwendung von biologischem Saat- oder Pflanzgut sowie vegetativem Vermehrungsmaterial"@de,
-        "Utilisation de semences ou de plants et de matériel de multiplication végétative biologiques"@fr,
-        "Utilizzo di sementi biologiche o materiale vegetale biologico nonché di materiale vegetativo di moltiplicazione"@it ;
-    schema:description "Verwendetes Saatgut, Pflanzgut und vegetatives Vermehrungsmaterial stammt aus biologischem Anbau oder es liegt ein Nachweis der Nichtverfügbarkeit von OrganicXseeds gemäss BioV Art. 13 vor. Saatgut, Pflanzgut oder vegetatives Vermehrungsmaterial ist nicht mit unzulässigen Düngern oder Pflanzenschutzmitteln behandelt"@de,
-        "Les semences, les plants et le matériel de multiplication végétative utilisés proviennent de l'agriculture biologique ou la preuve est faite que des OrganicXseeds ne sont pas disponibles, conformément à l'art. 13 O bio. Les semences, les plants ou le matériel de multiplication végétative ne sont pas traités à l'aide d'engrais ou de produits phytosanitaires non autorisés"@fr,
-        "Le sementi, il materiale vegetale e il materiale vegetativo di moltiplicazione utilizzati provengono dalla coltivazione biologica o vi è la prova dell'offerta non disponibile in OrganicXseeds secondo l'art. 13 O sull'agricoltura biologica. Le sementi, il materiale vegetale o il materiale vegetativo di moltiplicazione non sono trattati con concimi o prodotti fitosanitari non autorizzati."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD001D05E0532D0E870A0EAF" ;
         schema:name "09.03_2017, 02"
     ] ;
-    schema:position 9 ;
+    schema:position 8 ;
     schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 ;
-    eCH-0264:checks condition:d765b1f4-0a1c-52c3-b7ea-606b6b1e2b5e ,
+    eCH-0264:checks condition:4abfbd02-8a77-5055-a0f4-f7553b91be07 ,
+        condition:56b19b4b-b03f-5f77-af3a-48a7606c1296 ,
         condition:c27c4e61-7f24-58ae-90ba-c76a9e07a649 ,
-        condition:56b19b4b-b03f-5f77-af3a-48a7606c1296 .
+        condition:d765b1f4-0a1c-52c3-b7ea-606b6b1e2b5e ;
+    schema:description "Verwendetes Saatgut, Pflanzgut und vegetatives Vermehrungsmaterial stammt aus biologischem Anbau oder es liegt ein Nachweis der Nichtverfügbarkeit von OrganicXseeds gemäss BioV Art. 13 vor. Saatgut, Pflanzgut oder vegetatives Vermehrungsmaterial ist nicht mit unzulässigen Düngern oder Pflanzenschutzmitteln behandelt"@de,
+        "Les semences, les plants et le matériel de multiplication végétative utilisés proviennent de l'agriculture biologique ou la preuve est faite que des OrganicXseeds ne sont pas disponibles, conformément à l'art. 13 O bio. Les semences, les plants ou le matériel de multiplication végétative ne sont pas traités à l'aide d'engrais ou de produits phytosanitaires non autorisés"@fr,
+        "Le sementi, il materiale vegetale e il materiale vegetativo di moltiplicazione utilizzati provengono dalla coltivazione biologica o vi è la prova dell'offerta non disponibile in OrganicXseeds secondo l'art. 13 O sull'agricoltura biologica. Le sementi, il materiale vegetale o il materiale vegetativo di moltiplicazione non sono trattati con concimi o prodotti fitosanitari non autorizzati."@it .
 
 inspectionpoint:8bccc4ba-e8c2-5036-be19-10485fec40c8 a eCH-0264:InspectionPoint ;
-    schema:name "Pflanzenproduktion nur in lebendigem Boden"@de,
-        "Production végétale uniquement sur un sol vivant"@fr,
-        "Produzione vegetale solo su suolo vivo"@it ;
+    schema:name "Boden und Substrate: Hydrokultur, Dämpfen, Pilzsubstrat"@de,
+        "Sol et substrats: hydroculture, vapeur, substrat à champignons"@fr,
+        "Suolo e substrati: idrocoltura, vaporizzazione, funghi"@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD021D05E0532D0E870A0EAF" ;
         schema:name "09.04_2017, 01"
-    ] ;
-    schema:position 10 ;
-    schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 ;
-    eCH-0264:checks condition:0951fd3c-6571-5244-b31a-d1350f023bc1 .
-
-inspectionpoint:735a5145-2ba4-568e-98fe-817a32a2b961 a eCH-0264:InspectionPoint ;
-    schema:name "Erde nur im gedeckten Gemüseanbau und in der Setzlingsanzucht gedämpft"@de,
-        "Vaporisation du sol seulement dans les cultures sous abri et la culture de plantons"@fr,
-        "Sterilizzazione del suolo tramite vapore solo nell'orticoltura protetta e nella produzione di piantine"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD031D05E0532D0E870A0EAF" ;
         schema:name "09.04_2017, 02"
-    ] ;
-    schema:position 11 ;
-    schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 ;
-    eCH-0264:checks condition:8d3e30d9-d203-5198-b548-b36e52b31b99 .
-
-inspectionpoint:6299de7f-2cc1-5005-90fc-433099fadaee a eCH-0264:InspectionPoint ;
-    schema:name "Pilze: Korrekte Rezeptur des Substrates und nachvollziehbarer Warenfluss"@de,
-        "Champignons : composition correcte du substrat et flux de marchandises compréhensible"@fr,
-        "Funghi: corretta composizione iniziale del substrato e flusso delle merci rintracciabile"@it ;
-    schema:description "Korrekte Rezeptur des Substrates und nachvollziehbarer Warenfluss Substrat nur aus Bestandteilen gemässe WBF Bio-V Anhang 2 Ziffer 5"@de,
-        "Composition correcte du substrat et flux de marchandises compréhensible Le substrat n'est constitué que de composants prévus dans l'O bio DEFR, annexe 2, ch. 5"@fr,
-        "Corretta composizione iniziale del substrato e flusso delle merci rintracciabile Composizione del substrato limitata agli elementi di cui all'allegato 2 n. 5 O del DEFR sull'agricoltura biologica."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC7121D05E0532D0E870A0EAF" ;
         schema:name "09.05_2017, 01"
     ] ;
-    schema:position 12 ;
+    schema:position 10 ;
     schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 ;
-    eCH-0264:checks condition:39f18894-c3ef-5b32-8d30-ec1878b67921 .
+    eCH-0264:checks condition:0951fd3c-6571-5244-b31a-d1350f023bc1 ,
+        condition:39f18894-c3ef-5b32-8d30-ec1878b67921 ,
+        condition:8d3e30d9-d203-5198-b548-b36e52b31b99 ;
+    schema:description "Korrekte Rezeptur des Substrates und nachvollziehbarer Warenfluss Substrat nur aus Bestandteilen gemässe WBF Bio-V Anhang 2 Ziffer 5"@de,
+        "Composition correcte du substrat et flux de marchandises compréhensible Le substrat n'est constitué que de composants prévus dans l'O bio DEFR, annexe 2, ch. 5"@fr,
+        "Corretta composizione iniziale del substrato e flusso delle merci rintracciabile Composizione del substrato limitata agli elementi di cui all'allegato 2 n. 5 O del DEFR sull'agricoltura biologica."@it .
 
 inspectionpoint:88197738-71f8-5050-8a75-0958ae2977df a eCH-0264:InspectionPoint ;
     schema:name "Sammeln von Wildpflanzen: Anforderungen eingehalten"@de,
@@ -589,111 +469,109 @@ inspectionpoint:88197738-71f8-5050-8a75-0958ae2977df a eCH-0264:InspectionPoint 
         condition:1bf688e7-2117-527b-9d27-befc7d47f374 .
 
 inspectionpoint:eacfed75-1c2b-563d-bc28-a446ca89095b a eCH-0264:InspectionPoint ;
-    schema:name "Tierbestandesverzeichnis vorhanden"@de,
-        "Registre de l'effectif des animaux disponible"@fr,
-        "Registro dell'effettivo di animali disponibile"@it ;
-    schema:description "Tierbestandesverzeichnis oder gleichwertige Aufzeichnung für alle Tiergattungen vorhanden und nachgeführt, insbesondere Register mit Tieren, die nicht in der TVD erfasst sind"@de,
-        "Disponibilité et mise à jour du registre de l'effectif des animaux ou d'un enregistrement équivalent pour toutes les espèces animales, notamment un registre des animaux qui ne sont pas inscrits dans la BDTA"@fr,
-        "Elenco dell'effettivo di animali o registrazione equivalente per tutte le categorie di animali disponibile e aggiornato, in particolare registro degli animali non registrati sulla BDTA."@it ;
+    schema:name "Tierbestand: Verzeichnis, Herkunft und Zukauf"@de,
+        "Effectif d'animaux: registre, provenance et achats"@fr,
+        "Effettivo di animali: registro, provenienza e acquisti"@it ;
+    schema:description "Tierbestandesverzeichnis oder gleichwertige Aufzeichnung für alle Tiergattungen vorhanden und nachgeführt, insbesondere Register mit Tieren, die nicht in der TVD erfasst sind\n\nWartefristen gemäss Art. 16f Abs. 2 nach Tierzukauf eingehalten"@de,
+        "Disponibilité et mise à jour du registre de l'effectif des animaux ou d'un enregistrement équivalent pour toutes les espèces animales, notamment un registre des animaux qui ne sont pas inscrits dans la BDTA\n\nRespecter les délais d'attente prévus à l'art. 16f, al. 2, après l'achat d'animaux"@fr,
+        "Elenco dell'effettivo di animali o registrazione equivalente per tutte le categorie di animali disponibile e aggiornato, in particolare registro degli animali non registrati sulla BDTA.\n\nRispetto dei termini d'attesa di cui all'art. 16f cpv. 2."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD081D05E0532D0E870A0EAF" ;
         schema:name "09.07_2017, 09.7.1, 01"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBD0F1D05E0532D0E870A0EAF" ;
+        schema:name "09.07_2017, 09.7.2, 07"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBDA81D05E0532D0E870A0EAF" ;
+        schema:name "09.07_2017, 09.7.3, 04"
     ] ;
     schema:position 1 ;
     schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
-    eCH-0264:checks condition:4abfbd02-8a77-5055-a0f4-f7553b91be07 .
+    eCH-0264:checks condition:4abfbd02-8a77-5055-a0f4-f7553b91be07 ,
+        condition:2cd800a7-bf70-55e4-ab70-be738a0912d5 ,
+        condition:3f48498a-0897-5751-a111-0076253f32be ,
+        condition:45e52e9f-5ef5-5aba-af65-91bd439ce3fa .
 
 inspectionpoint:af0bdf36-d9c9-5097-9025-9d21563c5243 a eCH-0264:InspectionPoint ;
-    schema:name "Behandlungsjournal vorhanden"@de,
-        "Journal des traitements disponible"@fr,
-        "Giornale dei trattamenti disponibile"@it ;
-    schema:description "Behandlungsjournal für alle Tiergattungen vorhanden und korrekt nachgeführt, verdoppelte Wartezeit eingetragen"@de,
-        "Journal des traitements disponible et bien tenu pour toutes les espèces d'animaux, indiquer les délais d'attente doublés"@fr,
-        "Giornale dei trattamenti per tutte le categorie di animali disponibile e debitamente aggiornato, termine d'attesa raddoppiato indicato."@it ;
+    schema:name "Tierarzneimittel: Behandlungsjournal, Einsatz und Wartefristen"@de,
+        "Médicaments vétérinaires: journal, emploi, délais d'attente"@fr,
+        "Medicamenti veterinari: registro, impiego e termini d'attesa"@it ;
+    schema:description "Behandlungsjournal für alle Tiergattungen vorhanden und korrekt nachgeführt, verdoppelte Wartezeit eingetragen\n\nMedikamente nur mit Indikation eingesetzt\n\nDoppelte Wartefristen bei der Verabreichung von chemisch-synthetischen Arzneimitteln eingehalten (Ausnahme: Trockensteller)\n\nBei mehr als 3 Behandlungen mit Tierarzneimitteln Umstellungszeiträume nach Art 16f durchlaufen"@de,
+        "Journal des traitements disponible et bien tenu pour toutes les espèces d'animaux, indiquer les délais d'attente doublés\n\nLes médicaments ne sont utilisés qu'avec indication\n\nRespecter les délais d'attente doubles en cas d'administration de médicaments chimiques de synthèse (exception : tarisseurs)\n\nDans le cas de plus de 3 traitements à l'aide de médicaments vétérinaires, les périodes de reconversion sont appliquées conformément à l'art. 16f"@fr,
+        "Giornale dei trattamenti per tutte le categorie di animali disponibile e debitamente aggiornato, termine d'attesa raddoppiato indicato.\n\nUtilizzo esclusivo di medicamenti con indicazione.\n\nRispetto di termini d'attesa raddoppiati in caso di somministrazione di medicamenti ottenuti per sintesi chimica (eccezione: prodotti antimastitici per trattamento in asciutta).\n\nIn caso di più di 3 trattamenti con medicamenti veterinari si applicano i periodi di conversione di cui all'art. 16f."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD091D05E0532D0E870A0EAF" ;
         schema:name "09.07_2017, 09.7.1, 02"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBD0C1D05E0532D0E870A0EAF" ;
+        schema:name "09.07_2017, 09.7.2, 02"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBD0D1D05E0532D0E870A0EAF" ;
+        schema:name "09.07_2017, 09.7.2, 04"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBD0E1D05E0532D0E870A0EAF" ;
+        schema:name "09.07_2017, 09.7.2, 05"
     ] ;
     schema:position 2 ;
     schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
     eCH-0264:checks condition:47042f32-f63c-5b8e-b762-5b9a88e4a40e ,
         condition:a4cc4171-ab4d-5108-9b29-093cf3c46995 ,
         condition:a6046b8e-e0a8-58e3-8c98-0e6b5ac01a8e ,
-        condition:b39b074f-9682-5a29-b8c3-97aec8fa47e4 .
+        condition:b39b074f-9682-5a29-b8c3-97aec8fa47e4 ,
+        condition:9301506a-6bcd-5325-8d08-ae5a7327f342 ,
+        condition:af5ff047-924b-5cf5-9267-ed0e79f8f8d0 .
 
 inspectionpoint:3b67dfd9-1cf8-5305-9ff2-5d485ed8e291 a eCH-0264:InspectionPoint ;
-    schema:name "Nur erlaubte zootechnischen Massnahmen (Bio-VO)"@de,
-        "Uniquement mesures zootechniques admises (O bio)"@fr,
-        "Solo provvedimenti zootecnici autorizzati (O-bio)"@it ;
-    schema:description "Nur erlaubte zootechnischen Massnahmen gemäss Art. 16e Bio-Verordnung ausgeführt"@de,
-        "Seules des mesures zootechniques admises selon l'art. 16e de l'ordonnance sur l'agriculture biologique ont été mises en œuvre"@fr,
-        "Applicazione esclusiva di provvedimenti zootecnici ammessi secondo l'art. 16e O sull'agricoltura biologica."@it ;
+    schema:name "Eingriffe am Tier, Anbindehaltung und Einzelboxen"@de,
+        "Interventions sur l'animal, détention à l'attache, box"@fr,
+        "Interventi sull'animale, stabulazione fissa e box individuali"@it ;
+    schema:description "Nur erlaubte zootechnischen Massnahmen gemäss Art. 16e Bio-Verordnung ausgeführt\n\nTiere sind nicht angebunden (Ausnahmen: Rindvieh)\n\nKälber, Lämmer und Ziegen nur bis zum Alter von 1 Woche in Einzelboxen gehalten"@de,
+        "Seules des mesures zootechniques admises selon l'art. 16e de l'ordonnance sur l'agriculture biologique ont été mises en œuvre\n\nLes animaux ne sont pas attachés (exceptions : bovins)\n\nVeaux, agneaux et chevreaux gardés jusqu'à l'âge de 1 semaine dans un box individuel"@fr,
+        "Applicazione esclusiva di provvedimenti zootecnici ammessi secondo l'art. 16e O sull'agricoltura biologica.\n\nAnimali non tenuti in stabulazione fissa (eccezione: bovini).\n\nVitelli, agnelli e caprini in box individuali soltanto fino a 1 settimana d'età."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD0B1D05E0532D0E870A0EAF" ;
         schema:name "09.07_2017, 09.7.2, 01"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBDB31D05E0532D0E870A0EAF" ;
+        schema:name "09.07_2017, 09.7.5, 01"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBDB41D05E0532D0E870A0EAF" ;
+        schema:name "09.07_2017, 09.7.5, 02"
     ] ;
     schema:position 3 ;
     schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
     eCH-0264:checks condition:2fad9d73-ef2a-5df7-8149-e4abbdcb7344 ,
         condition:566fb75a-0afe-5c83-af37-6877baa76184 ,
-        condition:b700e7f5-9ea5-5133-ac03-12c97e0d1dbe .
-
-inspectionpoint:6e7c9b1b-620e-590b-ae29-352f13c824c3 a eCH-0264:InspectionPoint ;
-    schema:name "Medikamente nicht präventiv eingesetzt"@de,
-        "Médicaments non utilisés à titre préventif"@fr,
-        "Nessuna somministrazione profilattica di medicamenti"@it ;
-    schema:description "Medikamente nur mit Indikation eingesetzt"@de,
-        "Les médicaments ne sont utilisés qu'avec indication"@fr,
-        "Utilizzo esclusivo di medicamenti con indicazione."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBD0C1D05E0532D0E870A0EAF" ;
-        schema:name "09.07_2017, 09.7.2, 02"
-    ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
-    eCH-0264:checks condition:af5ff047-924b-5cf5-9267-ed0e79f8f8d0 .
-
-inspectionpoint:cccccc58-8443-546b-97b0-1604200c3c7e a eCH-0264:InspectionPoint ;
-    schema:name "Doppelte Wartefristen eingehalten"@de,
-        "Respecter les délais d'attente doubles"@fr,
-        "Rispetto di termini d'attesa raddoppiati"@it ;
-    schema:description "Doppelte Wartefristen bei der Verabreichung von chemisch-synthetischen Arzneimitteln eingehalten (Ausnahme: Trockensteller)"@de,
-        "Respecter les délais d'attente doubles en cas d'administration de médicaments chimiques de synthèse (exception : tarisseurs)"@fr,
-        "Rispetto di termini d'attesa raddoppiati in caso di somministrazione di medicamenti ottenuti per sintesi chimica (eccezione: prodotti antimastitici per trattamento in asciutta)."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBD0D1D05E0532D0E870A0EAF" ;
-        schema:name "09.07_2017, 09.7.2, 04"
-    ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
-    eCH-0264:checks condition:a4cc4171-ab4d-5108-9b29-093cf3c46995 .
-
-inspectionpoint:00f426eb-dc5e-5eaa-ac0f-0e2d0bf7325f a eCH-0264:InspectionPoint ;
-    schema:name "Umstellungszeiträume nach Medikamenteneinsatz eingehalten"@de,
-        "Respecter la période de reconversion après l'utilisation de médicaments"@fr,
-        "Rispetto dei periodi di conversione dopo l'uso di medicamenti"@it ;
-    schema:description "Bei mehr als 3 Behandlungen mit Tierarzneimitteln Umstellungszeiträume nach Art 16f durchlaufen"@de,
-        "Dans le cas de plus de 3 traitements à l'aide de médicaments vétérinaires, les périodes de reconversion sont appliquées conformément à l'art. 16f"@fr,
-        "In caso di più di 3 trattamenti con medicamenti veterinari si applicano i periodi di conversione di cui all'art. 16f."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBD0E1D05E0532D0E870A0EAF" ;
-        schema:name "09.07_2017, 09.7.2, 05"
-    ] ;
-    schema:position 6 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
-    eCH-0264:checks condition:9301506a-6bcd-5325-8d08-ae5a7327f342 .
+        condition:b700e7f5-9ea5-5133-ac03-12c97e0d1dbe ,
+        condition:490fb8f9-f8d8-5f1e-bde0-92b831d905f0 ,
+        condition:c07c3bbd-ff48-5f15-a30b-7e5f5e680570 .
 
 inspectionpoint:1c9c6e9e-8a69-59bf-bf63-d8a00d63150c a eCH-0264:InspectionPoint ;
     schema:name "Hilfsstoffe gemäss WBF-Bio-VO"@de,
@@ -712,316 +590,155 @@ inspectionpoint:1c9c6e9e-8a69-59bf-bf63-d8a00d63150c a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
     eCH-0264:checks condition:08319427-7c11-54b4-be70-0b5326fb68db .
 
-inspectionpoint:7dab9f31-ad7b-5033-b123-543f19893cf0 a eCH-0264:InspectionPoint ;
-    schema:name "Wartefristen nach Tierzukauf eingehalten"@de,
-        "Respecter les délais d'attente après l'achat d'animaux"@fr,
-        "Rispetto dei termini d'attesa dopo l'acquisto dell'animale"@it ;
-    schema:description "Wartefristen gemäss Art. 16f Abs. 2 nach Tierzukauf eingehalten"@de,
-        "Respecter les délais d'attente prévus à l'art. 16f, al. 2, après l'achat d'animaux"@fr,
-        "Rispetto dei termini d'attesa di cui all'art. 16f cpv. 2."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBD0F1D05E0532D0E870A0EAF" ;
-        schema:name "09.07_2017, 09.7.2, 07"
-    ] ;
-    schema:position 8 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
-    eCH-0264:checks condition:3f48498a-0897-5751-a111-0076253f32be .
-
 inspectionpoint:ffb76916-1a82-5216-89d1-a29c9723970e a eCH-0264:InspectionPoint ;
-    schema:name "Kein Embryotransfer angewendet"@de,
-        "Pas usage de transfert d'embryons"@fr,
-        "Nessun trasferimento di embrioni"@it ;
-    schema:description "Auf dem Betrieb wurde kein Embryotransfer angewendet"@de,
-        "L'exploitant n'a pas eu recours au transfert d'embryons dans son exploitation"@fr,
-        "Nessun trasferimento di embrioni in azienda."@it ;
+    schema:name "Fortpflanzung: Embryotransfer und Hormoneinsatz"@de,
+        "Reproduction: transfert d'embryons et utilisation d'hormones"@fr,
+        "Riproduzione: trapianto di embrioni e impiego di ormoni"@it ;
+    schema:description "Auf dem Betrieb wurde kein Embryotransfer angewendet\n\nKeine Tiere aus Embryotransfer zugekauft"@de,
+        "L'exploitant n'a pas eu recours au transfert d'embryons dans son exploitation\n\nAucun animal issu d'un transfert d'embryon n'a été acheté"@fr,
+        "Nessun trasferimento di embrioni in azienda.\n\nNessun acquisto di animali ottenuti da trasferimento di embrioni."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBDA51D05E0532D0E870A0EAF" ;
         schema:name "09.07_2017, 09.7.3, 01"
-    ] ;
-    schema:position 9 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
-    eCH-0264:checks condition:23049d88-f57d-5858-ba86-e3529b2ba26a .
-
-inspectionpoint:d84fb420-a3b2-5466-84e3-4a087367be51 a eCH-0264:InspectionPoint ;
-    schema:name "Keine Embryotransfer-Tiere zugekauft"@de,
-        "Pas d'achat d'animal TE"@fr,
-        "Nessun acquisto di animali ottenuti da trasferimento di embrioni"@it ;
-    schema:description "Keine Tiere aus Embryotransfer zugekauft"@de,
-        "Aucun animal issu d'un transfert d'embryon n'a été acheté"@fr,
-        "Nessun acquisto di animali ottenuti da trasferimento di embrioni."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBDA61D05E0532D0E870A0EAF" ;
         schema:name "09.07_2017, 09.7.3, 02"
-    ] ;
-    schema:position 10 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
-    eCH-0264:checks condition:dde3cf2a-9668-53c2-bfa2-8045463e8b55 .
-
-inspectionpoint:d13a0812-45a5-5859-acb4-4f4295ab298d a eCH-0264:InspectionPoint ;
-    schema:name "Brunst nicht hormonell synchronisiert"@de,
-        "Pas de synchronisation des chaleurs"@fr,
-        "Nessuna sincronizzazione ormonale del calore"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBDA71D05E0532D0E870A0EAF" ;
         schema:name "09.07_2017, 09.7.3, 03"
     ] ;
-    schema:position 11 ;
+    schema:position 9 ;
     schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
-    eCH-0264:checks condition:ad409fd3-c7bd-58e1-85d2-a05f2300f2cb .
-
-inspectionpoint:f63fc3da-50bc-5309-b8f7-bb29b4753445 a eCH-0264:InspectionPoint ;
-    schema:name "Herkunft der Tiere gemäss Bio-VO"@de,
-        "Provenance des animaux selon O Bio"@fr,
-        "Provenienza degli animali conformemente all'O-bio"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBDA81D05E0532D0E870A0EAF" ;
-        schema:name "09.07_2017, 09.7.3, 04"
-    ] ;
-    schema:position 12 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
-    eCH-0264:checks condition:2cd800a7-bf70-55e4-ab70-be738a0912d5 ,
-        condition:45e52e9f-5ef5-5aba-af65-91bd439ce3fa .
+    eCH-0264:checks condition:23049d88-f57d-5858-ba86-e3529b2ba26a ,
+        condition:ad409fd3-c7bd-58e1-85d2-a05f2300f2cb ,
+        condition:dde3cf2a-9668-53c2-bfa2-8045463e8b55 .
 
 inspectionpoint:6c116cec-06ad-5d3d-b6ee-29bf00078cd9 a eCH-0264:InspectionPoint ;
-    schema:name "Futtermittelqualität gemäss WBF Bio-V eingesetzt"@de,
-        "La qualité des aliments pour animaux utilisés est conforme à l'O bio DEFR"@fr,
-        "Qualità degli alimenti per animali impiegati giusta l'O del DEFR sull'agricoltura biologica"@it ;
-    schema:description "Nur Futtermittel, Ausgangsprodukt, Einzelkomponenten, Zusatzstoff, Mineralstoff oder Siliermittel eingesetzt, die den Anforderungen der BioV-WBF, Anhang 7, entsprechen"@de,
-        "Utiliser uniquement des aliments pour animaux, des matières premières, des composants simples, des additifs, des minéraux ou des agents d'ensilage qui satisfont aux exigences de l'O bio DEFR, annexe 7"@fr,
-        "Impiego esclusivo di alimenti per animali, materie prime, componenti, additivi, minerali e coadiuvanti per l'insilamento conformi alle esigenze di cui all'allegato 7 O del DEFR sull'agricoltura biologica."@it ;
+    schema:name "Futtermittel: Zulassung, Lagerung und GVO-Freiheit"@de,
+        "Aliments pour animaux: admission, stockage et absence d'OGM"@fr,
+        "Alimenti per animali: ammissione, stoccaggio e assenza di OGM"@it ;
+    schema:description "Nur Futtermittel, Ausgangsprodukt, Einzelkomponenten, Zusatzstoff, Mineralstoff oder Siliermittel eingesetzt, die den Anforderungen der BioV-WBF, Anhang 7, entsprechen\n\nNur Futtermittel, Ausgangsprodukt, Einzelkomponenten, Zusatzstoff, Mineralstoff oder Siliermittel gelagert, die den Anforderungen der BioV-WBF, Anhang 7, entsprechen\n\nGVO-Verunreinigungen unter dem Grenzwert (0,9%), Nachweis der GVO-Freiheit liegt vor"@de,
+        "Utiliser uniquement des aliments pour animaux, des matières premières, des composants simples, des additifs, des minéraux ou des agents d'ensilage qui satisfont aux exigences de l'O bio DEFR, annexe 7\n\nStocker uniquement des aliments pour animaux, des matières premières, des composants simples, des additifs, des minéraux ou des agents d'ensilage qui satisfont aux exigences de l'O bio DEFR, annexe 7\n\nLes impuretés OGM se situent en dessous de la valeur seuil (0,9 %) ou l'absence d'OGM est démontrée"@fr,
+        "Impiego esclusivo di alimenti per animali, materie prime, componenti, additivi, minerali e coadiuvanti per l'insilamento conformi alle esigenze di cui all'allegato 7 O del DEFR sull'agricoltura biologica.\n\nImmagazzinamento esclusivo di alimenti per animali, materie prime, componenti, additivi, minerali e coadiuvanti per l'insilamento conformi alle esigenze di cui all'allegato 7 O del DEFR sull'agricoltura biologica.\n\nTracce di OGM inferiori al valore limite (0.9%) o assenza di OGM comprovata."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBDAA1D05E0532D0E870A0EAF" ;
         schema:name "09.07_2017, 09.7.4, 01"
-    ] ;
-    schema:position 13 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
-    eCH-0264:checks condition:3ea5632b-01d5-58dc-ae5f-189c64737f4d .
-
-inspectionpoint:f482a980-a313-5861-8f67-3c0b39eae550 a eCH-0264:InspectionPoint ;
-    schema:name "Futtermittelqualität gemäss WBF Bio-V gelagert"@de,
-        "La qualité des aliments pour animaux stockés est conforme à l'O bio DEFR"@fr,
-        "Qualità degli alimenti per animali immagazzinati giusta l'O del DEFR sull'agricoltura biologica"@it ;
-    schema:description "Nur Futtermittel, Ausgangsprodukt, Einzelkomponenten, Zusatzstoff, Mineralstoff oder Siliermittel gelagert, die den Anforderungen der BioV-WBF, Anhang 7, entsprechen"@de,
-        "Stocker uniquement des aliments pour animaux, des matières premières, des composants simples, des additifs, des minéraux ou des agents d'ensilage qui satisfont aux exigences de l'O bio DEFR, annexe 7"@fr,
-        "Immagazzinamento esclusivo di alimenti per animali, materie prime, componenti, additivi, minerali e coadiuvanti per l'insilamento conformi alle esigenze di cui all'allegato 7 O del DEFR sull'agricoltura biologica."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBDAB1D05E0532D0E870A0EAF" ;
         schema:name "09.07_2017, 09.7.4, 02"
-    ] ;
-    schema:position 14 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
-    eCH-0264:checks condition:f93e1942-86ae-597c-9bd5-88a9cd4965ae .
-
-inspectionpoint:fa102030-274d-5667-bd50-2cf208eb6578 a eCH-0264:InspectionPoint ;
-    schema:name "Maximaler Futteranteil aus nicht biologischem Anbau eingehalten"@de,
-        "Part maximale d'aliments ne provenant pas de culture bio respectée"@fr,
-        "Quota massima di alimenti per animali provenienti da coltivazione non biologica rispettata"@it ;
-    schema:description "Max. Futteranteil aus nicht biol. Anbau eingehalten: 0% Wiederkäuer, Eiweissfuttermittel für Schweine und Geflügel gemäss WBF Bio-V; 10% FM für Pensionspferde; 10% nicht biologische Weiden; oder Bewilligung vorhanden, falls höherer Anteil eingesetzt."@de,
-        "Part maximale d'aliments ne provenant pas de culture bio respectée : 0% pour les ruminants, aliments protéiques pour les porcs et la volaille conforme à l'O bio DEFR; 10% d'aliments pour les chevaux mis en pension; 10% de pâturages non biologiques ; une part plus importante peut être utilisée sur autorisation."@fr,
-        "Quota massima di alimenti per animali provenienti da coltivazione non biologica rispettata: 0% alimenti per ruminanti, alimenti proteici per suini e pollame giusta l'O del DEFR sull'agricoltura biologica; 10% alimenti per equini in pensione; 10% alimenti provenienti da pascoli non biologici; oppure autorizzazione se si ricorre a quota superiore."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBDAC1D05E0532D0E870A0EAF" ;
-        schema:name "09.07_2017, 09.7.4, 03"
-    ] ;
-    schema:position 15 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
-    eCH-0264:checks condition:506d6b00-9f2b-58bb-9db3-c0501af99348 ,
-        condition:7d541fc8-fe9d-58cb-bb47-6fa9d45b0d66 .
-
-inspectionpoint:c714fb65-9a79-5899-b877-30a9b52d9c1a a eCH-0264:InspectionPoint ;
-    schema:name "Max. Anteil Umstellfutter eingehalten"@de,
-        "Part maximum d'aliments de reconversion respectée"@fr,
-        "Quota max. di alimenti per animali provenienti da un'azienda in conversione rispettata"@it ;
-    schema:description "Anteil Umstellfutter unter 30% resp. 60% bei betriebseigenem Umstellungsfutter (Umstellbetriebe 100% möglich)"@de,
-        "Part d'aliments pour animaux issus de la reconversion inférieure à 30 % ou à 60 % s'il s'agit d'aliments de reconversion produits dans l'exploitation-même (exploitation de reconversion 100 % possible)"@fr,
-        "Quota di alimenti provenienti da un'azienda in conversione inferiore a 30% o 60% in caso di foraggio proprio dell'azienda (azienda in conversione al 100%)."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBDAD1D05E0532D0E870A0EAF" ;
-        schema:name "09.07_2017, 09.7.4, 04"
-    ] ;
-    schema:position 16 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
-    eCH-0264:checks condition:f373e335-8259-52a2-bd61-a0e24f9eb3fd .
-
-inspectionpoint:f2386a56-7799-510b-84bb-4cffced6cfb8 a eCH-0264:InspectionPoint ;
-    schema:name "Raufutteranteil bei Wiederkäuern über 60%"@de,
-        "Part de fourrages grossiers supérieure à 60 % pour les ruminants"@fr,
-        "Quota di foraggio grezzo per i ruminanti superiore al 60%"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBDAE1D05E0532D0E870A0EAF" ;
-        schema:name "09.07_2017, 09.7.4, 05"
-    ] ;
-    schema:position 17 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
-    eCH-0264:checks condition:2bf834f0-70d4-5a5a-8179-6ff27ae9736a .
-
-inspectionpoint:4bb51f18-1f11-54df-ba06-b9965c560fd3 a eCH-0264:InspectionPoint ;
-    schema:name "Minimale Fütterungsdauer mit unveränderter Milch eingehalten"@de,
-        "Période minimale d'alimentation avec du lait non modifié respectée"@fr,
-        "Durata di foraggiamento minima con latte non alterato rispettata"@it ;
-    schema:description "Minimale Fütterungsdauer mit unveränderter Milch, vorzugsweise Muttermilch, eingehalten: Rinder und Tiere der Pferdegattung 3 Monate, Schafe und Ziegen 35 Tage, Schweine 40 Tage. Milch erfüllt Anforderungen der WBF Bio-V (keine gehärteten Fette)"@de,
-        "Période minimale d'alimentation avec du lait non modifié, de préférence du lait maternel, respectée : bovins et équidés 3 mois, moutons et chèvres 35 jours, porcs 40 jours. Le lait satisfait aux exigences de l'O bio DEFR (pas de solidification des graisses)"@fr,
-        "Durata di foraggiamento minima con latte non alterato, di preferenza materno, rispettata: bovini ed equini 3 mesi, ovini e caprini 35 giorni, suini 40 giorni. Il latte adempie le esigenze dell'O del DEFR sull'agricoltura biologica (nessun grasso indurito)."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBDAF1D05E0532D0E870A0EAF" ;
-        schema:name "09.07_2017, 09.7.4, 06"
-    ] ;
-    schema:position 18 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
-    eCH-0264:checks condition:6d4f39ef-7e5f-5078-9377-5b2db0a358ba ,
-        condition:6339f96d-f1e5-5a84-859d-196d8b51072a .
-
-inspectionpoint:c5846d5a-045b-5b9a-9b36-1716afbe8be4 a eCH-0264:InspectionPoint ;
-    schema:name "Getreide- und Körnerleguminosenanteil über 65% im Geflügelfutter"@de,
-        "Céréales et légumineuses à graines à raison de plus de 65 % dans l'alimentation de la volaille"@fr,
-        "Quota di cereali e leguminose a granelli negli alimenti per pollame superiore al 65%"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBDB01D05E0532D0E870A0EAF" ;
-        schema:name "09.07_2017, 09.7.4, 07"
-    ] ;
-    schema:position 19 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
-    eCH-0264:checks condition:bb56cf53-f98f-53b6-9283-6a6ed2096b35 .
-
-inspectionpoint:30204a0d-8d12-5b99-9144-a229c1b2ee0a a eCH-0264:InspectionPoint ;
-    schema:name "Keine GVO-haltigen Futtermittel eingesetzt; keine gentechnisch veränderter Organismen und deren Folgeprodukte auf dem gesamten Hof eingesetzt"@de,
-        "Pas d'aliments pour animaux contenant des OGM, non-utilisation d'organismes génétiquement modifiés et de produits qui en sont issus"@fr,
-        "Nessun impiego di alimenti per animali contenenti OGM; nessun impiego nell'intera azienda di organismi geneticamente modificati e dei rispettivi prodo --"@it ;
-    schema:description "GVO-Verunreinigungen unter dem Grenzwert (0,9%), Nachweis der GVO-Freiheit liegt vor"@de,
-        "Les impuretés OGM se situent en dessous de la valeur seuil (0,9 %) ou l'absence d'OGM est démontrée"@fr,
-        "Tracce di OGM inferiori al valore limite (0.9%) o assenza di OGM comprovata."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBDB11D05E0532D0E870A0EAF" ;
         schema:name "09.07_2017, 09.7.4, 08"
     ] ;
-    schema:position 20 ;
+    schema:position 13 ;
     schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
-    eCH-0264:checks condition:ffb1bfe7-776c-5404-881c-a9d879c90793 ,
-        condition:112ae9ce-6515-5979-8277-4a6e3d54f503 .
+    eCH-0264:checks condition:3ea5632b-01d5-58dc-ae5f-189c64737f4d ,
+        condition:112ae9ce-6515-5979-8277-4a6e3d54f503 ,
+        condition:f93e1942-86ae-597c-9bd5-88a9cd4965ae ,
+        condition:ffb1bfe7-776c-5404-881c-a9d879c90793 .
 
-inspectionpoint:83ad724d-223d-5549-b3db-395de80b184b a eCH-0264:InspectionPoint ;
-    schema:name "Tiere sind nicht angebunden"@de,
-        "Les animaux ne sont pas attachés"@fr,
-        "Animali non legati"@it ;
-    schema:description "Tiere sind nicht angebunden (Ausnahmen: Rindvieh)"@de,
-        "Les animaux ne sont pas attachés (exceptions : bovins)"@fr,
-        "Animali non tenuti in stabulazione fissa (eccezione: bovini)."@it ;
+inspectionpoint:fa102030-274d-5667-bd50-2cf208eb6578 a eCH-0264:InspectionPoint ;
+    schema:name "Fütterung: Bio-Anteil, Umstellungsfutter, Raufutter und Milch"@de,
+        "Alimentation: part bio, fourrage grossier et lait"@fr,
+        "Foraggiamento: quota bio, conversione, foraggio grezzo e latte"@it ;
+    schema:description "Max. Futteranteil aus nicht biol. Anbau eingehalten: 0% Wiederkäuer, Eiweissfuttermittel für Schweine und Geflügel gemäss WBF Bio-V; 10% FM für Pensionspferde; 10% nicht biologische Weiden; oder Bewilligung vorhanden, falls höherer Anteil eingesetzt.\n\nAnteil Umstellfutter unter 30% resp. 60% bei betriebseigenem Umstellungsfutter (Umstellbetriebe 100% möglich)\n\nMinimale Fütterungsdauer mit unveränderter Milch, vorzugsweise Muttermilch, eingehalten: Rinder und Tiere der Pferdegattung 3 Monate, Schafe und Ziegen 35 Tage, Schweine 40 Tage. Milch erfüllt Anforderungen der WBF Bio-V (keine gehärteten Fette)"@de,
+        "Part maximale d'aliments ne provenant pas de culture bio respectée : 0% pour les ruminants, aliments protéiques pour les porcs et la volaille conforme à l'O bio DEFR; 10% d'aliments pour les chevaux mis en pension; 10% de pâturages non biologiques ; une part plus importante peut être utilisée sur autorisation.\n\nPart d'aliments pour animaux issus de la reconversion inférieure à 30 % ou à 60 % s'il s'agit d'aliments de reconversion produits dans l'exploitation-même (exploitation de reconversion 100 % possible)\n\nPériode minimale d'alimentation avec du lait non modifié, de préférence du lait maternel, respectée : bovins et équidés 3 mois, moutons et chèvres 35 jours, porcs 40 jours. Le lait satisfait aux exigences de l'O bio DEFR (pas de solidification des graisses)"@fr,
+        "Quota massima di alimenti per animali provenienti da coltivazione non biologica rispettata: 0% alimenti per ruminanti, alimenti proteici per suini e pollame giusta l'O del DEFR sull'agricoltura biologica; 10% alimenti per equini in pensione; 10% alimenti provenienti da pascoli non biologici; oppure autorizzazione se si ricorre a quota superiore.\n\nQuota di alimenti provenienti da un'azienda in conversione inferiore a 30% o 60% in caso di foraggio proprio dell'azienda (azienda in conversione al 100%).\n\nDurata di foraggiamento minima con latte non alterato, di preferenza materno, rispettata: bovini ed equini 3 mesi, ovini e caprini 35 giorni, suini 40 giorni. Il latte adempie le esigenze dell'O del DEFR sull'agricoltura biologica (nessun grasso indurito)."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBDB31D05E0532D0E870A0EAF" ;
-        schema:name "09.07_2017, 09.7.5, 01"
-    ] ;
-    schema:position 21 ;
-    schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
-    eCH-0264:checks condition:490fb8f9-f8d8-5f1e-bde0-92b831d905f0 .
-
-inspectionpoint:4664a317-68b9-513b-98f7-815ef9d2e1e3 a eCH-0264:InspectionPoint ;
-    schema:name "Jungtiere max. 1 Woche in Einzelboxen"@de,
-        "Jeunes animaux au maximum 1 semaine dans un box individuel"@fr,
-        "Animali giovani max. 1 settimana in box individuali"@it ;
-    schema:description "Kälber, Lämmer und Ziegen nur bis zum Alter von 1 Woche in Einzelboxen gehalten"@de,
-        "Veaux, agneaux et chevreaux gardés jusqu'à l'âge de 1 semaine dans un box individuel"@fr,
-        "Vitelli, agnelli e caprini in box individuali soltanto fino a 1 settimana d'età."@it ;
-    schema:identifier [
+        schema:value "57A74BCEBDAC1D05E0532D0E870A0EAF" ;
+        schema:name "09.07_2017, 09.7.4, 03"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBDB41D05E0532D0E870A0EAF" ;
-        schema:name "09.07_2017, 09.7.5, 02"
+        schema:value "57A74BCEBDAD1D05E0532D0E870A0EAF" ;
+        schema:name "09.07_2017, 09.7.4, 04"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBDAE1D05E0532D0E870A0EAF" ;
+        schema:name "09.07_2017, 09.7.4, 05"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBDAF1D05E0532D0E870A0EAF" ;
+        schema:name "09.07_2017, 09.7.4, 06"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBDB01D05E0532D0E870A0EAF" ;
+        schema:name "09.07_2017, 09.7.4, 07"
     ] ;
-    schema:position 22 ;
+    schema:position 15 ;
     schema:isPartOf checklist:45571d62-3ac4-58a6-bc3a-5f95b63242d9 ;
-    eCH-0264:checks condition:c07c3bbd-ff48-5f15-a30b-7e5f5e680570 .
+    eCH-0264:checks condition:506d6b00-9f2b-58bb-9db3-c0501af99348 ,
+        condition:7d541fc8-fe9d-58cb-bb47-6fa9d45b0d66 ,
+        condition:2bf834f0-70d4-5a5a-8179-6ff27ae9736a ,
+        condition:6339f96d-f1e5-5a84-859d-196d8b51072a ,
+        condition:6d4f39ef-7e5f-5078-9377-5b2db0a358ba ,
+        condition:bb56cf53-f98f-53b6-9283-6a6ed2096b35 ,
+        condition:f373e335-8259-52a2-bd61-a0e24f9eb3fd .
 
 inspectionpoint:e961d3d1-28e8-51a5-bc24-115caf437a30 a eCH-0264:InspectionPoint ;
-    schema:name "Eber in Gruppen gehalten"@de,
-        "Détenir les verrats en groupes"@fr,
-        "Verri tenuti in gruppo"@it ;
+    schema:name "Schweine: Gruppenhaltung, Raufutter, Stall- und Auslauffläche"@de,
+        "Porcs: détention en groupe, fourrage grossier, surfaces"@fr,
+        "Suini: tenuta in gruppo, foraggio grezzo, superfici"@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBDB61D05E0532D0E870A0EAF" ;
         schema:name "09.08_2017, 01"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:2a5c1175-bd56-5f52-86d2-5d97d7905a38 ;
-    eCH-0264:checks condition:d0d1a65c-61eb-511d-9940-407f6159670f .
-
-inspectionpoint:49c16f7d-5c06-53d2-a2d2-232ae50825d5 a eCH-0264:InspectionPoint ;
-    schema:name "Ferkel nicht in Flatdecks oder in Ferkelkäfigen"@de,
-        "Ne pas détenir les porcelets sur des flatdecks ou dans des cages"@fr,
-        "Suinetti non tenuti in flatdeck o in gabbie apposite"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBDB71D05E0532D0E870A0EAF" ;
         schema:name "09.08_2017, 02"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:2a5c1175-bd56-5f52-86d2-5d97d7905a38 ;
-    eCH-0264:checks condition:c1ad1c33-c242-5fac-8e8c-26343370a1b4 .
-
-inspectionpoint:11b85757-17a4-5d57-8069-fb3e0d06d16b a eCH-0264:InspectionPoint ;
-    schema:name "Schweine erhalten Raufutter"@de,
-        "Les porcs sont nourris avec du fourrage grossier"@fr,
-        "Suini alimentati con foraggio grezzo"@it ;
-    schema:description "Schweine erhalten frisches, getrocknetes oder siliertes Raufutter"@de,
-        "Les porcs reçoivent du fourrage grossier frais, séché ou du fourrage ensilé"@fr,
-        "Foraggiamento dei suini con foraggio grezzo fresco, essiccato o insilato"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBDB81D05E0532D0E870A0EAF" ;
         schema:name "09.08_2017, 03"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:2a5c1175-bd56-5f52-86d2-5d97d7905a38 ;
-    eCH-0264:checks condition:11dd066a-0237-54b4-bd5b-fa769376c22c ,
-        condition:4e0d6844-faf8-5fcc-bf27-6422f02c7c8f .
-
-inspectionpoint:abe18228-42c2-5b6d-b027-82c1ad3f5280 a eCH-0264:InspectionPoint ;
-    schema:name "Gesamtfläche (Stall und Laufhof) erfüllt"@de,
-        "Surface totale (porcherie et aire d'exercice) respectée"@fr,
-        "Superficie totale (stalla e area d'uscita) adeguata"@it ;
-    schema:description "Anforderungen an die Gesamtfläche (Stall und Laufhof) gemäss Anhang 6 WBF Bio-V werden erfüllt."@de,
-        "Les exigences de l'annexe 6 de l'O bio DEFR concernant la surface totale (porcherie et aire d'exercice) sont remplies"@fr,
-        "Le esigenze poste alla superficie totale (stalla e area d'uscita) secondo l'allegato 6 O del DEFR sull'agricoltura biologica sono adempiute."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBDB91D05E0532D0E870A0EAF" ;
         schema:name "09.08_2017, 04"
     ] ;
-    schema:position 4 ;
+    schema:position 1 ;
     schema:isPartOf checklist:2a5c1175-bd56-5f52-86d2-5d97d7905a38 ;
-    eCH-0264:checks condition:0754078d-dd60-5f49-9345-d2c088535d5b ,
-        condition:7b5bf2e6-361e-5532-bb4b-aed72bfc21c8 .
+    eCH-0264:checks condition:d0d1a65c-61eb-511d-9940-407f6159670f ,
+        condition:0754078d-dd60-5f49-9345-d2c088535d5b ,
+        condition:11dd066a-0237-54b4-bd5b-fa769376c22c ,
+        condition:4e0d6844-faf8-5fcc-bf27-6422f02c7c8f ,
+        condition:7b5bf2e6-361e-5532-bb4b-aed72bfc21c8 ,
+        condition:c1ad1c33-c242-5fac-8e8c-26343370a1b4 ;
+    schema:description "Schweine erhalten frisches, getrocknetes oder siliertes Raufutter\n\nAnforderungen an die Gesamtfläche (Stall und Laufhof) gemäss Anhang 6 WBF Bio-V werden erfüllt."@de,
+        "Les porcs reçoivent du fourrage grossier frais, séché ou du fourrage ensilé\n\nLes exigences de l'annexe 6 de l'O bio DEFR concernant la surface totale (porcherie et aire d'exercice) sont remplies"@fr,
+        "Foraggiamento dei suini con foraggio grezzo fresco, essiccato o insilato\n\nLe esigenze poste alla superficie totale (stalla e area d'uscita) secondo l'allegato 6 O del DEFR sull'agricoltura biologica sono adempiute."@it .
 
 inspectionpoint:0f7dd467-0eba-5906-a7ac-d09338540d19 a eCH-0264:InspectionPoint ;
     schema:name "Gattungsspezifische Anforderungen an Geflügel erfüllt"@de,
@@ -1048,39 +765,29 @@ inspectionpoint:0f7dd467-0eba-5906-a7ac-d09338540d19 a eCH-0264:InspectionPoint 
         condition:d54d4e62-efc0-5081-a62c-5de324788d5d .
 
 inspectionpoint:63a4833e-b9d2-5b75-8958-fc22e5d1c98a a eCH-0264:InspectionPoint ;
-    schema:name "Stallbelegung erfüllt"@de,
-        "Taux d'occupation du poulailler respecté"@fr,
-        "Densità d'occupazione nel ricovero rispettata"@it ;
-    schema:description "Maximale Stallbelegung ist eingehalten."@de,
-        "Le taux d'occupation maximal du poulailler est respecté."@fr,
-        "Densità d'occupazione massima è rispettata."@it ;
+    schema:name "Geflügel: Stallbelegung und Weidefläche"@de,
+        "Volaille: occupation du poulailler et surface de pâturage"@fr,
+        "Pollame: occupazione del pollaio e superficie di pascolo"@it ;
+    schema:description "Maximale Stallbelegung ist eingehalten.\n\nDie minimal geforderte Weidefläche ist vorhanden."@de,
+        "Le taux d'occupation maximal du poulailler est respecté.\n\nLa surface de pâturage minimale est disponible."@fr,
+        "Densità d'occupazione massima è rispettata.\n\nLa superficie pascolativa minima è disponibile."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBDBC1D05E0532D0E870A0EAF" ;
         schema:name "09.09_2017, 02"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:ea05e1f0-e803-5200-8932-b69b54d39848 ;
-    eCH-0264:checks condition:700435ba-d74e-5ec4-9f0c-935f48f10a26 ,
-        condition:5456dfd0-34b9-5417-b5de-8827668dc31f .
-
-inspectionpoint:a332c737-2b01-5ecd-b0e4-3b1be1fe48b5 a eCH-0264:InspectionPoint ;
-    schema:name "Weidefläche erfüllt"@de,
-        "Surface de pâturage respectée"@fr,
-        "Superficie pascolativa rispettata"@it ;
-    schema:description "Die minimal geforderte Weidefläche ist vorhanden."@de,
-        "La surface de pâturage minimale est disponible."@fr,
-        "La superficie pascolativa minima è disponibile."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBDBD1D05E0532D0E870A0EAF" ;
         schema:name "09.09_2017, 03"
     ] ;
-    schema:position 3 ;
+    schema:position 2 ;
     schema:isPartOf checklist:ea05e1f0-e803-5200-8932-b69b54d39848 ;
-    eCH-0264:checks condition:5c03214f-cfec-5432-a932-4fcb0e0a126e .
+    eCH-0264:checks condition:700435ba-d74e-5ec4-9f0c-935f48f10a26 ,
+        condition:5456dfd0-34b9-5417-b5de-8827668dc31f ,
+        condition:5c03214f-cfec-5432-a932-4fcb0e0a126e .
 
 inspectionpoint:afa3fd43-842f-5aab-b7a7-a3468b1eea3d a eCH-0264:InspectionPoint ;
     schema:name "Mindestschlachtalter eingehalten"@de,
@@ -1100,9 +807,9 @@ inspectionpoint:afa3fd43-842f-5aab-b7a7-a3468b1eea3d a eCH-0264:InspectionPoint 
     eCH-0264:checks condition:f165bf3a-20db-549a-864c-2ef72c8e4509 .
 
 inspectionpoint:92e8f1ff-db4e-591a-a1c4-65c0eac02f66 a eCH-0264:InspectionPoint ;
-    schema:name "Übrige Tierarten: Anforderungen erfüllt"@de,
-        "Autres animaux : exigences satisfaites"@fr,
-        "Altre specie animali: esigenze adempiute"@it ;
+    schema:name "Übrige Tierarten: BTS, RAUS und Weidehaltung"@de,
+        "Autres espèces: SST, SRPA et détention au pâturage"@fr,
+        "Altre specie: SSRA, URA e tenuta al pascolo"@it ;
     schema:description "Gattungsspezifische Anforderungen bei Tierarten, welche in den bisherigen Punkten noch nicht erwähnt wurden, sind erfüllt"@de,
         "Les exigences propres aux autres espèces d'animaux qui n'ont pas encore été mentionnées dans les points précédents sont remplies"@fr,
         "Le esigenze specifiche di altre specie animali, non menzionate nei punti precedenti, sono adempiute"@it ;
@@ -1111,38 +818,23 @@ inspectionpoint:92e8f1ff-db4e-591a-a1c4-65c0eac02f66 a eCH-0264:InspectionPoint 
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC7141D05E0532D0E870A0EAF" ;
         schema:name "09.10_2017, 01"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:24a063c9-9054-5c84-aaaa-89a132db24c5 ;
-    eCH-0264:checks condition:1883d94d-94f2-5d6b-ba95-9f5890b960fe .
-
-inspectionpoint:8587804d-bc52-5c8f-81d2-ccc01f19578a a eCH-0264:InspectionPoint ;
-    schema:name "RAUS Anforderungen Gitzi/Lämmer unter 1jährig eingehalten"@de,
-        "Exigences SRPA respectées pour les cabris/agneaux de moins d'une année"@fr,
-        "Esigenze URA per capretti/agnelli d'età inferiore a 1 anno adempiute"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC7151D05E0532D0E870A0EAF" ;
         schema:name "09.10_2017, 02"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:24a063c9-9054-5c84-aaaa-89a132db24c5 ;
-    eCH-0264:checks condition:06884560-c419-52ba-84c0-332b2d5ff65a .
-
-inspectionpoint:0313f597-027a-5fb5-8ec5-d3b2c0d97687 a eCH-0264:InspectionPoint ;
-    schema:name "Freilandhaltung bei Dam-, Rothirschen und Bisons eingehalten"@de,
-        "Elevage en libre parcours respecté pour les daims, les cerfs rouges et les bisons"@fr,
-        "Allevamento all'aperto di daini, cervi e bisonti rispettato"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC7161D05E0532D0E870A0EAF" ;
         schema:name "09.10_2017, 03"
     ] ;
-    schema:position 3 ;
+    schema:position 1 ;
     schema:isPartOf checklist:24a063c9-9054-5c84-aaaa-89a132db24c5 ;
-    eCH-0264:checks condition:06884560-c419-52ba-84c0-332b2d5ff65a ,
+    eCH-0264:checks condition:1883d94d-94f2-5d6b-ba95-9f5890b960fe ,
+        condition:06884560-c419-52ba-84c0-332b2d5ff65a ,
         condition:332bb6f2-a7cb-5302-9ce0-d55aeb3d0064 ,
         condition:34b74626-5eef-5b12-8e59-52f6be23e659 ,
         condition:9ea2a239-dcfe-55bb-8b36-8544e7c807db .
@@ -1189,9 +881,9 @@ inspectionpoint:40e29cc5-13f3-5a97-aded-3220a133309d a eCH-0264:InspectionPoint 
         condition:0195dec2-92bd-5238-9e4f-729909879a2c .
 
 inspectionpoint:dd4bc5e3-950b-52f8-8b94-50e6abc37b48 a eCH-0264:InspectionPoint ;
-    schema:name "Sömmerung auf Bio-Alp"@de,
-        "Estivage sur alpage bio"@fr,
-        "Estivazione su alpe biologico"@it ;
+    schema:name "Sömmerung und Gemeinschaftsweide"@de,
+        "Estivage et pâturage communautaire"@fr,
+        "Estivazione e pascolo comunitario"@it ;
     schema:description "Sömmerung auf Bio-Alp oder Art 26-34 DZV eingehalten"@de,
         "Estivage sur alpage bio ou articles 26-34 OPD respectés"@fr,
         "Estivazione su alpe biologico o in conformità degli art. 26-34 OPD"@it ;
@@ -1200,22 +892,15 @@ inspectionpoint:dd4bc5e3-950b-52f8-8b94-50e6abc37b48 a eCH-0264:InspectionPoint 
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC0C41D05E0532D0E870A0EAF" ;
         schema:name "09.11_2017, 01"
-    ] ;
-    schema:position 14 ;
-    schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 ;
-    eCH-0264:checks condition:30a14a94-abd6-5a52-a4b4-9a794b380862 .
-
-inspectionpoint:996b2f55-ba99-5371-8c42-48106c01b0d6 a eCH-0264:InspectionPoint ;
-    schema:name "Gemeinschaftsweide: abgetrennte \"Bio\"-Weide oder Vertrag Hilfsstoffeinsatz vorhanden"@de,
-        "Pâturage communautaire: pâturage bio séparé ou contrat sur l'utilisation de matières auxiliaires disponible"@fr,
-        "Pascoli comunitari: pascolo \"bio\" separato o contratto per l'impiego di sostanze ausiliarie disponibile"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC0C51D05E0532D0E870A0EAF" ;
         schema:name "09.11_2017, 02"
     ] ;
-    schema:position 15 ;
+    schema:position 14 ;
     schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 ;
-    eCH-0264:checks condition:7c525798-4e4d-59e7-b633-5272d159849e ,
+    eCH-0264:checks condition:30a14a94-abd6-5a52-a4b4-9a794b380862 ,
+        condition:7c525798-4e4d-59e7-b633-5272d159849e ,
         condition:be845da2-1dc4-5ea3-bdd1-7c4209dd840c .
