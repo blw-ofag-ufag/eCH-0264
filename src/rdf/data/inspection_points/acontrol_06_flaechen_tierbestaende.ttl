@@ -107,36 +107,25 @@ checklist:36c09eaa-2d06-58ab-9b77-a058574b287d a eCH-0264:Checklist ;
     schema:validThrough "2026-12-31"^^xsd:date .
 
 inspectionpoint:d05769a6-7d96-5212-bfd6-1baa533976f1 a eCH-0264:InspectionPoint ;
-    schema:name "Deklaration Flächenmasse korrekt Direktzahlungen, in-situ-Beiträge"@de,
-        "Déclaration correcte des dimensions des surfaces paiements directs, contributions in situ"@fr,
-        "Dichiarazione corretta delle dimensioni della superficie Pagamenti diretti, contributi in situ"@it ;
-    schema:description "Die angegebenen Flächenmasse sind auf Stufe der Bewirtschaftungsparzelle oder Bewirtschaftungseinheit korrekt. Sie sind nachvollziehbar und plausibel. Direktzahlungen, in-situ-Beiträge"@de,
-        "Les dimensions indiquées sont correctes au niveau des parcelles d`exploitation ou des unités d'exploitation. Elles sont traçables et plausibles. paiements directs, contributions in situ"@fr,
-        "Dimensioni della superficie dichiarate correttamente a livello di particella gestita o di unità gestita. Sono rintracciabili e plausibili. Pagamenti diretti, contributi in situ"@it ;
+    schema:name "Deklaration Flächenmasse korrekt"@de,
+        "Déclaration des dimensions des surfaces correcte"@fr,
+        "Dichiarazione delle dimensioni delle superfici corretta"@it ;
+    schema:description "Die angegebenen Flächenmasse sind auf Stufe der Bewirtschaftungsparzelle oder Bewirtschaftungseinheit korrekt. Sie sind nachvollziehbar und plausibel. Direktzahlungen, in-situ-Beiträge\n\nDie angegebenen Flächenmasse sind auf Stufe der Bewirtschaftungsparzelle oder Bewirtschaftungseinheit korrekt. Sie sind nachvollziehbar und plausibel. Einzelkulturbeiträge, Getreidezulage"@de,
+        "Les dimensions indiquées sont correctes au niveau des parcelles d`exploitation ou des unités d'exploitation. Elles sont traçables et plausibles. paiements directs, contributions in situ\n\nLes dimensions indiquées sont correctes au niveau des parcelles d`exploitation ou des unités d'exploitation. Elles sont traçables et plausibles. contributions à des cultures particulières, supplément céréales"@fr,
+        "Dimensioni della superficie dichiarate correttamente a livello di particella gestita o di unità gestita. Sono rintracciabili e plausibili. Pagamenti diretti, contributi in situ\n\nDimensioni della superficie dichiarate correttamente a livello di particella gestita o di unità gestita. Sono rintracciabili e plausibili. Contributi per singole colture, supplemento per i cereali"@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD831D05E0532D0E870A0EAF" ;
         schema:name "06.01_2021, 01"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa ;
-    eCH-0264:checks condition:99996efe-e898-55b5-bc5e-ada49ea37c7b .
-
-inspectionpoint:62d0fdcd-097b-5711-8799-0289d1490cdf a eCH-0264:InspectionPoint ;
-    schema:name "Deklaration Flächenmasse korrekt Einzelkulturbeiträge, Getreidezulage"@de,
-        "Déclaration correcte des dimensions des surfaces contributions à des cultures particulières, supplément céréales"@fr,
-        "Dichiarazione corretta delle dimensioni della superficie Contributi per singole colture, supplemento per i cereali"@it ;
-    schema:description "Die angegebenen Flächenmasse sind auf Stufe der Bewirtschaftungsparzelle oder Bewirtschaftungseinheit korrekt. Sie sind nachvollziehbar und plausibel. Einzelkulturbeiträge, Getreidezulage"@de,
-        "Les dimensions indiquées sont correctes au niveau des parcelles d`exploitation ou des unités d'exploitation. Elles sont traçables et plausibles. contributions à des cultures particulières, supplément céréales"@fr,
-        "Dimensioni della superficie dichiarate correttamente a livello di particella gestita o di unità gestita. Sono rintracciabili e plausibili. Contributi per singole colture, supplemento per i cereali"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD841D05E0532D0E870A0EAF" ;
         schema:name "06.01_2021, 02"
     ] ;
-    schema:position 2 ;
+    schema:position 1 ;
     schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa ;
     eCH-0264:checks condition:99996efe-e898-55b5-bc5e-ada49ea37c7b .
 
@@ -221,37 +210,25 @@ inspectionpoint:d4f71dbe-f130-5d0c-9ed5-1a7c3d24f6df a eCH-0264:InspectionPoint 
         condition:b079ddfe-d662-5f76-b458-87e4dee1f6cc .
 
 inspectionpoint:a2fdd388-0c91-56e7-8af3-358aadce96f0 a eCH-0264:InspectionPoint ;
-    schema:name "Fläche wird vom Betrieb bewirtschaftet Direktzahlungen, in-situ-Beiträge"@de,
-        "La surface est exploitée par l'exploitation paiements directs, contributions in situ"@fr,
-        "La superficie è gestita dall'azienda Pagamenti diretti, contributi in situ"@it ;
-    schema:description "Fläche wird vom Betrieb bewirtschaftet. Betriebsei-gene Arbeitskräfte oder Auftragsverhältnisse. Rechnung und Gefahr für die Fläche liegt beim Betrieb. Direktzahlungen, in-situ-Beiträge"@de,
-        "La surface est exploitée par la main-d'œuvre propre à l'exploitation. Main-d'œuvre ou relation contractuelle propre à l'exploitation. La surface est gérée au compte de l'exploitation et à ses risques et périls. paiements directs, contributions in situ"@fr,
-        "La superficie è gestita dall'azienda. Manodopera propria dell'azienda o in virtù di un mandato. L'azienda gestisce la superficie per proprio conto e a proprio rischio e pericolo. Pagamenti diretti, contributi in situ"@it ;
+    schema:name "Fläche wird vom Betrieb bewirtschaftet"@de,
+        "La surface est exploitée par l'exploitation"@fr,
+        "La superficie è gestita dall'azienda"@it ;
+    schema:description "Fläche wird vom Betrieb bewirtschaftet. Betriebsei-gene Arbeitskräfte oder Auftragsverhältnisse. Rechnung und Gefahr für die Fläche liegt beim Betrieb. Direktzahlungen, in-situ-Beiträge\n\nFläche wird vom Betrieb bewirtschaftet. Betriebsei-gene Arbeitskräfte oder Auftragsverhältnisse. Rechnung und Gefahr für die Fläche liegt beim Betrieb. Einzelkulturbeiträge, Getreidezulage"@de,
+        "La surface est exploitée par la main-d'œuvre propre à l'exploitation. Main-d'œuvre ou relation contractuelle propre à l'exploitation. La surface est gérée au compte de l'exploitation et à ses risques et périls. paiements directs, contributions in situ\n\nLa surface est exploitée par la main-d'œuvre propre à l'exploitation. Main-d'œuvre ou relation contractuelle propre à l'exploitation. La surface est gérée au compte de l'exploitation et à ses risques et périls. contributions à des cultures particulières, supplément céréales"@fr,
+        "La superficie è gestita dall'azienda. Manodopera propria dell'azienda o in virtù di un mandato. L'azienda gestisce la superficie per proprio conto e a proprio rischio e pericolo. Pagamenti diretti, contributi in situ\n\nLa superficie è gestita dall'azienda. Manodopera propria dell'azienda o in virtù di un mandato. L'azienda gestisce la superficie per proprio conto e a proprio rischio e pericolo. Contributi per singole colture, supplemento per i cereali"@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD8A1D05E0532D0E870A0EAF" ;
         schema:name "06.01_2021, 08"
-    ] ;
-    schema:position 8 ;
-    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa ;
-    eCH-0264:checks condition:4ce37391-2b61-547c-bde5-b85ecf7eea13 ,
-        condition:915c624e-3f18-5865-84ad-b3afec2d6006 .
-
-inspectionpoint:c487c2f5-ba13-5771-b5e7-55f49fa2c7eb a eCH-0264:InspectionPoint ;
-    schema:name "Fläche wird vom Betrieb bewirtschaftet Einzelkulturbeiträge, Getreidezulage"@de,
-        "La surface est exploitée par l'exploitation contributions à des cultures particulières, supplément céréales"@fr,
-        "La superficie è gestita dall'azienda Contributi per singole colture, supplemento per i cereali"@it ;
-    schema:description "Fläche wird vom Betrieb bewirtschaftet. Betriebsei-gene Arbeitskräfte oder Auftragsverhältnisse. Rechnung und Gefahr für die Fläche liegt beim Betrieb. Einzelkulturbeiträge, Getreidezulage"@de,
-        "La surface est exploitée par la main-d'œuvre propre à l'exploitation. Main-d'œuvre ou relation contractuelle propre à l'exploitation. La surface est gérée au compte de l'exploitation et à ses risques et périls. contributions à des cultures particulières, supplément céréales"@fr,
-        "La superficie è gestita dall'azienda. Manodopera propria dell'azienda o in virtù di un mandato. L'azienda gestisce la superficie per proprio conto e a proprio rischio e pericolo. Contributi per singole colture, supplemento per i cereali"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD8B1D05E0532D0E870A0EAF" ;
         schema:name "06.01_2021, 09"
     ] ;
-    schema:position 9 ;
+    schema:position 8 ;
     schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa ;
     eCH-0264:checks condition:4ce37391-2b61-547c-bde5-b85ecf7eea13 ,
         condition:915c624e-3f18-5865-84ad-b3afec2d6006 .

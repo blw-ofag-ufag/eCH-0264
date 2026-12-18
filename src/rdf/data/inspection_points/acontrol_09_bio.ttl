@@ -29,12 +29,39 @@ checklist:392edace-8805-5fc3-a411-d3f2669711b3 a eCH-0264:Checklist ;
         "Agricoltura biologica Aspetti generali"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "09.01_2017"
-    ], [
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBCE51D05E0532D0E870A0EAF" ;
+        schema:name "09.01_2017"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBCE51D05E0532D0E870A0EAF"
+        schema:value "57A74BCEBCFE1D05E0532D0E870A0EAF" ;
+        schema:name "09.03_2017"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBD011D05E0532D0E870A0EAF" ;
+        schema:name "09.04_2017"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBD041D05E0532D0E870A0EAF" ;
+        schema:name "09.06_2017"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEC0C31D05E0532D0E870A0EAF" ;
+        schema:name "09.11_2017"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEC7111D05E0532D0E870A0EAF" ;
+        schema:name "09.05_2017"
     ] ;
     schema:isPartOf checklist:c6f55ba7-3f4e-5ad8-86cd-4d4234a5175a ;
     schema:position 1 ;
@@ -58,86 +85,6 @@ checklist:16b99529-87a1-5cb5-983e-3158ed4df455 a eCH-0264:Checklist ;
     ] ;
     schema:isPartOf checklist:c6f55ba7-3f4e-5ad8-86cd-4d4234a5175a ;
     schema:position 2 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:67c4a81c-dc06-5093-bf73-bb5ca9e33510 a eCH-0264:Checklist ;
-    schema:name "Bio Saat- und Pflanzgut"@de,
-        "Semences et plants bio"@fr,
-        "Agricoltura biologica Sementi e materiale vegetale"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "09.03_2017"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBCFE1D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:c6f55ba7-3f4e-5ad8-86cd-4d4234a5175a ;
-    schema:position 3 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:06cf392b-f641-5f7f-8f73-882b74ac2c81 a eCH-0264:Checklist ;
-    schema:name "Bio Spezialkulturen"@de,
-        "Cultures spéciales bio"@fr,
-        "Agricoltura biologica Colture speciali"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "09.04_2017"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBD011D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:c6f55ba7-3f4e-5ad8-86cd-4d4234a5175a ;
-    schema:position 4 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:cbcc88a7-4088-5841-8e3b-f02171bc16ce a eCH-0264:Checklist ;
-    schema:name "Bio Pilze"@de,
-        "Champignons bio"@fr,
-        "Agricoltura biologica Funghi"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "09.05_2017"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEC7111D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:c6f55ba7-3f4e-5ad8-86cd-4d4234a5175a ;
-    schema:position 5 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:3015b351-df87-569c-8fd5-2cf1f0943bc8 a eCH-0264:Checklist ;
-    schema:name "Bio Wildsammlung"@de,
-        "Cueillette sauvage bio"@fr,
-        "Agricoltura biologica Raccolta di piante selvatiche"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "09.06_2017"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBD041D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:c6f55ba7-3f4e-5ad8-86cd-4d4234a5175a ;
-    schema:position 6 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;
@@ -218,26 +165,6 @@ checklist:24a063c9-9054-5c84-aaaa-89a132db24c5 a eCH-0264:Checklist ;
     ] ;
     schema:isPartOf checklist:c6f55ba7-3f4e-5ad8-86cd-4d4234a5175a ;
     schema:position 10 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:0158c646-22cc-5046-a026-34b0337cec42 a eCH-0264:Checklist ;
-    schema:name "Bio Sömmerung, Wanderschäferei"@de,
-        "Estivage, transhumance bio"@fr,
-        "Agricoltura biologica Estivazione, transumanza"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "09.11_2017"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEC0C31D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:c6f55ba7-3f4e-5ad8-86cd-4d4234a5175a ;
-    schema:position 11 ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;
@@ -421,32 +348,53 @@ inspectionpoint:114b08f0-05ff-5215-8d0a-e9a828ef1caa a eCH-0264:InspectionPoint 
         condition:3299d0d0-520f-5aab-bf64-2036a437cae6 .
 
 inspectionpoint:ccaad456-0c8a-5125-b73c-78c51d698ddd a eCH-0264:InspectionPoint ;
-    schema:name "Nur zugelassene Dünger (andere als N) eingesetzt"@de,
-        "Uniquement utilisation d'engrais autorisés (autres que N)"@fr,
-        "Impiego esclusivo di concimi (non N) autorizzati"@it ;
+    schema:name "Nur zugelassene Dünger, Bodenverbesserungsmittel und Kompost eingesetzt"@de,
+        "Uniquement des engrais, amendements et composts autorisés utilisés"@fr,
+        "Utilizzati solo concimi, ammendanti e compost autorizzati"@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBCF21D05E0532D0E870A0EAF" ;
         schema:name "09.02_2018, 09.02.1, 04"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBCF61D05E0532D0E870A0EAF" ;
+        schema:name "09.02_2018, 09.02.1, 08"
     ] ;
     schema:position 4 ;
     schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
     eCH-0264:checks condition:3299d0d0-520f-5aab-bf64-2036a437cae6 .
 
 inspectionpoint:18d7dd15-33d8-5f79-aef5-f030ca03203b a eCH-0264:InspectionPoint ;
-    schema:name "Nur zugelassene Dünger gelagert"@de,
-        "Uniquement stockage d'engrais admis"@fr,
-        "Immagazzinamento esclusivo di concimi autorizzati"@it ;
+    schema:name "Nur zugelassene Dünger, Bodenverbesserungsmittel, Kompost und Pflanzenschutzmittel gelagert"@de,
+        "Uniquement des engrais, amendements, composts et produits phytosanitaires autorisés stockés"@fr,
+        "Stoccati solo concimi, ammendanti, compost e prodotti fitosanitari autorizzati"@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBCF31D05E0532D0E870A0EAF" ;
         schema:name "09.02_2018, 09.02.1, 05"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBCF71D05E0532D0E870A0EAF" ;
+        schema:name "09.02_2018, 09.02.1, 09"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBCFB1D05E0532D0E870A0EAF" ;
+        schema:name "09.02_2018, 09.02.2, 03"
     ] ;
     schema:position 5 ;
     schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
-    eCH-0264:checks condition:f93e1942-86ae-597c-9bd5-88a9cd4965ae .
+    eCH-0264:checks condition:f93e1942-86ae-597c-9bd5-88a9cd4965ae ;
+    schema:description "Keine nicht zugelassenen Pflanzenschutzmittel, Herbizide, Wachstumsregulatoren oder Welkemittel auf dem Hof gelagert (Bei Lagerung muss Nachweis erbracht werden, dass nicht eingesetzt)"@de,
+        "Aucun produit phytosanitaire, herbicide, régulateur de croissance ou produits de défanage non autorisé n'est stocké dans la ferme (en cas de produits stockés, la preuve doit être apportée qu'ils ne sont pas utilisés)"@fr,
+        "Nessun immagazzinamento in azienda di PF, erbicidi, regolatori della crescita o prodotti per il disseccamento non autorizzati (in caso di immagazzinamento va dimostrato che non vengono utilizzati)."@it .
 
 inspectionpoint:7345a9de-8814-5fe9-86c0-1fca70826ca3 a eCH-0264:InspectionPoint ;
     schema:name "Dünger anwendungskonform eingesetzt"@de,
@@ -484,34 +432,6 @@ inspectionpoint:0293497b-c7f2-575c-a4d9-54384a713af9 a eCH-0264:InspectionPoint 
     eCH-0264:checks condition:52eda960-7dc9-55c2-bf02-d80e536242fb ,
         condition:3299d0d0-520f-5aab-bf64-2036a437cae6 .
 
-inspectionpoint:52deef1a-36fd-51bd-aa96-2d49487f7f82 a eCH-0264:InspectionPoint ;
-    schema:name "Nur zugelassene Bodenverbesserungsmittel oder Kompost eingesetzt"@de,
-        "Uniquement utilisation d'amendement ou de compost admis"@fr,
-        "Impiego esclusivo di ammendanti del suolo o compost autorizzati"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBCF61D05E0532D0E870A0EAF" ;
-        schema:name "09.02_2018, 09.02.1, 08"
-    ] ;
-    schema:position 8 ;
-    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
-    eCH-0264:checks condition:3299d0d0-520f-5aab-bf64-2036a437cae6 .
-
-inspectionpoint:6a9e9cb7-7fd0-541f-80cb-fbf674a86d5a a eCH-0264:InspectionPoint ;
-    schema:name "Nur zugelassene Bodenverbesserungsmittel oder Kompost gelagert"@de,
-        "Uniquement stockage d'amendement ou de compost admis"@fr,
-        "Immagazzinamento esclusivo di ammendanti del suolo o compost autorizzati"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBCF71D05E0532D0E870A0EAF" ;
-        schema:name "09.02_2018, 09.02.1, 09"
-    ] ;
-    schema:position 9 ;
-    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
-    eCH-0264:checks condition:f93e1942-86ae-597c-9bd5-88a9cd4965ae .
-
 inspectionpoint:55b1868c-78ec-594c-884a-13a9560f7000 a eCH-0264:InspectionPoint ;
     schema:name "Nur PSM eingesetzt, die gemäss Anhang 1 WBF-Bio-V zugelassen sind"@de,
         "Uniquement utilisation de PPh autorisés en vertu de l'annexe 1 de l'O bio DEFR"@fr,
@@ -542,23 +462,6 @@ inspectionpoint:d55d8043-2f89-53a6-9894-1f73b3f873b2 a eCH-0264:InspectionPoint 
     schema:position 11 ;
     schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
     eCH-0264:checks condition:a1b12c16-2bc9-56a1-bd3c-4985f1fc37c0 .
-
-inspectionpoint:62ffa9f5-6214-5422-9b23-0838e2ae1e1c a eCH-0264:InspectionPoint ;
-    schema:name "Nur gemäss Anhang 1 BioV-WBF zugelassene PSM gelagert"@de,
-        "Seuls des PPh autorisés en vertu de l'annexe 1 O bio DEFR sont stockés"@fr,
-        "Immagazzinamento esclusivo di PF autorizzati secondo l'allegato 1 O del DEFR sull'agricoltura biologica"@it ;
-    schema:description "Keine nicht zugelassenen Pflanzenschutzmittel, Herbizide, Wachstumsregulatoren oder Welkemittel auf dem Hof gelagert (Bei Lagerung muss Nachweis erbracht werden, dass nicht eingesetzt)"@de,
-        "Aucun produit phytosanitaire, herbicide, régulateur de croissance ou produits de défanage non autorisé n'est stocké dans la ferme (en cas de produits stockés, la preuve doit être apportée qu'ils ne sont pas utilisés)"@fr,
-        "Nessun immagazzinamento in azienda di PF, erbicidi, regolatori della crescita o prodotti per il disseccamento non autorizzati (in caso di immagazzinamento va dimostrato che non vengono utilizzati)."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBCFB1D05E0532D0E870A0EAF" ;
-        schema:name "09.02_2018, 09.02.2, 03"
-    ] ;
-    schema:position 12 ;
-    schema:isPartOf checklist:16b99529-87a1-5cb5-983e-3158ed4df455 ;
-    eCH-0264:checks condition:f93e1942-86ae-597c-9bd5-88a9cd4965ae .
 
 inspectionpoint:570061de-d068-534c-8aaa-5704fa98e5a2 a eCH-0264:InspectionPoint ;
     schema:name "Keine Herbizide, Wachstumsregulatoren und Welkemittel eingesetzt"@de,
@@ -598,8 +501,8 @@ inspectionpoint:9731aeb6-19bf-56d5-bedd-59865c01d42c a eCH-0264:InspectionPoint 
         schema:value "57A74BCEBCFF1D05E0532D0E870A0EAF" ;
         schema:name "09.03_2017, 01"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:67c4a81c-dc06-5093-bf73-bb5ca9e33510 ;
+    schema:position 8 ;
+    schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 ;
     eCH-0264:checks condition:4abfbd02-8a77-5055-a0f4-f7553b91be07 .
 
 inspectionpoint:d1b4e7fc-d6da-50cf-bd30-9fbc886c3f36 a eCH-0264:InspectionPoint ;
@@ -615,8 +518,8 @@ inspectionpoint:d1b4e7fc-d6da-50cf-bd30-9fbc886c3f36 a eCH-0264:InspectionPoint 
         schema:value "57A74BCEBD001D05E0532D0E870A0EAF" ;
         schema:name "09.03_2017, 02"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:67c4a81c-dc06-5093-bf73-bb5ca9e33510 ;
+    schema:position 9 ;
+    schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 ;
     eCH-0264:checks condition:d765b1f4-0a1c-52c3-b7ea-606b6b1e2b5e ,
         condition:c27c4e61-7f24-58ae-90ba-c76a9e07a649 ,
         condition:56b19b4b-b03f-5f77-af3a-48a7606c1296 .
@@ -631,8 +534,8 @@ inspectionpoint:8bccc4ba-e8c2-5036-be19-10485fec40c8 a eCH-0264:InspectionPoint 
         schema:value "57A74BCEBD021D05E0532D0E870A0EAF" ;
         schema:name "09.04_2017, 01"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:06cf392b-f641-5f7f-8f73-882b74ac2c81 ;
+    schema:position 10 ;
+    schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 ;
     eCH-0264:checks condition:0951fd3c-6571-5244-b31a-d1350f023bc1 .
 
 inspectionpoint:735a5145-2ba4-568e-98fe-817a32a2b961 a eCH-0264:InspectionPoint ;
@@ -645,8 +548,8 @@ inspectionpoint:735a5145-2ba4-568e-98fe-817a32a2b961 a eCH-0264:InspectionPoint 
         schema:value "57A74BCEBD031D05E0532D0E870A0EAF" ;
         schema:name "09.04_2017, 02"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:06cf392b-f641-5f7f-8f73-882b74ac2c81 ;
+    schema:position 11 ;
+    schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 ;
     eCH-0264:checks condition:8d3e30d9-d203-5198-b548-b36e52b31b99 .
 
 inspectionpoint:6299de7f-2cc1-5005-90fc-433099fadaee a eCH-0264:InspectionPoint ;
@@ -662,8 +565,8 @@ inspectionpoint:6299de7f-2cc1-5005-90fc-433099fadaee a eCH-0264:InspectionPoint 
         schema:value "57A74BCEC7121D05E0532D0E870A0EAF" ;
         schema:name "09.05_2017, 01"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:cbcc88a7-4088-5841-8e3b-f02171bc16ce ;
+    schema:position 12 ;
+    schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 ;
     eCH-0264:checks condition:39f18894-c3ef-5b32-8d30-ec1878b67921 .
 
 inspectionpoint:88197738-71f8-5050-8a75-0958ae2977df a eCH-0264:InspectionPoint ;
@@ -679,8 +582,8 @@ inspectionpoint:88197738-71f8-5050-8a75-0958ae2977df a eCH-0264:InspectionPoint 
         schema:value "57A74BCEBD051D05E0532D0E870A0EAF" ;
         schema:name "09.06_2017, 01"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:3015b351-df87-569c-8fd5-2cf1f0943bc8 ;
+    schema:position 13 ;
+    schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 ;
     eCH-0264:checks condition:6dae6517-3528-5f2b-88d8-0db767fbca04 ,
         condition:d05fca9a-d497-5648-9434-1c6dcf578d89 ,
         condition:1bf688e7-2117-527b-9d27-befc7d47f374 .
@@ -1298,8 +1201,8 @@ inspectionpoint:dd4bc5e3-950b-52f8-8b94-50e6abc37b48 a eCH-0264:InspectionPoint 
         schema:value "57A74BCEC0C41D05E0532D0E870A0EAF" ;
         schema:name "09.11_2017, 01"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:0158c646-22cc-5046-a026-34b0337cec42 ;
+    schema:position 14 ;
+    schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 ;
     eCH-0264:checks condition:30a14a94-abd6-5a52-a4b4-9a794b380862 .
 
 inspectionpoint:996b2f55-ba99-5371-8c42-48106c01b0d6 a eCH-0264:InspectionPoint ;
@@ -1312,7 +1215,7 @@ inspectionpoint:996b2f55-ba99-5371-8c42-48106c01b0d6 a eCH-0264:InspectionPoint 
         schema:value "57A74BCEC0C51D05E0532D0E870A0EAF" ;
         schema:name "09.11_2017, 02"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:0158c646-22cc-5046-a026-34b0337cec42 ;
+    schema:position 15 ;
+    schema:isPartOf checklist:392edace-8805-5fc3-a411-d3f2669711b3 ;
     eCH-0264:checks condition:7c525798-4e4d-59e7-b633-5272d159849e ,
         condition:be845da2-1dc4-5ea3-bdd1-7c4209dd840c .

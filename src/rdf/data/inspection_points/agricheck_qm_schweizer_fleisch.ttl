@@ -990,38 +990,23 @@ inspectionpoint:a28eda32-c94b-5bbc-a6f1-fbbff9655f44 a eCH-0264:InspectionPoint 
         condition:2c835987-323d-5be3-a976-d3167432fa69 .
 
 inspectionpoint:fdb2ccab-fcae-55c6-8d73-a8ef84c089d4 a eCH-0264:InspectionPoint ;
-    schema:name "Liegebereich (Kälber)"@de,
-        "Aire de repos (veaux)"@fr ;
-    schema:description "Kälber auf Einstreu"@de,
-        "Aire de repos pour les veaux"@fr ;
+    schema:name "Liegebereich (Kälber) / Liegebereich (Kühe etc.)"@de,
+        "Aire de repos (veaux) / Aire de repos (vaches)"@fr ;
+    schema:description "Kälber auf Einstreu\n\nEingestreute Liegefläche für Kühe, hochträchtige Rinder und Zuchtstiere"@de,
+        "Aire de repos pour les veaux\n\nAire de repos pourvue de litière pour les vaches, les génisses en état de gestation avancée et les taureaux d‘élevage, buffles et yaks"@fr ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.4.1"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "D2075FC655AB64B0EAED79D1BE62A3FA" ;
+        schema:name "11.4.1"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "D2075FC655AB64B0EAED79D1BE62A3FA"
+        schema:value "DBA83DB48EC99E426A83A8CB6C4DC9EE" ;
+        schema:name "11.4.1"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:1d2fddeb-9c6b-58f8-b713-f42ac69f4ddd ;
-    eCH-0264:checks condition:866a2f4f-f6fe-5f98-a1f5-fdfdecbd3f5b .
-
-inspectionpoint:27af2878-8420-5b35-8654-ebf66e529c90 a eCH-0264:InspectionPoint ;
-    schema:name "Liegebereich (Kühe etc.)"@de,
-        "Aire de repos (vaches)"@fr ;
-    schema:description "Eingestreute Liegefläche für Kühe, hochträchtige Rinder und Zuchtstiere"@de,
-        "Aire de repos pourvue de litière pour les vaches, les génisses en état de gestation avancée et les taureaux d‘élevage, buffles et yaks"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.4.1"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "DBA83DB48EC99E426A83A8CB6C4DC9EE"
-    ] ;
-    schema:position 4 ;
     schema:isPartOf checklist:1d2fddeb-9c6b-58f8-b713-f42ac69f4ddd ;
     eCH-0264:checks condition:866a2f4f-f6fe-5f98-a1f5-fdfdecbd3f5b .
 

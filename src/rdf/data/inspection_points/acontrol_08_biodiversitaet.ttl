@@ -1640,17 +1640,23 @@ inspectionpoint:0712a455-d8f7-5f4f-9868-bbe5c7abde4a a eCH-0264:InspectionPoint 
     eCH-0264:checks condition:d8523c6a-2895-50a6-a925-5ecde03e820e .
 
 inspectionpoint:de74834e-b2b8-58ad-becc-ad097ab1c40f a eCH-0264:InspectionPoint ;
-    schema:name "Min. 3 unterschiedliche Strukturelementtypen und Mindestanzahl an Biodiversität fördernde Strukturen vorhanden"@de,
-        "Au moins 3 types d'éléments de structure différents et nombre minimal de structures favorisant la biodiversité existantes"@fr,
-        "Almeno tre diversi tipi di elementi strutturali e numero minimale di strutture favorevoli alla biodiversità presenti"@it ;
-    schema:description "Es sind genügend Strukturelementtypen und Strukturen für die Qualitätsstufe II gemäss der Weisung zu den Hochstamm-Feldobstbäumen vorhanden"@de,
-        "Il y a suffisamment de types d'éléments de structure et de structures pour le niveau de qualité II selon la directive relative aux arbres fruitiers haute-tige"@fr,
-        "È presente un numero sufficiente di tipi di elementi strutturali e di strutture per il livello qualitativo II come da istruzioni concernenti gli alberi da frutto ad alto fusto nei campi."@it ;
+    schema:name "Strukturelemente und Nisthöhlen"@de,
+        "Éléments de structure et nichoirs"@fr,
+        "Elementi strutturali e cavità di nidificazione"@it ;
+    schema:description "Es sind genügend Strukturelementtypen und Strukturen für die Qualitätsstufe II gemäss der Weisung zu den Hochstamm-Feldobstbäumen vorhanden\n\nMindestens 1 natürliche oder künstliche Nisthöhle für Höhlen- und Halbhöhlenbrüter oder für Fledermäuse pro 10 Bäume"@de,
+        "Il y a suffisamment de types d'éléments de structure et de structures pour le niveau de qualité II selon la directive relative aux arbres fruitiers haute-tige\n\nPrésence d'au moins 1 site de nidification naturel ou artificiel destiné aux oiseaux cavernicoles ou semi-cavernicoles ou aux chauves-souris par 10 arbres"@fr,
+        "È presente un numero sufficiente di tipi di elementi strutturali e di strutture per il livello qualitativo II come da istruzioni concernenti gli alberi da frutto ad alto fusto nei campi.\n\nOgni 10 alberi è presente almeno 1 cavità naturale o artificiale di nidificazione per uccelli che covano esclusivamente o parzialmente in cavità o per pipistrelli"@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC6FE1D05E0532D0E870A0EAF" ;
         schema:name "08.23_2019, 02"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEB61D1D05E0532D0E870A0EAF" ;
+        schema:name "08.23_2019, 09"
     ] ;
     schema:position 2 ;
     schema:isPartOf checklist:1a6d3108-b094-5a64-9aa4-439e5e1cd60b ;
@@ -1742,23 +1748,6 @@ inspectionpoint:8d2227d3-fa05-54b1-b8c1-5283420f4f7e a eCH-0264:InspectionPoint 
     schema:position 7 ;
     schema:isPartOf checklist:1a6d3108-b094-5a64-9aa4-439e5e1cd60b ;
     eCH-0264:checks condition:15daa6f3-cb4e-534b-ab04-c3abd961dc0a .
-
-inspectionpoint:0bbd3086-9dde-5fc5-8b3d-88eeb7fa0757 a eCH-0264:InspectionPoint ;
-    schema:name "1 Nisthöhle pro 10 Bäume"@de,
-        "1 site de nidification par 10 arbres"@fr,
-        "1 cavità di nidificazione ogni 10 alberi"@it ;
-    schema:description "Mindestens 1 natürliche oder künstliche Nisthöhle für Höhlen- und Halbhöhlenbrüter oder für Fledermäuse pro 10 Bäume"@de,
-        "Présence d'au moins 1 site de nidification naturel ou artificiel destiné aux oiseaux cavernicoles ou semi-cavernicoles ou aux chauves-souris par 10 arbres"@fr,
-        "Ogni 10 alberi è presente almeno 1 cavità naturale o artificiale di nidificazione per uccelli che covano esclusivamente o parzialmente in cavità o per pipistrelli"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB61D1D05E0532D0E870A0EAF" ;
-        schema:name "08.23_2019, 09"
-    ] ;
-    schema:position 8 ;
-    schema:isPartOf checklist:1a6d3108-b094-5a64-9aa4-439e5e1cd60b ;
-    eCH-0264:checks condition:fae2e672-8800-5c99-be65-6188d0e40053 .
 
 inspectionpoint:dcd70eef-9f9e-512f-8202-3334a7c11358 a eCH-0264:InspectionPoint ;
     schema:name "Biodiversitätsfördernde Strukturen kommen regelmässig vor"@de,

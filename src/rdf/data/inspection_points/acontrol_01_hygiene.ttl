@@ -30,47 +30,19 @@ checklist:da666a9e-dde1-5821-96c2-1d0b9ef3e50d a eCH-0264:Checklist ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:7a26712e-4ece-5e97-992f-adc5b259dd6b a eCH-0264:Checklist ;
-    schema:name "Hygiene pflanzliche Produktion - Allgemeine Bestimmungen"@de,
-        "Hygiène production végétale - Exigences générales"@fr,
-        "Igiene produzione vegetale - Requisiti generali"@it ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "01.1.A_2021"
-    ], [
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "856F1ACB7CD14DFC9911D2A31FAAEBFB" ;
+        schema:name "01.1.A_2021"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "856F1ACB7CD14DFC9911D2A31FAAEBFB"
-    ] ;
-    schema:isPartOf checklist:da666a9e-dde1-5821-96c2-1d0b9ef3e50d ;
-    schema:position 1 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:4d75324a-cb30-5c4c-8346-0171e713b1a0 a eCH-0264:Checklist ;
-    schema:name "Hygiene pflanzliche Produktion - Pflanzenschutzmittel und Biozide"@de,
-        "Hygiène production végétale - Produits phytosanitaires et biocides"@fr,
-        "Igiene produzione vegetale - Prodotti fitosanitari e biocidi"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "01.1.B_2021"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "B76AEEB28B54425DB79A3FC4193501E5"
-    ] ;
-    schema:isPartOf checklist:da666a9e-dde1-5821-96c2-1d0b9ef3e50d ;
-    schema:position 2 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
+        schema:value "B76AEEB28B54425DB79A3FC4193501E5" ;
+        schema:name "01.1.B_2021"
+    ] .
 
 checklist:a6ae6fff-2a22-57d7-99ba-2a6d121bf330 a eCH-0264:Checklist ;
     schema:name "Wassertiere: Hygiene in der Primärproduktion"@de,
@@ -360,7 +332,7 @@ inspectionpoint:6b9f7915-162f-5748-9a42-2e2f0deae05f a eCH-0264:InspectionPoint 
         schema:name "01.1.A_2021, 1.01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:7a26712e-4ece-5e97-992f-adc5b259dd6b ;
+    schema:isPartOf checklist:da666a9e-dde1-5821-96c2-1d0b9ef3e50d ;
     eCH-0264:checks condition:4f01abd2-3640-58ce-9b3b-ae60d7d50727 ,
         condition:d0e382aa-6861-5b5d-97ff-6a69bc07be2a ,
         condition:f52c0752-aecf-5013-bfa9-bfa0558dda97 .
@@ -376,7 +348,7 @@ inspectionpoint:9659653f-d884-50bf-ae1a-67e8e1645a6a a eCH-0264:InspectionPoint 
         schema:name "01.1.A_2021, 1.02"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:7a26712e-4ece-5e97-992f-adc5b259dd6b ;
+    schema:isPartOf checklist:da666a9e-dde1-5821-96c2-1d0b9ef3e50d ;
     eCH-0264:checks condition:ecba7fae-9df8-50b5-823d-710ab7d86746 ,
         condition:e2d69f21-5f42-5766-8af9-63eb74470aa0 ,
         condition:f52c0752-aecf-5013-bfa9-bfa0558dda97 .
@@ -392,7 +364,7 @@ inspectionpoint:2df966b7-ffb9-5746-bbbe-5caba5bbe637 a eCH-0264:InspectionPoint 
         schema:name "01.1.A_2021, 1.03"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:7a26712e-4ece-5e97-992f-adc5b259dd6b ;
+    schema:isPartOf checklist:da666a9e-dde1-5821-96c2-1d0b9ef3e50d ;
     eCH-0264:checks condition:0e8af560-dbd5-5cb9-a2ba-1e576fcd6700 ,
         condition:92858f4f-cffc-53e4-8373-8cc04394e29a ,
         condition:a97f7e0d-e192-5fec-9439-d1579f0277a7 .
@@ -408,7 +380,7 @@ inspectionpoint:6bf67656-a8cd-53d5-9abd-c6bc30b4bc58 a eCH-0264:InspectionPoint 
         schema:name "01.1.A_2021, 1.04"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:7a26712e-4ece-5e97-992f-adc5b259dd6b ;
+    schema:isPartOf checklist:da666a9e-dde1-5821-96c2-1d0b9ef3e50d ;
     eCH-0264:checks condition:b3129e19-f09c-5d34-a307-4e847843a5f5 ,
         condition:c2b58862-9855-5201-8f70-3186dea3c9d5 .
 
@@ -423,7 +395,7 @@ inspectionpoint:4b818323-aba5-5026-a632-1f3a20ac8085 a eCH-0264:InspectionPoint 
         schema:name "01.1.A_2021, 2.01"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:7a26712e-4ece-5e97-992f-adc5b259dd6b ;
+    schema:isPartOf checklist:da666a9e-dde1-5821-96c2-1d0b9ef3e50d ;
     eCH-0264:checks condition:1b0501f9-e8c8-552f-8003-ccdfc8e2d7dc ,
         condition:b8d44ac6-aae9-5e87-9930-3fb084820d6d ,
         condition:706b7d94-1eb9-5233-88b6-c51b1c7163ce ,
@@ -440,7 +412,7 @@ inspectionpoint:58b318e3-0985-5827-ab97-89d7a6eff9f3 a eCH-0264:InspectionPoint 
         schema:name "01.1.A_2021, 2.02"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:7a26712e-4ece-5e97-992f-adc5b259dd6b ;
+    schema:isPartOf checklist:da666a9e-dde1-5821-96c2-1d0b9ef3e50d ;
     eCH-0264:checks condition:999489c6-0505-50e5-b608-6265829f061b .
 
 inspectionpoint:2531e2be-7874-5f2b-887d-6e94d61d1823 a eCH-0264:InspectionPoint ;
@@ -454,7 +426,7 @@ inspectionpoint:2531e2be-7874-5f2b-887d-6e94d61d1823 a eCH-0264:InspectionPoint 
         schema:name "01.1.A_2021, 2.03"
     ] ;
     schema:position 7 ;
-    schema:isPartOf checklist:7a26712e-4ece-5e97-992f-adc5b259dd6b ;
+    schema:isPartOf checklist:da666a9e-dde1-5821-96c2-1d0b9ef3e50d ;
     eCH-0264:checks condition:cbcbcb6c-4a4c-5510-b41d-689ee795ad02 ,
         condition:55a4322a-b804-534f-b03e-5daefe403cc3 .
 
@@ -469,36 +441,27 @@ inspectionpoint:e2bdb3b1-ce3a-508f-9b17-b3cb20649e43 a eCH-0264:InspectionPoint 
         schema:name "01.1.A_2021, 2.04"
     ] ;
     schema:position 8 ;
-    schema:isPartOf checklist:7a26712e-4ece-5e97-992f-adc5b259dd6b ;
+    schema:isPartOf checklist:da666a9e-dde1-5821-96c2-1d0b9ef3e50d ;
     eCH-0264:checks condition:9694d4c4-1082-5f5c-947e-436b4cc3a252 .
 
 inspectionpoint:ec76a514-a656-5420-a99e-6e6621ead415 a eCH-0264:InspectionPoint ;
-    schema:name "Aufzeichnungen und korrekte Anwendung von Pflanzenschutzmitteln vor der Ernte"@de,
-        "Enregistrements et utilisation correcte de produits phytosanitaires avant la récolte"@fr,
-        "Registrazioni e utilizzo corretto di prodotti fitosanitari prima del raccolto"@it ;
+    schema:name "Aufzeichnungen und korrekte Anwendung von Pflanzenschutzmitteln vor der Ernte, und Bioziden während der Lagerung von Primärprodukten"@de,
+        "Enregistrements et utilisation correcte de produits phytosanitaires avant la récolte, et biocides pendant l'entreposage des produits primaires"@fr,
+        "Registrazioni e utilizzo corretto di prodotti fitosanitari prima del raccolto, e biocidi durante lo stoccaggio dei prodotti primari"@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "AFD8AB7E0E0746D9A1ACAE3B1B06F6D2" ;
         schema:name "01.1.B_2021, 01"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:4d75324a-cb30-5c4c-8346-0171e713b1a0 ;
-    eCH-0264:checks condition:21ba1463-20e5-5346-b971-e6505e4353ff ,
-        condition:bcdaeef2-37cd-56bb-909e-d9d994873543 .
-
-inspectionpoint:ca25d132-da20-5338-ae68-51e125be78f7 a eCH-0264:InspectionPoint ;
-    schema:name "Aufzeichnungen und korrekte Anwendung von Pflanzenschutzmitteln und Bioziden während der Lagerung von Primärprodukten"@de,
-        "Enregistrements et utilisation correcte de produits phytosanitaires et biocides pendant l'entreposage des produits primaires"@fr,
-        "Registrazioni e utilizzo corretto di prodotti fitosanitari e biocidi durante lo stoccaggio dei prodotti primari"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "0FC134B400574D4EA11B64B6DFAB9F37" ;
         schema:name "01.1.B_2021, 02"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:4d75324a-cb30-5c4c-8346-0171e713b1a0 ;
+    schema:position 9 ;
+    schema:isPartOf checklist:da666a9e-dde1-5821-96c2-1d0b9ef3e50d ;
     eCH-0264:checks condition:21ba1463-20e5-5346-b971-e6505e4353ff ,
         condition:bcdaeef2-37cd-56bb-909e-d9d994873543 .
 
@@ -597,55 +560,31 @@ inspectionpoint:20e0c0af-c3b1-5b39-aedc-f204ff510e3d a eCH-0264:InspectionPoint 
         condition:55a4322a-b804-534f-b03e-5daefe403cc3 .
 
 inspectionpoint:63bc938a-b5be-5cf1-8650-63a7d2644f3a a eCH-0264:InspectionPoint ;
-    schema:name "Leere Honigwaben in lebensmitteltauglichem Zustand,sauber, geruchsneutral und frei von Schädlingen gelagert"@de,
-        "L'innocuité des rayons à miel est garantie et ils sont stockés dans un endroit propre, inodore et exempt d'organismes nuisibles."@fr,
-        "I favi di covata e i favi da miele vuoti sono idonei al consumo e conservati in un luogo pulito, inodore e privo di organismi nocivi"@it ;
-    schema:description "Erfüllt wenn: Die Waben sind in lebensmitteltauglichem Zustand und werden korrekt gelagert. Leere Honigwaben müssen frei von Schädlingen (Wachsmotte…) gelagert werden. Einmal bebrütete Waben dürfen nicht für die Honigproduktion wiederverwendet werden. Lagerungsmöglichkeiten a) Kühllager b) trockenes, gut belüftetes Lager"@de,
-        "Remplie si: Les rayons sont propres à la consommation et correctement stockés. Les rayons de miel vides doivent être stockés dans un endroit exempt d'organismes nuisibles (fausses teignes, etc.). Les rayons contenant ou ayant contenu du couvain ne doivent pas être réutilisés pour la production de miel. Possibilités de stockage : a) dans un local frais b) dans un local sec et bien ventilé"@fr,
-        "Soddisfatto se: I favi si trovano in condizioni idonee alle derrate alimentari e vengono conservati correttamente. I favi con o senza covata devono essere conservati in assenza di organismi nocivi (tarme della cera…). Non è permesso il riutilizzo di favi con covata per la produzione di miele. Possibilità di stoccaggio a) in luogo fresco b) in luogo asciutto e ben ventilato"@it ;
+    schema:name "Bienenprodukte hygienisch gewonnen und gelagert"@de,
+        "Produits apicoles obtenus et entreposés de manière hygiénique"@fr,
+        "Prodotti apicoli ottenuti e conservati in modo igienico"@it ;
+    schema:description "Erfüllt wenn: Die Waben sind in lebensmitteltauglichem Zustand und werden korrekt gelagert. Leere Honigwaben müssen frei von Schädlingen (Wachsmotte…) gelagert werden. Einmal bebrütete Waben dürfen nicht für die Honigproduktion wiederverwendet werden. Lagerungsmöglichkeiten a) Kühllager b) trockenes, gut belüftetes Lager\n\nErfüllt wenn: Der Honig wird ordnungsgemäss gewonnen und verarbeitet. Wasserversorgung im Betrieb Im Betrieb muss in ausreichender Menge Trinkwasser zur Verfügung stehen, damit Lebensmittel nicht durch Wasser kontaminiert werden. Honigproduktion Die Fütterung hat so zu erfolgen, dass möglichst kein Fütterungszucker in den Honig gelangen kann. Honiggewinnung und -verarbeitung Honig soll unter Bedingungen gewonnen werden, unter denen sein Aroma erhalten bleibt und die Enzyme sowie die anderen biologischen Begleitstoffe nicht zerstört werden. a) Der Honig muss frei von Fremdkörpern und Verunreinigungen bleiben. Bei Kontrollen der Honigräume und Entnahme der Honigwaben wenig Rauch ein-setzen b) Die Honigproduktion erfolgt fernab von jeglicher Kontaminationsquelle. c) Nur Waben ohne Brut schleudern. Schleuderraum muss bienendicht sein. d) Alle Geräte/Einrichtungen müssen in einwandfreiem Zustand, sauber, le-bensmittelecht und säurebeständig sein (z. B. rostfreier Stahl, Glas, Kunst-stoff). e) Vor seiner Aufbereitung wird der Honig mit einem feinma-schigen Sieb gesiebt. Dabei dürfen Pollen nicht entfernt werden. Bei der Produktion, der Gewinnung, dem Schleudern und der Aufbereitung von Honig dürfen keine fremden Substanzen zugefügt oder Ho-nigbestandteile entfernt werden. f) Honig beim Schleudern und Aufbereiten nicht übermässig erwärmen. Honig, der übermässig erwärmt wurde, muss als «Backhonig» oder «Industriehonig» bezeichnet werden. In Verbindung mit der Sachbezeichnung ist der Hinweis «nur zum Kochen und Backen» anzubringen. Chemikalien, die zur Reinigung und Desinfektion benutzt werden, müssen gemäss Anweisungen des Herstel-lers verwendet werden, um eine Kontamination von Lebensmitteln zu vermei-den.\n\nErfüllt wenn: Der Honig wird ordnungsgemäss gelagert. Der Honig muss kühl, trocken und dunkel gelagert werden. Lagerungsräume sollen bienendicht sein. Honigverpackungen Umhüllungs- und Verpackungsmaterial darf keine Kontaminationsquelle für Lebensmittel darstellen. Zudem muss es sauber, lebensmittelecht und säurebeständig sein (z. B. rostfreier Stahl, Glas, Kunststoff)."@de,
+        "Remplie si: Les rayons sont propres à la consommation et correctement stockés. Les rayons de miel vides doivent être stockés dans un endroit exempt d'organismes nuisibles (fausses teignes, etc.). Les rayons contenant ou ayant contenu du couvain ne doivent pas être réutilisés pour la production de miel. Possibilités de stockage : a) dans un local frais b) dans un local sec et bien ventilé\n\nRempli si: Le miel est récolté et traité de façon règlementaire. Alimentation en eau de l’établissement L’établissement doit disposer d’eau potable en quantité suffisante afin d’éviter des contaminations par le biais de l’eau. Production de miel Les abeilles doivent être nourries de telle sorte qu’il n’y ait si possible aucun sucre contenu dans leur alimentation qui se retrouve dans le miel qu’elles produisent. Récolte et traitement du miel Le miel doit être récolté dans des conditions permettant de préserver tout l’arôme du miel et d’éviter que les enzymes et d’autres éléments biologiques ne soient détruits. a) Il doit en outre être exempt de corps étrangers et d’impuretés. Utiliser peu de fumée lors du contrôle des hausses et lors du retrait des rayons de miel b) La production de miel est éloignée de toute source de contamination’ c) Passer uniquement des rayons ne contenant pas de couvains dans l’extracteur. Celui-ci ne doit pas être accessible aux abeilles. d) L’état de tous les appareils et de toutes les installations doit être irréprochable. Ils doivent également être propres et adaptés aux denrées alimentaires, et résister à l’acidité (acier inoxydable, verre ou plastique par exemple). e) Avant son conditionnement, le miel est filtré à l’aide d’une passoire à fines mailles. Lors de cette étape, le pollen ne doit pas être retiré. f) Durant la production, la récolte et l’extraction et le conditionnement du miel, aucune substance étrangère ne peut être ajoutée au miel et aucun composant du miel ne peut en être retiré. Ne pas surchauffer le miel lors du processus d’extraction et de conditionnement. Si le miel a été surchauffé, il doit être désigné comme « miel de pâtisserie » ou « miel industriel ». La mention « destiné exclusivement à la cuisson » doit être associée à la dénomination spécifique Les produits chimiques utilisés pour le nettoyage et la désinfection doivent être utilisés conformément aux instructions du fabricant afin d’éviter toute contamination des denrées alimentaires.\n\nRempli si: Le miel est stocké de façon règlementaire. Le miel doit être entreposé dans un endroit frais, sec et sombre. Les locaux de stockage ne doivent pas être accessibles aux abeilles. Emballages du miel Les matériaux de conditionnement et d’emballage ne doivent pas être une source de contamination pour les denrées alimentaires. Ils doivent également être propres et adaptés aux denrées alimentaires, et résister à l’acidité (acier inoxydable, verre ou plastique par exemple)."@fr,
+        "Soddisfatto se: I favi si trovano in condizioni idonee alle derrate alimentari e vengono conservati correttamente. I favi con o senza covata devono essere conservati in assenza di organismi nocivi (tarme della cera…). Non è permesso il riutilizzo di favi con covata per la produzione di miele. Possibilità di stoccaggio a) in luogo fresco b) in luogo asciutto e ben ventilato\n\nSoddisfatto se: Il miele viene estratto e lavorato correttamente. Approvvigionamento idrico dell’azienda L’azienda deve disporre di una quantità sufficiente di acqua potabile per evitare contaminazioni attraverso l’acqua. Produzione del miele Il foraggiamento deve avvenire in maniera tale da evitare, possibilmente, che lo zucchero presente nel cibo possa finire nel miele. Raccolta e lavorazione del miele Il miele deve essere estratto in condizioni tali da conservarne l’aroma e da impedire la distruzione degli enzimi e di altri elementi biologici. a) Deve inoltre essere preservato da corpi estranei e impurità. Utilizzare poco fumo durante il controllo delle arnie e la rimozione dei favi. b) La produzione di miele è lontana da qualsiasi fonte di contaminazione. c) Passare nell’estrattore soltanto i favi privi di covata. Il locale di estrazione deve essere inaccessibile alle api. d) Tutti gli impianti e tutte le attrezzature devono essere in condizioni ineccepibili: puliti, idonei alle derrate alimentari e resistenti agli acidi (ad es. acciaio inossidabile, vetro, plastica). e) Prima del confezionamento, il miele viene filtrato mediante un filtro a maglie sottili. Tale operazione non deve eliminare il polline. durante la produzione, la raccolta, l’estrazione e il confezionamento del miele non possono essere aggiunte sostanze estranee o sottratte componenti del miele. f) Non surriscaldare il miele durante il processo di estrazione e confezionamento. Se il miele è stato surriscaldato, deve essere indicato come «miele di pasticceria» o «miele industriale». La dicitura «destinato esclusivamente alla cottura» deve essere associata alla denominazione specifica. I prodotti chimici impiegati per la pulizia e la disinfezione vanno utilizzati conformemente alle istruzioni del fabbricante per evitare qualsiasi contaminazione delle derrate alimentari.\n\nSoddisfatto se: Il miele viene stoccato correttamente. Il miele deve essere immagazzinato in luogo fresco, asciutto e buio. I locali di stoccaggio devono essere inaccessibili alle api. Imballaggi per il miele I materiali di confezionamento e di imballaggio non devono essere fonte di contaminazione per le derrate alimentari. Devono inoltre essere puliti e adatti al contatto con le derrate alimentari, nonché resistenti all’acidità (ad es. acciaio inossidabile, vetro o plastica)."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB7C81D05E0532D0E870A0EAF" ;
         schema:name "01.2_83_v2, 01"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:e4dc4ff7-36b4-5b0e-b3a1-dd3d009afd72 ;
-    eCH-0264:checks condition:1b0501f9-e8c8-552f-8003-ccdfc8e2d7dc ,
-        condition:b8d44ac6-aae9-5e87-9930-3fb084820d6d .
-
-inspectionpoint:4a588dde-87ac-56fe-9678-b7d8c0cd86f6 a eCH-0264:InspectionPoint ;
-    schema:name "Die Bienenprodukte werden ordnungsgemäss gewonnen und verarbeitet."@de,
-        "Les produits apicoles sont récoltés et traités de façon règlementaire."@fr,
-        "I prodotti apistici vengono estratti e lavorati correttamente."@it ;
-    schema:description "Erfüllt wenn: Der Honig wird ordnungsgemäss gewonnen und verarbeitet. Wasserversorgung im Betrieb Im Betrieb muss in ausreichender Menge Trinkwasser zur Verfügung stehen, damit Lebensmittel nicht durch Wasser kontaminiert werden. Honigproduktion Die Fütterung hat so zu erfolgen, dass möglichst kein Fütterungszucker in den Honig gelangen kann. Honiggewinnung und -verarbeitung Honig soll unter Bedingungen gewonnen werden, unter denen sein Aroma erhalten bleibt und die Enzyme sowie die anderen biologischen Begleitstoffe nicht zerstört werden. a) Der Honig muss frei von Fremdkörpern und Verunreinigungen bleiben. Bei Kontrollen der Honigräume und Entnahme der Honigwaben wenig Rauch ein-setzen b) Die Honigproduktion erfolgt fernab von jeglicher Kontaminationsquelle. c) Nur Waben ohne Brut schleudern. Schleuderraum muss bienendicht sein. d) Alle Geräte/Einrichtungen müssen in einwandfreiem Zustand, sauber, le-bensmittelecht und säurebeständig sein (z. B. rostfreier Stahl, Glas, Kunst-stoff). e) Vor seiner Aufbereitung wird der Honig mit einem feinma-schigen Sieb gesiebt. Dabei dürfen Pollen nicht entfernt werden. Bei der Produktion, der Gewinnung, dem Schleudern und der Aufbereitung von Honig dürfen keine fremden Substanzen zugefügt oder Ho-nigbestandteile entfernt werden. f) Honig beim Schleudern und Aufbereiten nicht übermässig erwärmen. Honig, der übermässig erwärmt wurde, muss als «Backhonig» oder «Industriehonig» bezeichnet werden. In Verbindung mit der Sachbezeichnung ist der Hinweis «nur zum Kochen und Backen» anzubringen. Chemikalien, die zur Reinigung und Desinfektion benutzt werden, müssen gemäss Anweisungen des Herstel-lers verwendet werden, um eine Kontamination von Lebensmitteln zu vermei-den."@de,
-        "Rempli si: Le miel est récolté et traité de façon règlementaire. Alimentation en eau de l’établissement L’établissement doit disposer d’eau potable en quantité suffisante afin d’éviter des contaminations par le biais de l’eau. Production de miel Les abeilles doivent être nourries de telle sorte qu’il n’y ait si possible aucun sucre contenu dans leur alimentation qui se retrouve dans le miel qu’elles produisent. Récolte et traitement du miel Le miel doit être récolté dans des conditions permettant de préserver tout l’arôme du miel et d’éviter que les enzymes et d’autres éléments biologiques ne soient détruits. a) Il doit en outre être exempt de corps étrangers et d’impuretés. Utiliser peu de fumée lors du contrôle des hausses et lors du retrait des rayons de miel b) La production de miel est éloignée de toute source de contamination’ c) Passer uniquement des rayons ne contenant pas de couvains dans l’extracteur. Celui-ci ne doit pas être accessible aux abeilles. d) L’état de tous les appareils et de toutes les installations doit être irréprochable. Ils doivent également être propres et adaptés aux denrées alimentaires, et résister à l’acidité (acier inoxydable, verre ou plastique par exemple). e) Avant son conditionnement, le miel est filtré à l’aide d’une passoire à fines mailles. Lors de cette étape, le pollen ne doit pas être retiré. f) Durant la production, la récolte et l’extraction et le conditionnement du miel, aucune substance étrangère ne peut être ajoutée au miel et aucun composant du miel ne peut en être retiré. Ne pas surchauffer le miel lors du processus d’extraction et de conditionnement. Si le miel a été surchauffé, il doit être désigné comme « miel de pâtisserie » ou « miel industriel ». La mention « destiné exclusivement à la cuisson » doit être associée à la dénomination spécifique Les produits chimiques utilisés pour le nettoyage et la désinfection doivent être utilisés conformément aux instructions du fabricant afin d’éviter toute contamination des denrées alimentaires."@fr,
-        "Soddisfatto se: Il miele viene estratto e lavorato correttamente. Approvvigionamento idrico dell’azienda L’azienda deve disporre di una quantità sufficiente di acqua potabile per evitare contaminazioni attraverso l’acqua. Produzione del miele Il foraggiamento deve avvenire in maniera tale da evitare, possibilmente, che lo zucchero presente nel cibo possa finire nel miele. Raccolta e lavorazione del miele Il miele deve essere estratto in condizioni tali da conservarne l’aroma e da impedire la distruzione degli enzimi e di altri elementi biologici. a) Deve inoltre essere preservato da corpi estranei e impurità. Utilizzare poco fumo durante il controllo delle arnie e la rimozione dei favi. b) La produzione di miele è lontana da qualsiasi fonte di contaminazione. c) Passare nell’estrattore soltanto i favi privi di covata. Il locale di estrazione deve essere inaccessibile alle api. d) Tutti gli impianti e tutte le attrezzature devono essere in condizioni ineccepibili: puliti, idonei alle derrate alimentari e resistenti agli acidi (ad es. acciaio inossidabile, vetro, plastica). e) Prima del confezionamento, il miele viene filtrato mediante un filtro a maglie sottili. Tale operazione non deve eliminare il polline. durante la produzione, la raccolta, l’estrazione e il confezionamento del miele non possono essere aggiunte sostanze estranee o sottratte componenti del miele. f) Non surriscaldare il miele durante il processo di estrazione e confezionamento. Se il miele è stato surriscaldato, deve essere indicato come «miele di pasticceria» o «miele industriale». La dicitura «destinato esclusivamente alla cottura» deve essere associata alla denominazione specifica. I prodotti chimici impiegati per la pulizia e la disinfezione vanno utilizzati conformemente alle istruzioni del fabbricante per evitare qualsiasi contaminazione delle derrate alimentari."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB0FA1D05E0532D0E870A0EAF" ;
         schema:name "01.2_83_v2, 02"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:e4dc4ff7-36b4-5b0e-b3a1-dd3d009afd72 ;
-    eCH-0264:checks condition:1b0501f9-e8c8-552f-8003-ccdfc8e2d7dc ,
-        condition:b8d44ac6-aae9-5e87-9930-3fb084820d6d .
-
-inspectionpoint:7ce00532-e2b8-508b-b881-60736b45d728 a eCH-0264:InspectionPoint ;
-    schema:name "Der Honig wird ordnungsgemäss gelagert."@de,
-        "Le miel est stocké de façon règlementaire"@fr,
-        "Il miele viene stoccato correttamente"@it ;
-    schema:description "Erfüllt wenn: Der Honig wird ordnungsgemäss gelagert. Der Honig muss kühl, trocken und dunkel gelagert werden. Lagerungsräume sollen bienendicht sein. Honigverpackungen Umhüllungs- und Verpackungsmaterial darf keine Kontaminationsquelle für Lebensmittel darstellen. Zudem muss es sauber, lebensmittelecht und säurebeständig sein (z. B. rostfreier Stahl, Glas, Kunststoff)."@de,
-        "Rempli si: Le miel est stocké de façon règlementaire. Le miel doit être entreposé dans un endroit frais, sec et sombre. Les locaux de stockage ne doivent pas être accessibles aux abeilles. Emballages du miel Les matériaux de conditionnement et d’emballage ne doivent pas être une source de contamination pour les denrées alimentaires. Ils doivent également être propres et adaptés aux denrées alimentaires, et résister à l’acidité (acier inoxydable, verre ou plastique par exemple)."@fr,
-        "Soddisfatto se: Il miele viene stoccato correttamente. Il miele deve essere immagazzinato in luogo fresco, asciutto e buio. I locali di stoccaggio devono essere inaccessibili alle api. Imballaggi per il miele I materiali di confezionamento e di imballaggio non devono essere fonte di contaminazione per le derrate alimentari. Devono inoltre essere puliti e adatti al contatto con le derrate alimentari, nonché resistenti all’acidità (ad es. acciaio inossidabile, vetro o plastica)."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB0FB1D05E0532D0E870A0EAF" ;
         schema:name "01.2_83_v2, 03"
     ] ;
-    schema:position 4 ;
+    schema:position 2 ;
     schema:isPartOf checklist:e4dc4ff7-36b4-5b0e-b3a1-dd3d009afd72 ;
     eCH-0264:checks condition:1b0501f9-e8c8-552f-8003-ccdfc8e2d7dc ,
         condition:b8d44ac6-aae9-5e87-9930-3fb084820d6d .
@@ -3915,14 +3854,44 @@ inspectionpoint:980154e8-d556-56d0-b2a4-a44129c227a4 a eCH-0264:InspectionPoint 
     schema:name "Waren- und Personalflüsse stellen keine Kontaminationsquelle für LM dar"@de,
         "Les flux de marchandises et de personnes ne constituent pas une source de contamination pour les Dal"@fr,
         "I flussi delle merci e delle persone non costituiscono una fonte di contaminazione per le DA"@it ;
-    schema:description "Anforderungen: - Waren- und Personalflüsse stellen keine Kontaminationsquellen für LM dar."@de,
+    schema:description "Anforderungen: - Waren- und Personalflüsse stellen keine Kontaminationsquellen für LM dar.v"@de,
         "Exigences - Les flux de marchandises et de personnes ne présentent pas de risque de contamination pour les DAl."@fr,
-        "Anforderungen: - Waren- und Personalflüsse stellen keine Kontaminationsquellen für LM dar."@it ;
+        "Anforderungen: - Waren- und Personalflüsse stellen keine Kontaminationsquellen für LM dar.v"@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB4EA1D05E0532D0E870A0EAF" ;
         schema:name "01.52_v2, D, PRZ-D 12"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEB4F71D05E0532D0E870A0EAF" ;
+        schema:name "01.52_v2, E, PRZ-E 16"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEB58A1D05E0532D0E870A0EAF" ;
+        schema:name "01.52_v2, G, PRZ-G 04"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEB59F1D05E0532D0E870A0EAF" ;
+        schema:name "01.52_v2, I, PRZ-I 06"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEB5A31D05E0532D0E870A0EAF" ;
+        schema:name "01.52_v2, J, PRZ-J 03"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEB91F1D05E0532D0E870A0EAF" ;
+        schema:name "01.52_v2, F, PRZ-F 08"
     ] ;
     schema:position 27 ;
     schema:isPartOf checklist:0789a0db-892b-5ded-bcab-1e87e78801dd ;
@@ -4185,12 +4154,12 @@ inspectionpoint:6fafb7ae-72b7-58d0-9004-902a096c10f9 a eCH-0264:InspectionPoint 
     eCH-0264:checks condition:59d14ca1-0a11-5b9b-826c-4eb0bbda21f8 .
 
 inspectionpoint:b8698930-6558-562d-86b6-e495894694cb a eCH-0264:InspectionPoint ;
-    schema:name "Personalhygiene Hygienischer Umgang mit LM"@de,
-        "Hygiène personnelle Manipulation hygiénique des Dal"@fr,
-        "Igiene personale Trattamento igienico delle derrate alimentari"@it ;
-    schema:description "Anforderungen: - Personal verhält sich so, dass LM nicht kontaminiert werden."@de,
-        "Exigences - Le personnel travaille de manière à ne pas contaminer les DAl."@fr,
-        "Anforderungen: - Personal verhält sich so, dass LM nicht kontaminiert werden."@it ;
+    schema:name "Personalhygiene, hygienischer Umgang mit LM"@de,
+        "Hygiène personnelle, manipulation hygiénique des Dal"@fr,
+        "Igiene personale, trattamento igienico delle derrate alimentari"@it ;
+    schema:description "Anforderungen: - Personal verhält sich so, dass LM nicht kontaminiert werden.\n\nAnforderungen: - Personal verhält sich so, dass keine Kontaminationen auf die LM übertragen werden."@de,
+        "Exigences - Le personnel travaille de manière à ne pas contaminer les DAl.\n\nExigences - Le personnel travaille de manière à éviter la contamination des DAl."@fr,
+        "Anforderungen: - Personal verhält sich so, dass LM nicht kontaminiert werden.\n\nAnforderungen: - Personal verhält sich so, dass keine Kontaminationen auf die LM übertragen werden."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
@@ -4202,51 +4171,16 @@ inspectionpoint:b8698930-6558-562d-86b6-e495894694cb a eCH-0264:InspectionPoint 
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB5891D05E0532D0E870A0EAF" ;
         schema:name "01.52_v2, G, PRZ-G 03"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEB5A21D05E0532D0E870A0EAF" ;
+        schema:name "01.52_v2, J, PRZ-J 02"
     ] ;
     schema:position 42 ;
     schema:isPartOf checklist:0789a0db-892b-5ded-bcab-1e87e78801dd ;
     eCH-0264:checks condition:757552e8-b7c8-5b77-b935-43d20bb526a5 .
-
-inspectionpoint:ca11f511-5fe4-50ef-8f24-fb5df9b1a8b6 a eCH-0264:InspectionPoint ;
-    schema:name "Waren- und Personalflüsse"@de,
-        "Fux de marchandises et de personnes"@fr,
-        "Flussi delle merci e delle persone"@it ;
-    schema:description "Anforderungen: - Waren- und Personalflüsse stellen keine Kontaminationsquellen für LM dar.v"@de,
-        "Exigences - Les flux de marchandises et de personnes ne présentent pas de risque de contamination pour les DAl."@fr,
-        "Anforderungen: - Waren- und Personalflüsse stellen keine Kontaminationsquellen für LM dar.v"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB4F71D05E0532D0E870A0EAF" ;
-        schema:name "01.52_v2, E, PRZ-E 16"
-    ],
-    [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB91F1D05E0532D0E870A0EAF" ;
-        schema:name "01.52_v2, F, PRZ-F 08"
-    ],
-    [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB58A1D05E0532D0E870A0EAF" ;
-        schema:name "01.52_v2, G, PRZ-G 04"
-    ],
-    [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB59F1D05E0532D0E870A0EAF" ;
-        schema:name "01.52_v2, I, PRZ-I 06"
-    ],
-    [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB5A31D05E0532D0E870A0EAF" ;
-        schema:name "01.52_v2, J, PRZ-J 03"
-    ] ;
-    schema:position 43 ;
-    schema:isPartOf checklist:0789a0db-892b-5ded-bcab-1e87e78801dd ;
-    eCH-0264:checks condition:11989c5c-d600-501f-bbc7-e17de86b34ea .
 
 inspectionpoint:609789e9-fe53-50f1-834b-c4b1fb585e73 a eCH-0264:InspectionPoint ;
     schema:name "Temperaturabsenkung und Kühlkette"@de,
@@ -4286,17 +4220,23 @@ inspectionpoint:946736aa-a61b-5b51-af35-a644f41cd35a a eCH-0264:InspectionPoint 
         condition:630f1af6-117e-5aa4-a2b4-e5a4f91e107f .
 
 inspectionpoint:cd950147-5992-54e2-b28a-a06f264eac88 a eCH-0264:InspectionPoint ;
-    schema:name "Temperaturkontrolle Kühlraum"@de,
-        "Contrôle de la température dans le local de réfrigération"@fr,
-        "Controllo della temperatura"@it ;
-    schema:description "Anforderungen: - Kühlraumtemperatur wird überwacht; Überwachung wird dokumentiert; - Allfällige Alarmierungssysteme: Zuständigkeiten und Massnahmen bei Abweichungen sind dem Personal bekannt."@de,
-        "Exigences - La température du local de réfrigération est contrôlée, la surveillance est documentée ; - Systèmes d'alarme éventuels : le personnel connaît ses responsabilités et les mesures à prendre en cas d'écarts."@fr,
-        "Anforderungen: - Kühlraumtemperatur wird überwacht; Überwachung wird dokumentiert; - Allfällige Alarmierungssysteme: Zuständigkeiten und Massnahmen bei Abweichungen sind dem Personal bekannt."@it ;
+    schema:name "Temperaturkontrolle Kühlraum, Tiefkühlraum"@de,
+        "Contrôle de la température dans le local de réfrigération, congélation"@fr,
+        "Controllo della temperatura, temperatura nei locali di congelamento"@it ;
+    schema:description "Anforderungen: - Kühlraumtemperatur wird überwacht; Überwachung wird dokumentiert; - Allfällige Alarmierungssysteme: Zuständigkeiten und Massnahmen bei Abweichungen sind dem Personal bekannt.\n\nAnforderungen: - Tiefkühlraumtemperatur wird überwacht, Überwachung wird dokumentiert; - Allfällige Alarmierungssysteme: Zuständigkeiten und Massnahmen bei Abweichungen sind dem Personal bekannt."@de,
+        "Exigences - La température du local de réfrigération est contrôlée, la surveillance est documentée ; - Systèmes d'alarme éventuels : le personnel connaît ses responsabilités et les mesures à prendre en cas d'écarts.\n\nExigences - La température du local de congélation est contrôlée, la surveillance est documentée ; - Systèmes d'alarme éventuels : le personnel connaît ses responsabilités et les mesures à prendre en cas d'anomalies."@fr,
+        "Anforderungen: - Kühlraumtemperatur wird überwacht; Überwachung wird dokumentiert; - Allfällige Alarmierungssysteme: Zuständigkeiten und Massnahmen bei Abweichungen sind dem Personal bekannt.\n\nAnforderungen: - Tiefkühlraumtemperatur wird überwacht, Überwachung wird dokumentiert; - Allfällige Alarmierungssysteme: Zuständigkeiten und Massnahmen bei Abweichungen sind dem Personal bekannt."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB4FB1D05E0532D0E870A0EAF" ;
         schema:name "01.52_v2, F, PRZ-F 03"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEB58B1D05E0532D0E870A0EAF" ;
+        schema:name "01.52_v2, G, PRZ-G 05"
     ] ;
     schema:position 46 ;
     schema:isPartOf checklist:0789a0db-892b-5ded-bcab-1e87e78801dd ;
@@ -4340,17 +4280,23 @@ inspectionpoint:cc25d784-bf6a-5f3b-b58a-fab10e9b75a1 a eCH-0264:InspectionPoint 
         condition:f16b1b73-99b5-5fa3-9f09-3acfd5c4e2f8 .
 
 inspectionpoint:fa667390-85a2-58c5-b040-7f02c16e2b1a a eCH-0264:InspectionPoint ;
-    schema:name "Kennzeichnung für die Rückverfolgbarkeit gegeben"@de,
+    schema:name "Kennzeichnung für die Rückverfolgbarkeit gegeben, Rückverfolgbarkeit"@de,
         "Etiquetage assurant la traçabilité"@fr,
         "Caratterizzazione per garantire la tracciabilità"@it ;
     schema:description "Anforderungen: - LM sind über alle Herstellungs-, Verarbeitungs- und Vertriebsstufen rückverfolgbar."@de,
-        "Exigences - La traçabilité des DAl est assurée à toutes les étapes de la fabrication, de la transformation et de la distribution"@fr,
+        "Exigences - La traçabilité des DAl est assurée à toutes les étapes de la fabrication, de la transformation et de la distribution."@fr,
         "Anforderungen: - LM sind über alle Herstellungs-, Verarbeitungs- und Vertriebsstufen rückverfolgbar."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB4FD1D05E0532D0E870A0EAF" ;
         schema:name "01.52_v2, F, PRZ-F 05"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEB58D1D05E0532D0E870A0EAF" ;
+        schema:name "01.52_v2, G, PRZ-G 06"
     ] ;
     schema:position 48 ;
     schema:isPartOf checklist:0789a0db-892b-5ded-bcab-1e87e78801dd ;
@@ -4397,42 +4343,6 @@ inspectionpoint:e91e4dce-a0be-56e5-8064-65205999f594 a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:0789a0db-892b-5ded-bcab-1e87e78801dd ;
     eCH-0264:checks condition:ea6ff570-24a5-5276-ab02-e3e38e88cde4 ,
         condition:a8c0df65-5570-580d-891a-7c4b77d616d2 .
-
-inspectionpoint:def4b0f9-7f21-52ba-877b-5c56325fdcf8 a eCH-0264:InspectionPoint ;
-    schema:name "Temperaturkontrolle Tiefkühlraum"@de,
-        "Contrôle de la température dans le local de congélation"@fr,
-        "Controllo della temperatura nei locali di congelamento"@it ;
-    schema:description "Anforderungen: - Tiefkühlraumtemperatur wird überwacht, Überwachung wird dokumentiert; - Allfällige Alarmierungssysteme: Zuständigkeiten und Massnahmen bei Abweichungen sind dem Personal bekannt."@de,
-        "Exigences - La température du local de congélation est contrôlée, la surveillance est documentée ; - Systèmes d'alarme éventuels : le personnel connaît ses responsabilités et les mesures à prendre en cas d'anomalies."@fr,
-        "Anforderungen: - Tiefkühlraumtemperatur wird überwacht, Überwachung wird dokumentiert; - Allfällige Alarmierungssysteme: Zuständigkeiten und Massnahmen bei Abweichungen sind dem Personal bekannt."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB58B1D05E0532D0E870A0EAF" ;
-        schema:name "01.52_v2, G, PRZ-G 05"
-    ] ;
-    schema:position 56 ;
-    schema:isPartOf checklist:0789a0db-892b-5ded-bcab-1e87e78801dd ;
-    eCH-0264:checks condition:32300fbd-1a6b-55e0-8288-3dd224aae12d ,
-        condition:d3200246-d3af-5be1-9c27-a30d9a2ee47e ,
-        condition:be2a317c-9c85-5b13-95bc-5da76cdd0ef3 .
-
-inspectionpoint:fff472b5-c09f-5adc-a3e5-79be06f83bdd a eCH-0264:InspectionPoint ;
-    schema:name "Kennzeichnung für die Rückverfolgbarkeit"@de,
-        "Etiquetage assurant la traçabilité"@fr,
-        "Caratterizzazione per garantire la tracciabilità"@it ;
-    schema:description "Anforderungen: - LM sind über alle Herstellungs-, Verarbeitungs- und Vertriebsstufen rückverfolgbar"@de,
-        "Exigences - La traçabilité des DAl est assurée à toutes les étapes de la fabrication, de la transformation et de la distribution."@fr,
-        "Anforderungen: - LM sind über alle Herstellungs-, Verarbeitungs- und Vertriebsstufen rückverfolgbar"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB58D1D05E0532D0E870A0EAF" ;
-        schema:name "01.52_v2, G, PRZ-G 06"
-    ] ;
-    schema:position 57 ;
-    schema:isPartOf checklist:0789a0db-892b-5ded-bcab-1e87e78801dd ;
-    eCH-0264:checks condition:cd8cac7e-27cc-5e90-b84c-6e6fb49e2497 .
 
 inspectionpoint:57d874d1-cd90-55b4-8799-72ca2a4468b8 a eCH-0264:InspectionPoint ;
     schema:name "Hygieneverhalten Umkleideraum, sanitäre Einrichtungen, Sozialräume"@de,
@@ -4551,23 +4461,6 @@ inspectionpoint:e8b46dce-70f2-5f7a-832c-c910f70a7a8c a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:0789a0db-892b-5ded-bcab-1e87e78801dd ;
     eCH-0264:checks condition:757552e8-b7c8-5b77-b935-43d20bb526a5 ,
         condition:98ee500f-d45a-56d3-8bac-796b1eb0660e .
-
-inspectionpoint:7dfd816a-989b-5066-bb64-73ea5015501d a eCH-0264:InspectionPoint ;
-    schema:name "Personalhygiene, hygienischer Umgang mit LM"@de,
-        "Hygiène personnelle, manipulation hygiénique des Dal"@fr,
-        "Igiene personale, trattamento igienico delle derrate alimentari"@it ;
-    schema:description "Anforderungen: - Personal verhält sich so, dass keine Kontaminationen auf die LM übertragen werden."@de,
-        "Exigences - Le personnel travaille de manière à éviter la contamination des DAl."@fr,
-        "Anforderungen: - Personal verhält sich so, dass keine Kontaminationen auf die LM übertragen werden."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB5A21D05E0532D0E870A0EAF" ;
-        schema:name "01.52_v2, J, PRZ-J 02"
-    ] ;
-    schema:position 68 ;
-    schema:isPartOf checklist:0789a0db-892b-5ded-bcab-1e87e78801dd ;
-    eCH-0264:checks condition:757552e8-b7c8-5b77-b935-43d20bb526a5 .
 
 inspectionpoint:ec4cb639-f268-5ea7-bd39-b2d23e460dad a eCH-0264:InspectionPoint ;
     schema:name "Weitere Aspekte Selbstkontrolle"@de,
@@ -5053,31 +4946,22 @@ inspectionpoint:c28d9d80-a2e2-5085-a160-3f5f79bc8821 a eCH-0264:InspectionPoint 
         condition:be02f971-5e50-59b0-84a8-42aaee667254 .
 
 inspectionpoint:c86634f4-3077-529c-8261-b718d0feaf22 a eCH-0264:InspectionPoint ;
-    schema:name "Zugang der Tiere und des Personals für die Tierbetreuung, Gewinnung, Verarbeitung, Verpackung, Lagerung Produkte, Einrichtungen Reinigung/Desinfektion"@de,
-        "Zone d'entrée des animaux, accès du personnel aux locaux de stabulation, zones de production, de transformation, d`emballage, de stockage des produits, installations de nettoyage / de désinfection"@fr,
-        "Accesso degli animali e del personale ai locali di stabulazione, zone di produzione, di trasformazione, di imballaggio, di stoccaggio dei prodotti, impianti di pulizia/disinfezione"@it ;
+    schema:name "Zugänge für Tiere und Personal, Garderoben und Arbeitsräume"@de,
+        "Accès pour les animaux et le personnel, vestiaires et locaux de travail"@fr,
+        "Accessi per animali e personale, spogliatoi e locali di lavoro"@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBDD91D05E0532D0E870A0EAF" ;
         schema:name "01.6_v1, 01, 03"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:ab4f90ad-b351-5ba0-ac6d-9b86101da9ea ;
-    eCH-0264:checks condition:a64d55bc-972e-5f2c-bbb6-43128769ce1c ,
-        condition:90177b07-186f-5bb0-b08e-cea58ec3bcbc .
-
-inspectionpoint:bfc1497f-c8e1-5bca-b627-ac74960c8c93 a eCH-0264:InspectionPoint ;
-    schema:name "Zugänge Personal, Garderoben, Arbeitsräume (Labor, Büros usw.), Einrichtungen Reinigung/Desinfektion"@de,
-        "Accès du personnel, vestiaires, locaux de travail (laboratoires, bureaux, etc.), installations de nettoyage / de désinfection"@fr,
-        "Accesso del personale, guardaroba, locali di lavoro (laboratori, uffici ecc.), impianti di pulizia/disinfezione"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBDDA1D05E0532D0E870A0EAF" ;
         schema:name "01.6_v1, 01, 04"
     ] ;
-    schema:position 4 ;
+    schema:position 3 ;
     schema:isPartOf checklist:ab4f90ad-b351-5ba0-ac6d-9b86101da9ea ;
     eCH-0264:checks condition:a64d55bc-972e-5f2c-bbb6-43128769ce1c ,
         condition:90177b07-186f-5bb0-b08e-cea58ec3bcbc .

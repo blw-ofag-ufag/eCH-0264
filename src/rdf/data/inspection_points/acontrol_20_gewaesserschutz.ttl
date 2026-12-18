@@ -12,26 +12,6 @@
 @prefix schema:          <http://schema.org/> .
 @prefix xsd:             <http://www.w3.org/2001/XMLSchema#> .
 
-checklist:ea3b1382-7823-58a3-a4e1-f771ffd66a58 a eCH-0264:Checklist ;
-    schema:name "Gewässerschutz"@de,
-        "Protection des eaux"@fr,
-        "Protezione delle acque"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "20.01_2021"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "957859627D824A60B076A86082454FCC"
-    ] ;
-    schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
-    schema:position 4 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
 inspectionpoint:68dddc2a-652b-57a0-840b-e1caf56c7d94 a eCH-0264:InspectionPoint ;
     schema:name "Güllebehälter"@de,
         "Réservoirs à lisier"@fr,
@@ -45,8 +25,8 @@ inspectionpoint:68dddc2a-652b-57a0-840b-e1caf56c7d94 a eCH-0264:InspectionPoint 
         schema:value "E8C0AFF40B5F46B88BB46223CD3B6B27" ;
         schema:name "20.01_2021, 1, 01"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:ea3b1382-7823-58a3-a4e1-f771ffd66a58 ;
+    schema:position 2 ;
+    schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
     eCH-0264:checks condition:2da5b71f-6f5c-5346-9cfe-aa2131e313aa .
 
 inspectionpoint:4c1b04aa-f1f4-5c41-b8cb-d13a2c73e638 a eCH-0264:InspectionPoint ;
@@ -62,8 +42,8 @@ inspectionpoint:4c1b04aa-f1f4-5c41-b8cb-d13a2c73e638 a eCH-0264:InspectionPoint 
         schema:value "6689B1DE24174F3680F00E546CB4099F" ;
         schema:name "20.01_2021, 1, 02"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:ea3b1382-7823-58a3-a4e1-f771ffd66a58 ;
+    schema:position 3 ;
+    schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
     eCH-0264:checks condition:d480ea6f-acaf-54a4-9617-abbeb636ede7 ,
         condition:5eac7dfa-a8dd-5bd2-aa61-3c8a2f58451a .
 
@@ -80,8 +60,8 @@ inspectionpoint:cdf614d5-f0df-5717-980f-fb9dd683107e a eCH-0264:InspectionPoint 
         schema:value "40076C1A1A5E42A89C3093C34F514E1C" ;
         schema:name "20.01_2021, 1, 03"
     ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:ea3b1382-7823-58a3-a4e1-f771ffd66a58 ;
+    schema:position 4 ;
+    schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
     eCH-0264:checks condition:50d49742-e8ca-511e-b0d3-01f23c298f2c ,
         condition:c57bbd08-4b0c-577b-afb3-6d610271fab0 .
 
@@ -98,8 +78,8 @@ inspectionpoint:8f4c9da3-8eef-5ce1-afaf-de2ddd450c19 a eCH-0264:InspectionPoint 
         schema:value "5D83E23CB0554EC7944A652882379ECB" ;
         schema:name "20.01_2021, 1, 04"
     ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:ea3b1382-7823-58a3-a4e1-f771ffd66a58 ;
+    schema:position 5 ;
+    schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
     eCH-0264:checks condition:ac6e8bb4-68e3-512e-96db-25f2a71dc5f1 ,
         condition:a867d4d1-b94d-511f-bd34-b1826394bed2 ,
         condition:d76cd424-4640-5113-a963-f7dba4fe9aa5 .
@@ -117,8 +97,8 @@ inspectionpoint:6fa4094d-62f8-52d9-8579-cf5d0ec1d54b a eCH-0264:InspectionPoint 
         schema:value "68E645D820D64200B0F729301611685A" ;
         schema:name "20.01_2021, 1, 05"
     ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:ea3b1382-7823-58a3-a4e1-f771ffd66a58 ;
+    schema:position 6 ;
+    schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
     eCH-0264:checks condition:2388faef-9699-5270-a9cd-d7bc2d3cbbad ,
         condition:af73e9ef-6818-57a1-873b-e6e1e2c06ddd .
 
@@ -135,8 +115,8 @@ inspectionpoint:4485378c-7969-5f30-bd7b-d0c298b75a6e a eCH-0264:InspectionPoint 
         schema:value "61F78E9426B1499F9A60C763F57999B7" ;
         schema:name "20.01_2021, 1, 06"
     ] ;
-    schema:position 6 ;
-    schema:isPartOf checklist:ea3b1382-7823-58a3-a4e1-f771ffd66a58 ;
+    schema:position 7 ;
+    schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
     eCH-0264:checks condition:7914f350-00dc-5ccb-8e8d-5b002dae40ea ,
         condition:036c5976-7e12-5211-83e2-f9b72fd0921c .
 
@@ -153,8 +133,8 @@ inspectionpoint:1edddc4e-2c55-5302-8fba-8e727ced59cd a eCH-0264:InspectionPoint 
         schema:value "A47DF080332844CFBF73406C87DA6988" ;
         schema:name "20.01_2021, 2, 01"
     ] ;
-    schema:position 7 ;
-    schema:isPartOf checklist:ea3b1382-7823-58a3-a4e1-f771ffd66a58 ;
+    schema:position 8 ;
+    schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
     eCH-0264:checks condition:2a4f81b1-0034-5cc4-9688-e00c1121abd0 ,
         condition:f1553e6a-5645-5692-92ff-10433236ec05 ,
         condition:221b5ebe-0891-5eef-8c2e-3ac9c00e9b55 .
@@ -172,8 +152,8 @@ inspectionpoint:a59a858c-74f1-5aff-ae00-b4ec32b1b4d0 a eCH-0264:InspectionPoint 
         schema:value "72D2C34AE10D48A9B12B45D6A3384324" ;
         schema:name "20.01_2021, 2, 02"
     ] ;
-    schema:position 8 ;
-    schema:isPartOf checklist:ea3b1382-7823-58a3-a4e1-f771ffd66a58 ;
+    schema:position 9 ;
+    schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
     eCH-0264:checks condition:6aefe9c6-16a1-50c4-a40a-68e88fbbfb5a .
 
 inspectionpoint:f684e4b2-46df-5c27-9a5f-2a52d84cd525 a eCH-0264:InspectionPoint ;
@@ -189,8 +169,8 @@ inspectionpoint:f684e4b2-46df-5c27-9a5f-2a52d84cd525 a eCH-0264:InspectionPoint 
         schema:value "E17DD21DC4864905A5B308919B92C478" ;
         schema:name "20.01_2021, 2, 03"
     ] ;
-    schema:position 9 ;
-    schema:isPartOf checklist:ea3b1382-7823-58a3-a4e1-f771ffd66a58 ;
+    schema:position 10 ;
+    schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
     eCH-0264:checks condition:2be47476-fde2-57ba-9808-dbafe21c9d05 ,
         condition:4f0365b3-38f4-5ca8-b2d7-7969147f57d5 .
 
@@ -207,8 +187,8 @@ inspectionpoint:d5316dc2-5c74-515c-b92a-e2ceffba47ca a eCH-0264:InspectionPoint 
         schema:value "F260E490C9A9429AB16B259A792CECD7" ;
         schema:name "20.01_2021, 2, 04"
     ] ;
-    schema:position 10 ;
-    schema:isPartOf checklist:ea3b1382-7823-58a3-a4e1-f771ffd66a58 ;
+    schema:position 11 ;
+    schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
     eCH-0264:checks condition:6b784081-1d35-5485-8c87-57680b7f6455 ,
         condition:221b5ebe-0891-5eef-8c2e-3ac9c00e9b55 .
 
@@ -225,8 +205,8 @@ inspectionpoint:15a7d717-7475-502b-81dd-cd5621443adc a eCH-0264:InspectionPoint 
         schema:value "A67390F5517947AD943B0A4D68AFAC6A" ;
         schema:name "20.01_2021, 2, 05"
     ] ;
-    schema:position 11 ;
-    schema:isPartOf checklist:ea3b1382-7823-58a3-a4e1-f771ffd66a58 ;
+    schema:position 12 ;
+    schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
     eCH-0264:checks condition:19783bb6-c3bd-567f-881f-64efc2067a09 ,
         condition:1a10f0b3-56ab-57bd-93e2-f29b5f2aa7c4 .
 
@@ -243,8 +223,8 @@ inspectionpoint:0c047c06-d640-5ee4-b373-512e26cbc12c a eCH-0264:InspectionPoint 
         schema:value "06A2175ECA9041F39A63BC263B84677A" ;
         schema:name "20.01_2021, 3, 01"
     ] ;
-    schema:position 12 ;
-    schema:isPartOf checklist:ea3b1382-7823-58a3-a4e1-f771ffd66a58 ;
+    schema:position 13 ;
+    schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
     eCH-0264:checks condition:93655723-7ccc-51e2-a8b2-8536c42558b4 ,
         condition:e8ab105c-f43c-5786-928a-10bd360505c3 ,
         condition:fc2a7d88-b9c6-5ff0-bd0f-b4635ba7329b .
@@ -262,6 +242,6 @@ inspectionpoint:db00e0d3-b760-5564-b950-7dc3aa170859 a eCH-0264:InspectionPoint 
         schema:value "6FB759C315E24235BC1ECAB71CC06260" ;
         schema:name "20.01_2021, 3, 02"
     ] ;
-    schema:position 13 ;
-    schema:isPartOf checklist:ea3b1382-7823-58a3-a4e1-f771ffd66a58 ;
+    schema:position 14 ;
+    schema:isPartOf checklist:e64c9983-0f15-5c79-bd6f-884921ac4d8a ;
     eCH-0264:checks condition:5e7d7da0-7e3b-5747-aead-f7e9a250d916 .

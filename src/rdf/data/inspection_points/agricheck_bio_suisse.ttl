@@ -41,12 +41,21 @@ checklist:7c6b7b49-a772-5940-b2e4-ad748358c80e a eCH-0264:Checklist ;
         "In generale, globalità aziendale"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "30.01"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "0D30241DE81845F45F361B28AC025ADB" ;
+        schema:name "30.01"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "0D30241DE81845F45F361B28AC025ADB"
+        schema:value "0554E3B990E374AAA333A7EF8DF379EC" ;
+        schema:name "30.30"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "E694359DD4AF2F6F62261E1383DB6935" ;
+        schema:name "30.27"
     ] ;
     schema:position 1 ;
     schema:isPartOf checklist:072062cd-eb24-507d-867a-31bdba94ed3c .
@@ -399,31 +408,36 @@ checklist:62496fa9-34c2-5bb1-9bad-8a46840bd9dd a eCH-0264:Checklist ;
         "Produzione vegetale"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "30.02"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "AE9F57A46277814F08C3CAC76CB56BE4" ;
+        schema:name "30.02"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "AE9F57A46277814F08C3CAC76CB56BE4"
+        schema:value "5128468FE5735B5A31490ED676699C0E" ;
+        schema:name "30.02.01"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "7EC7A17DE4E76BEBAC003AE9E0AEEEDC" ;
+        schema:name "30.02.03"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "8352D423E081CA29EA0BDE34382861FB" ;
+        schema:name "30.02.02"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "F4C96FDF9E77A2BEA2D3ACD651764BD2" ;
+        schema:name "30.02.04"
     ] ;
     schema:position 2 ;
     schema:isPartOf checklist:072062cd-eb24-507d-867a-31bdba94ed3c .
-
-checklist:34dccd7b-f2a9-58c7-b23f-004e1be9b950 a eCH-0264:Checklist ;
-    schema:name "Bio Suisse Anforderungen Düngung"@de,
-        "Exigences Bio Suisse Fumure"@fr,
-        "Bio Suisse requisiti relativi alla concimazione"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "30.02.01"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "5128468FE5735B5A31490ED676699C0E"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:62496fa9-34c2-5bb1-9bad-8a46840bd9dd .
 
 inspectionpoint:b1469c32-d6e4-5b16-9bab-fccee2df9d12 a eCH-0264:InspectionPoint ;
     schema:name "Lagerung/Einsatz von Dünger inkl. Recyclingdünger und Substraten"@de,
@@ -442,7 +456,7 @@ inspectionpoint:b1469c32-d6e4-5b16-9bab-fccee2df9d12 a eCH-0264:InspectionPoint 
         schema:value "7BD18B0DDD63780424086861753FC0C9"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:34dccd7b-f2a9-58c7-b23f-004e1be9b950 ;
+    schema:isPartOf checklist:62496fa9-34c2-5bb1-9bad-8a46840bd9dd ;
     eCH-0264:checks condition:e5a2773d-8886-5645-9312-588ae4e15e2f ,
         condition:6560ae0e-ef6b-5c3a-8582-91dff6fc4000 ,
         condition:00222cfe-5d66-57ae-b466-8f07e196d965 .
@@ -461,7 +475,7 @@ inspectionpoint:49c3b13d-efa7-5308-9e80-ca633ebf05ca a eCH-0264:InspectionPoint 
         schema:value "3575E1FD328F93BE898555D30F1CC681"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:34dccd7b-f2a9-58c7-b23f-004e1be9b950 ;
+    schema:isPartOf checklist:62496fa9-34c2-5bb1-9bad-8a46840bd9dd ;
     eCH-0264:checks condition:51515a75-159a-5174-960a-e6089d685da8 ,
         condition:32f5d29e-66fe-5094-bd9e-07ca14696b68 ,
         condition:be425eb0-2701-5966-b84a-c685baa88850 ,
@@ -487,7 +501,7 @@ inspectionpoint:3b341ba5-8f18-54b5-b54c-eebefa3e4ba5 a eCH-0264:InspectionPoint 
         schema:value "90C79D1FFDADC957A22D7139522D1F01"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:34dccd7b-f2a9-58c7-b23f-004e1be9b950 ;
+    schema:isPartOf checklist:62496fa9-34c2-5bb1-9bad-8a46840bd9dd ;
     eCH-0264:checks condition:7197bd32-e1ed-5c0c-b2b2-84e12d4092f0 .
 
 inspectionpoint:d2d01dba-bc24-5af2-9e33-1fa831a75adc a eCH-0264:InspectionPoint ;
@@ -504,25 +518,9 @@ inspectionpoint:d2d01dba-bc24-5af2-9e33-1fa831a75adc a eCH-0264:InspectionPoint 
         schema:value "80032F37DDE60697658AF151D31168F0"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:34dccd7b-f2a9-58c7-b23f-004e1be9b950 ;
+    schema:isPartOf checklist:62496fa9-34c2-5bb1-9bad-8a46840bd9dd ;
     eCH-0264:checks condition:6560ae0e-ef6b-5c3a-8582-91dff6fc4000 ,
         condition:52eda960-7dc9-55c2-bf02-d80e536242fb .
-
-checklist:81bb9b49-d7b9-5756-bc53-19d52f8f62c0 a eCH-0264:Checklist ;
-    schema:name "Bio Suisse Anforderungen Pflanzenschutz"@de,
-        "Exigences Bio Suisse Protection phytosanitaire"@fr,
-        "Bio Suisse requisiti relativi alla protezione dei vegetali"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "30.02.02"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "8352D423E081CA29EA0BDE34382861FB"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:62496fa9-34c2-5bb1-9bad-8a46840bd9dd .
 
 inspectionpoint:7ad103f3-8153-56d7-8d62-7deedb825b2a a eCH-0264:InspectionPoint ;
     schema:name "Nur Pflanzenschutzmittel aus FiBL-Betriebsmittelliste gelagert"@de,
@@ -537,8 +535,8 @@ inspectionpoint:7ad103f3-8153-56d7-8d62-7deedb825b2a a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "4FBA9E5613EC2F4A1EE7E61AB54D3F8B"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:81bb9b49-d7b9-5756-bc53-19d52f8f62c0 ;
+    schema:position 5 ;
+    schema:isPartOf checklist:62496fa9-34c2-5bb1-9bad-8a46840bd9dd ;
     eCH-0264:checks condition:00222cfe-5d66-57ae-b466-8f07e196d965 .
 
 inspectionpoint:e01e1227-186c-5013-a13a-bc6f776582be a eCH-0264:InspectionPoint ;
@@ -557,8 +555,8 @@ inspectionpoint:e01e1227-186c-5013-a13a-bc6f776582be a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "24127A76194982939B97D831A44AAFD4"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:81bb9b49-d7b9-5756-bc53-19d52f8f62c0 ;
+    schema:position 6 ;
+    schema:isPartOf checklist:62496fa9-34c2-5bb1-9bad-8a46840bd9dd ;
     eCH-0264:checks condition:39320606-28ec-50d9-8f93-f0c8be28cf4b .
 
 inspectionpoint:b30c708c-f5f3-5a6c-bb69-f8b2152ec8b5 a eCH-0264:InspectionPoint ;
@@ -575,8 +573,8 @@ inspectionpoint:b30c708c-f5f3-5a6c-bb69-f8b2152ec8b5 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "485C974DFED27EBA3503816756C432A7"
     ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:81bb9b49-d7b9-5756-bc53-19d52f8f62c0 ;
+    schema:position 7 ;
+    schema:isPartOf checklist:62496fa9-34c2-5bb1-9bad-8a46840bd9dd ;
     eCH-0264:checks condition:4e91ec3a-1fd8-55cc-8d03-9e71fc51a860 .
 
 inspectionpoint:f787d8c9-6895-5d55-9798-2dfcacbb9d6e a eCH-0264:InspectionPoint ;
@@ -592,8 +590,8 @@ inspectionpoint:f787d8c9-6895-5d55-9798-2dfcacbb9d6e a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "E16EC6661E189E6CF66B2B22473FEE6F"
     ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:81bb9b49-d7b9-5756-bc53-19d52f8f62c0 ;
+    schema:position 8 ;
+    schema:isPartOf checklist:62496fa9-34c2-5bb1-9bad-8a46840bd9dd ;
     eCH-0264:checks condition:6740345f-b4d8-5e26-b68e-64ec7338adbb ,
         condition:caf8a320-5f06-5082-a04b-2482891f746c ,
         condition:3986c979-85f3-545c-8424-266678ce140a ,
@@ -616,28 +614,12 @@ inspectionpoint:8159acbe-6dd8-590a-888d-97e96fc3d599 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "0401B0CE6BA77713DA0F55BFD327C03B"
     ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:81bb9b49-d7b9-5756-bc53-19d52f8f62c0 ;
+    schema:position 9 ;
+    schema:isPartOf checklist:62496fa9-34c2-5bb1-9bad-8a46840bd9dd ;
     eCH-0264:checks condition:99aebf26-3816-5d0a-8d5c-53ac30c5df26 ,
         condition:0fd63cb1-cdf7-5e62-8efe-44370896ea94 ,
         condition:4803765e-bd95-5532-b27b-1512216a91c5 ,
         condition:a2243a5a-3810-55a0-8f6d-de0696877794 .
-
-checklist:09d8799d-6de1-554a-bdef-c4b45f635f3d a eCH-0264:Checklist ;
-    schema:name "Bio Suisse Anforderungen Nährstoffbilanz und Biogasanlagen"@de,
-        "Exigences Bio Suisse Bilan de fumure et installations de biogaz"@fr,
-        "Bio Suisse requisiti relativi al bilancio nutrizionale e agli impianti a biogas"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "30.02.03"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "7EC7A17DE4E76BEBAC003AE9E0AEEEDC"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:62496fa9-34c2-5bb1-9bad-8a46840bd9dd .
 
 inspectionpoint:2d06bb5e-d564-5b46-8a5b-e6ebf038e418 a eCH-0264:InspectionPoint ;
     schema:name "Anforderungen Bio Suisse bezüglich Nährstoffbilanz, Wegfuhr, N-Intensität, Biogasanlagen eingehalten"@de,
@@ -655,8 +637,8 @@ inspectionpoint:2d06bb5e-d564-5b46-8a5b-e6ebf038e418 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "92980628A2E2B6A7C59510692B6ED2E7"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:09d8799d-6de1-554a-bdef-c4b45f635f3d ;
+    schema:position 10 ;
+    schema:isPartOf checklist:62496fa9-34c2-5bb1-9bad-8a46840bd9dd ;
     eCH-0264:checks condition:c70efb8a-0e4e-5918-98b1-c936e5bbc802 ,
         condition:ec81c193-3a4f-596e-b9ec-7eff10d752f5 ,
         condition:6fe288fe-5041-58d8-a8be-e6cbd9e47867 ,
@@ -679,8 +661,8 @@ inspectionpoint:ead20999-1966-5506-aab4-6c6ccdd9e44f a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "7D502BB5F30B0374D2EDB89AC1EE1019"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:09d8799d-6de1-554a-bdef-c4b45f635f3d ;
+    schema:position 11 ;
+    schema:isPartOf checklist:62496fa9-34c2-5bb1-9bad-8a46840bd9dd ;
     eCH-0264:checks condition:c6a40691-561b-5508-a708-65c6671f8ab0 ,
         condition:72905033-8ba0-51a8-8052-b0efbd67faf3 .
 
@@ -698,26 +680,9 @@ inspectionpoint:237904ed-2d77-565a-8a11-e009bf4cd27a a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "0181FB60324024835214CF2969CC5505"
     ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:09d8799d-6de1-554a-bdef-c4b45f635f3d ;
+    schema:position 12 ;
+    schema:isPartOf checklist:62496fa9-34c2-5bb1-9bad-8a46840bd9dd ;
     eCH-0264:checks condition:7b6becce-d25f-57a9-98ba-c4da64928e97 .
-
-checklist:e19d9c15-b63d-52c8-afe6-d83e1d878bf1 a eCH-0264:Checklist ;
-    schema:name "Bio Suisse Anforderungen Bodenschutz und Fruchtfolge"@de,
-        "Exigences Bio Suisse | Protection des sols et rotation culturale"@fr,
-        "Esigenze Bio Suisse protezione del suolo e avvicendamento colturale"@it ;
-    schema:description "Esigenze Bio Suisse per la protezione del suolo e per l'avvicendamento colturale"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "30.02.04"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "F4C96FDF9E77A2BEA2D3ACD651764BD2"
-    ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:62496fa9-34c2-5bb1-9bad-8a46840bd9dd .
 
 inspectionpoint:4e46eceb-f864-5224-8e99-9ea9e14b05af a eCH-0264:InspectionPoint ;
     schema:name "Anbaupausen eingehalten"@de,
@@ -732,8 +697,8 @@ inspectionpoint:4e46eceb-f864-5224-8e99-9ea9e14b05af a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "FB922159BF4A2AD145BCE88E990E40F1"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:e19d9c15-b63d-52c8-afe6-d83e1d878bf1 ;
+    schema:position 13 ;
+    schema:isPartOf checklist:62496fa9-34c2-5bb1-9bad-8a46840bd9dd ;
     eCH-0264:checks condition:8023b65d-a0a6-5ac0-a20c-c0442d71096c ,
         condition:45fe0633-e59b-57bf-9803-6fb1f263a6e9 .
 
@@ -753,8 +718,8 @@ inspectionpoint:2f8493c0-f846-5adb-9317-beb9270eef91 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "FCFFCAC7D5FE1B43921A194444E63400"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:e19d9c15-b63d-52c8-afe6-d83e1d878bf1 ;
+    schema:position 14 ;
+    schema:isPartOf checklist:62496fa9-34c2-5bb1-9bad-8a46840bd9dd ;
     eCH-0264:checks condition:954f7175-72f0-59a8-a51c-ba205a95647f ,
         condition:709cede9-1620-515d-bc05-11686ebc9f94 .
 
@@ -773,8 +738,8 @@ inspectionpoint:25d2cc44-96bd-5ddd-8f50-e4ab197e0368 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "7C53D73772A1A6F0DCF282A923194D81"
     ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:e19d9c15-b63d-52c8-afe6-d83e1d878bf1 ;
+    schema:position 15 ;
+    schema:isPartOf checklist:62496fa9-34c2-5bb1-9bad-8a46840bd9dd ;
     eCH-0264:checks condition:fe319bf9-e853-5ce8-8bfa-14d983e54932 .
 
 inspectionpoint:5e926ab5-a848-547a-a5f0-640cfff246e7 a eCH-0264:InspectionPoint ;
@@ -791,8 +756,8 @@ inspectionpoint:5e926ab5-a848-547a-a5f0-640cfff246e7 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "E2B2020E0C5CCC3038E6042E84B50D67"
     ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:e19d9c15-b63d-52c8-afe6-d83e1d878bf1 ;
+    schema:position 16 ;
+    schema:isPartOf checklist:62496fa9-34c2-5bb1-9bad-8a46840bd9dd ;
     eCH-0264:checks condition:06a89769-2fd1-5a07-b3e9-44df20d504b7 .
 
 checklist:0dde58a4-0ad7-5d2b-ae68-ebaf41f6c128 a eCH-0264:Checklist ;
@@ -871,20 +836,23 @@ inspectionpoint:f63f9308-c452-5de6-9615-8981c344051f a eCH-0264:InspectionPoint 
     eCH-0264:checks condition:85a7d256-a4b6-5ea1-8d3f-16da2a5cfa50 .
 
 inspectionpoint:5c63f721-8714-534b-b935-8e0aa81744f0 a eCH-0264:InspectionPoint ;
-    schema:name "Ausnahmebewilligung für nicht Knospe Ausgangsmaterial"@de,
-        "Autorisation exceptionnelle pour matériel reproductif non Bourgeon"@fr,
-        "Autorizzazione eccezionale richiesta per materiale di base non Gemma"@it ;
-    schema:description "Ausnahmebewilligung für nicht Knospe Ausgangsmaterial vor Bestellung bzw. Saat/Pflanzung eingeholt"@de,
-        "Autorisation exceptionnelle pour matériel reproductif non Bourgeon sollicitée avant la commande, respectivement avant le semis/la plantation"@fr,
-        "Autorizzazione eccezionale richiesta per materiale di base non Gemma prima dell'ordinazione risp. della semina/piantagione"@it ;
+    schema:name "Ausnahmebewilligung für Nicht-Knospe-Ausgangsmaterial und Saatkartoffeln"@de,
+        "Autorisation exceptionnelle pour le matériel de départ et les plants de pommes de terre non Bourgeon"@fr,
+        "Autorizzazione eccezionale per materiale di partenza e patate da semina non Gemma"@it ;
+    schema:description "Ausnahmebewilligung für nicht Knospe Ausgangsmaterial vor Bestellung bzw. Saat/Pflanzung eingeholt\n\nAusnahmebewilligung für Nicht-CH-Knospe Saatkartoffeln notwendig AB für Nicht-CH-Knospe Saatkartoffeln vor Bestellung bzw. vor Pflanzung eingeholt"@de,
+        "Autorisation exceptionnelle pour matériel reproductif non Bourgeon sollicitée avant la commande, respectivement avant le semis/la plantation\n\nAE pour les plants de pommes de terre non Bourgeon CH AE obtenu pour les plantons de pommes de terre non Bourgeon CH avant la commande ou avant la plantation"@fr,
+        "Autorizzazione eccezionale richiesta per materiale di base non Gemma prima dell'ordinazione risp. della semina/piantagione\n\nAutorizzazione speciale per patate da semina non di qualità Gemma svizzera Autorizzazione speciale per patate da semina non di qualità Gemma svizzera sollecitata prima della semina"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "30.03.05"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "E69E6A3558914DC4F73B1A45B1FEEA71" ;
+        schema:name "30.03.05"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "E69E6A3558914DC4F73B1A45B1FEEA71"
+        schema:value "6778E7190B8FFD32C1F6FEB87F0690EE" ;
+        schema:name "30.03.08"
     ] ;
     schema:position 4 ;
     schema:isPartOf checklist:0dde58a4-0ad7-5d2b-ae68-ebaf41f6c128 ;
@@ -928,26 +896,6 @@ inspectionpoint:00eeb4c2-187e-571d-8727-2e76d65a830a a eCH-0264:InspectionPoint 
     ] ;
     schema:position 6 ;
     schema:isPartOf checklist:0dde58a4-0ad7-5d2b-ae68-ebaf41f6c128 .
-
-inspectionpoint:236862e1-a53b-5beb-ba64-59eb1f04d403 a eCH-0264:InspectionPoint ;
-    schema:name "Ausnahmebewilligung für Nicht-CH-Knospe Saatkartoffeln notwendig"@de,
-        "AE pour les plants de pommes de terre non Bourgeon CH"@fr,
-        "Autorizzazione speciale per patate da semina non di qualità Gemma svizzera"@it ;
-    schema:description "Ausnahmebewilligung für Nicht-CH-Knospe Saatkartoffeln notwendig AB für Nicht-CH-Knospe Saatkartoffeln vor Bestellung bzw. vor Pflanzung eingeholt"@de,
-        "AE pour les plants de pommes de terre non Bourgeon CH AE obtenu pour les plantons de pommes de terre non Bourgeon CH avant la commande ou avant la plantation"@fr,
-        "Autorizzazione speciale per patate da semina non di qualità Gemma svizzera Autorizzazione speciale per patate da semina non di qualità Gemma svizzera sollecitata prima della semina"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "30.03.08"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "6778E7190B8FFD32C1F6FEB87F0690EE"
-    ] ;
-    schema:position 7 ;
-    schema:isPartOf checklist:0dde58a4-0ad7-5d2b-ae68-ebaf41f6c128 ;
-    eCH-0264:checks condition:6665a99a-b728-5a5d-bddb-a646677dcc4f .
 
 inspectionpoint:90a1144c-0f6e-5eb5-a9fc-2a724a0ace9d a eCH-0264:InspectionPoint ;
     schema:name "Keine Gemüsesorten aus Zellfusionszüchtung verwendet"@de,
@@ -3074,31 +3022,42 @@ checklist:149c2ee2-0a98-54f5-93ff-b651a8083118 a eCH-0264:Checklist ;
         "Bio Suisse requisiti altri animali"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "30.10"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "991EA2E82F6F3CB01327074B96F15A8A" ;
+        schema:name "30.10"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "991EA2E82F6F3CB01327074B96F15A8A"
+        schema:value "56B275B28E378DD0EE2D47F105FAE19E" ;
+        schema:name "30.10.04"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "6460315B408464DD8DD03C03D4CAEEE1" ;
+        schema:name "30.10.03"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "8E476792713FCD89DE9A521C412F57AE" ;
+        schema:name "30.10.06"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "CFAA4298CFDDBD5D6739E41E50B32F05" ;
+        schema:name "30.10.05"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "F17A4750067E78CF491BCF10F1742B8E" ;
+        schema:name "30.10.01"
     ] ;
     schema:position 8 ;
     schema:isPartOf checklist:072062cd-eb24-507d-867a-31bdba94ed3c .
-
-checklist:22eaaad6-4d0a-5cb1-8b03-4bd9196770d1 a eCH-0264:Checklist ;
-    schema:name "Rindvieh"@de,
-        "Bovins"@fr,
-        "Bovini"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "30.10.01"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "F17A4750067E78CF491BCF10F1742B8E"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:149c2ee2-0a98-54f5-93ff-b651a8083118 .
 
 inspectionpoint:ccd71cec-ce9d-5ca2-b16c-67eb5215d105 a eCH-0264:InspectionPoint ;
     schema:name "Rindvieh Anforderungen Bio Suisse eingehalten"@de,
@@ -3115,7 +3074,7 @@ inspectionpoint:ccd71cec-ce9d-5ca2-b16c-67eb5215d105 a eCH-0264:InspectionPoint 
         schema:value "E6201326EBE4E977C0A2391B5CF2A242"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:22eaaad6-4d0a-5cb1-8b03-4bd9196770d1 ;
+    schema:isPartOf checklist:149c2ee2-0a98-54f5-93ff-b651a8083118 ;
     eCH-0264:checks condition:05db2a62-3a7d-5467-b150-0c725a8b8b15 ,
         condition:37aec77d-7df2-5646-9441-8a0b9b913fda ,
         condition:9d0a8915-2527-5999-8e41-3cba6ac96afe ,
@@ -3143,7 +3102,7 @@ inspectionpoint:6938ebd3-3cf0-521c-95da-85bc91ce8f45 a eCH-0264:InspectionPoint 
         schema:value "C141A9AC9ADAA6E4C64E8AFFB9462D59"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:22eaaad6-4d0a-5cb1-8b03-4bd9196770d1 ;
+    schema:isPartOf checklist:149c2ee2-0a98-54f5-93ff-b651a8083118 ;
     eCH-0264:checks condition:05db2a62-3a7d-5467-b150-0c725a8b8b15 .
 
 inspectionpoint:e8cebe8b-334f-53a8-8366-9a7726842a25 a eCH-0264:InspectionPoint ;
@@ -3161,7 +3120,7 @@ inspectionpoint:e8cebe8b-334f-53a8-8366-9a7726842a25 a eCH-0264:InspectionPoint 
         schema:value "87440D73F765FC5682D6BC7B2391ADF6"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:22eaaad6-4d0a-5cb1-8b03-4bd9196770d1 ;
+    schema:isPartOf checklist:149c2ee2-0a98-54f5-93ff-b651a8083118 ;
     eCH-0264:checks condition:6811d67f-3ca3-5b49-acf0-fe3ecde5d2e7 ,
         condition:f85c9fdc-30c2-5e96-b098-d81676aff5a8 ,
         condition:6f13c996-700d-5166-89ff-8413d1075076 .
@@ -3181,24 +3140,8 @@ inspectionpoint:1eb091d6-5b75-5596-a436-95e0b74b5e3e a eCH-0264:InspectionPoint 
         schema:value "F1EAF47B23C079B632E33AF494D8F717"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:22eaaad6-4d0a-5cb1-8b03-4bd9196770d1 ;
+    schema:isPartOf checklist:149c2ee2-0a98-54f5-93ff-b651a8083118 ;
     eCH-0264:checks condition:37aec77d-7df2-5646-9441-8a0b9b913fda .
-
-checklist:27883742-e5dc-5d33-b97a-be4d502b1779 a eCH-0264:Checklist ;
-    schema:name "Ziegen"@de,
-        "Caprins"@fr,
-        "Caprini"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "30.10.03"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "6460315B408464DD8DD03C03D4CAEEE1"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:149c2ee2-0a98-54f5-93ff-b651a8083118 .
 
 inspectionpoint:b2487a57-bbe1-507a-b252-afb46c618f32 a eCH-0264:InspectionPoint ;
     schema:name "Ziegen: Anforderungen Bio Suissse"@de,
@@ -3214,8 +3157,8 @@ inspectionpoint:b2487a57-bbe1-507a-b252-afb46c618f32 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "9C62BBBE155E6B7F54D50B52CDDB0327"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:27883742-e5dc-5d33-b97a-be4d502b1779 ;
+    schema:position 5 ;
+    schema:isPartOf checklist:149c2ee2-0a98-54f5-93ff-b651a8083118 ;
     eCH-0264:checks condition:3e92aef9-6261-5421-95cf-8c7016cc4bf1 ,
         condition:6ed717a2-9636-5b95-aca0-dfe92aee31a0 ,
         condition:fe89915b-8be1-5a69-99aa-ee51e18c11f3 ,
@@ -3223,22 +3166,6 @@ inspectionpoint:b2487a57-bbe1-507a-b252-afb46c618f32 a eCH-0264:InspectionPoint 
         condition:cb527e0f-cdda-5e97-a1de-9ed4d0c64cfd ,
         condition:3cf411ff-a377-5edf-acf2-d48d2431ec1b ,
         condition:06884560-c419-52ba-84c0-332b2d5ff65a .
-
-checklist:b1d3a727-90cb-5188-8e38-55141ad8bc3f a eCH-0264:Checklist ;
-    schema:name "Schafe"@de,
-        "Ovins"@fr,
-        "Pecore"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "30.10.04"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "56B275B28E378DD0EE2D47F105FAE19E"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:149c2ee2-0a98-54f5-93ff-b651a8083118 .
 
 inspectionpoint:86761bcf-0f4c-50ea-91c9-826a671e4f14 a eCH-0264:InspectionPoint ;
     schema:name "Schafe Bio Suisse Anforderungen eingehalten"@de,
@@ -3253,8 +3180,8 @@ inspectionpoint:86761bcf-0f4c-50ea-91c9-826a671e4f14 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "8F50077F1266E093A1589CF6854C93B4"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:b1d3a727-90cb-5188-8e38-55141ad8bc3f ;
+    schema:position 6 ;
+    schema:isPartOf checklist:149c2ee2-0a98-54f5-93ff-b651a8083118 ;
     eCH-0264:checks condition:abd55ae3-1a8e-5c82-8b8d-4def0929b197 ,
         condition:3e92aef9-6261-5421-95cf-8c7016cc4bf1 ,
         condition:6ed717a2-9636-5b95-aca0-dfe92aee31a0 ,
@@ -3279,25 +3206,9 @@ inspectionpoint:b67a3712-bb23-5986-86f9-06f9efa20c6f a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "E899C3ED33E92708295E027B3F4B8EE2"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:b1d3a727-90cb-5188-8e38-55141ad8bc3f ;
+    schema:position 7 ;
+    schema:isPartOf checklist:149c2ee2-0a98-54f5-93ff-b651a8083118 ;
     eCH-0264:checks condition:538d5398-28b3-5ba5-ba72-85b3d111d4ee .
-
-checklist:8f0593b2-7491-519c-a459-9c30342fd99d a eCH-0264:Checklist ;
-    schema:name "Kaninchen"@de,
-        "Lapins"@fr,
-        "Conigli"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "30.10.05"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "CFAA4298CFDDBD5D6739E41E50B32F05"
-    ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:149c2ee2-0a98-54f5-93ff-b651a8083118 .
 
 inspectionpoint:6901640c-0258-57f1-bd72-6ab9ed09f9c1 a eCH-0264:InspectionPoint ;
     schema:name "Gattungsspezifische Haltungsanforderungen Kaninchen"@de,
@@ -3315,8 +3226,8 @@ inspectionpoint:6901640c-0258-57f1-bd72-6ab9ed09f9c1 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "CC320E8EA716B8907F1EC536108410F3"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:8f0593b2-7491-519c-a459-9c30342fd99d ;
+    schema:position 8 ;
+    schema:isPartOf checklist:149c2ee2-0a98-54f5-93ff-b651a8083118 ;
     eCH-0264:checks condition:54655fe3-a2d6-5a30-8340-d6a5f8872c2f ,
         condition:a3a1d9ea-df00-566c-8fda-dc5474425b9e ,
         condition:c1446b56-12fe-5583-bec2-326470285a44 ,
@@ -3336,8 +3247,8 @@ inspectionpoint:e4ca2966-e911-52a3-bbd8-07a9890318b0 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "18484902DB2867E2FDD1A6A86D06A8AA"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:8f0593b2-7491-519c-a459-9c30342fd99d ;
+    schema:position 9 ;
+    schema:isPartOf checklist:149c2ee2-0a98-54f5-93ff-b651a8083118 ;
     eCH-0264:checks condition:a5444024-d99c-59f9-a973-e18a4b327eb4 ,
         condition:5179436c-df88-53c0-aad2-b4226d9c9a48 ,
         condition:d5481a78-6f88-5c4b-b414-268d1120f23b .
@@ -3355,8 +3266,8 @@ inspectionpoint:4c7c8673-7777-5037-b81e-2d90a5970514 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "B93E8057F10BC76A37B55D1EA39E2DF0"
     ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:8f0593b2-7491-519c-a459-9c30342fd99d ;
+    schema:position 10 ;
+    schema:isPartOf checklist:149c2ee2-0a98-54f5-93ff-b651a8083118 ;
     eCH-0264:checks condition:f6e04ab0-6b72-5c17-b6ee-66afc4ab6958 ,
         condition:0de73e06-bfab-590c-82e7-36dc54d74b87 .
 
@@ -3373,25 +3284,9 @@ inspectionpoint:9b4facf7-d57e-5586-a256-85cf156ef64d a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "B9820BB9CB99D37C2697C1E60F79C04E"
     ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:8f0593b2-7491-519c-a459-9c30342fd99d ;
+    schema:position 11 ;
+    schema:isPartOf checklist:149c2ee2-0a98-54f5-93ff-b651a8083118 ;
     eCH-0264:checks condition:eff68f33-1607-5269-a9cf-a024da6dd08d .
-
-checklist:a0d79787-f5b7-57d2-a6e6-0bfac52e3e22 a eCH-0264:Checklist ;
-    schema:name "Insektenproduktion"@de,
-        "Production d'insectes"@fr,
-        "Produzione di insetti"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "30.10.06"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "8E476792713FCD89DE9A521C412F57AE"
-    ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:149c2ee2-0a98-54f5-93ff-b651a8083118 .
 
 inspectionpoint:b93025d8-318d-53cc-8f1d-5339074d593e a eCH-0264:InspectionPoint ;
     schema:name "Erst die 3. Generationen nach Zukauf oder Umstellung darf mit der Knospe vermarktet werden"@de,
@@ -3407,8 +3302,8 @@ inspectionpoint:b93025d8-318d-53cc-8f1d-5339074d593e a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "89991341CA6F31754120E96AC7695508"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:a0d79787-f5b7-57d2-a6e6-0bfac52e3e22 ;
+    schema:position 12 ;
+    schema:isPartOf checklist:149c2ee2-0a98-54f5-93ff-b651a8083118 ;
     eCH-0264:checks condition:3c7876aa-4c0e-5521-a7c2-ff3fe5893792 .
 
 inspectionpoint:109174b8-c2fb-545e-9abe-ce9cdf8535d7 a eCH-0264:InspectionPoint ;
@@ -3424,8 +3319,8 @@ inspectionpoint:109174b8-c2fb-545e-9abe-ce9cdf8535d7 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "94B55EB71D539164DFB0F75FE3A233B6"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:a0d79787-f5b7-57d2-a6e6-0bfac52e3e22 ;
+    schema:position 13 ;
+    schema:isPartOf checklist:149c2ee2-0a98-54f5-93ff-b651a8083118 ;
     eCH-0264:checks condition:585c5675-caa4-5e6b-ade8-3369b0fb7c37 ,
         condition:c3e10f61-fac7-5517-88bb-81a63e212a89 ,
         condition:af5ff047-924b-5cf5-9267-ed0e79f8f8d0 .
@@ -3446,8 +3341,8 @@ inspectionpoint:738f2ba3-1a7f-550a-acdb-a2fab2add71a a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "2ECAC4015F5E6B229B7619B3EB431C43"
     ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:a0d79787-f5b7-57d2-a6e6-0bfac52e3e22 ;
+    schema:position 14 ;
+    schema:isPartOf checklist:149c2ee2-0a98-54f5-93ff-b651a8083118 ;
     eCH-0264:checks condition:1f6457b6-bcdd-5d8a-b23b-750fcb1c5786 ,
         condition:eb4d8c73-e735-5c19-ace8-6d3a11741eda ,
         condition:bf0de6c7-7df7-5704-b411-0e92e11dabb3 .
@@ -3465,8 +3360,8 @@ inspectionpoint:1b3e02ed-05f2-55f4-b10e-7d8ea8c888d7 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "A1733E16F73FEBEF01AF399F0B508DA0"
     ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:a0d79787-f5b7-57d2-a6e6-0bfac52e3e22 ;
+    schema:position 15 ;
+    schema:isPartOf checklist:149c2ee2-0a98-54f5-93ff-b651a8083118 ;
     eCH-0264:checks condition:afd4101a-e3c0-5ad8-8446-9b8b693e40ed ,
         condition:61443001-fd6c-5a2d-8cdb-942805ce9a37 .
 
@@ -3486,8 +3381,8 @@ inspectionpoint:ac22ddfe-a3ca-53f3-9bb7-fd52b14cdd88 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "15542C279D33091B2812C0E8A59DDC50"
     ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:a0d79787-f5b7-57d2-a6e6-0bfac52e3e22 ;
+    schema:position 16 ;
+    schema:isPartOf checklist:149c2ee2-0a98-54f5-93ff-b651a8083118 ;
     eCH-0264:checks condition:f928cd2d-152c-5556-9d57-1c6bfee20921 .
 
 inspectionpoint:40881260-3f41-58f0-8ea7-c52733a03615 a eCH-0264:InspectionPoint ;
@@ -3503,8 +3398,8 @@ inspectionpoint:40881260-3f41-58f0-8ea7-c52733a03615 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "952DA6D7C3E669EF035D7B6144B56AD8"
     ] ;
-    schema:position 6 ;
-    schema:isPartOf checklist:a0d79787-f5b7-57d2-a6e6-0bfac52e3e22 ;
+    schema:position 17 ;
+    schema:isPartOf checklist:149c2ee2-0a98-54f5-93ff-b651a8083118 ;
     eCH-0264:checks condition:4f91ac63-b5e7-52c3-a620-be6e10860930 .
 
 inspectionpoint:7ade0d73-2166-5a14-8d28-eaa4aec62cf4 a eCH-0264:InspectionPoint ;
@@ -3520,8 +3415,8 @@ inspectionpoint:7ade0d73-2166-5a14-8d28-eaa4aec62cf4 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "EAF6743178442858891FC94AAF54F9E4"
     ] ;
-    schema:position 7 ;
-    schema:isPartOf checklist:a0d79787-f5b7-57d2-a6e6-0bfac52e3e22 ;
+    schema:position 18 ;
+    schema:isPartOf checklist:149c2ee2-0a98-54f5-93ff-b651a8083118 ;
     eCH-0264:checks condition:9b8c9413-8950-5b6b-ad90-ba4430c73dcc ,
         condition:a0538848-5fd6-52c3-8486-56bc054b3d63 .
 
@@ -3539,8 +3434,8 @@ inspectionpoint:28c4b420-95be-5b60-b271-8472d56bf39d a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "7CA0E65D0F8A1EB986BB104BAC3B6E17"
     ] ;
-    schema:position 8 ;
-    schema:isPartOf checklist:a0d79787-f5b7-57d2-a6e6-0bfac52e3e22 ;
+    schema:position 19 ;
+    schema:isPartOf checklist:149c2ee2-0a98-54f5-93ff-b651a8083118 ;
     eCH-0264:checks condition:f45ffc4a-ba65-5458-9fcc-2ff9293adcd5 .
 
 checklist:14418cd5-2b6e-556b-817f-af18f28a4e6e a eCH-0264:Checklist ;
@@ -3965,57 +3860,27 @@ inspectionpoint:765083e2-0bb4-5696-bfa0-720ec47513c9 a eCH-0264:InspectionPoint 
     eCH-0264:checks condition:7762f1d8-1bd6-5747-9ed0-229c0cf5b163 .
 
 inspectionpoint:f3f7f2ec-a63a-50e5-adce-86d74af1df95 a eCH-0264:InspectionPoint ;
-    schema:name "12 Massnahmen Biodiversität eingehalten"@de,
-        "12 mesures de biodiversité respectés"@fr,
-        "12 misure per la promozione della biodiversità rispettate"@it ;
+    schema:name "Mindestens 12 Massnahmen Biodiversität umgesetzt"@de,
+        "Au moins 12 mesures de biodiversité mises en œuvre"@fr,
+        "Almeno 12 misure per la biodiversità attuate"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "30.26.03"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "76EC828F73CA5B316D7026E539EF8C07" ;
+        schema:name "30.26.03"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "76EC828F73CA5B316D7026E539EF8C07"
+        schema:value "495AB79A7803698ED5F6C3FFFADC1A1E" ;
+        schema:name "30.26.04"
     ] ;
     schema:position 3 ;
     schema:isPartOf checklist:14482ba4-d2a9-5d93-9cb4-d6e651869fa0 ;
-    eCH-0264:checks condition:d1e4be66-8496-584d-baea-b3c4bcf6ce6b .
-
-inspectionpoint:281d75ba-3503-5f5d-b164-06a80402e87e a eCH-0264:InspectionPoint ;
-    schema:name "Umsetzung von mind. 12 Massnahmen Biodiversität kontrolliert"@de,
-        "Au moins 12 mesures de biodiversité mises en œuvre"@fr,
-        "L’ attuazione di un minimo di 12 misure per la promozione della biodiversità è stata controllata"@it ;
+    eCH-0264:checks condition:d1e4be66-8496-584d-baea-b3c4bcf6ce6b ;
     schema:description "Umsetzung von mind. 12 Massnahmen Biodiversität kontrolliert Auf der Kontrolle wird geprüft ob 12 deklarierte Massnahmen umgesetzt sind. Die detaillierte Beschreibung der Massnahmen zur Förderung der Biodiversität von Bio Suisse ist im SharePoint im Dokument 'Glossar Biodiversität' abgelegt."@de,
         "Au moins 12 mesures de biodiversité mises en œuvre Lors du contrôle, il est vérifié si les 12 mesures déclarées ont été mises en œuvre. La description détaillée des mesures destinées à la promotion de la biodiversité Bio Suisse est consignée sur SharePoint, dans le document «Glossaire biodiversité»."@fr,
-        "L’ attuazione di un minimo di 12 misure per la promozione della biodiversità è stata controllata Durante il controllo viene esaminato se le 12 misure dichiarate per la promozione della biodiversità sono state attuate. La descrizione dettagliata delle misure per la promozione della biodiversità di Bio Suisse si trova su SharePoint nel documento “Glossario Biodiversità”."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "30.26.04"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "495AB79A7803698ED5F6C3FFFADC1A1E"
-    ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:14482ba4-d2a9-5d93-9cb4-d6e651869fa0 ;
-    eCH-0264:checks condition:d1e4be66-8496-584d-baea-b3c4bcf6ce6b .
-
-checklist:5020bf7f-8286-526a-b1d9-a7277c016580 a eCH-0264:Checklist ;
-    schema:name "Rückstände"@de,
-        "Résidus"@fr,
-        "Residui"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "30.27"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "E694359DD4AF2F6F62261E1383DB6935"
-    ] ;
-    schema:position 12 ;
-    schema:isPartOf checklist:072062cd-eb24-507d-867a-31bdba94ed3c .
+        "L’ attuazione di un minimo di 12 misure per la promozione della biodiversità è stata controllata Durante il controllo viene esaminato se le 12 misure dichiarate per la promozione della biodiversità sono state attuate. La descrizione dettagliata delle misure per la promozione della biodiversità di Bio Suisse si trova su SharePoint nel documento “Glossario Biodiversità”."@it .
 
 inspectionpoint:650fd9f7-4737-56c8-9c4b-3695c988497a a eCH-0264:InspectionPoint ;
     schema:name "PSM-Rückstände"@de,
@@ -4030,25 +3895,9 @@ inspectionpoint:650fd9f7-4737-56c8-9c4b-3695c988497a a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "08E545BD7259DD7057959A43754B1E7B"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:5020bf7f-8286-526a-b1d9-a7277c016580 ;
+    schema:position 17 ;
+    schema:isPartOf checklist:7c6b7b49-a772-5940-b2e4-ad748358c80e ;
     eCH-0264:checks condition:90e2429e-7331-5065-817d-59656a24dc92 .
-
-checklist:2f28d6f3-fc9c-52cb-9ec8-00bf27d469f5 a eCH-0264:Checklist ;
-    schema:name "Soziale Anforderungen Bio Suisse"@de,
-        "Exigences sociales Bio Suisse"@fr,
-        "Requisiti sociali Bio Suisse"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "30.30"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "0554E3B990E374AAA333A7EF8DF379EC"
-    ] ;
-    schema:position 13 ;
-    schema:isPartOf checklist:072062cd-eb24-507d-867a-31bdba94ed3c .
 
 inspectionpoint:b4414d08-915e-5ae9-8bde-20cd592bdc95 a eCH-0264:InspectionPoint ;
     schema:name "Soziale Richtlinien der Bio Suisse eingehalten"@de,
@@ -4066,8 +3915,8 @@ inspectionpoint:b4414d08-915e-5ae9-8bde-20cd592bdc95 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "7DDCA75DB315A18E1640A75CF8C9BF19"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:2f28d6f3-fc9c-52cb-9ec8-00bf27d469f5 ;
+    schema:position 18 ;
+    schema:isPartOf checklist:7c6b7b49-a772-5940-b2e4-ad748358c80e ;
     eCH-0264:checks condition:14635bc1-7092-5ac5-90b5-7bccaa356c08 ,
         condition:f2807a0c-d1b9-52a2-b307-90f94e69fd6c .
 
@@ -4087,8 +3936,8 @@ inspectionpoint:bb6e9306-5abd-5ece-bbe3-904a778e5f41 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "206E166E1F3622DE8BF4F3D3800B7FF7"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:2f28d6f3-fc9c-52cb-9ec8-00bf27d469f5 ;
+    schema:position 19 ;
+    schema:isPartOf checklist:7c6b7b49-a772-5940-b2e4-ad748358c80e ;
     eCH-0264:checks condition:153bc177-4c68-522d-bc3e-fb23157f7015 .
 
 checklist:0da8e7b2-1062-5172-ad90-b9d321ccd6d3 a eCH-0264:Checklist ;
@@ -4321,39 +4170,24 @@ checklist:9a5d10cc-9356-5ce9-8ae9-1c9ab0857131 a eCH-0264:Checklist ;
     schema:isPartOf checklist:072062cd-eb24-507d-867a-31bdba94ed3c .
 
 inspectionpoint:a4b6388a-5cab-5294-ae13-c9cfebc92709 a eCH-0264:InspectionPoint ;
-    schema:name "Alle Produktelisten der beauftragten zertifizierten Lohnverarbeiter sind aktuell und vollständig"@de,
-        "Toutes les listes de produits des sous-traitants certifiés et mandatés sont à jour et complètes"@fr,
-        "Tutti i certificati e gli elenchi dei prodotti dei trasformatori certificati aggiornati e completi"@it ;
+    schema:name "Produktelisten und Zertifikate der beauftragten Lohnverarbeiter vorhanden"@de,
+        "Listes de produits et certificats des transformateurs à façon mandatés disponibles"@fr,
+        "Liste dei prodotti e certificati dei trasformatori per conto terzi incaricati disponibili"@it ;
     schema:description "Toutes les listes de produits des sous-traitants certifiés et mandatés sont à jour et complètes."@fr,
-        "Tutti i certificati e gli elenchi dei prodotti dei trasformatori certificati sono aggiornati e completi"@it ;
+        "Tutti i certificati e gli elenchi dei prodotti dei trasformatori certificati sono aggiornati e completi\n\nTutti i certificati dei trasformatori incaricati e certificati sono aggiornati e completi."@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "30.42.01"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "D734E7A256601D6B2E6CBFAE1340925F" ;
+        schema:name "30.42.01"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "D734E7A256601D6B2E6CBFAE1340925F"
+        schema:value "B6DB4CDADB2E163721EE4AF2EEC690DF" ;
+        schema:name "30.42.02"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:9a5d10cc-9356-5ce9-8ae9-1c9ab0857131 ;
-    eCH-0264:checks condition:1c365db5-2a7f-564c-9f73-f17336c0acb7 .
-
-inspectionpoint:5a249a62-4900-5294-805e-1f33d224c590 a eCH-0264:InspectionPoint ;
-    schema:name "Alle Zertifikate der beauftragten und zertifizierten Lohnverarbeiter sind aktuell und vollständig"@de,
-        "Tous les certificats des sous-traitants mandatés et certifiés sont à jour et complets."@fr,
-        "Tutti i certificati dei trasforrmatori incaricati e certificati sono aggiornati e completi"@it ;
-    schema:description "Tutti i certificati dei trasformatori incaricati e certificati sono aggiornati e completi."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "30.42.02"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "B6DB4CDADB2E163721EE4AF2EEC690DF"
-    ] ;
-    schema:position 2 ;
     schema:isPartOf checklist:9a5d10cc-9356-5ce9-8ae9-1c9ab0857131 ;
     eCH-0264:checks condition:1c365db5-2a7f-564c-9f73-f17336c0acb7 .
 
