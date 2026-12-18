@@ -15,7 +15,8 @@ codelist:OperationType a schema:CategoryCodeSet ;
     schema:hasCategoryCode operationtype:VeterinaryPractice,
         operationtype:SpecialistShop,
         operationtype:AnimalByproductPlant,
-        operationtype:CommercialAnimalKeeping .
+        operationtype:CommercialAnimalKeeping,
+        operationtype:InseminationStation .
 
 operationtype:VeterinaryPractice a schema:CategoryCode ;
     schema:inCodeSet codelist:OperationType ;
@@ -40,3 +41,9 @@ operationtype:CommercialAnimalKeeping a schema:CategoryCode ;
     schema:codeValue "CommercialAnimalKeeping" ;
     schema:name "Gewerbsmässige Wildtierhaltung und Tierbetreuung"@de ;
     schema:description "Bewilligungspflichtige Haltung oder Betreuung von Tieren ausserhalb der Landwirtschaft, zum Beispiel Zoo, Tierheim, Tierbetreuungsdienst oder Versuchstierhaltung."@de .
+
+operationtype:InseminationStation a schema:CategoryCode ;
+    schema:inCodeSet codelist:OperationType ;
+    schema:codeValue "InseminationStation" ;
+    schema:name "Besamungsstation"@de ;
+    schema:description "Betrieb, der Samen von Tieren gewinnt, aufbereitet oder lagert."@de .

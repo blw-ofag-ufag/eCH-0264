@@ -11,12 +11,12 @@ There is one file per list.
 | File                    | List                      | German name              | Values | Origin       |
 |:------------------------|:--------------------------|:-------------------------|-------:|:-------------|
 | `farm_types.ttl`        | `codelist:FarmType`       | Betriebsform             |     15 | AGIS codes   |
-| `operation_types.ttl`   | `codelist:OperationType`  | Weitere Betriebsart      |      4 | own values   |
-| `animal_groups.ttl`     | `codelist:AnimalGroup`    | Tiergruppe               |     14 | own values   |
+| `operation_types.ttl`   | `codelist:OperationType`  | Weitere Betriebsart      |      5 | own values   |
+| `animal_groups.ttl`     | `codelist:AnimalGroup`    | Tiergruppe               |     17 | own values   |
 | `animal_categories.ttl` | `codelist:AnimalCategory` | Tierkategorie            |     69 | AGIS codes   |
 | `zones.ttl`             | `codelist:Zone`           | Landwirtschaftliche Zone |      7 | AGIS codes   |
 | `regions.ttl`           | `codelist:Region`         | Gebiet                   |      3 | AGIS codes   |
-| `activities.ttl`        | `codelist:Activity`       | Tätigkeit                |      7 | own values   |
+| `activities.ttl`        | `codelist:Activity`       | Tätigkeit                |     10 | own values   |
 | `housing_systems.ttl`   | `codelist:HousingSystem`  | Haltungsform             |      6 | own values   |
 
 ## Structure of a list
@@ -31,17 +31,23 @@ A value can carry three more statements:
 
 | Property          | Meaning                                                          | Used in                                  |
 |:------------------|:-----------------------------------------------------------------|:-----------------------------------------|
-| `skos:broader`    | The animal group of an animal category, the region of a zone     | `animal_categories.ttl`, `zones.ttl`     |
+| `skos:broader`    | The animal group of an animal category, the top value of an animal group, the region of a zone | `animal_categories.ttl`, `animal_groups.ttl`, `zones.ttl` |
 | `skos:exactMatch` | The same value in a list of another eCH standard                 | `farm_types.ttl` (eCH-0309)              |
 | `skos:closeMatch` | A similar value with a different extent in another eCH standard  | `animal_groups.ttl` (eCH-0309)           |
 
 ```mermaid
 flowchart LR
   AnimalCategory["Animal category"] -- broader --> AnimalGroup["Animal group"]
+  AnimalGroup -- broader --> Livestock["animalgroup:Livestock"]
+  Livestock -- broader --> Animals["animalgroup:Animals"]
   Zone -- broader --> Region
 ```
 
-Every animal category has exactly one group and every zone exactly one region. A condition that concerns a group concerns all its categories; one that concerns a region concerns all its zones.
+Every animal category has exactly one group and every zone exactly one region. All animal groups lie below the top value `animalgroup:Animals` «Tiere», which stands for keeping animals of any kind. The groups of farm animals lie below `animalgroup:Livestock` «Nutztiere» first; pets, wild animals and other animals lie directly below «Tiere».
+
+## How conditions use the lists
+
+A condition points to the features a farm must have for the condition to be relevant, with `eCH-0264:concerns` (see `../conditions/README.md`). A value covers everything below it: a condition that concerns `animalgroup:Animals` concerns every animal keeper, one that concerns a group concerns all its categories, and one that concerns a region concerns all its zones. Crops are referenced the same way with the cultivation types of eCH-0265 (see "Crops").
 
 ## Sources
 
@@ -61,11 +67,15 @@ The AGIS lists are revised every year for the next survey year. They were transc
 
 **Animal groups.** AGIS has no groups, only a flag per category for the contribution calculation. The assignment of the categories follows these flags, with these differences: «andere Raufutter verzehrende Nutztiere» are split into camelids and game in enclosures; rabbits and bees are groups of their own; Wollschweine and Mini-Pigs are pigs, Zierenten poultry, Hundezucht pets. Ostriches and emus are poultry as in AGIS, although animal protection law treats them as wild animals. Fish, insects and most pets have no AGIS animal category. The species of eCH-0309 are narrower than the groups (e.g. poultry without ostriches), hence `skos:closeMatch`.
 
+**Upper animal values.** `animalgroup:Animals` and `animalgroup:Livestock` are not groups a farm chooses, but levels above them: general rules of animal protection concern «Tiere», rules for food-producing animals (veterinary medicines, feed) concern «Nutztiere». `animalgroup:WildAnimals` «Wildtiere» stands for wild animals that are not kept as livestock (zoos, private keeping); general rules for wild animals also name game in enclosures and ratites, which are wild animals in animal protection law.
+
 **Animal categories.** The description gives the factor for converting the animals of a category into livestock units (GVE). Categories without a factor count no livestock units.
 
 **Zones and regions.** Talgebiet = Talzone and Hügelzone, Berggebiet = Bergzonen I to IV.
 
 **Housing systems.** A farm can have several. Whether a farm takes part in BTS or RAUS is a program, not a housing system.
+
+**Values added while linking the conditions (issue #62).** `animalgroup:Animals`, `animalgroup:Livestock`, `animalgroup:WildAnimals`, `activity:PlantProtection`, `activity:ManureHandling`, `activity:AnimalEvents` and `operationtype:InseminationStation`. Each was needed by at least five conditions that no existing value described.
 
 ## Own lists
 

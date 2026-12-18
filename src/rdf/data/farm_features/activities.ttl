@@ -18,7 +18,10 @@ codelist:Activity a schema:CategoryCodeSet ;
         activity:FertilizerTransfer,
         activity:Irrigation,
         activity:Summering,
-        activity:AnimalTransport .
+        activity:AnimalTransport,
+        activity:PlantProtection,
+        activity:ManureHandling,
+        activity:AnimalEvents .
 
 activity:MilkProduction a schema:CategoryCode ;
     schema:inCodeSet codelist:Activity ;
@@ -61,3 +64,21 @@ activity:AnimalTransport a schema:CategoryCode ;
     schema:codeValue "AnimalTransport" ;
     schema:name "Transport von Tieren"@de ;
     schema:description "Der Betrieb transportiert Tiere selbst, zum Beispiel zur Schlachtung, auf Märkte oder zur Sömmerung."@de .
+
+activity:PlantProtection a schema:CategoryCode ;
+    schema:inCodeSet codelist:Activity ;
+    schema:codeValue "PlantProtection" ;
+    schema:name "Einsatz von Pflanzenschutzmitteln"@de ;
+    schema:description "Der Betrieb lagert Pflanzenschutzmittel oder bringt sie selbst aus."@de .
+
+activity:ManureHandling a schema:CategoryCode ;
+    schema:inCodeSet codelist:Activity ;
+    schema:codeValue "ManureHandling" ;
+    schema:name "Lagerung oder Ausbringung von Hof- und Recyclingdüngern"@de ;
+    schema:description "Der Betrieb lagert Gülle, Mist, Gärgut, Kompost oder andere Hof- und Recyclingdünger oder bringt sie aus."@de .
+
+activity:AnimalEvents a schema:CategoryCode ;
+    schema:inCodeSet codelist:Activity ;
+    schema:codeValue "AnimalEvents" ;
+    schema:name "Teilnahme an Veranstaltungen mit Tieren"@de ;
+    schema:description "Der Betrieb nimmt mit Tieren an Ausstellungen, Märkten, Wettbewerben oder Sportanlässen teil."@de .
