@@ -73,9 +73,9 @@ inspectionpoint:c043830d-a0ff-5706-a57d-cb391bb59eec a eCH-0264:InspectionPoint 
     schema:name "Fristgerechte Gesuchseinreichung: in-situ-Beitrag, Einzelkulturbeiträge, Getreidezulage"@de,
         "Dépôt de la demande dans les délais: contribution in situ, Contribution à des cultures particulières, supplément céréales"@fr,
         "Inoltro tempestivo della domanda: contributo in situ, Conributi per singole colture, supplemento per i cereali"@it ;
-    schema:description "Gesuch ist korrekt ausgefüllt und fristgerecht der zuständigen Instanz übermittelt: in-situ-Beitrag\n\nGesuch ist korrekt ausgefüllt und fristgerecht der zuständigen Instanz übermittelt: Einzelkulturbeiträge\n\nGesuch ist korrekt ausgefüllt und fristgerecht der zuständigen Instanz übermittelt: Getreidezulage"@de,
-        "Le formulaire de demande est correctement rempli et transmis dans les délais aux autorités compétentes: contribution in situ\n\nLe formulaire de demande est correctement rempli et transmis dans les délais aux autorités compétentes: Contribution à des cultures particulières\n\nLe formulaire de demande est correctement rempli et transmis dans les délais aux autorités compétentes: supplément céréales"@fr,
-        "La domanda è compilata correttamente e trasmessa alla competente istanza entro i termini fissati: contributo in situ\n\nLa domanda è compilata correttamente e trasmessa alla competente istanza entro i termini fissati.: Contributi per singole colture\n\nLa domanda è compilata correttamente e trasmessa alla competente istanza entro i termini fissati: supplemento per i cereali"@it ;
+    schema:description "Das Gesuch ist korrekt ausgefüllt und fristgerecht der zuständigen Instanz übermittelt. Dies gilt für den in-situ-Beitrag, die Einzelkulturbeiträge und die Getreidezulage."@de,
+        "La demande est remplie correctement et transmise dans les délais à l'instance compétente. Cela vaut pour la contribution in situ, les contributions à des cultures particulières et le supplément pour les céréales."@fr,
+        "La domanda è compilata correttamente e trasmessa entro i termini all'istanza competente. Ciò vale per il contributo in situ, i contributi per singole colture e il supplemento per i cereali."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
@@ -103,9 +103,9 @@ inspectionpoint:6d83d45d-f180-5f9a-9250-ea819bb8b907 a eCH-0264:InspectionPoint 
     schema:name "Keine Erschwerung der Kontrollen"@de,
         "Pas d'entrave aux contrôles"@fr,
         "Nessun ostacolo ai controlli"@it ;
-    schema:description "Kontrollen können vollumfänglich und ungehindert durchgeführt werden: Direktzahlungen\n\nKontrollen können vollumfänglich und ungehindert durchgeführt werden: in-situ-Beiträge\n\nKontrollen können vollumfänglich und ungehindert durchgeführt werden: Einzelkulturbeiträge\n\nKontrollen können vollumfänglich und ungehindert durchgeführt werden: Getreidezulage"@de,
-        "Les contrôles peuvent être effectués entièrement et en bonne et due forme: Paiements directs\n\nLes contrôles peuvent être effectués entièrement et en bonne et due forme: contributions in situ\n\nLes contrôles peuvent être effectués entièrement et en bonne et due forme: Contribution à des cultures particulières\n\nLes contrôles peuvent être effectués entièrement et en bonne et due forme: supplément céréales"@fr,
-        "I controlli possono essere eseguiti in maniera completa e liberamente: Pagamenti diretti\n\nI controlli possono essere eseguiti in maniera completa e liberamente: contributi in situ\n\nI controlli possono essere eseguiti in maniera completa e liberamente: Contributi per singole colture\n\nI controlli possono essere eseguiti in maniera completa e liberamente: supplemento per i cereali"@it ;
+    schema:description "Die Kontrollen können vollumfänglich und ungehindert durchgeführt werden. Dies gilt für die Kontrollen zu den Direktzahlungen, den in-situ-Beiträgen, den Einzelkulturbeiträgen und der Getreidezulage."@de,
+        "Les contrôles peuvent être effectués intégralement et sans entrave. Cela vaut pour les contrôles relatifs aux paiements directs, aux contributions in situ, aux contributions à des cultures particulières et au supplément pour les céréales."@fr,
+        "I controlli possono essere eseguiti integralmente e senza ostacoli. Ciò vale per i controlli relativi ai pagamenti diretti, ai contributi in situ, ai contributi per singole colture e al supplemento per i cereali."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
@@ -167,9 +167,9 @@ inspectionpoint:623ba6f3-b0b8-5fd0-85cb-d32a0bbb68b5 a eCH-0264:InspectionPoint 
     schema:name "ÖLN erbracht"@de,
         "PER fournies"@fr,
         "PER adempiuta"@it ;
-    schema:description "Ökologischer Leistungsnachweis als Voraussetzung für die Direktzahlungen ist erbracht.\n\nÖkologischer Leistungsnachweis als Voraussetzung für die Einzelkulturbeiträge ist erbracht.\n\nÖkologischer Leistungsnachweis als Voraussetzung für die Getreidezulage ist erbracht.\n\nÖkologischer Leistungsnachweis als Voraussetzung für den in-situ-Beitrag ist erbracht."@de,
-        "Prestations écologiques requises comme conditions pour les paiements directs sont fournies.\n\nPrestations écologiques requises comme conditions pour les contributions à des cultures particulières sont fournies.\n\nPrestations écologiques requises comme conditions pour le supplément pour les céréales sont fournies.\n\nPrestations écologiques requises comme conditions pour la contribution in situ sont fournies."@fr,
-        "Prova che le esigenze ecologiche sono rispettate come condizione per i pagamenti diretti è stato fornita.\n\nProva che le esigenze ecologiche sono rispettate come condizione per i contributi per singole colture è stato fornita.\n\nProva che le esigenze ecologiche sono rispettate come condizione per il supplemento per i cereali è stato fornita.\n\nProva che le esigenze ecologiche sono rispettate come condizione per il contributo in situ è stato fornita."@it ;
+    schema:description "Der ökologische Leistungsnachweis ist erbracht. Er ist Voraussetzung für die Direktzahlungen, die Einzelkulturbeiträge, die Getreidezulage und den in-situ-Beitrag."@de,
+        "Les prestations écologiques requises (PER) sont fournies. Elles sont la condition préalable à l'octroi des paiements directs, des contributions à des cultures particulières, du supplément pour les céréales et de la contribution in situ."@fr,
+        "La prova che le esigenze ecologiche sono rispettate (PER) è fornita. Essa è il presupposto per i pagamenti diretti, i contributi per singole colture, il supplemento per i cereali e il contributo in situ."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;

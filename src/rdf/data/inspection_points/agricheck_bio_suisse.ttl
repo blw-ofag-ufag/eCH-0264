@@ -829,9 +829,9 @@ inspectionpoint:5c63f721-8714-534b-b935-8e0aa81744f0 a eCH-0264:InspectionPoint 
     schema:name "Ausnahmebewilligung für Nicht-Knospe-Ausgangsmaterial und Saatkartoffeln"@de,
         "Autorisation exceptionnelle pour le matériel de départ et les plants de pommes de terre non Bourgeon"@fr,
         "Autorizzazione eccezionale per materiale di partenza e patate da semina non Gemma"@it ;
-    schema:description "Ausnahmebewilligung für nicht Knospe Ausgangsmaterial vor Bestellung bzw. Saat/Pflanzung eingeholt\n\nAusnahmebewilligung für Nicht-CH-Knospe Saatkartoffeln notwendig AB für Nicht-CH-Knospe Saatkartoffeln vor Bestellung bzw. vor Pflanzung eingeholt"@de,
-        "Autorisation exceptionnelle pour matériel reproductif non Bourgeon sollicitée avant la commande, respectivement avant le semis/la plantation\n\nAE pour les plants de pommes de terre non Bourgeon CH AE obtenu pour les plantons de pommes de terre non Bourgeon CH avant la commande ou avant la plantation"@fr,
-        "Autorizzazione eccezionale richiesta per materiale di base non Gemma prima dell'ordinazione risp. della semina/piantagione\n\nAutorizzazione speciale per patate da semina non di qualità Gemma svizzera Autorizzazione speciale per patate da semina non di qualità Gemma svizzera sollecitata prima della semina"@it ;
+    schema:description "Die Ausnahmebewilligung für Nicht-Knospe-Ausgangsmaterial muss vor der Bestellung bzw. vor Saat oder Pflanzung eingeholt worden sein. Auch für Nicht-CH-Knospe-Saatkartoffeln ist eine Ausnahmebewilligung notwendig; sie muss vor der Bestellung bzw. vor der Pflanzung vorliegen."@de,
+        "L'autorisation exceptionnelle pour le matériel de départ non Bourgeon doit avoir été obtenue avant la commande ou avant le semis ou la plantation. Une autorisation exceptionnelle est également nécessaire pour les plants de pommes de terre qui ne sont pas Bourgeon suisse; elle doit être disponible avant la commande ou avant la plantation."@fr,
+        "L'autorizzazione eccezionale per il materiale di partenza non Gemma deve essere stata ottenuta prima dell'ordinazione o prima della semina o della piantagione. Anche per i tuberi-seme di patate non Gemma svizzera è necessaria un'autorizzazione eccezionale; deve essere disponibile prima dell'ordinazione o prima della piantagione."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
@@ -2317,9 +2317,9 @@ inspectionpoint:1fe5ae15-fe4a-525d-896f-c76018779dba a eCH-0264:InspectionPoint 
         checklist:59eae0d8-3b95-571a-8dfd-c293403932e0 ,
         checklist:c886ba96-2ebd-5459-960f-34f4f5162a33 ;
     eCH-0264:checks condition:78716ff1-beea-52ac-98a7-70142071bb28 ;
-    schema:description "Die Einstreu landwirtschaftlichen Ursprungs hat Bio- Qualität Die Einstreu landwirtschaftlichen Ursprungs hat Bio- Qualität\n\nDie Einstreu landwirtschaftlichen Ursprungs hat Bio-Qualität Die Einstreu landwirtschaftlichen Ursprungs hat Bio-Qualität"@de,
-        "La litière d'origine agricole est de qualité biologique La litière d'origine agricole est de qualité biologique"@fr,
-        "La lettiera di origine agricola è di qualità biologica La lettiera di origine agricola è di qualità biologica"@it .
+    schema:description "Zu prüfen ist, ob die auf dem Betrieb verwendete Einstreu landwirtschaftlichen Ursprungs Bio-Qualität hat."@de,
+        "Il faut vérifier que la litière d'origine agricole utilisée dans l'exploitation est de qualité bio."@fr,
+        "Occorre verificare che la lettiera di origine agricola impiegata nell'azienda sia di qualità biologica."@it .
 
 checklist:c886ba96-2ebd-5459-960f-34f4f5162a33 a eCH-0264:Checklist ;
     schema:name "Wachteln"@de,
@@ -2685,9 +2685,9 @@ inspectionpoint:30dbdc19-4534-5426-9506-2c04c4289d63 a eCH-0264:InspectionPoint 
     schema:name "Fütterungs- und Tränkeeinrichtungen und Raumklima"@de,
         "Installations d'alimentation et abreuvement et climat intérieur"@fr,
         "Dispositivi per il foraggiamento e l’abbeveramento, clima interno"@it ;
-    schema:description "Fütterungs- und Tränkeeinrichtungen und Raumklima Fütterungs- und Tränkeeinrichtungen sind ausreichend Das Raumklima entspricht den Anforderungen"@de,
-        "Installations d'alimentation et abreuvement et climat intérieur Les installations d'alimentation et d'abreuvement sont adéquates Le climat intérieur répond aux exigences.\n\nInstallations d'alimentation et d'abreuvement et climat intérieur Les installations d'alimentation et d'abreuvement sont suffisantes. Le climat intérieur est conforme aux exigences"@fr,
-        "Dispositivi per il foraggiamento e l’abbeveramento, clima interno I dispositivi per il foraggiamento e l’abbeveramento sono sufficienti. Il clima interno rispetta le esigenze"@it ;
+    schema:description "Zu prüfen ist, ob die Fütterungs- und Tränkeeinrichtungen ausreichend sind und ob das Raumklima den Anforderungen entspricht."@de,
+        "Il faut vérifier que les dispositifs d'alimentation et d'abreuvement sont suffisants et que le climat du local satisfait aux exigences."@fr,
+        "Occorre verificare che i dispositivi di foraggiamento e di abbeveraggio siano sufficienti e che il clima del locale soddisfi le esigenze."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
@@ -3819,7 +3819,7 @@ inspectionpoint:a4b6388a-5cab-5294-ae13-c9cfebc92709 a eCH-0264:InspectionPoint 
         "Listes de produits et certificats des transformateurs à façon mandatés disponibles"@fr,
         "Liste dei prodotti e certificati dei trasformatori per conto terzi incaricati disponibili"@it ;
     schema:description "Toutes les listes de produits des sous-traitants certifiés et mandatés sont à jour et complètes."@fr,
-        "Tutti i certificati e gli elenchi dei prodotti dei trasformatori certificati sono aggiornati e completi\n\nTutti i certificati dei trasformatori incaricati e certificati sono aggiornati e completi."@it ;
+        "Tutti gli elenchi dei prodotti dei trasformatori per conto terzi certificati e incaricati sono aggiornati e completi."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;

@@ -48,7 +48,7 @@ inspectionpoint:7c74b77e-ca85-5e72-bd5b-916d331ce0a4 a eCH-0264:InspectionPoint 
     schema:name "Letzte RAUS-Kontrolle / Produktionsreglement, BTS und RAUS"@de,
         "Dernier contrôle SRPA / Règlement de production, SST et SRPA"@fr,
         "Ultima ispezione URA / Regolamento di produzione, in part. SSRA e URA"@it ;
-    schema:description "Letzte RAUS-Kontrolle: Bestätigung / Beweis\n\nFür alle Tiere der Markenprogrammkategorien A2-A9 Produktionsreglement insb. BTS und RAUS inkl. täglichem Auslauf erfüllt"@de ;
+    schema:description "Die letzte RAUS-Kontrolle ist mit einer Bestätigung oder einem Beweis belegt. Für alle Tiere der Markenprogrammkategorien A2 bis A9 ist das Produktionsreglement erfüllt, insbesondere BTS und RAUS einschliesslich des täglichen Auslaufs."@de ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
@@ -76,7 +76,7 @@ inspectionpoint:9ce2a21b-9fb5-566b-acd0-28532db5adda a eCH-0264:InspectionPoint 
     schema:name "Letzte GMF-Kontrolle / GMF erfüllt"@de,
         "Dernier contrôle PLVH / PLVH rempli"@fr,
         "Ultima ispezione PLCSI / PLCSI"@it ;
-    schema:description "Letzte GMF-Kontrolle: Bestätigung / Beweis\n\nGMF-Bund erfüllt / GMF für Mutterkühe, Kälber, Aufzuchttiere und Weidemasttiere erfüllt"@de ;
+    schema:description "Die letzte GMF-Kontrolle ist mit einer Bestätigung oder einem Beweis belegt. Die GMF-Anforderungen des Bundes sind erfüllt bzw. für Mutterkühe, Kälber, Aufzuchttiere und Weidemasttiere erfüllt."@de ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
@@ -238,9 +238,9 @@ inspectionpoint:e4be986e-dabd-5837-96f9-a03d7806b94e a eCH-0264:InspectionPoint 
     schema:name "Letzte Tierschutz-Kontrolle / Letzte BTS-Kontrolle"@de,
         "Dernier contrôle Pani, SST"@fr,
         "Ultima ispezione PAn, SSRA"@it ;
-    schema:description "Letzte Tierschutz-Kontrolle (nicht vor 1.11.20): Bestätigung / Beweis\n\nLetzte BTS-Kontrolle: Bestätigung / Beweis"@de,
-        "Dernier contrôle Pani (pas avant 1.11.20), confirmation\n\nDernier contrôle SST, confirmation"@fr,
-        "Ultima ispezione PAn (non prima di 1.1.20)"@it ;
+    schema:description "Die letzte Tierschutz-Kontrolle und die letzte BTS-Kontrolle sind je mit einer Bestätigung oder einem Beweis belegt. Die Tierschutz-Kontrolle darf nicht vor dem 1.11.2020 stattgefunden haben."@de,
+        "Le dernier contrôle de la protection des animaux et le dernier contrôle SST sont chacun attestés par une confirmation ou une preuve. Le contrôle de la protection des animaux ne doit pas avoir eu lieu avant le 1.11.2020."@fr,
+        "L'ultimo controllo della protezione degli animali e l'ultimo controllo SSRA sono attestati ciascuno da una conferma o da una prova. Il controllo della protezione degli animali non deve aver avuto luogo prima dell'1.11.2020."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;

@@ -31,13 +31,13 @@ An inspection point is a guide for the inspector: it bundles conditions that one
 - **Bundled by place and time.** In the checklists of the FOAG, points that are checked together are one point: the records at the desk, the stable interior, feeding and water, the outdoor run, a room or station of a plant. A bundle has about three to eight conditions and a name of its own in German, French and Italian («Auslauf und Weide», «Tierarzneimittel: Lagerung und Aufzeichnungen»). The label checklists are not bundled yet.
 - **No more than about 20 points per checklist.** A checklist is what is inspected in one go.
 
-A merged point keeps the identifiers of all source points and the joined descriptions of the source. Its name is new where the source names differed.
+A merged point keeps the identifiers of all source points. It has one description per language: where the source points had different descriptions, they are rewritten as one text that says each thing once. Its name is new where the source names differed.
 
 Inspection points of different publishers that check the same facts are not merged: they belong to different checklists. They point to the **same conditions** instead. Natura-Beef point 003 «Letzte RAUS-Kontrolle», for instance, checks the same conditions as the FOAG section 12.20. Query `src/sparql/examples/04_conditions_checked_by_several_publishers.rq` lists these overlaps.
 
 ## Open points
 
-- The bundles and their names were proposed with the help of language models and are not reviewed by inspectors. The names in French and Italian are not reviewed by a native speaker.
+- The bundles, their names and the merged descriptions (196 inspection points) were written with the help of language models and are not reviewed by inspectors. Where source texts contradicted each other or the conditions, the description follows the source text. The names in French and Italian are not reviewed by a native speaker.
 - Five checklists have more than 20 inspection points: «QM Schweizer Fleisch: Allgemein» (39), «IPS LEGEHENNEN» (35), «IPS ZUCHTSCHWEINE» (23), «Schlachtbetrieb - Infrastruktur» (22) and «IP SUISSE GEMÜSE» (21).
 - The label checklists (IP-Suisse, Bio Suisse, SwissGAP, QM Schweizer Fleisch, Suisse Garantie, Natura-Beef) are not bundled by place and time: 789 of the 1,123 inspection points are theirs.
 - A few topic points carry many conditions because they span many species or area types, e.g. «Mindestabmessungen und Belegung von Ställen und Gehegen» (33) and «Eingriffe am Tier» (31).

@@ -174,9 +174,9 @@ inspectionpoint:dbda263c-a616-5499-945c-94f91e3b4090 a eCH-0264:InspectionPoint 
     schema:name "Gesamtbetrieblichkeit, Flächenabtausch und Umstellungsflächen"@de,
         "Globalité de l'exploitation, échange et nouvelles surfaces"@fr,
         "Globalità aziendale, scambio e nuove superfici"@it ;
-    schema:description "Alle betriebseigene Flächen werden biologisch bewirtschaftet, oder Ausnahmen ausschliesslich gemäss Bio-V Art. 7 oder Art. 9\n\nFlächenabtausch nur mit Biobetrieb, Partnerbetrieb ist erfasst\n\nNeue Umstellungs-Flächen: Meldung an Kontrollstelle"@de,
-        "Toutes les surfaces appartenant à l'exploitation sont exploitées selon les règles de la production biologique ou, pour les exceptions, uniquement conformément à l'O bio art. 7 ou art. 9\n\nEchange de parcelles uniquement avec exploitations bio, l'exploitation partenaire est saisie\n\nNouvelles surfaces de reconversion : annonce au service de contrôle"@fr,
-        "Tutte le superfici proprie dell'azienda sono gestite biologicamente, o deroghe esclusivamente secondo l'art. 7 o l'art. 9 O sull'agricoltura biologica.\n\nScambio di superfici solo con aziende bio, l'azienda partner è registrata.\n\nNuove superfici di riconversione: notifica all'ente di controllo."@it ;
+    schema:description "Alle betriebseigenen Flächen werden biologisch bewirtschaftet; Ausnahmen sind ausschliesslich nach Art. 7 oder Art. 9 der Bio-Verordnung zulässig. Flächen werden nur mit einem Biobetrieb abgetauscht, und der Partnerbetrieb ist erfasst. Neue Umstellungsflächen sind der Kontrollstelle gemeldet."@de,
+        "Toutes les surfaces appartenant à l'exploitation sont exploitées selon le mode biologique; des exceptions ne sont admises que selon l'art. 7 ou l'art. 9 de l'ordonnance sur l'agriculture biologique. Les surfaces ne sont échangées qu'avec une exploitation bio, et l'exploitation partenaire est enregistrée. Les nouvelles surfaces en reconversion sont annoncées à l'organisme de contrôle."@fr,
+        "Tutte le superfici proprie dell'azienda sono gestite secondo il metodo biologico; sono ammesse eccezioni soltanto secondo l'art. 7 o l'art. 9 dell'ordinanza sull'agricoltura biologica. Le superfici sono scambiate soltanto con un'azienda biologica e l'azienda partner è registrata. Le nuove superfici in conversione sono notificate all'ente di controllo."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
@@ -209,9 +209,9 @@ inspectionpoint:9907bab2-2f99-5e2c-a1da-ec40eeeebd5d a eCH-0264:InspectionPoint 
     schema:name "Anerkennung, Buchhaltung und getrennter Warenfluss"@de,
         "Reconnaissance, comptabilité et flux de marchandises séparé"@fr,
         "Riconoscimento, contabilità e flusso separato delle merci"@it ;
-    schema:description "Biobetrieb von Kanton und BLW anerkannt, Warenfluss und Buchhaltung getrennt\n\nDem Kontrollverfahren unterstellte Tätigkeit von anderen Tätigkeiten durch getrennten Warenfluss/separate Buchhaltung abgegrenzt"@de,
-        "L'exploitation bio est reconnue par le canton et l'OFAG, flux des marchandises et comptabilité séparée\n\nL'activité concernée par la procédure de contrôle est dissociée des autres activités par la séparation du flux des marchandises et de la comptabilité"@fr,
-        "Azienda bio riconosciuta da Cantone e UFAG, flusso delle merci e contabilità separati.\n\nL'attività sottoposta alla procedura di controllo è delimitata dalle altre attività attraverso un flusso delle merci separato / una contabilità separata."@it ;
+    schema:description "Zu prüfen ist, ob der Betrieb als Biobetrieb anerkannt ist (Anerkennung durch Kanton und BLW) und ob die dem Kontrollverfahren unterstellten Tätigkeiten durch einen getrennten Warenfluss und eine separate Buchhaltung von den übrigen Tätigkeiten abgegrenzt sind."@de,
+        "Il faut vérifier que l'exploitation est reconnue comme exploitation bio (reconnaissance par le canton et l'OFAG) et que les activités soumises à la procédure de contrôle sont délimitées des autres activités par un flux des marchandises séparé et une comptabilité distincte."@fr,
+        "Occorre verificare che l'azienda sia riconosciuta come azienda biologica (riconoscimento da parte del Cantone e dell'UFAG) e che le attività assoggettate alla procedura di controllo siano delimitate dalle altre attività mediante un flusso delle merci separato e una contabilità distinta."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
@@ -235,9 +235,9 @@ inspectionpoint:11cc694c-87ce-5efb-a2aa-d750da851f52 a eCH-0264:InspectionPoint 
     schema:name "Schrittweise Umstellung: Plan, Abgrenzung und Abdrift"@de,
         "Reconversion par étapes: plan, délimitation et dérive"@fr,
         "Conversione graduale: piano, delimitazione e deriva"@it ;
-    schema:description "Umstellungsplan vorhanden und erfüllt; Bewilligung für schrittweise Umstellung vorhanden, Auflagen erfüllt\n\n-"@de,
-        "Le plan de reconversion est disponible et respecté ; l'autorisation pour reconversion progressive est disponible, les exigences sont respectées\n\n-"@fr,
-        "Piano di conversione disponibile e rispettato; autorizzazione per una riconversione graduale disponibile, oneri adempiuti.\n\n-"@it ;
+    schema:description "Der Umstellungsplan ist vorhanden und wird eingehalten. Die Bewilligung für die schrittweise Umstellung liegt vor und ihre Auflagen sind erfüllt."@de,
+        "Le plan de reconversion est disponible et respecté. L'autorisation de reconversion par étapes a été délivrée et les charges dont elle est assortie sont remplies."@fr,
+        "Il piano di conversione è disponibile ed è rispettato. L'autorizzazione per la conversione graduale è stata rilasciata e i relativi oneri sono adempiuti."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
@@ -264,9 +264,9 @@ inspectionpoint:1ba06c1a-0c66-5684-9a35-1d57ccaa0536 a eCH-0264:InspectionPoint 
     schema:name "Düngung: zugelassene Dünger, Nährstoffmenge und Herkunft"@de,
         "Fumure: engrais autorisés, quantités et provenance"@fr,
         "Concimazione: concimi ammessi, quantità e provenienza"@it ;
-    schema:description "Hofdüngerlieferant erfüllt ÖLN, Kontrolle über Hoduflu\n\nZugelassene Dünger anwendungskonform eingesetzt (Bedarfsnachweis P, K, Ca vorhanden, '), weitere Vorschriften gemäss Anhang 2 der WBF-Bio-Verordnung eingehalten\n\nSchwermetall-Höchstgehalte sind nicht überschritten"@de,
-        "Le fournisseur d'engrais de ferme fournit les PER, contrôle par le biais d'Hoduflu\n\nEngrais admis utilisés conformément à l'usage (preuve du besoin, P, K, Ca disponible, ') ; les autres prescriptions de l'annexe 2 de l'ordonnance du DEFR sur l'agriculture biologique sont respectées\n\nLes teneurs maximales en métaux lourds ne sont pas dépassées"@fr,
-        "Il fornitore di concime aziendale adempie le esigenze PER, controllo attraverso HODUFLU.\n\nImpiego dei concimi autorizzati conforme alle prescrizioni d'applicazione (prova del fabbisogno di P, K, Ca disponibile), altre prescrizioni secondo l'allegato 2 O del DEFR sull'agricoltura biologica.\n\nIl tenore massimo in metalli pesanti non è superato."@it ;
+    schema:description "Zugelassene Dünger werden anwendungskonform eingesetzt: Der Bedarfsnachweis für P, K und Ca ist vorhanden und die weiteren Vorschriften nach Anhang 2 der WBF-Bio-Verordnung sind eingehalten. Ob der Hofdüngerlieferant den ÖLN erfüllt, wird über HODUFLU geprüft. Die Schwermetall-Höchstgehalte sind nicht überschritten."@de,
+        "Les engrais autorisés sont utilisés conformément aux prescriptions d'utilisation: la preuve du besoin en P, K et Ca est disponible et les autres prescriptions de l'annexe 2 de l'ordonnance du DEFR sur l'agriculture biologique sont respectées. Le respect des PER par le fournisseur d'engrais de ferme est vérifié au moyen de HODUFLU. Les teneurs maximales en métaux lourds ne sont pas dépassées."@fr,
+        "I concimi ammessi sono impiegati conformemente alle prescrizioni d'uso: la prova del fabbisogno di P, K e Ca è disponibile e le altre prescrizioni dell'allegato 2 dell'ordinanza del DEFR sull'agricoltura biologica sono rispettate. L'adempimento della PER da parte del fornitore di concimi aziendali è verificato tramite HODUFLU. I tenori massimi di metalli pesanti non sono superati."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
@@ -472,9 +472,9 @@ inspectionpoint:eacfed75-1c2b-563d-bc28-a446ca89095b a eCH-0264:InspectionPoint 
     schema:name "Tierbestand: Verzeichnis, Herkunft und Zukauf"@de,
         "Effectif d'animaux: registre, provenance et achats"@fr,
         "Effettivo di animali: registro, provenienza e acquisti"@it ;
-    schema:description "Tierbestandesverzeichnis oder gleichwertige Aufzeichnung für alle Tiergattungen vorhanden und nachgeführt, insbesondere Register mit Tieren, die nicht in der TVD erfasst sind\n\nWartefristen gemäss Art. 16f Abs. 2 nach Tierzukauf eingehalten"@de,
-        "Disponibilité et mise à jour du registre de l'effectif des animaux ou d'un enregistrement équivalent pour toutes les espèces animales, notamment un registre des animaux qui ne sont pas inscrits dans la BDTA\n\nRespecter les délais d'attente prévus à l'art. 16f, al. 2, après l'achat d'animaux"@fr,
-        "Elenco dell'effettivo di animali o registrazione equivalente per tutte le categorie di animali disponibile e aggiornato, in particolare registro degli animali non registrati sulla BDTA.\n\nRispetto dei termini d'attesa di cui all'art. 16f cpv. 2."@it ;
+    schema:description "Ein Tierbestandesverzeichnis oder eine gleichwertige Aufzeichnung ist für alle Tiergattungen vorhanden und nachgeführt; besonders zu beachten ist das Register der Tiere, die nicht in der TVD erfasst sind. Nach einem Tierzukauf sind die Wartefristen nach Art. 16f Abs. 2 eingehalten."@de,
+        "Un registre des effectifs d'animaux ou un enregistrement équivalent existe pour toutes les espèces animales et est tenu à jour; une attention particulière est portée au registre des animaux qui ne sont pas enregistrés dans la BDTA. Après un achat d'animaux, les délais d'attente selon l'art. 16f, al. 2, sont respectés."@fr,
+        "Un registro degli effettivi di animali o una registrazione equivalente è disponibile per tutte le specie animali ed è aggiornato; va prestata particolare attenzione al registro degli animali non registrati nella BDTA. Dopo un acquisto di animali sono rispettati i termini d'attesa secondo l'art. 16f cpv. 2."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
@@ -504,9 +504,9 @@ inspectionpoint:af0bdf36-d9c9-5097-9025-9d21563c5243 a eCH-0264:InspectionPoint 
     schema:name "Tierarzneimittel: Behandlungsjournal, Einsatz und Wartefristen"@de,
         "Médicaments vétérinaires: journal, emploi, délais d'attente"@fr,
         "Medicamenti veterinari: registro, impiego e termini d'attesa"@it ;
-    schema:description "Behandlungsjournal für alle Tiergattungen vorhanden und korrekt nachgeführt, verdoppelte Wartezeit eingetragen\n\nMedikamente nur mit Indikation eingesetzt\n\nDoppelte Wartefristen bei der Verabreichung von chemisch-synthetischen Arzneimitteln eingehalten (Ausnahme: Trockensteller)\n\nBei mehr als 3 Behandlungen mit Tierarzneimitteln Umstellungszeiträume nach Art 16f durchlaufen"@de,
-        "Journal des traitements disponible et bien tenu pour toutes les espèces d'animaux, indiquer les délais d'attente doublés\n\nLes médicaments ne sont utilisés qu'avec indication\n\nRespecter les délais d'attente doubles en cas d'administration de médicaments chimiques de synthèse (exception : tarisseurs)\n\nDans le cas de plus de 3 traitements à l'aide de médicaments vétérinaires, les périodes de reconversion sont appliquées conformément à l'art. 16f"@fr,
-        "Giornale dei trattamenti per tutte le categorie di animali disponibile e debitamente aggiornato, termine d'attesa raddoppiato indicato.\n\nUtilizzo esclusivo di medicamenti con indicazione.\n\nRispetto di termini d'attesa raddoppiati in caso di somministrazione di medicamenti ottenuti per sintesi chimica (eccezione: prodotti antimastitici per trattamento in asciutta).\n\nIn caso di più di 3 trattamenti con medicamenti veterinari si applicano i periodi di conversione di cui all'art. 16f."@it ;
+    schema:description "Das Behandlungsjournal ist für alle Tiergattungen vorhanden und korrekt nachgeführt; die verdoppelte Wartezeit ist darin eingetragen. Medikamente werden nur mit Indikation eingesetzt. Nach der Verabreichung chemisch-synthetischer Arzneimittel sind die doppelten Wartefristen eingehalten; ausgenommen sind Trockensteller. Tiere mit mehr als drei Behandlungen mit Tierarzneimitteln haben die Umstellungszeiträume nach Art. 16f durchlaufen."@de,
+        "Le journal des traitements existe pour toutes les espèces animales et est tenu correctement à jour; le délai d'attente doublé y est inscrit. Les médicaments ne sont utilisés que sur indication. Après l'administration de médicaments chimiques de synthèse, les délais d'attente doublés sont respectés; les produits de tarissement font exception. Les animaux ayant reçu plus de trois traitements avec des médicaments vétérinaires ont accompli les périodes de reconversion selon l'art. 16f."@fr,
+        "Il registro dei trattamenti è disponibile per tutte le specie animali ed è aggiornato correttamente; il termine d'attesa raddoppiato vi è iscritto. I medicamenti sono impiegati soltanto su indicazione. Dopo la somministrazione di medicamenti chimici di sintesi sono rispettati i termini d'attesa raddoppiati; fanno eccezione i prodotti per la messa in asciutta. Gli animali sottoposti a più di tre trattamenti con medicamenti veterinari hanno compiuto i periodi di conversione secondo l'art. 16f."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
@@ -544,9 +544,9 @@ inspectionpoint:3b67dfd9-1cf8-5305-9ff2-5d485ed8e291 a eCH-0264:InspectionPoint 
     schema:name "Eingriffe am Tier, Anbindehaltung und Einzelboxen"@de,
         "Interventions sur l'animal, détention à l'attache, box"@fr,
         "Interventi sull'animale, stabulazione fissa e box individuali"@it ;
-    schema:description "Nur erlaubte zootechnischen Massnahmen gemäss Art. 16e Bio-Verordnung ausgeführt\n\nTiere sind nicht angebunden (Ausnahmen: Rindvieh)\n\nKälber, Lämmer und Ziegen nur bis zum Alter von 1 Woche in Einzelboxen gehalten"@de,
-        "Seules des mesures zootechniques admises selon l'art. 16e de l'ordonnance sur l'agriculture biologique ont été mises en œuvre\n\nLes animaux ne sont pas attachés (exceptions : bovins)\n\nVeaux, agneaux et chevreaux gardés jusqu'à l'âge de 1 semaine dans un box individuel"@fr,
-        "Applicazione esclusiva di provvedimenti zootecnici ammessi secondo l'art. 16e O sull'agricoltura biologica.\n\nAnimali non tenuti in stabulazione fissa (eccezione: bovini).\n\nVitelli, agnelli e caprini in box individuali soltanto fino a 1 settimana d'età."@it ;
+    schema:description "Es werden nur die nach Art. 16e der Bio-Verordnung erlaubten zootechnischen Massnahmen ausgeführt. Die Tiere sind nicht angebunden; Ausnahmen bestehen beim Rindvieh. Kälber, Lämmer und Gitzi werden nur bis zum Alter von einer Woche in Einzelboxen gehalten."@de,
+        "Seules les mesures zootechniques autorisées selon l'art. 16e de l'ordonnance sur l'agriculture biologique sont pratiquées. Les animaux ne sont pas attachés; des exceptions existent pour les bovins. Les veaux, les agneaux et les cabris ne sont détenus en box individuels que jusqu'à l'âge d'une semaine."@fr,
+        "Sono eseguite solo le misure zootecniche ammesse secondo l'art. 16e dell'ordinanza sull'agricoltura biologica. Gli animali non sono legati; sono previste eccezioni per i bovini. Vitelli, agnelli e capretti sono tenuti in box individuali solo fino all'età di una settimana."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
@@ -594,9 +594,9 @@ inspectionpoint:ffb76916-1a82-5216-89d1-a29c9723970e a eCH-0264:InspectionPoint 
     schema:name "Fortpflanzung: Embryotransfer und Hormoneinsatz"@de,
         "Reproduction: transfert d'embryons et utilisation d'hormones"@fr,
         "Riproduzione: trapianto di embrioni e impiego di ormoni"@it ;
-    schema:description "Auf dem Betrieb wurde kein Embryotransfer angewendet\n\nKeine Tiere aus Embryotransfer zugekauft"@de,
-        "L'exploitant n'a pas eu recours au transfert d'embryons dans son exploitation\n\nAucun animal issu d'un transfert d'embryon n'a été acheté"@fr,
-        "Nessun trasferimento di embrioni in azienda.\n\nNessun acquisto di animali ottenuti da trasferimento di embrioni."@it ;
+    schema:description "Auf dem Betrieb wurde kein Embryotransfer angewendet, und es wurden keine Tiere zugekauft, die aus Embryotransfer stammen."@de,
+        "Aucun transfert d'embryons n'a été pratiqué dans l'exploitation et aucun animal issu d'un transfert d'embryons n'a été acheté."@fr,
+        "Nell'azienda non è stato praticato alcun trapianto di embrioni e non sono stati acquistati animali provenienti da trapianto di embrioni."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
@@ -625,9 +625,9 @@ inspectionpoint:6c116cec-06ad-5d3d-b6ee-29bf00078cd9 a eCH-0264:InspectionPoint 
     schema:name "Futtermittel: Zulassung, Lagerung und GVO-Freiheit"@de,
         "Aliments pour animaux: admission, stockage et absence d'OGM"@fr,
         "Alimenti per animali: ammissione, stoccaggio e assenza di OGM"@it ;
-    schema:description "Nur Futtermittel, Ausgangsprodukt, Einzelkomponenten, Zusatzstoff, Mineralstoff oder Siliermittel eingesetzt, die den Anforderungen der BioV-WBF, Anhang 7, entsprechen\n\nNur Futtermittel, Ausgangsprodukt, Einzelkomponenten, Zusatzstoff, Mineralstoff oder Siliermittel gelagert, die den Anforderungen der BioV-WBF, Anhang 7, entsprechen\n\nGVO-Verunreinigungen unter dem Grenzwert (0,9%), Nachweis der GVO-Freiheit liegt vor"@de,
-        "Utiliser uniquement des aliments pour animaux, des matières premières, des composants simples, des additifs, des minéraux ou des agents d'ensilage qui satisfont aux exigences de l'O bio DEFR, annexe 7\n\nStocker uniquement des aliments pour animaux, des matières premières, des composants simples, des additifs, des minéraux ou des agents d'ensilage qui satisfont aux exigences de l'O bio DEFR, annexe 7\n\nLes impuretés OGM se situent en dessous de la valeur seuil (0,9 %) ou l'absence d'OGM est démontrée"@fr,
-        "Impiego esclusivo di alimenti per animali, materie prime, componenti, additivi, minerali e coadiuvanti per l'insilamento conformi alle esigenze di cui all'allegato 7 O del DEFR sull'agricoltura biologica.\n\nImmagazzinamento esclusivo di alimenti per animali, materie prime, componenti, additivi, minerali e coadiuvanti per l'insilamento conformi alle esigenze di cui all'allegato 7 O del DEFR sull'agricoltura biologica.\n\nTracce di OGM inferiori al valore limite (0.9%) o assenza di OGM comprovata."@it ;
+    schema:description "Eingesetzt und gelagert werden nur Futtermittel, Ausgangsprodukte, Einzelkomponenten, Zusatzstoffe, Mineralstoffe und Siliermittel, die den Anforderungen von Anhang 7 der WBF-Bio-Verordnung entsprechen. GVO-Verunreinigungen liegen unter dem Grenzwert von 0,9 Prozent, und der Nachweis der GVO-Freiheit liegt vor."@de,
+        "Seuls sont utilisés et entreposés des aliments pour animaux, des matières premières, des composants individuels, des additifs, des substances minérales et des agents d'ensilage conformes aux exigences de l'annexe 7 de l'ordonnance du DEFR sur l'agriculture biologique. Les contaminations par des OGM sont inférieures à la valeur limite de 0,9 % et la preuve de l'absence d'OGM est disponible."@fr,
+        "Sono impiegati e immagazzinati solo alimenti per animali, materie prime, singoli componenti, additivi, sostanze minerali e coadiuvanti per l'insilamento conformi alle esigenze dell'allegato 7 dell'ordinanza del DEFR sull'agricoltura biologica. Le contaminazioni da OGM sono inferiori al valore limite dello 0,9 per cento ed è disponibile la prova dell'assenza di OGM."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
@@ -657,9 +657,9 @@ inspectionpoint:fa102030-274d-5667-bd50-2cf208eb6578 a eCH-0264:InspectionPoint 
     schema:name "Fütterung: Bio-Anteil, Umstellungsfutter, Raufutter und Milch"@de,
         "Alimentation: part bio, fourrage grossier et lait"@fr,
         "Foraggiamento: quota bio, conversione, foraggio grezzo e latte"@it ;
-    schema:description "Max. Futteranteil aus nicht biol. Anbau eingehalten: 0% Wiederkäuer, Eiweissfuttermittel für Schweine und Geflügel gemäss WBF Bio-V; 10% FM für Pensionspferde; 10% nicht biologische Weiden; oder Bewilligung vorhanden, falls höherer Anteil eingesetzt.\n\nAnteil Umstellfutter unter 30% resp. 60% bei betriebseigenem Umstellungsfutter (Umstellbetriebe 100% möglich)\n\nMinimale Fütterungsdauer mit unveränderter Milch, vorzugsweise Muttermilch, eingehalten: Rinder und Tiere der Pferdegattung 3 Monate, Schafe und Ziegen 35 Tage, Schweine 40 Tage. Milch erfüllt Anforderungen der WBF Bio-V (keine gehärteten Fette)"@de,
-        "Part maximale d'aliments ne provenant pas de culture bio respectée : 0% pour les ruminants, aliments protéiques pour les porcs et la volaille conforme à l'O bio DEFR; 10% d'aliments pour les chevaux mis en pension; 10% de pâturages non biologiques ; une part plus importante peut être utilisée sur autorisation.\n\nPart d'aliments pour animaux issus de la reconversion inférieure à 30 % ou à 60 % s'il s'agit d'aliments de reconversion produits dans l'exploitation-même (exploitation de reconversion 100 % possible)\n\nPériode minimale d'alimentation avec du lait non modifié, de préférence du lait maternel, respectée : bovins et équidés 3 mois, moutons et chèvres 35 jours, porcs 40 jours. Le lait satisfait aux exigences de l'O bio DEFR (pas de solidification des graisses)"@fr,
-        "Quota massima di alimenti per animali provenienti da coltivazione non biologica rispettata: 0% alimenti per ruminanti, alimenti proteici per suini e pollame giusta l'O del DEFR sull'agricoltura biologica; 10% alimenti per equini in pensione; 10% alimenti provenienti da pascoli non biologici; oppure autorizzazione se si ricorre a quota superiore.\n\nQuota di alimenti provenienti da un'azienda in conversione inferiore a 30% o 60% in caso di foraggio proprio dell'azienda (azienda in conversione al 100%).\n\nDurata di foraggiamento minima con latte non alterato, di preferenza materno, rispettata: bovini ed equini 3 mesi, ovini e caprini 35 giorni, suini 40 giorni. Il latte adempie le esigenze dell'O del DEFR sull'agricoltura biologica (nessun grasso indurito)."@it ;
+    schema:description "Der Höchstanteil an Futter aus nicht biologischem Anbau ist eingehalten: 0 Prozent bei Wiederkäuern, Eiweissfuttermittel für Schweine und Geflügel gemäss WBF-Bio-Verordnung, 10 Prozent der Futtermittel bei Pensionspferden, 10 Prozent nicht biologische Weiden; für einen höheren Anteil liegt eine Bewilligung vor. Umstellungsfutter macht weniger als 30 Prozent aus, betriebseigenes bis 60 Prozent; auf Umstellungsbetrieben sind 100 Prozent möglich. Jungtiere erhalten unveränderte Milch, vorzugsweise Muttermilch: Rinder und Tiere der Pferdegattung 3 Monate, Schafe und Ziegen 35 Tage, Schweine 40 Tage. Die Milch erfüllt die Anforderungen der WBF-Bio-Verordnung (keine gehärteten Fette)."@de,
+        "La part maximale d'aliments ne provenant pas de la culture biologique est respectée: 0 % pour les ruminants, aliments protéiques pour porcs et volaille selon l'ordonnance du DEFR sur l'agriculture biologique, 10 % des aliments pour les chevaux en pension, 10 % de pâturages non biologiques; pour une part plus élevée, une autorisation est disponible. Les fourrages de reconversion représentent moins de 30 %, ceux de la propre exploitation jusqu'à 60 %; dans les exploitations en reconversion, 100 % sont possibles. Les jeunes animaux reçoivent du lait non modifié, de préférence du lait maternel: bovins et équidés 3 mois, ovins et caprins 35 jours, porcs 40 jours. Le lait satisfait aux exigences de l'ordonnance du DEFR sur l'agriculture biologique (pas de graisses hydrogénées)."@fr,
+        "La quota massima di alimenti non provenienti dalla coltivazione biologica è rispettata: 0 % per i ruminanti, alimenti proteici per suini e pollame secondo l'ordinanza del DEFR sull'agricoltura biologica, 10 % degli alimenti per i cavalli a pensione, 10 % di pascoli non biologici; per una quota superiore è disponibile un'autorizzazione. I foraggi di conversione costituiscono meno del 30 %, quelli della propria azienda fino al 60 %; nelle aziende in conversione è possibile il 100 %. Gli animali giovani ricevono latte non modificato, preferibilmente latte materno: bovini ed equini 3 mesi, ovini e caprini 35 giorni, suini 40 giorni. Il latte soddisfa le esigenze dell'ordinanza del DEFR sull'agricoltura biologica (nessun grasso idrogenato)."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
@@ -736,9 +736,9 @@ inspectionpoint:e961d3d1-28e8-51a5-bc24-115caf437a30 a eCH-0264:InspectionPoint 
         condition:4e0d6844-faf8-5fcc-bf27-6422f02c7c8f ,
         condition:7b5bf2e6-361e-5532-bb4b-aed72bfc21c8 ,
         condition:c1ad1c33-c242-5fac-8e8c-26343370a1b4 ;
-    schema:description "Schweine erhalten frisches, getrocknetes oder siliertes Raufutter\n\nAnforderungen an die Gesamtfläche (Stall und Laufhof) gemäss Anhang 6 WBF Bio-V werden erfüllt."@de,
-        "Les porcs reçoivent du fourrage grossier frais, séché ou du fourrage ensilé\n\nLes exigences de l'annexe 6 de l'O bio DEFR concernant la surface totale (porcherie et aire d'exercice) sont remplies"@fr,
-        "Foraggiamento dei suini con foraggio grezzo fresco, essiccato o insilato\n\nLe esigenze poste alla superficie totale (stalla e area d'uscita) secondo l'allegato 6 O del DEFR sull'agricoltura biologica sono adempiute."@it .
+    schema:description "Zu prüfen ist, ob die Schweine frisches, getrocknetes oder siliertes Raufutter erhalten und ob die Gesamtfläche aus Stall und Laufhof die Anforderungen nach Anhang 6 der WBF-Bio-Verordnung erfüllt."@de,
+        "Il faut vérifier que les porcs reçoivent du fourrage grossier frais, séché ou ensilé et que la surface totale (porcherie et aire d'exercice) satisfait aux exigences de l'annexe 6 de l'ordonnance du DEFR sur l'agriculture biologique."@fr,
+        "Occorre verificare che i suini ricevano foraggio grezzo fresco, essiccato o insilato e che la superficie totale (porcile e corte) soddisfi le esigenze dell'allegato 6 dell'ordinanza del DEFR sull'agricoltura biologica."@it .
 
 inspectionpoint:0f7dd467-0eba-5906-a7ac-d09338540d19 a eCH-0264:InspectionPoint ;
     schema:name "Gattungsspezifische Anforderungen an Geflügel erfüllt"@de,
@@ -768,9 +768,9 @@ inspectionpoint:63a4833e-b9d2-5b75-8958-fc22e5d1c98a a eCH-0264:InspectionPoint 
     schema:name "Geflügel: Stallbelegung und Weidefläche"@de,
         "Volaille: occupation du poulailler et surface de pâturage"@fr,
         "Pollame: occupazione del pollaio e superficie di pascolo"@it ;
-    schema:description "Maximale Stallbelegung ist eingehalten.\n\nDie minimal geforderte Weidefläche ist vorhanden."@de,
-        "Le taux d'occupation maximal du poulailler est respecté.\n\nLa surface de pâturage minimale est disponible."@fr,
-        "Densità d'occupazione massima è rispettata.\n\nLa superficie pascolativa minima è disponibile."@it ;
+    schema:description "Zu prüfen ist, ob die maximale Stallbelegung eingehalten ist und ob die minimal geforderte Weidefläche vorhanden ist."@de,
+        "Il faut vérifier que l'occupation maximale du poulailler est respectée et que la surface de pâturage minimale exigée est disponible."@fr,
+        "Va verificato che l'occupazione massima del pollaio sia rispettata e che la superficie di pascolo minima richiesta sia disponibile."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
