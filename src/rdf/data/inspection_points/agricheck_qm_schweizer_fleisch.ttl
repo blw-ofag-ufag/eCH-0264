@@ -42,6 +42,24 @@ checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d a eCH-0264:Checklist ;
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
         schema:value "634C54B0492F9F2037ED5BD76082F73B"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "76E3786027DD14B2641C472FB0AF3119" ;
+        schema:name "2.3"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "7F481CD6C33621DC25A213C3A581E0D4" ;
+        schema:name "2.2"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "9D64E2937F2AD51B130DF0CD08583E35" ;
+        schema:name "11"
     ] ;
     schema:position 1 ;
     schema:isPartOf checklist:7b322e0d-3b56-5f16-b82e-cccbb17a77ac .
@@ -65,223 +83,182 @@ inspectionpoint:10514a3c-98dc-51d2-968f-d8c6c75c0ef4 a eCH-0264:InspectionPoint 
     eCH-0264:checks condition:f8fcdae1-04a3-502e-9b59-1198b70149ba ,
         condition:44e33988-b709-5d99-baf0-4e50ee260b0c .
 
-inspectionpoint:00585f4f-2cc0-51a5-bdbd-019a81f1a1cb a eCH-0264:InspectionPoint ;
-    schema:name "Primärkontrolle"@de,
-        "Contrôle primaire"@fr ;
-    schema:description "Primärkontrolle: Kontrollbericht kann vorgelegt werden UND ist nicht älter als 4 Jahre"@de,
-        "Contrôle primaire: Un rapport de contrôle peut être présenté ET ne datant pas de plus de 4 ans"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "2.2"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "7F481CD6C33621DC25A213C3A581E0D4"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d .
-
-inspectionpoint:0d88adcc-648b-5396-88f1-15961ab8c7fd a eCH-0264:InspectionPoint ;
-    schema:name "Keine Kontrolle mit TS-Mängel in vergangenen 12 Mte."@de,
-        "Aucun défaut dans l'élevage n'a été constaté lors d'autres inspections de l'exploitation au cours des douze derniers mois"@fr ;
-    schema:description "Der Betriebsleiter bestätigt, dass in den vergangenen 12 Monaten bei anderen Betriebskontrollen keine Mängel bei der Tierhaltung festgestellt wurden"@de ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "2.3"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "76E3786027DD14B2641C472FB0AF3119"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d .
-
 inspectionpoint:147dbcbf-b3a9-52d2-b9e3-0f97bc4d40bb a eCH-0264:InspectionPoint ;
-    schema:name "Kennzeichnung"@de,
-        "Marquage"@fr ;
-    schema:description "Korrekte Kennzeichnung der Tiere"@de,
-        "Marquage correct des animaux"@fr ;
+    schema:name "Tierkennzeichnung und Tierverkehr (gesetzliche Anforderungen)"@de,
+        "Identification et trafic des animaux (exigences légales)"@fr,
+        "Identificazione e traffico di animali (requisiti legali)"@it ;
+    schema:description "Dieser Punkt bündelt die gesetzlichen Anforderungen an Tierkennzeichnung und Tierverkehr. Zu prüfen ist, ob die Tiere korrekt gekennzeichnet sind und die Tierverkehrsdaten korrekt und termingerecht gemeldet werden."@de,
+        "Ce point regroupe les exigences légales concernant l'identification des animaux et le trafic des animaux. Il faut vérifier si les animaux sont correctement identifiés et si les données sur le trafic des animaux sont notifiées correctement et dans les délais."@fr ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "3.1"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "85BDFAB0761F2964198B3296F7386E11" ;
+        schema:name "3.1"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "85BDFAB0761F2964198B3296F7386E11"
+        schema:value "ACC114E7B9EC917AA910F07DBFD52855" ;
+        schema:name "3.2"
     ] ;
     schema:position 4 ;
     schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
     eCH-0264:checks condition:7df64e6c-7bd3-579b-ac2b-eba89b7be317 ,
         condition:c1ecfb86-acc1-5c77-8d21-e9c8d9578a43 ,
         condition:e2251f34-01de-5ec2-81b0-8445f679ee10 ,
-        condition:f11467b1-24ec-576c-9a00-5c5c6d88edc5 .
-
-inspectionpoint:233e60fd-3a60-5929-ac45-9b83eb432e52 a eCH-0264:InspectionPoint ;
-    schema:name "Tierverkehrsdaten"@de,
-        "Données sur le trafic des animaux"@fr ;
-    schema:description "Korrekte, termingerechte Meldung der Tierverkehrsdaten"@de ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "3.2"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "ACC114E7B9EC917AA910F07DBFD52855"
-    ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
-    eCH-0264:checks condition:4812d34b-6d96-59c6-95a8-935501246dce ,
-        condition:dccc37ab-f188-55e6-9c70-ef74f5541cc9 ,
+        condition:f11467b1-24ec-576c-9a00-5c5c6d88edc5 ,
+        condition:1965b787-51af-5619-8edc-7256ab108a6b ,
         condition:43ab11c7-676a-58f1-aa18-4464bfc74015 ,
-        condition:1965b787-51af-5619-8edc-7256ab108a6b .
+        condition:4812d34b-6d96-59c6-95a8-935501246dce ,
+        condition:dccc37ab-f188-55e6-9c70-ef74f5541cc9 .
 
 inspectionpoint:dc9471d0-1909-56e1-afce-5d26ffa340bf a eCH-0264:InspectionPoint ;
-    schema:name "Medizinalfutter"@de,
-        "Aliments médicamenteux"@fr ;
-    schema:description "Kennzeichnung und Lagerung von Medizinalfutter"@de,
-        "Marquage et stockage séparés des aliments médicamenteux"@fr ;
+    schema:name "Medizinalfutter und nicht erlaubte Tierarzneimittel"@de,
+        "Aliments médicamenteux et médicaments vétérinaires non admis"@fr,
+        "Alimenti medicamentosi e medicamenti veterinari non ammessi"@it ;
+    schema:description "Medizinalfutter ist korrekt gekennzeichnet und gelagert. Präparate mit Pregnant Mare Serum Gonadotropin (PMSG) werden nicht eingesetzt."@de,
+        "Les aliments médicamenteux sont correctement étiquetés et entreposés. Aucune préparation contenant de la Pregnant Mare Serum Gonadotropin (PMSG) n'est utilisée."@fr ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "4.2"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "342FC91CE5001DC5A9608B20EB0B111B" ;
+        schema:name "4.2"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "342FC91CE5001DC5A9608B20EB0B111B"
+        schema:value "C73795144E46C006B3AFD0132EA7C66E" ;
+        schema:name "4.7"
     ] ;
     schema:position 6 ;
     schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
     eCH-0264:checks condition:0c4844af-cb26-52e1-a443-60c8a076c49d ,
-        condition:68498f49-8d4c-5f60-bc11-8c0d60f00694 .
+        condition:68498f49-8d4c-5f60-bc11-8c0d60f00694 ,
+        condition:6c2fa342-84c8-55b9-a28c-4907458f254c .
 
 inspectionpoint:6cfb173d-3912-5580-ad41-674f50436b9f a eCH-0264:InspectionPoint ;
-    schema:name "TAMV"@de,
-        "Convention vétérinaire"@fr ;
-    schema:description "Tierarzneimittelvereinbarung vorhanden und unterschrieben, sofern Medikamente auf Vorrat"@de,
-        "Si des médicaments sont stockés sur l’exploitation, une convention vétérinaire signée est disponible et respectée"@fr ;
+    schema:name "Tierarzneimittel (gesetzliche Anforderungen)"@de,
+        "Médicaments vétérinaires (exigences légales)"@fr,
+        "Medicamenti veterinari (requisiti legali)"@it ;
+    schema:description "Dieser Punkt bündelt gesetzliche Anforderungen an den Umgang mit Tierarzneimitteln. Werden Medikamente auf Vorrat bezogen, ist eine unterschriebene Tierarzneimittelvereinbarung vorhanden. Sind betriebseigene Anlagen zur Verfütterung von Arzneimitteln vorhanden, wurde eine Vereinbarung mit einer fachtechnisch verantwortlichen Person abgeschlossen und kann vorgelegt werden. Die Inventarliste für Tierarzneimittel liegt vor."@de,
+        "Ce point regroupe des exigences légales concernant l'utilisation des médicaments vétérinaires. Si des médicaments sont remis à titre de stocks, une convention sur les médicaments vétérinaires signée est disponible. Si l'exploitation dispose de ses propres installations pour l'administration de médicaments avec les aliments, une convention a été conclue avec un responsable technique et peut être présentée. La liste d'inventaire des médicaments vétérinaires est disponible."@fr ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "4.3"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "1F5A46253248D0BD477DFBD8A3DB9CC3" ;
+        schema:name "4.3"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "1F5A46253248D0BD477DFBD8A3DB9CC3"
+        schema:value "24BB1E7A424AB44B68B434AFCC6C44B2" ;
+        schema:name "9.4"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "D316D2E080F299A497AF7CB9F0E859D9" ;
+        schema:name "9.3"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "DF4E68FAF998D321AB6BA0C64AD27561" ;
+        schema:name "4.4"
     ] ;
     schema:position 7 ;
     schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
     eCH-0264:checks condition:1015120c-9887-5a0e-979f-ef8f392ae732 ,
         condition:7f2af540-7cf3-579c-b7eb-42ab69e74044 ,
-        condition:8c7952ea-fc63-5ed8-9555-c94c7906d5a3 .
-
-inspectionpoint:943433af-a759-5a58-a0b3-f6e7830f25a1 a eCH-0264:InspectionPoint ;
-    schema:name "Verfütterung Arzneimittel"@de,
-        "Affouragement avec adjonction de médicaments"@fr ;
-    schema:description "Falls betriebseigene Anlagen zur Verfütterung von Arzneimitteln vorhanden sind, wurde eine Vereinbarung mit einer fachtechnisch verantwortlichen Person abgeschlossen und die Vereinbarung kann vorgelegt werden"@de,
-        "En cas d’affouragement automatique avec adjonc- tion de médicaments, une convention signée avec un technicien responsable est disponible"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "4.4"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "DF4E68FAF998D321AB6BA0C64AD27561"
-    ] ;
-    schema:position 8 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
-    eCH-0264:checks condition:a108077f-6f8d-5426-a464-1b1cf319319b ,
-        condition:4790041d-e5ae-52fd-bcbb-b089b92f9ace .
-
-inspectionpoint:81b219e5-4b60-5493-be6e-049813f96122 a eCH-0264:InspectionPoint ;
-    schema:name "Nicht erlaubte Tierarzneimittel"@de,
-        "Médicaments vétérinaires non autorisés"@fr ;
-    schema:description "Kein Einsatz von Pregnant Mare Serum Gonadotropin (PMSG)"@de,
-        "Pas d'utilisation de Pregnant Mare Serum Gonadotropin (PMSG)"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "4.7"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "C73795144E46C006B3AFD0132EA7C66E"
-    ] ;
-    schema:position 9 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
-    eCH-0264:checks condition:6c2fa342-84c8-55b9-a28c-4907458f254c .
+        condition:8c7952ea-fc63-5ed8-9555-c94c7906d5a3 ,
+        condition:04ee52f3-4999-5da4-ae94-980fe24fde44 ,
+        condition:29c933de-9626-56d8-af4b-e41ef788777d ,
+        condition:4790041d-e5ae-52fd-bcbb-b089b92f9ace ,
+        condition:54bea9e1-0edf-5fbd-b4c8-3604ba1ca9f7 ,
+        condition:663518f7-5469-53bd-8927-b02da3518a4d ,
+        condition:828020d0-6148-58dc-a45d-a8841310e1d4 ,
+        condition:a108077f-6f8d-5426-a464-1b1cf319319b .
 
 inspectionpoint:fbcdde4a-c81f-5089-b891-5d2392a4388b a eCH-0264:InspectionPoint ;
-    schema:name "Sauberkeit und Hygiene"@de,
-        "Propreté et hygiène"@fr ;
-    schema:description "Generelle Sauberkeit und Hygiene in den Stallungen"@de,
-        "Propreté et hygiène générale"@fr ;
+    schema:name "Hygiene und Futtermittel (gesetzliche Anforderungen)"@de,
+        "Hygiène et aliments pour animaux (exigences légales)"@fr,
+        "Igiene e alimenti per animali (requisiti legali)"@it ;
+    schema:description "Dieser Punkt bündelt gesetzliche Anforderungen an Hygiene und Futtermittel. Zu prüfen sind die generelle Sauberkeit und Hygiene in den Stallungen und ob die Futtermittel keine deklarationspflichtigen Anteile an GVO enthalten."@de,
+        "Ce point regroupe des exigences légales concernant l'hygiène et les aliments pour animaux. Il faut vérifier la propreté et l'hygiène générales dans les étables et l'absence, dans les aliments pour animaux, de parts d'OGM soumises à déclaration."@fr ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "5.1"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "3047C2C7513613C7D075106C16BAC143" ;
+        schema:name "5.1"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "3047C2C7513613C7D075106C16BAC143"
+        schema:value "9DDDEAD1C096290478DEFC7585AF3100" ;
+        schema:name "6.2"
     ] ;
     schema:position 10 ;
     schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
-    eCH-0264:checks condition:fffc60d3-81bb-53bb-b847-1483a92ab88b .
+    eCH-0264:checks condition:fffc60d3-81bb-53bb-b847-1483a92ab88b ,
+        condition:ffb1bfe7-776c-5404-881c-a9d879c90793 .
 
 inspectionpoint:04907810-7e15-5957-b180-9b1bab2b4bd8 a eCH-0264:InspectionPoint ;
-    schema:name "Futtermittelbuch"@de,
-        "Livre des aliments"@fr ;
-    schema:description "Futtermittel gemäss Futtermittelbuch"@de,
-        "Aliments conformes au livre des aliments pour animaux"@fr ;
+    schema:name "Futtermittelzulassung, Selbstmischer und Fischmehl"@de,
+        "Aliments autorisés, mélanges à la ferme et farine de poisson"@fr,
+        "Alimenti autorizzati, miscele aziendali e farina di pesce"@it ;
+    schema:description "Es werden nur Futtermittel gemäss Futtermittelbuch eingesetzt. Selbstmischer haben ihre Meldepflicht erfüllt. Betriebe, die Fischmehl verfüttern (betrifft nur Schweine), haben dies schriftlich an Agroscope gemeldet."@de,
+        "Seuls des aliments pour animaux conformes au Livre des aliments pour animaux sont utilisés. Les exploitations fabriquant leurs propres mélanges ont rempli leur obligation d'annonce. Les exploitations qui affouragent de la farine de poisson (concerne uniquement les porcs) l'ont annoncé par écrit à Agroscope."@fr ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "6.1"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "76F44E47AC9F8B76D70EC43108679715" ;
+        schema:name "6.1"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "76F44E47AC9F8B76D70EC43108679715"
+        schema:value "1AAF252BBB03F000A08F09BD13F25F88" ;
+        schema:name "6.5"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "5AA5702EEAFA71000FC0349AF84E4BBC" ;
+        schema:name "6.6"
     ] ;
     schema:position 11 ;
     schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
     eCH-0264:checks condition:bc1201b6-2738-5070-bb9d-6eda5cae980c ,
-        condition:38ccd3e2-968d-523f-923a-4d698c6086e6 .
-
-inspectionpoint:5e2ac960-4102-5c1d-a211-5b4cd73fa4cc a eCH-0264:InspectionPoint ;
-    schema:name "GVO"@de,
-        "OGM"@fr ;
-    schema:description "Futtermittel ohne deklarationspflichtige Anteile an GVO"@de,
-        "Aliments sans OGM (étiquettes, bulletins de livraison)"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "6.2"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "9DDDEAD1C096290478DEFC7585AF3100"
-    ] ;
-    schema:position 12 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
-    eCH-0264:checks condition:ffb1bfe7-776c-5404-881c-a9d879c90793 .
+        condition:38ccd3e2-968d-523f-923a-4d698c6086e6 ,
+        condition:41fa58bf-f9dc-5e44-abd6-44d14703e5ac ,
+        condition:9780504b-8318-5ec4-9751-323a7aed0bd4 ,
+        condition:af5064fb-e337-5cdd-8c2b-210544111bb9 ,
+        condition:e03e2afe-d29e-5df7-b7cc-5c3f13c7a487 ,
+        condition:fbadbd40-6b23-54c3-99cf-667ba1f354d9 .
 
 inspectionpoint:32c778cc-9d6f-578c-841c-b7a975cdcb53 a eCH-0264:InspectionPoint ;
-    schema:name "Futterkomponenten sind QM-SF-konform"@de,
-        "Composants d'aliments conformes"@fr ;
-    schema:description "Composants d’alimentation sont conformes aux normes de AQ-Viande Suisse"@fr ;
+    schema:name "Futterkomponenten: Herkunft und QM-Konformität"@de,
+        "Composants d'aliments: provenance et conformité AQ"@fr,
+        "Componenti dei mangimi: provenienza e conformità AQ"@it ;
+    schema:description "Palmöl und Palmfett werden in der Fütterung nicht eingesetzt. Zu prüfen ist zudem der Einkauf der Futter-Rohkomponenten."@de,
+        "Ni huile de palme ni graisse de palme ne sont utilisées dans l'alimentation des animaux. Il faut en outre vérifier l'achat des composants bruts des aliments pour animaux."@fr ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "6.3"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "DE0E2C49934FBEF87855F14CEC16596D" ;
+        schema:name "6.3"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "DE0E2C49934FBEF87855F14CEC16596D"
+        schema:value "5592F6E8A9A2335AC7388491BDAA5333" ;
+        schema:name "6.3"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "C0686D6752CC01DFAC3FD8EFD41B57B9" ;
+        schema:name "6.4"
     ] ;
     schema:position 13 ;
     schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
@@ -289,260 +266,114 @@ inspectionpoint:32c778cc-9d6f-578c-841c-b7a975cdcb53 a eCH-0264:InspectionPoint 
         condition:3a3aee64-74e7-58e7-8145-69fe0b27b4a5 ,
         condition:06e0b3f0-38ce-5f35-8613-db5f36fcee2b ,
         condition:ffb1bfe7-776c-5404-881c-a9d879c90793 ,
-        condition:b39dd50d-8231-5b9c-94a0-5b23c545ba42 .
-
-inspectionpoint:c56ad3f5-90e2-5272-8219-443d1e63a530 a eCH-0264:InspectionPoint ;
-    schema:name "Palmöl"@de,
-        "Huile de palme"@fr ;
-    schema:description "Kein Einsatz von Palmöl/Palmfett in Fütterung"@de,
-        "Pas d'utilisation d'huile/graisse de palme dans l'alimentation"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "6.3"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "5592F6E8A9A2335AC7388491BDAA5333"
-    ] ;
-    schema:position 14 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
-    eCH-0264:checks condition:b39dd50d-8231-5b9c-94a0-5b23c545ba42 .
-
-inspectionpoint:a1564d8d-9733-5407-ab2b-c5b2bf46ca95 a eCH-0264:InspectionPoint ;
-    schema:name "Futter-Rohkomponenten"@de,
-        "Composants alimentaires bruts"@fr ;
-    schema:description "Einkauf von Futter-Rohkomponenten"@de,
-        "Achat de composants alimentaires bruts"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "6.4"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "C0686D6752CC01DFAC3FD8EFD41B57B9"
-    ] ;
-    schema:position 15 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
-    eCH-0264:checks condition:18605f01-5595-535f-99d9-8b223694e40f ,
-        condition:c745b90f-c620-5556-9c96-ad037501db79 ,
-        condition:3a3aee64-74e7-58e7-8145-69fe0b27b4a5 ,
-        condition:06e0b3f0-38ce-5f35-8613-db5f36fcee2b .
-
-inspectionpoint:352a1595-c424-56d1-b070-6d424d8d391e a eCH-0264:InspectionPoint ;
-    schema:name "Meldepflicht Selbstmischer"@de,
-        "Annonce pour les exploitants procédant à leurs propres mélanges"@fr ;
-    schema:description "Meldepflicht Selbstmischer erfüllt"@de ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "6.5"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "1AAF252BBB03F000A08F09BD13F25F88"
-    ] ;
-    schema:position 16 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
-    eCH-0264:checks condition:af5064fb-e337-5cdd-8c2b-210544111bb9 ,
-        condition:9780504b-8318-5ec4-9751-323a7aed0bd4 .
-
-inspectionpoint:2d08453f-c4b5-5b36-80c8-33b4482da0d5 a eCH-0264:InspectionPoint ;
-    schema:name "Fütterung Fischmehl"@de,
-        "Farine de poisson"@fr ;
-    schema:description "Betriebe mit Fütterung von Fischmehl (nur Schweine), schriftl. Meldung an ALP"@de,
-        "Exploitation affourageant de la farine de poisson (uniquement pour les porcs)"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "6.6"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "5AA5702EEAFA71000FC0349AF84E4BBC"
-    ] ;
-    schema:position 17 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
-    eCH-0264:checks condition:e03e2afe-d29e-5df7-b7cc-5c3f13c7a487 ,
-        condition:41fa58bf-f9dc-5e44-abd6-44d14703e5ac ,
-        condition:fbadbd40-6b23-54c3-99cf-667ba1f354d9 .
+        condition:cae636ab-7a53-5016-9868-3f43c9934781 ,
+        condition:92c4ac1f-30f9-5cb1-ab6a-f2c754deef54 .
 
 inspectionpoint:9c13ecfa-9575-5e59-9888-5f5247b0915e a eCH-0264:InspectionPoint ;
-    schema:name "Zulassung Hilfsmittel"@de,
-        "Produits auxiliaires autorisés"@fr ;
-    schema:description "Es werden nur in der Schweiz zugelassene Schädlings-, Desinfektions-, Vorratsschutz- und Siliermittel verwendet"@de,
-        "Seulement des produits antiparasitaires, désinfectants, de protection des stocks et des agents conservateurs d’ensilage autorisés sont utilisés."@fr ;
+    schema:name "Hilfsmittel: Zulassung und Lagerung"@de,
+        "Produits auxiliaires: autorisation et stockage"@fr,
+        "Prodotti ausiliari: autorizzazione e stoccaggio"@it ;
+    schema:description "Es werden nur in der Schweiz zugelassene Schädlingsbekämpfungs-, Desinfektions-, Vorratsschutz- und Siliermittel verwendet. Zu prüfen sind zudem Kennzeichnung und Lagerung der Hilfsmittel."@de,
+        "Seuls des produits de lutte contre les ravageurs, des désinfectants, des produits de protection des stocks et des agents d'ensilage autorisés en Suisse sont utilisés. Il faut en outre vérifier l'étiquetage et l'entreposage de ces produits auxiliaires."@fr ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "7.1"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "7AA4C8D0F7D3B068DCBDCFA9C9E8016B" ;
+        schema:name "7.1"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "7AA4C8D0F7D3B068DCBDCFA9C9E8016B"
+        schema:value "F0EE03EB187FDDC2B85D4904CC88E161" ;
+        schema:name "7.2"
     ] ;
     schema:position 18 ;
     schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
-    eCH-0264:checks condition:d5aded7a-b921-5a8a-ae8e-48868894bba6 .
-
-inspectionpoint:29590eea-1420-58eb-bffc-2ec63bcadeef a eCH-0264:InspectionPoint ;
-    schema:name "Lagerung Hilfsmittel"@de,
-        "Stockage des substances auxiliaires"@fr ;
-    schema:description "Kennzeichnung und Lagerung von Hilfsmitteln"@de,
-        "Marquage et stockage des substances auxiliaires"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "7.2"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "F0EE03EB187FDDC2B85D4904CC88E161"
-    ] ;
-    schema:position 19 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
-    eCH-0264:checks condition:0689ab86-1bb3-5ab2-b7ff-f93a31388cea ,
+    eCH-0264:checks condition:d5aded7a-b921-5a8a-ae8e-48868894bba6 ,
+        condition:0689ab86-1bb3-5ab2-b7ff-f93a31388cea ,
         condition:1bdf0552-5492-51ae-b2dd-389162511405 ,
         condition:a21ba8f3-5347-5f86-a0de-e966bad8d71c .
 
 inspectionpoint:955e4beb-4c96-5b62-930a-9455c9bb073b a eCH-0264:InspectionPoint ;
-    schema:name "Verladeprozess"@de,
-        "Procédure de chargement"@fr ;
-    schema:description "Hygienekonformer sowie ruhiger und schonender Verladeprozess"@de,
-        "Chargement des animaux avec calme et ménage- ment, dans le respect des normes d‘hygiène"@fr ;
+    schema:name "Tiertransport und Verlad (gesetzliche Anforderungen)"@de,
+        "Transport et chargement des animaux (exigences légales)"@fr,
+        "Trasporto e carico degli animali (requisiti legali)"@it ;
+    schema:description "Dieser Punkt bündelt gesetzliche Anforderungen an Tiertransport und Verlad. Der Verlad erfolgt hygienekonform, ruhig und schonend. Ein allfälliges eigenes Transportmittel ist konform."@de,
+        "Ce point regroupe des exigences légales concernant le transport et le chargement des animaux. Le chargement se déroule de manière conforme aux règles d'hygiène, calmement et avec ménagement. Le moyen de transport propre à l'exploitation, s'il y en a un, est conforme."@fr ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "8.1"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "5B99D8B359B9BFEFFFB31E1614D7FE04" ;
+        schema:name "8.1"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "5B99D8B359B9BFEFFFB31E1614D7FE04"
+        schema:value "F830104B509DAEE3B345E6BA64C0A708" ;
+        schema:name "8.2"
     ] ;
     schema:position 20 ;
     schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
     eCH-0264:checks condition:cb0bffa7-17fd-5644-a433-12a5422de7e7 ,
-        condition:e94b3628-0865-5d3f-bcf6-c9b86d6ddf26 .
-
-inspectionpoint:78e6a43b-ecaa-5dda-b3ea-2245903cc9e2 a eCH-0264:InspectionPoint ;
-    schema:name "Eigentransportmittel"@de,
-        "Propres véhicules"@fr ;
-    schema:description "Eigentransportmittel konform (falls vorhanden)"@de,
-        "Propres véhicules de transport conformes (si existant)"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "8.2"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "F830104B509DAEE3B345E6BA64C0A708"
-    ] ;
-    schema:position 21 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
-    eCH-0264:checks condition:1af632e0-35f8-566a-b475-68263460a7ea ,
+        condition:e94b3628-0865-5d3f-bcf6-c9b86d6ddf26 ,
+        condition:1af632e0-35f8-566a-b475-68263460a7ea ,
         condition:d4b499e2-463e-51f1-a4b7-1ed44df21821 .
 
 inspectionpoint:80d32755-8623-5cbc-a8ab-36af0ca0bc58 a eCH-0264:InspectionPoint ;
-    schema:name "Begleitdokument"@de,
-        "Document d'accompagnement"@fr ;
-    schema:description "Begleitdokument für Klauentiere"@de,
-        "Documents d’accompagnement pour animaux à onglons"@fr ;
+    schema:name "Begleitdokumente und Tierverzeichnis"@de,
+        "Documents d'accompagnement et registre des animaux"@fr,
+        "Documenti di accompagnamento e registro degli animali"@it ;
+    schema:description "Zu prüfen ist, ob für Klauentiere die Begleitdokumente vorhanden sind und ob das Tierverzeichnis für Rindvieh, Ziegen und/oder Kaninchen vorhanden und aktuell ist."@de,
+        "Il faut vérifier si les documents d'accompagnement pour les animaux à onglons sont disponibles et si le registre des animaux pour les bovins, les chèvres et/ou les lapins est disponible et à jour."@fr ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "9.1"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "63159007D3857C73592062262A4AB314" ;
+        schema:name "9.1"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "63159007D3857C73592062262A4AB314"
+        schema:value "A17730CF17FF3D6176E60814AC21D79D" ;
+        schema:name "9.2"
     ] ;
     schema:position 22 ;
     schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
     eCH-0264:checks condition:a6fdb8da-7935-5ec3-9f2a-2b04408601ad ,
         condition:0813ba5a-4eec-5b0f-98d5-685079548b4b ,
         condition:8a00fd62-26e5-5c6d-9814-81f7e456bd6d ,
-        condition:3d4ee6de-4e90-5364-83d3-56c0cbc10671 .
-
-inspectionpoint:222d6aae-86ed-5560-bf2a-183e1ad10f04 a eCH-0264:InspectionPoint ;
-    schema:name "Tierverzeichnis"@de,
-        "Registre des animaux"@fr ;
-    schema:description "Tierverzeichnis Rindvieh, Ziegen und /oder Kaninchen aktualisiert und vorhanden"@de,
-        "Registre des animaux existant et à jour"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "9.2"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "A17730CF17FF3D6176E60814AC21D79D"
-    ] ;
-    schema:position 23 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
-    eCH-0264:checks condition:c526d0f8-358c-5a25-a551-a78d8d42f27b ,
+        condition:3d4ee6de-4e90-5364-83d3-56c0cbc10671 ,
         condition:38287675-8160-5019-a092-23664a7e3625 ,
-        condition:e3279e75-aa05-5361-8fee-becc07ba8330 ,
-        condition:a51f6d9a-4b79-5832-947e-20be30dfd26c .
-
-inspectionpoint:c5eeb35a-3ac6-5c4f-b2f2-6bc724061cda a eCH-0264:InspectionPoint ;
-    schema:name "Inventarliste TAM"@de,
-        "Inventaire des médicaments vétérinaires"@fr ;
-    schema:description "Inventarliste für Tierarzneimittel"@de ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "9.3"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "D316D2E080F299A497AF7CB9F0E859D9"
-    ] ;
-    schema:position 24 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
-    eCH-0264:checks condition:828020d0-6148-58dc-a45d-a8841310e1d4 ,
-        condition:29c933de-9626-56d8-af4b-e41ef788777d .
-
-inspectionpoint:8bac768b-57e5-5086-85f5-899916b8fdae a eCH-0264:InspectionPoint ;
-    schema:name "Behandlungsjournal"@de,
-        "Journalt des traitements"@fr ;
-    schema:description "Journal des traitements à jour"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "9.4"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "24BB1E7A424AB44B68B434AFCC6C44B2"
-    ] ;
-    schema:position 25 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
-    eCH-0264:checks condition:54bea9e1-0edf-5fbd-b4c8-3604ba1ca9f7 ,
-        condition:04ee52f3-4999-5da4-ae94-980fe24fde44 ,
-        condition:29c933de-9626-56d8-af4b-e41ef788777d ,
-        condition:663518f7-5469-53bd-8927-b02da3518a4d .
+        condition:a51f6d9a-4b79-5832-947e-20be30dfd26c ,
+        condition:c526d0f8-358c-5a25-a551-a78d8d42f27b ,
+        condition:e3279e75-aa05-5361-8fee-becc07ba8330 .
 
 inspectionpoint:5ff16f73-3462-5561-81d2-102bfe0c85d6 a eCH-0264:InspectionPoint ;
-    schema:name "Besucherjournal"@de,
-        "Journal des visites"@fr ;
-    schema:description "Besucherjournal (nur Schweine)"@de,
-        "Journal des visites (uniquement pour les porcs)"@fr ;
+    schema:name "Schweinestall: Besucherjournal und Besucherhygiene"@de,
+        "Porcherie: journal et hygiène des visiteurs"@fr,
+        "Porcile: registro e igiene dei visitatori"@it ;
+    schema:description "Dieser Punkt betrifft nur Betriebe mit Schweinen. Zu prüfen ist, ob das Besucherjournal geführt wird und die Besucherhygiene gewährleistet ist."@de,
+        "Ce point ne concerne que les exploitations détenant des porcs. Il faut vérifier si le journal des visiteurs est tenu et si l'hygiène des visiteurs est garantie."@fr ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "9.6"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "67D00B339800BC63A453EAE47880B65F" ;
+        schema:name "9.6"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "67D00B339800BC63A453EAE47880B65F"
+        schema:value "6E0A3BF661438AA72FBC3E66A4164C49" ;
+        schema:name "5.2"
     ] ;
     schema:position 26 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
+    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ,
+        checklist:e8c8b444-3e50-5b6c-8b83-2463c419322c ;
     eCH-0264:checks condition:62ef5c49-e9bd-5ae6-b324-1c1ed66f1945 ,
         condition:f3a9321d-84e1-5f82-b415-908eacef85b4 ,
-        condition:02add94a-dfa1-5e2b-a2a0-8448dbfddbe8 .
+        condition:02add94a-dfa1-5e2b-a2a0-8448dbfddbe8 ,
+        condition:2f92a0fa-5d85-5268-a1d4-1343c9df628e ,
+        condition:d1dec9c5-2e4a-5ac2-99b1-b81e2d427877 .
 
 inspectionpoint:865ae350-d3f3-5969-83e0-be594005ffa4 a eCH-0264:InspectionPoint ;
     schema:name "Lieferdokumente Futter/Hilfsmittel"@de,
@@ -565,22 +396,29 @@ inspectionpoint:865ae350-d3f3-5969-83e0-be594005ffa4 a eCH-0264:InspectionPoint 
         condition:e36d7245-41f4-5666-aa48-ac3972b6f437 .
 
 inspectionpoint:917e1399-8f61-5f3a-a257-e1987624f4e3 a eCH-0264:InspectionPoint ;
-    schema:name "Stallplan"@de,
-        "Plan d'étable"@fr ;
-    schema:description "Stallplan bei Gruppen-/Buchtenhaltung (ohne Kat A1)"@de,
-        "Plan d‘étable (pour détention en groupe et en box)"@fr ;
+    schema:name "Stallplan, Beleuchtung und Fensterfläche"@de,
+        "Plan de l'étable, éclairage et surface des fenêtres"@fr,
+        "Piano della stalla, illuminazione e superficie delle finestre"@it ;
+    schema:description "Bei Gruppen- und Buchtenhaltung liegt ein Stallplan vor. Zu prüfen sind zudem die Beleuchtung und die minimale Fensterfläche."@de,
+        "En cas de détention en groupe ou en box, un plan de l'étable est disponible. Il faut en outre vérifier l'éclairage et la surface minimale des fenêtres."@fr ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "9.9"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "43E73A13A9523CD3C9F345D12DAFEBC1" ;
+        schema:name "9.9"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "43E73A13A9523CD3C9F345D12DAFEBC1"
+        schema:value "CF852A02FB9B2BAE8CAD4109D651DA45" ;
+        schema:name "37632"
     ] ;
     schema:position 28 ;
     schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
-    eCH-0264:checks condition:09cd11e2-5860-511b-bf61-273c7c8cefd4 .
+    eCH-0264:checks condition:09cd11e2-5860-511b-bf61-273c7c8cefd4 ,
+        condition:0787277a-d972-5e3b-b544-66f355bee8a0 ,
+        condition:662ff86d-c3cd-502c-ba54-18a2f257b84b ,
+        condition:900f97f0-9f21-555f-be7b-42d42b03c887 .
 
 inspectionpoint:d41d9173-42f8-5e52-b4ad-a9175f847a5d a eCH-0264:InspectionPoint ;
     schema:name "Aufenthaltsdauer"@de,
@@ -620,240 +458,104 @@ inspectionpoint:aeb15cd7-c1c2-5623-86b8-4a3960cf0953 a eCH-0264:InspectionPoint 
         condition:8115c8af-9bc3-5f3c-9771-a9d411e27269 ,
         condition:5ee8c9cf-65e4-595c-a67e-636fdebe7232 .
 
-inspectionpoint:d8b42662-a6d5-5aa1-8b4f-8b7dda743d53 a eCH-0264:InspectionPoint ;
-    schema:name "Tierschutz-Kontrolle"@de,
-        "Contrôle de la protection des animaux"@fr ;
-    schema:description "Tierschutz-Kontrolle: Kontrollbericht kann vorgelegt werden UND ist nicht älter als 4 Jahre"@de,
-        "Contrôle de la protection des animaux: Un rapport de contrôle peut être présenté ET ne datant pas de plus de 4 ans"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "9D64E2937F2AD51B130DF0CD08583E35"
-    ] ;
-    schema:position 31 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d .
-
 inspectionpoint:20609a96-7331-57bd-bc37-fefecfaf1997 a eCH-0264:InspectionPoint ;
-    schema:name "Belegung"@de,
-        "Occupations"@fr ;
-    schema:description "Belegung der Stallungen"@de,
-        "Occupation des étables"@fr ;
+    schema:name "Tierschutz: Stall und Tiere (gesetzliche Anforderungen)"@de,
+        "Protection des animaux: étable et animaux (exigences légales)"@fr,
+        "Protezione degli animali: stalla e animali (requisiti legali)"@it ;
+    schema:description "Dieser Punkt bündelt gesetzliche Tierschutzanforderungen an Stall und Tiere. Zu beurteilen sind die Belegung der Stallungen, die Trittsicherheit der Stallböden, Luftqualität, Frischluftzufuhr und Lärm, die Wasserversorgung, Verletzungen durch Stalleinrichtungen sowie die professionelle Tier- und Klauen- bzw. Krallenpflege. Unerlaubte elektrische Steuervorrichtungen und Treibhilfen werden nicht eingesetzt. Eingriffe am Tier mit oder ohne Schmerzausschaltung nehmen nur fachkundige Personen mit anerkannter Ausbildung vor. Insgesamt dürfen keine offensichtlichen Mängel im baulichen und qualitativen Tierschutz erkennbar sein."@de,
+        "Ce point regroupe des exigences légales de protection des animaux concernant l'étable et les animaux. Il faut évaluer l'occupation des étables, la sécurité antidérapante des sols, la qualité de l'air, l'apport d'air frais et le bruit, l'approvisionnement en eau, les blessures dues aux équipements d'étable ainsi que les soins professionnels aux animaux, aux onglons et aux griffes. Aucun dispositif électrique de régulation du comportement ni moyen d'aide à la conduite non autorisé n'est utilisé. Les interventions sur l'animal, avec ou sans anesthésie, ne sont pratiquées que par des personnes compétentes disposant d'une formation reconnue. Dans l'ensemble, aucun manquement manifeste à la protection des animaux sur les plans de la construction et de la qualité ne doit être constaté."@fr ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.1.1"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "DE4B8AB530654E68504623FC28CBBA9B" ;
+        schema:name "11.1.1"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "DE4B8AB530654E68504623FC28CBBA9B"
+        schema:value "1945BA93D1DB7ABF16AAB8A4866AEFA4" ;
+        schema:name "11.1.12"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "1F680D918DA1886256B6907868D2B7E0" ;
+        schema:name "11.1.4"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "2A8E8D69F7E06BBF541CF7AFF80EB628" ;
+        schema:name "11.2"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "323D7120FFEDE1B3BCDAE722B7CD698C" ;
+        schema:name "11.1.2"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "40D8A8F49A8F02E5A44B6C9FAE39CB2A" ;
+        schema:name "11.1.6"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "726F198FC08A75514A432E66522F6E74" ;
+        schema:name "40919"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "B1820EB1ED79FFCA90330833ACC62DA5" ;
+        schema:name "11.1.11"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "CFB650B343EF63191AD7066C04C36178" ;
+        schema:name "38088"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "F4465C10D12B577E14E32E7EB22B0562" ;
+        schema:name "39824"
     ] ;
     schema:position 32 ;
     schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
     eCH-0264:checks condition:815efa66-0b91-5837-b0a2-df2d0c30431e ,
         condition:d1b1831a-659a-5355-ac7c-cc0f8b6fe8d5 ,
         condition:10d8f378-e1ba-5f28-b8aa-8bdca7afd9a0 ,
-        condition:63c26438-c622-5579-a6f5-98353eaceb58 .
-
-inspectionpoint:d1ad5cd7-2235-5bd8-ac8c-fe19833afdee a eCH-0264:InspectionPoint ;
-    schema:name "Stallböden"@de,
-        "Sols"@fr ;
-    schema:description "Trittsicherheit der Stallböden"@de,
-        "Sols permettant une démarche assurée des bêtes"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.1.2"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "323D7120FFEDE1B3BCDAE722B7CD698C"
-    ] ;
-    schema:position 33 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
-    eCH-0264:checks condition:bda0eb14-d57d-5157-a40e-1365782ab959 ,
-        condition:b7740878-68a6-5954-89a2-f5978f24d206 ,
-        condition:b8eeab8c-7726-52e5-af1e-7c24fbcdf4fa .
-
-inspectionpoint:4d4f380a-e0fd-5858-acdb-d9c0b9f7ef36 a eCH-0264:InspectionPoint ;
-    schema:name "Luft, Lärm"@de,
-        "Qualité de l'air, bruit"@fr ;
-    schema:description "Luftqualität und Sicherstellung der Frischluft, Lärm"@de,
-        "Qualité de l’air dans l‘étable, bruit dans l’étable"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.1.4"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "1F680D918DA1886256B6907868D2B7E0"
-    ] ;
-    schema:position 34 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
-    eCH-0264:checks condition:16e174dd-acf0-5b7a-8051-960a5ab30257 ,
-        condition:3502cd25-9048-5141-aa23-12bd9eff6ffb ,
-        condition:541dcdc5-b92c-592e-95b8-35fa6328a22e .
-
-inspectionpoint:0c47d9a2-27c5-532c-a3df-b33ad5574b5b a eCH-0264:InspectionPoint ;
-    schema:name "Elektrische Vorrichtungen"@de,
-        "Installation électriques"@fr ;
-    schema:description "Kein Einsatz unerlaubter elektrischer Steuervorrichtungen und Treibhilfen"@de,
-        "Pas d’utilisation d’installations électriques non autorisées visant à influencer le comportement des animaux"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.1.6"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "40D8A8F49A8F02E5A44B6C9FAE39CB2A"
-    ] ;
-    schema:position 35 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
-    eCH-0264:checks condition:9fdcc538-00cb-580f-b16c-dc418837810a .
-
-inspectionpoint:f1aba619-ed45-5cec-9ae4-5c15b6a80f04 a eCH-0264:InspectionPoint ;
-    schema:name "Verletzungen"@de,
-        "Blessures"@fr ;
-    schema:description "Verletzungen durch Stalleinrichtungen"@de ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.1.11"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "B1820EB1ED79FFCA90330833ACC62DA5"
-    ] ;
-    schema:position 36 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
-    eCH-0264:checks condition:5d9bb979-e9af-5e43-9079-413a03e7003f ,
-        condition:c42e8a59-3f41-5ab3-97c7-d6d9a14059d1 .
-
-inspectionpoint:606ebcd1-f69e-5c05-8106-00517b5a2a66 a eCH-0264:InspectionPoint ;
-    schema:name "Tiere sind sauber, kranke Tiere werden behandelt"@de,
-        "Animaux propres, animaux malades traités"@fr ;
-    schema:description "Les animaux sont propres, les animaux malades sont traités"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.1.12"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "1945BA93D1DB7ABF16AAB8A4866AEFA4"
-    ] ;
-    schema:position 37 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
-    eCH-0264:checks condition:eb6ada48-6955-5d28-8591-9ff3472e1602 ,
-        condition:1ee79cfd-8677-5f23-8855-9c0e1ca45b9d ,
-        condition:499b052a-b3f2-52d5-ac5a-101535e6736e ,
-        condition:b0e9fad3-9a80-5ada-9e26-cf1f084446e1 ,
-        condition:234804d6-73f1-57e4-b8b8-1ae20606dcca ,
-        condition:326e0970-3e0f-5860-a858-67822a49af9a .
-
-inspectionpoint:7f7b2e53-a032-5201-9064-f207f97876c2 a eCH-0264:InspectionPoint ;
-    schema:name "Tierschutz"@de,
-        "Protection des animaux"@fr ;
-    schema:description "Es sind keine offensichtlichen Mängel im baulichen und qualitativen Tierschutz erkennbar"@de,
-        "Il n’y a pas de manquement évident aux normes de la protection des animaux"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.2"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "2A8E8D69F7E06BBF541CF7AFF80EB628"
-    ] ;
-    schema:position 38 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
-    eCH-0264:checks condition:9393a3c2-8d60-58c4-879e-2ea01428fd1b ,
-        condition:1b817b06-d709-5c14-a63e-4d14518d8ae7 .
-
-inspectionpoint:ef272cb3-7d7e-5e68-a9c9-792d3816f0f2 a eCH-0264:InspectionPoint ;
-    schema:name "Beleuchtung"@de,
-        "Eclairage"@fr ;
-    schema:description "Beleuchtung und minimale Fensterfläche"@de,
-        "Eclairage et surface minimale des fenêtres"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "37632"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "CF852A02FB9B2BAE8CAD4109D651DA45"
-    ] ;
-    schema:position 39 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
-    eCH-0264:checks condition:900f97f0-9f21-555f-be7b-42d42b03c887 ,
-        condition:662ff86d-c3cd-502c-ba54-18a2f257b84b ,
-        condition:0787277a-d972-5e3b-b544-66f355bee8a0 .
-
-inspectionpoint:54812a5d-c636-5216-9a89-c144c3eec05a a eCH-0264:InspectionPoint ;
-    schema:name "Wasser"@de,
-        "Eau"@fr ;
-    schema:description "Versorgung mit Wasser"@de,
-        "Approvisionnement en eau"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "38088"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "CFB650B343EF63191AD7066C04C36178"
-    ] ;
-    schema:position 40 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
-    eCH-0264:checks condition:369ba4d6-547b-51d4-b885-988bb40ca628 ,
+        condition:63c26438-c622-5579-a6f5-98353eaceb58 ,
+        condition:16e174dd-acf0-5b7a-8051-960a5ab30257 ,
         condition:198f7f98-fc52-5a85-94ee-859217e98474 ,
-        condition:c8329ddd-8912-55ea-9700-d9e5d5bfdcea ,
-        condition:b714577e-9028-5563-8dc1-b40d5e8937bb .
-
-inspectionpoint:933f6acf-1c21-5e7a-9658-ffda5248271f a eCH-0264:InspectionPoint ;
-    schema:name "Eingriffe am Tier"@de,
-        "Interventions sur les animaux"@fr ;
-    schema:description "Eingriffe am Tier mit oder ohne Schmerzausschaltung nur durch fachkundige Personen mit anerkannter Ausbildung"@de,
-        "Les interventions sur les animaux avec ou sans anesthésie ne peuvent être effectuées que par des personnes possédant une formation adéquate"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "39824"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "F4465C10D12B577E14E32E7EB22B0562"
-    ] ;
-    schema:position 41 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
-    eCH-0264:checks condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a ,
-        condition:c198b52a-7464-5c86-8f36-4abc14ab1f6f ,
+        condition:1b817b06-d709-5c14-a63e-4d14518d8ae7 ,
+        condition:1ee79cfd-8677-5f23-8855-9c0e1ca45b9d ,
+        condition:234804d6-73f1-57e4-b8b8-1ae20606dcca ,
+        condition:326e0970-3e0f-5860-a858-67822a49af9a ,
+        condition:3502cd25-9048-5141-aa23-12bd9eff6ffb ,
+        condition:369ba4d6-547b-51d4-b885-988bb40ca628 ,
+        condition:499b052a-b3f2-52d5-ac5a-101535e6736e ,
+        condition:541dcdc5-b92c-592e-95b8-35fa6328a22e ,
+        condition:5d9bb979-e9af-5e43-9079-413a03e7003f ,
         condition:7f1841ab-9c9e-5760-8c65-e3c5cafc66d1 ,
-        condition:a7bd8bf3-6e6f-5d55-a42b-0a91c30ac2fe .
-
-inspectionpoint:751fb747-e4c5-5fb5-8335-d0a0bca7ab53 a eCH-0264:InspectionPoint ;
-    schema:name "Tier- und Klauenpflege"@de,
-        "Soins aux animaux et des onglons"@fr ;
-    schema:description "Gewährleistung professioneller Tier- und Klauen-/Krallenpflege"@de,
-        "Soins aux animaux et des onglons de manière professionnelle"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "40919"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "726F198FC08A75514A432E66522F6E74"
-    ] ;
-    schema:position 42 ;
-    schema:isPartOf checklist:374b9017-8e6f-5af8-b9ab-08be2a473c8d ;
-    eCH-0264:checks condition:a3c49ddb-7acf-5813-b196-da35f2fafd20 .
+        condition:9393a3c2-8d60-58c4-879e-2ea01428fd1b ,
+        condition:9fdcc538-00cb-580f-b16c-dc418837810a ,
+        condition:a3c49ddb-7acf-5813-b196-da35f2fafd20 ,
+        condition:a7bd8bf3-6e6f-5d55-a42b-0a91c30ac2fe ,
+        condition:b0e9fad3-9a80-5ada-9e26-cf1f084446e1 ,
+        condition:b714577e-9028-5563-8dc1-b40d5e8937bb ,
+        condition:b7740878-68a6-5954-89a2-f5978f24d206 ,
+        condition:b8eeab8c-7726-52e5-af1e-7c24fbcdf4fa ,
+        condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a ,
+        condition:bda0eb14-d57d-5157-a40e-1365782ab959 ,
+        condition:c198b52a-7464-5c86-8f36-4abc14ab1f6f ,
+        condition:c42e8a59-3f41-5ab3-97c7-d6d9a14059d1 ,
+        condition:c8329ddd-8912-55ea-9700-d9e5d5bfdcea ,
+        condition:eb6ada48-6955-5d28-8591-9ff3472e1602 .
 
 checklist:068293db-b8d9-59a0-83c2-83347310bc30 a eCH-0264:Checklist ;
     schema:name "Kaninchen"@de,
@@ -868,71 +570,148 @@ checklist:068293db-b8d9-59a0-83c2-83347310bc30 a eCH-0264:Checklist ;
     eCH-0264:appliesTo program:77e6fd52-bd76-5b4f-a874-8a403d10415c .
 
 inspectionpoint:e0e5edc9-de0f-54f2-8403-cb5e499915b4 a eCH-0264:InspectionPoint ;
-    schema:name "Einzelhaltung"@de,
-        "Détention individuelle"@fr ;
+    schema:name "Tierschutz Schweine (gesetzliche Anforderungen)"@de,
+        "Protection des animaux: porcs (exigences légales)"@fr,
+        "Protezione degli animali: suini (requisiti legali)"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.10.1"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "24B200DD4B3351A5B88236AA63BBDF42" ;
+        schema:name "11.10.1"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "24B200DD4B3351A5B88236AA63BBDF42"
+        schema:value "F0810071FE761C2908698F9B9FD6239E" ;
+        schema:name "11.6.1"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "14A2D44270E045DBB6C00E86BCD257C0" ;
+        schema:name "11.6.1"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "4AF7F49A4A66726B297BBD7AFC2BE744" ;
+        schema:name "11.6.2"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "6F969E03857C60481DE50B3CB8BD3A4F" ;
+        schema:name "11.6.1"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "ACFCC3BF658FB917398C9AF6185EFACC" ;
+        schema:name "11.6.4"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "BD3BCF95C514C77A548CD4D14E9E804E" ;
+        schema:name "11.6.1"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "E12331EC15E6D855C7E123B7E92EC999" ;
+        schema:name "11.1.9"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "EDCE02EDC5C60AC6FC96E04E736B4A09" ;
+        schema:name "11.6.4"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:068293db-b8d9-59a0-83c2-83347310bc30 ;
+    schema:isPartOf checklist:068293db-b8d9-59a0-83c2-83347310bc30 ,
+        checklist:e8c8b444-3e50-5b6c-8b83-2463c419322c ;
     eCH-0264:checks condition:45ffaed3-b106-5555-8a55-25c8196d9718 ,
-        condition:811ecef3-4605-56a2-9a26-aabfd1f6dbc4 .
+        condition:811ecef3-4605-56a2-9a26-aabfd1f6dbc4 ,
+        condition:a8c5f9f8-0e93-56fb-8d9c-cda1a6d6320e ,
+        condition:ea8b91cc-f90f-5bbd-b409-b83fa9172415 ,
+        condition:0cbb00e9-9e1d-5416-9b79-d13249a161bc ,
+        condition:16e174dd-acf0-5b7a-8051-960a5ab30257 ,
+        condition:3ec48358-b989-5789-a0cd-01e0f05daa5a ,
+        condition:5029284b-bfbe-5752-9b3f-573e3ffd1898 ,
+        condition:60579324-9d24-513c-a05a-4ab20c9f720c ,
+        condition:65aeb0d7-41c9-574f-ba7a-66475c019540 ,
+        condition:82632082-7299-5966-a6dd-553cefe830ef ,
+        condition:941d54b0-0bde-5408-a4c2-765444eba718 ,
+        condition:9586a416-e3c8-5e98-ade4-f07f3096f22f ,
+        condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a ,
+        condition:c198b52a-7464-5c86-8f36-4abc14ab1f6f ,
+        condition:c61bbf78-1d60-58e2-9aa1-1478d96c03e3 ,
+        condition:fafc5edd-3212-57f8-a2e6-5df63a7e4acf ;
+    schema:description "Dieser Punkt bündelt gesetzliche Tierschutzanforderungen für Schweine. Zu prüfen sind die Einzelhaltung von Ebern und Mastschweinen, das Klima (Temperatur im Liegebereich), die Beschäftigung der Schweine sowie Einstreu und Nestbaumaterial in Abferkelbuchten. Ferkel werden nur unter Narkose kastriert. Kastenstände und Fressliegebuchten sind höchstens während der Fütterung, während der Deckzeit oder in Ausnahmefällen während der Geburtsphase geschlossen."@de,
+        "Ce point regroupe des exigences légales de protection des animaux pour les porcs. Il faut vérifier la détention individuelle des verrats et des porcs à l'engrais, le climat (température dans l'aire de repos), l'occupation des porcs ainsi que la litière et le matériel de nidification dans les box de mise bas. Les porcelets ne sont castrés que sous anesthésie. Les stalles individuelles et les stalles d'alimentation et de repos ne sont fermées que pendant l'affouragement, pendant la période de saillie ou, dans des cas exceptionnels, pendant la phase de mise bas."@fr .
 
 inspectionpoint:3fd9199c-d0b0-54aa-a986-7e1d61610645 a eCH-0264:InspectionPoint ;
-    schema:name "Fütterung und Beschäftigung"@de,
-        "Alimentation et occupation"@fr ;
+    schema:name "Tierschutz Kleinvieh und Kaninchen (gesetzliche Anforderungen)"@de,
+        "Protection des animaux: menu bétail, lapins (exigences légales)"@fr,
+        "Protezione animali: bestiame minuto, conigli (requisiti legali)"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.10.2"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "405ADAF09A74F48A8E280B5B946EA14D" ;
+        schema:name "11.10.2"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "405ADAF09A74F48A8E280B5B946EA14D"
+        schema:value "4B5B682F013B7238CB1F71DA208B2D13" ;
+        schema:name "11.7.9"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "848897CE853D524F5692AD0664D1AB44" ;
+        schema:name "11.8.4"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "991D534F5668670C2641C03979E8572E" ;
+        schema:name "11.10.4"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "B4F8C43D50F73ADE074C3A97628C87ED" ;
+        schema:name "11.8.1"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "C01568B2A7D415809716E64704F6BF94" ;
+        schema:name "11.8.5"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "CA9B43C768013EF07C609B2E56F3833C" ;
+        schema:name "11.10.5"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:068293db-b8d9-59a0-83c2-83347310bc30 ;
+    schema:isPartOf checklist:068293db-b8d9-59a0-83c2-83347310bc30 ,
+        checklist:a26e9529-572e-5195-b91e-fdb3b1f6aeed ;
     eCH-0264:checks condition:8744a03b-8dc7-5680-9b8d-96c96304a3e4 ,
-        condition:0de73e06-bfab-590c-82e7-36dc54d74b87 .
-
-inspectionpoint:b3e88f9a-25bc-5a40-9c81-a510cf236cc9 a eCH-0264:InspectionPoint ;
-    schema:name "Rückzugsmöglichkeiten"@de,
-        "Refuge"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.10.4"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "991D534F5668670C2641C03979E8572E"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:068293db-b8d9-59a0-83c2-83347310bc30 ;
-    eCH-0264:checks condition:0f27dbc7-4245-55af-9af3-3d5d7331d881 ,
-        condition:245e9d6a-d056-53b2-9931-52c87cecde36 .
-
-inspectionpoint:8f4ec55c-8464-55e7-b374-b5ddf8dcf34e a eCH-0264:InspectionPoint ;
-    schema:name "Einstreu"@de,
-        "Litière"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.10.5"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "CA9B43C768013EF07C609B2E56F3833C"
-    ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:068293db-b8d9-59a0-83c2-83347310bc30 ;
-    eCH-0264:checks condition:d87f93ff-a5eb-5706-b8ad-185d9f6ed5e3 .
+        condition:0de73e06-bfab-590c-82e7-36dc54d74b87 ,
+        condition:0f27dbc7-4245-55af-9af3-3d5d7331d881 ,
+        condition:112cbd3c-caca-5c34-bb30-4d5cdeb5d7d5 ,
+        condition:1eae2f52-8db4-53b0-ab79-4a10a549de8d ,
+        condition:245e9d6a-d056-53b2-9931-52c87cecde36 ,
+        condition:2c7cfbe6-a823-56ee-9e75-9a60d91b7f99 ,
+        condition:3407b6bd-02e3-5a07-9c95-9bbfa7386619 ,
+        condition:5f0fbbe6-b9c4-589a-a45e-b30b26203bd6 ,
+        condition:d87f93ff-a5eb-5706-b8ad-185d9f6ed5e3 ,
+        condition:fd0ec8a0-05a8-5ca5-a3db-41747dce0660 ;
+    schema:description "Dieser Punkt bündelt gesetzliche Tierschutzanforderungen für Kleinvieh und Kaninchen. Zu prüfen ist, ob die Einstreu in Ordnung ist, bei Weidehaltung ein Unterstand vorhanden ist, Lämmer und Zicklein Raufutter erhalten und angebundene Ziegen genügend Bewegung haben."@de,
+        "Ce point regroupe des exigences légales de protection des animaux pour le menu bétail et les lapins. Il faut vérifier si la litière est en ordre, si un abri est disponible en cas de détention au pâturage, si les agneaux et les cabris reçoivent du fourrage grossier et si les chèvres à l'attache ont suffisamment de mouvement."@fr .
 
 checklist:1d2fddeb-9c6b-58f8-b713-f42ac69f4ddd a eCH-0264:Checklist ;
     schema:name "Rindvieh"@de,
@@ -947,143 +726,84 @@ checklist:1d2fddeb-9c6b-58f8-b713-f42ac69f4ddd a eCH-0264:Checklist ;
     eCH-0264:appliesTo program:7cea8f8e-09b8-50e8-ac9a-d46aaa0b6621 .
 
 inspectionpoint:8eedc0dc-56f1-55cc-af82-ca51ceafa1f4 a eCH-0264:InspectionPoint ;
-    schema:name "Steuervorrichtungen"@de,
-        "Autres installations"@fr ;
-    schema:description "Übrige Steuervorrichtungen"@de,
-        "Autres installations visant à influer le comportement"@fr ;
+    schema:name "Tierschutz Rindvieh (gesetzliche Anforderungen)"@de,
+        "Protection des animaux: bovins (exigences légales)"@fr,
+        "Protezione degli animali: bovini (requisiti legali)"@it ;
+    schema:description "Dieser Punkt bündelt gesetzliche Tierschutzanforderungen für Rindvieh. Zu prüfen sind der korrekte Einsatz des Kuhtrainers und die übrigen Steuervorrichtungen, die Anbindevorrichtungen, die Bewegung für angebundenes Rindvieh und der Sichtkontakt einzeln gehaltener Kälber. Kälber werden auf Einstreu gehalten; Kühen, hochträchtigen Rindern und Zuchtstieren steht eine eingestreute Liegefläche zur Verfügung. Auch die Liegeflächen des übrigen Rindviehs sind zu beurteilen."@de,
+        "Ce point regroupe des exigences légales de protection des animaux pour les bovins. Il faut vérifier l'utilisation correcte du dresse-vache et les autres dispositifs de régulation du comportement, les dispositifs d'attache, le mouvement des bovins à l'attache et le contact visuel des veaux détenus individuellement. Les veaux sont détenus sur litière; les vaches, les génisses en état de gestation avancée et les taureaux d'élevage disposent d'une aire de repos pourvue de litière. Les aires de repos des autres bovins doivent également être évaluées."@fr ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.1.6"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "243ACF8515ECB0DB294B30941FD33520" ;
+        schema:name "11.1.6"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "243ACF8515ECB0DB294B30941FD33520"
+        schema:value "2C38B38B27F867BFE2635EB5E446F987" ;
+        schema:name "11.4.3"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "49E0E0D4300D4A4EE5B18B182987D597" ;
+        schema:name "11.4.2"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "5FC41E6E9A8287FA95173E5668EE690A" ;
+        schema:name "11.4.6"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "D2075FC655AB64B0EAED79D1BE62A3FA" ;
+        schema:name "11.4.1"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "D41EAF71C0A23030ABE2CACC4DA998D2" ;
+        schema:name "11.4.1"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "DBA83DB48EC99E426A83A8CB6C4DC9EE" ;
+        schema:name "11.4.1"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "F8ADE7F415D98CDD75BA8588B255457A" ;
+        schema:name "11.1.7"
     ] ;
     schema:position 1 ;
     schema:isPartOf checklist:1d2fddeb-9c6b-58f8-b713-f42ac69f4ddd ;
-    eCH-0264:checks condition:9fdcc538-00cb-580f-b16c-dc418837810a .
-
-inspectionpoint:a28eda32-c94b-5bbc-a6f1-fbbff9655f44 a eCH-0264:InspectionPoint ;
-    schema:name "Kuhtrainer"@de,
-        "Dresse-vaches"@fr ;
-    schema:description "Korrekter Einsatz des Kuhtrainers"@de,
-        "Utilisation correcte du dresse-vaches"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.1.7"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "F8ADE7F415D98CDD75BA8588B255457A"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:1d2fddeb-9c6b-58f8-b713-f42ac69f4ddd ;
-    eCH-0264:checks condition:e6d4f80a-46bc-51e7-8286-8eac7a8bcd68 ,
-        condition:ddb677de-9826-52a7-b743-1e157ea80ee7 ,
+    eCH-0264:checks condition:9fdcc538-00cb-580f-b16c-dc418837810a ,
+        condition:093f5f8d-fc61-5719-9f27-77197da240a1 ,
+        condition:1589dd4d-05bd-5344-b156-b7c425b1615d ,
+        condition:1b5275e6-0d2b-52ad-9fab-525c0f476c82 ,
+        condition:1f1f8f2a-5630-5efb-9261-45c6be90d2f2 ,
+        condition:2c835987-323d-5be3-a976-d3167432fa69 ,
+        condition:317176d2-d28a-5ed8-a065-761333a358b7 ,
         condition:3485029b-e12b-5b93-bf6f-3352232e2462 ,
+        condition:3eb94852-c526-5a01-b4c3-ba5f7348dcea ,
+        condition:68e04be3-ae5e-5cf6-897d-954c4ddb96a7 ,
         condition:730c39e8-da0a-5369-8a4c-28da70bc1ce3 ,
-        condition:bb29dabe-802b-5e26-9d8a-e43cf7aa74d7 ,
+        condition:76f04a74-b413-55d0-9080-018dc22e5ec8 ,
+        condition:846e0b99-c66f-5e34-8842-cd4d82661e7c ,
+        condition:866a2f4f-f6fe-5f98-a1f5-fdfdecbd3f5b ,
         condition:8ff5fc8b-f73c-5674-98f9-efd851289ceb ,
         condition:a4a03e30-a6c7-50f0-a5ef-7602286a6615 ,
-        condition:2c835987-323d-5be3-a976-d3167432fa69 .
-
-inspectionpoint:fdb2ccab-fcae-55c6-8d73-a8ef84c089d4 a eCH-0264:InspectionPoint ;
-    schema:name "Liegebereich (Kälber)"@de,
-        "Aire de repos (veaux)"@fr ;
-    schema:description "Kälber auf Einstreu"@de,
-        "Aire de repos pour les veaux"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.4.1"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "D2075FC655AB64B0EAED79D1BE62A3FA"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:1d2fddeb-9c6b-58f8-b713-f42ac69f4ddd ;
-    eCH-0264:checks condition:866a2f4f-f6fe-5f98-a1f5-fdfdecbd3f5b .
-
-inspectionpoint:27af2878-8420-5b35-8654-ebf66e529c90 a eCH-0264:InspectionPoint ;
-    schema:name "Liegebereich (Kühe etc.)"@de,
-        "Aire de repos (vaches)"@fr ;
-    schema:description "Eingestreute Liegefläche für Kühe, hochträchtige Rinder und Zuchtstiere"@de,
-        "Aire de repos pourvue de litière pour les vaches, les génisses en état de gestation avancée et les taureaux d‘élevage, buffles et yaks"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.4.1"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "DBA83DB48EC99E426A83A8CB6C4DC9EE"
-    ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:1d2fddeb-9c6b-58f8-b713-f42ac69f4ddd ;
-    eCH-0264:checks condition:866a2f4f-f6fe-5f98-a1f5-fdfdecbd3f5b .
-
-inspectionpoint:38bc155b-52ef-5e31-af82-d8cf01c4efdd a eCH-0264:InspectionPoint ;
-    schema:name "Liegebereich (andere)"@de,
-        "Aire de repos (autres)"@fr ;
-    schema:description "Liegeflächen für übriges Rindvieh"@de,
-        "Aires de repos pour les autres bovins, bovins d’engraissement"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.4.1"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "D41EAF71C0A23030ABE2CACC4DA998D2"
-    ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:1d2fddeb-9c6b-58f8-b713-f42ac69f4ddd ;
-    eCH-0264:checks condition:846e0b99-c66f-5e34-8842-cd4d82661e7c ,
-        condition:093f5f8d-fc61-5719-9f27-77197da240a1 .
-
-inspectionpoint:14967632-f624-5d6d-bd54-e0024e92e7f3 a eCH-0264:InspectionPoint ;
-    schema:name "Einzelhaltung und Sichtkontakt Kälber"@de,
-        "Contact visuel veaux"@fr ;
-    schema:description "Sichtkontakt für Kälber (Einzelhaltung von Kälbern)"@de,
-        "Détention des veaux : détention individuelle, contact visuel"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.4.2"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "49E0E0D4300D4A4EE5B18B182987D597"
-    ] ;
-    schema:position 6 ;
-    schema:isPartOf checklist:1d2fddeb-9c6b-58f8-b713-f42ac69f4ddd ;
-    eCH-0264:checks condition:1b5275e6-0d2b-52ad-9fab-525c0f476c82 ,
-        condition:317176d2-d28a-5ed8-a065-761333a358b7 ,
-        condition:68e04be3-ae5e-5cf6-897d-954c4ddb96a7 .
-
-inspectionpoint:760f5ed4-2483-5236-b07c-ea7aa93bc401 a eCH-0264:InspectionPoint ;
-    schema:name "Anbindehaltung"@de,
-        "Détention des bovins"@fr ;
-    schema:description "Anbindevorrichtungen Rindvieh"@de,
-        "Détention des bovins à l’attache, y.c. yacks et buffles"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.4.3"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "2C38B38B27F867BFE2635EB5E446F987"
-    ] ;
-    schema:position 7 ;
-    schema:isPartOf checklist:1d2fddeb-9c6b-58f8-b713-f42ac69f4ddd ;
-    eCH-0264:checks condition:76f04a74-b413-55d0-9080-018dc22e5ec8 ,
-        condition:3eb94852-c526-5a01-b4c3-ba5f7348dcea ,
+        condition:b808662c-0218-5c68-8a21-20c1e65d1b81 ,
+        condition:bb29dabe-802b-5e26-9d8a-e43cf7aa74d7 ,
+        condition:cba78489-55ed-56b7-b4f6-600f3d7bcfe0 ,
         condition:dd3e36aa-59f6-5031-b26f-414927e7a967 ,
-        condition:1589dd4d-05bd-5344-b156-b7c425b1615d .
+        condition:ddb677de-9826-52a7-b743-1e157ea80ee7 ,
+        condition:e6d4f80a-46bc-51e7-8286-8eac7a8bcd68 ,
+        condition:f8da5040-aa4e-5be6-a816-f15ad69192c0 .
 
 inspectionpoint:9ea8f467-1a7d-5bc8-a7a5-0e8a4c4c2db8 a eCH-0264:InspectionPoint ;
     schema:name "Raufutter Kälber"@de,
@@ -1105,27 +825,6 @@ inspectionpoint:9ea8f467-1a7d-5bc8-a7a5-0e8a4c4c2db8 a eCH-0264:InspectionPoint 
         condition:8095700a-10ad-5c2e-afc4-a7ecfcf85dbd ,
         condition:3afbd794-1c73-5c7b-bc31-2e0a807e3e29 .
 
-inspectionpoint:56a3bcf3-5387-51c3-b4a1-303507328de7 a eCH-0264:InspectionPoint ;
-    schema:name "Bewegung"@de,
-        "Mouvement"@fr ;
-    schema:description "Bewegung für angebundenes Rindvieh"@de,
-        "Possibilités de mouvement pour les yaks et les bovins détenus à l’attache"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.4.6"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "5FC41E6E9A8287FA95173E5668EE690A"
-    ] ;
-    schema:position 9 ;
-    schema:isPartOf checklist:1d2fddeb-9c6b-58f8-b713-f42ac69f4ddd ;
-    eCH-0264:checks condition:f8da5040-aa4e-5be6-a816-f15ad69192c0 ,
-        condition:1f1f8f2a-5630-5efb-9261-45c6be90d2f2 ,
-        condition:b808662c-0218-5c68-8a21-20c1e65d1b81 ,
-        condition:cba78489-55ed-56b7-b4f6-600f3d7bcfe0 .
-
 checklist:a26e9529-572e-5195-b91e-fdb3b1f6aeed a eCH-0264:Checklist ;
     schema:name "Schafe und Ziegen"@de,
         "Moutons et chèvres"@fr ;
@@ -1138,80 +837,6 @@ checklist:a26e9529-572e-5195-b91e-fdb3b1f6aeed a eCH-0264:Checklist ;
     schema:isPartOf checklist:7b322e0d-3b56-5f16-b82e-cccbb17a77ac ;
     eCH-0264:appliesTo program:43cd17d7-d1dc-552b-a841-4a2ddc0194d4 .
 
-inspectionpoint:e3895b2d-a3db-5140-8892-6e8e724afed3 a eCH-0264:InspectionPoint ;
-    schema:name "Unterstand"@de,
-        "Abri"@fr ;
-    schema:description "Unterstand bei Weidehaltung vorhanden"@de,
-        "Abri au pâturage"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.7.9"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "4B5B682F013B7238CB1F71DA208B2D13"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:a26e9529-572e-5195-b91e-fdb3b1f6aeed ;
-    eCH-0264:checks condition:5f0fbbe6-b9c4-589a-a45e-b30b26203bd6 ,
-        condition:3407b6bd-02e3-5a07-9c95-9bbfa7386619 .
-
-inspectionpoint:b62f0d6d-dcd7-521c-9f79-a79829948e28 a eCH-0264:InspectionPoint ;
-    schema:name "Einstreu"@de,
-        "Litière"@fr ;
-    schema:description "Einstreu in Ordnung"@de,
-        "Litière en ordre (propre)"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.8.1"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "B4F8C43D50F73ADE074C3A97628C87ED"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:a26e9529-572e-5195-b91e-fdb3b1f6aeed ;
-    eCH-0264:checks condition:112cbd3c-caca-5c34-bb30-4d5cdeb5d7d5 .
-
-inspectionpoint:45b80347-9dc8-599c-baa1-53ebc656f85e a eCH-0264:InspectionPoint ;
-    schema:name "Raufutter Jungtiere"@de,
-        "Fourrage grossier"@fr ;
-    schema:description "Raufutter für Lämmer und Zicklein"@de,
-        "Fourrage grossier pour les agneaux et les cabris"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.8.4"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "848897CE853D524F5692AD0664D1AB44"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:a26e9529-572e-5195-b91e-fdb3b1f6aeed ;
-    eCH-0264:checks condition:2c7cfbe6-a823-56ee-9e75-9a60d91b7f99 .
-
-inspectionpoint:ce191217-985c-5ad2-884e-aa1cdd38a7ef a eCH-0264:InspectionPoint ;
-    schema:name "Bewegung Ziegen"@de,
-        "Mouvement chèvres"@fr ;
-    schema:description "Bewegung für angebundene Ziegen"@de,
-        "Possibilités de mouvement pour les chèvres détenues à l‘attache"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.8.5"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "C01568B2A7D415809716E64704F6BF94"
-    ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:a26e9529-572e-5195-b91e-fdb3b1f6aeed ;
-    eCH-0264:checks condition:1eae2f52-8db4-53b0-ab79-4a10a549de8d ,
-        condition:fd0ec8a0-05a8-5ca5-a3db-41747dce0660 .
-
 checklist:e8c8b444-3e50-5b6c-8b83-2463c419322c a eCH-0264:Checklist ;
     schema:name "Schweinehaltung"@de,
         "Elevage porcin"@fr ;
@@ -1223,25 +848,6 @@ checklist:e8c8b444-3e50-5b6c-8b83-2463c419322c a eCH-0264:Checklist ;
     schema:position 5 ;
     schema:isPartOf checklist:7b322e0d-3b56-5f16-b82e-cccbb17a77ac ;
     eCH-0264:appliesTo program:048ac73d-725a-53d5-bd5f-0fe7205a8e1f .
-
-inspectionpoint:1b3cc0f1-702f-513d-8450-ee48adaff99a a eCH-0264:InspectionPoint ;
-    schema:name "Besucherhygiene"@de,
-        "hygiène des visiteurs"@fr ;
-    schema:description "Besucherhygiene (nur Schweine)"@de,
-        "hygiène des visiteurs (uniquement pour les porcs)"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "5.2"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "6E0A3BF661438AA72FBC3E66A4164C49"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:e8c8b444-3e50-5b6c-8b83-2463c419322c ;
-    eCH-0264:checks condition:2f92a0fa-5d85-5268-a1d4-1343c9df628e ,
-        condition:d1dec9c5-2e4a-5ac2-99b1-b81e2d427877 .
 
 inspectionpoint:d6aca036-dbec-58ed-9e00-a72730f62ad4 a eCH-0264:InspectionPoint ;
     schema:name "Ferkelherkunft"@de,
@@ -1260,155 +866,3 @@ inspectionpoint:d6aca036-dbec-58ed-9e00-a72730f62ad4 a eCH-0264:InspectionPoint 
     schema:position 2 ;
     schema:isPartOf checklist:e8c8b444-3e50-5b6c-8b83-2463c419322c ;
     eCH-0264:checks condition:5baeee8d-9c53-51d0-92f4-cbd82a0140ca .
-
-inspectionpoint:fc610116-021d-5b9d-bdc7-44350a1c154a a eCH-0264:InspectionPoint ;
-    schema:name "Ferkelkastration"@de,
-        "Castration des porcelets"@fr ;
-    schema:description "Ferkelkastration nur unter Narkose (nur Schweine)"@de,
-        "Porcelets castrés seulement sous anesthésie"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.1.9"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "E12331EC15E6D855C7E123B7E92EC999"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:e8c8b444-3e50-5b6c-8b83-2463c419322c ;
-    eCH-0264:checks condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a ,
-        condition:c198b52a-7464-5c86-8f36-4abc14ab1f6f .
-
-inspectionpoint:61a2f78a-f47b-5760-9646-03de468dee0d a eCH-0264:InspectionPoint ;
-    schema:name "Einzelhaltung"@de,
-        "Détention individuelle"@fr ;
-    schema:description "Einzelhaltung von Ebern und Mastschweinen"@de,
-        "Détention individuelle des jeunes verrats et des porcs à l‘engrais"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.6.1"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "F0810071FE761C2908698F9B9FD6239E"
-    ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:e8c8b444-3e50-5b6c-8b83-2463c419322c ;
-    eCH-0264:checks condition:ea8b91cc-f90f-5bbd-b409-b83fa9172415 ,
-        condition:a8c5f9f8-0e93-56fb-8d9c-cda1a6d6320e .
-
-inspectionpoint:b699fa33-a8e3-5939-aec7-fa261f30ba6d a eCH-0264:InspectionPoint ;
-    schema:name "Kastenstände Deckzeit"@de,
-        "Logettes période de monte"@fr ;
-    schema:description "Geschlossene Kastenstände während der Deckzeit"@de,
-        "Logettes fermées pendant la période de monte"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.6.1"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "BD3BCF95C514C77A548CD4D14E9E804E"
-    ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:e8c8b444-3e50-5b6c-8b83-2463c419322c ;
-    eCH-0264:checks condition:c61bbf78-1d60-58e2-9aa1-1478d96c03e3 .
-
-inspectionpoint:c30683c7-c7d4-59c4-adb5-fe9e6a6bfe00 a eCH-0264:InspectionPoint ;
-    schema:name "Kastenstände Geburtsphase"@de,
-        "Logettes phase mise bas"@fr ;
-    schema:description "Geschlossene Kastenstände während der Geburtsphase (Ausnahmefälle)"@de,
-        "Logettes fermées durant la phase de mise bas"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.6.1"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "14A2D44270E045DBB6C00E86BCD257C0"
-    ] ;
-    schema:position 6 ;
-    schema:isPartOf checklist:e8c8b444-3e50-5b6c-8b83-2463c419322c ;
-    eCH-0264:checks condition:9586a416-e3c8-5e98-ade4-f07f3096f22f ,
-        condition:941d54b0-0bde-5408-a4c2-765444eba718 .
-
-inspectionpoint:b49155f1-51e9-560f-a41f-9bc69d1f201a a eCH-0264:InspectionPoint ;
-    schema:name "Kastenstände/ Fressliegebuchten"@de,
-        "Logettes / Box d'alimentation et de repos"@fr ;
-    schema:description "Kastenstände / Fressliegebuchten höchstens während der Fütterung oder der Geburtsphase geschlossen (nur Schweine)"@de,
-        "Logettes /stalles d’alimentation et de repos fermées uniquement pendant l’affouragement ou pendant mise bas"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.6.1"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "6F969E03857C60481DE50B3CB8BD3A4F"
-    ] ;
-    schema:position 7 ;
-    schema:isPartOf checklist:e8c8b444-3e50-5b6c-8b83-2463c419322c ;
-    eCH-0264:checks condition:82632082-7299-5966-a6dd-553cefe830ef ,
-        condition:9586a416-e3c8-5e98-ade4-f07f3096f22f .
-
-inspectionpoint:4ed010a7-434b-55b3-a892-521a4e61232e a eCH-0264:InspectionPoint ;
-    schema:name "Klima"@de,
-        "Climat"@fr ;
-    schema:description "Klima (Temperatur im Liegebereich)"@de,
-        "Climat (température dans l’aire de repos)"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.6.2"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "4AF7F49A4A66726B297BBD7AFC2BE744"
-    ] ;
-    schema:position 8 ;
-    schema:isPartOf checklist:e8c8b444-3e50-5b6c-8b83-2463c419322c ;
-    eCH-0264:checks condition:0cbb00e9-9e1d-5416-9b79-d13249a161bc ,
-        condition:16e174dd-acf0-5b7a-8051-960a5ab30257 .
-
-inspectionpoint:ade6d879-28f8-5c0b-9420-c28cdc8e7d5e a eCH-0264:InspectionPoint ;
-    schema:name "Beschäftigung"@de,
-        "Occupation"@fr ;
-    schema:description "Beschäftigung der Schweine"@de,
-        "Occupation des porcs"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.6.4"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "EDCE02EDC5C60AC6FC96E04E736B4A09"
-    ] ;
-    schema:position 9 ;
-    schema:isPartOf checklist:e8c8b444-3e50-5b6c-8b83-2463c419322c ;
-    eCH-0264:checks condition:65aeb0d7-41c9-574f-ba7a-66475c019540 ,
-        condition:fafc5edd-3212-57f8-a2e6-5df63a7e4acf ,
-        condition:3ec48358-b989-5789-a0cd-01e0f05daa5a .
-
-inspectionpoint:19488062-b4e2-5e7d-965b-1fc486a717a7 a eCH-0264:InspectionPoint ;
-    schema:name "Einstreu Abferkelbuchten"@de,
-        "Litière box de mise bas"@fr ;
-    schema:description "Einstreu und Nestbaumaterial in Abferkelbuchten"@de,
-        "Mise à disposition de litière et de matériel pour la construction d’un nid dans les box de mise bas"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11.6.4"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "ACFCC3BF658FB917398C9AF6185EFACC"
-    ] ;
-    schema:position 10 ;
-    schema:isPartOf checklist:e8c8b444-3e50-5b6c-8b83-2463c419322c ;
-    eCH-0264:checks condition:60579324-9d24-513c-a05a-4ab20c9f720c ,
-        condition:5029284b-bfbe-5752-9b3f-573e3ffd1898 .

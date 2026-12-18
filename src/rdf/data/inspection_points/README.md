@@ -21,22 +21,36 @@ flowchart LR
 
 ## No repetition
 
-Source systems repeat inspection points for technical reasons. The Acontrol master list 2026 has 2896 points in 143 rubrics; most repetitions differ only in the animal category or the suggested sanction. Here they are recorded once, 919 inspection points in total:
+Source systems repeat inspection points for technical reasons. The Acontrol master list 2026 has 2896 points in 143 rubrics; most repetitions differ only in the animal category or the suggested sanction. Here the checklists of the FOAG have 334 inspection points, and all source points are kept as identifiers, so results from Acontrol can still be mapped. Suggested sanctions, possible defects and focus points are not taken over yet.
 
-- Within a rubric family, points with the **same name** are one inspection point if **all their descriptions are nearly the same** (similarity of at least 0.85 between every pair) and contain **the same numbers**. Different thresholds, areas or ages are different requirements and stay separate.
-- If one description contains the others, it is used. Otherwise the descriptions were merged by hand, or kept apart when they differ in content after all.
-- An inspection point that occurs in several rubrics belongs to all their checklists (`schema:isPartOf`).
-- Suggested sanctions, possible defects and focus points are not taken over yet.
-- All source points are kept as identifiers, so results from Acontrol can still be mapped.
+An inspection point is a guide for the inspector: it bundles conditions that one person can check at one time in one place. It carries no requirement of its own. These rules follow from this:
+
+- **Every inspection point checks at least one condition.** Data fields and collective points of the source systems that check nothing are not inspection points. Their identifiers are kept on the checklist they belonged to.
+- **Same conditions, one point.** Two inspection points of the same checklist that check exactly the same conditions are one inspection point.
+- **One point per topic.** Within a top checklist, a topic is one inspection point, however many sub-checklists it belongs to. «Beleuchtung» is one point for all species of «Tierschutz» and checks the conditions of all of them. Which conditions an inspector sees on a given farm follows from the programs and farm features of the conditions (`eCH-0264:appliesTo`, `eCH-0264:concerns`), not from the inspection point.
+- **Bundled by place and time.** Points that are checked together are one point: the records at the desk, the stable interior, feeding and water, the outdoor run, a room or station of a plant. A bundle has about three to eight conditions and a name of its own in German, French and Italian («Auslauf und Weide», «Tierarzneimittel: Lagerung und Aufzeichnungen»).
+- **Public law in a label checklist is a few points.** Where a label checklist restates requirements that the public inspection already checks, these are bundled by legal area and named «… (gesetzliche Anforderungen)», e.g. «Tierschutz (gesetzliche Anforderungen)». Such a point may check many conditions.
+- **No more than about 20 points per checklist.** A checklist is what is inspected in one go.
+
+A merged point keeps the identifiers of all source points. It has one description per language: where the source points had different descriptions, they are rewritten as one text that says each thing once. Its name is new where the source names differed.
 
 Inspection points of different publishers that check the same facts are not merged: they belong to different checklists. They point to the **same conditions** instead. Natura-Beef point 003 «Letzte RAUS-Kontrolle», for instance, checks the same conditions as the FOAG section 12.20. Query `src/sparql/examples/04_conditions_checked_by_several_publishers.rq` lists these overlaps.
 
+## Open points
+
+- The bundles, their names and the merged descriptions were written with the help of language models and are not reviewed by inspectors or by the label organisations. Where source texts contradicted each other or the conditions, the description follows the source text. The names in French and Italian are not reviewed by a native speaker.
+- The label checklists no longer mirror the checklists on Agricheck one to one; the mapping is kept through the identifiers of the source points.
+- A few points carry many conditions because they span many species, area types or legal areas, e.g. «BTS, RAUS und GMF (gesetzliche Anforderungen)» (45), «Mindestabmessungen und Belegung von Ställen und Gehegen» (33), «ha angemeldet» (32) and «Eingriffe am Tier» (31).
+- «Schlachtbetrieb - Infrastruktur» has 22 inspection points, slightly more than the 20 aimed at.
+
 ## Hierarchy of checklists
 
-Checklists can be part of a broader checklist (`schema:isPartOf`), similar to the structure on Agricheck. There is one level of broader checklists above the Acontrol rubrics, for topics that belong together: e.g. «Ökologischer Leistungsnachweis (ÖLN)» above the 13 ÖLN rubrics, «Biologische Landwirtschaft», «BTS», «RAUS», «Biodiversitätsförderflächen (BFF)», «Sömmerung», «Tierschutz». There is deliberately no level above that (no «Direktzahlungen», no «Gesetzliche Minimalanforderungen»), and no level below the rubrics (the animal categories of a rubric are kept in the identifiers of the inspection points).
+Checklists can be part of a broader checklist (`schema:isPartOf`), similar to the structure on Agricheck. There is deliberately no level above the top checklists (no «Direktzahlungen», no «Gesetzliche Minimalanforderungen»).
 
-- Inspection points belong to the rubric only, not to the broader checklist; all inspection points of a broader checklist are found with `?point schema:isPartOf+ ?broader`.
-- A program (`eCH-0264:appliesTo`) is stated once, on the broadest checklist it applies to as a whole, and holds for all checklists below it. A rubric states its own program only if it is narrower, e.g. «RAUS Rindvieh» under «RAUS».
+- **A checklist that fits in about 20 inspection points has no sub-checklists.** Since a topic is one point for all species and area types, the sub-checklists per species or type of the source systems are not kept there (BTS, RAUS, BFF, ÖLN, Sömmerung and others); the farm features of the conditions say what concerns a farm. Larger checklists keep one level of sub-checklists (e.g. «Tierschutz», «IP-Suisse»). The small programs of the direct payments (GMF, in-situ, Verzicht auf Pflanzenschutzmittel, Bodenfruchtbarkeit, Stickstoffeinsatz, Phasenfütterung) share one checklist, «Produktionssystem- und weitere Programmbeiträge», which names all their programs.
+- **Small checklists are folded.** A checklist whose sub-checklists together have at most 20 inspection points holds these points itself, and the sub-checklists are dropped; this is the case for most sections of the label checklists on Agricheck. A sub-checklist with one or two points joins the general sub-checklist next to it («… Allgemeines», «Grundanforderungen»), if there is one. The identifiers of a folded checklist are kept on the checklist that took its points, with the former name as `schema:name`.
+- Inspection points belong to the lowest checklist only, not to a broader checklist above it; all inspection points of a broader checklist are found with `?point schema:isPartOf+ ?broader`.
+- A program (`eCH-0264:appliesTo`) is stated once, on the broadest checklist it applies to as a whole, and holds for all checklists below it. A checklist that replaced sub-checklists with programs of their own names all these programs (e.g. «Biodiversitätsförderflächen (BFF)» the programs of all area types).
 
 ## Identifiers
 
