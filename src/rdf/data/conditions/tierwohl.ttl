@@ -18,6 +18,7 @@
 @prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
 @prefix prov:            <http://www.w3.org/ns/prov#> .
 @prefix schema:          <http://schema.org/> .
+@prefix animalcategory:  <https://agriculture.ld.admin.ch/eCH-0264/1/animalcategory/> .
 
 condition:2cd52dc4-a4af-5dd1-a26e-b5bdab9c8276 a eCH-0264:Condition ;
     schema:name "Alle Tiere einer angemeldeten Tierkategorie werden nach den Anforderungen des angemeldeten Tierwohlprogramms gehalten."@de ;
@@ -179,14 +180,18 @@ condition:b6f2cbe2-7d83-5d56-92b9-d4043299334e a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:3d6c8499-91a5-5587-8d7d-046adf45304c ,
         passage:06c9cf00-5300-52d0-9546-0873c62fc19e ;
     eCH-0264:appliesTo program:640376e4-2c2d-5efb-9466-477360447888 ,
-        program:6e320c42-f6da-5da0-a134-2c7ca34bec97 .
+        program:6e320c42-f6da-5da0-a134-2c7ca34bec97 ;
+    eCH-0264:concerns animalcategory:1611 ,
+        animalcategory:1615 .
 
 condition:c2abb840-9fa2-5984-b94f-6fc857920047 a eCH-0264:Condition ;
     schema:name "Bei Einzelhaltung von Zuchtsauen während der Deckzeit sind für jede Tiergruppe am ersten und am letzten Tag Datum und Anzahl Tiere dokumentiert."@de ;
     prov:wasDerivedFrom passage:3d6c8499-91a5-5587-8d7d-046adf45304c ,
         passage:06c9cf00-5300-52d0-9546-0873c62fc19e ;
     eCH-0264:appliesTo program:640376e4-2c2d-5efb-9466-477360447888 ,
-        program:6e320c42-f6da-5da0-a134-2c7ca34bec97 .
+        program:6e320c42-f6da-5da0-a134-2c7ca34bec97 ;
+    eCH-0264:concerns animalcategory:1611 ,
+        animalcategory:1615 .
 
 condition:c21b4460-4e17-5596-aa80-b21c678cef74 a eCH-0264:Condition ;
     schema:name "Kaninchen haben dauernd Zugang zu einem Bereich mit einer Einstreuschicht, die ihnen das Scharren ermöglicht."@de ;
@@ -214,13 +219,15 @@ condition:d3927788-a96b-5508-8b91-9783908a303a a eCH-0264:Condition ;
 condition:ce166004-390e-5fcb-8ee6-43f48dbce59f a eCH-0264:Condition ;
     schema:name "Pro Zibbe mit Jungtieren steht ein separates eingestreutes Nest mit mindestens 0,10 m² zur Verfügung."@de ;
     prov:wasDerivedFrom passage:529e3899-98ba-582a-ba57-f7368c473eb9 ;
-    eCH-0264:appliesTo program:62135bcc-fd82-5aca-a9f2-8197f87b2fc7 .
+    eCH-0264:appliesTo program:62135bcc-fd82-5aca-a9f2-8197f87b2fc7 ;
+    eCH-0264:concerns animalcategory:1861 .
 
 condition:45b38534-915f-5c4a-9952-1eefa820ea0b a eCH-0264:Condition ;
     schema:name "Jede Bucht für abgesetzte Jungtiere umfasst mindestens 2 m²."@de ;
     prov:wasDerivedFrom passage:2eef4727-68ae-5539-a11e-e4858ecd3f08 ,
         passage:14ed4828-a521-5a49-8223-c086263670f6 ;
-    eCH-0264:appliesTo program:62135bcc-fd82-5aca-a9f2-8197f87b2fc7 .
+    eCH-0264:appliesTo program:62135bcc-fd82-5aca-a9f2-8197f87b2fc7 ;
+    eCH-0264:concerns animalcategory:1862 .
 
 condition:295f8bb3-8757-5beb-b7b6-79cd3435367b a eCH-0264:Condition ;
     schema:name "Pro Tier stehen die Mindestflächen nach Anhang 6 Buchstabe A Ziffer 6.5 DZV zur Verfügung: Gesamtfläche, eingestreute Fläche und erhöhte Fläche."@de ;
@@ -262,17 +269,25 @@ condition:f056634e-d0f3-5f4d-b12d-ffdd9cba92f0 a eCH-0264:Condition ;
 condition:dc29433c-faf9-5600-9ec5-d58ecaba33de a eCH-0264:Condition ;
     schema:name "In Ställen für Hennen, Hähne, Junghennen, Junghähne und Küken für die Eierproduktion ist die Lichtstärke von 15 Lux auch dort erreicht, wo das Tageslicht wegen Stalleinrichtungen oder der Distanz zur Fensterfront stark reduziert ist."@de ;
     prov:wasDerivedFrom passage:461b0b62-4f6a-509b-95ee-7ba0fcaf8043 ;
-    eCH-0264:appliesTo program:4c72683c-9aaa-5e6f-9078-a24625c065e6 .
+    eCH-0264:appliesTo program:4c72683c-9aaa-5e6f-9078-a24625c065e6 ;
+    eCH-0264:concerns animalcategory:1751 ,
+        animalcategory:1753 ,
+        animalcategory:1754 ,
+        animalcategory:1755 .
 
 condition:5cd3c75a-2ea3-520d-aaa7-9581fda506b4 a eCH-0264:Condition ;
     schema:name "Mastpoulets stehen spätestens ab dem 10. Lebenstag vom BLV bewilligte erhöhte Sitzgelegenheiten im Umfang der Bewilligung zur Verfügung."@de ;
     prov:wasDerivedFrom passage:a220db03-05bc-50f4-ab5d-ac2811174778 ;
-    eCH-0264:appliesTo program:4c72683c-9aaa-5e6f-9078-a24625c065e6 .
+    eCH-0264:appliesTo program:4c72683c-9aaa-5e6f-9078-a24625c065e6 ;
+    eCH-0264:concerns animalcategory:1757 .
 
 condition:fa115d30-616b-50dd-898b-9b91a0a1fb7d a eCH-0264:Condition ;
     schema:name "Truten stehen spätestens ab dem 10. Lebenstag genügend Rückzugsmöglichkeiten sowie Sitzgelegenheiten auf verschiedenen Höhen zur Verfügung."@de ;
     prov:wasDerivedFrom passage:b8df98c8-09f4-564e-a02e-8ce40242ab21 ;
-    eCH-0264:appliesTo program:4c72683c-9aaa-5e6f-9078-a24625c065e6 .
+    eCH-0264:appliesTo program:4c72683c-9aaa-5e6f-9078-a24625c065e6 ;
+    eCH-0264:concerns animalcategory:1761 ,
+        animalcategory:1762 ,
+        animalcategory:1763 .
 
 condition:ce52f6ca-f26d-5587-97ee-d94ac8ca97fe a eCH-0264:Condition ;
     schema:name "Der AKB ist vollständig gedeckt."@de ;
@@ -302,17 +317,20 @@ condition:d9530579-2602-5412-8562-6ebf28e1499a a eCH-0264:Condition ;
 condition:fffa1e38-b5de-502d-a68f-201f56094a45 a eCH-0264:Condition ;
     schema:name "Bei Mastpoulets beträgt die längste Strecke eines Tieres zur nächstgelegenen AKB-Öffnung höchstens 20 m."@de ;
     prov:wasDerivedFrom passage:147b5af6-1690-5ef4-996c-b72c579fe672 ;
-    eCH-0264:appliesTo program:4c72683c-9aaa-5e6f-9078-a24625c065e6 .
+    eCH-0264:appliesTo program:4c72683c-9aaa-5e6f-9078-a24625c065e6 ;
+    eCH-0264:concerns animalcategory:1757 .
 
 condition:d9b5e1f5-db39-5cdf-8e9e-e657ba883932 a eCH-0264:Condition ;
     schema:name "Alle Mastpoulets werden während mindestens 30 Tagen gemästet."@de ;
     prov:wasDerivedFrom passage:01880676-310c-57c8-b85d-3c55e2b05f5d ;
-    eCH-0264:appliesTo program:4c72683c-9aaa-5e6f-9078-a24625c065e6 .
+    eCH-0264:appliesTo program:4c72683c-9aaa-5e6f-9078-a24625c065e6 ;
+    eCH-0264:concerns animalcategory:1757 .
 
 condition:98a902fe-f834-5c72-832b-58f0a609d7cf a eCH-0264:Condition ;
     schema:name "Alle Mastpoulets werden während mindestens 56 Tagen gemästet."@de ;
     prov:wasDerivedFrom passage:0e81c472-d6ef-5087-8a5e-f8bf5c3f437f ;
-    eCH-0264:appliesTo program:e7020962-9603-52d3-bf17-ed609b65cecd .
+    eCH-0264:appliesTo program:e7020962-9603-52d3-bf17-ed609b65cecd ;
+    eCH-0264:concerns animalcategory:1757 .
 
 condition:e721d2e9-e06f-5856-be1b-ad80300193d1 a eCH-0264:Condition ;
     schema:name "Nutzgeflügel hat jeden Tag von spätestens 13 Uhr bis mindestens 16 Uhr, mindestens aber während fünf Stunden, Zugang zu einer Weide."@de ;
@@ -326,7 +344,11 @@ condition:168e861c-e563-5cfe-9280-8bd18cbe0508 a eCH-0264:Condition ;
     schema:name "Wird bei Hennen, Hähnen, Junghennen, Junghähnen und Küken für die Eierproduktion die Weide zwischen dem 1. November und dem 30. April durch eine ungedeckte Auslauffläche ersetzt, umfasst diese mindestens 43 m² je 1000 Tiere und ist mit einem Material bedeckt, in dem die Tiere scharren können."@de ;
     prov:wasDerivedFrom passage:8c4db4e5-349e-59c9-aae7-b1e09a25d9d1 ,
         passage:8ed15c5c-a287-59e6-b277-8327b7fa838e ;
-    eCH-0264:appliesTo program:e7020962-9603-52d3-bf17-ed609b65cecd .
+    eCH-0264:appliesTo program:e7020962-9603-52d3-bf17-ed609b65cecd ;
+    eCH-0264:concerns animalcategory:1751 ,
+        animalcategory:1753 ,
+        animalcategory:1754 ,
+        animalcategory:1755 .
 
 condition:e5a41ca1-3685-5bdb-8baf-167387d2523c a eCH-0264:Condition ;
     schema:name "Die Öffnungen zur Weide haben mindestens die Masse der Öffnungen zum AKB."@de ;
@@ -387,7 +409,8 @@ condition:24932efb-abdd-577e-809f-59daf01344f8 a eCH-0264:Condition ;
 condition:c9e9911b-0712-5c82-bcaf-f58ee91b14ff a eCH-0264:Condition ;
     schema:name "Säugenden Zuchtsauen wird während jeder Säugeperiode an mindestens 20 Tagen ein mindestens einstündiger Auslauf gewährt."@de ;
     prov:wasDerivedFrom passage:3690d8ae-636c-5b0d-9ddf-6cc2997931f6 ;
-    eCH-0264:appliesTo program:6e320c42-f6da-5da0-a134-2c7ca34bec97 .
+    eCH-0264:appliesTo program:6e320c42-f6da-5da0-a134-2c7ca34bec97 ;
+    eCH-0264:concerns animalcategory:1611 .
 
 condition:5c480295-e9cf-56f4-b43d-1a0744af311e a eCH-0264:Condition ;
     schema:name "Die befestigte Auslauffläche für Schweine erreicht die Mindestflächen nach Anhang 6 Buchstabe B Ziffer 3.3 DZV und ist zu mindestens 50 Prozent ungedeckt."@de ;
@@ -406,13 +429,17 @@ condition:34b74626-5eef-5b12-8e59-52f6be23e659 a eCH-0264:Condition ;
     schema:description "Bei dauerndem Zugang zu befestigten Flächen kann die Weidefläche um höchstens 500 m² bzw. 800 m² kleiner sein."@de ;
     prov:wasDerivedFrom passage:56fe88e2-04b6-5ee9-9a45-57288f9d4f73 ,
         passage:da250af3-eb57-532a-bdf9-787e7ca79fc9 ;
-    eCH-0264:appliesTo program:01512a53-681f-5db0-8462-859d3402826a .
+    eCH-0264:appliesTo program:01512a53-681f-5db0-8462-859d3402826a ;
+    eCH-0264:concerns animalcategory:1575 ,
+        animalcategory:1578 .
 
 condition:9ea2a239-dcfe-55bb-8b36-8544e7c807db a eCH-0264:Condition ;
     schema:name "Die Weidefläche für Bisons beträgt mindestens 2500 m² für die ersten fünf Tiere und 240 m² für jedes weitere."@de ;
     schema:description "Bei dauerndem Zugang zu befestigten Flächen kann die Weidefläche um höchstens 500 m² kleiner sein."@de ;
     prov:wasDerivedFrom passage:e1fdecab-5d92-554f-8e6f-ca3820733833 ;
-    eCH-0264:appliesTo program:01512a53-681f-5db0-8462-859d3402826a .
+    eCH-0264:appliesTo program:01512a53-681f-5db0-8462-859d3402826a ;
+    eCH-0264:concerns animalcategory:1571 ,
+        animalcategory:1572 .
 
 condition:a95db6f5-a925-5bb8-8e90-46eeb2d6931c a eCH-0264:Condition ;
     schema:name "Vom 1. November bis zum 30. April hatte jedes Tier an mindestens 22 Tagen pro Monat Auslauf auf einer Auslauffläche oder einer Weide."@de ;

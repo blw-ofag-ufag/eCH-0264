@@ -16,6 +16,8 @@
 @prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
 @prefix prov:            <http://www.w3.org/ns/prov#> .
 @prefix schema:          <http://schema.org/> .
+@prefix animalgroup:     <https://agriculture.ld.admin.ch/eCH-0264/1/animalgroup/> .
+@prefix cultivationtype: <https://agriculture.ld.admin.ch/crops/cultivationtype/> .
 
 condition:b32015b4-45be-567c-8703-a212884d1018 a eCH-0264:Condition ;
     schema:name "Im Punktesystem Biodiversität erreicht der Betrieb mindestens 15 Punkte."@de ;
@@ -69,7 +71,9 @@ condition:5d808f30-ed24-56d5-9b70-a18290ecb6b3 a eCH-0264:Condition ;
 condition:4dc227f1-de29-5aba-a56d-ad218fdf150c a eCH-0264:Condition ;
     schema:name "Der Nutzungstyp Obstbau ist nur erfasst, wenn der Betrieb mindestens 80 Hochstammbäume je 10 ha LN aufweist oder die Obstanlage mindestens 8 Prozent der LN umfasst."@de ;
     prov:wasDerivedFrom passage:502972ff-10dd-587d-bc20-10852237a467 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:5 ,
+        cultivationtype:921 .
 
 condition:45d37170-67c3-54f4-81a3-342e0357d708 a eCH-0264:Condition ;
     schema:name "Als BFF der Qualitätsstufe II sind nur Flächen und Bäume erfasst, welche die Qualitätsstufe II erfüllen oder für die ein Naturschutzvertrag mit dem Kanton oder der Gemeinde besteht."@de ;
@@ -87,14 +91,22 @@ condition:b29bb458-a0e9-55da-abb9-1429fba3acc6 a eCH-0264:Condition ;
         passage:bc4121f2-9b34-5fe8-8feb-395750e0c505 ,
         passage:ec10bf6f-d22e-50a0-b6a4-ad6be6f53e0d ,
         passage:1ae8690c-8fc0-511a-8bd8-ec9be52ee4a1 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:8 ,
+        cultivationtype:611 ,
+        cultivationtype:612 ,
+        cultivationtype:635 ,
+        cultivationtype:717 .
 
 condition:1c77af93-be39-5170-a0f0-09bff8ea3b0d a eCH-0264:Condition ;
     schema:name "Als BFF mit Strukturvielfalt erfasste extensiv genutzte Weiden und Waldweiden weisen auf mindestens 5 Prozent der Fläche Kleinstrukturen auf."@de ;
     prov:wasDerivedFrom passage:4df73d96-7a1c-5cfe-a449-b47e4120a3cb ,
         passage:96278ec8-5c65-54ec-a712-60c59f9549c2 ,
         passage:1ae8690c-8fc0-511a-8bd8-ec9be52ee4a1 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:617 ,
+        cultivationtype:618 ,
+        cultivationtype:625 .
 
 condition:61480ea8-1218-534f-b50c-a3f0f4e7774a a eCH-0264:Condition ;
     schema:name "Als BFF mit Strukturvielfalt erfasste Hecken, Feld- und Ufergehölze weisen mindestens eine Kleinstruktur pro 7 Aren auf."@de ;
@@ -102,7 +114,8 @@ condition:61480ea8-1218-534f-b50c-a3f0f4e7774a a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:4df73d96-7a1c-5cfe-a449-b47e4120a3cb ,
         passage:271a2314-b4ef-5993-9fd4-accf6c55defd ,
         passage:1ae8690c-8fc0-511a-8bd8-ec9be52ee4a1 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:9 .
 
 condition:a1afeb47-3579-57ee-9779-703dd8c594b3 a eCH-0264:Condition ;
     schema:name "Als Kleinstrukturen angerechnete Gräben, Bächlein und Trockenmauern sind mindestens 4 Laufmeter lang, Teiche, Tümpel, Ruderal- und offene Bodenflächen mindestens 4 m² gross, und Stein-, Ast- und Holzhaufen sowie Hecken und Gebüsche mindestens 4 m² gross und 0,5 m hoch."@de ;
@@ -125,7 +138,8 @@ condition:2b3e2d22-73d4-53e5-8ebc-3f46967abf09 a eCH-0264:Condition ;
 condition:69d1e3b9-f3cb-530d-badc-c85edde5de09 a eCH-0264:Condition ;
     schema:name "Als BFF mit Strukturvielfalt erfasste Uferwiesen werden nicht vor dem 15. Juni geschnitten."@de ;
     prov:wasDerivedFrom passage:bc4121f2-9b34-5fe8-8feb-395750e0c505 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:635 .
 
 condition:be0c1046-42eb-5edb-9911-e36746a7b6aa a eCH-0264:Condition ;
     schema:name "Als Nützlingsstreifen mit Strukturvielfalt sind nur mehrjährige Nützlingsstreifen auf offener Ackerfläche ab dem zweiten Standjahr erfasst."@de ;
@@ -134,23 +148,31 @@ condition:be0c1046-42eb-5edb-9911-e36746a7b6aa a eCH-0264:Condition ;
         passage:d5e56674-6068-588f-bf5c-680f070ce84a ,
         passage:2387078e-af59-5b05-9d90-41c9e9569a0a ,
         passage:19660dd3-b80e-5c92-a124-09ed176616e9 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:572 .
 
 condition:570cf98b-dca0-5936-a9b6-51116b622c67 a eCH-0264:Condition ;
     schema:name "Als BFF mit Strukturvielfalt erfasste Wiesen mit gestaffelter Nutzung lassen auch bei der letzten Schnittstaffel 10 Prozent der Fläche als Altgras stehen."@de ;
     prov:wasDerivedFrom passage:39fa5dfb-836c-56e3-87df-ee4ace96c131 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:2 .
 
 condition:f26440a0-88ee-5276-ad7c-8131b213721f a eCH-0264:Condition ;
     schema:name "Auf Ackerschonstreifen werden keine Dünger ausgebracht."@de ;
     schema:description "Strenger als die Direktzahlungsverordnung, die nur stickstoffhaltige Dünger ausschliesst."@de ;
     prov:wasDerivedFrom passage:eb9c651d-5197-5bf2-82a3-5f75439a0c74 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:555 ,
+        cultivationtype:564 ,
+        cultivationtype:565 ,
+        cultivationtype:571 ,
+        cultivationtype:950 .
 
 condition:f62325b6-e1dd-5b23-bdf6-57207484c5f7 a eCH-0264:Condition ;
     schema:name "Hochstamm-Feldobstbäume werden über das 10. Standjahr hinaus mindestens alle drei Jahre geschnitten, ausgenommen Nussbäume, Edelkastanien und Wildobst."@de ;
     prov:wasDerivedFrom passage:8c7ed40c-2ed2-57d6-8ae7-194c0dac60ae ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:921 .
 
 condition:1639a6c5-39ff-5879-b26e-0993a3f93eab a eCH-0264:Condition ;
     schema:name "Grossflächige BFF mit Qualität sind in Einheiten zu je vollen 25 Aren einer einzelnen BFF erfasst."@de ;
@@ -163,7 +185,14 @@ condition:8dd0846c-fb3b-52a1-8853-2a1b62a9c713 a eCH-0264:Condition ;
     schema:description "Hochwertig sind Wiesen, Weiden, Waldweiden und Hecken der Qualitätsstufe II sowie alle Streueflächen. Die Projektqualität zählt ab 2026 nicht mehr."@de ;
     prov:wasDerivedFrom passage:f689f2c9-29cb-58b7-b2e1-791b821e7bd6 ,
         passage:84a8c1bb-1587-5faf-8599-984a250624d2 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:8 ,
+        cultivationtype:9 ,
+        cultivationtype:611 ,
+        cultivationtype:612 ,
+        cultivationtype:617 ,
+        cultivationtype:618 ,
+        cultivationtype:625 .
 
 condition:59b30e05-15df-5a6e-bdb3-37efb1fedbc5 a eCH-0264:Condition ;
     schema:name "Für die räumliche Verteilung sind nur einzelne BFF von mindestens 10 Aren erfasst, jede Fläche unabhängig von ihrer Grösse als ein Element."@de ;
@@ -175,81 +204,109 @@ condition:59b30e05-15df-5a6e-bdb3-37efb1fedbc5 a eCH-0264:Condition ;
 condition:12b163b1-0073-5af1-8c11-ed582358b6cd a eCH-0264:Condition ;
     schema:name "In den mit Kleinflächen angerechneten Getreide-, Raps-, Sonnenblumen- und Maisfeldern sind pro Hektare mindestens drei Kleinflächen von 3 × 9 m oder ein Streifen von 3 × 25 m oder 2 × 40 m angelegt."@de ;
     prov:wasDerivedFrom passage:fda59b6b-8f63-5234-ba37-99fc719228bd ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:14 ,
+        cultivationtype:493 ,
+        cultivationtype:494 .
 
 condition:e3363bb8-c30e-5911-9d01-3643e2401737 a eCH-0264:Condition ;
     schema:name "Die Kleinflächen liegen gleichmässig verteilt und nicht an Ackerrändern oder Fahrgassen."@de ;
     prov:wasDerivedFrom passage:fda59b6b-8f63-5234-ba37-99fc719228bd ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:14 ,
+        cultivationtype:493 ,
+        cultivationtype:494 .
 
 condition:7110981f-ff53-5d17-be3a-fd2a9f4c66ac a eCH-0264:Condition ;
     schema:name "Auf den Kleinflächen wird nicht gestriegelt."@de ;
     prov:wasDerivedFrom passage:fda59b6b-8f63-5234-ba37-99fc719228bd ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:14 ,
+        cultivationtype:493 ,
+        cultivationtype:494 .
 
 condition:9c03e562-5317-53e8-810e-2bd10f1f642f a eCH-0264:Condition ;
     schema:name "In Kulturen mit Kleinflächen werden ab der Saat der Hauptkultur keine Herbizide eingesetzt, ausser zur Bekämpfung von Blacken, Ackerkratzdisteln und Winden von Hand oder mit der Rückenspritze."@de ;
     prov:wasDerivedFrom passage:fda59b6b-8f63-5234-ba37-99fc719228bd ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:14 ,
+        cultivationtype:493 ,
+        cultivationtype:494 .
 
 condition:aa256649-027e-5b13-80ab-918569374ff4 a eCH-0264:Condition ;
     schema:name "Getreide in weiter Reihe ist mit einem Reihenabstand von mindestens 30 cm gesät."@de ;
     schema:description "Alternativ anrechenbar sind Getreideflächen, die als regionsspezifische Biodiversitätsförderfläche Typ 16 angemeldet sind; dann gelten die kantonalen Vorgaben."@de ;
     prov:wasDerivedFrom passage:6f765c5e-aaad-5839-89ee-9651cca47a93 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:14 .
 
 condition:e5f0ee61-89f8-5974-9ab9-5b91965452d2 a eCH-0264:Condition ;
     schema:name "In Getreide in weiter Reihe wird das Unkraut im Frühjahr höchstens einmal reguliert, entweder durch Striegeln bis zum 15. April oder durch eine Herbizidbehandlung."@de ;
     schema:description "Alternativ anrechenbar sind Getreideflächen, die als regionsspezifische Biodiversitätsförderfläche Typ 16 angemeldet sind."@de ;
     prov:wasDerivedFrom passage:6f765c5e-aaad-5839-89ee-9651cca47a93 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:14 .
 
 condition:4131a2ed-43f1-5ddf-a7f6-ba4463089a87 a eCH-0264:Condition ;
     schema:name "Als Sommergetreide angerechnetes Getreide ist nach dem 15. Februar gesät."@de ;
     prov:wasDerivedFrom passage:528edd39-21a4-5ea3-802f-afaae6ac82fc ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:14 .
 
 condition:4609bac0-0380-5586-a074-614442f12c51 a eCH-0264:Condition ;
     schema:name "Die angerechnete überwinternde Gründüngung ist vor dem 30. November gesät."@de ;
     prov:wasDerivedFrom passage:eb75bf5d-a6a6-5d3d-8bda-4fb25f620809 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:1 ,
+        cultivationtype:22 .
 
 condition:b186e5dd-8347-5293-afd3-7ce3b3829813 a eCH-0264:Condition ;
     schema:name "Die angerechnete überwinternde Gründüngung wird nicht futterbaulich genutzt."@de ;
     prov:wasDerivedFrom passage:eb75bf5d-a6a6-5d3d-8bda-4fb25f620809 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:1 ,
+        cultivationtype:22 .
 
 condition:7a5331ca-19f9-5cd5-bc74-e1e8cd4d92c5 a eCH-0264:Condition ;
     schema:name "Die angerechnete überwinternde Gründüngung wird nicht vor dem 15. Februar umgebrochen oder gemulcht."@de ;
     prov:wasDerivedFrom passage:eb75bf5d-a6a6-5d3d-8bda-4fb25f620809 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:1 ,
+        cultivationtype:22 .
 
 condition:7622a890-12da-5a5c-ac61-7fdbeab43cc1 a eCH-0264:Condition ;
     schema:name "Im angerechneten Mais mit Untersaat ist zwischen den Reihen eine Klee-Gras-Mischung gesät."@de ;
     prov:wasDerivedFrom passage:b5d582c7-e7e6-5222-8e87-6f8f28930f05 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:497 .
 
 condition:1f4eb2f2-5b53-54bd-a170-1849e0acba78 a eCH-0264:Condition ;
     schema:name "Im angerechneten Mais mit Untersaat werden Herbizide nicht flächig eingesetzt."@de ;
     prov:wasDerivedFrom passage:b5d582c7-e7e6-5222-8e87-6f8f28930f05 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:497 .
 
 condition:90b89b43-2116-5c17-b14a-8864e29270c6 a eCH-0264:Condition ;
     schema:name "In den angerechneten Getreide-, Raps- und Sonnenblumenflächen mit Untersaat ist zwischen den Reihen eine Untersaatmischung gesät."@de ;
     prov:wasDerivedFrom passage:66b064dc-5f16-5be1-a07d-2bd2bf80f213 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:14 ,
+        cultivationtype:493 ,
+        cultivationtype:494 .
 
 condition:2d5aa5a9-fc45-59a8-be3b-4afb8a17ea04 a eCH-0264:Condition ;
     schema:name "Auf den angerechneten Buntbrachen wird pro Jahr ein Viertel der Fläche ab dem 1. Oktober mit Pflug, Grubber oder Egge oberflächlich bearbeitet."@de ;
     schema:description "Rotationsbrachen sind für diese Massnahme nicht anrechenbar."@de ;
     prov:wasDerivedFrom passage:29bc5b00-266c-5064-ad0e-669eadc0b983 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:556 .
 
 condition:5f608d27-8401-5220-adb9-3b34186a37dd a eCH-0264:Condition ;
     schema:name "Auf den als herbizidfrei angerechneten Ackerkulturen werden ab der Ernte der Vorkultur keine Herbizide eingesetzt, auch nicht als Band- oder Einzelstockbehandlung."@de ;
     schema:description "Kunstwiesen sind nicht anrechenbar. Bei Kartoffeln gilt der Verzicht auch für Herbizide zur Krautvernichtung."@de ;
     prov:wasDerivedFrom passage:fbeffd01-c37a-5e20-9068-aaaf41b86e53 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:910 .
 
 condition:c81388bb-9d31-5ca4-98bd-f930dd30e68c a eCH-0264:Condition ;
     schema:name "Für Flächen, die im Punktesystem Biodiversität mit einer einem Produktionssystembeitrag entsprechenden Massnahme angerechnet sind, ist der entsprechende Produktionssystembeitrag angemeldet und die angerechnete Fläche stimmt mit der angemeldeten überein."@de ;
@@ -267,22 +324,26 @@ condition:69f29de5-3a6c-53d8-9ee5-87d03c76a4ae a eCH-0264:Condition ;
     schema:description "Messerbalken sind z. B. Busatis, Motormäher und Sense."@de ;
     prov:wasDerivedFrom passage:82f49bee-ef57-5565-b38f-76e2b9c45d72 ,
         passage:62d5b1ea-245d-5019-80a2-c1f8d5b442e7 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:114 .
 
 condition:694278cb-51f0-54fb-8446-be3057da97a2 a eCH-0264:Condition ;
     schema:name "Auf Wiesen mit gestaffelter Nutzung erfolgt ein Schnitt vor dem Schnittzeitpunkt nach Direktzahlungsverordnung nur, wenn die Abweichung in einem Vernetzungsprojekt oder Naturschutzvertrag schriftlich vereinbart ist."@de ;
     prov:wasDerivedFrom passage:39fa5dfb-836c-56e3-87df-ee4ace96c131 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:2 .
 
 condition:eb1271aa-a652-516c-af2a-a90111abb006 a eCH-0264:Condition ;
     schema:name "Als extensives Grünland in Hochstammobstgärten ist nur extensiv oder wenig intensiv genutztes Grünland angerechnet, das innerhalb des Umrisses der äussersten Bäume plus 15 m eines geschlossenen Bestands von mindestens 10 Bäumen mit höchstens 30 m Abstand liegt."@de ;
     prov:wasDerivedFrom passage:1e52485f-d535-5002-899d-296ad23e3ae8 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:921 .
 
 condition:2eb86552-52d2-5120-8e20-444eacf2d7a3 a eCH-0264:Condition ;
     schema:name "Die als ohne Silage angerechneten intensiven Wiesen werden vor dem 1. September nicht siliert."@de ;
     prov:wasDerivedFrom passage:c83bdbdd-4090-5274-adb2-05edc8c02a4e ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:114 .
 
 condition:6f98e466-4a16-5d27-92a4-7335a4c0c18e a eCH-0264:Condition ;
     schema:name "Der angerechnete aufgewertete Waldrand wird alle vier bis sechs Jahre gepflegt."@de ;
@@ -298,28 +359,36 @@ condition:a787e3ef-13b9-55c1-8936-59cce081f46d a eCH-0264:Condition ;
 condition:cc28f6bb-09fb-5e66-947b-b73e82c54ac5 a eCH-0264:Condition ;
     schema:name "Feldränder im Ackerbau werden ganzjährig nicht gemulcht."@de ;
     prov:wasDerivedFrom passage:ce1291a2-dda0-5790-90c8-a84f2ce0c3bf ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:1 .
 
 condition:6d9bbd64-2609-55e9-8c39-d386db9f1971 a eCH-0264:Condition ;
     schema:name "Feldränder im Ackerbau werden frühestens acht Wochen nach dem vorangehenden Schnitt wieder geschnitten."@de ;
     prov:wasDerivedFrom passage:ce1291a2-dda0-5790-90c8-a84f2ce0c3bf ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:1 .
 
 condition:d58d07b0-2b5a-5402-8868-bda48251d2cb a eCH-0264:Condition ;
     schema:name "Die als alte Tierrassen angerechneten Tiere sind Herdebuchtiere einer Rasse der IP-SUISSE-Liste regionaltypischer, gefährdeter Tierrassen."@de ;
     prov:wasDerivedFrom passage:8ad8abe7-13f5-5167-9151-2d6c173d607c ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:bbf5587d-7467-5943-ae8f-3a43f83ca88c a eCH-0264:Condition ;
     schema:name "Als alte Nutzpflanzensorten sind nur Getreide-, Kartoffel- und Obstsorten der Liste Fructus angerechnet, ohne Sorten auf Niederstammanlagen und ohne Wildobst."@de ;
     schema:description "Für alte Obstbaumsorten zählt pro Baum eine Are."@de ;
     prov:wasDerivedFrom passage:0fd89587-c870-5956-b792-25a0e1156e10 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:5 ,
+        cultivationtype:14 ,
+        cultivationtype:410 ,
+        cultivationtype:921 .
 
 condition:eede6afb-7e83-5f43-b087-10df152e55e7 a eCH-0264:Condition ;
     schema:name "Die angerechneten Bienenvölker sind in den Strukturdaten erfasst oder während mindestens sechs Monaten auf der Betriebsfläche stationiert."@de ;
     prov:wasDerivedFrom passage:20927db9-c9ee-5db6-a11f-c4ed9c158ea5 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns animalgroup:Bees .
 
 condition:93d171f6-7117-548d-b335-6fb1e229b772 a eCH-0264:Condition ;
     schema:name "Für angerechnete Massnahmen zur Förderung von Zielarten sind Art der Massnahme, Zeitaufwand und Flächenaufwand beschrieben."@de ;
@@ -331,197 +400,233 @@ condition:546fbecb-ef09-52cc-89ba-3048959b2489 a eCH-0264:Condition ;
     schema:name "Jeder angerechnete Typ mehrjähriger Acker-BFF macht mindestens 10 Prozent der gesamten Acker-BFF in der Gemüsefläche aus."@de ;
     schema:description "Anrechenbar sind Bunt- und Rotationsbrachen, Säume auf Ackerland und mehrjährige Nützlingsstreifen; Punkte gibt es ab zwei Typen."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:d7c4b8ab-f7b4-5937-a150-0f3ff3fbad06 a eCH-0264:Condition ;
     schema:name "Die angerechneten Acker-BFF in der Gemüsefläche sind als Nachfolgekultur einer Gemüsekultur angelegt oder grenzen während ihrer Standdauer mindestens einmal an eine Gemüseparzelle und liegen höchstens 50 m von einer Gemüseparzelle entfernt."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:ced80bd4-557a-5702-afad-b795a20881dc a eCH-0264:Condition ;
     schema:name "Die angerechneten Nützlingsstreifen grenzen mit mindestens einer Längsseite an eine Gemüseanbaufläche."@de ;
     schema:description "Bei mehrjährigen Nützlingsstreifen genügt es, wenn dies mindestens einmal während der Standdauer zutrifft."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:1629610c-61be-5f98-9460-972769afbaa8 a eCH-0264:Condition ;
     schema:name "Die angerechneten Nützlingsstreifen in oder neben Gemüseparzellen werden frühestens am 15. August umgebrochen."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:c975424f-16e7-539c-91d8-eae49e6fa04c a eCH-0264:Condition ;
     schema:name "Auf der an einen angerechneten Nützlingsstreifen angrenzenden Gemüsefläche werden in einer Pufferzone von mindestens 3 m keine chemisch-synthetischen Insektizide eingesetzt."@de ;
     schema:description "Erlaubt sind natürliche Wirkstoffe und Mikroorganismen nach Anhang 1 Teil B PSMV."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:699000fb-567a-5e8d-95bc-98b319e2ae0d a eCH-0264:Condition ;
     schema:name "In den mit nützlingsfördernden Begleitpflanzen angerechneten Gemüsekulturen stehen innerhalb der Kulturreihen durchschnittlich mindestens 10 Begleitpflanzen pro Are."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:de8cb63f-2e98-58bc-9ea7-3478e577e2eb a eCH-0264:Condition ;
     schema:name "Auf den mit nützlingsfördernden Begleitpflanzen angerechneten Gemüseflächen werden keine Herbizide eingesetzt."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:eb74420e-2ce4-5055-8dee-b38612bbfde6 a eCH-0264:Condition ;
     schema:name "Auf den mit nützlingsfördernden Begleitpflanzen angerechneten Gemüseflächen werden keine chemisch-synthetischen Insektizide eingesetzt."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:463a408a-ca71-58c3-9170-d9433edc0a6f a eCH-0264:Condition ;
     schema:name "Die angerechneten begrünten Fahrgassen sind auf der ganzen Länge der Parzelle mindestens in Achsbreite angesät."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:2de4bdd4-e806-5023-bc01-aeb8d54f9f10 a eCH-0264:Condition ;
     schema:name "Die angerechneten begrünten Fahrgassen bestehen mindestens während der Anlagedauer der Hauptkultur."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:0a613676-5b24-50e8-aed2-368d113c31ba a eCH-0264:Condition ;
     schema:name "Für die angerechneten begrünten Fahrgassen, Randstrukturen, Querstreifen und Sommer-Zwischenfrüchte im Gemüsebau ist eine arten- oder blütenreiche Mischung und keine Reinsaat oder reine Gräsermischung gesät."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:fcfd79a0-37e1-53f9-b8ac-39c01d73710f a eCH-0264:Condition ;
     schema:name "Angerechnete begrünte Fahrgassen, Randstrukturen, Querstreifen und Wiesenstreifen im Gemüsebau werden mit mindestens sechs Wochen zwischen zwei Schnitten gemäht."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:d33ed0da-38de-5e9a-85ee-fcfa946240c9 a eCH-0264:Condition ;
     schema:name "Angerechnete begrünte Fahrgassen, Randstrukturen, Querstreifen und Wiesenstreifen im Gemüsebau werden nicht gemulcht."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:5a7270c4-c972-5ad2-a378-4b5187f538fc a eCH-0264:Condition ;
     schema:name "Auf angerechneten begrünten Fahrgassen, Randstrukturen, Querstreifen, Wiesenstreifen und Nützlingsstreifen im Gemüsebau werden weder Dünger noch Pflanzenschutzmittel ausgebracht."@de ;
     schema:description "Bei Wiesenstreifen entlang von Folientunneln ist die Einzelstockbekämpfung von Problemunkräutern erlaubt."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:ecb595f1-e6d6-58c9-a9a9-f00ec4820936 a eCH-0264:Condition ;
     schema:name "Auf angerechneten Randstrukturen, Querstreifen und Wiesenstreifen im Gemüsebau wird kein Mähaufbereiter eingesetzt."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:76ea6c9c-bc8d-5909-9c60-29dddd31bd89 a eCH-0264:Condition ;
     schema:name "Die angerechneten Randstrukturen und Querstreifen sind mindestens 3 m breit und liegen entlang der ganzen Längsseite oder quer innerhalb der Gemüseanbaufläche, nicht im Vorgewende."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:56e9c24f-432f-5ce1-8465-419f9d52723d a eCH-0264:Condition ;
     schema:name "Angerechnete Randstrukturen und Querstreifen im Gemüsebau werden nicht befahren und nicht als Lagerfläche genutzt."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:682c51d5-12de-5b02-aafa-b8f819163db4 a eCH-0264:Condition ;
     schema:name "Die angerechneten Randstrukturen und Querstreifen sind nicht als BFF angemeldet."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:6a735f58-c304-53c5-acf4-c1b3ff45f86f a eCH-0264:Condition ;
     schema:name "Auf jeder Teilfläche der angerechneten aufgewerteten Randstrukturen sind mindestens zwei Kleinstrukturen pro 3 Aren angelegt und gepflegt."@de ;
     schema:description "Beispiel: 8 Aren Randfläche erfordern 6 Kleinstrukturen."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ,
         passage:4df73d96-7a1c-5cfe-a449-b47e4120a3cb ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:b90e2199-9191-5dd9-871e-1f6ecf0b2fcf a eCH-0264:Condition ;
     schema:name "Die angerechnete blühende Sommer-Zwischenfrucht ist spätestens am 30. Juni gesät."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ,
         passage:c474e2d2-753c-5c7e-8e10-3f7f66886997 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:16ff3a93-b0de-5998-bb37-1295bda0aab6 a eCH-0264:Condition ;
     schema:name "Die angerechnete blühende Sommer-Zwischenfrucht steht mindestens acht Wochen."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ,
         passage:c474e2d2-753c-5c7e-8e10-3f7f66886997 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:c205e8e5-9e72-5d84-9773-9d5812cc7538 a eCH-0264:Condition ;
     schema:name "Bei angerechneter Vielfalt an Gemüsekulturen macht jede angerechnete botanische Pflanzenfamilie mindestens 8 Prozent der Freiland-Gemüsefläche aus, bei sieben oder mehr Familien mindestens 4 Prozent."@de ;
     schema:description "Anrechenbar sind Betriebe mit mindestens fünf Familien; Dauer- und Gewächshauskulturen zählen nicht."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ,
         passage:c474e2d2-753c-5c7e-8e10-3f7f66886997 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:e50e65dc-9895-52d2-9923-5f36ef766dc7 a eCH-0264:Condition ;
     schema:name "Folientunnel, Nützlingsstreifen und Begleitpflanzungen im gedeckten Anbau sowie Wiesenstreifen entlang von Folientunneln sind im Betriebsplan eingezeichnet."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:7 .
 
 condition:a7590542-73d4-5e7b-b59a-2cefc22438ca a eCH-0264:Condition ;
     schema:name "Der angerechnete artenreiche Wiesenstreifen entlang von Folientunneln ist mindestens 1 m breit."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ,
         passage:c474e2d2-753c-5c7e-8e10-3f7f66886997 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:7 .
 
 condition:c2c51d99-7e18-5db8-853f-7782f6dbe821 a eCH-0264:Condition ;
     schema:name "Der angerechnete artenreiche Wiesenstreifen entlang von Folientunneln wird höchstens zweimal jährlich gemäht."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:7 .
 
 condition:97fa305f-b03e-5824-886d-eb429f9ca687 a eCH-0264:Condition ;
     schema:name "Die für die naturnahe Umgebungsgestaltung angerechneten Flächen entlang gedeckter Anbauflächen weisen einen Strukturanteil von mindestens 10 Prozent auf."@de ;
     schema:description "Anrechenbar sind Stein-, Gehölz-, Totholz- und Feuchtstrukturen; Altgrasflächen zählen nicht."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:7 .
 
 condition:861fe7cc-4dca-56da-bd15-e4a64fcda5c5 a eCH-0264:Condition ;
     schema:name "Die Aufwertungs- und Pflegemassnahmen der naturnahen Umgebungsgestaltung um gedeckte Anbauflächen sind dokumentiert."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:7 .
 
 condition:6c35638b-5ba4-5532-964a-8eefe3ba4e5b a eCH-0264:Condition ;
     schema:name "Auf den Flächen der naturnahen Umgebungsgestaltung um gedeckte Anbauflächen werden ausdauernde Problemunkräuter und invasive Neophyten regelmässig beseitigt."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:7 .
 
 condition:fca30fcb-3522-5f74-985f-13f3620ee386 a eCH-0264:Condition ;
     schema:name "In den mit Untersaat angerechneten Gemüseparzellen ist zwischen den Kulturreihen der Hauptkultur eine Untersaat gesät."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ,
         passage:c474e2d2-753c-5c7e-8e10-3f7f66886997 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:66b0d682-4a78-5b47-b64c-9e676b3220fe a eCH-0264:Condition ;
     schema:name "Auf den mit Untersaat angerechneten Gemüseparzellen werden keine Herbizide eingesetzt."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:abc2e634-e5c3-5d28-921b-7805886408f7 a eCH-0264:Condition ;
     schema:name "Auf den mit vollständigem Herbizidverzicht angerechneten Gemüseparzellen werden für alle Kulturen und auch zwischen den Kulturen keine Herbizide eingesetzt, auch keine Bandbehandlungen."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ,
         passage:c474e2d2-753c-5c7e-8e10-3f7f66886997 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:49665903-f07f-55ee-9cab-0b10cabef83d a eCH-0264:Condition ;
     schema:name "Auf den ohne chemisch-synthetische Insektizide und Akarizide angerechneten Gemüseparzellen werden als Insektizide und Akarizide für alle Kulturen nur Mikroorganismen und natürliche Wirkstoffe ohne Spinosad und Pyrethrine eingesetzt."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ,
         passage:c474e2d2-753c-5c7e-8e10-3f7f66886997 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:62516f75-c6dc-56fb-bb53-4428af1b16cb a eCH-0264:Condition ;
     schema:name "Auf den mit vollständigem Fungizidverzicht angerechneten Gemüseparzellen werden für alle Kulturen keine chemisch-synthetischen und keine natürlichen Fungizide eingesetzt."@de ;
     prov:wasDerivedFrom passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ,
         passage:c474e2d2-753c-5c7e-8e10-3f7f66886997 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:aadea81d-b7cc-5662-97a1-1324761ee376 a eCH-0264:Condition ;
     schema:name "Die als robuste Rebsorten angerechnete Rebfläche ist mit Sorten bestockt, die im Kreisschreiben zu Massnahmen der Strukturverbesserung aufgeführt sind."@de ;
     prov:wasDerivedFrom passage:633ef83c-5531-534e-9ef0-729e355ffdce ,
         passage:cba80683-fdbd-5eb3-b6ed-52ca7c035f0c ;
     eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ,
-        program:6248def1-6f21-5a37-8def-91464e8051cd .
+        program:6248def1-6f21-5a37-8def-91464e8051cd ;
+    eCH-0264:concerns cultivationtype:4 .
 
 condition:429a6707-a042-502c-8391-dd2b23f5ff36 a eCH-0264:Condition ;
     schema:name "Auf der als Rebfläche mit unbedecktem Boden angerechneten Fläche ist vom 1. April bis 31. August ein Drittel bis zwei Drittel des Bodens unbedeckt."@de ;
     schema:description "Der unbedeckte Boden kann mechanisch, durch Herbizide oder durch natürliche Vegetationslücken entstehen."@de ;
     prov:wasDerivedFrom passage:47db9547-37cc-51ef-b421-bf94ce027ab3 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:4 .
 
 condition:633091e6-52d5-51a2-887e-f16be8d05ab1 a eCH-0264:Condition ;
     schema:name "In Rebflächen mit Zwiebelpflanzen wird der Boden erst ab Mitte Mai bearbeitet."@de ;
     prov:wasDerivedFrom passage:47db9547-37cc-51ef-b421-bf94ce027ab3 ;
-    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+    eCH-0264:appliesTo program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:4 .

@@ -16,11 +16,17 @@
 @prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
 @prefix prov:            <http://www.w3.org/ns/prov#> .
 @prefix schema:          <http://schema.org/> .
+@prefix farmtype:        <https://agriculture.ld.admin.ch/eCH-0264/1/farmtype/> .
+@prefix animalgroup:     <https://agriculture.ld.admin.ch/eCH-0264/1/animalgroup/> .
+@prefix animalcategory:  <https://agriculture.ld.admin.ch/eCH-0264/1/animalcategory/> .
+@prefix region:          <https://agriculture.ld.admin.ch/eCH-0264/1/region/> .
+@prefix housing:         <https://agriculture.ld.admin.ch/eCH-0264/1/housing/> .
 
 condition:f14b2709-c4c9-5e8d-b6af-1b6458eacc09 a eCH-0264:Condition ;
     schema:name "Die Tiere werden regelmässig und ausreichend mit geeignetem Futter versorgt."@de ;
     prov:wasDerivedFrom passage:2055bb49-dbf7-5185-912d-5e1e3230dae5 ,
-        passage:a6665420-20d1-5af2-befd-aad163fa6585 .
+        passage:a6665420-20d1-5af2-befd-aad163fa6585 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:369ba4d6-547b-51d4-b885-988bb40ca628 a eCH-0264:Condition ;
     schema:name "Die Tiere werden regelmässig und ausreichend mit Wasser versorgt."@de ;
@@ -29,32 +35,38 @@ condition:369ba4d6-547b-51d4-b885-988bb40ca628 a eCH-0264:Condition ;
         passage:7161477d-6321-58e4-bb6e-caef8d267b24 ,
         passage:9fb219b8-b2a2-5eca-b2e6-e94ab0bb9194 ,
         passage:ce4820b9-b1f6-572a-9d53-21a775360a71 ,
-        passage:ec5faf1a-f99f-50aa-a7cd-0410ba0e9a34 .
+        passage:ec5faf1a-f99f-50aa-a7cd-0410ba0e9a34 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:3b3047a6-40c2-5e0d-80a1-66d4f11f8197 a eCH-0264:Condition ;
     schema:name "Bei Gruppenhaltung erhält jedes Tier genügend Futter und Wasser."@de ;
     prov:wasDerivedFrom passage:2055bb49-dbf7-5185-912d-5e1e3230dae5 ,
-        passage:5018abb0-bfe8-5470-8045-9515ca404207 .
+        passage:5018abb0-bfe8-5470-8045-9515ca404207 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:33ee98eb-a5b1-5919-b235-acc4a1b183b6 a eCH-0264:Condition ;
     schema:name "Das Befinden der Tiere und der Zustand der Einrichtungen werden so oft wie nötig überprüft."@de ;
-    prov:wasDerivedFrom passage:dc61c1d1-1ac9-577f-b5ce-62890a07abab .
+    prov:wasDerivedFrom passage:dc61c1d1-1ac9-577f-b5ce-62890a07abab ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:1ee79cfd-8677-5f23-8855-9c0e1ca45b9d a eCH-0264:Condition ;
     schema:name "Kranke oder verletzte Tiere werden unverzüglich ihrem Zustand entsprechend untergebracht, gepflegt und behandelt oder getötet."@de ;
     prov:wasDerivedFrom passage:4ff8524a-0360-5edd-baaf-ad3d33af232e ,
         passage:a7a35648-4f58-513c-acee-06c7ee8b1161 ,
-        passage:afed076c-aa16-568d-9c89-9df3e9eddba0 .
+        passage:afed076c-aa16-568d-9c89-9df3e9eddba0 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:a3c49ddb-7acf-5813-b196-da35f2fafd20 a eCH-0264:Condition ;
     schema:name "Hufe, Klauen, Nägel und Krallen sind soweit nötig regelmässig und fachgerecht gepflegt und beschnitten."@de ;
     prov:wasDerivedFrom passage:907a4474-df5c-598f-af85-20bab25d4a00 ,
         passage:c9116cc0-27d7-5047-8384-b996589c778f ,
-        passage:1f150256-ffab-53c5-83c7-203b118cbb7f .
+        passage:1f150256-ffab-53c5-83c7-203b118cbb7f ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:b64361ca-5826-56d1-b2d2-faa93ad42908 a eCH-0264:Condition ;
     schema:name "Tiere, die sich der Witterung nicht anpassen können, sind vor extremer Witterung geschützt."@de ;
-    prov:wasDerivedFrom passage:c76cd009-7c79-5229-aac7-c93c45687af1 .
+    prov:wasDerivedFrom passage:c76cd009-7c79-5229-aac7-c93c45687af1 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:5d9bb979-e9af-5e43-9079-413a03e7003f a eCH-0264:Condition ;
     schema:name "Unterkünfte und Gehege sind so gebaut und eingerichtet, dass die Verletzungsgefahr für die Tiere gering ist und die Tiere nicht entweichen können."@de ;
@@ -62,19 +74,22 @@ condition:5d9bb979-e9af-5e43-9079-413a03e7003f a eCH-0264:Condition ;
         passage:7d3b62cf-a7df-5ad8-9151-f2bb22eb7c64 ,
         passage:81c87fca-c11e-5622-90ee-f7b408612e00 ,
         passage:72ba8d21-0554-58b7-8ae3-6db83d518ee7 ,
-        passage:ce03df14-de8c-5563-ad52-59bca458f8a8 .
+        passage:ce03df14-de8c-5563-ad52-59bca458f8a8 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:16e174dd-acf0-5b7a-8051-960a5ab30257 a eCH-0264:Condition ;
     schema:name "In Räumen und Innengehegen herrscht ein den Tieren angepasstes Klima (Temperatur, Luftfeuchtigkeit, Luftqualität)."@de ;
     prov:wasDerivedFrom passage:b60cf0c6-f945-52fb-b44f-c044aa025d6d ,
         passage:72ba8d21-0554-58b7-8ae3-6db83d518ee7 ,
-        passage:1d68a5a0-44ef-57ce-b00a-cee224cde90d .
+        passage:1d68a5a0-44ef-57ce-b00a-cee224cde90d ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:3502cd25-9048-5141-aa23-12bd9eff6ffb a eCH-0264:Condition ;
     schema:name "Die Tiere sind nicht über längere Zeit übermässigem Lärm ausgesetzt, der Flucht-, Meide- oder Aggressionsverhalten oder Erstarren hervorruft."@de ;
     prov:wasDerivedFrom passage:69b90301-0fd7-5cde-bd5b-87215e9860a0 ,
         passage:c3fd2594-8da2-5ef9-816c-14c36d2df53b ,
-        passage:7db9e3f3-27ef-5d7f-8547-0eb184ad2e8b .
+        passage:7db9e3f3-27ef-5d7f-8547-0eb184ad2e8b ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:900f97f0-9f21-555f-be7b-42d42b03c887 a eCH-0264:Condition ;
     schema:name "Räume, in denen sich Haustiere überwiegend aufhalten, sind durch Tageslicht mit einer Beleuchtungsstärke von tagsüber mindestens 15 Lux beleuchtet; ausgenommen sind Ruhe- und Rückzugsbereiche, sofern die Tiere permanent einen ausreichend hellen Standort aufsuchen können."@de ;
@@ -82,7 +97,8 @@ condition:900f97f0-9f21-555f-be7b-42d42b03c887 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:f31a3df9-88ea-59bb-acb9-1e5ead111e78 ,
         passage:84aba92d-5eb6-5038-8ab0-f9e534c853b2 ,
         passage:882a6a50-b245-5ad9-b868-d2ee2d7fd296 ,
-        passage:1db2fee1-de5d-5a4c-accf-4c99872fe5b8 .
+        passage:1db2fee1-de5d-5a4c-accf-4c99872fe5b8 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:13f2d746-b8dd-593f-b6ba-607855ecf21f a eCH-0264:Condition ;
     schema:name "Die für die Betreuung der Tiere verantwortliche Person verfügt über die von der Tierschutzverordnung für die gehaltene Tierart und Bestandesgrösse verlangte Ausbildung."@de ;
@@ -91,103 +107,125 @@ condition:13f2d746-b8dd-593f-b6ba-607855ecf21f a eCH-0264:Condition ;
         passage:d8b431a4-784f-54d4-8e4c-dd2c6b5759b7 ,
         passage:48925ed4-b5ec-5ead-903c-fff8dc1710ee ,
         passage:ab69de9e-9a31-507c-8783-11032a127be4 ,
-        passage:50413e8f-5e9a-5dfe-99a3-63c12f590e75 .
+        passage:50413e8f-5e9a-5dfe-99a3-63c12f590e75 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:ac5d041b-e9fa-510d-86c0-242d87420b04 a eCH-0264:Condition ;
     schema:name "Die Tiere werden nicht misshandelt, vernachlässigt oder unnötig überanstrengt."@de ;
     prov:wasDerivedFrom passage:0292982d-9200-5879-acaa-9bc4956efd46 ,
-        passage:77596fb8-45de-534f-9bf2-7886ec4967a9 .
+        passage:77596fb8-45de-534f-9bf2-7886ec4967a9 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:9393a3c2-8d60-58c4-879e-2ea01428fd1b a eCH-0264:Condition ;
     schema:name "Ställe, Buchten, Standplätze, Liegeboxen, Fressplätze und Auslaufflächen entsprechen den Mindestabmessungen nach Anhang 1 der Tierschutzverordnung für die gehaltene Tierkategorie."@de ;
     prov:wasDerivedFrom passage:8bba2fd5-549d-5408-8e43-40ba7c7cd0e9 ,
         passage:36dc79be-c42b-5150-b2bc-d8842af613a4 ,
-        passage:672ca30d-825e-555e-8d6f-bfd5e6764c68 .
+        passage:672ca30d-825e-555e-8d6f-bfd5e6764c68 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:815efa66-0b91-5837-b0a2-df2d0c30431e a eCH-0264:Condition ;
     schema:name "Es sind nicht mehr Tiere eingestallt, als die Mindestabmessungen nach Anhang 1 der Tierschutzverordnung für die vorhandenen Flächen, Standplätze und Einzelboxen zulassen."@de ;
     prov:wasDerivedFrom passage:8bba2fd5-549d-5408-8e43-40ba7c7cd0e9 ,
         passage:36dc79be-c42b-5150-b2bc-d8842af613a4 ,
-        passage:9748ee5d-e603-5719-b9cb-f411d6703185 .
+        passage:9748ee5d-e603-5719-b9cb-f411d6703185 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:c42e8a59-3f41-5ab3-97c7-d6d9a14059d1 a eCH-0264:Condition ;
     schema:name "Standplätze, Boxen und Anbindevorrichtungen sind so gestaltet, dass sie nicht zu Verletzungen führen und die Tiere arttypisch stehen, sich hinlegen, ruhen und aufstehen können."@de ;
-    prov:wasDerivedFrom passage:b20cf9f8-3664-56e1-bfbf-9d5475a54b49 .
+    prov:wasDerivedFrom passage:b20cf9f8-3664-56e1-bfbf-9d5475a54b49 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:dd3e36aa-59f6-5031-b26f-414927e7a967 a eCH-0264:Condition ;
     schema:name "Seile, Ketten, Halsbänder und ähnliche Anbindevorrichtungen sind den Körpermassen der Tiere angepasst und nicht eingewachsen."@de ;
-    prov:wasDerivedFrom passage:28a53b7a-b78b-5427-a624-86d398cc6a94 .
+    prov:wasDerivedFrom passage:28a53b7a-b78b-5427-a624-86d398cc6a94 ;
+    eCH-0264:concerns animalgroup:Animals ,
+        housing:Tethered .
 
 condition:93e430d1-83ef-513c-90ec-689f218724ad a eCH-0264:Condition ;
     schema:name "Bei Gruppenhaltung stehen für Tiere, die zeitweilig einzeln leben, sowie für unverträgliche Tiere separate Unterkünfte oder Absperrgehege bereit."@de ;
-    prov:wasDerivedFrom passage:045a3e07-0c39-56ff-8cbf-3ab68430359a .
+    prov:wasDerivedFrom passage:045a3e07-0c39-56ff-8cbf-3ab68430359a ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:eb6ada48-6955-5d28-8591-9ff3472e1602 a eCH-0264:Condition ;
     schema:name "Die Tiere sind nicht übermässig verschmutzt."@de ;
     prov:wasDerivedFrom passage:4ff8524a-0360-5edd-baaf-ad3d33af232e ,
         passage:fd4e59ad-0f73-5652-9eec-a7832a3df42a ,
         passage:a237a9bf-3eba-57b7-abce-f5e2b06b5fd3 ,
-        passage:a7a35648-4f58-513c-acee-06c7ee8b1161 .
+        passage:a7a35648-4f58-513c-acee-06c7ee8b1161 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:bda0eb14-d57d-5157-a40e-1365782ab959 a eCH-0264:Condition ;
     schema:name "Befestigte Böden in Ställen und Ausläufen sind gleitsicher."@de ;
     prov:wasDerivedFrom passage:a237a9bf-3eba-57b7-abce-f5e2b06b5fd3 ,
-        passage:2d52e5ca-908f-5222-8ebf-7c3b1c98aa33 .
+        passage:2d52e5ca-908f-5222-8ebf-7c3b1c98aa33 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:b8eeab8c-7726-52e5-af1e-7c24fbcdf4fa a eCH-0264:Condition ;
     schema:name "Befestigte Böden sind ausreichend sauber und nicht erheblich mit Kot oder Harn verunreinigt."@de ;
-    prov:wasDerivedFrom passage:a237a9bf-3eba-57b7-abce-f5e2b06b5fd3 .
+    prov:wasDerivedFrom passage:a237a9bf-3eba-57b7-abce-f5e2b06b5fd3 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:b7740878-68a6-5954-89a2-f5978f24d206 a eCH-0264:Condition ;
     schema:name "Die Böden im Liegebereich sind ausreichend trocken und genügen dem Wärmebedürfnis der Tiere."@de ;
     prov:wasDerivedFrom passage:a237a9bf-3eba-57b7-abce-f5e2b06b5fd3 ,
-        passage:2d52e5ca-908f-5222-8ebf-7c3b1c98aa33 .
+        passage:2d52e5ca-908f-5222-8ebf-7c3b1c98aa33 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:1c1d5a25-10fb-5240-8523-2c8038a4316d a eCH-0264:Condition ;
     schema:name "Perforierte Böden sind der Grösse und dem Gewicht der Tiere angepasst, eben und ihre Elemente sind unverschiebbar verlegt."@de ;
     prov:wasDerivedFrom passage:3542166f-1eb5-512b-96fd-f35b73998ab9 ,
-        passage:ad7d4efc-5d22-5655-9291-827521e0f655 .
+        passage:ad7d4efc-5d22-5655-9291-827521e0f655 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:2ea8bc0b-9b83-512e-8399-aa9f765363d7 a eCH-0264:Condition ;
     schema:name "Perforierte Böden haben keine vorstehenden Gräte, abgeschliffene Kanten und eine konstante Spaltenweite."@de ;
-    prov:wasDerivedFrom passage:14f8875e-7bf0-5170-b889-887a3595154a .
+    prov:wasDerivedFrom passage:14f8875e-7bf0-5170-b889-887a3595154a ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:9fdcc538-00cb-580f-b16c-dc418837810a a eCH-0264:Condition ;
     schema:name "Im Stall sind keine scharfkantigen, spitzen oder elektrisierenden Vorrichtungen vorhanden, die das Verhalten der Tiere steuern."@de ;
     schema:description "Ausnahmen: Elektrobügel bei Rindern nach Art. 35 Abs. 4 TSchV sowie bei Rindern vorübergehende, nicht treibende elektrische Abschrankungen in Laufställen für das Verrichten von Stallarbeiten (Art. 35 Abs. 2 TSchV)."@de ;
     prov:wasDerivedFrom passage:d9240950-912a-5429-881e-135d6ad6f77f ,
-        passage:8c038674-e632-5736-b19b-6fb19d46690f .
+        passage:8c038674-e632-5736-b19b-6fb19d46690f ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:d66241f6-d928-5bad-a556-940c400a03aa a eCH-0264:Condition ;
     schema:name "Mit stromführenden Zäunen begrenzte Auslaufflächen sind ausreichend gross und so gestaltet, dass die Tiere genügend Distanz zum Zaun halten und einander ausweichen können."@de ;
-    prov:wasDerivedFrom passage:82c6660d-3ee5-5fe0-9f0f-750eeae5d19d .
+    prov:wasDerivedFrom passage:82c6660d-3ee5-5fe0-9f0f-750eeae5d19d ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:fee798d0-0265-56ec-9d33-452826d8dd8a a eCH-0264:Condition ;
     schema:name "Zäune von Gehegen für Equiden, Lamas und Alpakas bestehen nicht aus Stacheldraht."@de ;
     schema:description "Für weitläufige Equidenweiden mit zusätzlicher Begrenzung kann die kantonale Behörde befristete Ausnahmen bewilligen (Art. 63 Abs. 2 TSchV)."@de ;
     prov:wasDerivedFrom passage:cce14da1-f511-55d5-a254-ca06793d3ac1 ,
-        passage:f69a31fe-c822-5a8a-9016-8dff1422840a .
+        passage:f69a31fe-c822-5a8a-9016-8dff1422840a ;
+    eCH-0264:concerns animalgroup:Camelids ,
+        animalgroup:Equids .
 
 condition:541dcdc5-b92c-592e-95b8-35fa6328a22e a eCH-0264:Condition ;
     schema:name "In geschlossenen Räumen mit künstlicher Lüftung ist die Frischluftzufuhr auch bei Ausfall der Lüftungsanlage gesichert."@de ;
     schema:description "Zum Beispiel durch eine funktionstüchtige Alarmanlage, selbstöffnende Fenster oder ein Notstromaggregat."@de ;
     prov:wasDerivedFrom passage:8dbe5307-fc22-5f5c-a38a-11c0caabeac6 ,
-        passage:c9260684-2ae8-5426-b8c4-8e6601609a2e .
+        passage:c9260684-2ae8-5426-b8c4-8e6601609a2e ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:662ff86d-c3cd-502c-ba54-18a2f257b84b a eCH-0264:Condition ;
     schema:name "In am 1. September 2008 bestehenden Räumen, in denen Tageslicht mit zumutbarem Aufwand nicht 15 Lux erreicht, ergänzen geeignete künstliche Lichtquellen die Beleuchtung."@de ;
     prov:wasDerivedFrom passage:84aba92d-5eb6-5038-8ab0-f9e534c853b2 ,
         passage:ff6662a0-6dc6-5a88-909d-cbe82066e9e5 ,
-        passage:1db2fee1-de5d-5a4c-accf-4c99872fe5b8 .
+        passage:1db2fee1-de5d-5a4c-accf-4c99872fe5b8 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:6e6b8868-dd21-5fd7-88db-a7b5730a984c a eCH-0264:Condition ;
     schema:name "Die Lichtphase ist nicht künstlich über 16 Stunden pro Tag ausgedehnt."@de ;
     schema:description "Ausnahme: Küken in den ersten drei Lebenstagen."@de ;
-    prov:wasDerivedFrom passage:1c392170-d559-58e1-bd36-d9bd02e0c068 .
+    prov:wasDerivedFrom passage:1c392170-d559-58e1-bd36-d9bd02e0c068 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:d95f2885-8c12-5306-92cf-a39df411c0f6 a eCH-0264:Condition ;
     schema:name "Beleuchtungsprogramme haben nicht mehr als eine Dunkelphase pro 24 Stunden."@de ;
-    prov:wasDerivedFrom passage:71aae001-c8a2-55c6-9828-f06f534554e2 .
+    prov:wasDerivedFrom passage:71aae001-c8a2-55c6-9828-f06f534554e2 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a a eCH-0264:Condition ;
     schema:name "Schmerzverursachende Eingriffe werden nur unter Schmerzausschaltung und von einer fachkundigen Person vorgenommen."@de ;
@@ -196,17 +234,20 @@ condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a a eCH-0264:Condition ;
         passage:84f8779d-dca6-5b2d-89f1-c331c7ffd79a ,
         passage:c373bdbf-77a0-5929-b7fb-6a9c42312f7a ,
         passage:33f9deb3-89b6-5bd4-95d6-b7065c290e62 ,
-        passage:16f79e96-14f3-589a-9b8e-d9fdf9dfd787 .
+        passage:16f79e96-14f3-589a-9b8e-d9fdf9dfd787 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:ea6f7552-1913-5f1f-8d85-2c67bb6e2e2c a eCH-0264:Condition ;
     schema:name "Tiere werden nur von fachkundigen Personen getötet."@de ;
     prov:wasDerivedFrom passage:3d1cfda7-0d04-5637-9ddb-e3c9a1e47e38 ,
-        passage:018ff65b-12e2-55df-82e8-8fed06b16fe9 .
+        passage:018ff65b-12e2-55df-82e8-8fed06b16fe9 ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:1dbedca1-2e6d-575f-8443-1f19f0e34080 a eCH-0264:Condition ;
     schema:name "Tiere werden nur unter Betäubung und mit einer Methode getötet, die sicher zum Tod führt."@de ;
     prov:wasDerivedFrom passage:2cb42c33-01fa-5ee9-b8b0-223eaa8ed46b ,
-        passage:6691d4b2-c9d7-5d55-a2ec-597b6f89f4ec .
+        passage:6691d4b2-c9d7-5d55-a2ec-597b6f89f4ec ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:a443d246-eee5-53cf-8db0-bc3b97c51e6f a eCH-0264:Condition ;
     schema:name "Wer für die Betreuung von insgesamt mehr als zehn Grossvieheinheiten Nutztieren verantwortlich ist, verfügt über eine landwirtschaftliche Ausbildung."@de ;
@@ -214,7 +255,8 @@ condition:a443d246-eee5-53cf-8db0-bc3b97c51e6f a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:7e146cc7-fe67-534d-9e8c-7ad2e5c5a284 ,
         passage:48925ed4-b5ec-5ead-903c-fff8dc1710ee ,
         passage:74a3997e-be0f-5ec7-bfc2-3b849a0a8fd7 ,
-        passage:721687a6-5d8f-584b-85ef-2546a936fafb .
+        passage:721687a6-5d8f-584b-85ef-2546a936fafb ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:05155789-9177-5201-8afc-71990846a0cb a eCH-0264:Condition ;
     schema:name "In Tierhaltungen mit höchstens zehn Grossvieheinheiten verfügt die verantwortliche Person über einen Sachkundenachweis, wenn sie Rinder, Lamas oder Alpakas, mehr als drei Schweine, mehr als zehn Schafe, mehr als zehn Ziegen oder mehr als fünf Equiden hält (vom Muttertier abhängige Jungtiere und Saugfohlen nicht mitgezählt)."@de ;
@@ -223,16 +265,25 @@ condition:05155789-9177-5201-8afc-71990846a0cb a eCH-0264:Condition ;
         passage:a56de056-f95f-5aea-9494-41277f5c7a3b ,
         passage:befc1774-668f-5ff8-b474-d226871f197c ,
         passage:810eba4d-a43d-516b-934f-7740b4253b05 ,
-        passage:50413e8f-5e9a-5dfe-99a3-63c12f590e75 .
+        passage:50413e8f-5e9a-5dfe-99a3-63c12f590e75 ;
+    eCH-0264:concerns animalgroup:Camelids ,
+        animalgroup:Cattle ,
+        animalgroup:Equids ,
+        animalgroup:Goats ,
+        animalgroup:Pigs ,
+        animalgroup:Sheep .
 
 condition:6cb8c3c3-dbaa-5c83-9235-059d4539450e a eCH-0264:Condition ;
     schema:name "Auf Sömmerungsbetrieben wird Betreuungspersonal ohne landwirtschaftliche Ausbildung von einer Person mit landwirtschaftlicher Ausbildung beaufsichtigt."@de ;
-    prov:wasDerivedFrom passage:4fc99d41-36ad-585b-bea1-587d6157cae7 .
+    prov:wasDerivedFrom passage:4fc99d41-36ad-585b-bea1-587d6157cae7 ;
+    eCH-0264:concerns farmtype:05 ,
+        animalgroup:Animals .
 
 condition:c4ce7c66-16a1-5e00-9311-609174b36ad0 a eCH-0264:Condition ;
     schema:name "Wer mehr als elf Equiden gewerbsmässig hält, verfügt über eine fachspezifische Ausbildung für die Equidenhaltung."@de ;
     prov:wasDerivedFrom passage:d8b431a4-784f-54d4-8e4c-dd2c6b5759b7 ,
-        passage:ab69de9e-9a31-507c-8783-11032a127be4 .
+        passage:ab69de9e-9a31-507c-8783-11032a127be4 ;
+    eCH-0264:concerns animalgroup:Equids .
 
 condition:5f0fbbe6-b9c4-589a-a45e-b30b26203bd6 a eCH-0264:Condition ;
     schema:name "Werden Haustiere bei extremer Witterung nicht eingestallt, steht ein natürlicher oder künstlicher Schutz zur Verfügung, der allen Tieren gleichzeitig Platz und Schutz vor Nässe, Wind und starker Sonneneinstrahlung bietet."@de ;
@@ -240,12 +291,14 @@ condition:5f0fbbe6-b9c4-589a-a45e-b30b26203bd6 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:a1e651d3-b895-5204-ad3d-bb5c2c015b6a ,
         passage:3cc7a541-e4cc-5607-918f-d97d30b01b28 ,
         passage:3cec2c11-50a1-5036-a25e-39a0b2c35c1c ,
-        passage:5d85c466-c7ca-50ae-b439-fdaa7a69e0ee .
+        passage:5d85c466-c7ca-50ae-b439-fdaa7a69e0ee ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:78dbe2f6-f6a5-56fa-95d0-83d0aefa8da2 a eCH-0264:Condition ;
     schema:name "Werden Haustiere bei extremer Witterung nicht eingestallt, ist ein ausreichend trockener Liegeplatz vorhanden."@de ;
     prov:wasDerivedFrom passage:a1e651d3-b895-5204-ad3d-bb5c2c015b6a ,
-        passage:5d85c466-c7ca-50ae-b439-fdaa7a69e0ee .
+        passage:5d85c466-c7ca-50ae-b439-fdaa7a69e0ee ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:3407b6bd-02e3-5a07-9c95-9bbfa7386619 a eCH-0264:Condition ;
     schema:name "Ein Unterstand für Rinder, Schafe oder Ziegen, der nur zum Schutz gegen Nässe und Kälte dient und in dem nicht gefüttert wird, weist mindestens die Flächen nach Anhang 2 der Nutz- und Haustierverordnung auf."@de ;
@@ -254,38 +307,55 @@ condition:3407b6bd-02e3-5a07-9c95-9bbfa7386619 a eCH-0264:Condition ;
         passage:1308416c-ae60-59f9-84c4-8a0955dc8689 ,
         passage:4fa8aca6-ecf2-5a79-8357-4f97ee4c37e2 ,
         passage:4230f2f3-4258-5493-84be-68402a3e0ccc ,
-        passage:29d89009-9d0e-5946-a6bd-2477255e7499 .
+        passage:29d89009-9d0e-5946-a6bd-2477255e7499 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        animalgroup:Goats ,
+        animalgroup:Sheep .
 
 condition:5db269ac-8029-5c4b-b7d7-c86d692cdf34 a eCH-0264:Condition ;
     schema:name "Ist im Sömmerungsgebiet bei extremer Witterung kein geeigneter Schutz vorhanden, ist durch geeignete Massnahmen sichergestellt, dass dem Ruhe- und Schutzbedarf der Tiere entsprochen wird."@de ;
     prov:wasDerivedFrom passage:6b604861-dafc-5417-a830-9c8cf49803cd ,
-        passage:30c12c87-e72f-566e-92ca-1efcfc3b53bc .
+        passage:30c12c87-e72f-566e-92ca-1efcfc3b53bc ;
+    eCH-0264:concerns animalgroup:Animals ,
+        region:03 .
 
 condition:4878a7d3-c9cd-5034-9549-677bdbf5516f a eCH-0264:Condition ;
     schema:name "Das Futterangebot der Weide ist der Gruppengrösse angepasst oder es steht geeignetes zusätzliches Futter zur Verfügung."@de ;
-    prov:wasDerivedFrom passage:b19c4e03-c0dd-54d3-98e2-ddada4cdf377 .
+    prov:wasDerivedFrom passage:b19c4e03-c0dd-54d3-98e2-ddada4cdf377 ;
+    eCH-0264:concerns animalgroup:Animals ,
+        housing:Pasture .
 
 condition:9878112c-50ca-5516-b0a1-90d7c4d9fa38 a eCH-0264:Condition ;
     schema:name "Futter, das ergänzend zur Weide angeboten wird, genügt den üblichen Qualitäts- und Hygieneanforderungen und wird nötigenfalls in geeigneten Fütterungseinrichtungen angeboten."@de ;
-    prov:wasDerivedFrom passage:87d02a23-60a2-5cdd-9181-4d6bb2ba6e19 .
+    prov:wasDerivedFrom passage:87d02a23-60a2-5cdd-9181-4d6bb2ba6e19 ;
+    eCH-0264:concerns animalgroup:Animals ,
+        housing:Pasture .
 
 condition:eb7001c9-fa9b-5721-b970-6a8d67408671 a eCH-0264:Condition ;
     schema:name "Bei dauernder Haltung im Freien sind die Böden in Bereichen, in denen sich die Tiere vorwiegend aufhalten, nicht morastig und nicht erheblich mit Kot oder Harn verunreinigt."@de ;
-    prov:wasDerivedFrom passage:8a5df9b4-b1bf-53cb-850b-bd1f7311f9e9 .
+    prov:wasDerivedFrom passage:8a5df9b4-b1bf-53cb-850b-bd1f7311f9e9 ;
+    eCH-0264:concerns animalgroup:Animals ,
+        housing:FreeRange .
 
 condition:0804d0b0-e4aa-57a9-b9ca-72c3bd6c97a4 a eCH-0264:Condition ;
     schema:name "Bei dauernder Haltung im Freien werden Gesundheitszustand und Wohlergehen der Tiere täglich kontrolliert, insbesondere Allgemeinzustand, Verletzungen, Lahmheiten, Durchfall und andere Krankheitsanzeichen."@de ;
     schema:description "Ausnahmsweise kann auf den Kontrollgang verzichtet werden, wenn die Versorgung mit Wasser und Futter sichergestellt ist. Im Sömmerungsgebiet kann die Häufigkeit angemessen reduziert werden."@de ;
     prov:wasDerivedFrom passage:4f8fcd6a-ac1d-5416-986d-6b553b8a3faa ,
-        passage:f685d6c1-3d99-5d62-845d-15ca786d60f7 .
+        passage:f685d6c1-3d99-5d62-845d-15ca786d60f7 ;
+    eCH-0264:concerns animalgroup:Animals ,
+        housing:FreeRange .
 
 condition:bcc5fd5c-0d3e-5311-a3cc-77b0d3d22948 a eCH-0264:Condition ;
     schema:name "Bei dauernder Haltung im Freien werden die Tiere mindestens zweimal täglich kontrolliert, wenn Geburten anstehen oder Neugeborene vorhanden sind."@de ;
-    prov:wasDerivedFrom passage:7e62d868-a726-574a-b65b-d06f3ad82c99 .
+    prov:wasDerivedFrom passage:7e62d868-a726-574a-b65b-d06f3ad82c99 ;
+    eCH-0264:concerns animalgroup:Animals ,
+        housing:FreeRange .
 
 condition:767bc263-cf4c-58c5-8048-31a349092f64 a eCH-0264:Condition ;
     schema:name "Schafe und Ziegen sind in der Winterfütterungsperiode vor der Geburt eingestallt und haben in den ersten zwei Wochen nach der Geburt jederzeit Zugang zu einer Unterkunft."@de ;
-    prov:wasDerivedFrom passage:69af0fce-527b-5d90-96f3-769c3257536d .
+    prov:wasDerivedFrom passage:69af0fce-527b-5d90-96f3-769c3257536d ;
+    eCH-0264:concerns animalgroup:Goats ,
+        animalgroup:Sheep .
 
 condition:1b5275e6-0d2b-52ad-9fab-525c0f476c82 a eCH-0264:Condition ;
     schema:name "Einzeln gehaltene Kälber, Schafe, Ziegen sowie Lama- und Alpakahengste haben Sichtkontakt zu Artgenossen."@de ;
@@ -295,7 +365,11 @@ condition:1b5275e6-0d2b-52ad-9fab-525c0f476c82 a eCH-0264:Condition ;
         passage:52d2e8e6-4957-58fc-b8c5-d92cbd207ac6 ,
         passage:35b7819b-d2da-5a81-9fc3-eef207769ee7 ,
         passage:97e7ebd8-5c0d-589c-9fd5-cc730d95c121 ,
-        passage:f42ea34f-ad17-56d2-a69a-5fef84f9173c .
+        passage:f42ea34f-ad17-56d2-a69a-5fef84f9173c ;
+    eCH-0264:concerns animalgroup:Camelids ,
+        animalgroup:Cattle ,
+        animalgroup:Goats ,
+        animalgroup:Sheep .
 
 condition:78d0dcad-feed-5aae-bd64-cdd6eb8acc4b a eCH-0264:Condition ;
     schema:name "Schweine, Schafe, Yaks, Lamas und Alpakas werden nicht angebunden gehalten."@de ;
@@ -306,25 +380,38 @@ condition:78d0dcad-feed-5aae-bd64-cdd6eb8acc4b a eCH-0264:Condition ;
         passage:55542eb3-dcf2-51f2-a667-d9d9a580efba ,
         passage:3ff59d6b-a402-5687-8a72-a8c32e9d23cd ,
         passage:ffa7940e-c96e-5979-ae64-64b26ade743f ,
-        passage:82cfc897-1f14-52ff-8fd2-39712f5e2f43 .
+        passage:82cfc897-1f14-52ff-8fd2-39712f5e2f43 ;
+    eCH-0264:concerns animalgroup:Camelids ,
+        animalgroup:Cattle ,
+        animalgroup:Pigs ,
+        animalgroup:Sheep .
 
 condition:198f7f98-fc52-5a85-94ee-859217e98474 a eCH-0264:Condition ;
     schema:name "Rinder (ausser Kälber in Ställen oder Hütten), Schafe und Ziegen haben mindestens zweimal täglich Zugang zu Wasser."@de ;
     prov:wasDerivedFrom passage:221d11fc-d972-5bae-b561-b20d051983b8 ,
         passage:f8881c6c-ee43-5498-9131-8cd7dcd11189 ,
-        passage:5ced7135-fee2-59c4-920e-22fefe74cb41 .
+        passage:5ced7135-fee2-59c4-920e-22fefe74cb41 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        animalgroup:Goats ,
+        animalgroup:Sheep .
 
 condition:4587c27a-c119-5dac-a5bb-b03420eb96c0 a eCH-0264:Condition ;
     schema:name "Haben Rinder, Schafe oder Ziegen im Sömmerungsgebiet nicht mindestens zweimal täglich Zugang zu Wasser, ist ihr Wasserbedarf durch geeignete Massnahmen gedeckt."@de ;
     prov:wasDerivedFrom passage:221d11fc-d972-5bae-b561-b20d051983b8 ,
         passage:f8881c6c-ee43-5498-9131-8cd7dcd11189 ,
-        passage:5ced7135-fee2-59c4-920e-22fefe74cb41 .
+        passage:5ced7135-fee2-59c4-920e-22fefe74cb41 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        animalgroup:Goats ,
+        animalgroup:Sheep ,
+        region:03 .
 
 condition:2c7cfbe6-a823-56ee-9e75-9a60d91b7f99 a eCH-0264:Condition ;
     schema:name "Über zwei Wochen alten Lämmern und Zicklein steht Heu oder anderes geeignetes Raufutter zur freien Aufnahme zur Verfügung, wobei Stroh nicht das alleinige Raufutter ist."@de ;
     prov:wasDerivedFrom passage:bfe9c8df-9c66-592b-83f4-0f6d7ad35f19 ,
         passage:53a7d448-b4f7-55d2-9255-ab8852cb6017 ,
-        passage:69fba65e-cb5c-5d96-89c7-60914566716c .
+        passage:69fba65e-cb5c-5d96-89c7-60914566716c ;
+    eCH-0264:concerns animalgroup:Goats ,
+        animalgroup:Sheep .
 
 condition:112cbd3c-caca-5c34-bb30-4d5cdeb5d7d5 a eCH-0264:Condition ;
     schema:name "Für Schafe und Ziegen ist ein Liegebereich mit ausreichend geeigneter Einstreu vorhanden."@de ;
@@ -332,13 +419,18 @@ condition:112cbd3c-caca-5c34-bb30-4d5cdeb5d7d5 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:bed9ba25-1e72-5d0c-9eac-00e9b8b32eea ,
         passage:ba1536ad-334d-54d4-8ff8-7d73cd8784b8 ,
         passage:ffa7940e-c96e-5979-ae64-64b26ade743f ,
-        passage:0ccfeef4-d2ff-5631-8701-3f340a617741 .
+        passage:0ccfeef4-d2ff-5631-8701-3f340a617741 ;
+    eCH-0264:concerns animalgroup:Goats ,
+        animalgroup:Sheep .
 
 condition:499b052a-b3f2-52d5-ac5a-101535e6736e a eCH-0264:Condition ;
     schema:name "Bei Schafen, Ziegen, Lamas und Alpakas wird eine fachgerechte Parasitenbekämpfung durchgeführt."@de ;
     prov:wasDerivedFrom passage:63b6f264-5931-55a9-b471-e4b7c4f4c650 ,
         passage:38273890-f264-592a-ad41-4b69c34fbce6 ,
-        passage:a7a35648-4f58-513c-acee-06c7ee8b1161 .
+        passage:a7a35648-4f58-513c-acee-06c7ee8b1161 ;
+    eCH-0264:concerns animalgroup:Camelids ,
+        animalgroup:Goats ,
+        animalgroup:Sheep .
 
 condition:cba78489-55ed-56b7-b4f6-600f3d7bcfe0 a eCH-0264:Condition ;
     schema:name "Der Auslauf angebunden gehaltener Rinder und Ziegen sowie der Auslauf von Equiden ist spätestens drei Tage danach im Auslaufjournal eingetragen."@de ;
@@ -349,42 +441,64 @@ condition:cba78489-55ed-56b7-b4f6-600f3d7bcfe0 a eCH-0264:Condition ;
         passage:f812e36e-cca9-5000-8344-65eabb20f7d3 ,
         passage:522b7a36-ef09-5dda-973f-0503beff0bdb ,
         passage:d0c62ce0-a7e6-508d-8625-9fdfc9b00921 ,
-        passage:3d638401-74a7-5cd6-b60e-8acd3da50f03 .
+        passage:3d638401-74a7-5cd6-b60e-8acd3da50f03 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        animalgroup:Equids ,
+        animalgroup:Goats .
 
 condition:7f1841ab-9c9e-5760-8c65-e3c5cafc66d1 a eCH-0264:Condition ;
     schema:name "Tierhalterinnen und Tierhalter enthornen Tiere nur in den ersten drei Lebenswochen und nur im eigenen Bestand."@de ;
     prov:wasDerivedFrom passage:37d16dad-a70f-50b5-874e-5d791efd03fd ,
-        passage:16f79e96-14f3-589a-9b8e-d9fdf9dfd787 .
+        passage:16f79e96-14f3-589a-9b8e-d9fdf9dfd787 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        animalgroup:Goats ,
+        animalgroup:Sheep .
 
 condition:c198b52a-7464-5c86-8f36-4abc14ab1f6f a eCH-0264:Condition ;
     schema:name "Tierhalterinnen und Tierhalter kastrieren männliche Jungtiere nur in den ersten zwei Lebenswochen und nur im eigenen Bestand."@de ;
     prov:wasDerivedFrom passage:37d16dad-a70f-50b5-874e-5d791efd03fd ,
-        passage:16f79e96-14f3-589a-9b8e-d9fdf9dfd787 .
+        passage:16f79e96-14f3-589a-9b8e-d9fdf9dfd787 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        animalgroup:Goats ,
+        animalgroup:Pigs ,
+        animalgroup:Sheep .
 
 condition:a7bd8bf3-6e6f-5d55-a42b-0a91c30ac2fe a eCH-0264:Condition ;
     schema:name "Tierhalterinnen und Tierhalter, die selbst enthornen oder kastrieren, verfügen über einen anerkannten Sachkundenachweis und arbeiten unter Anleitung und Aufsicht der Bestandestierärztin oder des Bestandestierarztes oder sind zur selbstständigen Durchführung angemeldet."@de ;
-    prov:wasDerivedFrom passage:18902138-90cd-56ad-abdd-45a3bc6b8386 .
+    prov:wasDerivedFrom passage:18902138-90cd-56ad-abdd-45a3bc6b8386 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        animalgroup:Goats ,
+        animalgroup:Pigs ,
+        animalgroup:Sheep .
 
 condition:1f0733cb-14ab-5693-aaf0-28e7bdd16f1b a eCH-0264:Condition ;
     schema:name "Bei Rindern, Schafen und Ziegen werden keine elastischen Ringe und keine ätzenden Substanzen zum Entfernen der Hörner oder des Hornansatzes verwendet."@de ;
     prov:wasDerivedFrom passage:46342458-77a8-59df-b948-a94155cca4bd ,
-        passage:999ea5d5-45b3-581d-81ea-1dd5659bc514 .
+        passage:999ea5d5-45b3-581d-81ea-1dd5659bc514 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        animalgroup:Goats ,
+        animalgroup:Sheep .
 
 condition:4cc4277c-e438-5b33-a5d5-0c52cd0c142e a eCH-0264:Condition ;
     schema:name "An Such-Stieren und Such-Böcken werden keine Eingriffe am Penis vorgenommen."@de ;
     prov:wasDerivedFrom passage:6451058d-61d8-5c75-bbaa-c4ce8e89532c ,
-        passage:54b0da88-ce27-536b-946b-977859f3e994 .
+        passage:54b0da88-ce27-536b-946b-977859f3e994 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        animalgroup:Goats ,
+        animalgroup:Sheep .
 
 condition:c8329ddd-8912-55ea-9700-d9e5d5bfdcea a eCH-0264:Condition ;
     schema:name "Kälber, die in Ställen oder Hütten gehalten werden, haben jederzeit Zugang zu Wasser."@de ;
     prov:wasDerivedFrom passage:9eb55b24-96c6-5fba-a7b1-fd9aad896fe1 ,
         passage:309c8974-180a-531b-9391-797e42202316 ,
         passage:849da628-7a25-5081-888f-dc56569bbd44 ,
-        passage:fc6cb7db-6e45-512e-8147-632367acca3b .
+        passage:fc6cb7db-6e45-512e-8147-632367acca3b ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:5e3d92d4-7188-5cd4-a55a-6eb37283cfb7 a eCH-0264:Condition ;
     schema:name "Für die Wasseraufnahme von Rindern werden keine Tränkezapfen oder Tränkenippel eingesetzt."@de ;
-    prov:wasDerivedFrom passage:b59e4452-1225-583c-993e-9a916d530af2 .
+    prov:wasDerivedFrom passage:b59e4452-1225-583c-993e-9a916d530af2 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:f6425196-fad8-5197-8dce-1b4489ec4324 a eCH-0264:Condition ;
     schema:name "Über zwei Wochen alten Kälbern steht Heu, Mais oder anderes geeignetes Futter zur Rohfaserversorgung zur freien Aufnahme zur Verfügung, wobei Stroh allein nicht als geeignetes Futter gilt."@de ;
@@ -393,256 +507,329 @@ condition:f6425196-fad8-5197-8dce-1b4489ec4324 a eCH-0264:Condition ;
         passage:67c9d6e6-5588-5585-96eb-c283b69fe2ae ,
         passage:309c8974-180a-531b-9391-797e42202316 ,
         passage:849da628-7a25-5081-888f-dc56569bbd44 ,
-        passage:61f8e55d-ddbd-552e-bb6d-9b7adec7f008 .
+        passage:61f8e55d-ddbd-552e-bb6d-9b7adec7f008 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:8095700a-10ad-5c2e-afc4-a7ecfcf85dbd a eCH-0264:Condition ;
     schema:name "Kälbern wird Raufutter nicht am Boden, sondern in einer geeigneten Einrichtung wie einer Raufe verabreicht."@de ;
     prov:wasDerivedFrom passage:483e6b90-d290-5382-b6ad-8bea7bd6193b ,
         passage:309c8974-180a-531b-9391-797e42202316 ,
-        passage:849da628-7a25-5081-888f-dc56569bbd44 .
+        passage:849da628-7a25-5081-888f-dc56569bbd44 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:2f93c4c5-232c-5f02-b21b-a5e6e9c1777c a eCH-0264:Condition ;
     schema:name "Kälbern sind keine Maulkörbe angelegt."@de ;
-    prov:wasDerivedFrom passage:b489ae00-91d1-51fb-98b1-0e4cc0ad5851 .
+    prov:wasDerivedFrom passage:b489ae00-91d1-51fb-98b1-0e4cc0ad5851 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:1589dd4d-05bd-5344-b156-b7c425b1615d a eCH-0264:Condition ;
     schema:name "Kälber bis zum Alter von vier Monaten werden nicht angebunden gehalten."@de ;
-    prov:wasDerivedFrom passage:5b8b2ea5-324e-5a05-a1d4-c4cb654a7773 .
+    prov:wasDerivedFrom passage:5b8b2ea5-324e-5a05-a1d4-c4cb654a7773 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:ae4d5cbf-c6e0-5144-9146-8ac15f539afc a eCH-0264:Condition ;
     schema:name "Kälber werden zum Tränken jeweils höchstens 30 Minuten fixiert."@de ;
     prov:wasDerivedFrom passage:33d452b6-4eb5-5529-a714-4b5e22cdf061 ,
-        passage:d7860884-86d1-515b-abde-fa4f849b98d4 .
+        passage:d7860884-86d1-515b-abde-fa4f849b98d4 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:317176d2-d28a-5ed8-a065-761333a358b7 a eCH-0264:Condition ;
     schema:name "Kälber im Alter von zwei Wochen bis vier Monaten werden in Gruppen gehalten, sofern mehr als ein Kalb auf dem Betrieb vorhanden ist und sie nicht einzeln in Hütten mit dauerndem Zugang zu einem Gehege im Freien gehalten werden."@de ;
-    prov:wasDerivedFrom passage:9aadb484-17bc-5171-9787-6967de48903a .
+    prov:wasDerivedFrom passage:9aadb484-17bc-5171-9787-6967de48903a ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:68e04be3-ae5e-5cf6-897d-954c4ddb96a7 a eCH-0264:Condition ;
     schema:name "Hütten für einzelne Kälber sind mindestens so breit, dass sich das Kalb darin ungehindert drehen kann, und die eingestreute Liegefläche nach Anhang 1 TSchV liegt innerhalb der Hütte."@de ;
     prov:wasDerivedFrom passage:31f875ca-2209-5967-8706-a2644731db9d ,
-        passage:8ecd4520-de64-5dbd-bcab-a3b1a2216757 .
+        passage:8ecd4520-de64-5dbd-bcab-a3b1a2216757 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:866a2f4f-f6fe-5f98-a1f5-fdfdecbd3f5b a eCH-0264:Condition ;
     schema:name "Für Kälber bis vier Monate, Kühe, hochträchtige Rinder, Zuchtstiere, Wasserbüffel und Yaks ist der Liegebereich mit ausreichend geeigneter Einstreu versehen."@de ;
     schema:description "Herkömmliche Gummimatten und weiche Matten gelten nicht als Einstreu."@de ;
     prov:wasDerivedFrom passage:f4894636-b561-5447-9960-2beb1355f546 ,
-        passage:c44ce45c-13bb-5ce8-bc8f-6a0cd45943a4 .
+        passage:c44ce45c-13bb-5ce8-bc8f-6a0cd45943a4 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:846e0b99-c66f-5e34-8842-cd4d82661e7c a eCH-0264:Condition ;
     schema:name "Für die übrigen Rinder ist ein Liegebereich mit ausreichend geeigneter Einstreu oder einem weichen, verformbaren Material vorhanden."@de ;
     prov:wasDerivedFrom passage:89c00dc0-cf8f-54da-92f0-74655d215313 ,
-        passage:c44ce45c-13bb-5ce8-bc8f-6a0cd45943a4 .
+        passage:c44ce45c-13bb-5ce8-bc8f-6a0cd45943a4 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:093f5f8d-fc61-5719-9f27-77197da240a1 a eCH-0264:Condition ;
     schema:name "Rinder zur Grossviehmast über fünf Monate werden nicht ausschliesslich in Einflächenbuchten mit Tiefstreu gehalten und ihre Haltung gewährleistet den Klauenabrieb."@de ;
     prov:wasDerivedFrom passage:808a41a9-74b4-52e8-9bb1-9b622f0e2241 ,
-        passage:c44ce45c-13bb-5ce8-bc8f-6a0cd45943a4 .
+        passage:c44ce45c-13bb-5ce8-bc8f-6a0cd45943a4 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:30727bff-e6d2-5583-b0ba-2850e5555d2e a eCH-0264:Condition ;
     schema:name "Liegeboxen für Rinder sind mit einer Bugkante versehen."@de ;
-    prov:wasDerivedFrom passage:8aa9d7a2-93ce-54ef-98ef-f0a0256e576b .
+    prov:wasDerivedFrom passage:8aa9d7a2-93ce-54ef-98ef-f0a0256e576b ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:3759aca9-21d7-54cd-abcd-2a90449e4a38 a eCH-0264:Condition ;
     schema:name "In Liegeboxen sind Kot- und Bugkante tierseitig abgerundet oder abgeschrägt und überragen die Liegefläche um höchstens 10 cm."@de ;
-    prov:wasDerivedFrom passage:46844e7d-b3db-524e-bce0-e2735c4e1040 .
+    prov:wasDerivedFrom passage:46844e7d-b3db-524e-bce0-e2735c4e1040 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:e22b0538-84d3-59cf-a1d8-9e5845963867 a eCH-0264:Condition ;
     schema:name "Stützen im Liegeboxenbereich stören die Rinder weder beim Liegen noch beim Abliegen oder Aufstehen."@de ;
-    prov:wasDerivedFrom passage:73f023d1-5550-5acb-bd66-e5847d52557a .
+    prov:wasDerivedFrom passage:73f023d1-5550-5acb-bd66-e5847d52557a ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:d1b1831a-659a-5355-ac7c-cc0f8b6fe8d5 a eCH-0264:Condition ;
     schema:name "In Laufställen mit Liegeboxen sind nicht mehr Rinder eingestallt, als Liegeboxen vorhanden sind."@de ;
     prov:wasDerivedFrom passage:8aa9d7a2-93ce-54ef-98ef-f0a0256e576b ,
-        passage:9748ee5d-e603-5719-b9cb-f411d6703185 .
+        passage:9748ee5d-e603-5719-b9cb-f411d6703185 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        housing:LooseHousing .
 
 condition:1daa8fa1-f99e-5bad-b9b0-5385fcd30de9 a eCH-0264:Condition ;
     schema:name "In Laufställen für Rinder sind die Laufgänge so angelegt und so breit, dass die Tiere einander ausweichen können."@de ;
     prov:wasDerivedFrom passage:bd55aad7-01a4-528c-b41f-079280c63143 ,
-        passage:2c61b10b-8098-56b9-8936-8df372b08dcd .
+        passage:2c61b10b-8098-56b9-8936-8df372b08dcd ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        housing:LooseHousing .
 
 condition:c679f53e-5363-5f2b-aa7e-d537ac656b78 a eCH-0264:Condition ;
     schema:name "In Laufställen werden kalbende Tiere in einem genügend grossen, besonderen Abteil untergebracht, in dem sie sich frei bewegen können."@de ;
     schema:description "Ausgenommen sind Geburten auf der Weide und Einzelfälle mit nicht vorhersehbarem Geburtszeitpunkt."@de ;
-    prov:wasDerivedFrom passage:d8899615-de49-5c7f-93d8-fe5be733e81c .
+    prov:wasDerivedFrom passage:d8899615-de49-5c7f-93d8-fe5be733e81c ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        housing:LooseHousing .
 
 condition:b2b7f0e0-b683-588c-8538-fcb993fae623 a eCH-0264:Condition ;
     schema:name "Die Abkalbebucht ist eine eingestreute Laufbucht von mindestens 10 m² pro Tier und mindestens 2,5 m Breite."@de ;
-    prov:wasDerivedFrom passage:e39d352d-c8f4-553e-b2e0-3f2980156c04 .
+    prov:wasDerivedFrom passage:e39d352d-c8f4-553e-b2e0-3f2980156c04 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:0cfc74df-e35d-5ab0-83b8-3d1d9a68b319 a eCH-0264:Condition ;
     schema:name "In Laufställen ist für die Aufnahme des Grundfutters pro Rind ein genügend breiter Fressplatz vorhanden, ausser bei geeigneten Formen der Vorratsfütterung."@de ;
-    prov:wasDerivedFrom passage:d4d235b2-f557-5ba2-8269-f14e52df6143 .
+    prov:wasDerivedFrom passage:d4d235b2-f557-5ba2-8269-f14e52df6143 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        housing:LooseHousing .
 
 condition:10d8f378-e1ba-5f28-b8aa-8bdca7afd9a0 a eCH-0264:Condition ;
     schema:name "Steht Futter von einheitlicher Qualität und Beschaffenheit dauernd zur Verfügung, werden höchstens 2,5 Rinder pro Fressplatz gehalten."@de ;
     prov:wasDerivedFrom passage:7d3f0be5-0aab-56c3-a061-edda3188e69e ,
-        passage:9748ee5d-e603-5719-b9cb-f411d6703185 .
+        passage:9748ee5d-e603-5719-b9cb-f411d6703185 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:63c26438-c622-5579-a6f5-98353eaceb58 a eCH-0264:Condition ;
     schema:name "Einsperrfressgitter werden ausser zur Fixierung von Einzeltieren unter Aufsicht nur verwendet, wenn für jedes Rind mindestens ein Fressplatz vorhanden ist."@de ;
     prov:wasDerivedFrom passage:4462937d-ce99-5b9f-ac21-0394989f8a81 ,
-        passage:9748ee5d-e603-5719-b9cb-f411d6703185 .
+        passage:9748ee5d-e603-5719-b9cb-f411d6703185 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:76f04a74-b413-55d0-9080-018dc22e5ec8 a eCH-0264:Condition ;
     schema:name "Die Anbindevorrichtung lässt Rindern in Längsrichtung genügend Spiel für arttypisches Aufstehen und Abliegen sowie für das Zurücktreten zum Koten und Harnen."@de ;
     prov:wasDerivedFrom passage:10b06b9f-b320-508c-a820-d150f541de4a ,
         passage:07501bdb-3805-568d-b058-9a7900e3c5f7 ,
-        passage:060aae37-8df7-5b86-930c-a73f78649e55 .
+        passage:060aae37-8df7-5b86-930c-a73f78649e55 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        housing:Tethered .
 
 condition:3eb94852-c526-5a01-b4c3-ba5f7348dcea a eCH-0264:Condition ;
     schema:name "Die Anbindevorrichtung lässt Rindern in der Vertikalen genügend Spiel, damit sie stehend den Kopf aufrecht halten und sich möglichst uneingeschränkt lecken können."@de ;
     prov:wasDerivedFrom passage:10b06b9f-b320-508c-a820-d150f541de4a ,
         passage:adc3f054-fbe0-5325-8b75-8d010117c1b3 ,
-        passage:060aae37-8df7-5b86-930c-a73f78649e55 .
+        passage:060aae37-8df7-5b86-930c-a73f78649e55 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        housing:Tethered .
 
 condition:f8da5040-aa4e-5be6-a816-f15ad69192c0 a eCH-0264:Condition ;
     schema:name "Angebunden gehaltene Rinder erhalten an mindestens 60 Tagen vom 1. Mai bis 31. Oktober und an mindestens 30 Tagen vom 1. November bis 30. April Auslauf."@de ;
     prov:wasDerivedFrom passage:b0de01de-11bf-5ee3-a937-6eb958f80965 ,
-        passage:8faf838e-f613-532f-8a51-9c36bd7277a4 .
+        passage:8faf838e-f613-532f-8a51-9c36bd7277a4 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        housing:Tethered .
 
 condition:1f1f8f2a-5630-5efb-9261-45c6be90d2f2 a eCH-0264:Condition ;
     schema:name "Angebunden gehaltene Rinder bleiben höchstens zwei Wochen ohne Auslauf."@de ;
     prov:wasDerivedFrom passage:b0de01de-11bf-5ee3-a937-6eb958f80965 ,
         passage:849da628-7a25-5081-888f-dc56569bbd44 ,
-        passage:8faf838e-f613-532f-8a51-9c36bd7277a4 .
+        passage:8faf838e-f613-532f-8a51-9c36bd7277a4 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        housing:Tethered .
 
 condition:b808662c-0218-5c68-8a21-20c1e65d1b81 a eCH-0264:Condition ;
     schema:name "Angebunden gehaltene Zuchtstiere erhalten Auslauf auf einem Laufhof oder einer Weide oder werden im Freien geführt; geführtes Bewegen zum Deckakt gilt nicht als Auslauf."@de ;
     prov:wasDerivedFrom passage:bab1fdcc-056b-5f12-bb6e-0ef3522635be ,
         passage:5cad2b51-009e-5fe6-af88-6ab51c9fd9b6 ,
-        passage:baf95763-c6e0-58ca-aaed-be182e4924f6 .
+        passage:baf95763-c6e0-58ca-aaed-be182e4924f6 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        housing:Tethered .
 
 condition:3472fbdc-d8d4-505f-97d5-3cbce915c725 a eCH-0264:Condition ;
     schema:name "Kälber angebunden gehaltener Mutter- und Ammenkühe haben im Stall nur kurzfristig zum Tränken Zugang zu ihren Müttern oder Ammen."@de ;
     prov:wasDerivedFrom passage:3552b7bb-7c65-56ea-b69d-33de6c34d48c ,
-        passage:1708a3a7-f2d2-5583-b8d7-d4efbba950ad .
+        passage:1708a3a7-f2d2-5583-b8d7-d4efbba950ad ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        housing:Tethered .
 
 condition:80fb8c95-6fc2-57e8-b708-9ecc98eeea81 a eCH-0264:Condition ;
     schema:name "Wasserbüffel werden nur auf Standplätzen angebunden gehalten, auf denen bereits vor dem 1. September 2008 Wasserbüffel gehalten wurden."@de ;
-    prov:wasDerivedFrom passage:f447c816-2a0e-54bf-b671-02ec72f235e6 .
+    prov:wasDerivedFrom passage:f447c816-2a0e-54bf-b671-02ec72f235e6 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        housing:Tethered .
 
 condition:75fb14f6-6563-5249-a67a-24ee548e516c a eCH-0264:Condition ;
     schema:name "Yaks werden in Gruppen gehalten."@de ;
-    prov:wasDerivedFrom passage:f1e7b367-5cad-5d19-8667-af1307cf5232 .
+    prov:wasDerivedFrom passage:f1e7b367-5cad-5d19-8667-af1307cf5232 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:8522c14c-23eb-5f79-b4dc-93492641a69e a eCH-0264:Condition ;
     schema:name "Yaks haben jederzeit Zugang zu einer Weide oder einem Laufhof."@de ;
-    prov:wasDerivedFrom passage:5b5d8ff0-d29c-54e0-b599-fe39ca6fc2e5 .
+    prov:wasDerivedFrom passage:5b5d8ff0-d29c-54e0-b599-fe39ca6fc2e5 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:d96e0c3d-4525-5033-9efe-2e6df256d44a a eCH-0264:Condition ;
     schema:name "Yaks werden nicht auf Betonflächenrosten oder Lochböden gehalten."@de ;
-    prov:wasDerivedFrom passage:5fb4db23-a2d0-5b3d-af34-4740db1e1ade .
+    prov:wasDerivedFrom passage:5fb4db23-a2d0-5b3d-af34-4740db1e1ade ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:191066b7-1cbb-5e0b-9d00-53bf7b8aa5a6 a eCH-0264:Condition ;
     schema:name "Ab 25 °C Lufttemperatur haben Wasserbüffel und Yaks jederzeit Zugang zu Schatten und Wasser und können sich in einem Bad, einer Suhle oder unter einer Dusche abkühlen."@de ;
     prov:wasDerivedFrom passage:2a733b3b-68c0-5b83-b049-e71aec211f0c ,
-        passage:3465b083-1e2a-5583-8cd8-6742081e9a4c .
+        passage:3465b083-1e2a-5583-8cd8-6742081e9a4c ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:8b2ebe1a-4457-5b47-80f2-c45584d7ba43 a eCH-0264:Condition ;
     schema:name "Wasserbüffel und Yaks haben täglich Zugang zu einer Scheuermöglichkeit."@de ;
-    prov:wasDerivedFrom passage:d915a86f-a939-52e1-9f00-26b95685cc6c .
+    prov:wasDerivedFrom passage:d915a86f-a939-52e1-9f00-26b95685cc6c ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:fb32a326-ad96-5316-aa0b-3eae88f60658 a eCH-0264:Condition ;
     schema:name "Perforierte Schwemmkanalabdeckungen wie T-Stabroste oder Wabenroste sind nur in Elementbreite eingesetzt."@de ;
-    prov:wasDerivedFrom passage:0516f701-34ea-546a-bbf8-01804c3234a1 .
+    prov:wasDerivedFrom passage:0516f701-34ea-546a-bbf8-01804c3234a1 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:41eddaef-b046-536b-a144-01922db763cc a eCH-0264:Condition ;
     schema:name "In seit dem 1. September 2008 neu eingerichteten Laufställen und Laufhöfen sind keine Rundstabroste eingesetzt."@de ;
-    prov:wasDerivedFrom passage:945e8cbf-4fd4-54f4-a6ca-4ccc5bde79c2 .
+    prov:wasDerivedFrom passage:945e8cbf-4fd4-54f4-a6ca-4ccc5bde79c2 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:e2f40b32-dc6e-55c5-bc8e-c4a302aadee7 a eCH-0264:Condition ;
     schema:name "Roste zur Lägerverlängerung sind nur hinter der nach Anhang 1 TSchV vorgeschriebenen Standplatzlänge angebracht."@de ;
-    prov:wasDerivedFrom passage:b576e98a-3775-59e9-8683-192a655bd067 .
+    prov:wasDerivedFrom passage:b576e98a-3775-59e9-8683-192a655bd067 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:e6d4f80a-46bc-51e7-8286-8eac7a8bcd68 a eCH-0264:Condition ;
     schema:name "Elektrobügel sind nur auf Standplätzen für Rinder vorhanden, die vor dem 1. September 2013 eingerichtet wurden."@de ;
     prov:wasDerivedFrom passage:409ff6ca-a3f9-5376-9af9-312d3c2b7d8b ,
-        passage:6b6da1f4-2a14-5645-a6ca-85885cf5db36 .
+        passage:6b6da1f4-2a14-5645-a6ca-85885cf5db36 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        housing:Tethered .
 
 condition:ddb677de-9826-52a7-b743-1e157ea80ee7 a eCH-0264:Condition ;
     schema:name "Elektrobügel sind auf das einzelne Tier einstellbar."@de ;
     prov:wasDerivedFrom passage:3b29e616-4a13-57ee-9e37-63da2a0f7b06 ,
         passage:21d4315b-0002-5aac-a30d-7b25ee25e9a3 ,
-        passage:6b6da1f4-2a14-5645-a6ca-85885cf5db36 .
+        passage:6b6da1f4-2a14-5645-a6ca-85885cf5db36 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        housing:Tethered .
 
 condition:3485029b-e12b-5b93-bf6f-3352232e2462 a eCH-0264:Condition ;
     schema:name "Elektrobügel werden nur bei Kühen und bei über 18 Monate alten weiblichen Rindern eingesetzt."@de ;
     prov:wasDerivedFrom passage:3681b71d-e9be-5889-a607-f771ecbccd8d ,
-        passage:6b6da1f4-2a14-5645-a6ca-85885cf5db36 .
+        passage:6b6da1f4-2a14-5645-a6ca-85885cf5db36 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        housing:Tethered .
 
 condition:730c39e8-da0a-5369-8a4c-28da70bc1ce3 a eCH-0264:Condition ;
     schema:name "Für Elektrobügel werden nur geeignete und vom BLV bewilligte Netzgeräte verwendet."@de ;
     prov:wasDerivedFrom passage:0140e118-8730-5a60-b935-c53b6258a4cc ,
-        passage:6b6da1f4-2a14-5645-a6ca-85885cf5db36 .
+        passage:6b6da1f4-2a14-5645-a6ca-85885cf5db36 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        housing:Tethered .
 
 condition:bb29dabe-802b-5e26-9d8a-e43cf7aa74d7 a eCH-0264:Condition ;
     schema:name "Elektrobügel werden nur bei einer Standplatzlänge von mindestens 175 cm verwendet."@de ;
     prov:wasDerivedFrom passage:d0d09c48-2352-5348-879a-f2379d142cc0 ,
-        passage:6b6da1f4-2a14-5645-a6ca-85885cf5db36 .
+        passage:6b6da1f4-2a14-5645-a6ca-85885cf5db36 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        housing:Tethered .
 
 condition:8ff5fc8b-f73c-5674-98f9-efd851289ceb a eCH-0264:Condition ;
     schema:name "Der Abstand zwischen Widerrist und Elektrobügel beträgt mindestens 5 cm."@de ;
     prov:wasDerivedFrom passage:a6d8167f-d4c9-589f-9cbc-cfa7e7927ed3 ,
-        passage:6b6da1f4-2a14-5645-a6ca-85885cf5db36 .
+        passage:6b6da1f4-2a14-5645-a6ca-85885cf5db36 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        housing:Tethered .
 
 condition:a4a03e30-a6c7-50f0-a5ef-7602286a6615 a eCH-0264:Condition ;
     schema:name "Die Netzgeräte der Elektrobügel sind höchstens an zwei Tagen pro Woche eingeschaltet."@de ;
     prov:wasDerivedFrom passage:8464b469-167f-5a93-b4a9-1196fb594704 ,
-        passage:6b6da1f4-2a14-5645-a6ca-85885cf5db36 .
+        passage:6b6da1f4-2a14-5645-a6ca-85885cf5db36 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        housing:Tethered .
 
 condition:2c835987-323d-5be3-a976-d3167432fa69 a eCH-0264:Condition ;
     schema:name "Von einigen Tagen vor bis sieben Tage nach der Geburt ist der Elektrobügel bis zum oberen Anschlag verschoben."@de ;
     prov:wasDerivedFrom passage:cc639b64-3b5f-562a-a9a5-0dce97075af5 ,
-        passage:6b6da1f4-2a14-5645-a6ca-85885cf5db36 .
+        passage:6b6da1f4-2a14-5645-a6ca-85885cf5db36 ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        housing:Tethered .
 
 condition:631b1a51-36a2-5684-ad89-2fde08dc50f5 a eCH-0264:Condition ;
     schema:name "Bei Rindern wird der Schwanz nicht coupiert."@de ;
-    prov:wasDerivedFrom passage:b22b0ebf-a005-53fd-b3c9-8abb4f9ca941 .
+    prov:wasDerivedFrom passage:b22b0ebf-a005-53fd-b3c9-8abb4f9ca941 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:e9420dff-5e4b-55e8-8ca6-3989f4a3eb4a a eCH-0264:Condition ;
     schema:name "Beim Trockenstellen wird den Rindern kein Wasser entzogen."@de ;
-    prov:wasDerivedFrom passage:36d3282e-d49d-52ef-9b41-7fe789f54d2e .
+    prov:wasDerivedFrom passage:36d3282e-d49d-52ef-9b41-7fe789f54d2e ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:d26ff7b2-39b3-59be-bb57-5a8f808e8995 a eCH-0264:Condition ;
     schema:name "Die Hornstellung von Rindern wird nicht durch Gewichte beeinflusst, die einen Zug auf die Hörner ausüben."@de ;
-    prov:wasDerivedFrom passage:8f6aa0ae-2147-5c99-bb67-07799320ca46 .
+    prov:wasDerivedFrom passage:8f6aa0ae-2147-5c99-bb67-07799320ca46 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:5a449fed-1113-508c-a5ac-57d90c6f4995 a eCH-0264:Condition ;
     schema:name "Zur Verhinderung von gegenseitigem Besaugen oder Zungenrollen werden keine invasiven Eingriffe an Zunge, Zungenbändchen, Nasenscheidewand oder Flotzmaul vorgenommen."@de ;
-    prov:wasDerivedFrom passage:54048c6b-ea8e-582e-82aa-e6389a6e0535 .
+    prov:wasDerivedFrom passage:54048c6b-ea8e-582e-82aa-e6389a6e0535 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:2d1d9fe1-df2e-5aec-a3a6-ebb5fd094679 a eCH-0264:Condition ;
     schema:name "Rinder werden nicht mit Heiss- oder Kaltbrand gekennzeichnet."@de ;
-    prov:wasDerivedFrom passage:2e76c52e-2190-53aa-ba83-71f9763df2e9 .
+    prov:wasDerivedFrom passage:2e76c52e-2190-53aa-ba83-71f9763df2e9 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:d0dcfa67-5f37-54d3-bcc9-20eec024cc57 a eCH-0264:Condition ;
     schema:name "Stiere werden nicht am Nasenring angebunden."@de ;
-    prov:wasDerivedFrom passage:1c9a8c5a-b57c-5e06-8262-533318c652d3 .
+    prov:wasDerivedFrom passage:1c9a8c5a-b57c-5e06-8262-533318c652d3 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:1c88a6b9-067b-5b28-9047-d6adfd705998 a eCH-0264:Condition ;
     schema:name "Wasserbüffel und Yaks werden nicht enthornt."@de ;
-    prov:wasDerivedFrom passage:b923dcb0-9657-585a-8163-205b4d84fe45 .
+    prov:wasDerivedFrom passage:b923dcb0-9657-585a-8163-205b4d84fe45 ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:65aeb0d7-41c9-574f-ba7a-66475c019540 a eCH-0264:Condition ;
     schema:name "Schweine können sich jederzeit mit Stroh, Raufutter oder anderem gleichwertigem Material beschäftigen, das kaubar, benagbar, fressbar und nicht toxisch ist."@de ;
     prov:wasDerivedFrom passage:5d5c9708-abf7-5212-89c9-70743b3c9157 ,
         passage:9efc9b46-9117-5def-9ac7-61b51a4e0722 ,
-        passage:7cd99fad-f958-567a-8fef-8065be3ab8fc .
+        passage:7cd99fad-f958-567a-8fef-8065be3ab8fc ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:fafc5edd-3212-57f8-a2e6-5df63a7e4acf a eCH-0264:Condition ;
     schema:name "Wird Beschäftigungsmaterial für Schweine auf dem Boden angeboten, ist jederzeit so viel vorhanden, dass sich die Tiere damit beschäftigen können."@de ;
-    prov:wasDerivedFrom passage:2642eadc-8bb1-5027-8ade-88999db9664a .
+    prov:wasDerivedFrom passage:2642eadc-8bb1-5027-8ade-88999db9664a ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:3ec48358-b989-5789-a0cd-01e0f05daa5a a eCH-0264:Condition ;
     schema:name "Wird Beschäftigungsmaterial für Schweine in Raufen, Trögen oder Automaten angeboten, ist es darin dauernd vorhanden und nutzbar."@de ;
-    prov:wasDerivedFrom passage:9bafac73-18c9-57f2-86e5-143a91722964 .
+    prov:wasDerivedFrom passage:9bafac73-18c9-57f2-86e5-143a91722964 ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:e1d9f119-843f-55a9-9eb1-e5c4567e92e1 a eCH-0264:Condition ;
     schema:name "Rationiert gefütterte, nicht säugende Sauen, Zuchtremonten und Eber können täglich mindestens 200 g Rohfaser pro Tier aufnehmen."@de ;
     schema:description "Alleinfutter für diese Tiere enthält mindestens 8 Prozent Rohfaser, ausser die Tiere nehmen diese Menge über das Beschäftigungsmaterial auf."@de ;
     prov:wasDerivedFrom passage:2ec8c6bb-c8f4-50d0-b8be-fb71007897db ,
-        passage:851b8b85-66ee-5168-a804-66c0b23480d3 .
+        passage:851b8b85-66ee-5168-a804-66c0b23480d3 ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:60579324-9d24-513c-a05a-4ab20c9f720c a eCH-0264:Condition ;
     schema:name "Sauen erhalten vom 112. Trächtigkeitstag bis und mit dem ersten Tag nach der Geburt täglich Nestbaumaterial, das sie mit der Schnauze tragen können, wie Langstroh, und das beim Einstreuen bodendeckend vorhanden ist."@de ;
@@ -651,38 +838,49 @@ condition:60579324-9d24-513c-a05a-4ab20c9f720c a eCH-0264:Condition ;
         passage:522d2aa8-af48-5cca-b026-471960f6df4c ,
         passage:18c5a506-376c-59fe-8919-3d260ff62e31 ,
         passage:488439c0-4e9d-5dad-b1c3-4c5d91e69306 ,
-        passage:7cd99fad-f958-567a-8fef-8065be3ab8fc .
+        passage:7cd99fad-f958-567a-8fef-8065be3ab8fc ;
+    eCH-0264:concerns animalcategory:1611 ,
+        animalcategory:1615 .
 
 condition:5029284b-bfbe-5752-9b3f-573e3ffd1898 a eCH-0264:Condition ;
     schema:name "Vom zweiten Tag nach der Geburt bis zum Ende der Säugezeit ist der Liegebereich von Sau und Ferkeln täglich mit Langstroh, Strohhäcksel, Chinaschilf oder entstaubten Hobelspänen eingestreut."@de ;
     prov:wasDerivedFrom passage:05c8d802-5310-5b87-9a11-b273ae170a53 ,
         passage:04e64254-1136-5cbf-90c6-7733edcb9c69 ,
-        passage:7cd99fad-f958-567a-8fef-8065be3ab8fc .
+        passage:7cd99fad-f958-567a-8fef-8065be3ab8fc ;
+    eCH-0264:concerns animalcategory:1611 ,
+        animalcategory:1615 .
 
 condition:b714577e-9028-5563-8dc1-b40d5e8937bb a eCH-0264:Condition ;
     schema:name "Schweine haben jederzeit Zugang zu Wasser; in Freilandhaltung werden sie mindestens mehrmals täglich getränkt."@de ;
-    prov:wasDerivedFrom passage:3b749d79-41b8-5b9a-ab1d-c218f32c5808 .
+    prov:wasDerivedFrom passage:3b749d79-41b8-5b9a-ab1d-c218f32c5808 ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:4edc932b-716d-56bc-8bd5-e90c6f0500b5 a eCH-0264:Condition ;
     schema:name "Bei Gruppenhaltung von Schweinen ist bei Trockenfütterung pro zwölf Tiere und bei Flüssigfütterung pro 24 Tiere eine Tränkestelle vorhanden."@de ;
     prov:wasDerivedFrom passage:d10dffe3-cc8a-5c78-bb8f-06ad491bd93c ,
-        passage:32be9285-7a19-5d26-b8b5-1862410e2b1c .
+        passage:32be9285-7a19-5d26-b8b5-1862410e2b1c ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:8c0358fc-1572-5b66-827c-ac8ec0bcc080 a eCH-0264:Condition ;
     schema:name "In seit dem 1. September 2008 neu eingerichteten Ställen steht Schweinen ab 25 kg in Gruppenhaltung und Ebern bei Temperaturen über 25 °C eine Abkühlungsmöglichkeit zur Verfügung."@de ;
     prov:wasDerivedFrom passage:cc0e97dd-5064-5b38-98e4-93cd2e246113 ,
         passage:a7eb1ff3-2dd9-5f12-a8a6-7018c3652241 ,
         passage:02321ae6-2ab5-5129-94ae-981b56073b9e ,
-        passage:488439c0-4e9d-5dad-b1c3-4c5d91e69306 .
+        passage:488439c0-4e9d-5dad-b1c3-4c5d91e69306 ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:5387ff99-bd0d-5115-b2b6-e958729a06ac a eCH-0264:Condition ;
     schema:name "Bei Freilandhaltung steht Schweinen ab 25 °C Lufttemperatur im Schatten eine Suhle zur Verfügung."@de ;
     prov:wasDerivedFrom passage:225415bb-efb5-5977-9585-75711c14bba2 ,
-        passage:ce4820b9-b1f6-572a-9d53-21a775360a71 .
+        passage:ce4820b9-b1f6-572a-9d53-21a775360a71 ;
+    eCH-0264:concerns animalgroup:Pigs ,
+        housing:FreeRange .
 
 condition:0c781f6b-52e8-54dc-876c-6abc6d1534d5 a eCH-0264:Condition ;
     schema:name "Bei Freilandhaltung ist bei starker Sonneneinstrahlung ausserhalb der Liegehütten eine ausreichend grosse beschattete Fläche vorhanden."@de ;
-    prov:wasDerivedFrom passage:225415bb-efb5-5977-9585-75711c14bba2 .
+    prov:wasDerivedFrom passage:225415bb-efb5-5977-9585-75711c14bba2 ;
+    eCH-0264:concerns animalgroup:Pigs ,
+        housing:FreeRange .
 
 condition:0cbb00e9-9e1d-5416-9b79-d13249a161bc a eCH-0264:Condition ;
     schema:name "Der Boden im Liegebereich der Schweine ist wärmegedämmt, ausreichend eingestreut oder beheizt, wenn die Temperatur dort unter 24 °C (Ferkel bis zum Absetzen), 20 °C (abgesetzte Ferkel bis 25 kg), 15 °C (25–60 kg) oder 9 °C (ab 60 kg) fällt."@de ;
@@ -691,20 +889,24 @@ condition:0cbb00e9-9e1d-5416-9b79-d13249a161bc a eCH-0264:Condition ;
         passage:5531975b-3526-579d-81cb-06ec1b902a98 ,
         passage:8d39f592-1a96-5795-a0a9-46b9a9bada1d ,
         passage:1a95ae8f-39e5-50af-a02c-cfd60c70250e ,
-        passage:a29ac09a-5f1c-543c-87b5-4611558d7290 .
+        passage:a29ac09a-5f1c-543c-87b5-4611558d7290 ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:ee8c41b3-6c28-5742-babf-19bffc351249 a eCH-0264:Condition ;
     schema:name "Die Temperatur im Ferkelnest beträgt in den ersten drei Tagen nach der Geburt mindestens 30 °C."@de ;
     prov:wasDerivedFrom passage:434ac631-e8b5-59a3-9daf-099d5561c3c1 ,
-        passage:30f9e859-a9e5-55be-847f-366f2bbab535 .
+        passage:30f9e859-a9e5-55be-847f-366f2bbab535 ;
+    eCH-0264:concerns animalcategory:1635 .
 
 condition:7bf7e93f-41ef-5521-951f-f3d9fc42a97c a eCH-0264:Condition ;
     schema:name "Saugferkel haben jederzeit Zugang zum Ferkelnest."@de ;
-    prov:wasDerivedFrom passage:80ff73b4-f098-558e-b187-7bc0b58a99bb .
+    prov:wasDerivedFrom passage:80ff73b4-f098-558e-b187-7bc0b58a99bb ;
+    eCH-0264:concerns animalcategory:1635 .
 
 condition:47f263c3-245e-51ea-b7dc-1ad8757416dd a eCH-0264:Condition ;
     schema:name "In Aussenklimaställen ist für Schweine eine Liegekiste oder ähnliche Einrichtung vorhanden oder sie können sich im Tiefstreubett eingraben."@de ;
-    prov:wasDerivedFrom passage:8029de28-6509-5d6e-a3c0-92abfcbeb90f .
+    prov:wasDerivedFrom passage:8029de28-6509-5d6e-a3c0-92abfcbeb90f ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:dac762db-f1b7-5ab7-94a1-e5c058f560fd a eCH-0264:Condition ;
     schema:name "Für Schweine ist ein in grösseren Flächen zusammenhängender Liegebereich mit höchstens geringem Perforationsanteil vorhanden."@de ;
@@ -713,217 +915,274 @@ condition:dac762db-f1b7-5ab7-94a1-e5c058f560fd a eCH-0264:Condition ;
         passage:9d04d0ed-d30c-5be7-9607-3d16de372855 ,
         passage:061bea13-aab8-51fa-ae67-9b372656feef ,
         passage:1b754d78-a49a-585f-a7cb-780bbb7f65b1 ,
-        passage:488439c0-4e9d-5dad-b1c3-4c5d91e69306 .
+        passage:488439c0-4e9d-5dad-b1c3-4c5d91e69306 ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:ea8b91cc-f90f-5bbd-b409-b83fa9172415 a eCH-0264:Condition ;
     schema:name "Schweine werden in Gruppen gehalten, ausgenommen Sauen während der Säuge- und Deckzeit sowie Eber ab der Geschlechtsreife."@de ;
     prov:wasDerivedFrom passage:114ce291-a333-5eaa-8689-0db27ecd998e ,
         passage:488439c0-4e9d-5dad-b1c3-4c5d91e69306 ,
-        passage:82cfc897-1f14-52ff-8fd2-39712f5e2f43 .
+        passage:82cfc897-1f14-52ff-8fd2-39712f5e2f43 ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:a8c5f9f8-0e93-56fb-8d9c-cda1a6d6320e a eCH-0264:Condition ;
     schema:name "Zuchteber und Mastschweine werden nicht in Kastenständen gehalten."@de ;
     prov:wasDerivedFrom passage:abfb4c1c-6ee5-5dcc-99d3-f29f2ce96ae1 ,
-        passage:82cfc897-1f14-52ff-8fd2-39712f5e2f43 .
+        passage:82cfc897-1f14-52ff-8fd2-39712f5e2f43 ;
+    eCH-0264:concerns animalcategory:1621 ,
+        animalcategory:1639 .
 
 condition:c61bbf78-1d60-58e2-9aa1-1478d96c03e3 a eCH-0264:Condition ;
     schema:name "Kastenstände für Sauen werden nur während der Deckzeit und höchstens während zehn Tagen verwendet."@de ;
     prov:wasDerivedFrom passage:5d321f7a-825f-50bc-aa34-66776620db43 ,
-        passage:82cfc897-1f14-52ff-8fd2-39712f5e2f43 .
+        passage:82cfc897-1f14-52ff-8fd2-39712f5e2f43 ;
+    eCH-0264:concerns animalcategory:1611 ,
+        animalcategory:1615 .
 
 condition:82632082-7299-5966-a6dd-553cefe830ef a eCH-0264:Condition ;
     schema:name "In Gruppen gehaltene Schweine werden nur während der Fütterung in Fress- oder Kastenständen fixiert."@de ;
     prov:wasDerivedFrom passage:955d42b3-ef60-52c0-879e-f037a75a6405 ,
-        passage:82cfc897-1f14-52ff-8fd2-39712f5e2f43 .
+        passage:82cfc897-1f14-52ff-8fd2-39712f5e2f43 ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:9586a416-e3c8-5e98-ade4-f07f3096f22f a eCH-0264:Condition ;
     schema:name "In Abferkelbuchten kann sich die Sau frei drehen; fixiert wird sie nur im Einzelfall bei Bösartigkeit gegenüber den Ferkeln oder Gliedmassenproblemen und nur während der Geburtsphase bis längstens zum Ende des dritten Tages nach der Geburt."@de ;
     prov:wasDerivedFrom passage:d472fc5d-f4d0-5dca-abb0-b4e954d0c6b1 ,
         passage:49a8fea6-99f7-5e75-aa8b-58757eb78891 ,
         passage:488439c0-4e9d-5dad-b1c3-4c5d91e69306 ,
-        passage:82cfc897-1f14-52ff-8fd2-39712f5e2f43 .
+        passage:82cfc897-1f14-52ff-8fd2-39712f5e2f43 ;
+    eCH-0264:concerns animalcategory:1611 ,
+        animalcategory:1615 .
 
 condition:941d54b0-0bde-5408-a4c2-765444eba718 a eCH-0264:Condition ;
     schema:name "Es ist aufgezeichnet, welche Sau während der Geburtsphase aus welchem Grund fixiert wurde."@de ;
     prov:wasDerivedFrom passage:49a8fea6-99f7-5e75-aa8b-58757eb78891 ,
-        passage:488439c0-4e9d-5dad-b1c3-4c5d91e69306 .
+        passage:488439c0-4e9d-5dad-b1c3-4c5d91e69306 ;
+    eCH-0264:concerns animalcategory:1611 ,
+        animalcategory:1615 .
 
 condition:a9eac75d-27da-54c2-b50a-a0faba871bf1 a eCH-0264:Condition ;
     schema:name "Bei Schweinen wird der Schwanz nicht coupiert."@de ;
-    prov:wasDerivedFrom passage:658212ad-7c14-5306-b3b3-e9bbde1fd781 .
+    prov:wasDerivedFrom passage:658212ad-7c14-5306-b3b3-e9bbde1fd781 ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:925e76f0-0dd1-5e6a-9d01-bfa996a49cc9 a eCH-0264:Condition ;
     schema:name "Bei Ferkeln werden die Zähne nicht abgeklemmt."@de ;
-    prov:wasDerivedFrom passage:2f702961-4f96-582a-b8ed-7c91b8db2782 .
+    prov:wasDerivedFrom passage:2f702961-4f96-582a-b8ed-7c91b8db2782 ;
+    eCH-0264:concerns animalcategory:1631 ,
+        animalcategory:1635 .
 
 condition:56560a6c-0959-51d7-8a22-820247996368 a eCH-0264:Condition ;
     schema:name "Bei Schweinen werden keine Nasenringe, Klammern oder Drähte in die Rüsselscheibe eingesetzt."@de ;
     prov:wasDerivedFrom passage:118e382e-a9cc-58e4-8a86-0d55e4db47e2 ,
-        passage:ce4820b9-b1f6-572a-9d53-21a775360a71 .
+        passage:ce4820b9-b1f6-572a-9d53-21a775360a71 ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:2dd2dfc3-1c1c-566e-acae-938cab86d0f9 a eCH-0264:Condition ;
     schema:name "Zahnspitzen von Saugferkeln werden nur mit dafür vorgesehenen Geräten und einem dafür vorgesehenen Schleifstein abgeschliffen."@de ;
-    prov:wasDerivedFrom passage:ad8bb127-0419-5a26-8284-dad32d0c5f11 .
+    prov:wasDerivedFrom passage:ad8bb127-0419-5a26-8284-dad32d0c5f11 ;
+    eCH-0264:concerns animalcategory:1635 .
 
 condition:ee9ec50e-efaf-5486-871c-f584f6821959 a eCH-0264:Condition ;
     schema:name "In seit dem 1. September 2008 neu eingerichteten Ställen werden Jungschafe und Jungziegen bis 30 kg nicht auf perforierten Böden ohne flächendeckende Einstreu von genügender Dicke gehalten."@de ;
-    prov:wasDerivedFrom passage:5450ddd8-0261-5baf-953c-904e9b7b4641 .
+    prov:wasDerivedFrom passage:5450ddd8-0261-5baf-953c-904e9b7b4641 ;
+    eCH-0264:concerns animalgroup:Goats ,
+        animalgroup:Sheep .
 
 condition:bf85c795-091d-5c96-9230-c77e4be24db3 a eCH-0264:Condition ;
     schema:name "In seit dem 1. September 2008 neu eingerichteten Ställen werden Schafe und Ziegen über 30 kg nicht auf Lochböden ohne flächendeckende Einstreu von genügender Dicke gehalten."@de ;
-    prov:wasDerivedFrom passage:a3a10b26-6938-53b9-98a0-2431a6d8621c .
+    prov:wasDerivedFrom passage:a3a10b26-6938-53b9-98a0-2431a6d8621c ;
+    eCH-0264:concerns animalgroup:Goats ,
+        animalgroup:Sheep .
 
 condition:b0e9fad3-9a80-5ada-9e26-cf1f084446e1 a eCH-0264:Condition ;
     schema:name "Wollschafe werden mindestens einmal pro Jahr geschoren."@de ;
     prov:wasDerivedFrom passage:d5ade5bb-9b05-5ee7-8441-7e52d31a6df0 ,
-        passage:a7a35648-4f58-513c-acee-06c7ee8b1161 .
+        passage:a7a35648-4f58-513c-acee-06c7ee8b1161 ;
+    eCH-0264:concerns animalgroup:Sheep .
 
 condition:234804d6-73f1-57e4-b8b8-1ae20606dcca a eCH-0264:Condition ;
     schema:name "Frisch geschorene Schafe sind vor extremer Witterung geschützt."@de ;
     prov:wasDerivedFrom passage:60d3d3b6-0472-5dec-98c9-e7f553df4ffc ,
-        passage:a7a35648-4f58-513c-acee-06c7ee8b1161 .
+        passage:a7a35648-4f58-513c-acee-06c7ee8b1161 ;
+    eCH-0264:concerns animalgroup:Sheep .
 
 condition:326e0970-3e0f-5860-a858-67822a49af9a a eCH-0264:Condition ;
     schema:name "Bei dauernd im Freien gehaltenen Schafen erfolgt die Schur so, dass die Dicke des Vlieses den Witterungsverhältnissen angepasst ist."@de ;
     prov:wasDerivedFrom passage:9e74248a-f2e3-54aa-8999-9416593f57e4 ,
-        passage:a7a35648-4f58-513c-acee-06c7ee8b1161 .
+        passage:a7a35648-4f58-513c-acee-06c7ee8b1161 ;
+    eCH-0264:concerns animalgroup:Sheep ,
+        housing:FreeRange .
 
 condition:1bafc65c-756a-5941-9ffd-72dc7ae4c52c a eCH-0264:Condition ;
     schema:name "Bei Schafen wird der Schwanz nicht gekürzt."@de ;
     schema:description "Übergangsbestimmung: Bis zum 31. Januar 2040 dürfen fachkundige Personen bei Lämmern bis zum Alter von sieben Tagen den Schwanz ohne Schmerzausschaltung mittels Gummiring-Ligatur auf mindestens 15 cm Länge kürzen (Art. 225d Abs. 1 TSchV)."@de ;
     prov:wasDerivedFrom passage:85f580b3-3885-5980-8abb-9041186eeade ,
-        passage:53b16fda-b6d6-5a60-b710-53bdd18d2afb .
+        passage:53b16fda-b6d6-5a60-b710-53bdd18d2afb ;
+    eCH-0264:concerns animalgroup:Sheep .
 
 condition:04e69963-8eac-5e3e-9bf9-e640777b7b8b a eCH-0264:Condition ;
     schema:name "Ziegen werden nur auf Standplätzen angebunden gehalten, die vor dem 1. September 2008 bestanden oder in Ställen im Sömmerungsgebiet nur saisonal genutzt werden."@de ;
     prov:wasDerivedFrom passage:d6e2ae36-c358-5421-88b3-8d5960f27bd3 ,
-        passage:ffa7940e-c96e-5979-ae64-64b26ade743f .
+        passage:ffa7940e-c96e-5979-ae64-64b26ade743f ;
+    eCH-0264:concerns animalgroup:Goats ,
+        housing:Tethered .
 
 condition:1eae2f52-8db4-53b0-ab79-4a10a549de8d a eCH-0264:Condition ;
     schema:name "Angebunden gehaltene Ziegen erhalten an mindestens 120 Tagen während der Vegetationsperiode und an mindestens 50 Tagen während der Winterfütterungsperiode Auslauf, wobei Tüdern nicht als Auslauf gilt."@de ;
     prov:wasDerivedFrom passage:4243db91-2f0a-5d6f-b593-75b771f83b27 ,
         passage:ffa7940e-c96e-5979-ae64-64b26ade743f ,
-        passage:8a357e6b-1516-50e6-afdf-3ff25fcfdda3 .
+        passage:8a357e6b-1516-50e6-afdf-3ff25fcfdda3 ;
+    eCH-0264:concerns animalgroup:Goats ,
+        housing:Tethered .
 
 condition:fd0ec8a0-05a8-5ca5-a3db-41747dce0660 a eCH-0264:Condition ;
     schema:name "Angebunden gehaltene Ziegen bleiben höchstens zwei Wochen ohne Auslauf."@de ;
     prov:wasDerivedFrom passage:4243db91-2f0a-5d6f-b593-75b771f83b27 ,
-        passage:8a357e6b-1516-50e6-afdf-3ff25fcfdda3 .
+        passage:8a357e6b-1516-50e6-afdf-3ff25fcfdda3 ;
+    eCH-0264:concerns animalgroup:Goats ,
+        housing:Tethered .
 
 condition:f846535f-9e78-5db8-887b-b0d5b7df3013 a eCH-0264:Condition ;
     schema:name "Zicklein bis zum Alter von vier Monaten werden in Gruppen gehalten, sofern mehr als ein Zicklein auf dem Betrieb vorhanden ist."@de ;
-    prov:wasDerivedFrom passage:565e4254-bad6-5887-b95d-bc1e5e2f2256 .
+    prov:wasDerivedFrom passage:565e4254-bad6-5887-b95d-bc1e5e2f2256 ;
+    eCH-0264:concerns animalgroup:Goats .
 
 condition:03e2d2a1-4c53-54d9-8ae8-2524a254ed7b a eCH-0264:Condition ;
     schema:name "Die Schmerzausschaltung zur Enthornung von Zicklein führt eine Person mit tierärztlichem Diplom durch."@de ;
-    prov:wasDerivedFrom passage:52fea0f6-8ca1-5c16-8028-cf1d5e5dbfd9 .
+    prov:wasDerivedFrom passage:52fea0f6-8ca1-5c16-8028-cf1d5e5dbfd9 ;
+    eCH-0264:concerns animalgroup:Goats .
 
 condition:d09bf404-15c1-5515-a347-bc8d68c4bf2a a eCH-0264:Condition ;
     schema:name "Lamas und Alpakas werden in Gruppen gehalten; einzeln gehalten werden nur Hengste ab der Geschlechtsreife."@de ;
-    prov:wasDerivedFrom passage:35b7819b-d2da-5a81-9fc3-eef207769ee7 .
+    prov:wasDerivedFrom passage:35b7819b-d2da-5a81-9fc3-eef207769ee7 ;
+    eCH-0264:concerns animalgroup:Camelids .
 
 condition:811eefd0-01b6-540d-96d7-4502cb67e1e1 a eCH-0264:Condition ;
     schema:name "Für Lamas und Alpakas ist ein Liegebereich vorhanden, der mit ausreichender und geeigneter Einstreu versehen oder anderweitig ausreichend gegen Kälte isoliert ist."@de ;
-    prov:wasDerivedFrom passage:2a2b300d-a4a1-5295-91e4-a25f9c869eaa .
+    prov:wasDerivedFrom passage:2a2b300d-a4a1-5295-91e4-a25f9c869eaa ;
+    eCH-0264:concerns animalgroup:Camelids .
 
 condition:682eb7df-ceee-53e1-bf19-605c88064464 a eCH-0264:Condition ;
     schema:name "Lamas und Alpakas haben täglich während mehrerer Stunden Zugang zu einem Gehege im Freien."@de ;
-    prov:wasDerivedFrom passage:acbf4b15-066e-5879-bd55-b77173631664 .
+    prov:wasDerivedFrom passage:acbf4b15-066e-5879-bd55-b77173631664 ;
+    eCH-0264:concerns animalgroup:Camelids .
 
 condition:ee49543b-b2b2-58e7-843c-3d87220f7ac6 a eCH-0264:Condition ;
     schema:name "Im Gehege für Lamas und Alpakas ist eine Scheuermöglichkeit oder ein Wälzplatz vorhanden."@de ;
-    prov:wasDerivedFrom passage:acbf4b15-066e-5879-bd55-b77173631664 .
+    prov:wasDerivedFrom passage:acbf4b15-066e-5879-bd55-b77173631664 ;
+    eCH-0264:concerns animalgroup:Camelids .
 
 condition:ac38448e-0aef-556b-b197-a6a95755abfb a eCH-0264:Condition ;
     schema:name "Entspricht die Fläche des Geheges für Lamas und Alpakas nur den Mindestvorgaben nach Anhang 1 TSchV, ist sein Boden befestigt."@de ;
-    prov:wasDerivedFrom passage:abca66d0-f51e-52ba-8969-1fc4605bc308 .
+    prov:wasDerivedFrom passage:abca66d0-f51e-52ba-8969-1fc4605bc308 ;
+    eCH-0264:concerns animalgroup:Camelids .
 
 condition:d51c0dae-f761-54d0-b30c-10660af1ca5a a eCH-0264:Condition ;
     schema:name "Lamas und Alpakas haben jederzeit Zugang zu Wasser."@de ;
-    prov:wasDerivedFrom passage:263abb84-7c38-5c65-b96b-f76cbd4bff38 .
+    prov:wasDerivedFrom passage:263abb84-7c38-5c65-b96b-f76cbd4bff38 ;
+    eCH-0264:concerns animalgroup:Camelids .
 
 condition:5cdffc14-9774-5001-bc5b-d76e8ad202d1 a eCH-0264:Condition ;
     schema:name "Lamas und Alpakas haben jederzeit Zugang zu Raufutter oder zu einer Weide."@de ;
-    prov:wasDerivedFrom passage:cbb749a9-6b2d-56eb-b815-953de200e85d .
+    prov:wasDerivedFrom passage:cbb749a9-6b2d-56eb-b815-953de200e85d ;
+    eCH-0264:concerns animalgroup:Camelids .
 
 condition:a013d26d-bffd-5520-8ae0-3f81cd877079 a eCH-0264:Condition ;
     schema:name "Bei Lamas und Alpakas sind Nägel und Zähne ihrem Wachstum entsprechend fachgerecht gekürzt."@de ;
-    prov:wasDerivedFrom passage:20c2fd33-648a-5834-adb6-cd71c5830217 .
+    prov:wasDerivedFrom passage:20c2fd33-648a-5834-adb6-cd71c5830217 ;
+    eCH-0264:concerns animalgroup:Camelids .
 
 condition:3c313c5b-edf1-5e3e-81d9-34ab4294948d a eCH-0264:Condition ;
     schema:name "Lamas und Alpakas sind entsprechend ihrem Haarwachstum und -zustand geschoren."@de ;
-    prov:wasDerivedFrom passage:54f3dc10-4f14-5366-be5d-764e9a729398 .
+    prov:wasDerivedFrom passage:54f3dc10-4f14-5366-be5d-764e9a729398 ;
+    eCH-0264:concerns animalgroup:Camelids .
 
 condition:a82ee48e-be2e-588e-b5d9-cab284fe2424 a eCH-0264:Condition ;
     schema:name "Equiden werden nicht angebunden gehalten; neu eingestallte Equiden und Equiden im Militäreinsatz höchstens während drei Wochen."@de ;
     schema:description "Kurzzeitiges Anbinden während Futteraufnahme, Pflege, Transport, Übernachtung auf Wanderritten, Anlässen oder in vergleichbaren Situationen fällt nicht unter das Verbot."@de ;
     prov:wasDerivedFrom passage:fe4e4954-5cb4-56e2-b38f-e381dab2eeaa ,
-        passage:d1f1aaea-e570-51a6-9c5a-c03b6e53ffcd .
+        passage:d1f1aaea-e570-51a6-9c5a-c03b6e53ffcd ;
+    eCH-0264:concerns animalgroup:Equids .
 
 condition:25560680-9313-58c9-900a-09e8ea70bab8 a eCH-0264:Condition ;
     schema:name "Liegeplätze von Equiden in Unterkünften sind ausreichend mit geeigneter, sauberer und trockener Einstreu versehen."@de ;
-    prov:wasDerivedFrom passage:f805595d-6ead-5b6c-bf76-170267f41af3 .
+    prov:wasDerivedFrom passage:f805595d-6ead-5b6c-bf76-170267f41af3 ;
+    eCH-0264:concerns animalgroup:Equids .
 
 condition:c1c796f2-53df-5dc3-bafb-501d785a0bdb a eCH-0264:Condition ;
     schema:name "Equiden haben Sicht-, Hör- und Geruchkontakt zu einem Artgenossen."@de ;
     schema:description "Als Artgenossen gelten bei Pferden Pferde, Maultiere und Maulesel; bei Eseln Esel, Maultiere und Maulesel; bei Maultieren und Mauleseln alle diese Equiden."@de ;
     prov:wasDerivedFrom passage:cbafb7bf-44a7-5abe-87e6-af49f43dcc11 ,
-        passage:e2650192-2b56-5b9f-a194-af507ffe0c95 .
+        passage:e2650192-2b56-5b9f-a194-af507ffe0c95 ;
+    eCH-0264:concerns animalgroup:Equids .
 
 condition:5dd574d5-afe0-5c74-b85a-03a1ee260bc5 a eCH-0264:Condition ;
     schema:name "Equiden werden nach dem Absetzen bis zum Alter von 30 Monaten oder bis zum Beginn der regelmässigen Nutzung in Gruppen gehalten."@de ;
-    prov:wasDerivedFrom passage:1d9f7912-e639-5da0-8571-917aef0049c2 .
+    prov:wasDerivedFrom passage:1d9f7912-e639-5da0-8571-917aef0049c2 ;
+    eCH-0264:concerns animalgroup:Equids .
 
 condition:2482f396-0abe-5049-ae2b-8361603bca7a a eCH-0264:Condition ;
     schema:name "Bei Gruppenhaltung von Equiden sind Ausweich- und Rückzugsmöglichkeiten vorhanden, ausser für abgesetzte Fohlen und Jungtiere bis zum Beginn der regelmässigen Nutzung, längstens bis 30 Monate."@de ;
     prov:wasDerivedFrom passage:3e656fbf-7c97-5518-ab98-49fbd8f40368 ,
-        passage:9fa2fdc5-1706-55c7-b906-c26fca0dd3c6 .
+        passage:9fa2fdc5-1706-55c7-b906-c26fca0dd3c6 ;
+    eCH-0264:concerns animalgroup:Equids .
 
 condition:35da1461-f2e2-5a18-a9ca-a90ef796106f a eCH-0264:Condition ;
     schema:name "In Unterkünften für Equiden in Gruppenhaltung sind keine Sackgassen vorhanden."@de ;
-    prov:wasDerivedFrom passage:3e656fbf-7c97-5518-ab98-49fbd8f40368 .
+    prov:wasDerivedFrom passage:3e656fbf-7c97-5518-ab98-49fbd8f40368 ;
+    eCH-0264:concerns animalgroup:Equids .
 
 condition:30c669df-7742-5bda-ad16-402dabb80991 a eCH-0264:Condition ;
     schema:name "Equiden steht zur arttypischen Beschäftigung ausserhalb des Weidegangs ausreichend Raufutter wie Futterstroh zur Verfügung."@de ;
     prov:wasDerivedFrom passage:4ec9b513-fb6f-521b-b211-9e659dc824a7 ,
-        passage:320ea160-923e-5c52-b1e6-18b7f7509244 .
+        passage:320ea160-923e-5c52-b1e6-18b7f7509244 ;
+    eCH-0264:concerns animalgroup:Equids .
 
 condition:41a3413d-57b2-5af2-845c-493b1649a83a a eCH-0264:Condition ;
     schema:name "Die Hufe der Equiden sind so gepflegt, dass die Tiere anatomisch richtig stehen können, ihre Bewegung nicht beeinträchtigt ist und Hufkrankheiten vorgebeugt wird."@de ;
-    prov:wasDerivedFrom passage:2a07a985-255b-5fc9-9987-e04974666aa5 .
+    prov:wasDerivedFrom passage:2a07a985-255b-5fc9-9987-e04974666aa5 ;
+    eCH-0264:concerns animalgroup:Equids .
 
 condition:e45cc4b3-21e5-5ca3-af4e-85c001fe6220 a eCH-0264:Condition ;
     schema:name "Bei Equiden sind die Tasthaare nicht entfernt."@de ;
-    prov:wasDerivedFrom passage:83ec93d8-7679-559f-a391-000022da540a .
+    prov:wasDerivedFrom passage:83ec93d8-7679-559f-a391-000022da540a ;
+    eCH-0264:concerns animalgroup:Equids .
 
 condition:7286f00b-7ef9-541c-944f-ad09376635d6 a eCH-0264:Condition ;
     schema:name "Equiden wird täglich ausreichend Bewegung durch Nutzung oder Auslauf gewährt."@de ;
     prov:wasDerivedFrom passage:7ab31157-88b2-5848-91d1-e85294b0d0d8 ,
-        passage:d1f1aaea-e570-51a6-9c5a-c03b6e53ffcd .
+        passage:d1f1aaea-e570-51a6-9c5a-c03b6e53ffcd ;
+    eCH-0264:concerns animalgroup:Equids .
 
 condition:a8fd8aee-c193-553d-8233-3643e5015a26 a eCH-0264:Condition ;
     schema:name "Für Equiden ist eine Auslauffläche mit den Mindestabmessungen nach Anhang 1 TSchV vorhanden."@de ;
-    prov:wasDerivedFrom passage:d4569705-4de2-528c-b7a5-103fa3c39fa6 .
+    prov:wasDerivedFrom passage:d4569705-4de2-528c-b7a5-103fa3c39fa6 ;
+    eCH-0264:concerns animalgroup:Equids .
 
 condition:f353c02a-e101-58de-88f4-9e17428c14c2 a eCH-0264:Condition ;
     schema:name "Der Auslauf der Equiden erfolgt im Freien; nur bei extremen Witterungs- und Bodenverhältnissen ausnahmsweise auf einer überdachten Fläche."@de ;
     schema:description "Als extreme Verhältnisse gelten morastiger Boden nach grossen Niederschlägen, starker oder anhaltender Niederschlag bei Kälte oder starkem Wind, Sturmwinde und Glatteis mit Sturzgefahr."@de ;
     prov:wasDerivedFrom passage:bc71ccba-a5fa-5497-9925-9633b9bcd5e4 ,
-        passage:e9051c5d-627c-5997-98ab-3ce019726200 .
+        passage:e9051c5d-627c-5997-98ab-3ce019726200 ;
+    eCH-0264:concerns animalgroup:Equids .
 
 condition:dae42a72-bb0a-54d9-881f-e1d76711badc a eCH-0264:Condition ;
     schema:name "Bei starkem Insektendruck erhalten Equiden den Auslauf in den Nacht- oder frühen Morgenstunden."@de ;
-    prov:wasDerivedFrom passage:6943b747-c4b1-534c-8c5d-6b6905a267aa .
+    prov:wasDerivedFrom passage:6943b747-c4b1-534c-8c5d-6b6905a267aa ;
+    eCH-0264:concerns animalgroup:Equids .
 
 condition:d4a12cd4-bb55-52fb-94eb-ed80d5c070a9 a eCH-0264:Condition ;
     schema:name "Equiden, die nicht genutzt werden, erhalten täglich mindestens zwei Stunden Auslauf."@de ;
     prov:wasDerivedFrom passage:92361a78-05aa-539d-8a3b-103f0012aae6 ,
-        passage:d1f1aaea-e570-51a6-9c5a-c03b6e53ffcd .
+        passage:d1f1aaea-e570-51a6-9c5a-c03b6e53ffcd ;
+    eCH-0264:concerns animalgroup:Equids .
 
 condition:1d7a2c6e-cae5-53f6-8687-da9208677da8 a eCH-0264:Condition ;
     schema:name "Genutzte Equiden erhalten an mindestens zwei Tagen pro Woche je mindestens zwei Stunden Auslauf."@de ;
     prov:wasDerivedFrom passage:92da0ce4-6114-59f3-9c3d-b5cdd067596b ,
-        passage:d1f1aaea-e570-51a6-9c5a-c03b6e53ffcd .
+        passage:d1f1aaea-e570-51a6-9c5a-c03b6e53ffcd ;
+    eCH-0264:concerns animalgroup:Equids .
 
 condition:822f389d-2570-5f24-8304-a1ace254d644 a eCH-0264:Condition ;
     schema:name "Auf den Auslauf von Equiden wird höchstens vier Wochen verzichtet, nur bei täglicher Nutzung und nur bei Neueinstallung, extremen Witterungs- und Bodenverhältnissen zwischen 1. November und 30. April, Militärdienst oder Show-, Sporttourneen und Ausstellungen."@de ;
@@ -931,8 +1190,10 @@ condition:822f389d-2570-5f24-8304-a1ace254d644 a eCH-0264:Condition ;
         passage:bfeb39fa-54dd-5d3c-9337-199ecc9cbcc1 ,
         passage:9bec1349-180f-56aa-a06d-edf0372ab939 ,
         passage:1d653f99-cd8d-5438-9ece-2db1a31bd85c ,
-        passage:46ef66e5-a8cf-546c-ac29-15e82abf33e4 .
+        passage:46ef66e5-a8cf-546c-ac29-15e82abf33e4 ;
+    eCH-0264:concerns animalgroup:Equids .
 
 condition:d799b215-c1f7-5e74-b6d7-138f6d4bec0e a eCH-0264:Condition ;
     schema:name "Ausnahmen vom Auslauf für Equiden sind mit Grund und bei Militärdienst, Tourneen oder Ausstellungen mit Ort und Anlass im Auslaufjournal eingetragen."@de ;
-    prov:wasDerivedFrom passage:770518e9-a3db-5227-834b-e92ac17d406e .
+    prov:wasDerivedFrom passage:770518e9-a3db-5227-834b-e92ac17d406e ;
+    eCH-0264:concerns animalgroup:Equids .
