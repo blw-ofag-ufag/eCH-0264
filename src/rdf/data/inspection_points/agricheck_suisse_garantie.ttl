@@ -1025,8 +1025,8 @@ inspectionpoint:9c4d323f-7e13-5473-8f50-7c0d13892767 a eCH-0264:InspectionPoint 
 inspectionpoint:5590c1c8-6e27-5479-8aa0-77b18123b641 a eCH-0264:InspectionPoint ;
     schema:name "Sektorielle Erfüllung"@de,
         "Rempli pour le secteur entier"@fr ;
-    schema:description "Pro Sektor erfüllen alle Kulturen die Richtlinien von Suisse Garantie\n\nAlle Hennen auf dem Betrieb erfüllen die Suisse Garantie Bedingungen"@de,
-        "Toutes les cultures, par secteur de production doivent remplir les directives Suisse Garantie\n\nToutes les poules de l’exploitation remplissent les exigences Suisse Garantie"@fr ;
+    schema:description "Pro Sektor erfüllen alle Kulturen die Richtlinien von Suisse Garantie. In der Eierproduktion erfüllen alle Hennen auf dem Betrieb die Bedingungen von Suisse Garantie."@de,
+        "Par secteur, toutes les cultures satisfont aux directives de Suisse Garantie. Dans la production d'œufs, toutes les poules de l'exploitation remplissent les conditions de Suisse Garantie."@fr ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;

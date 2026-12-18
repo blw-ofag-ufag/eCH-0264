@@ -952,8 +952,8 @@ inspectionpoint:a28eda32-c94b-5bbc-a6f1-fbbff9655f44 a eCH-0264:InspectionPoint 
 inspectionpoint:fdb2ccab-fcae-55c6-8d73-a8ef84c089d4 a eCH-0264:InspectionPoint ;
     schema:name "Liegebereich (Kälber) / Liegebereich (Kühe etc.)"@de,
         "Aire de repos (veaux) / Aire de repos (vaches)"@fr ;
-    schema:description "Kälber auf Einstreu\n\nEingestreute Liegefläche für Kühe, hochträchtige Rinder und Zuchtstiere"@de,
-        "Aire de repos pour les veaux\n\nAire de repos pourvue de litière pour les vaches, les génisses en état de gestation avancée et les taureaux d‘élevage, buffles et yaks"@fr ;
+    schema:description "Zu prüfen ist, ob die Kälber auf Einstreu gehalten werden und ob Kühen, hochträchtigen Rindern und Zuchtstieren eine eingestreute Liegefläche zur Verfügung steht."@de,
+        "Il faut vérifier que les veaux sont détenus sur litière et que les vaches, les génisses en état de gestation avancée et les taureaux d'élevage disposent d'une aire de repos recouverte de litière."@fr ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
