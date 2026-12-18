@@ -1121,24 +1121,32 @@ inspectionpoint:17e2f0c0-6eb6-5024-8136-a4678839fe5a a eCH-0264:InspectionPoint 
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "6264F39C3CB74A6E837FFD3A8B2DDC35" ;
         schema:name "03.32_v1, 24, 02"
-    ],
-    [
+    ] ;
+    schema:position 4 ;
+    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 ,
+        checklist:18fe05bd-34cc-54d4-9530-d557464988d0 ,
+        checklist:d03ba333-82db-561a-b0b6-3bbb692129fa ;
+    eCH-0264:checks condition:9393a3c2-8d60-58c4-879e-2ea01428fd1b .
+
+inspectionpoint:d9a0bed1-42e5-50b0-a124-d0afceb75022 a eCH-0264:InspectionPoint ;
+    schema:name "Mindestabmessungen"@de,
+        "Dimension minimales"@fr,
+        "Misure minime"@it ;
+    schema:description "Erfüllt wenn: - die entsprechenden Mindestabmessungen von Stallungen und Stalleinrichtungen für alle auf dem Betrieb befindlichen Tiere nach Anhang Mindestabmessungen eingehalten sind. Hinweise - Die Kontrolle stützt sich auf die Selbstdeklaration des/der Betriebsleiters/leiterin ab: Bauliche Anpassungen an der Stalleinrichtung seit der letzten Tierschutzkontrolle, bei denen Mindestabmessungen betroffen sind, müssen überprüft werden. Hat der Betrieb keine relevanten baulichen Anpassungen vorgenommen, werden die Mindestabmessungen nur kontrolliert, wenn sich beim Besuch auf dem Betrieb Hinweise auf Mängel (z.B. aufgrund einer Stichprobe) ergeben"@de ;
+    schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "01093B7862A840DC8BC53EE6E4E9FE2F" ;
         schema:name "03.35_v1, 51, 02"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 ,
-        checklist:18fe05bd-34cc-54d4-9530-d557464988d0 ,
-        checklist:d03ba333-82db-561a-b0b6-3bbb692129fa ,
-        checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 ;
-    eCH-0264:checks condition:9393a3c2-8d60-58c4-879e-2ea01428fd1b ,
-        condition:1c9c0552-8ca2-5d1a-981d-9e2989dc514f ,
+    schema:isPartOf checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 ;
+    eCH-0264:checks condition:1c9c0552-8ca2-5d1a-981d-9e2989dc514f ,
         condition:279994ae-2606-5f8b-84cb-441f00470ad6 ,
-        condition:bbfafcee-62d0-591f-982c-9e88e61220f5 ,
         condition:334190d3-eee3-5e72-88d1-002a9280ceb2 ,
-        condition:5e41f6ea-fe61-5fa1-aae8-54de9639beb4 .
+        condition:5e41f6ea-fe61-5fa1-aae8-54de9639beb4 ,
+        condition:9393a3c2-8d60-58c4-879e-2ea01428fd1b ,
+        condition:bbfafcee-62d0-591f-982c-9e88e61220f5 .
 
 inspectionpoint:b26eb2cd-9531-58fd-a040-9112624c273d a eCH-0264:InspectionPoint ;
     schema:name "Belegung der Stallungen"@de,
@@ -1958,30 +1966,11 @@ inspectionpoint:9123ae07-5542-56ef-a0e1-405feffd7119 a eCH-0264:InspectionPoint 
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "AE3BB26002424F28BF8ED741377E4543" ;
         schema:name "03.33_v1, 35, 12"
-    ],
-    [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "D2E239C506944BB2BE89B1C633BAC67A" ;
-        schema:name "03.38_v1, 81, 12"
-    ],
-    [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "C2C4012CE5BF46DEBF1A0C15C2013A91" ;
-        schema:name "03.38_v1, 82, 12"
-    ],
-    [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "3759278AFFCA4F979557C5E966F02A64" ;
-        schema:name "03.38_v1, 83, 12"
     ] ;
     schema:position 14 ;
     schema:isPartOf checklist:0891480a-a962-5590-8c81-edad7a0a1885 ,
         checklist:d03ba333-82db-561a-b0b6-3bbb692129fa ,
-        checklist:1260ba09-66b0-5456-b77e-c5325508d05d ,
-        checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece ;
+        checklist:1260ba09-66b0-5456-b77e-c5325508d05d ;
     eCH-0264:checks condition:b64361ca-5826-56d1-b2d2-faa93ad42908 ,
         condition:5f0fbbe6-b9c4-589a-a45e-b30b26203bd6 ,
         condition:78dbe2f6-f6a5-56fa-95d0-83d0aefa8da2 ,
@@ -1993,6 +1982,41 @@ inspectionpoint:9123ae07-5542-56ef-a0e1-405feffd7119 a eCH-0264:InspectionPoint 
         condition:3407b6bd-02e3-5a07-9c95-9bbfa7386619 ,
         condition:767bc263-cf4c-58c5-8048-31a349092f64 ,
         condition:5db269ac-8029-5c4b-b7d7-c86d692cdf34 .
+
+inspectionpoint:3786ba5b-9672-5504-a1dc-21d93c204a66 a eCH-0264:InspectionPoint ;
+    schema:name "Dauernde Haltung im Freien"@de,
+        "Détention prolongée en plein air"@fr,
+        "Detenzione permanente all'aperto"@it ;
+    schema:description "Erfüllt wenn - bei extremer Witterung a) ein geeigneter natürlicher oder künstlicher Schutz zur Verfügung steht, sofern die Tiere bei diesen Bedingungen nicht eingestallt werden; - der Witterungsschutz allen Tieren gleichzeitig Platz und Schutz vor Nässe und Wind sowie starker Sonneneinstrahlung bietet und ein ausreichend trockener Liegeplatz vorhanden ist; - in einem Unterstand zum Schutz gegen Nässe und Kälte, der die Mindestabmessungen nach Anhang Mindestabmessungen aufweist, nicht gefüttert wird; - geeignetes Futter zugefüttert wird, falls das Futterangebot der Weide nicht ausreicht; Das zugefütterte Futter muss den üblichen Qualitäts- und Hygieneanforderungen genügen. Nötigenfalls sind geeignete Fütterungseinrichtungen (z.B. eine gedeckte Raufe) einzusetzen; - Böden in Bereichen, in denen sich Tiere vorwiegend aufhalten, nicht morastig und nicht erheblich mit Kot oder Harn verunreinigt sind; - der Gesundheitszustand und das Wohlergehen der Tiere in der Regel täglich kontrolliert wird, insbesondere der Allgemeinzustand und das Auftreten von Verletzungen, Lahmheiten, Durchfall und anderen Krankheitsanzeichen, wobei im Sömmerungsgebiet die Häufigkeit der Kontrollen angemessen reduziert werden kann; - nur unter besonderen Umständen ausnahmsweise auf den Kontrollgang verzichtet wird und die Versorgung der Tiere mit Futter und Wasser sichergestellt ist; - die Tiere mindestens zweimal täglich kontrolliert werden, falls Geburten anstehen oder Neugeborene vorhanden sind; - Schafe und Ziegen in der Winterfütterungsperiode vor der Geburt eingestallt werden und in den ersten beiden Wochen nach der Geburt jederzeit Zugang zu einer Unterkunft haben; - durch geeignete Massnahmen sichergestellt ist, dass dem Ruhe- und Schutzbedarf der Tiere entsprochen wird, falls im Sömmerungsgebiet bei extremer Witterung kein geeigneter Schutz vorhanden ist. Hinweise a) Mit extremer Witterung werden Wetterperioden bezeichnet, die sich entweder durch Hitze und starke Sonneneinstrahlung oder Kälte in Verbindung mit Nässe und Wind auszeichnen."@de ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "3759278AFFCA4F979557C5E966F02A64" ;
+        schema:name "03.38_v1, 83, 12"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "C2C4012CE5BF46DEBF1A0C15C2013A91" ;
+        schema:name "03.38_v1, 82, 12"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "D2E239C506944BB2BE89B1C633BAC67A" ;
+        schema:name "03.38_v1, 81, 12"
+    ] ;
+    schema:position 14 ;
+    schema:isPartOf checklist:e2ab0a78-51e6-56c6-bb9b-8f7517dc3ece ;
+    eCH-0264:checks condition:0804d0b0-e4aa-57a9-b9ca-72c3bd6c97a4 ,
+        condition:4878a7d3-c9cd-5034-9549-677bdbf5516f ,
+        condition:5db269ac-8029-5c4b-b7d7-c86d692cdf34 ,
+        condition:5f0fbbe6-b9c4-589a-a45e-b30b26203bd6 ,
+        condition:78dbe2f6-f6a5-56fa-95d0-83d0aefa8da2 ,
+        condition:9878112c-50ca-5516-b0a1-90d7c4d9fa38 ,
+        condition:b64361ca-5826-56d1-b2d2-faa93ad42908 ,
+        condition:bcc5fd5c-0d3e-5311-a3cc-77b0d3d22948 ,
+        condition:eb7001c9-fa9b-5721-b970-6a8d67408671 .
 
 inspectionpoint:aa48d652-0d5b-5dbc-8763-cacd5806e876 a eCH-0264:InspectionPoint ;
     schema:name "Bewegung für Yaks und angebunden gehaltene Rinder"@de,
@@ -2773,10 +2797,12 @@ inspectionpoint:1e5875da-c162-54a9-8be0-6fb4cd64f6ec a eCH-0264:InspectionPoint 
         condition:bf85c795-091d-5c96-9230-c77e4be24db3 .
 
 inspectionpoint:17e2bd47-4c73-56a0-af05-0053af5fbc3b a eCH-0264:InspectionPoint ;
-    schema:name "Steuervorrichtungen in Ställen und auf Auslaufflächen"@de,
-        "Installations visant à influencer le comportement des animaux dans les poulaillers et les aires de sortie"@fr,
-        "Dispositivi per dirigere il comportamento degli animali nei pollai e nelle aree d'uscita"@it ;
-    schema:description "Erfüllt wenn - keine elektrisierenden Drähte oder Vorrichtungen im Bereich der Tiere vorhanden sind 1); - keine scharfkantigen oder spitzen Vorrichtungen im Bereich der Tiere vorhanden sind. Anmerkung 1) Auslaufflächen dürfen mit stromführenden Zäunen begrenzt werden, wenn die Fläche ausreichend gross und so gestaltet ist, dass die Tiere genügend Distanz zum Zaun halten und einander ausweichen können."@de ;
+    schema:name "Steuervorrichtungen und Rückzugsmöglichkeiten"@de,
+        "Dispositifs de contrôle du comportement et possibilités de retrait"@fr,
+        "Dispositivi di controllo del comportamento e possibilità di ritiro"@it ;
+    schema:description "Erfüllt wenn - keine elektrisierenden Drähte oder Vorrichtungen im Bereich der Tiere vorhanden sind 1); - keine scharfkantigen oder spitzen Vorrichtungen im Bereich der Tiere vorhanden sind. Anmerkung 1) Auslaufflächen dürfen mit stromführenden Zäunen begrenzt werden, wenn die Fläche ausreichend gross und so gestaltet ist, dass die Tiere genügend Distanz zum Zaun halten und einander ausweichen können."@de,
+        "Les conditions sont remplies lorsque : - les enclos sont pourvus d'une zone obscurcie a) où les lapins peuvent se retirer ; - la zone dans laquelle les lapins peuvent se retirer comporte plusieurs accès si le groupe compte plus de cinq animaux, et qu'elle est compartimentée b) si le groupe compte plus de dix animaux ; - les lapines allaitantes peuvent s'éloigner des lapereaux en gagnant un autre compartiment ou une surface surélevée. Informations a) L'obscurcissement de certaines zones peut être obtenu de différentes manières : en utilisant p. ex. des surfaces surélevées ou une autre structure fermée en haut, ou en couvrant partiellement la grille frontale. Dans la zone d'affouragement et d'abreuvement et au centre du reste de la zone d'activités, l'intensité lumineuse doit être de 15 Lux au moins. Un nid avec une nichée ne compte pas comme zone de retraite. En ce qui concerne la détention en groupe les possibilités de retraite servent aussi à éviter les congénères en cas de conflits. b) Autre solution : le système de détention peut être structuré de manière à comporter au moins deux zones de retraite"@fr,
+        "Le condizioni sono soddisfatte quando: - i parchi dispongono di una zona oscurata a) in cui gli animali possono ritirarsi; - la zona in cui gli animali possono ritirarsi è accessibile da più lati nei gruppi con più di cinque animali, e suddivisa b) nei gruppi con più di dieci animali; - le coniglie che allattano possono allontanarsi dai loro piccoli in un altro compartimento oppure su una superficie sopraelevata. Nota bene a) Le zone oscurate possono essere realizzate con vari mezzi, ad esempio con una superficie sopraelevata o un'altra struttura chiusa nella parte superiore oppure con una copertura parziale del lato frontale grigliato. Nel luogo in cui si trovano le attrezzature per il foraggiamento e l'abbeverata e al centro del settore di attività restante, l'intensità luminosa deve essere di almeno 15 lux. Un nido con i piccoli non può essere considerato un settore di ritiro. In caso di stabulazione in gruppo, le possibilità di ritirarsi servono anche a evitare situazioni di conflittualità tra i vari animali. b) In alternativa a questa suddivisione, il sistema di stabulazione può essere strutturato in modo tale che siano disponibili almeno due settori in cui gli animali possano ritirarsi."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
@@ -2920,6 +2946,12 @@ inspectionpoint:17e2bd47-4c73-56a0-af05-0053af5fbc3b a eCH-0264:InspectionPoint 
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "063F562FEE294CA399B1B07CA1E5229C" ;
         schema:name "03.41_v1, 12, 06"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "75D4779B8D2A4D749F55A9B98F34D6CE" ;
+        schema:name "03.35_v1, 51, 05"
     ] ;
     schema:position 6 ;
     schema:isPartOf checklist:d03ba333-82db-561a-b0b6-3bbb692129fa ,
@@ -3366,14 +3398,19 @@ inspectionpoint:99f5fc84-91f8-50ff-b4cc-f72d16f12ed7 a eCH-0264:InspectionPoint 
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "C04D6A0C148F433B8A17FA00B95BB137" ;
         schema:name "03.33_v1, 35, 03"
-    ],
-    [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "C56FAC57A9B649D1BC7D54D96B51DECA" ;
-        schema:name "03.36_v1, 61, 03"
-    ],
-    [
+    ] ;
+    schema:position 5 ;
+    schema:isPartOf checklist:1260ba09-66b0-5456-b77e-c5325508d05d ;
+    eCH-0264:checks condition:815efa66-0b91-5837-b0a2-df2d0c30431e .
+
+inspectionpoint:54520c53-2abc-5125-9bcb-069c0feeb770 a eCH-0264:InspectionPoint ;
+    schema:name "Belegung der Stallungen"@de,
+        "Nombre d'animaux dans les locaux de stabulation"@fr,
+        "Occupazione degli ovili"@it ;
+    schema:description "Erfüllt wenn: - nicht mehr Tiere eingestallt sind, als nach Anhang Mindestabmessungen erlaubt ist."@de,
+        "Les conditions sont remplies lorsque : - le nombre d'animaux à la mise au poulailler ne dépasse pas celui admissible sur la base des dimensions minimales définies dans l'annexe"@fr,
+        "Le condizioni sono soddisfatte quando: - il numero di animali presenti nel pollaio non supera quello ammissibile sulla base delle dimensioni minime definite nell'allegato."@it ;
+    schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "1E33C3F2FDB04167AC1FA1F05F371D1F" ;
@@ -3384,10 +3421,15 @@ inspectionpoint:99f5fc84-91f8-50ff-b4cc-f72d16f12ed7 a eCH-0264:InspectionPoint 
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "95BD08DE1CB04599ADE1BFF569E4DF2E" ;
         schema:name "03.36_v1, 63, 03"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "C56FAC57A9B649D1BC7D54D96B51DECA" ;
+        schema:name "03.36_v1, 61, 03"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:1260ba09-66b0-5456-b77e-c5325508d05d ,
-        checklist:709af2db-7208-5c2b-8812-74d5a047a2e8 ;
+    schema:isPartOf checklist:709af2db-7208-5c2b-8812-74d5a047a2e8 ;
     eCH-0264:checks condition:815efa66-0b91-5837-b0a2-df2d0c30431e ,
         condition:e0bcc3f1-b511-53b4-a315-3a856c802ec9 .
 
@@ -4150,24 +4192,6 @@ inspectionpoint:54bddf4f-34a9-5b4c-af3d-8bfb836ad6fd a eCH-0264:InspectionPoint 
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "C1AE054C77C245E68BFC08861C255523" ;
-        schema:name "03.35_v1, 51, 01"
-    ],
-    [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "A4C6ED42F72B40059A38384223F9720D" ;
-        schema:name "03.35_v1, 52, 01"
-    ],
-    [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "EB058EFAE27A4B91AAEFF642F7CF6364" ;
-        schema:name "03.35_v1, 53, 01"
-    ],
-    [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
         schema:value "667D37B87D224D949C05FAD3891898CE" ;
         schema:name "03.37_v1, 71, 01"
     ],
@@ -4178,13 +4202,41 @@ inspectionpoint:54bddf4f-34a9-5b4c-af3d-8bfb836ad6fd a eCH-0264:InspectionPoint 
         schema:name "03.37_v1, 72, 01"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 ,
-        checklist:0d374f06-f8cb-5769-9011-611862d9c1b8 ;
+    schema:isPartOf checklist:0d374f06-f8cb-5769-9011-611862d9c1b8 ;
     eCH-0264:checks condition:13f2d746-b8dd-593f-b6ba-607855ecf21f ,
         condition:a443d246-eee5-53cf-8db0-bc3b97c51e6f ,
         condition:6cb8c3c3-dbaa-5c83-9235-059d4539450e ,
-        condition:813c3aae-0e23-51be-b463-0b65e3c19049 ,
         condition:13c80d2b-553d-52f4-934a-bb16f5e9c716 .
+
+inspectionpoint:155ddf82-9880-5c3c-832e-85f139b74fcb a eCH-0264:InspectionPoint ;
+    schema:name "Ausbildung"@de,
+        "Formation"@fr,
+        "Formazione"@it ;
+    schema:description "Erfüllt wenn folgende Ausbildung durch die für die Haltung und Betreuung der Tiere verantwortliche Person nachgewiesen werden kann: Für seit dem 1. September 2008 als Bewirtschafterin oder Bewirtschafter eines Landwirtschaftsbetriebs bzw. als Halterin oder Halter von Kaninchen oder Hausgeflügel erfasste Personen - bei der Haltung von mehr als 10 Grossvieheinheiten Nutztiere: landwirtschaftliche Ausbildung 1); - im Berggebiet, falls für die Betreuung ihrer Tiere weniger als 0,5 Standardarbeitskräfte benötigt wird: Sachkundenachweis 2); - auf dem Sömmerungsbetrieb: landwirtschaftliche Ausbildung 3); - bei der Produktion von mehr als 500 Jungtieren (Kaninchen) bzw. 500 Mastpoulets (Hausgeflügel) pro Jahr und der Haltung von höchstens 10 Grossvieheinheiten Nutztiere: Sachkundenachweis 2). Anmerkungen 1) Landwirtschaftlicher Beruf wie Landwirt/in, Bauer/Bäuerin, Agronom/in, gleichwertige Ausbildung in einem landwirtschaftlichen Spezialberuf. Oder anderer Beruf ergänzt durch eine landwirtschaftliche Weiterbildung innerhalb von zwei Jahren nach Betriebsübernahme oder durch eine während mindestens drei Jahren ausgewiesene praktische Tätigkeit auf einem Landwirtschaftsbetrieb. 2) Der Sachkundenachweis kann durch einen Kurs, ein Praktikum oder eine amtliche Bestätigung einer mindestens dreijährigen Erfahrung im Umgang mit der betreffenden Tierart erbracht werden. 3) Falls die Person, welche die Tiere auf einem Sömmerungsbetrieb betreut, keine landwirtschaftliche Ausbildung hat, ist die Bewirtschafterin oder der Bewirtschafter eines Sömmerungsbetriebes dafür verantwortlich, dass das Betreuungspersonal durch eine Person mit einem landwirtschaftlichen Beruf nach Ziffer 1 der Anmerkungen beaufsichtigt wird. Für bereits am 1. September 2008 als Bewirtschafterin oder Bewirtschafter eines Landwirtschaftsbetriebs bzw. als Halterin oder Halter von Kaninchen oder Hausgeflügel erfasste Personen - die erforderliche Ausbildung (Landwirtschaftsberuf, Sachkundenachweis für das Halten von Haustieren in einer bestimmten Anzahl) muss nicht nachgeholt werden. Hinweise - Die Anforderungen werden überprüft, wenn die Bewirtschafterin oder der Bewirtschafter eines Landwirtschaftsbetriebs bzw. die Halterin oder der Halter der Tiere seit der letzten Tierschutzkontrolle gewechselt haben."@de ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "A4C6ED42F72B40059A38384223F9720D" ;
+        schema:name "03.35_v1, 52, 01"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "C1AE054C77C245E68BFC08861C255523" ;
+        schema:name "03.35_v1, 51, 01"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "EB058EFAE27A4B91AAEFF642F7CF6364" ;
+        schema:name "03.35_v1, 53, 01"
+    ] ;
+    schema:position 2 ;
+    schema:isPartOf checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 ;
+    eCH-0264:checks condition:13f2d746-b8dd-593f-b6ba-607855ecf21f ,
+        condition:6cb8c3c3-dbaa-5c83-9235-059d4539450e ,
+        condition:813c3aae-0e23-51be-b463-0b65e3c19049 ,
+        condition:a443d246-eee5-53cf-8db0-bc3b97c51e6f .
 
 inspectionpoint:240acb73-c02c-5409-8a36-7c58e8ad61c4 a eCH-0264:InspectionPoint ;
     schema:name "Belegung der Gehege"@de,
@@ -4251,24 +4303,6 @@ inspectionpoint:64689def-219e-53e4-b17d-30eca3aff622 a eCH-0264:InspectionPoint 
         condition:d87f93ff-a5eb-5706-b8ad-185d9f6ed5e3 ,
         condition:b7740878-68a6-5954-89a2-f5978f24d206 ,
         condition:b8eeab8c-7726-52e5-af1e-7c24fbcdf4fa .
-
-inspectionpoint:453a5e21-53d5-5571-a214-523d95c43b85 a eCH-0264:InspectionPoint ;
-    schema:name "Rückzugsmöglichkeiten"@de,
-        "Possibilités de retraite"@fr,
-        "Possibilità di ritirarsi"@it ;
-    schema:description "Erfüllt wenn - keine elektrisierenden Drähte oder Vorrichtungen im Bereich der Tiere vorhanden sind 1); - keine scharfkantigen oder spitzen Vorrichtungen im Bereich der Tiere vorhanden sind. Anmerkung 1) Auslaufflächen dürfen mit stromführenden Zäunen begrenzt werden, wenn die Fläche ausreichend gross und so gestaltet ist, dass die Tiere genügend Distanz zum Zaun halten und einander ausweichen können."@de,
-        "Les conditions sont remplies lorsque : - les enclos sont pourvus d'une zone obscurcie a) où les lapins peuvent se retirer ; - la zone dans laquelle les lapins peuvent se retirer comporte plusieurs accès si le groupe compte plus de cinq animaux, et qu'elle est compartimentée b) si le groupe compte plus de dix animaux ; - les lapines allaitantes peuvent s'éloigner des lapereaux en gagnant un autre compartiment ou une surface surélevée. Informations a) L'obscurcissement de certaines zones peut être obtenu de différentes manières : en utilisant p. ex. des surfaces surélevées ou une autre structure fermée en haut, ou en couvrant partiellement la grille frontale. Dans la zone d'affouragement et d'abreuvement et au centre du reste de la zone d'activités, l'intensité lumineuse doit être de 15 Lux au moins. Un nid avec une nichée ne compte pas comme zone de retraite. En ce qui concerne la détention en groupe les possibilités de retraite servent aussi à éviter les congénères en cas de conflits. b) Autre solution : le système de détention peut être structuré de manière à comporter au moins deux zones de retraite"@fr,
-        "Le condizioni sono soddisfatte quando: - i parchi dispongono di una zona oscurata a) in cui gli animali possono ritirarsi; - la zona in cui gli animali possono ritirarsi è accessibile da più lati nei gruppi con più di cinque animali, e suddivisa b) nei gruppi con più di dieci animali; - le coniglie che allattano possono allontanarsi dai loro piccoli in un altro compartimento oppure su una superficie sopraelevata. Nota bene a) Le zone oscurate possono essere realizzate con vari mezzi, ad esempio con una superficie sopraelevata o un'altra struttura chiusa nella parte superiore oppure con una copertura parziale del lato frontale grigliato. Nel luogo in cui si trovano le attrezzature per il foraggiamento e l'abbeverata e al centro del settore di attività restante, l'intensità luminosa deve essere di almeno 15 lux. Un nido con i piccoli non può essere considerato un settore di ritiro. In caso di stabulazione in gruppo, le possibilità di ritirarsi servono anche a evitare situazioni di conflittualità tra i vari animali. b) In alternativa a questa suddivisione, il sistema di stabulazione può essere strutturato in modo tale che siano disponibili almeno due settori in cui gli animali possano ritirarsi."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "75D4779B8D2A4D749F55A9B98F34D6CE" ;
-        schema:name "03.35_v1, 51, 05"
-    ] ;
-    schema:position 7 ;
-    schema:isPartOf checklist:5ed3e763-5b33-5de2-8b53-2295a45a8188 ;
-    eCH-0264:checks condition:9fdcc538-00cb-580f-b16c-dc418837810a ,
-        condition:d66241f6-d928-5bad-a556-940c400a03aa .
 
 inspectionpoint:4fbe2a4f-7175-51b1-9493-9efe46389ece a eCH-0264:InspectionPoint ;
     schema:name "Nester"@de,
@@ -11639,12 +11673,12 @@ inspectionpoint:fe3b2b09-eb43-5ee5-808c-db8162eecdad a eCH-0264:InspectionPoint 
         condition:23dfdde1-b24b-5853-b5f3-b528f22daaa0 .
 
 inspectionpoint:229174c3-a399-5798-99ac-ba8cfac91b04 a eCH-0264:InspectionPoint ;
-    schema:name "Mindestabmessungen"@de,
-        "Dimensions minimales"@fr,
-        "Misure minime"@it ;
-    schema:description "Erfüllt wenn: - die entsprechenden Mindestabmessungen von Stallungen, Aussengehegen und Schwimmgelegenheiten für alles auf dem Betrieb befindliche Wassergeflügel nach Anhang Mindestabmessungen eingehalten sind."@de,
-        "Les conditions sont remplies lorsque : - Les dimensions minimales des poulaillers, des enclos extérieurs et des possibilités de nager définies dans l'annexe sont respectées pour tous les oiseaux d'eau se trouvant sur l'exploitation."@fr,
-        "Le condizioni sono soddisfatte se: - le misure minime dei pollai, dei parchi esterni e dei luoghi in cui possono nuotare sono rispettate per tutti gli uccelli acquatici presenti nell'azienda, conformemente all'allegato Misure minime."@it ;
+    schema:name "Mindestabmessungen / Belegung der Gehege"@de,
+        "Dimensions minimales / Densité d'occupation des enclos"@fr,
+        "Misure minime / Occupazione dei parchi"@it ;
+    schema:description "Erfüllt wenn: - die entsprechenden Mindestabmessungen von Stallungen, Aussengehegen und Schwimmgelegenheiten für alles auf dem Betrieb befindliche Wassergeflügel nach Anhang Mindestabmessungen eingehalten sind.\n\nErfüllt wenn: - die maximale Besatzdichte nach Anhang Mindestabmessungen eingehalten wird; - die Anzahl Tiere pro Fläche im Aussengehege dem Futterangebot und der Beanspruchung des Bodens angepasst ist."@de,
+        "Les conditions sont remplies lorsque : - Les dimensions minimales des poulaillers, des enclos extérieurs et des possibilités de nager définies dans l'annexe sont respectées pour tous les oiseaux d'eau se trouvant sur l'exploitation.\n\nLes conditions sont remplies lorsque : - La densité d'occupation maximale prescrite dans l'annexe concernant les dimensions minimales est respectée ; - Le nombre d'animaux par surface dans l'enclos extérieur est adapté à l'offre de nourriture et à la sollicitation du sol."@fr,
+        "Le condizioni sono soddisfatte se: - le misure minime dei pollai, dei parchi esterni e dei luoghi in cui possono nuotare sono rispettate per tutti gli uccelli acquatici presenti nell'azienda, conformemente all'allegato Misure minime.\n\nLe condizioni sono soddisfatte se: - la densità massima di occupazione prevista dall'allegato Misure minime è rispettata; - il numero di animali per superficie nel parco esterno è adeguato all'offerta di alimenti e all'utilizzo del suolo."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
@@ -11656,31 +11690,20 @@ inspectionpoint:229174c3-a399-5798-99ac-ba8cfac91b04 a eCH-0264:InspectionPoint 
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "40A1F32157B84B35B2CA1991BFA80FEA" ;
         schema:name "03.41_v1, 12, 02"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 ;
-    eCH-0264:checks condition:b4968c8d-2108-5fc3-b46a-8f48f01c52c5 .
-
-inspectionpoint:bdb01d2c-c651-57a6-ad8b-0c800170d6f2 a eCH-0264:InspectionPoint ;
-    schema:name "Belegung der Gehege"@de,
-        "Densité d'occupation des enclos"@fr,
-        "Occupazione dei parchi"@it ;
-    schema:description "Erfüllt wenn: - die maximale Besatzdichte nach Anhang Mindestabmessungen eingehalten wird; - die Anzahl Tiere pro Fläche im Aussengehege dem Futterangebot und der Beanspruchung des Bodens angepasst ist."@de,
-        "Les conditions sont remplies lorsque : - La densité d'occupation maximale prescrite dans l'annexe concernant les dimensions minimales est respectée ; - Le nombre d'animaux par surface dans l'enclos extérieur est adapté à l'offre de nourriture et à la sollicitation du sol."@fr,
-        "Le condizioni sono soddisfatte se: - la densità massima di occupazione prevista dall'allegato Misure minime è rispettata; - il numero di animali per superficie nel parco esterno è adeguato all'offerta di alimenti e all'utilizzo del suolo."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "2F2F654574F249BBBE7A91DFE067AFE0" ;
-        schema:name "03.41_v1, 11, 03"
     ],
     [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "1434650316D5415786B5035F002F509F" ;
         schema:name "03.41_v1, 12, 03"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "2F2F654574F249BBBE7A91DFE067AFE0" ;
+        schema:name "03.41_v1, 11, 03"
     ] ;
-    schema:position 3 ;
+    schema:position 2 ;
     schema:isPartOf checklist:3a82c9c5-90ae-5115-a966-f35213fad4c1 ;
     eCH-0264:checks condition:b4968c8d-2108-5fc3-b46a-8f48f01c52c5 .
 
@@ -12619,17 +12642,65 @@ inspectionpoint:7bec7ee2-f9be-552a-b0ec-aacce85e22d4 a eCH-0264:InspectionPoint 
     eCH-0264:checks condition:c198b52a-7464-5c86-8f36-4abc14ab1f6f .
 
 inspectionpoint:1445429a-5b1b-5f4b-af02-99b4bff7dce9 a eCH-0264:InspectionPoint ;
-    schema:name "Vorbereitung der Tiere"@de,
-        "Préparation des animaux"@fr,
-        "Preparazione degli animali"@it ;
-    schema:description "Die Ferkel werden stressarm von der Mutter abgetrennt, es herrscht eine adaequate Temperatur (Richtwert 20°C), genügend Platz und die notwendige Hygiene im abgetrennten Bereich. Kranke, stark geschwächte Ferkel werden nicht kastriert. Spätestens 15 Min vor der Kastration wird ein Schmerzmittel verabreicht."@de,
-        "Les porcelets sont séparés de leur mère avec un minimum de stress: Dans la partie distincte de la porcherie où sera pratiquée l’intervention, il y a une température adéquate (valeur indicative : 20 °C), un espace suffisant et l’hygiène requise. Les porcelets malades ou très affaiblis ne sont pas castrés. Un analgésique est administré au plus tard 15 minutes avant la castration."@fr,
-        "I suinetti vengono separati dalla madre subendo il minor stress possibile, nell’area separata vi sono una temperatura adeguata (20 °C come valore indicativo), spazio sufficiente e l’igiene necessaria. I suinetti malati e molto deboli non vengono castrati. Almeno 15 minuti prima della castrazione viene somministrato un antidolorifico."@it ;
+    schema:name "Vorbereitung, Gerätschaften und Durchführung des Eingriffs"@de,
+        "Préparation, instruments et exécution de l'intervention"@fr,
+        "Preparazione, strumenti ed esecuzione dell'intervento"@it ;
+    schema:description "Die Ferkel werden stressarm von der Mutter abgetrennt, es herrscht eine adaequate Temperatur (Richtwert 20°C), genügend Platz und die notwendige Hygiene im abgetrennten Bereich. Kranke, stark geschwächte Ferkel werden nicht kastriert. Spätestens 15 Min vor der Kastration wird ein Schmerzmittel verabreicht.\n\nKorrekte Inbetriebnahme und Bedienung (z.B. Überprüfung ausreichender Sauerstoffdruck, Isofluranstand, etc.) Serviceintervall gemäss Angaben Hersteller eingehalten (Richtwert alle 2 Jahre), Protokolle vorhanden. Kunststoff- und Gummiteile (Kabel, Schläuche, Masken) einwandfrei, keine Risse oder Brüche. Dichtungsringe, Kupplungen, Druckreduzierventil einwandfrei, ohne Risse oder Verschleiss. Gerät, Masken, Ventile und Sensoren sind sauber, werden nach dem Verwenden demontiert, gereinigt und vor Staub geschützt aufbewahrt. Verdampfer / Versorgungseinheit sind sauber. Alles korrekt angeschlossen, Verdampfer in aufrechter Position. Verdampfer sind mit einem Aktivkohlefilter ausgerüstet. Korrekte Fixation Ferkel. Ableitung der Luft nach draussen. Korrekte Inbetriebnahme.\n\nDer Tierhalter kennt das Vorgehen bei schlechter Schmerzausschaltung und befolgt es: Nachdosieren / Kastration unterbrechen, Ursache klären. Er reagiert bei Narkosezwischenfällen (Aussetzen der Atmung, Zeichen von Luftmangel (Flanken einziehen), bläuliche Verfärbung) mit zweckmässiger Sofortmassnahme und Ursachensuche.\n\nFachgerechte, saubere Kastration (inkl. Hygiene Tierhaltende) mit hygienischen Instrumenten. Falls vorhanden Ausscheiden / korrektes Kennzeichnen von Chibern und Brüchlern. Ferkel werden nach Kastration an einem warmen, sauberen Ort gebracht und so gelagert, dass sie einander nicht erdrücken. Kein Sägemehl und Ähnliches als Einstreu (Verunreinigung der Wunde).\n\nEs herrscht eine adaequate Temperatur, genügend Platz und die notwendige Hygiene im abgetrennten Bereich. Kranke, stark geschwächte Tiere werden nicht kastriert oder enthornt. Es wird eine zusätzliche Gabe von Entzündungshemmern (Schmerzmittel) vor (ca. 15 Minuten) und nach dem Eingriff verabreicht. Bei Lämmern wird eine Tetanusprophylaxe durchgeführt. Die Wartezeit von 10 Minuten bis Eintritt der Wirkung der Lokalanästhesie wird eingehalten.\n\nFachgerechte, saubere Kastration (Gummiringe oder Burdizzo-Zange) mit hygienischen Instrumenten (inkl. Hygiene Tierhaltende). Zicklein werden nach Kastration an einem warmen, sauberen Ort platziert.\n\nEs herrscht eine adaequate Temperatur, genügend Platz und die notwendige Hygiene im abgetrennten Bereich. Kranke, stark geschwächte Zicklein werden nicht kastriert. Die Wartezeit von 10 Minuten bis Eintritt der Wirkung der Lokalanästhesie wird eingehalten."@de,
+        "Les porcelets sont séparés de leur mère avec un minimum de stress: Dans la partie distincte de la porcherie où sera pratiquée l’intervention, il y a une température adéquate (valeur indicative : 20 °C), un espace suffisant et l’hygiène requise. Les porcelets malades ou très affaiblis ne sont pas castrés. Un analgésique est administré au plus tard 15 minutes avant la castration.\n\nMise en service et utilisation correctes (par ex. vérifier que la pression d’oxygène et la concentration d’isoflurane sont suffisantes, etc.) Intervalle de service respecté selon les indications du fabricant (valeur indicative : tous les 2 ans), rapports de maintenance disponibles. Pièces en plastique et en caoutchouc (câbles, tubulures, masques) en parfait état, pas de fissures ni de cassures. Joints d’étanchéité, raccords, détendeur en parfait état, sans fissures ni usure. L’appareil, les masques, les valves et les capteurs sont propres, démontés après utilisation, nettoyés et conservés à l’abri de la poussière. L’évaporateur / l’unité d’alimentation sont propres. Tout est correctement raccordé, l’évaporateur est en position verticale. Il est équipé d’un filtre à charbon actif. Contention correcte des porcelets. Évacuation de l’air vers l’extérieur. Mise en service correcte.\n\nLe détenteur d’animaux connaît la procédure à suivre en cas de mauvaise anesthésie et s’y conforme : Administrer une dose supplémentaire / interrompre la castration, clarifier la cause. Il réagit aux incidents d’anesthésie (arrêt de la respiration, signes de manque d’air (flancs rétractés), coloration bleutée) en prenant des mesures immédiates appropriées et en recherchant les causes.\n\nCastration dans les règles de l’art et respectant les règles d’hygiène (y compris l’hygiène des détenteurs d’animaux) avec des instruments propres. Le cas échéant, séparation et identification correcte des porcelets cryptorchides ou présentant une hernie inguinale Après la castration, les porcelets sont amenés dans un endroit chaud et propre et hébergés de manière à ne pas s’écraser les uns les autres. Ne pas utiliser de sciure ou un autre matériau similaire comme litière (souillure de la plaie).\n\nCastration propre et dans les règles de l’art (anneaux en caoutchouc ou pince Burdizzo) avec des instruments propres (y compris l’hygiène des détenteurs d’animaux). Après la castration, les chevreaux sont placés dans un endroit chaud et propre.\n\nDans la partie distincte de l’étable où sera pratiquée l’intervention, il y a une température adéquate, un espace suffisant et l’hygiène requise. Les chevreaux malades ou très affaiblis ne sont pas castrés. Le délai d’attente de 10 minutes avant l’effet de l’anesthésie locale est respecté."@fr,
+        "I suinetti vengono separati dalla madre subendo il minor stress possibile, nell’area separata vi sono una temperatura adeguata (20 °C come valore indicativo), spazio sufficiente e l’igiene necessaria. I suinetti malati e molto deboli non vengono castrati. Almeno 15 minuti prima della castrazione viene somministrato un antidolorifico.\n\nFunzionamento e utilizzo sono corretti (ad es. verificare che la pressione di ossigeno, il livello di isoflurano, ecc. siano sufficienti). È rispettato l’intervallo di manutenzione come indicato dal produttore (circa ogni 2 anni), i protocolli sono disponibili. Le parti in plastica e gomma (cavi, tubi, maschere) sono in perfette condizioni, senza crepe o rotture/spaccature. Anelli di tenuta, giunti, riduttori di pressione sono in perfette condizioni, senza crepe o usura. Il dispositivo, le maschere, le valvole e i sensori sono puliti, vengono smontati dopo l’uso, puliti e conservati al riparo dalla polvere. Il vaporizzatore e l’unità di alimentazione sono puliti. Tutto è collegato correttamente, il vaporizzatore è in posizione verticale. I vaporizzatori sono dotati di un filtro a carboni attivi. I suinetti sono immobilizzati correttamente. Lo scarico dell’aria è diretto verso l’esterno. La messa in funzione è corretta.\n\nIl detentore di animali conosce la procedura in caso di anestesia insufficiente e la rispetta: dose supplementare / interrompere la castrazione, chiarire la causa. Reagisce agli imprevisti legati all’anestesia (cessazione della respirazione, segni di mancanza d’aria (retrazione dei fianchi), colorazione bluastra) con misure immediate adeguate e ne ricerca la causa.\n\nCastrazione eseguita in modo professionale e pulito (compresa l’igiene dei detentori) con strumenti igienici. Se presenti, separare e identificare correttamente gli animali con criptorchidia e quelli con ernia inguinale. Dopo la castrazione, i suinetti vengono portati in un luogo caldo e pulito e posizionati in modo che non si schiaccino a vicenda. Non utilizzare segatura o simili come lettiera (potrebbero contaminare la ferita).\n\nCastrazione eseguita in modo professionale e pulito (anello di gomma o pinza Burdizzo) con strumenti igienici (compresa l’igiene dei detentori. Dopo la castrazione, i capretti vengono portati in un luogo caldo e pulito.\n\nNell’area separata ci sono una temperatura adeguata, spazio sufficiente e l’igiene necessaria. I capretti malati e molto deboli non vengono castrati. È rispettato un tempo di attesa di 10 minuti prima che l’anestesia locale faccia effetto."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "7DB1B5C04ED24303AB029400835A53ED" ;
         schema:name "03.60_v1, A, 03"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "130B111F1D794B1188146E1F5E29AAD7" ;
+        schema:name "03.60_v1, C, 03"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "537FD12F36194385B2534A99D881F4CB" ;
+        schema:name "03.60_v1, A, 05a"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "6F370A6E66A346E685C7AB900C8CD89E" ;
+        schema:name "03.60_v1, C, 06"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "77DEE9952BE1429EBE1F0268CCA4AE58" ;
+        schema:name "03.60_v1, A, 04"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "85C8EE46D95E4A83A7CA788F89C2EA41" ;
+        schema:name "03.60_v1, D, 06"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "8D775470D72E4707BF90E7069781B5EC" ;
+        schema:name "03.60_v1, D, 03"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "9EFC81D938E846A294C2886CB06D0930" ;
+        schema:name "03.60_v1, A, 06"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "DF5EB2DD8D4A495E84B183FAE960B941" ;
+        schema:name "03.60_v1, B, 03"
     ] ;
     schema:position 3 ;
     schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
@@ -12637,105 +12708,105 @@ inspectionpoint:1445429a-5b1b-5f4b-af02-99b4bff7dce9 a eCH-0264:InspectionPoint 
         condition:6ef0240b-93b9-5b74-945e-3d3de1458094 .
 
 inspectionpoint:5e77f7ad-0922-527d-a8d2-be33ebfeb146 a eCH-0264:InspectionPoint ;
-    schema:name "Geeigneter Ort der Durchführung"@de,
-        "Lieu approprié de réalisation de l’intervention :"@fr,
-        "Luogo adatto per eseguire l’intervento"@it ;
-    schema:description "Es wird eine Querlüftung (Durchzug) oder genügende Ventilation mit 3-5-fachem Luftwechsel pro Stunde gewährleistet Lüfterdrehzahl mindestens 20%. Genügend Platz, Ort erlaubt sauberes Arbeiten."@de,
-        "Une ventilation transversale (courant d’air) ou une ventilation suffisante avec un renouvellement d’air de 3 à 5 fois par heure est assurée Vitesse de rotation des ventilateurs d’au moins 20 %.Espace suffisant, lieu permettant de travailler proprement."@fr,
-        "È garantita una ventilazione trasversale (corrente d’aria) o una ventilazione sufficiente con 3–5 ricambi d’aria all’ora. Velocità del ventilatore almeno 20 %. Spazio a sufficienza, il luogo consente di lavorare in modo pulito."@it ;
+    schema:name "Geeigneter Ort der Durchführung / Gerätschaften (Wartung, Sauberkeit, korrekter Einsatz)"@de,
+        "Lieu approprié de réalisation de l’intervention : / Matériel (entretien, propreté, utilisation correcte)"@fr,
+        "Luogo adatto per eseguire l’intervento / Attrezzature (manutenzione, pulizia, uso corretto)"@it ;
+    schema:description "Es wird eine Querlüftung (Durchzug) oder genügende Ventilation mit 3-5-fachem Luftwechsel pro Stunde gewährleistet Lüfterdrehzahl mindestens 20%. Genügend Platz, Ort erlaubt sauberes Arbeiten.\n\nVerwendete Geräteschaften sind sauber und funktionstüchtig."@de,
+        "Une ventilation transversale (courant d’air) ou une ventilation suffisante avec un renouvellement d’air de 3 à 5 fois par heure est assurée Vitesse de rotation des ventilateurs d’au moins 20 %.Espace suffisant, lieu permettant de travailler proprement.\n\nLe matériel utilisé est propre et en bon état de fonctionnement."@fr,
+        "È garantita una ventilazione trasversale (corrente d’aria) o una ventilazione sufficiente con 3–5 ricambi d’aria all’ora. Velocità del ventilatore almeno 20 %. Spazio a sufficienza, il luogo consente di lavorare in modo pulito.\n\nLe attrezzature utilizzate sono pulite e funzionanti."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "0580DFF5D4C842B89424F61417D493DD" ;
         schema:name "03.60_v1, A, 03a"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "C6C9F135F4384429B41B8D6CDC759549" ;
+        schema:name "03.60_v1, C, 04"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "D5EBFF32D4C845FF99ABBFC11F95D133" ;
+        schema:name "03.60_v1, B, 04"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "E82DA8CDB8E2465DB5238143A32A2788" ;
+        schema:name "03.60_v1, D, 04"
     ] ;
     schema:position 4 ;
     schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
     eCH-0264:checks condition:6ef0240b-93b9-5b74-945e-3d3de1458094 .
 
-inspectionpoint:8a1fc313-e5f9-54e8-a873-ad9929a50219 a eCH-0264:InspectionPoint ;
-    schema:name "Gerätschaften (Wartung, Sauberkeit, korrekter Einsatz)"@de,
-        "Matériel (entretien, propreté, utilisation correcte)"@fr,
-        "Attrezzature (manutenzione, pulizia, uso corretto)"@it ;
-    schema:description "Korrekte Inbetriebnahme und Bedienung (z.B. Überprüfung ausreichender Sauerstoffdruck, Isofluranstand, etc.) Serviceintervall gemäss Angaben Hersteller eingehalten (Richtwert alle 2 Jahre), Protokolle vorhanden. Kunststoff- und Gummiteile (Kabel, Schläuche, Masken) einwandfrei, keine Risse oder Brüche. Dichtungsringe, Kupplungen, Druckreduzierventil einwandfrei, ohne Risse oder Verschleiss. Gerät, Masken, Ventile und Sensoren sind sauber, werden nach dem Verwenden demontiert, gereinigt und vor Staub geschützt aufbewahrt. Verdampfer / Versorgungseinheit sind sauber. Alles korrekt angeschlossen, Verdampfer in aufrechter Position. Verdampfer sind mit einem Aktivkohlefilter ausgerüstet. Korrekte Fixation Ferkel. Ableitung der Luft nach draussen. Korrekte Inbetriebnahme."@de,
-        "Mise en service et utilisation correctes (par ex. vérifier que la pression d’oxygène et la concentration d’isoflurane sont suffisantes, etc.) Intervalle de service respecté selon les indications du fabricant (valeur indicative : tous les 2 ans), rapports de maintenance disponibles. Pièces en plastique et en caoutchouc (câbles, tubulures, masques) en parfait état, pas de fissures ni de cassures. Joints d’étanchéité, raccords, détendeur en parfait état, sans fissures ni usure. L’appareil, les masques, les valves et les capteurs sont propres, démontés après utilisation, nettoyés et conservés à l’abri de la poussière. L’évaporateur / l’unité d’alimentation sont propres. Tout est correctement raccordé, l’évaporateur est en position verticale. Il est équipé d’un filtre à charbon actif. Contention correcte des porcelets. Évacuation de l’air vers l’extérieur. Mise en service correcte."@fr,
-        "Funzionamento e utilizzo sono corretti (ad es. verificare che la pressione di ossigeno, il livello di isoflurano, ecc. siano sufficienti). È rispettato l’intervallo di manutenzione come indicato dal produttore (circa ogni 2 anni), i protocolli sono disponibili. Le parti in plastica e gomma (cavi, tubi, maschere) sono in perfette condizioni, senza crepe o rotture/spaccature. Anelli di tenuta, giunti, riduttori di pressione sono in perfette condizioni, senza crepe o usura. Il dispositivo, le maschere, le valvole e i sensori sono puliti, vengono smontati dopo l’uso, puliti e conservati al riparo dalla polvere. Il vaporizzatore e l’unità di alimentazione sono puliti. Tutto è collegato correttamente, il vaporizzatore è in posizione verticale. I vaporizzatori sono dotati di un filtro a carboni attivi. I suinetti sono immobilizzati correttamente. Lo scarico dell’aria è diretto verso l’esterno. La messa in funzione è corretta."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "77DEE9952BE1429EBE1F0268CCA4AE58" ;
-        schema:name "03.60_v1, A, 04"
-    ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
-    eCH-0264:checks condition:6ef0240b-93b9-5b74-945e-3d3de1458094 ,
-        condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a .
-
 inspectionpoint:ac56ac06-cf28-5016-8ac9-66d4e5c19835 a eCH-0264:InspectionPoint ;
     schema:name "Schmerzausschaltung/Narkosetiefe"@de,
         "Suppression de la douleur/profondeur de l’anesthésie"@fr,
         "Anestesia / intensità della narcosi"@it ;
-    schema:description "Mindestens 90% der Tiere erreichen Grad 1 oder 2. Kein Tier mit Grad 4. Grad 1: keine Bewegung und Vokalisation Grad 2: 1-2 Bewegungen, keine Vokalisation Grad 3: mehrere Bewegungen, schwache Vokalisation Grad 4: starke Bewegung und Vokalisation"@de,
-        "Au moins 90 % des animaux atteignent le degré 1 ou 2. Aucun animal n’atteint le degré 4. Degré 1 : pas de mouvements ni de vocalisations Degré 2 : 1 à 2 mouvements ; pas de vocalisations Degré 3 : plusieurs mouvements, faibles vocalisations Degré 4 : mouvements marqués et fortes vocalisations."@fr,
+    schema:description "Mindestens 90% der Tiere erreichen Grad 1 oder 2. Kein Tier mit Grad 4. Grad 1: keine Bewegung und Vokalisation Grad 2: 1-2 Bewegungen, keine Vokalisation Grad 3: mehrere Bewegungen, schwache Vokalisation Grad 4: starke Bewegung und Vokalisation\n\nAlle Tiere erreichen Grad 1. Grad 1: Keine Bewegung und Vokalisation Grad 2: 1-2 Bewegungen, keine Vokalisation Grad 3: mehrere Bewegungen, schwache Vokalisation Grad 4: starke Bewegung und Vokalisation"@de,
+        "Au moins 90 % des animaux atteignent le degré 1 ou 2. Aucun animal n’atteint le degré 4. Degré 1 : pas de mouvements ni de vocalisations Degré 2 : 1 à 2 mouvements ; pas de vocalisations Degré 3 : plusieurs mouvements, faibles vocalisations Degré 4 : mouvements marqués et fortes vocalisations.\n\nTous les animaux atteignent le degré 1. Degré 1 : pas de mouvements ni de vocalisations Degré 2 : 1 à 2 mouvements : pas de vocalisations Degré 3 : plusieurs mouvements, faibles vocalisations Degré 4 : mouvements marqués et fortes vocalisations"@fr,
         "Almeno il 90 % degli animali raggiunge il grado 1 o 2. Nessun animale con grado 4. Grado 1: nessun movimento né emissione di suoni Grado 2: 1–2 movimenti, nessuna emissione di suoni Grado 3: numerosi movimenti, debole emissione di suoni Grado 4: forti movimenti, forte emissione di suono"@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "A0AB17B43FA14F20A8BAB68F85F76077" ;
         schema:name "03.60_v1, A, 05"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "4FD9D982431C478EAFCBDB41D2492EFC" ;
+        schema:name "03.60_v1, B, 05"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "5BE813DCB04B4540836886B7B1619BE9" ;
+        schema:name "03.60_v1, D, 05"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "FCE15C2A071B4A55BB24DAD0E879BBBA" ;
+        schema:name "03.60_v1, C, 05"
     ] ;
     schema:position 6 ;
     schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
     eCH-0264:checks condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a .
 
-inspectionpoint:7d08f9b6-b997-586a-866e-4b03adc753f7 a eCH-0264:InspectionPoint ;
-    schema:name "Vorgehen bei Narkoseproblemen"@de,
-        "Procédure en cas de problème d’anesthésie"@fr,
-        "Procedura in caso di problemi con la narcosi"@it ;
-    schema:description "Der Tierhalter kennt das Vorgehen bei schlechter Schmerzausschaltung und befolgt es: Nachdosieren / Kastration unterbrechen, Ursache klären. Er reagiert bei Narkosezwischenfällen (Aussetzen der Atmung, Zeichen von Luftmangel (Flanken einziehen), bläuliche Verfärbung) mit zweckmässiger Sofortmassnahme und Ursachensuche."@de,
-        "Le détenteur d’animaux connaît la procédure à suivre en cas de mauvaise anesthésie et s’y conforme : Administrer une dose supplémentaire / interrompre la castration, clarifier la cause. Il réagit aux incidents d’anesthésie (arrêt de la respiration, signes de manque d’air (flancs rétractés), coloration bleutée) en prenant des mesures immédiates appropriées et en recherchant les causes."@fr,
-        "Il detentore di animali conosce la procedura in caso di anestesia insufficiente e la rispetta: dose supplementare / interrompere la castrazione, chiarire la causa. Reagisce agli imprevisti legati all’anestesia (cessazione della respirazione, segni di mancanza d’aria (retrazione dei fianchi), colorazione bluastra) con misure immediate adeguate e ne ricerca la causa."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "537FD12F36194385B2534A99D881F4CB" ;
-        schema:name "03.60_v1, A, 05a"
-    ] ;
-    schema:position 7 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
-    eCH-0264:checks condition:6ef0240b-93b9-5b74-945e-3d3de1458094 ,
-        condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a .
-
-inspectionpoint:9e189835-c421-571b-9b0d-37efe9266813 a eCH-0264:InspectionPoint ;
-    schema:name "Durchführung schmerzhafter Eingriff (Technik), inkl. Überwachung"@de,
-        "Réalisation d’une intervention douloureuse (technique), y compris surveillance"@fr,
-        "Esecuzione dell’intervento doloroso (tecnica), inclusa la sorveglianza"@it ;
-    schema:description "Fachgerechte, saubere Kastration (inkl. Hygiene Tierhaltende) mit hygienischen Instrumenten. Falls vorhanden Ausscheiden / korrektes Kennzeichnen von Chibern und Brüchlern. Ferkel werden nach Kastration an einem warmen, sauberen Ort gebracht und so gelagert, dass sie einander nicht erdrücken. Kein Sägemehl und Ähnliches als Einstreu (Verunreinigung der Wunde)."@de,
-        "Castration dans les règles de l’art et respectant les règles d’hygiène (y compris l’hygiène des détenteurs d’animaux) avec des instruments propres. Le cas échéant, séparation et identification correcte des porcelets cryptorchides ou présentant une hernie inguinale Après la castration, les porcelets sont amenés dans un endroit chaud et propre et hébergés de manière à ne pas s’écraser les uns les autres. Ne pas utiliser de sciure ou un autre matériau similaire comme litière (souillure de la plaie)."@fr,
-        "Castrazione eseguita in modo professionale e pulito (compresa l’igiene dei detentori) con strumenti igienici. Se presenti, separare e identificare correttamente gli animali con criptorchidia e quelli con ernia inguinale. Dopo la castrazione, i suinetti vengono portati in un luogo caldo e pulito e posizionati in modo che non si schiaccino a vicenda. Non utilizzare segatura o simili come lettiera (potrebbero contaminare la ferita)."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "9EFC81D938E846A294C2886CB06D0930" ;
-        schema:name "03.60_v1, A, 06"
-    ] ;
-    schema:position 8 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
-    eCH-0264:checks condition:6ef0240b-93b9-5b74-945e-3d3de1458094 ,
-        condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a .
-
 inspectionpoint:412db982-9519-5db1-833b-406ddf38e873 a eCH-0264:InspectionPoint ;
     schema:name "Aufzeichnungen, Menge Arzneimittel plausibel"@de,
         "Les données enregistrées et la quantité de médicaments sont plausibles"@fr,
         "I registri e le quantità di medicamenti sono plausibili"@it ;
-    schema:description "Die bezogene / verbrauchte Menge Isofluran und Schmerzmittel ist plausibel angesichts der zu erwartenden Ferkelzahl und dokumentiert. Richtmengen Isofluran: nicht beheizbarer Verdampfer 250-300ml/300 Ferkel, ca. 25 Ferkel / Sau und Jahr, bzw. ca. 100 Ferkel pro Abferkelplatz und Jahr in Abferkelbetrieb (AFP) beheizbarer Verdampfer (Porcanest) 250ml Isofluran/500 Ferkel, ca. 40 Ferkel / Sau und Jahr, bzw. ca. 165 Ferkel pro Abferkelplatz und Jahr in AFP Die Anzeige des Geräts ist plausibel. Ferkelverluste sind dokumentiert. Die Arzneimittel sind korrekt gelagert. Bei einer Abgabe von Arzneimittel auf Vorrat ist eine Tierarzneimittel-Vereinbarung vorhanden."@de,
-        "La quantité d’isoflurane et d’analgésique achetée/utilisée est plausible compte tenu du nombre de porcelets attendus et est documentée. Quantités indicatives d’isoflurane : - évaporateur non chauffant 250-300 ml/300 porcelets, env. 25 porcelets / truie et par an, ou env. 100 porcelets par place de mise bas et par an dans une exploitation de mise bas - évaporateur chauffant (PorcAnest, Promatec) 250 ml d’isoflurane/500 porcelets, env. 40 porcelets / truie et par an, ou env. 165 porcelets par place de mise bas et par an dans une exploitation de mise bas. L’affichage de l’appareil est plausible. Les pertes de porcelets sont documentées. Les médicaments sont stockés correctement. En cas de remise de médicaments à titre de stock, il existe une convention sur la médication vétérinaire."@fr,
-        "La quantità di isoflurano e di antidolorifici acquistati / utilizzati è plausibile in considerazione del numero previsto di suinetti ed è documentata. Quantità di riferimento di isoflurano: vaporizzatore non riscaldabile 250–300 ml/300 suinetti, circa 25 suinetti/scrofa e anno, o circa 100 suinetti per box per parto e anno in un’azienda di riproduzione di suinetti (RLPS) Vaporizzatore riscaldabile (Porcanest, Promatec) 250 ml isoflurano / 500 suinetti, circa 40 suinetti / scrofa e anno, o circa 165 suinetti per box per parto e anno in RLPS Il display del dispositivo è plausibile. I decessi di suinetti sono documentati. I medicamenti sono conservati correttamente. Per la dispensazione dei medicamenti per la scorta esiste una convenzione Mvet."@it ;
+    schema:description "Die bezogene / verbrauchte Menge Isofluran und Schmerzmittel ist plausibel angesichts der zu erwartenden Ferkelzahl und dokumentiert. Richtmengen Isofluran: nicht beheizbarer Verdampfer 250-300ml/300 Ferkel, ca. 25 Ferkel / Sau und Jahr, bzw. ca. 100 Ferkel pro Abferkelplatz und Jahr in Abferkelbetrieb (AFP) beheizbarer Verdampfer (Porcanest) 250ml Isofluran/500 Ferkel, ca. 40 Ferkel / Sau und Jahr, bzw. ca. 165 Ferkel pro Abferkelplatz und Jahr in AFP Die Anzeige des Geräts ist plausibel. Ferkelverluste sind dokumentiert. Die Arzneimittel sind korrekt gelagert. Bei einer Abgabe von Arzneimittel auf Vorrat ist eine Tierarzneimittel-Vereinbarung vorhanden.\n\nBezug, Verwendung und Menge von Lokalanästetikum, Sedativum und Schmerzmittel sind plausibel und dokumentiert. Die Arzneimittel sind korrekt gelagert. Bei einer Abgabe von Arzneimittel auf Vorrat ist eine Tierarzneimittel-Vereinbarung vorhanden.\n\nBezug, Verwendung und Menge von Lokalanästetikum sind plausibel und dokumentiert. Arzneimittel werden korrekt gelagert. Bei einer Abgabe von Arzneimittel auf Vorrat ist eine Tierarzneimittel-Vereinbarung vorhanden."@de,
+        "La quantité d’isoflurane et d’analgésique achetée/utilisée est plausible compte tenu du nombre de porcelets attendus et est documentée. Quantités indicatives d’isoflurane : - évaporateur non chauffant 250-300 ml/300 porcelets, env. 25 porcelets / truie et par an, ou env. 100 porcelets par place de mise bas et par an dans une exploitation de mise bas - évaporateur chauffant (PorcAnest, Promatec) 250 ml d’isoflurane/500 porcelets, env. 40 porcelets / truie et par an, ou env. 165 porcelets par place de mise bas et par an dans une exploitation de mise bas. L’affichage de l’appareil est plausible. Les pertes de porcelets sont documentées. Les médicaments sont stockés correctement. En cas de remise de médicaments à titre de stock, il existe une convention sur la médication vétérinaire.\n\nL’acquisition, l’utilisation et la quantité d’anesthésique local, de sédatif et d’analgésique sont plausibles et documentées. Les médicaments sont stockés correctement. En cas de remise de médicaments à titre de stock, il existe une convention sur la médication vétérinaire.\n\nL’acquisition, l’utilisation et la quantité d’anesthésique local sont plausibles et documentées. Les médicaments sont stockés correctement. En cas de remise de médicaments à titre de stock, il existe une convention sur la médication vétérinaire."@fr,
+        "La quantità di isoflurano e di antidolorifici acquistati / utilizzati è plausibile in considerazione del numero previsto di suinetti ed è documentata. Quantità di riferimento di isoflurano: vaporizzatore non riscaldabile 250–300 ml/300 suinetti, circa 25 suinetti/scrofa e anno, o circa 100 suinetti per box per parto e anno in un’azienda di riproduzione di suinetti (RLPS) Vaporizzatore riscaldabile (Porcanest, Promatec) 250 ml isoflurano / 500 suinetti, circa 40 suinetti / scrofa e anno, o circa 165 suinetti per box per parto e anno in RLPS Il display del dispositivo è plausibile. I decessi di suinetti sono documentati. I medicamenti sono conservati correttamente. Per la dispensazione dei medicamenti per la scorta esiste una convenzione Mvet.\n\nL’approvvigionamento, l’uso e la quantità di anestetici locali, sedativi e antidolorifici sono plausibili e documentati. I medicamenti sono conservati correttamente. Per la dispensazione dei medicamenti per la scorta esiste una convenzione Mvet.\n\nL’approvvigionamento, l’uso e la quantità di anestetico locale sono plausibili e documentati. I medicamenti sono conservati correttamente. Per la dispensazione dei medicamenti per la scorta esiste una convenzione Mvet."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "05F60649EDCD45F9B95CA7C7BFB1F126" ;
         schema:name "03.60_v1, A, 07"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "1CDC19D82C6D4A76842BB343DF46918A" ;
+        schema:name "03.60_v1, D, 07"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "38D867C67ABB417DB5DF3B59F86F2A6D" ;
+        schema:name "03.60_v1, C, 07"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "A1A4D27340214173A380F4F6E51461AE" ;
+        schema:name "03.60_v1, B, 07"
     ] ;
     schema:position 9 ;
     schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
@@ -12764,86 +12835,6 @@ inspectionpoint:58f785b1-ee11-5069-bdfe-ec2820f5a879 a eCH-0264:InspectionPoint 
     eCH-0264:checks condition:7f1841ab-9c9e-5760-8c65-e3c5cafc66d1 ,
         condition:c198b52a-7464-5c86-8f36-4abc14ab1f6f .
 
-inspectionpoint:a24d74af-034e-5ca9-ab8a-edd7e899e302 a eCH-0264:InspectionPoint ;
-    schema:name "Vorbereitung der Tiere"@de,
-        "Préparation des animaux"@fr,
-        "Preparazione degli animali"@it ;
-    schema:description "Es herrscht eine adaequate Temperatur, genügend Platz und die notwendige Hygiene im abgetrennten Bereich. Kranke, stark geschwächte Tiere werden nicht kastriert oder enthornt. Es wird eine zusätzliche Gabe von Entzündungshemmern (Schmerzmittel) vor (ca. 15 Minuten) und nach dem Eingriff verabreicht. Bei Lämmern wird eine Tetanusprophylaxe durchgeführt. Die Wartezeit von 10 Minuten bis Eintritt der Wirkung der Lokalanästhesie wird eingehalten."@de ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "DF5EB2DD8D4A495E84B183FAE960B941" ;
-        schema:name "03.60_v1, B, 03"
-    ],
-    [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "130B111F1D794B1188146E1F5E29AAD7" ;
-        schema:name "03.60_v1, C, 03"
-    ] ;
-    schema:position 12 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
-    eCH-0264:checks condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a ,
-        condition:6ef0240b-93b9-5b74-945e-3d3de1458094 .
-
-inspectionpoint:e6480fdb-3dca-5b9c-b78b-baa44d8c2722 a eCH-0264:InspectionPoint ;
-    schema:name "Gerätschaften (Wartung, Sauberkeit, korrekter Einsatz)"@de,
-        "Matériel (entretien, propreté, utilisation correcte)"@fr,
-        "Attrezzature (manutenzione, pulizia, uso corretto)"@it ;
-    schema:description "Verwendete Geräteschaften sind sauber und funktionstüchtig."@de,
-        "Le matériel utilisé est propre et en bon état de fonctionnement."@fr,
-        "Le attrezzature utilizzate sono pulite e funzionanti."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "D5EBFF32D4C845FF99ABBFC11F95D133" ;
-        schema:name "03.60_v1, B, 04"
-    ],
-    [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "C6C9F135F4384429B41B8D6CDC759549" ;
-        schema:name "03.60_v1, C, 04"
-    ],
-    [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "E82DA8CDB8E2465DB5238143A32A2788" ;
-        schema:name "03.60_v1, D, 04"
-    ] ;
-    schema:position 13 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
-    eCH-0264:checks condition:6ef0240b-93b9-5b74-945e-3d3de1458094 .
-
-inspectionpoint:5d2b9d6c-c7eb-594f-8896-7127d28acff5 a eCH-0264:InspectionPoint ;
-    schema:name "Schmerzausschaltung/Narkosetiefe"@de,
-        "Suppression de la douleur/profondeur de l’anesthésie"@fr,
-        "Anestesia / intensità della narcosi"@it ;
-    schema:description "Alle Tiere erreichen Grad 1. Grad 1: Keine Bewegung und Vokalisation Grad 2: 1-2 Bewegungen, keine Vokalisation Grad 3: mehrere Bewegungen, schwache Vokalisation Grad 4: starke Bewegung und Vokalisation"@de,
-        "Tous les animaux atteignent le degré 1. Degré 1 : pas de mouvements ni de vocalisations Degré 2 : 1 à 2 mouvements : pas de vocalisations Degré 3 : plusieurs mouvements, faibles vocalisations Degré 4 : mouvements marqués et fortes vocalisations"@fr,
-        "Grado 1: nessun movimento né emissione di suoni Grado 2: 1–2 movimenti, nessuna emissione di suoni Grado 3: numerosi movimenti, debole emissione di suoni Grado 4: forti movimenti, forte emissione di suono"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "4FD9D982431C478EAFCBDB41D2492EFC" ;
-        schema:name "03.60_v1, B, 05"
-    ],
-    [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "FCE15C2A071B4A55BB24DAD0E879BBBA" ;
-        schema:name "03.60_v1, C, 05"
-    ],
-    [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "5BE813DCB04B4540836886B7B1619BE9" ;
-        schema:name "03.60_v1, D, 05"
-    ] ;
-    schema:position 14 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
-    eCH-0264:checks condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a .
-
 inspectionpoint:b486a48d-6436-5ce1-ba5a-1b6cfef75b87 a eCH-0264:InspectionPoint ;
     schema:name "Durchführung schmerzhafter Eingriff (Technik), inkl. Überwachung"@de,
         "Réalisation d’une intervention douloureuse (technique), y compris surveillance"@fr,
@@ -12862,80 +12853,6 @@ inspectionpoint:b486a48d-6436-5ce1-ba5a-1b6cfef75b87 a eCH-0264:InspectionPoint 
     eCH-0264:checks condition:6ef0240b-93b9-5b74-945e-3d3de1458094 ,
         condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a ,
         condition:1f0733cb-14ab-5693-aaf0-28e7bdd16f1b .
-
-inspectionpoint:e205f41b-224b-58ce-8f95-7e8a0e59ca18 a eCH-0264:InspectionPoint ;
-    schema:name "Aufzeichnungen, Menge Arzneimittel plausibel"@de,
-        "Les données enregistrées et la quantité de médicaments sont plausibles"@fr,
-        "I registri e le quantità di medicamenti sono plausibili"@it ;
-    schema:description "Bezug, Verwendung und Menge von Lokalanästetikum, Sedativum und Schmerzmittel sind plausibel und dokumentiert. Die Arzneimittel sind korrekt gelagert. Bei einer Abgabe von Arzneimittel auf Vorrat ist eine Tierarzneimittel-Vereinbarung vorhanden."@de,
-        "L’acquisition, l’utilisation et la quantité d’anesthésique local, de sédatif et d’analgésique sont plausibles et documentées. Les médicaments sont stockés correctement. En cas de remise de médicaments à titre de stock, il existe une convention sur la médication vétérinaire."@fr,
-        "L’approvvigionamento, l’uso e la quantità di anestetici locali, sedativi e antidolorifici sono plausibili e documentati. I medicamenti sono conservati correttamente. Per la dispensazione dei medicamenti per la scorta esiste una convenzione Mvet."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "A1A4D27340214173A380F4F6E51461AE" ;
-        schema:name "03.60_v1, B, 07"
-    ] ;
-    schema:position 16 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
-    eCH-0264:checks condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a ,
-        condition:a7bd8bf3-6e6f-5d55-a42b-0a91c30ac2fe ,
-        condition:54bea9e1-0edf-5fbd-b4c8-3604ba1ca9f7 ,
-        condition:828020d0-6148-58dc-a45d-a8841310e1d4 ,
-        condition:ed49b9cb-324c-5841-ae3c-061c40e2e7f5 ,
-        condition:1015120c-9887-5a0e-979f-ef8f392ae732 .
-
-inspectionpoint:31252e5d-284b-580c-8aec-975615342a4e a eCH-0264:InspectionPoint ;
-    schema:name "Durchführung schmerzhafter Eingriff (Technik), inkl. Überwachung"@de,
-        "Réalisation d’une intervention douloureuse (technique), y compris surveillance"@fr,
-        "Esecuzione dell’intervento doloroso (tecnica), inclusa la sorveglianza"@it ;
-    schema:description "Fachgerechte, saubere Kastration (Gummiringe oder Burdizzo-Zange) mit hygienischen Instrumenten (inkl. Hygiene Tierhaltende). Zicklein werden nach Kastration an einem warmen, sauberen Ort platziert."@de,
-        "Castration propre et dans les règles de l’art (anneaux en caoutchouc ou pince Burdizzo) avec des instruments propres (y compris l’hygiène des détenteurs d’animaux). Après la castration, les chevreaux sont placés dans un endroit chaud et propre."@fr,
-        "Castrazione eseguita in modo professionale e pulito (anello di gomma o pinza Burdizzo) con strumenti igienici (compresa l’igiene dei detentori. Dopo la castrazione, i capretti vengono portati in un luogo caldo e pulito."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "6F370A6E66A346E685C7AB900C8CD89E" ;
-        schema:name "03.60_v1, C, 06"
-    ],
-    [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "85C8EE46D95E4A83A7CA788F89C2EA41" ;
-        schema:name "03.60_v1, D, 06"
-    ] ;
-    schema:position 22 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
-    eCH-0264:checks condition:6ef0240b-93b9-5b74-945e-3d3de1458094 ,
-        condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a .
-
-inspectionpoint:c116c15f-4e05-5641-a1a9-49ce6e66f865 a eCH-0264:InspectionPoint ;
-    schema:name "Aufzeichnungen, Menge Arzneimittel plausibel"@de,
-        "Les données enregistrées et la quantité de médicaments sont plausibles"@fr,
-        "I registri e le quantità di medicamenti sono plausibili"@it ;
-    schema:description "Bezug, Verwendung und Menge von Lokalanästetikum sind plausibel und dokumentiert. Arzneimittel werden korrekt gelagert. Bei einer Abgabe von Arzneimittel auf Vorrat ist eine Tierarzneimittel-Vereinbarung vorhanden."@de,
-        "L’acquisition, l’utilisation et la quantité d’anesthésique local sont plausibles et documentées. Les médicaments sont stockés correctement. En cas de remise de médicaments à titre de stock, il existe une convention sur la médication vétérinaire."@fr,
-        "L’approvvigionamento, l’uso e la quantità di anestetico locale sono plausibili e documentati. I medicamenti sono conservati correttamente. Per la dispensazione dei medicamenti per la scorta esiste una convenzione Mvet."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "38D867C67ABB417DB5DF3B59F86F2A6D" ;
-        schema:name "03.60_v1, C, 07"
-    ],
-    [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "1CDC19D82C6D4A76842BB343DF46918A" ;
-        schema:name "03.60_v1, D, 07"
-    ] ;
-    schema:position 23 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
-    eCH-0264:checks condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a ,
-        condition:a7bd8bf3-6e6f-5d55-a42b-0a91c30ac2fe ,
-        condition:54bea9e1-0edf-5fbd-b4c8-3604ba1ca9f7 ,
-        condition:828020d0-6148-58dc-a45d-a8841310e1d4 ,
-        condition:ed49b9cb-324c-5841-ae3c-061c40e2e7f5 ,
-        condition:1015120c-9887-5a0e-979f-ef8f392ae732 .
 
 inspectionpoint:704876f0-7611-557e-bf64-0e5986a8cc4f a eCH-0264:InspectionPoint ;
     schema:name "Fachliche Voraussetzungen (Qualifikation)"@de,
@@ -12956,21 +12873,3 @@ inspectionpoint:704876f0-7611-557e-bf64-0e5986a8cc4f a eCH-0264:InspectionPoint 
         condition:03e2d2a1-4c53-54d9-8ae8-2524a254ed7b ,
         condition:7f1841ab-9c9e-5760-8c65-e3c5cafc66d1 ,
         condition:c198b52a-7464-5c86-8f36-4abc14ab1f6f .
-
-inspectionpoint:b602ceeb-10f7-5028-bb0c-278853dfbdf6 a eCH-0264:InspectionPoint ;
-    schema:name "Vorbereitung der Tiere"@de,
-        "Préparation des animaux"@fr,
-        "Preparazione degli animali"@it ;
-    schema:description "Es herrscht eine adaequate Temperatur, genügend Platz und die notwendige Hygiene im abgetrennten Bereich. Kranke, stark geschwächte Zicklein werden nicht kastriert. Die Wartezeit von 10 Minuten bis Eintritt der Wirkung der Lokalanästhesie wird eingehalten."@de,
-        "Dans la partie distincte de l’étable où sera pratiquée l’intervention, il y a une température adéquate, un espace suffisant et l’hygiène requise. Les chevreaux malades ou très affaiblis ne sont pas castrés. Le délai d’attente de 10 minutes avant l’effet de l’anesthésie locale est respecté."@fr,
-        "Nell’area separata ci sono una temperatura adeguata, spazio sufficiente e l’igiene necessaria. I capretti malati e molto deboli non vengono castrati. È rispettato un tempo di attesa di 10 minuti prima che l’anestesia locale faccia effetto."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "8D775470D72E4707BF90E7069781B5EC" ;
-        schema:name "03.60_v1, D, 03"
-    ] ;
-    schema:position 26 ;
-    schema:isPartOf checklist:9ab6e559-40bd-56a5-9150-daaeefca8662 ;
-    eCH-0264:checks condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a ,
-        condition:6ef0240b-93b9-5b74-945e-3d3de1458094 .

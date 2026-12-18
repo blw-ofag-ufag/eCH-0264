@@ -54,31 +54,18 @@ checklist:03534ef3-028c-5a94-90b9-a98343cc6e8b a eCH-0264:Checklist ;
         "Dati sul latte"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "7"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "99086DD420514CC7927F84067EB2F358" ;
+        schema:name "7"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "99086DD420514CC7927F84067EB2F358"
+        schema:value "8FB0016E7057940A776D87610F7B76DA" ;
+        schema:name "8"
     ] ;
     schema:position 1 ;
     schema:isPartOf checklist:859b367d-7da8-5d5c-87ac-ed363afaeab6 .
-
-checklist:304a9616-4bf8-56e1-8495-c6962a24aa30 a eCH-0264:Checklist ;
-    schema:name "Produzierte Milch und Rindviehbesatz"@de,
-        "Lait produit et taille du troupeau"@fr,
-        "Latte prodotto ed effettivo animali"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "8"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "8FB0016E7057940A776D87610F7B76DA"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:03534ef3-028c-5a94-90b9-a98343cc6e8b .
 
 inspectionpoint:c267f6a5-8583-522f-8495-b58c19dc52ac a eCH-0264:InspectionPoint ;
     schema:name "Alle Milchkühe (Kat. A1) erfüllen die RAUS Anforderungen"@de,
@@ -94,7 +81,7 @@ inspectionpoint:c267f6a5-8583-522f-8495-b58c19dc52ac a eCH-0264:InspectionPoint 
         schema:value "9C8B47DB722DDF2DEAB037F7EAA303C8"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:304a9616-4bf8-56e1-8495-c6962a24aa30 ;
+    schema:isPartOf checklist:03534ef3-028c-5a94-90b9-a98343cc6e8b ;
     eCH-0264:checks condition:83ed93eb-3e7f-502c-a04c-664f5d6cdace .
 
 inspectionpoint:f737d025-badf-563d-97b5-eaaa2f5ce5c9 a eCH-0264:InspectionPoint ;
@@ -111,150 +98,73 @@ inspectionpoint:f737d025-badf-563d-97b5-eaaa2f5ce5c9 a eCH-0264:InspectionPoint 
         schema:value "168CF8E7E2848D7262556B2DF57615CC"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:304a9616-4bf8-56e1-8495-c6962a24aa30 ;
+    schema:isPartOf checklist:03534ef3-028c-5a94-90b9-a98343cc6e8b ;
     eCH-0264:checks condition:a4f0a5cd-1ed1-506e-8c5e-c92550a6b394 .
 
 inspectionpoint:f0c1d216-1e8c-5a0c-92f8-0a3476799b40 a eCH-0264:InspectionPoint ;
-    schema:name "kg Milchleistung pro Milchkuh"@de,
-        "Production laitière par vache en kg"@fr,
-        "kg di produzione di latte per vacca da latte"@it ;
+    schema:name "Angaben zur Milchproduktion"@de,
+        "Données sur la production laitière"@fr,
+        "Dati sulla produzione di latte"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "FA5F49B074335349D7A02858CC295A22" ;
+        schema:name "11"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "FA5F49B074335349D7A02858CC295A22"
+        schema:value "07AF8BB3CDEA4F5256097233F00F73FC" ;
+        schema:name "14"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "50420C9E1AE77B55E35C0AE68E858002" ;
+        schema:name "18"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "8B6209E1D953827DDACC28B4BDDDCF9F" ;
+        schema:name "17"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "A8C3A9AC5FCABD4DF6C8CC855E5B32E5" ;
+        schema:name "16"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "BB3AF7596F21DE22483CAF877840BB99" ;
+        schema:name "15"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:304a9616-4bf8-56e1-8495-c6962a24aa30 ;
+    schema:isPartOf checklist:03534ef3-028c-5a94-90b9-a98343cc6e8b ;
     eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 ,
         condition:fe7aac21-4577-5ab2-9088-63d254986a01 .
 
 inspectionpoint:36406bb7-8c54-5075-920f-4c522525eea1 a eCH-0264:InspectionPoint ;
-    schema:name "GVE Milchkühe (Kat. A1)"@de,
-        "UGB vaches laitières (A1)"@fr,
-        "UBG vacche da latte (cat. A1)"@it ;
+    schema:name "GVE Milchkühe (Kat. A1) / RGVE total"@de,
+        "UGB vaches laitières (A1) / UGBF total"@fr,
+        "UBG vacche da latte (cat. A1) / totale UBGFG"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "12"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "E39905F1554C6BDC416F889CEBAEE140" ;
+        schema:name "12"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "E39905F1554C6BDC416F889CEBAEE140"
+        schema:value "E4ECDABAF3783A2FCDBD737C8F21F7A4" ;
+        schema:name "13"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:304a9616-4bf8-56e1-8495-c6962a24aa30 ;
+    schema:isPartOf checklist:03534ef3-028c-5a94-90b9-a98343cc6e8b ;
     eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 .
-
-inspectionpoint:6b1d5e77-97b7-531f-89d3-80974f0d4f39 a eCH-0264:InspectionPoint ;
-    schema:name "RGVE total"@de,
-        "UGBF total"@fr,
-        "totale UBGFG"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "13"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "E4ECDABAF3783A2FCDBD737C8F21F7A4"
-    ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:304a9616-4bf8-56e1-8495-c6962a24aa30 ;
-    eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 .
-
-inspectionpoint:8e0b1164-712b-5f42-91cb-235d40211fb6 a eCH-0264:InspectionPoint ;
-    schema:name "kg Kraftfutterverzehr pro Kuh"@de,
-        "Consommation de concentrés en kg par vache par année"@fr,
-        "kg foraggio concentrato per vacca"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "14"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "07AF8BB3CDEA4F5256097233F00F73FC"
-    ] ;
-    schema:position 6 ;
-    schema:isPartOf checklist:304a9616-4bf8-56e1-8495-c6962a24aa30 ;
-    eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 ,
-        condition:fe7aac21-4577-5ab2-9088-63d254986a01 .
-
-inspectionpoint:0f1556bf-6529-57b5-96bf-51b3d011d2b5 a eCH-0264:InspectionPoint ;
-    schema:name "Aren Weideflächen der Kühe in den Monaten Juni, Juli, August"@de,
-        "Surface en ares de pâture des vaches (troupeau) durant les mois de juin, juillet et août"@fr,
-        "Pascoli: superficie media per vacca nel periodo giugno, luglio, agosto (are)"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "15"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "BB3AF7596F21DE22483CAF877840BB99"
-    ] ;
-    schema:position 7 ;
-    schema:isPartOf checklist:304a9616-4bf8-56e1-8495-c6962a24aa30 ;
-    eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 ,
-        condition:fe7aac21-4577-5ab2-9088-63d254986a01 .
-
-inspectionpoint:22f3d8c3-562d-5cbb-bfec-6c65a7284623 a eCH-0264:InspectionPoint ;
-    schema:name "dt. Grünfutter, das auf dem Betrieb produziert wird"@de,
-        "dt. d’herbages produits sur l’exploitation"@fr,
-        "dt. Foraggio verde prodotto nell’azienda"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "16"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "A8C3A9AC5FCABD4DF6C8CC855E5B32E5"
-    ] ;
-    schema:position 8 ;
-    schema:isPartOf checklist:304a9616-4bf8-56e1-8495-c6962a24aa30 ;
-    eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 ,
-        condition:fe7aac21-4577-5ab2-9088-63d254986a01 .
-
-inspectionpoint:642a84a0-2541-52aa-9304-ecede1d62351 a eCH-0264:InspectionPoint ;
-    schema:name "dt. Grundfutterverzehr Betrieb"@de,
-        "dt. de consommation de fourrages sur l’exploitation"@fr,
-        "dt. Foraggio di base consumato nell’azienda"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "17"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "8B6209E1D953827DDACC28B4BDDDCF9F"
-    ] ;
-    schema:position 9 ;
-    schema:isPartOf checklist:304a9616-4bf8-56e1-8495-c6962a24aa30 ;
-    eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 ,
-        condition:fe7aac21-4577-5ab2-9088-63d254986a01 .
-
-inspectionpoint:e992e694-9ce4-53e2-ae01-2582f7e1c630 a eCH-0264:InspectionPoint ;
-    schema:name "dt. Grundfutterverzehr der Milchkühe"@de,
-        "dt. de consommation de fourrages pour les vaches laitières"@fr,
-        "dt. Foraggio di base consumato dalle vacche da latte"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "18"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "50420C9E1AE77B55E35C0AE68E858002"
-    ] ;
-    schema:position 10 ;
-    schema:isPartOf checklist:304a9616-4bf8-56e1-8495-c6962a24aa30 ;
-    eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 ,
-        condition:fe7aac21-4577-5ab2-9088-63d254986a01 .
 
 inspectionpoint:68f71198-9a61-5f28-9558-8114e6ba7042 a eCH-0264:InspectionPoint ;
     schema:name "Programm IP-Suisse Wiesenmilch"@de ;
@@ -268,37 +178,30 @@ inspectionpoint:68f71198-9a61-5f28-9558-8114e6ba7042 a eCH-0264:InspectionPoint 
         schema:value "D9DD930495781435A051C11C7CF48C87"
     ] ;
     schema:position 11 ;
-    schema:isPartOf checklist:304a9616-4bf8-56e1-8495-c6962a24aa30 .
+    schema:isPartOf checklist:03534ef3-028c-5a94-90b9-a98343cc6e8b .
 
 checklist:a8fbc652-50f4-53aa-8d22-ba93afe6e9ba a eCH-0264:Checklist ;
     schema:name "Angaben Produktion I"@de ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "20"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "69BFA36C53EA598C55BFC1F36A9968FA" ;
+        schema:name "20"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "69BFA36C53EA598C55BFC1F36A9968FA"
+        schema:value "73CBD6865DF3FC99B4EB805381459F6F" ;
+        schema:name "21"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "D2872BF8E55217B4F04C1D891A9EF0E8" ;
+        schema:name "23"
     ] ;
     schema:position 2 ;
     schema:isPartOf checklist:859b367d-7da8-5d5c-87ac-ed363afaeab6 .
-
-checklist:0d326dfb-3c11-52d4-b785-e503d8910819 a eCH-0264:Checklist ;
-    schema:name "B. Grünfutteranteil während der Vegetationsperiode"@de,
-        "B. Part des frourrages verts durant la période de végétation"@fr,
-        "B. quota di foraggio verde durante il periodo vegetativo"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "21"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "73CBD6865DF3FC99B4EB805381459F6F"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:a8fbc652-50f4-53aa-8d22-ba93afe6e9ba .
 
 inspectionpoint:1419bccf-e4da-5474-adc3-6ba4643dd237 a eCH-0264:InspectionPoint ;
     schema:name "% Grünfutter an der TS Gesamtration während der Vegetationsperiode"@de,
@@ -314,25 +217,9 @@ inspectionpoint:1419bccf-e4da-5474-adc3-6ba4643dd237 a eCH-0264:InspectionPoint 
         schema:value "F90A5E17260AA776F4492A32B7F9B55F"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:0d326dfb-3c11-52d4-b785-e503d8910819 ;
+    schema:isPartOf checklist:a8fbc652-50f4-53aa-8d22-ba93afe6e9ba ;
     eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 ,
         condition:fe7aac21-4577-5ab2-9088-63d254986a01 .
-
-checklist:192eefc0-e237-5c5d-bd4e-ebda9c0b975f a eCH-0264:Checklist ;
-    schema:name "F. Artgerechte Haltung der Milchkühe"@de,
-        "F. Détention respectueuse des vaches laitières"@fr,
-        "F. Allevamento delle mucche da latte adeguato alla specie"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "23"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "D2872BF8E55217B4F04C1D891A9EF0E8"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:a8fbc652-50f4-53aa-8d22-ba93afe6e9ba .
 
 inspectionpoint:d12c64b6-5d94-5fd2-8622-f01de540fd95 a eCH-0264:InspectionPoint ;
     schema:name "F. Artgerechte Haltung der Milchkühe"@de,
@@ -347,474 +234,196 @@ inspectionpoint:d12c64b6-5d94-5fd2-8622-f01de540fd95 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "CA15182751F9A3320C58AFA1F454614D"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:192eefc0-e237-5c5d-bd4e-ebda9c0b975f .
+    schema:position 2 ;
+    schema:isPartOf checklist:a8fbc652-50f4-53aa-8d22-ba93afe6e9ba .
 
 inspectionpoint:ad318a2b-8ff5-50b0-beaa-f2fec501db9a a eCH-0264:InspectionPoint ;
-    schema:name "RAUS und BTS erfüllt"@de,
-        "SST et SRPA respectés"@fr,
-        "URA e SSRA realizzati"@it ;
+    schema:name "Angaben zu Haltung und Tierwohl"@de,
+        "Données sur la détention et le bien-être animal"@fr,
+        "Dati su detenzione e benessere degli animali"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "25"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "F55A4EE6FB4C9D205E5D67EE9BF327CD" ;
+        schema:name "25"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "F55A4EE6FB4C9D205E5D67EE9BF327CD"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:192eefc0-e237-5c5d-bd4e-ebda9c0b975f ;
-    eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 .
-
-inspectionpoint:0801acca-4f06-563f-9511-e8d4b99f2fb4 a eCH-0264:InspectionPoint ;
-    schema:name "Permanent Zugang zu Wasser auf der Weide"@de,
-        "Accès en permanence à l’eau au pâturage"@fr,
-        "Il bestiame al pascolo ha un accesso permanente all’acqua"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "26"
-    ], [
+        schema:value "0DA50DDF3D784678FA823A278E3CEFD9" ;
+        schema:name "30"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "AEA2BAD0F5F03402320725FFE2D25BDC"
+        schema:value "0E943A8AC8F9B4E9B84D9F8D588D5A48" ;
+        schema:name "32"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "7AF38EF0029465F26470FD52F7AC0EF7" ;
+        schema:name "28"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "84E1F40215349328BFA5197BC9303B53" ;
+        schema:name "29"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "8768744DE25543CDCA5CE145971B9A86" ;
+        schema:name "27"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "9E90DF9D0A841B40629AC7185AA31AD5" ;
+        schema:name "31"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "AEA2BAD0F5F03402320725FFE2D25BDC" ;
+        schema:name "26"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:192eefc0-e237-5c5d-bd4e-ebda9c0b975f ;
-    eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 .
-
-inspectionpoint:283e2f03-5e38-552d-a566-582fdada9f5b a eCH-0264:InspectionPoint ;
-    schema:name "Optimales Stallklima, z. B. Ventilator"@de,
-        "Climat d’étable optimal en été (ex. ventilateur)"@fr,
-        "Clima della stalla ottimale (ad es. ventilatore)"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "27"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "8768744DE25543CDCA5CE145971B9A86"
-    ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:192eefc0-e237-5c5d-bd4e-ebda9c0b975f ;
-    eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 .
-
-inspectionpoint:d4b8b58d-b5f6-5fc8-8cd1-9007f559649a a eCH-0264:InspectionPoint ;
-    schema:name "Laufhof befestigt und entwässert"@de,
-        "Aire de sortie en dur, avec récup. des liquides"@fr,
-        "L’area di uscita all’aperto è consolidata e drenata"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "28"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "7AF38EF0029465F26470FD52F7AC0EF7"
-    ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:192eefc0-e237-5c5d-bd4e-ebda9c0b975f ;
-    eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 .
-
-inspectionpoint:3b4a2b42-aa9f-5e82-ab83-4c4f9545fbb4 a eCH-0264:InspectionPoint ;
-    schema:name ">20 Tage Laufhof pro Monat im Winter"@de,
-        "En hiver, > 20 jours/mois d’accès à l’aire de sortie"@fr,
-        "> 20 giorni di uscita all’aperto al mese"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "29"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "84E1F40215349328BFA5197BC9303B53"
-    ] ;
-    schema:position 6 ;
-    schema:isPartOf checklist:192eefc0-e237-5c5d-bd4e-ebda9c0b975f ;
-    eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 .
-
-inspectionpoint:50cb85f0-1aa3-59d5-b23c-1914b99221eb a eCH-0264:InspectionPoint ;
-    schema:name "Schatten auf der Weide oder permanenter Stallzugang"@de,
-        "Zone d’ombre au pâturage ou accès permanent à l’étable"@fr,
-        "Sul pascolo vi sono zone d’ombra, oppure il bestiame può accedere alla stalla"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "30"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "0DA50DDF3D784678FA823A278E3CEFD9"
-    ] ;
-    schema:position 7 ;
-    schema:isPartOf checklist:192eefc0-e237-5c5d-bd4e-ebda9c0b975f ;
-    eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 .
-
-inspectionpoint:0bdddf14-aba9-5eec-8f9f-4705bf6eaec0 a eCH-0264:InspectionPoint ;
-    schema:name "Laufstall: Fress- und Laufbereich mind. 6 m2; Anbindeställe: Laufhof mind. 12 m2"@de,
-        "stabulation libre, la surface de l’aire de sortie + alimentation représente au min. 6m2; détention à l’attache: aire de sortie min. 12m2"@fr,
-        "L’area di foraggiamento misura almeno 6 m2 e l’area di uscita almeno 12 m2"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "31"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "9E90DF9D0A841B40629AC7185AA31AD5"
-    ] ;
-    schema:position 8 ;
-    schema:isPartOf checklist:192eefc0-e237-5c5d-bd4e-ebda9c0b975f ;
-    eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 .
-
-inspectionpoint:541b1601-6ea4-5c64-b491-aa52acff9cb6 a eCH-0264:InspectionPoint ;
-    schema:name "Kratzbürste im Stall/Laufhof montiert"@de,
-        "Brosse à disposition (étable/aire de sortie)"@fr,
-        "In stalla o nell’area di uscita è stata montata una spazzola per il bestiame"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "32"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "0E943A8AC8F9B4E9B84D9F8D588D5A48"
-    ] ;
-    schema:position 9 ;
-    schema:isPartOf checklist:192eefc0-e237-5c5d-bd4e-ebda9c0b975f ;
+    schema:isPartOf checklist:a8fbc652-50f4-53aa-8d22-ba93afe6e9ba ;
     eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 .
 
 checklist:7042e7d9-c65e-5eb5-9c5b-49e0e9c7b33a a eCH-0264:Checklist ;
     schema:name "Angaben Produktion II"@de ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "33"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "BF21679B35361792995B2579E1F53E30" ;
+        schema:name "33"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "BF21679B35361792995B2579E1F53E30"
+        schema:value "0A6BC640E920CF9A102C219F332EDDFD" ;
+        schema:name "34"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "53993DC11B51B1E2C2DEB7694898E2F5" ;
+        schema:name "43"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "C17C32125FE85EE57C9038ADE40CC340" ;
+        schema:name "49"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "D1431AEE5182B6B836195189ED93CFE9" ;
+        schema:name "51"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "D9A2D6E88B1BE237987AB9A3F4C0C8E5" ;
+        schema:name "36"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "FB2A85E7519CD306022701072DF86FC9" ;
+        schema:name "41"
     ] ;
     schema:position 3 ;
     schema:isPartOf checklist:859b367d-7da8-5d5c-87ac-ed363afaeab6 .
 
-checklist:059f8def-742f-53a9-83d2-3afb36374c1f a eCH-0264:Checklist ;
-    schema:name "G. Lebensdauer der Kuhherde"@de,
-        "G. Durée de vie du troupeau de vaches laitières"@fr,
-        "G. Durata della vita della mandria di mucche"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "34"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "0A6BC640E920CF9A102C219F332EDDFD"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:7042e7d9-c65e-5eb5-9c5b-49e0e9c7b33a .
-
 inspectionpoint:d64da8bf-f0d8-53b3-83ca-1420d6eda52a a eCH-0264:InspectionPoint ;
-    schema:name "Durchschnittliches Alter der Milchkühe in Jahren"@de,
-        "Âge moyen des vaches laitières sur une année (troupeau)"@fr,
-        "Età media delle vacche, in anni"@it ;
+    schema:name "Weitere Angaben zum Betrieb"@de,
+        "Autres données sur l'exploitation"@fr,
+        "Altri dati sull'azienda"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "35"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "525A14CA957113E84B8BF7BA65E77AF1" ;
+        schema:name "35"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "525A14CA957113E84B8BF7BA65E77AF1"
+        schema:value "04C7FD04E538517D844C4DADC9B38D53" ;
+        schema:name "39"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "3767A9339E6234CF816C1CE030A167B8" ;
+        schema:name "48"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "4DAE37F8372D82503902DA6CF47DD3D6" ;
+        schema:name "45"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "5A13C2D537C62D275765BD4611CDB010" ;
+        schema:name "37"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "6F101496719595998B2B238CE19020DB" ;
+        schema:name "40"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "7C577DEC05A235E3F9F7C4A43C1F10B5" ;
+        schema:name "47"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "932AC4F2BC99F83B8B0C72D4D362DA09" ;
+        schema:name "38"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "BC8234292BCEB9651DC1D15B765239C3" ;
+        schema:name "42"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "CC4DE69027D84CB9107432F10D04EFB0" ;
+        schema:name "44"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "CD9877AD3263C1ACF9ED2458DC8E98C7" ;
+        schema:name "50"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "D881352006B01BE19359F034AA4A0B01" ;
+        schema:name "46"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "DB4C776DBF2A0DF482F1108185837E7A" ;
+        schema:name "52"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:059f8def-742f-53a9-83d2-3afb36374c1f ;
-    eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 .
-
-checklist:62a2cf14-8702-5c2d-8c3f-8520776e6dec a eCH-0264:Checklist ;
-    schema:name "H. Herdengesundheit Milchkühe"@de,
-        "H. Santé du troupeau des vaches laitières"@fr,
-        "H. Salute della mandria"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "36"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "D9A2D6E88B1BE237987AB9A3F4C0C8E5"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:7042e7d9-c65e-5eb5-9c5b-49e0e9c7b33a .
-
-inspectionpoint:3b137157-e25b-5d8d-80a6-4aafd3ecf6bd a eCH-0264:InspectionPoint ;
-    schema:name "Betrieb verzichtet auf den Einsatz von kritischen Antibiotika"@de,
-        "L’exploitation renonce à l’utilisation d’antibiotiques critiques"@fr,
-        "L’azienda rinuncia all’impiego di antibiotici critici"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "37"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "5A13C2D537C62D275765BD4611CDB010"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:62a2cf14-8702-5c2d-8c3f-8520776e6dec ;
-    eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 .
-
-inspectionpoint:8929a474-d85e-543a-8f30-989578f83a58 a eCH-0264:InspectionPoint ;
-    schema:name "Betrieb hat eine Bestandesbetreuungsvereinbarung und Behandlung erfolgt nach dem Therapieleitfaden der VetSuisse."@de,
-        "L’exploitation à un contrat de gestion des stocks et le traitement est basé sur les directives thérapeutiques de VetSuisse."@fr,
-        "L’azienda ha sottoscritto una convenzione di assistenza veterinaria e i trattamenti effettuati sono conformi alle direttive terapeutiche di VetSuisse"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "38"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "932AC4F2BC99F83B8B0C72D4D362DA09"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:62a2cf14-8702-5c2d-8c3f-8520776e6dec ;
-    eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 .
-
-inspectionpoint:3a4ed69f-ca7d-565b-9eed-95699edd38fb a eCH-0264:InspectionPoint ;
-    schema:name "Der Betriebsleiter besucht Weiterbildungen zum Thema Tiergesundheit und/oder alternative Medizin und/oder setzt diese Heilmethoden auch auf dem Betrieb ein."@de,
-        "Le chef d’exploitation assiste à des cours de formation sur la santé animale et/ou la médecine alternative et/ou utilise ces méthodes de traitement sur l’exploitation."@fr,
-        "Il responsabile dell’azienda segue corsi di perfezionamento dedicati alla salute animale e/o alla medicina alternativa e/o applica questi metodi di cura anche nell’azienda"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "39"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "04C7FD04E538517D844C4DADC9B38D53"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:62a2cf14-8702-5c2d-8c3f-8520776e6dec ;
-    eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 .
-
-inspectionpoint:7230a413-826f-5638-afe5-8d5cd91aee8a a eCH-0264:InspectionPoint ;
-    schema:name "Der Betrieb setzt antibiotische Trockensteller nur selektiv ein oder verzichtet vollständig auf Einsatz"@de,
-        "L’exploitation n’utilise les tarisseurs antibiotiques que de manière sélective ou ne les utilise pas du tout."@fr,
-        "L’azienda rinuncia completamente all’utilizzazione di sostanze antibiotiche per mettere in asciutta oppure le utilizza solo in modo selettivo"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "40"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "6F101496719595998B2B238CE19020DB"
-    ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:62a2cf14-8702-5c2d-8c3f-8520776e6dec ;
-    eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 .
-
-checklist:9ca2f9cc-fa1c-5561-9932-9e6e1e5b00d7 a eCH-0264:Checklist ;
-    schema:name "I. Kunstdüngereinsatz optimieren"@de,
-        "I. Optimisation de l’utilisation des engrais minéraux N"@fr,
-        "I. Ottimizzare l’impiego di concime artificiale"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "41"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "FB2A85E7519CD306022701072DF86FC9"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:7042e7d9-c65e-5eb5-9c5b-49e0e9c7b33a .
-
-inspectionpoint:49bac795-91e8-5784-b43e-3725ab77a0d3 a eCH-0264:InspectionPoint ;
-    schema:name "kg mineralischer N/ha Grünfutterfläche pro Jahr"@de,
-        "kg d’engrais minéral N/ha/an sur les surfaces herbagères"@fr,
-        "kg N minerale/ha superficie foraggio verde per anno"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "42"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "BC8234292BCEB9651DC1D15B765239C3"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:9ca2f9cc-fa1c-5561-9932-9e6e1e5b00d7 ;
-    eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 .
-
-checklist:56ec4c32-6a58-57ec-a544-fa7a66cb34f5 a eCH-0264:Checklist ;
-    schema:name "K. Kommunizieren mit Konsumenten"@de,
-        "K. Communication avec les consommateurs"@fr,
-        "K. Comunicare con i consumatori"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "43"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "53993DC11B51B1E2C2DEB7694898E2F5"
-    ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:7042e7d9-c65e-5eb5-9c5b-49e0e9c7b33a .
-
-inspectionpoint:06c66cdc-a0a8-5bfe-9e50-50353e3c32e2 a eCH-0264:InspectionPoint ;
-    schema:name "Betrieb hat Homepage"@de,
-        "L’exploitation a un site Internet"@fr,
-        "L’azienda ha un sito Internet"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "44"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "CC4DE69027D84CB9107432F10D04EFB0"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:56ec4c32-6a58-57ec-a544-fa7a66cb34f5 ;
-    eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 .
-
-inspectionpoint:ea810b0f-2ed8-5480-a793-0189e3372015 a eCH-0264:InspectionPoint ;
-    schema:name "IP-Suisse Tafel sichtbar montiert"@de,
-        "Panneaux IP-SUISSE visibles"@fr,
-        "Il cartello IP-SUISSE è affisso in modo visibile"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "45"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "4DAE37F8372D82503902DA6CF47DD3D6"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:56ec4c32-6a58-57ec-a544-fa7a66cb34f5 ;
-    eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 .
-
-inspectionpoint:20aa05e8-2edc-551a-8f43-89c5d4995c61 a eCH-0264:InspectionPoint ;
-    schema:name "Landwirt organisiert Anlässe mit Werbung"@de,
-        "L’exploitation organise des événements avec de la publicité"@fr,
-        "L’azienda organizza incontri nei quali utilizza materiale pubblicitario IP-SUISSE"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "46"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "D881352006B01BE19359F034AA4A0B01"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:56ec4c32-6a58-57ec-a544-fa7a66cb34f5 ;
-    eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 .
-
-inspectionpoint:35337e06-6a0b-5f83-9bc0-28590f0b2ab0 a eCH-0264:InspectionPoint ;
-    schema:name "Landwirt macht auf dem Feld Werbung"@de,
-        "L’exploitation fait de la pub en champs (panneaux)"@fr,
-        "L’azienda fa pubblicità sui suoi terreni"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "47"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "7C577DEC05A235E3F9F7C4A43C1F10B5"
-    ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:56ec4c32-6a58-57ec-a544-fa7a66cb34f5 ;
-    eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 .
-
-inspectionpoint:624daea2-09fd-5b6d-894f-42c78ff800f0 a eCH-0264:InspectionPoint ;
-    schema:name "IP-Suisse Wiesenmilch Plakat ist sichtbar"@de,
-        "Le panneau lait de prés d’IP-SUISSE est visible"@fr,
-        "Il cartello IP-SUISSE «Latte di pascolo» è visibile"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "48"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "3767A9339E6234CF816C1CE030A167B8"
-    ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:56ec4c32-6a58-57ec-a544-fa7a66cb34f5 ;
-    eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 .
-
-checklist:56b2cc06-8703-551f-ae07-1f5b9c396f17 a eCH-0264:Checklist ;
-    schema:name "L. Ausbildung von Jugendlichen im Bereich 'grüne Berufe'"@de,
-        "L. Formation de jeune dans le secteur des 'métiers verts'"@fr,
-        "L. Formazione dei giovani nel campo dei « mestieri verdi »"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "49"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "C17C32125FE85EE57C9038ADE40CC340"
-    ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:7042e7d9-c65e-5eb5-9c5b-49e0e9c7b33a .
-
-inspectionpoint:98dcd787-8932-5a6d-81f8-b48882cb27c6 a eCH-0264:InspectionPoint ;
-    schema:name "Betrieb bietet Ausbildungsplätze"@de,
-        "L’exploitant propose une/des place(s) de formation"@fr,
-        "L’azienda offre dei posti di formazione"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "50"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "CD9877AD3263C1ACF9ED2458DC8E98C7"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:56b2cc06-8703-551f-ae07-1f5b9c396f17 ;
-    eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 .
-
-checklist:cdcfebb1-a9a1-5c10-88ea-f35722af813b a eCH-0264:Checklist ;
-    schema:name "N. Soziale Betreuung auf dem Hof"@de,
-        "N. Prestations sociales sur l’exploitation"@fr,
-        "N. Assistenza sociale in azienda"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "51"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "D1431AEE5182B6B836195189ED93CFE9"
-    ] ;
-    schema:position 6 ;
-    schema:isPartOf checklist:7042e7d9-c65e-5eb5-9c5b-49e0e9c7b33a .
-
-inspectionpoint:c4624c94-d967-5a48-b621-bfedcce7a44c a eCH-0264:InspectionPoint ;
-    schema:name "Betrieb bietet soziale Betreuung auf dem Hof an"@de,
-        "Prestations sociales sur l’exploitation"@fr,
-        "L’azienda offre assistenza sociale alla fattoria"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "52"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "DB4C776DBF2A0DF482F1108185837E7A"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:cdcfebb1-a9a1-5c10-88ea-f35722af813b ;
+    schema:isPartOf checklist:7042e7d9-c65e-5eb5-9c5b-49e0e9c7b33a ;
     eCH-0264:checks condition:0676aca3-e650-5f7c-a6e4-e4ace69c67c7 .
 
 checklist:feb7e48d-e09e-5181-9645-3a9d38f5081d a eCH-0264:Checklist ;
@@ -1212,12 +821,33 @@ checklist:53b01558-9f1f-5acd-810d-932b94dc51cb a eCH-0264:Checklist ;
         "Bovin, exigences de base"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "23"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "3A85EAE57471EC0B0046A38C39AE5580" ;
+        schema:name "23"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "3A85EAE57471EC0B0046A38C39AE5580"
+        schema:value "6752AF8B75A39A570EB100CAEABE7541" ;
+        schema:name "33"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "E2DC04D207E1929064D5D6000A42A400" ;
+        schema:name "39"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "EE682EB6A4E61C28512ED169C9AB356E" ;
+        schema:name "42"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "F77EBC7A244A57BF2426E512FAFD8280" ;
+        schema:name "36"
     ] ;
     schema:position 18 ;
     schema:isPartOf checklist:38fb5512-3167-5a84-b73c-45ff160ec670 .
@@ -1374,22 +1004,6 @@ inspectionpoint:a455611e-70e0-5da2-b81e-511354b80312 a eCH-0264:InspectionPoint 
         condition:dac762db-f1b7-5ab7-94a1-e5c058f560fd ,
         condition:1c1d5a25-10fb-5240-8523-2c8038a4316d .
 
-checklist:6309ada4-ddb3-5202-8706-b811d8184f48 a eCH-0264:Checklist ;
-    schema:name "Ziegen Grundanforderung"@de,
-        "Exigences de base pour les chèvres"@fr,
-        "Exigences de base pour les chèvres"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "33"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "6752AF8B75A39A570EB100CAEABE7541"
-    ] ;
-    schema:position 20 ;
-    schema:isPartOf checklist:38fb5512-3167-5a84-b73c-45ff160ec670 .
-
 inspectionpoint:9c9e0d37-72f6-5e3c-85ad-bc4ae829f853 a eCH-0264:InspectionPoint ;
     schema:name "QM-Kategorie Ziegen"@de,
         "Catégorie AQ chèvres"@fr,
@@ -1403,8 +1017,8 @@ inspectionpoint:9c9e0d37-72f6-5e3c-85ad-bc4ae829f853 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "F1C33E8EB2D8FBFEEC0C386A46FCA056"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:6309ada4-ddb3-5202-8706-b811d8184f48 .
+    schema:position 6 ;
+    schema:isPartOf checklist:53b01558-9f1f-5acd-810d-932b94dc51cb .
 
 inspectionpoint:002a1ffe-9772-52a4-b5d1-31ca9b314eab a eCH-0264:InspectionPoint ;
     schema:name "Die Ziegen sind im Winter frei in Gruppen auf Stroh zu halten (Laufstall mit Einstreu) bei Anbindehaltung regelmässig Auslauf."@de,
@@ -1419,27 +1033,11 @@ inspectionpoint:002a1ffe-9772-52a4-b5d1-31ca9b314eab a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "425DCC23EAEBD8E2086DA0B11E0696C8"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:6309ada4-ddb3-5202-8706-b811d8184f48 ;
+    schema:position 7 ;
+    schema:isPartOf checklist:53b01558-9f1f-5acd-810d-932b94dc51cb ;
     eCH-0264:checks condition:04e69963-8eac-5e3e-9bf9-e640777b7b8b ,
         condition:1eae2f52-8db4-53b0-ab79-4a10a549de8d ,
         condition:fd0ec8a0-05a8-5ca5-a3db-41747dce0660 .
-
-checklist:666cb2ad-9709-55cd-b6e5-1c6d085b9998 a eCH-0264:Checklist ;
-    schema:name "Schafe Grundanforderung"@de,
-        "Exigences de base pour les moutons"@fr,
-        "Exigences de base pour les moutons"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "36"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "F77EBC7A244A57BF2426E512FAFD8280"
-    ] ;
-    schema:position 21 ;
-    schema:isPartOf checklist:38fb5512-3167-5a84-b73c-45ff160ec670 .
 
 inspectionpoint:805fdf1a-e14b-5198-af6f-d1d6e9b6e003 a eCH-0264:InspectionPoint ;
     schema:name "QM-Kategorie Schafe"@de,
@@ -1454,8 +1052,8 @@ inspectionpoint:805fdf1a-e14b-5198-af6f-d1d6e9b6e003 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "64B8D01A3263B53880ADA0F2E3FF4717"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:666cb2ad-9709-55cd-b6e5-1c6d085b9998 .
+    schema:position 8 ;
+    schema:isPartOf checklist:53b01558-9f1f-5acd-810d-932b94dc51cb .
 
 inspectionpoint:c69c13e4-5d85-5fab-bfea-aef9cadf6d04 a eCH-0264:InspectionPoint ;
     schema:name "Die Schafe sind im Winter frei in Gruppen auf Stroh zu halten (Laufstall mit Einstreu)."@de,
@@ -1470,26 +1068,10 @@ inspectionpoint:c69c13e4-5d85-5fab-bfea-aef9cadf6d04 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "2E9C3E3AAD562BADF445C09EBE8ABAB2"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:666cb2ad-9709-55cd-b6e5-1c6d085b9998 ;
+    schema:position 9 ;
+    schema:isPartOf checklist:53b01558-9f1f-5acd-810d-932b94dc51cb ;
     eCH-0264:checks condition:78d0dcad-feed-5aae-bd64-cdd6eb8acc4b ,
         condition:112cbd3c-caca-5c34-bb30-4d5cdeb5d7d5 .
-
-checklist:6a5ae109-f3fd-5141-84c4-d12d1b90615f a eCH-0264:Checklist ;
-    schema:name "Kaninchen (ab 100 Stk.) Grundanforderung"@de,
-        "Exigences de base pour les lapins (dès 100 animaux)"@fr,
-        "Exigences de base pour les lapins (dès 100 animaux)"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "39"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "E2DC04D207E1929064D5D6000A42A400"
-    ] ;
-    schema:position 22 ;
-    schema:isPartOf checklist:38fb5512-3167-5a84-b73c-45ff160ec670 .
 
 inspectionpoint:d415f59a-45f5-5c73-aea7-d160f7bf64dc a eCH-0264:InspectionPoint ;
     schema:name "QM-Kategorie Kaninchen (ab 100 Stk.)"@de,
@@ -1504,8 +1086,8 @@ inspectionpoint:d415f59a-45f5-5c73-aea7-d160f7bf64dc a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "889CD32398358A2C09A6B713114746B3"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:6a5ae109-f3fd-5141-84c4-d12d1b90615f .
+    schema:position 10 ;
+    schema:isPartOf checklist:53b01558-9f1f-5acd-810d-932b94dc51cb .
 
 inspectionpoint:14f91b41-115e-5785-a0a4-611aff252531 a eCH-0264:InspectionPoint ;
     schema:name "Den Kaninchen steht ständig ein Nageobjekt zur Verfügung. Säugende Zibben können sich von ihren Jungtieren in ein anderes Abteil oder auf eine erhöhte Fläche zurückziehen"@de,
@@ -1520,26 +1102,10 @@ inspectionpoint:14f91b41-115e-5785-a0a4-611aff252531 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "1470D3E3893BC663F819E11552959861"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:6a5ae109-f3fd-5141-84c4-d12d1b90615f ;
+    schema:position 11 ;
+    schema:isPartOf checklist:53b01558-9f1f-5acd-810d-932b94dc51cb ;
     eCH-0264:checks condition:0de73e06-bfab-590c-82e7-36dc54d74b87 ,
         condition:af956c13-1138-5cd4-9631-d32a9f3a60af .
-
-checklist:1d743069-cc01-5e9d-afcb-329ea8ed6058 a eCH-0264:Checklist ;
-    schema:name "Übrige Tiere Grundanforderung"@de,
-        "Exigences de base pour les autres catégories animales"@fr,
-        "Exigences de base pour les autres catégories animales"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "42"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "EE682EB6A4E61C28512ED169C9AB356E"
-    ] ;
-    schema:position 23 ;
-    schema:isPartOf checklist:38fb5512-3167-5a84-b73c-45ff160ec670 .
 
 inspectionpoint:48ea2861-19ee-5a4c-8e4f-dae3240e6d51 a eCH-0264:InspectionPoint ;
     schema:name "Bei der Geflügelmast müssen die Ställe mit natürlichem Tageslicht erhellt und für Legehennen zusätzlich mit Sitzstangen oder Lattenrosten ausgerüstet sein. Für Legehennen ist mindestens 20% der begehbaren Stallfläche eingestreut"@de,
@@ -1554,8 +1120,8 @@ inspectionpoint:48ea2861-19ee-5a4c-8e4f-dae3240e6d51 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "FA45361975CC4D9E3BCEF0D34A592F2D"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:1d743069-cc01-5e9d-afcb-329ea8ed6058 ;
+    schema:position 12 ;
+    schema:isPartOf checklist:53b01558-9f1f-5acd-810d-932b94dc51cb ;
     eCH-0264:checks condition:57b7e73e-a66a-5301-9a64-2b249dcec7ba ,
         condition:49778f8e-85f4-5494-afb0-8f12e925ceeb ,
         condition:90d18e27-df17-5585-955a-50eb3668c02e .
@@ -1573,8 +1139,8 @@ inspectionpoint:7adb5b61-0949-5037-a2e4-c9bde0cf7996 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "EC1387D129271B57927332A4E4CC81DB"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:1d743069-cc01-5e9d-afcb-329ea8ed6058 ;
+    schema:position 13 ;
+    schema:isPartOf checklist:53b01558-9f1f-5acd-810d-932b94dc51cb ;
     eCH-0264:checks condition:a82ee48e-be2e-588e-b5d9-cab284fe2424 ,
         condition:7286f00b-7ef9-541c-944f-ad09376635d6 ,
         condition:d4a12cd4-bb55-52fb-94eb-ed80d5c070a9 ,
@@ -1648,17 +1214,20 @@ inspectionpoint:30b2f3fd-fe6b-5ef4-aeb8-0157aacf7d88 a eCH-0264:InspectionPoint 
     eCH-0264:checks condition:a97f4d9f-8408-503b-a3fd-e8a539f1adef .
 
 inspectionpoint:7e76687e-cece-51b0-a28c-fd8755f0f2b4 a eCH-0264:InspectionPoint ;
-    schema:name "Es werden sämtliche Eierproduktionsstätten, die in den Verantwortungsbereich des Produzenten fallen und/oder mit diesem wirtschaftlich verbunden sind gemäss IPS Richtlinien geführt."@de,
-        "Tous les sites de production d’œufs qui relèvent de la responsabilité du producteur et/ou qui sont économiquement liés à celui-ci sont gérés conformément aux directives IPS"@fr,
-        "Tous les sites de production d’œufs qui relèvent de la responsabilité du producteur et/ou qui sont économiquement liés à celui-ci sont gérés conformément aux directives IPS"@it ;
+    schema:name "Gesamte Eier- und Trutenproduktion des Betriebs nach den Labelanforderungen"@de,
+        "Toute la production d'œufs et de dindes de l'exploitation selon les exigences du label"@fr,
+        "Tutta la produzione di uova e tacchini dell'azienda secondo le esigenze del label"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "49"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "50B33DDC4ACD26291510599FCA4DB6EC" ;
+        schema:name "49"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "50B33DDC4ACD26291510599FCA4DB6EC"
+        schema:value "54421CA8188E1F1916F0EB8B15083715" ;
+        schema:name "51"
     ] ;
     schema:position 4 ;
     schema:isPartOf checklist:0041a3c1-1b3d-549f-8472-853fae4a621d ;
@@ -1681,23 +1250,6 @@ inspectionpoint:8f55e806-26fe-581c-97d6-25a7f2029215 a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:0041a3c1-1b3d-549f-8472-853fae4a621d ;
     eCH-0264:checks condition:72e9e4ae-dc8c-59df-9f15-4ef4f5f0c1e4 ,
         condition:f102d719-1dcd-5c48-9ba8-de1725688b30 .
-
-inspectionpoint:98913449-7777-5a66-9f93-1d4d9eae082b a eCH-0264:InspectionPoint ;
-    schema:name "Sämtliche Masttruten des Betriebs werden gemäss den IPS Richtlinien gehalten."@de,
-        "La totalité des dindes d’engraissement de l’exploitation sont élevées conformément aux directives IPS."@fr,
-        "La totalité des dindes d’engraissement de l’exploitation sont élevées conformément aux directives IPS."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "51"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "54421CA8188E1F1916F0EB8B15083715"
-    ] ;
-    schema:position 6 ;
-    schema:isPartOf checklist:0041a3c1-1b3d-549f-8472-853fae4a621d ;
-    eCH-0264:checks condition:72e9e4ae-dc8c-59df-9f15-4ef4f5f0c1e4 .
 
 checklist:42608e25-1600-5fb2-b05f-fc6572c968ca a eCH-0264:Checklist ;
     schema:name "IPS MASTKÄLBER"@de,
@@ -3028,35 +2580,22 @@ inspectionpoint:5e5aa62d-10b7-5721-8f97-4f0ab7eb6e44 a eCH-0264:InspectionPoint 
         condition:bd31c0ae-0485-517f-8c55-ebc6e67eda6a .
 
 inspectionpoint:4db7e097-25aa-529b-9ac4-7a8858900ccb a eCH-0264:InspectionPoint ;
-    schema:name "Narkosemethode"@de,
-        "Méthode d’anesthésie"@fr,
+    schema:name "Narkosemethode / Narkosegerät"@de,
+        "Méthode d’anesthésie / Appareil d’anesthésie"@fr,
         "Méthode d’anesthésie"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "126"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "18E5F28DDABFEDAA293E15A4669433D1" ;
+        schema:name "126"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "18E5F28DDABFEDAA293E15A4669433D1"
+        schema:value "FFD18A7A0A035C16F5284CA987EE1DFC" ;
+        schema:name "127"
     ] ;
     schema:position 19 ;
-    schema:isPartOf checklist:10a1f989-97ce-5425-9878-765ec58b994c ;
-    eCH-0264:checks condition:e3febc27-a3a6-5b15-8d93-12c4d11f1fd6 .
-
-inspectionpoint:101519b4-68d2-5df0-a1da-e5122f63b330 a eCH-0264:InspectionPoint ;
-    schema:name "Narkosegerät"@de,
-        "Appareil d’anesthésie"@fr ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "127"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "FFD18A7A0A035C16F5284CA987EE1DFC"
-    ] ;
-    schema:position 20 ;
     schema:isPartOf checklist:10a1f989-97ce-5425-9878-765ec58b994c ;
     eCH-0264:checks condition:e3febc27-a3a6-5b15-8d93-12c4d11f1fd6 .
 
@@ -5027,37 +4566,22 @@ inspectionpoint:a3029fe6-1e1e-5e3a-a139-38e8515c35fc a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:a67d0721-5592-5084-bf83-6364a28a011c .
 
 inspectionpoint:64d323c9-9e13-5115-bd85-1cc2a4e5d0a4 a eCH-0264:InspectionPoint ;
-    schema:name "Alle Mastkaninchen sind sauber und in einem guten Allgemeinzustand. Die Stallungen und Fütterungseinrichtungen werden regelmässig gereinigt und sind sauber"@de,
-        "Alle Mastkaninchen sind sauber und in einem guten Allgemeinzustand. Die Stallungen und Fütterungseinrichtungen werden regelmässig gereinigt und sind sauber"@fr,
-        "Alle Mastkaninchen sind sauber und in einem guten Allgemeinzustand. Die Stallungen und Fütterungseinrichtungen werden regelmässig gereinigt und sind sauber"@it ;
+    schema:name "Alle Mast- und Zuchtkaninchen sind sauber und in einem guten Zustand"@de,
+        "Tous les lapins d'engraissement et d'élevage sont propres et en bon état"@fr,
+        "Tutti i conigli da ingrasso e da allevamento sono puliti e in buono stato"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "240"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "49B91C32493497026832AD34C9FBAFCC" ;
+        schema:name "240"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "49B91C32493497026832AD34C9FBAFCC"
+        schema:value "429EB0D17CD193C9EB0D313D96C2208F" ;
+        schema:name "241"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:a67d0721-5592-5084-bf83-6364a28a011c ;
-    eCH-0264:checks condition:7f67836b-3cdf-5dd6-b409-dabbdf817b03 ,
-        condition:fffc60d3-81bb-53bb-b847-1483a92ab88b .
-
-inspectionpoint:fa44320f-8e61-53fc-8d15-7ec2640f664b a eCH-0264:InspectionPoint ;
-    schema:name "Alle Zuchtkanichen sind sauber und in einem guten Allgemeinzustand. Die Stallungen und Fütterungseinrichtungen werden regelmässig gereinigt und sind sauber"@de,
-        "Alle Zuchtkanichen sind sauber und in einem guten Allgemeinzustand. Die Stallungen und Fütterungseinrichtungen werden regelmässig gereinigt und sind sauber"@fr,
-        "Alle Zuchtkanichen sind sauber und in einem guten Allgemeinzustand. Die Stallungen und Fütterungseinrichtungen werden regelmässig gereinigt und sind sauber"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "241"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "429EB0D17CD193C9EB0D313D96C2208F"
-    ] ;
-    schema:position 6 ;
     schema:isPartOf checklist:a67d0721-5592-5084-bf83-6364a28a011c ;
     eCH-0264:checks condition:7f67836b-3cdf-5dd6-b409-dabbdf817b03 ,
         condition:fffc60d3-81bb-53bb-b847-1483a92ab88b .
@@ -5408,36 +4932,22 @@ inspectionpoint:f7b5a974-4fef-501e-959b-a5948ff23fb1 a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:415acd1b-d12a-5752-88eb-30713f55f694 .
 
 inspectionpoint:0ada6786-c69f-5592-bf7c-66e5e4137112 a eCH-0264:InspectionPoint ;
-    schema:name "Es werden keine Fungizide eingesetzt: Ausnahme: Saatgutbeizung ist erlaubt"@de,
-        "Aucun fongicide n’est utilisé : Exception : le traitement des semences est autorisé."@fr,
-        "Aucun fongicide n’est utilisé : Exception : le traitement des semences est autorisé."@it ;
+    schema:name "Es werden keine Fungizide und keine Insektizide eingesetzt (Ausnahme: Saatgutbeizung)"@de,
+        "Aucun fongicide ni insecticide n'est utilisé (exception: traitement des semences)"@fr,
+        "Non vengono impiegati fungicidi né insetticidi (eccezione: concia delle sementi)"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "262"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "BB9AC642F8CC89735F3E6D8AA949B4D2" ;
+        schema:name "262"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "BB9AC642F8CC89735F3E6D8AA949B4D2"
+        schema:value "C2C883194704927697C75A386438D0DE" ;
+        schema:name "263"
     ] ;
     schema:position 6 ;
-    schema:isPartOf checklist:415acd1b-d12a-5752-88eb-30713f55f694 ;
-    eCH-0264:checks condition:f6292bd1-af28-50ee-9276-f022aa296751 .
-
-inspectionpoint:d57ae87e-d8d9-51bb-909b-99aead2f40e3 a eCH-0264:InspectionPoint ;
-    schema:name "Es werden keine Insektizide eingesetzt. Ausnahme:Saatgutbeizung ist erlaubt"@de,
-        "Aucun insecticide n’est utilisé. Exception : le traitement des semences est autorisé."@fr,
-        "Aucun insecticide n’est utilisé. Exception : le traitement des semences est autorisé."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "263"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "C2C883194704927697C75A386438D0DE"
-    ] ;
-    schema:position 7 ;
     schema:isPartOf checklist:415acd1b-d12a-5752-88eb-30713f55f694 ;
     eCH-0264:checks condition:f6292bd1-af28-50ee-9276-f022aa296751 .
 
@@ -6703,12 +6213,21 @@ checklist:7a5cc631-8418-59de-a7a9-146d0aa1cbde a eCH-0264:Checklist ;
         "IPS TOURNESOL"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "339"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "52CA8AAFD7E012E40582C55D6EDEB7EE" ;
+        schema:name "339"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "52CA8AAFD7E012E40582C55D6EDEB7EE"
+        schema:value "24C19495A9449098BD00C903C2A35B4D" ;
+        schema:name "345"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "95A0A9BAE9692054B96C711A6CE7B0FC" ;
+        schema:name "348"
     ] ;
     schema:position 21 ;
     schema:isPartOf checklist:feb7e48d-e09e-5181-9645-3a9d38f5081d .
@@ -6797,22 +6316,6 @@ inspectionpoint:2ece3a91-685c-5ba4-b5ad-3101a3c3998d a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:7a5cc631-8418-59de-a7a9-146d0aa1cbde ;
     eCH-0264:checks condition:48e2ff23-8718-5fd6-ae09-a6f0d269f23e .
 
-checklist:1f349b95-d167-5ffc-a0fe-082074cafd02 a eCH-0264:Checklist ;
-    schema:name "IPS Ölsonnenblumen"@de,
-        "Tournesol à huile"@fr,
-        "Tournesol à huile"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "345"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "24C19495A9449098BD00C903C2A35B4D"
-    ] ;
-    schema:position 6 ;
-    schema:isPartOf checklist:7a5cc631-8418-59de-a7a9-146d0aa1cbde .
-
 inspectionpoint:81b36c9c-c0b4-50d1-94f9-f600310b9199 a eCH-0264:InspectionPoint ;
     schema:name "Saatgut:Es wird nur zertifiziertes Ölsonnenblumen-Saatgut verwendet. Eine Etikette, Lieferschein oder Rechnung ist vorhanden. Saatgutmenge und Sorten stimmen mit den entsprechenden angesäten Flächen überein"@de,
         "Semences :seules des semences certifiées de tournesol oléagineux sont utilisées. Une étiquette, un bon de livraison ou une facture sont disponibles. La quantité et les variétés de semences correspondent aux surfaces ensemencées correspondantes."@fr,
@@ -6826,8 +6329,8 @@ inspectionpoint:81b36c9c-c0b4-50d1-94f9-f600310b9199 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "F17AA3274C5C2794BE77742EAE90DF53"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:1f349b95-d167-5ffc-a0fe-082074cafd02 ;
+    schema:position 6 ;
+    schema:isPartOf checklist:7a5cc631-8418-59de-a7a9-146d0aa1cbde ;
     eCH-0264:checks condition:2518f764-1159-5395-8703-26820b14d2b8 ,
         condition:95d2ecf9-c379-59d1-840c-3c34f147e283 .
 
@@ -6844,25 +6347,9 @@ inspectionpoint:66f47c7f-5327-5851-8e57-e7d1783065ad a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "ED26C6C28D8800C11AFAC27BB475470A"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:1f349b95-d167-5ffc-a0fe-082074cafd02 ;
-    eCH-0264:checks condition:fb6081e5-3105-5ca0-b3c4-a260f36ef41e .
-
-checklist:e109798f-f132-517f-b0a9-94397c4f9712 a eCH-0264:Checklist ;
-    schema:name "IPS Kernensonnenblumen"@de,
-        "tournesol à graines IPS"@fr,
-        "tournesol à graines IPS"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "348"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "95A0A9BAE9692054B96C711A6CE7B0FC"
-    ] ;
     schema:position 7 ;
-    schema:isPartOf checklist:7a5cc631-8418-59de-a7a9-146d0aa1cbde .
+    schema:isPartOf checklist:7a5cc631-8418-59de-a7a9-146d0aa1cbde ;
+    eCH-0264:checks condition:fb6081e5-3105-5ca0-b3c4-a260f36ef41e .
 
 inspectionpoint:a3d0bbf5-ee58-5738-a99d-d42bbb503184 a eCH-0264:InspectionPoint ;
     schema:name "Saatgut: Es wird nur zertifiziertes Kernsonnenblumen-Saatgut verwendet. Eine Etikette, Lieferschein oder Rechnung ist vorhanden. Saatgutmenge und Sorten stimmen mit den entsprechenden angesäten Flächen überein"@de,
@@ -6877,8 +6364,8 @@ inspectionpoint:a3d0bbf5-ee58-5738-a99d-d42bbb503184 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "262D6014DFAA21E5C72D2835BC364450"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:e109798f-f132-517f-b0a9-94397c4f9712 ;
+    schema:position 8 ;
+    schema:isPartOf checklist:7a5cc631-8418-59de-a7a9-146d0aa1cbde ;
     eCH-0264:checks condition:e4ecbd19-fd5d-5f53-9eec-7b5291b277c3 ,
         condition:95d2ecf9-c379-59d1-840c-3c34f147e283 .
 
@@ -7299,17 +6786,26 @@ inspectionpoint:d801b03a-4668-5bff-856d-75b1c3e1a55e a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:cec56618-692c-5376-8b18-29139b2fe2b1 .
 
 inspectionpoint:8a2d282a-cb23-5bb5-ad42-a6fe97bb5840 a eCH-0264:InspectionPoint ;
-    schema:name "Bei Tomaten im Gewächshaus werden grundsätzlich Nützlinge eingesetzt.Insektizide werden nur in Ausnahmefällen und in Absprache /Empfehlung mit der regionalen Anbauberatung eingesetzt"@de,
-        "Pour les tomates cultivées sous serre, on utilise systématiquement des insectes utiles. Les insecticides ne sont utilisés que dans des cas exceptionnels et en accord/sur recommandation du service régional de conseil agricole."@fr,
-        "Pour les tomates cultivées sous serre, on utilise systématiquement des insectes utiles. Les insecticides ne sont utilisés que dans des cas exceptionnels et en accord/sur recommandation du service régional de conseil agricole."@it ;
+    schema:name "Nützlingseinsatz bei Tomaten, Gurken und Zucchetti im Gewächshaus"@de,
+        "Utilisation d'auxiliaires pour les tomates, concombres et courgettes sous serre"@fr,
+        "Impiego di organismi utili per pomodori, cetrioli e zucchine in serra"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "376"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "5326F057DB6FE7918188BDE99B3E3D76" ;
+        schema:name "376"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "5326F057DB6FE7918188BDE99B3E3D76"
+        schema:value "249462B5E5F26FD04BEA2B84BF7B06B4" ;
+        schema:name "398"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "F7982E8AA29469BEC998B1B7E5F97033" ;
+        schema:name "396"
     ] ;
     schema:position 26 ;
     schema:isPartOf checklist:cec56618-692c-5376-8b18-29139b2fe2b1 ;
@@ -7490,55 +6986,56 @@ inspectionpoint:341cee29-9577-54fb-96e7-c6885bed1e43 a eCH-0264:InspectionPoint 
         condition:fe0d8b8d-f460-5b4e-9c39-197e3f260140 .
 
 inspectionpoint:96f8989f-4a6e-56eb-b42f-b7c4104e7aa3 a eCH-0264:InspectionPoint ;
-    schema:name "Zwischen allen Kreuzblütler (inkl. Raps) als Hauptkultur auf derselben Parzelle werden mindestens 3 Jahre Anbaupause eingehalten"@de,
-        "Une pause/interruption d’au moins trois ans est respectée entre toutes les cultures de crucifères (y compris le colza) comme culture principale sur la même parcelle."@fr,
-        "Une pause/interruption d’au moins trois ans est respectée entre toutes les cultures de crucifères (y compris le colza) comme culture principale sur la même parcelle."@it ;
+    schema:name "Anbaupausen zwischen Kulturen derselben Pflanzenfamilie eingehalten"@de,
+        "Pauses de culture entre cultures de la même famille respectées"@fr,
+        "Pause colturali tra colture della stessa famiglia rispettate"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "387"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "09B303D11C1D8814FBB53FC088BD4FEC" ;
+        schema:name "387"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "09B303D11C1D8814FBB53FC088BD4FEC"
+        schema:value "07FCBC0485210506BF279A2CC082F3FC" ;
+        schema:name "395"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "0CCD792D1F6E41E9EC00B8A6F09F9A7A" ;
+        schema:name "389"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "649FECA43348E0D4DC2331744A2DAFAC" ;
+        schema:name "391"
     ] ;
     schema:position 37 ;
     schema:isPartOf checklist:cec56618-692c-5376-8b18-29139b2fe2b1 ;
     eCH-0264:checks condition:f92a6ab4-1e8e-591c-9420-a1b3c8283242 .
 
 inspectionpoint:ece019bd-6571-5a7d-9d92-79ee020bc177 a eCH-0264:InspectionPoint ;
-    schema:name "Fungizide: Der maximal erlaubte Einsatz von Kupfer von 150g/ha Reinkupfer pro Spritzung wird eingehalte"@de,
-        "Fongicides : la dose maximale autorisée de cuivre, soit 150 g/ha de cuivre pur par pulvérisation, est respectée."@fr,
-        "Fongicides : la dose maximale autorisée de cuivre, soit 150 g/ha de cuivre pur par pulvérisation, est respectée."@it ;
+    schema:name "Fungizide: maximal erlaubter Kupfereinsatz eingehalten"@de,
+        "Fongicides: quantité maximale de cuivre autorisée respectée"@fr,
+        "Fungicidi: quantità massima di rame consentita rispettata"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "388"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "2B860285733AD502E2BF562CA57C4944" ;
+        schema:name "388"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "2B860285733AD502E2BF562CA57C4944"
+        schema:value "F1D0DFB395F1538AF76053FC98D04994" ;
+        schema:name "392"
     ] ;
     schema:position 38 ;
     schema:isPartOf checklist:cec56618-692c-5376-8b18-29139b2fe2b1 ;
     eCH-0264:checks condition:fe0d8b8d-f460-5b4e-9c39-197e3f260140 .
-
-inspectionpoint:6fc1f569-9b9e-5de6-b819-98ea29049473 a eCH-0264:InspectionPoint ;
-    schema:name "Zwischen Liliengewächsen auf derselben Parzelle werden mindestens 3 Jahre Anbaupause eingehalten"@de,
-        "Entre les liliacées sur la même parcelle, une pause d’au moins 3 ans est respectée."@fr,
-        "Entre les liliacées sur la même parcelle, une pause d’au moins 3 ans est respectée."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "389"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "0CCD792D1F6E41E9EC00B8A6F09F9A7A"
-    ] ;
-    schema:position 39 ;
-    schema:isPartOf checklist:cec56618-692c-5376-8b18-29139b2fe2b1 ;
-    eCH-0264:checks condition:f92a6ab4-1e8e-591c-9420-a1b3c8283242 .
 
 inspectionpoint:da170c78-7908-54b1-8dce-2e67abb49d82 a eCH-0264:InspectionPoint ;
     schema:name "Zwischen Korbblütlern als Hauptkultur, sowie zu Raps, Soja und Sonnenblumen auf derselben Parzelle werden mindestens 3 Jahre Anbaupause eingehalten"@de,
@@ -7558,107 +7055,25 @@ inspectionpoint:da170c78-7908-54b1-8dce-2e67abb49d82 a eCH-0264:InspectionPoint 
     eCH-0264:checks condition:f92a6ab4-1e8e-591c-9420-a1b3c8283242 ,
         condition:ac9edd10-53ec-5fe9-9521-5628ae63015c .
 
-inspectionpoint:13b88458-0dc0-5f0a-87b6-f9951ca54409 a eCH-0264:InspectionPoint ;
-    schema:name "Zwischen Gänsefussgewächsen als Hauptkultur auf derselben Parzelle werden mindestens 3 Jahre Anbaupause eingehalten"@de,
-        "Une pause culturale d’au moins 3 ans est respectée entre les cultures principales de chénopodes sur la même parcelle."@fr,
-        "Une pause culturale d’au moins 3 ans est respectée entre les cultures principales de chénopodes sur la même parcelle."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "391"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "649FECA43348E0D4DC2331744A2DAFAC"
-    ] ;
-    schema:position 41 ;
-    schema:isPartOf checklist:cec56618-692c-5376-8b18-29139b2fe2b1 ;
-    eCH-0264:checks condition:f92a6ab4-1e8e-591c-9420-a1b3c8283242 .
-
-inspectionpoint:5c08540d-cd41-511a-a2aa-92a7d8c43e46 a eCH-0264:InspectionPoint ;
-    schema:name "Fungizid: Bei Randen wird der maximal erlaubte Einsatz von Kupfer von 150g/ha Reinkupfer pro Spritzung eingehalten"@de,
-        "Fongicide :pour les betteraves rouges, l’utilisation maximale autorisée de cuivre est respectée, soit 150 g/ha de cuivre pur par pulvérisation."@fr,
-        "Fongicide : pour les betteraves rouges, l’utilisation maximale autorisée de cuivre est respectée, soit 150 g/ha de cuivre pur par pulvérisation."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "392"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "F1D0DFB395F1538AF76053FC98D04994"
-    ] ;
-    schema:position 42 ;
-    schema:isPartOf checklist:cec56618-692c-5376-8b18-29139b2fe2b1 ;
-    eCH-0264:checks condition:fe0d8b8d-f460-5b4e-9c39-197e3f260140 .
-
 inspectionpoint:942b89c3-1d99-5c24-b8f6-9575e5c27689 a eCH-0264:InspectionPoint ;
-    schema:name "Düngung Spinat: Es wird mindestens eine Nmin-Untersuchung vor der 1. Stickstoffdüngung genommen (Ausnahme: Winterspinat)"@de,
-        "Fertilisation des épinards : au moins un test Nmin est effectué avant la première fertilisation azotée (exception : épinards d’hiver)."@fr,
-        "Fertilisation des épinards : au moins un test Nmin est effectué avant la première fertilisation azotée (exception : épinards d’hiver)."@it ;
+    schema:name "Spinat: mindestens eine Nmin-Untersuchung"@de,
+        "Épinards: au moins une analyse Nmin"@fr,
+        "Spinaci: almeno un'analisi Nmin"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "393"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "68E645F61C5484F27EA8173DF2895AE9" ;
+        schema:name "393"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "68E645F61C5484F27EA8173DF2895AE9"
+        schema:value "4A26E853A538FD5CAA9B5CD66A2D7BB1" ;
+        schema:name "394"
     ] ;
     schema:position 43 ;
     schema:isPartOf checklist:cec56618-692c-5376-8b18-29139b2fe2b1 ;
     eCH-0264:checks condition:47b8a6e7-24e5-5522-bcfa-ab9f07301bcd .
-
-inspectionpoint:3fc7cb7a-6ffa-5e67-8185-cc7476898c18 a eCH-0264:InspectionPoint ;
-    schema:name "Verarbeitungsgemüse Spinat: Düngung: Mind. 1 Nmin-Untersuchung vor der 1. Stickstoffdüngung (ausser bei Winterspinat)"@de,
-        "Légumes de transformation Épinards: Fertilisation: Au moins une analyse Nmin doit être faite avant la première fumure azotée (sauf pour les épinards d’hiver)"@fr,
-        "Légumes de transformation Épinards: Fertilisation: Au moins une analyse Nmin doit être faite avant la première fumure azotée (sauf pour les épinards d’hiver)"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "394"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "4A26E853A538FD5CAA9B5CD66A2D7BB1"
-    ] ;
-    schema:position 44 ;
-    schema:isPartOf checklist:cec56618-692c-5376-8b18-29139b2fe2b1 ;
-    eCH-0264:checks condition:47b8a6e7-24e5-5522-bcfa-ab9f07301bcd .
-
-inspectionpoint:d54b0bb4-9957-5d8e-8ec2-b716cee39205 a eCH-0264:InspectionPoint ;
-    schema:name "Zwischen Kürbisgewächsen auf derselben Parzelle werden mindestens 3 Jahre Anbaupause eingehalten"@de,
-        "Entre deux cultures de rhubarbe sur un même site, il faut respecter une pause d’au moins 3 ans."@fr,
-        "Entre deux cultures de rhubarbe sur un même site, il faut respecter une pause d’au moins 3 ans."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "395"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "07FCBC0485210506BF279A2CC082F3FC"
-    ] ;
-    schema:position 45 ;
-    schema:isPartOf checklist:cec56618-692c-5376-8b18-29139b2fe2b1 ;
-    eCH-0264:checks condition:f92a6ab4-1e8e-591c-9420-a1b3c8283242 .
-
-inspectionpoint:62eeecef-6866-5490-bb4d-2d9e13dd9f47 a eCH-0264:InspectionPoint ;
-    schema:name "Bei Gurken und Zucchetti im Gewächshaus werden grundsätzlich Nützlinge eingesetzt Insektizide werden nur in Ausnahmefällen und in Absprache /Empfehlung mit der regionalen Anbauberatung eingesetzt"@de,
-        "Pour les concombres et les courgettes cultivés sous serre, on utilise systématiquement des insectes utiles. Les insecticides ne sont utilisés que dans des cas exceptionnels et en accord/sur recommandation du service régional de conseil agricole."@fr,
-        "Pour les concombres et les courgettes cultivés sous serre, on utilise systématiquement des insectes utiles. Les insecticides ne sont utilisés que dans des cas exceptionnels et en accord/sur recommandation du service régional de conseil agricole."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "396"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "F7982E8AA29469BEC998B1B7E5F97033"
-    ] ;
-    schema:position 46 ;
-    schema:isPartOf checklist:cec56618-692c-5376-8b18-29139b2fe2b1 ;
-    eCH-0264:checks condition:d7c44cc7-bcbf-533a-981b-961b117c8bda .
 
 inspectionpoint:38cd88b8-fbb0-5cf2-b21f-65f8a6e751a0 a eCH-0264:InspectionPoint ;
     schema:name "Zwischen Rhabarber bei Neuanlagen am gleichen Standort werden mindestens 7 Jahre Anbaupause eingehalten"@de,
@@ -7677,55 +7092,29 @@ inspectionpoint:38cd88b8-fbb0-5cf2-b21f-65f8a6e751a0 a eCH-0264:InspectionPoint 
     schema:isPartOf checklist:cec56618-692c-5376-8b18-29139b2fe2b1 ;
     eCH-0264:checks condition:a3d8090e-f3f9-54e4-860b-23a186b042c3 .
 
-inspectionpoint:3a123321-8bd5-54a7-808d-f14509063706 a eCH-0264:InspectionPoint ;
-    schema:name "Tomaten im Gewächshaus: Es werden grundsätzlich Nützlinge eingesetzt, Insektizide nur in Ausnahmefällen und in Absprache/Empfehlung mit regionaler Anbauberatung"@de,
-        "Tomates sous serre / tunnel: En principe, les auxiliaires sont utilisés, l’application d’insecticides est exceptionnelle et en concertation/recommandation avec la vulgarisation régionale."@fr,
-        "Tomates sous serre / tunnel: En principe, les auxiliaires sont utilisés, l’application d’insecticides est exceptionnelle et en concertation/recommandation avec la vulgarisation régionale."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "398"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "249462B5E5F26FD04BEA2B84BF7B06B4"
-    ] ;
-    schema:position 48 ;
-    schema:isPartOf checklist:cec56618-692c-5376-8b18-29139b2fe2b1 ;
-    eCH-0264:checks condition:d7c44cc7-bcbf-533a-981b-961b117c8bda .
-
 inspectionpoint:7a3017dd-35e3-5556-bc00-30ebbfad5a6a a eCH-0264:InspectionPoint ;
     schema:name "Es werden keine Insektizide und Fungizide eingesetzt"@de,
         "Aucun insecticide ni fongicide n’est utilisé."@fr,
         "Aucun insecticide ni fongicide n’est utilisé."@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "399"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "3F47AABFC8CC781EEFDCF8275F0BFC0B" ;
+        schema:name "399"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "3F47AABFC8CC781EEFDCF8275F0BFC0B"
+        schema:value "241BB7B6ECCA227EF7BF6FA5FF3A367B" ;
+        schema:name "403"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "322AE74D4D6041F58A7EEDD5EEED8CCB" ;
+        schema:name "400"
     ] ;
     schema:position 49 ;
-    schema:isPartOf checklist:cec56618-692c-5376-8b18-29139b2fe2b1 ;
-    eCH-0264:checks condition:747d0673-586d-5900-ac40-de79f430e7dc ,
-        condition:dc991da5-698f-5ce6-aae1-ccebfaf8aba9 .
-
-inspectionpoint:712b068c-77e0-5fe7-844d-1de6e16c4b43 a eCH-0264:InspectionPoint ;
-    schema:name "Es werden keine Insektizide und Fungizide eingesetzt"@de,
-        "Aucun insecticide ni fongicide n’est utilisé."@fr,
-        "Aucun insecticide ni fongicide n’est utilisé."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "400"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "322AE74D4D6041F58A7EEDD5EEED8CCB"
-    ] ;
-    schema:position 50 ;
     schema:isPartOf checklist:cec56618-692c-5376-8b18-29139b2fe2b1 ;
     eCH-0264:checks condition:747d0673-586d-5900-ac40-de79f430e7dc ,
         condition:dc991da5-698f-5ce6-aae1-ccebfaf8aba9 .
@@ -7763,24 +7152,6 @@ inspectionpoint:b764746b-ef2f-531e-b18c-04ead0e6d5c0 a eCH-0264:InspectionPoint 
     schema:position 52 ;
     schema:isPartOf checklist:cec56618-692c-5376-8b18-29139b2fe2b1 ;
     eCH-0264:checks condition:06656c2f-2888-5b7f-b235-935f7e644753 .
-
-inspectionpoint:8d53428d-59d1-5fb6-9517-d65071b8242e a eCH-0264:InspectionPoint ;
-    schema:name "Es werden keine Insektizide und Fungizide eingesetzt"@de,
-        "Aucun insecticide ni fongicide n’est utilisé."@fr,
-        "Aucun insecticide ni fongicide n’est utilisé."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "403"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "241BB7B6ECCA227EF7BF6FA5FF3A367B"
-    ] ;
-    schema:position 53 ;
-    schema:isPartOf checklist:cec56618-692c-5376-8b18-29139b2fe2b1 ;
-    eCH-0264:checks condition:747d0673-586d-5900-ac40-de79f430e7dc ,
-        condition:dc991da5-698f-5ce6-aae1-ccebfaf8aba9 .
 
 inspectionpoint:b041e158-2fc7-575c-85e5-18d82c12acec a eCH-0264:InspectionPoint ;
     schema:name "Zwischen Bohnen (inkl. Soja, Ackerbohnen, Sonnenblumen und Raps)werden mindestens 2 Jahre Anbaupause eingehalten. Als Vorkultur wurde kein Frühlingsspinat angebaut"@de,
@@ -8354,31 +7725,30 @@ checklist:f192e8b3-13dd-50ae-be73-a91a7c0d4450 a eCH-0264:Checklist ;
         "Biodiversità"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "11"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "4BCA0EEE00B1B2961EED9810ADE443D9" ;
+        schema:name "11"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "4BCA0EEE00B1B2961EED9810ADE443D9"
+        schema:value "1D1B240F7CC595C7FDCD01D1CC5BA7A6" ;
+        schema:name "15"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "6920FA0CD8E07E8A5437ADC1D54B4D31" ;
+        schema:name "14"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "B7B4ABDEF73A6FB0F92598649DE962F6" ;
+        schema:name "12"
     ] ;
     schema:position 1 ;
     schema:isPartOf checklist:286ee079-1cee-591b-98a7-5ef8893ec9a9 .
-
-checklist:7ed1c85a-1f78-5f74-9f49-e655ecff617e a eCH-0264:Checklist ;
-    schema:name "Nutzungsparzellen"@de,
-        "Nombre de parcelles (par type de production)"@fr,
-        "Uso delle parcelle"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "12"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "B7B4ABDEF73A6FB0F92598649DE962F6"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:f192e8b3-13dd-50ae-be73-a91a7c0d4450 .
 
 inspectionpoint:d1c5ba6d-06d6-5d06-9065-2f9af8ac0708 a eCH-0264:InspectionPoint ;
     schema:name "Nutzungsparzellen (ohne Biodiversitätsförderflächen)"@de,
@@ -8394,204 +7764,81 @@ inspectionpoint:d1c5ba6d-06d6-5d06-9065-2f9af8ac0708 a eCH-0264:InspectionPoint 
         schema:value "8E604E222AA76394A194B8B4BFC472C0"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:7ed1c85a-1f78-5f74-9f49-e655ecff617e ;
+    schema:isPartOf checklist:f192e8b3-13dd-50ae-be73-a91a7c0d4450 ;
     eCH-0264:checks condition:32d17bcd-8868-5312-8c7d-22a6ead1b54b ,
         condition:bc84e87b-4e9d-52c3-8344-d6129a3e2aa7 .
 
-checklist:6784361d-22f6-5ed7-9b53-9409aac99e60 a eCH-0264:Checklist ;
-    schema:name "Nutzungstypen"@de,
-        "Types de production (utilisation)"@fr,
-        "Tipo di produzione"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "14"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "6920FA0CD8E07E8A5437ADC1D54B4D31"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:f192e8b3-13dd-50ae-be73-a91a7c0d4450 .
-
-checklist:46779805-5b29-5a8c-9a38-cfd652b57b30 a eCH-0264:Checklist ;
-    schema:name "Welche Nutzungstypen nehmen mind. 8% der LN auf dem Betrieb ein?"@de,
-        "Quel type de production représente au min. 8% de la SAU de l’exploitation?"@fr,
-        "Tipo di prouzione > 8% della SAU"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "15"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "1D1B240F7CC595C7FDCD01D1CC5BA7A6"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:f192e8b3-13dd-50ae-be73-a91a7c0d4450 .
-
 inspectionpoint:967ae8c7-1941-53b8-bcf6-f13b6e4632ce a eCH-0264:InspectionPoint ;
-    schema:name "Ackerkulturen"@de,
-        "Grandes cultures"@fr,
-        "coltura di terre aperte"@it ;
+    schema:name "Biodiversitätsmassnahmen nach Kulturen"@de,
+        "Mesures de biodiversité par culture"@fr,
+        "Misure per la biodiversità per coltura"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "16"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "973AF7B8CD637C0348BDB53190778A17" ;
+        schema:name "16"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "973AF7B8CD637C0348BDB53190778A17"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:46779805-5b29-5a8c-9a38-cfd652b57b30 ;
-    eCH-0264:checks condition:5d808f30-ed24-56d5-9b70-a18290ecb6b3 ,
-        condition:bc84e87b-4e9d-52c3-8344-d6129a3e2aa7 .
-
-inspectionpoint:37d390ff-84c1-5e70-b835-aab235691410 a eCH-0264:InspectionPoint ;
-    schema:name "Mähwiesen"@de,
-        "Prés de fauches"@fr,
-        "prati da sfalcio"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "17"
-    ], [
+        schema:value "22EFC244D7960FF43B26C975D2678AE1" ;
+        schema:name "22"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "3EF192C44D3C5356AD9D70B2D0568231"
+        schema:value "2ACC7A1A30B66259D05B150C95E13EE9" ;
+        schema:name "23"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "3EF192C44D3C5356AD9D70B2D0568231" ;
+        schema:name "17"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "58AF1BA89B153441DE73539A9B764FEB" ;
+        schema:name "18"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "92C2AFA6B8E289114513236779EE7396" ;
+        schema:name "21"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "E232A86838336DFBAC1A566AD1921823" ;
+        schema:name "24"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:46779805-5b29-5a8c-9a38-cfd652b57b30 ;
-    eCH-0264:checks condition:5d808f30-ed24-56d5-9b70-a18290ecb6b3 ,
-        condition:bc84e87b-4e9d-52c3-8344-d6129a3e2aa7 .
-
-inspectionpoint:c77796cc-3e47-550b-be10-d072d0c655c1 a eCH-0264:InspectionPoint ;
-    schema:name "Weiden"@de,
-        "Pâturages"@fr,
-        "pascoli"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "18"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "58AF1BA89B153441DE73539A9B764FEB"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:46779805-5b29-5a8c-9a38-cfd652b57b30 ;
+    schema:isPartOf checklist:f192e8b3-13dd-50ae-be73-a91a7c0d4450 ;
     eCH-0264:checks condition:5d808f30-ed24-56d5-9b70-a18290ecb6b3 ,
         condition:bc84e87b-4e9d-52c3-8344-d6129a3e2aa7 .
 
 inspectionpoint:c8a5d3c7-0e6e-5fd0-ad9a-36e837fc14c4 a eCH-0264:InspectionPoint ;
-    schema:name "Obstbau"@de,
-        "Vergers"@fr,
-        "frutteti"@it ;
+    schema:name "Obstbau / Hochstamm-Obstbau"@de,
+        "Vergers / Vergers à haute-tige"@fr,
+        "frutteti / frutteti ad alto fusto"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "19"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "E44E99DC67F94E8EA9A43AD08AD87B2C" ;
+        schema:name "19"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "E44E99DC67F94E8EA9A43AD08AD87B2C"
-    ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:46779805-5b29-5a8c-9a38-cfd652b57b30 ;
-    eCH-0264:checks condition:5d808f30-ed24-56d5-9b70-a18290ecb6b3 ,
-        condition:4dc227f1-de29-5aba-a56d-ad218fdf150c ,
-        condition:bc84e87b-4e9d-52c3-8344-d6129a3e2aa7 .
-
-inspectionpoint:e5d49bcf-9856-57c2-924d-e5b11c0d3bab a eCH-0264:InspectionPoint ;
-    schema:name "Hochstamm-Obstbau"@de,
-        "Vergers à haute-tige"@fr,
-        "frutteti ad alto fusto"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "20"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "841F8F94B63C4BC331406B2ABBFA2200"
+        schema:value "841F8F94B63C4BC331406B2ABBFA2200" ;
+        schema:name "20"
     ] ;
     schema:position 5 ;
-    schema:isPartOf checklist:46779805-5b29-5a8c-9a38-cfd652b57b30 ;
+    schema:isPartOf checklist:f192e8b3-13dd-50ae-be73-a91a7c0d4450 ;
     eCH-0264:checks condition:5d808f30-ed24-56d5-9b70-a18290ecb6b3 ,
         condition:4dc227f1-de29-5aba-a56d-ad218fdf150c ,
-        condition:bc84e87b-4e9d-52c3-8344-d6129a3e2aa7 .
-
-inspectionpoint:495ed68b-366f-5754-9c5d-3ee38da70532 a eCH-0264:InspectionPoint ;
-    schema:name "Rebbau"@de,
-        "Vignoble"@fr,
-        "vigneto"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "21"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "92C2AFA6B8E289114513236779EE7396"
-    ] ;
-    schema:position 6 ;
-    schema:isPartOf checklist:46779805-5b29-5a8c-9a38-cfd652b57b30 ;
-    eCH-0264:checks condition:5d808f30-ed24-56d5-9b70-a18290ecb6b3 ,
-        condition:bc84e87b-4e9d-52c3-8344-d6129a3e2aa7 .
-
-inspectionpoint:363efe76-f054-50b2-b631-ac4e1045356c a eCH-0264:InspectionPoint ;
-    schema:name "Gemüsebau"@de,
-        "Cultures maraîchères"@fr,
-        "orticoltura"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "22"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "22EFC244D7960FF43B26C975D2678AE1"
-    ] ;
-    schema:position 7 ;
-    schema:isPartOf checklist:46779805-5b29-5a8c-9a38-cfd652b57b30 ;
-    eCH-0264:checks condition:5d808f30-ed24-56d5-9b70-a18290ecb6b3 ,
-        condition:bc84e87b-4e9d-52c3-8344-d6129a3e2aa7 .
-
-inspectionpoint:bc3f5c79-55bd-5b24-86bf-0a4860b04df2 a eCH-0264:InspectionPoint ;
-    schema:name "Streueflächen"@de,
-        "Surfaces à litière"@fr,
-        "superficie da strame"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "23"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "2ACC7A1A30B66259D05B150C95E13EE9"
-    ] ;
-    schema:position 8 ;
-    schema:isPartOf checklist:46779805-5b29-5a8c-9a38-cfd652b57b30 ;
-    eCH-0264:checks condition:5d808f30-ed24-56d5-9b70-a18290ecb6b3 ,
-        condition:bc84e87b-4e9d-52c3-8344-d6129a3e2aa7 .
-
-inspectionpoint:786d1362-2ba0-5236-a072-74b4c78ac2b5 a eCH-0264:InspectionPoint ;
-    schema:name "Andere Spezialkulturen"@de,
-        "Autres cultures spéciales"@fr,
-        "altra coltura"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "24"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "E232A86838336DFBAC1A566AD1921823"
-    ] ;
-    schema:position 9 ;
-    schema:isPartOf checklist:46779805-5b29-5a8c-9a38-cfd652b57b30 ;
-    eCH-0264:checks condition:5d808f30-ed24-56d5-9b70-a18290ecb6b3 ,
         condition:bc84e87b-4e9d-52c3-8344-d6129a3e2aa7 .
 
 checklist:569b8cc2-7c1d-5a00-9734-6449859b3d8e a eCH-0264:Checklist ;
@@ -9437,98 +8684,56 @@ checklist:223dd9bf-c1bb-5aee-aaaa-372cb6374279 a eCH-0264:Checklist ;
         "Biodiversità - Superficie di compensazione ecologica II"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "72"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "05054061E0192569FBDECF44CC7CB213" ;
+        schema:name "72"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "05054061E0192569FBDECF44CC7CB213"
+        schema:value "C68BA050E508E1DD660E1ED2C2F0DD6E" ;
+        schema:name "77"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "E23435A4B4B4A17A34D695F1ADB1EE2C" ;
+        schema:name "81"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "F8EC483E75088A979B3372CABC3F2DA7" ;
+        schema:name "73"
     ] ;
     schema:position 3 ;
     schema:isPartOf checklist:286ee079-1cee-591b-98a7-5ef8893ec9a9 .
 
-checklist:842b2a82-2be9-50e3-9323-a374ebe1d059 a eCH-0264:Checklist ;
-    schema:name "Zonen der BFF"@de,
-        "Zones des SPB"@fr,
-        "Zone delle SPB"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "73"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "F8EC483E75088A979B3372CABC3F2DA7"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:223dd9bf-c1bb-5aee-aaaa-372cb6374279 .
-
 inspectionpoint:0e03223f-3b20-51d7-afa0-fa36e745e905 a eCH-0264:InspectionPoint ;
-    schema:name "ha BFF in der Tal- und Hügelzone (Talgebiet)"@de,
-        "ha SPB en zone de plaine / des collines"@fr,
-        "ha SCE in zona di pianura e collinare"@it ;
+    schema:name "Hektaren BFF nach Zone"@de,
+        "Hectares de SPB par zone"@fr,
+        "Ettari di SPB per zona"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "74"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "0660D34E617900D0C51BFC4C2E63A40C" ;
+        schema:name "74"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "0660D34E617900D0C51BFC4C2E63A40C"
+        schema:value "2BFE4477CC5AB4AF9AF11636D81DFE5B" ;
+        schema:name "76"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "D094F08A6C0564B0C126D664BD506A94" ;
+        schema:name "75"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:842b2a82-2be9-50e3-9323-a374ebe1d059 ;
+    schema:isPartOf checklist:223dd9bf-c1bb-5aee-aaaa-372cb6374279 ;
     eCH-0264:checks condition:bc84e87b-4e9d-52c3-8344-d6129a3e2aa7 .
-
-inspectionpoint:68d77495-a230-5b4c-9d15-f88e6d54778b a eCH-0264:InspectionPoint ;
-    schema:name "ha BFF in der Bergzone I und II"@de,
-        "ha SPB en zone de montagne I-II"@fr,
-        "ha SCE in zona di montanga I-II"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "75"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "D094F08A6C0564B0C126D664BD506A94"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:842b2a82-2be9-50e3-9323-a374ebe1d059 ;
-    eCH-0264:checks condition:bc84e87b-4e9d-52c3-8344-d6129a3e2aa7 .
-
-inspectionpoint:9591c09d-1a30-51ff-b370-a76908649f75 a eCH-0264:InspectionPoint ;
-    schema:name "ha BFF in der Bergzone III und IV"@de,
-        "ha SPB en zone de montagne III-IV"@fr,
-        "ha SCE in zona di montagna III-IV"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "76"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "2BFE4477CC5AB4AF9AF11636D81DFE5B"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:842b2a82-2be9-50e3-9323-a374ebe1d059 ;
-    eCH-0264:checks condition:bc84e87b-4e9d-52c3-8344-d6129a3e2aa7 .
-
-checklist:9eb920b9-925f-5cba-80c4-3b79bcac89d1 a eCH-0264:Checklist ;
-    schema:name "Grossflächige BFF mit Qualität"@de,
-        "Nombre de surfaces de SPB de grande taille avec qualité"@fr,
-        "SCE di grandi dimensioni e di qualità"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "77"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "C68BA050E508E1DD660E1ED2C2F0DD6E"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:223dd9bf-c1bb-5aee-aaaa-372cb6374279 .
 
 inspectionpoint:e85e7c71-8516-5759-8d3c-7225b3748b12 a eCH-0264:InspectionPoint ;
     schema:name "Anzahl Flächen > 25 a der Typen Bunt-, Rotationsbrache, Saum, Ackerschonstreifen oder Nützlingsstreifen"@de,
@@ -9543,8 +8748,8 @@ inspectionpoint:e85e7c71-8516-5759-8d3c-7225b3748b12 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "794B7D132983C817DE2CBE6C0F9293D5"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:9eb920b9-925f-5cba-80c4-3b79bcac89d1 ;
+    schema:position 4 ;
+    schema:isPartOf checklist:223dd9bf-c1bb-5aee-aaaa-372cb6374279 ;
     eCH-0264:checks condition:1639a6c5-39ff-5879-b26e-0993a3f93eab .
 
 inspectionpoint:e0ec1114-c98e-5012-8007-bdcd012ff361 a eCH-0264:InspectionPoint ;
@@ -9553,101 +8758,45 @@ inspectionpoint:e0ec1114-c98e-5012-8007-bdcd012ff361 a eCH-0264:InspectionPoint 
         "Numero di SCE die almeno 25 are su prati"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "79"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "1D8DD820910CB8EB6D0B50ACDEC83237" ;
+        schema:name "79"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "1D8DD820910CB8EB6D0B50ACDEC83237"
+        schema:value "5B9F8E762CB6BC419B97FFEA2EE90FE8" ;
+        schema:name "80"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:9eb920b9-925f-5cba-80c4-3b79bcac89d1 ;
+    schema:position 5 ;
+    schema:isPartOf checklist:223dd9bf-c1bb-5aee-aaaa-372cb6374279 ;
     eCH-0264:checks condition:1639a6c5-39ff-5879-b26e-0993a3f93eab ,
         condition:8dd0846c-fb3b-52a1-8853-2a1b62a9c713 .
-
-inspectionpoint:79550a76-eb83-5c5b-ab75-b60191ef28c5 a eCH-0264:InspectionPoint ;
-    schema:name "Anzahl Flächen > 25 a mit Projektqualität und/oder Qualität II der Typen extensiv / wenig int. Wiesen / Weiden, Hecken oder Streueflächen"@de,
-        "Nombre d’unités de surfaces de > 25a qui remplissent les critères de qualité II ou le projet de qualité des types prairies/pâturages extensifs/peu intensif, haies ou surfaces à litière"@fr,
-        "Numero die SCE di almeno 25 are su prati"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "80"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "5B9F8E762CB6BC419B97FFEA2EE90FE8"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:9eb920b9-925f-5cba-80c4-3b79bcac89d1 ;
-    eCH-0264:checks condition:1639a6c5-39ff-5879-b26e-0993a3f93eab ,
-        condition:8dd0846c-fb3b-52a1-8853-2a1b62a9c713 .
-
-checklist:76a8e6cf-d60a-525f-9df2-c59380917d24 a eCH-0264:Checklist ;
-    schema:name "Räumliche Verteilung der BFF"@de,
-        "Répartition spatiale des SPB"@fr,
-        "Ripartiione spaziale delle SPB"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "81"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "E23435A4B4B4A17A34D695F1ADB1EE2C"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:223dd9bf-c1bb-5aee-aaaa-372cb6374279 .
 
 inspectionpoint:dc823e4e-3c14-5258-86db-6c889dda3ebf a eCH-0264:InspectionPoint ;
-    schema:name "Anzahl BFF >10 a der Typen Bunt-, Rotationsbrache, Saum, Ackerschonstreifen, Nützlingsstreifen"@de,
-        "Nombre de surface de SPB de plus de 10 ares des types jachères florales ou tournantes, ourlet sur terres assolées, bandes semées pour organismes utiles ou bande culturale extensive"@fr,
-        "Numero di SCE di almeno 10 are su terre da rotazione"@it ;
+    schema:name "Anzahl BFF über 10 Aren nach Typ"@de,
+        "Nombre de SPB de plus de 10 ares par type"@fr,
+        "Numero di SPB di oltre 10 are per tipo"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "82"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "C312AF9D6CD945CC28FE5EBF3C5B26DF" ;
+        schema:name "82"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "C312AF9D6CD945CC28FE5EBF3C5B26DF"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:76a8e6cf-d60a-525f-9df2-c59380917d24 ;
-    eCH-0264:checks condition:59b30e05-15df-5a6e-bdb3-37efb1fedbc5 .
-
-inspectionpoint:09da935c-16a7-573c-a718-bf5f6e39b224 a eCH-0264:InspectionPoint ;
-    schema:name "Anzahl BFF >10 a der Typen extensiv / wenig int. Wiesen / Weiden, Hecken, Streueflächen oder Uferwiesen"@de,
-        "Nombre des surfaces de SPB de plus de 10 ares des types prairies/pâturages extensifs/peu intensif, haies, surface à litière, prairies riveraines"@fr,
-        "Numero die SCE die almeno 10 are sui prati"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "83"
-    ], [
+        schema:value "7432A2321673AAE112F26E92E4B0C16F" ;
+        schema:name "84"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "7BDE4015FEB0054B947B2445DEA520D4"
+        schema:value "7BDE4015FEB0054B947B2445DEA520D4" ;
+        schema:name "83"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:76a8e6cf-d60a-525f-9df2-c59380917d24 ;
-    eCH-0264:checks condition:59b30e05-15df-5a6e-bdb3-37efb1fedbc5 .
-
-inspectionpoint:940444a6-1f47-54a8-8e04-8e13c41eaed0 a eCH-0264:InspectionPoint ;
-    schema:name "Anzahl BFF >10 a der Typen extensiv / wenig int. Wiesen / Weiden, Hecken, Streueflächen oder Uferwiesen"@de,
-        "Nombre des surfaces de SPB de plus de 10 ares des types prairies/pâturages extensifs/peu intensif, haies, surface à litière, prairies riveraines"@fr,
-        "Numero di SCE di almeno 10 are"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "84"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "7432A2321673AAE112F26E92E4B0C16F"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:76a8e6cf-d60a-525f-9df2-c59380917d24 ;
+    schema:position 7 ;
+    schema:isPartOf checklist:223dd9bf-c1bb-5aee-aaaa-372cb6374279 ;
     eCH-0264:checks condition:59b30e05-15df-5a6e-bdb3-37efb1fedbc5 .
 
 inspectionpoint:596625c8-db9c-50fb-8a8f-4d315327c926 a eCH-0264:InspectionPoint ;
@@ -9662,8 +8811,8 @@ inspectionpoint:596625c8-db9c-50fb-8a8f-4d315327c926 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "101351B3CD299859A1FFAA4ECE79CEA9"
     ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:76a8e6cf-d60a-525f-9df2-c59380917d24 ;
+    schema:position 10 ;
+    schema:isPartOf checklist:223dd9bf-c1bb-5aee-aaaa-372cb6374279 ;
     eCH-0264:checks condition:aff19eab-56aa-5080-8827-902903f72d9b .
 
 checklist:efe70e12-44b8-53bd-8bf0-7e2850f8f686 a eCH-0264:Checklist ;
@@ -9851,31 +9000,24 @@ checklist:2ebd2c32-e1b6-5a1a-98d4-878f604a3ba3 a eCH-0264:Checklist ;
         "Misure adottate nei prati"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "96"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "6C0D2190742148A891A0DD398EBD0FD2" ;
+        schema:name "96"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "6C0D2190742148A891A0DD398EBD0FD2"
+        schema:value "477B7B8D5315F67B53AA0331F8C423DF" ;
+        schema:name "102"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "EB7E7A553809AD106314DB9D554C231A" ;
+        schema:name "97"
     ] ;
     schema:position 5 ;
     schema:isPartOf checklist:286ee079-1cee-591b-98a7-5ef8893ec9a9 .
-
-checklist:69de19de-396a-51ac-8023-281131f2f6da a eCH-0264:Checklist ;
-    schema:name "Massnahmen im extensiv genutzten Grünland (ext. Weide, ext. Wiese, wenig int. Wiese, Streuefläche)"@de,
-        "Mesures dans les prairies SCE/SPB (prairie ext., peu int., pâturage, surface à litière)"@fr,
-        "Misure adottate nei prati estensivi (prati e pascoli estensivi, prati poco intensivi)"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "97"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "EB7E7A553809AD106314DB9D554C231A"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:2ebd2c32-e1b6-5a1a-98d4-878f604a3ba3 .
 
 inspectionpoint:daaf60b4-3b91-577e-b3f5-225160930a4e a eCH-0264:InspectionPoint ;
     schema:name "ha Einsatz Balkenmäher"@de,
@@ -9883,15 +9025,18 @@ inspectionpoint:daaf60b4-3b91-577e-b3f5-225160930a4e a eCH-0264:InspectionPoint 
         "ha uso di una barra falciante"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "98"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "E600E596DA59B7A9824FB1DA49D68A2F" ;
+        schema:name "98"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "E600E596DA59B7A9824FB1DA49D68A2F"
+        schema:value "2B886A9A71D186D85A9E911725C551C9" ;
+        schema:name "104"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:69de19de-396a-51ac-8023-281131f2f6da ;
+    schema:isPartOf checklist:2ebd2c32-e1b6-5a1a-98d4-878f604a3ba3 ;
     eCH-0264:checks condition:69f29de5-3a6c-53d8-9ee5-87d03c76a4ae .
 
 inspectionpoint:485c5329-9f59-5e25-b1c5-ddd9901a1467 a eCH-0264:InspectionPoint ;
@@ -9900,15 +9045,18 @@ inspectionpoint:485c5329-9f59-5e25-b1c5-ddd9901a1467 a eCH-0264:InspectionPoint 
         "ha rinuncia all’uso del condizionatore (su prati extensivi o poco intensivi), ad ogni sfalcio"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "99"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "0881A4D80B7715CCC4AD6DD345AF2B4A" ;
+        schema:name "99"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "0881A4D80B7715CCC4AD6DD345AF2B4A"
+        schema:value "9E2183AE3B7FBF33EAEF78FDC4DA0B28" ;
+        schema:name "105"
     ] ;
     schema:position 2 ;
-    schema:isPartOf checklist:69de19de-396a-51ac-8023-281131f2f6da ;
+    schema:isPartOf checklist:2ebd2c32-e1b6-5a1a-98d4-878f604a3ba3 ;
     eCH-0264:checks condition:d8523c6a-2895-50a6-a925-5ecde03e820e .
 
 inspectionpoint:a94342a3-bbe7-5464-b632-ad03e7a1a514 a eCH-0264:InspectionPoint ;
@@ -9925,7 +9073,7 @@ inspectionpoint:a94342a3-bbe7-5464-b632-ad03e7a1a514 a eCH-0264:InspectionPoint 
         schema:value "CDD5BB5953D557AC03EB5568ECEFB85F"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:69de19de-396a-51ac-8023-281131f2f6da ;
+    schema:isPartOf checklist:2ebd2c32-e1b6-5a1a-98d4-878f604a3ba3 ;
     eCH-0264:checks condition:694278cb-51f0-54fb-8446-be3057da97a2 ,
         condition:570cf98b-dca0-5936-a9b6-51116b622c67 ,
         condition:2b3e2d22-73d4-53e5-8ebc-3f46967abf09 .
@@ -9944,24 +9092,8 @@ inspectionpoint:c1b73ee5-8721-5117-abb0-faf4914b75e6 a eCH-0264:InspectionPoint 
         schema:value "388152CAA3373F09F2440BE7CC73FF85"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:69de19de-396a-51ac-8023-281131f2f6da ;
+    schema:isPartOf checklist:2ebd2c32-e1b6-5a1a-98d4-878f604a3ba3 ;
     eCH-0264:checks condition:eb1271aa-a652-516c-af2a-a90111abb006 .
-
-checklist:32d522f3-46e4-5cb4-86f7-4ed3d4ce8d93 a eCH-0264:Checklist ;
-    schema:name "Massnahmen im intensiv genutzten Grünland (Dauergrünland, Kunstwiesen)"@de,
-        "Mesures dans les prairies intensives (prairies permanentes et artificielles)"@fr,
-        "Misure adottate nei prati intensivi (prati naturali o artificiali)"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "102"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "477B7B8D5315F67B53AA0331F8C423DF"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:2ebd2c32-e1b6-5a1a-98d4-878f604a3ba3 .
 
 inspectionpoint:e85a8a29-d6e5-5c75-ac4b-677b7ab73d0d a eCH-0264:InspectionPoint ;
     schema:name "ha Verzicht auf Silage"@de,
@@ -9976,43 +9108,9 @@ inspectionpoint:e85a8a29-d6e5-5c75-ac4b-677b7ab73d0d a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "910FC923EA700203628D71F77CA50129"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:32d522f3-46e4-5cb4-86f7-4ed3d4ce8d93 ;
+    schema:position 5 ;
+    schema:isPartOf checklist:2ebd2c32-e1b6-5a1a-98d4-878f604a3ba3 ;
     eCH-0264:checks condition:2eb86552-52d2-5120-8e20-444eacf2d7a3 .
-
-inspectionpoint:043f07f0-0982-5bd0-a8ed-2fdac4b8e8b0 a eCH-0264:InspectionPoint ;
-    schema:name "ha Einsatz Balkenmäher"@de,
-        "ha utilisation d’une barre de coupe"@fr,
-        "ha uso di una barra falciante"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "104"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "2B886A9A71D186D85A9E911725C551C9"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:32d522f3-46e4-5cb4-86f7-4ed3d4ce8d93 ;
-    eCH-0264:checks condition:69f29de5-3a6c-53d8-9ee5-87d03c76a4ae .
-
-inspectionpoint:df483339-6101-5141-8dcc-75585d309234 a eCH-0264:InspectionPoint ;
-    schema:name "ha Verzicht auf Mähaufbereiter"@de,
-        "ha renoncement au conditionneur"@fr,
-        "ha rinuncia all’uso del condizionatore, ad ogni sfalcio"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "105"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "9E2183AE3B7FBF33EAEF78FDC4DA0B28"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:32d522f3-46e4-5cb4-86f7-4ed3d4ce8d93 ;
-    eCH-0264:checks condition:d8523c6a-2895-50a6-a925-5ecde03e820e .
 
 checklist:34ba58a4-5d86-574c-86c2-2c586d7f07f8 a eCH-0264:Checklist ;
     schema:name "Hof+"@de,
@@ -10077,47 +9175,48 @@ checklist:bfe56c03-2b42-5c97-ae10-d44a3bda22d4 a eCH-0264:Checklist ;
         "Misure speciale"@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "110"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "FC3C80926C53DBB5240C44326A0B3675" ;
+        schema:name "110"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "FC3C80926C53DBB5240C44326A0B3675"
+        schema:value "0D03620EBDD68D4F6CC778F7EF24284C" ;
+        schema:name "114"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "1394281160B905A7C9A229560E6B1B00" ;
+        schema:name "119"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "ADCE1D80F607A26506A7D7BDBE1BEE3D" ;
+        schema:name "121"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "C173CEE85CEE3D450C69F2B9161C1673" ;
+        schema:name "112"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "DD78CF9965DBED8927677461F2677F1A" ;
+        schema:name "111"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "DFAFD2A8B8828037E5C9F90269A1D7BF" ;
+        schema:name "116"
     ] ;
     schema:position 7 ;
     schema:isPartOf checklist:286ee079-1cee-591b-98a7-5ef8893ec9a9 .
-
-checklist:0a0365c7-4ce2-57d0-ba34-f0691cc098ee a eCH-0264:Checklist ;
-    schema:name "Ackerbau in BZ I-III"@de,
-        "Grandes cultures en ZM I-III"@fr,
-        "colture ampicole in zona di montagna I-III"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "111"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "DD78CF9965DBED8927677461F2677F1A"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:bfe56c03-2b42-5c97-ae10-d44a3bda22d4 .
-
-checklist:9538534d-a26e-5d1a-9d73-274445ca193e a eCH-0264:Checklist ;
-    schema:name "Wald- und Feldrand"@de,
-        "Lisière de forêt et des champs"@fr,
-        "Margini del bosco e campo strutturati"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "112"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "C173CEE85CEE3D450C69F2B9161C1673"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:bfe56c03-2b42-5c97-ae10-d44a3bda22d4 .
 
 inspectionpoint:16e9dbcd-93f8-5be9-a4ff-aac532bac6aa a eCH-0264:InspectionPoint ;
     schema:name "Waldrand aufgewertet (Länge in Meter)"@de,
@@ -10133,25 +9232,9 @@ inspectionpoint:16e9dbcd-93f8-5be9-a4ff-aac532bac6aa a eCH-0264:InspectionPoint 
         schema:value "ED92800B13DC0C01531CC01E6E36747E"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:9538534d-a26e-5d1a-9d73-274445ca193e ;
+    schema:isPartOf checklist:bfe56c03-2b42-5c97-ae10-d44a3bda22d4 ;
     eCH-0264:checks condition:6f98e466-4a16-5d27-92a4-7335a4c0c18e ,
         condition:a787e3ef-13b9-55c1-8936-59cce081f46d .
-
-checklist:318fe72f-cd91-59a2-98f7-f7d279438b6c a eCH-0264:Checklist ;
-    schema:name "Feldrand"@de,
-        "Bords des champs"@fr,
-        "margini del campo"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "114"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "0D03620EBDD68D4F6CC778F7EF24284C"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:bfe56c03-2b42-5c97-ae10-d44a3bda22d4 .
 
 inspectionpoint:b861a3a8-aecd-55dd-a182-d53c185610f3 a eCH-0264:InspectionPoint ;
     schema:name "Feldrandbewirtschaftung ohne Mulchen"@de,
@@ -10166,26 +9249,10 @@ inspectionpoint:b861a3a8-aecd-55dd-a182-d53c185610f3 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "6940CA8EF91DC989C6EFC32A8B56F4AB"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:318fe72f-cd91-59a2-98f7-f7d279438b6c ;
+    schema:position 2 ;
+    schema:isPartOf checklist:bfe56c03-2b42-5c97-ae10-d44a3bda22d4 ;
     eCH-0264:checks condition:cc28f6bb-09fb-5e66-947b-b73e82c54ac5 ,
         condition:6d9bbd64-2609-55e9-8c39-d386db9f1971 .
-
-checklist:b44623c7-3285-5b73-b295-b67544cf89ac a eCH-0264:Checklist ;
-    schema:name "Genetische Vielfalt"@de,
-        "Diversité génétique"@fr,
-        "Diversità genetica"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "116"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "DFAFD2A8B8828037E5C9F90269A1D7BF"
-    ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:bfe56c03-2b42-5c97-ae10-d44a3bda22d4 .
 
 inspectionpoint:45a9d727-0299-50c8-9cbb-97631dc764e4 a eCH-0264:InspectionPoint ;
     schema:name "Halten Sie Tierrassen gemäss Liste Pro Specie Rara?"@de,
@@ -10200,8 +9267,8 @@ inspectionpoint:45a9d727-0299-50c8-9cbb-97631dc764e4 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "E40B9BFA36AD1A19522706E4DB869846"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:b44623c7-3285-5b73-b295-b67544cf89ac ;
+    schema:position 3 ;
+    schema:isPartOf checklist:bfe56c03-2b42-5c97-ae10-d44a3bda22d4 ;
     eCH-0264:checks condition:d58d07b0-2b5a-5402-8868-bda48251d2cb .
 
 inspectionpoint:f2a66a10-7560-5424-bc5f-c24cce4652eb a eCH-0264:InspectionPoint ;
@@ -10217,25 +9284,9 @@ inspectionpoint:f2a66a10-7560-5424-bc5f-c24cce4652eb a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "938F6616D4D0F74F0C9EC4BF2310A3BD"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:b44623c7-3285-5b73-b295-b67544cf89ac ;
+    schema:position 4 ;
+    schema:isPartOf checklist:bfe56c03-2b42-5c97-ae10-d44a3bda22d4 ;
     eCH-0264:checks condition:bbf5587d-7467-5943-ae8f-3a43f83ca88c .
-
-checklist:c9167a70-44a1-526a-a7d9-49c2c0081b36 a eCH-0264:Checklist ;
-    schema:name "Bienenvölker"@de,
-        "Colonies d'abeilles"@fr,
-        "Apicoltura"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "119"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "1394281160B905A7C9A229560E6B1B00"
-    ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:bfe56c03-2b42-5c97-ae10-d44a3bda22d4 .
 
 inspectionpoint:e19f1819-caba-52cb-875f-8c227e274be4 a eCH-0264:InspectionPoint ;
     schema:name "Anzahl auf dem Hof gehaltene Bienenvölker"@de,
@@ -10250,25 +9301,9 @@ inspectionpoint:e19f1819-caba-52cb-875f-8c227e274be4 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "71E1B9DF3FFC8AFE2CEF6C1241C46BBE"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:c9167a70-44a1-526a-a7d9-49c2c0081b36 ;
+    schema:position 5 ;
+    schema:isPartOf checklist:bfe56c03-2b42-5c97-ae10-d44a3bda22d4 ;
     eCH-0264:checks condition:eede6afb-7e83-5f43-b087-10df152e55e7 .
-
-checklist:65b00115-a751-5cc8-8a35-7bb2c06f9663 a eCH-0264:Checklist ;
-    schema:name "Fördern Sie Zielarten, welche auf spezielle Lebensräume angewiesen sind?"@de,
-        "Encouragez-vous de manière spécifique la diversité d’espèce/habitat?"@fr,
-        "Misure per favorire specie minacciate o protette legate a particolari habitat?"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "121"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "ADCE1D80F607A26506A7D7BDBE1BEE3D"
-    ] ;
-    schema:position 6 ;
-    schema:isPartOf checklist:bfe56c03-2b42-5c97-ae10-d44a3bda22d4 .
 
 inspectionpoint:041b3cfc-42fc-584b-8933-e9346839e72f a eCH-0264:InspectionPoint ;
     schema:name "Fördermassnahmen inkl. Arbeits- und Flächenaufwand kurz skizzieren"@de,
@@ -10283,8 +9318,8 @@ inspectionpoint:041b3cfc-42fc-584b-8933-e9346839e72f a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "371A904DE5FBE3B225FB89AEB2B180B6"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:65b00115-a751-5cc8-8a35-7bb2c06f9663 ;
+    schema:position 6 ;
+    schema:isPartOf checklist:bfe56c03-2b42-5c97-ae10-d44a3bda22d4 ;
     eCH-0264:checks condition:93d171f6-7117-548d-b335-6fb1e229b772 .
 
 checklist:bccbc4e9-9f55-581d-abfd-b12cc3958616 a eCH-0264:Checklist ;
@@ -10302,32 +9337,20 @@ checklist:bccbc4e9-9f55-581d-abfd-b12cc3958616 a eCH-0264:Checklist ;
     schema:isPartOf checklist:286ee079-1cee-591b-98a7-5ef8893ec9a9 .
 
 inspectionpoint:ddcb97ad-c232-5cf3-9bd5-270a38a6df98 a eCH-0264:InspectionPoint ;
-    schema:name "Gemüse im Freiland (545)"@de ;
+    schema:name "Gemüse im Freiland (545) / Gemüse im geschützten Anbau ohne festes Fundament auf gewachsenem Boden (811)"@de ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "124"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "05AA1F76B7DA62D71F8E05835AA8E88E" ;
+        schema:name "124"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "05AA1F76B7DA62D71F8E05835AA8E88E"
+        schema:value "E8ECA78C869351146C9849BCBE53A758" ;
+        schema:name "125"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:bccbc4e9-9f55-581d-abfd-b12cc3958616 ;
-    eCH-0264:checks condition:bc84e87b-4e9d-52c3-8344-d6129a3e2aa7 .
-
-inspectionpoint:d83ea365-d417-5b70-b12b-d927855c401c a eCH-0264:InspectionPoint ;
-    schema:name "Gemüse im geschützten Anbau ohne festes Fundament auf gewachsenem Boden (811)"@de ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "125"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "E8ECA78C869351146C9849BCBE53A758"
-    ] ;
-    schema:position 2 ;
     schema:isPartOf checklist:bccbc4e9-9f55-581d-abfd-b12cc3958616 ;
     eCH-0264:checks condition:bc84e87b-4e9d-52c3-8344-d6129a3e2aa7 .
 

@@ -1563,7 +1563,7 @@ inspectionpoint:a7246561-6ccb-58fc-95d5-2a85e6d11f66 a eCH-0264:InspectionPoint 
         condition:a6223500-7005-561a-b144-0df2782384ce .
 
 inspectionpoint:20357943-49ac-5745-b7ef-ade19d447b72 a eCH-0264:InspectionPoint ;
-    schema:name "Gesundheitszustand und Pflege der Tiere in Ordnung"@de,
+    schema:name "Gesundheitszustand und Pflege der Tiere in Ordnung, sind in Ordnung."@de,
         "L'état de santé et les soins des animaux sont en ordre."@fr,
         "Lo stato di salute e la cura degli animali sono in regola."@it ;
     schema:description "Erfüllt wenn: - Die Tiere sind sauber (nicht verschmutzt) und gesund. - Kranke und verletzte Tiere werden korrekt untergebracht, behandelt und betreut. - Der Nährzustand der Tiere ist ausreichend. - Die Klauen- / Hufpflege wird regelmässig und fachgerecht durchgeführt. Tierhalterinnen / Tierhalter müssen Tiere ordnungsgemäss pflegen und Vorkehrungen treffen, um sie gesund zu erhalten. Die Tiere müssen gepflegt sein."@de,
@@ -1574,6 +1574,60 @@ inspectionpoint:20357943-49ac-5745-b7ef-ade19d447b72 a eCH-0264:InspectionPoint 
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB0DA1D05E0532D0E870A0EAF" ;
         schema:name "02.1_v4opt, 18, 01"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEB0DE1D05E0532D0E870A0EAF" ;
+        schema:name "02.1_v4opt, 19, 01"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEB0E11D05E0532D0E870A0EAF" ;
+        schema:name "02.1_v4opt, 20, 01"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEB0E51D05E0532D0E870A0EAF" ;
+        schema:name "02.1_v4opt, 30, 01"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEB0E71D05E0532D0E870A0EAF" ;
+        schema:name "02.1_v4opt, 40, 01"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEB0EB1D05E0532D0E870A0EAF" ;
+        schema:name "02.1_v4opt, 50, 01"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEB0EE1D05E0532D0E870A0EAF" ;
+        schema:name "02.1_v4opt, 60, 01"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEB0F11D05E0532D0E870A0EAF" ;
+        schema:name "02.1_v4opt, 70, 01"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEB0F31D05E0532D0E870A0EAF" ;
+        schema:name "02.1_v4opt, 81, 01"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEB0F61D05E0532D0E870A0EAF" ;
+        schema:name "02.1_v4opt, 85, 01"
     ] ;
     schema:position 2 ;
     schema:isPartOf checklist:e5e1661c-3cfc-5753-a3c1-1a096362a35a ;
@@ -1693,74 +1747,6 @@ inspectionpoint:cc3ddf6f-5bf0-5e42-bb07-db0785d50434 a eCH-0264:InspectionPoint 
     schema:position 4 ;
     schema:isPartOf checklist:e5e1661c-3cfc-5753-a3c1-1a096362a35a ;
     eCH-0264:checks condition:7f67836b-3cdf-5dd6-b409-dabbdf817b03 .
-
-inspectionpoint:35228454-89c8-5fa8-91f9-9fb441142bd1 a eCH-0264:InspectionPoint ;
-    schema:name "Gesundheitszustand und Pflege der Tiere sind in Ordnung."@de,
-        "L'état de santé et les soins des animaux sont en ordre."@fr,
-        "Lo stato di salute e la cura degli animali sono in regola."@it ;
-    schema:description "Erfüllt wenn: - Die Tiere sind sauber (nicht verschmutzt) und gesund. - Kranke und verletzte Tiere werden korrekt untergebracht, behandelt und betreut. - Der Nährzustand der Tiere ist ausreichend. - Die Klauen- / Hufpflege wird regelmässig und fachgerecht durchgeführt. Tierhalterinnen / Tierhalter müssen Tiere ordnungsgemäss pflegen und Vorkehrungen treffen, um sie gesund zu erhalten. Die Tiere müssen gepflegt sein."@de,
-        "Remplie si: - Les animaux sont propres (pas souillés) et en bonne santé. - Les animaux malades et blessés sont hébergés, traités et soignés correctement. - L'état d'embonpoint des animaux est suffisant. - Les soins aux onglons / aux sabots sont effectués de manière régulière et dans les règles de l'art. Les détenteurs d'animaux doivent soigner et nourrir convenablement les animaux et prendre les mesures qui s'imposent pour les maintenir en bonne santé. Les animaux doivent être soignés."@fr,
-        "Soddisfatto se: - Gli animali sono puliti (non sporchi) e sani. - Gli animali malati o feriti sono sistemati, trattati e curati in modo corretto. - Lo stato nutrizionale degli animali è sufficiente. - La cura degli unghioni e degli zoccoli viene effettuata regolarmente e a regola d'arte. I detentori di animali devono prendersi cura correttamente degli animali e adottare i provvedimenti necessari a mantenerli in buona salute. Gli animali devono essere curati."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB0DE1D05E0532D0E870A0EAF" ;
-        schema:name "02.1_v4opt, 19, 01"
-    ],
-    [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB0E11D05E0532D0E870A0EAF" ;
-        schema:name "02.1_v4opt, 20, 01"
-    ],
-    [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB0E51D05E0532D0E870A0EAF" ;
-        schema:name "02.1_v4opt, 30, 01"
-    ],
-    [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB0E71D05E0532D0E870A0EAF" ;
-        schema:name "02.1_v4opt, 40, 01"
-    ],
-    [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB0EB1D05E0532D0E870A0EAF" ;
-        schema:name "02.1_v4opt, 50, 01"
-    ],
-    [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB0EE1D05E0532D0E870A0EAF" ;
-        schema:name "02.1_v4opt, 60, 01"
-    ],
-    [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB0F11D05E0532D0E870A0EAF" ;
-        schema:name "02.1_v4opt, 70, 01"
-    ],
-    [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB0F31D05E0532D0E870A0EAF" ;
-        schema:name "02.1_v4opt, 81, 01"
-    ],
-    [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB0F61D05E0532D0E870A0EAF" ;
-        schema:name "02.1_v4opt, 85, 01"
-    ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:e5e1661c-3cfc-5753-a3c1-1a096362a35a ;
-    eCH-0264:checks condition:7f67836b-3cdf-5dd6-b409-dabbdf817b03 ,
-        condition:1ee79cfd-8677-5f23-8855-9c0e1ca45b9d ,
-        condition:a3c49ddb-7acf-5813-b196-da35f2fafd20 ,
-        condition:f14b2709-c4c9-5e8d-b6af-1b6458eacc09 .
 
 inspectionpoint:5dacb576-9070-5a8c-9f0a-3a11e0987e1c a eCH-0264:InspectionPoint ;
     schema:name "Weitere Aspekte Tierverkehr"@de,
@@ -2188,37 +2174,43 @@ inspectionpoint:0b56bdb2-9d8e-5cfe-a8ce-0448401d9f61 a eCH-0264:InspectionPoint 
         checklist:717a1116-7364-595e-bd6f-8d3544d82b02 .
 
 inspectionpoint:e97cd79f-b4e6-57c8-a8ac-074a043d5789 a eCH-0264:InspectionPoint ;
-    schema:name "Betrieb Angelteich: Nötige Massnahmen gegen Einschleppung und Ausbreitung von Krankheitserregern getroffen"@de,
-        "Lors de l'exploitation d'un étang de pêche à la ligne, les mesures nécessaires sont prises pour empêcher l'introduction et la propagation d'agents pathogènes"@fr,
-        "Nella gestione di una peschiera vengono adottate le misure necessarie a impedire l'introduzione e la propagazione di agenti patogeni"@it ;
-    schema:description "Erfüllt wenn Den Angelgästen wird die Ausrüstung zur Verfügung gestellt oder es wird nur desinfizierte bzw. unbedenkliche Privatausrüstung eingesetzt. Es wird verhindert, dass Angelgäste durch den Produktionsbereich laufen. a) Um das Risiko der Einschleppung/Ausbreitung von Krankheitserregern durch kontaminierte Angelausrüstung zu minimieren, sollte die Betreiberin / der Betreiber den Angelgästen die Ausrüstung zur Verfügung stellen. b) Erlaubt die verantwortliche Person den Angelgästen die Benützung privater Ausrüstung, so sollte er Möglichkeiten zur Desinfektion der Ausrüstung bereitstellen. Die fachgerechte Desinfektion der Ausrüstung vor dem Gebrauch sollte vom Betreiber überwacht werden. Besteht neben dem Angelteich zusätzlich eine Fischzuchtanlage, muss verhindert werden, dass Angler durch den Produktionsbereich laufen."@de,
-        "Remplie si L’équipement est mis à disposition des clients pêcheurs, ou si on n’utilise que des équipements privés désinfectés ou irréprochables. On empêche les clients pêcheurs de marcher dans le secteur de production. a) Pour minimiser le risque d’introduction/de propagation d’agents pathogènes par un équipement de pêche contaminé, l’exploitant devrait mettre l’équipement à disposition des clients pêcheurs. b) Si la personne responsable permet aux clients pêcheurs d’utiliser leurs équipements privés, il devrait préparer des possibilités de désinfection de l’équipement. L’exploitant devrait contrôler que l’équipement a été désinfecté dans les règles de l’art avant d’être utilisé. c) S’il y a une pisciculture à côté de l’étang de pêche à la ligne, il faut empêcher que les pêcheurs traversent la zone de production."@fr,
-        "Soddisfatto se Le attrezzature vengono messe a disposizione dei pescatori o vengono impiegate solo attrezzature private disinfettate o innocue. La zona di produzione è inaccessibile ai pescatori. a) Per ridurre al minimo il rischio di introduzione/propagazione di agenti patogeni dovuta ad attrezzature da pesca contaminate, il gestore deve mettere a disposizione dei pescatori che usufruiscono della struttura le attrezzature necessarie. b) Se la persona responsabile consente ai pescatori l’uso di attrezzature private, deve mettere a disposizione gli strumenti adatti a disinfettarle e sorvegliare affinché la disinfezione prima dell’uso venga eseguita a regola d’arte. Se oltre alla peschiera esiste anche un impianto di piscicoltura, occorre impedire che i pescatori transitino per la zona di produzione."@it ;
+    schema:name "Schutz der Anlage gegen Einschleppung von Erregern und Eindringen von Tieren"@de,
+        "Protection de l'installation contre l'introduction d'agents pathogènes et l'intrusion d'animaux"@fr,
+        "Protezione dell'impianto contro l'introduzione di agenti patogeni e l'intrusione di animali"@it ;
+    schema:description "Erfüllt wenn Den Angelgästen wird die Ausrüstung zur Verfügung gestellt oder es wird nur desinfizierte bzw. unbedenkliche Privatausrüstung eingesetzt. Es wird verhindert, dass Angelgäste durch den Produktionsbereich laufen. a) Um das Risiko der Einschleppung/Ausbreitung von Krankheitserregern durch kontaminierte Angelausrüstung zu minimieren, sollte die Betreiberin / der Betreiber den Angelgästen die Ausrüstung zur Verfügung stellen. b) Erlaubt die verantwortliche Person den Angelgästen die Benützung privater Ausrüstung, so sollte er Möglichkeiten zur Desinfektion der Ausrüstung bereitstellen. Die fachgerechte Desinfektion der Ausrüstung vor dem Gebrauch sollte vom Betreiber überwacht werden. Besteht neben dem Angelteich zusätzlich eine Fischzuchtanlage, muss verhindert werden, dass Angler durch den Produktionsbereich laufen.\n\nErfüllt wenn Der Zugang von Personen wird kontrolliert und eingeschränkt und es werden Vorkehrungen zur Verhinderung der Einschleppung/Ausbreitung von Krankheitserregern durch Personen getroffen. Der Zugang für Personen sollte eingeschränkt und kontrolliert werden. Um die Einschleppung/Ausbreitung von Krankheitserregern durch Personen zu verhindern, sollen Massnahmen getroffen werden. Mögliche Varianten a) An allen Ein- und Ausgängen befinden sich Desinfektionsbäder für die Desinfektion des Schuhwerks. b) An allen Ein- und Ausgängen befinden sich Sprühflaschen mit Desinfektionsmittel für die Desinfektion des Schuhwerks. c) An allen Eingängen bzw. Ausgängen stehen Einwegüberschuhe bzw. Abfalleimer für die gebrauchten Überschuhe bereit.\n\nErfüllt wenn Die Anlage ist sowohl gegen das Eindringen wie auch gegen das Entweichen von Wassertieren gesichert. Wasserzuflüsse in die Anlage und Wasserabflüsse in Gewässer müssen mit geeigneten Mitteln (z.B. Gittern oder Steinpackungen) gegen ein mögliches Eindringen bzw. Entweichen von Wassertieren gesichert werden.\n\nErfüllt wenn Die Anlage ist so eingefriedet, dass keine räuberischen Säugetiere eindringen können. Die Anlage sollte eingefriedet sein. Die Mauerhöhe bzw. Zaunhöhe und Maschenweite sollte(n) so gewählt sein, dass räuberische Säugetiere nicht eindringen können.\n\nErfüllt wenn Die Becken bzw. Haltungseinrichtungen sind in einer Weise mit Abdeckungen oder einer anderen Vergrämungseinrichtung gesichert, dass keine fisch- oder krebsfressenden Vögel an die Wassertiere gelangen können. Die Becken bzw. Haltungseinrichtungen sollten so abgedeckt sein (z.B. mit Netzen oder Gittern), dass fischfressende Vögel, wie z.B. Reiher, Kormorane oder Gänsesäger, nicht an die Fische gelangen können. Anstelle von Abdeckungen kann auch eine andere Vergrämungseinrichtung verwendet werden, sofern diese gleich effektiv funktioniert."@de,
+        "Remplie si L’équipement est mis à disposition des clients pêcheurs, ou si on n’utilise que des équipements privés désinfectés ou irréprochables. On empêche les clients pêcheurs de marcher dans le secteur de production. a) Pour minimiser le risque d’introduction/de propagation d’agents pathogènes par un équipement de pêche contaminé, l’exploitant devrait mettre l’équipement à disposition des clients pêcheurs. b) Si la personne responsable permet aux clients pêcheurs d’utiliser leurs équipements privés, il devrait préparer des possibilités de désinfection de l’équipement. L’exploitant devrait contrôler que l’équipement a été désinfecté dans les règles de l’art avant d’être utilisé. c) S’il y a une pisciculture à côté de l’étang de pêche à la ligne, il faut empêcher que les pêcheurs traversent la zone de production.\n\nRemplie si L'accès des personnes est contrôlé et limité et si des précautions sont prises pour empêcher l'introduction/la propagation d'agents pathogènes par les personnes. L'accès des personnes devrait être limité et contrôlé. Des mesures doivent être prises pour empêcher l'introduction/la propagation d'agents pathogènes par les personnes. Variantes possibles a) Il y a des bacs de désinfection pour la désinfection des chaussures à toutes les entrées et sorties. b) Il y a des sprays désinfectants pour désinfecter les chaussures à toutes les entrées et sorties. c) Il y a des couvre-chaussures à usage unique, resp. des poubelles pour les couvre-chaussures utilisés à toutes les entrées et sorties\n\nRemplie si L'installation est sécurisée autant contre l'introduction que contre la fuite d'animaux aquatiques. Les eaux s'écoulant vers l'installation et les eaux s'écoulant dans les plans d'eau doivent être sécurisées avec des moyens appropriés (par ex. grillages ou amas de pierres) contre une introduction ou une fuite potentielle d'animaux aquatiques.\n\nRemplie si L'installation est entourée d'une clôture empêchant l'introduction de mammifères prédateurs. L'installation devrait être clôturée. La hauteur du mur ou de la clôture et la largeur des mailles devraient être choisies de manière à ce que les mammifères prédateurs ne puissent pas entrer.\n\nRemplie si Les bassins, resp. les installations de détention sont sécurisés par un dispositif qui les recouvre ou par un autre dispositif de dissuasion, de manière à ce qu'aucun oiseau piscivore ou mangeur de décapodes ne puisse atteindre les animaux aquatiques. Les bassins, resp. les installations de détention devraient être recouverts (par ex. de filets ou de grillages) de manière à ce que les oiseaux piscivores, tels que par ex. hérons, cormorans ou harles bièvres ne puissent pas atteindre les poissons. Au lieu de recouvrir les bassins, il est également possible d'utiliser un autre dispositif de dissuasion pour autant qu'il ait la même efficacité."@fr,
+        "Soddisfatto se Le attrezzature vengono messe a disposizione dei pescatori o vengono impiegate solo attrezzature private disinfettate o innocue. La zona di produzione è inaccessibile ai pescatori. a) Per ridurre al minimo il rischio di introduzione/propagazione di agenti patogeni dovuta ad attrezzature da pesca contaminate, il gestore deve mettere a disposizione dei pescatori che usufruiscono della struttura le attrezzature necessarie. b) Se la persona responsabile consente ai pescatori l’uso di attrezzature private, deve mettere a disposizione gli strumenti adatti a disinfettarle e sorvegliare affinché la disinfezione prima dell’uso venga eseguita a regola d’arte. Se oltre alla peschiera esiste anche un impianto di piscicoltura, occorre impedire che i pescatori transitino per la zona di produzione.\n\nSoddisfatto se L'accesso di persone è limitato e sottoposto a controllo, e vengono adottati provvedimenti volti a evitare l'introduzione/propagazione di agenti patogeni dovuta alle persone. L'accesso di persone deve essere limitato e sottoposto a controllo. Occorre adottare le misure necessarie al fine di impedire l'introduzione/propagazione di agenti patogeni dovuta alle persone. Possibili varianti a) Predisporre vaschette per la disinfezione delle calzature a tutte le entrate e le uscite. b) Predisporre flaconi di spray disinfettante per le calzature a tutte le entrate e le uscite. c) Predisporre a tutte le entrate risp. uscite soprascarpe monouso risp. pattumiere per lo smaltimento di quelle usate.\n\nSoddisfatto se L'impianto è in sicurezza per quanto concerne sia l'intrusione sia la fuga di pescidegli animali acquatici. Gli afflussi all'impianto e i deflussi nelle acque esterne devono essere messi in sicurezza con mezzi adeguati (ad es. grate o gabbioni di pietre) in modo da impedire l'intrusione o la fuga degli animali aquaticii pesci.\n\nSoddisfatto se L'impianto è recintato in modo tale da impedire l'intrusione di mammiferi predatori. L'impianto deve essere recintato. L'altezza del muro o della rete di recinzione e la larghezza della relativa maglia vanno scelte in maniera tale da impedire l'intrusione di mammiferi predatori.\n\nSoddisfatto se Le vasche e gli impianti di detenzione sono dotati di coperture o altri dispositivi di dissuasione in modo da assicurare che gli uccelli piscivori che si nutrono di pesci e decapodi non possano avvicinarsi agli animali acquaticii pesci. Le vasche e gli impianti di detenzione devono essere coperti (ad es. con reti o grate) in modo tale che gli uccelli piscivori, quali ad es. aironi, cormorani o smerghi maggiori, non possano avvicinarsi ai pesci. In luogo di una copertura possono essere impiegati anche altri dispositivi di dissuasione, purché funzionino con altrettanta efficacia."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB06C1D05E0532D0E870A0EAF" ;
         schema:name "02.3_82_v2, 01"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:6eb4c0ee-06e4-5255-867c-fbe7aa80b945 ;
-    eCH-0264:checks condition:4891b4e3-c000-5523-9753-f48af188d31b ,
-        condition:0fcb6a15-5066-53a1-af33-92fd602d91aa .
-
-inspectionpoint:116cfcf1-f833-5f9e-9853-86a8fbc93b70 a eCH-0264:InspectionPoint ;
-    schema:name "Im Produktionsbereich des Aquakulturbetriebs werden die nötigen Massnahmen gegen die Einschleppung/Ausbreitung von Krankheitserregern durch Personen getroffen."@de,
-        "Les mesures nécessaires sont prises dans la zone de production de l'exploitation aquacole pour empêcher l'introduction/la propagation d'agents pathogènes par les personnes."@fr,
-        "Nella zona di produzione dell'azienda di acquacoltura vengono adottate le misure necessarie a impedire l'introduzione/propagazione di agenti patogeni dovuta alle persone."@it ;
-    schema:description "Erfüllt wenn Der Zugang von Personen wird kontrolliert und eingeschränkt und es werden Vorkehrungen zur Verhinderung der Einschleppung/Ausbreitung von Krankheitserregern durch Personen getroffen. Der Zugang für Personen sollte eingeschränkt und kontrolliert werden. Um die Einschleppung/Ausbreitung von Krankheitserregern durch Personen zu verhindern, sollen Massnahmen getroffen werden. Mögliche Varianten a) An allen Ein- und Ausgängen befinden sich Desinfektionsbäder für die Desinfektion des Schuhwerks. b) An allen Ein- und Ausgängen befinden sich Sprühflaschen mit Desinfektionsmittel für die Desinfektion des Schuhwerks. c) An allen Eingängen bzw. Ausgängen stehen Einwegüberschuhe bzw. Abfalleimer für die gebrauchten Überschuhe bereit."@de,
-        "Remplie si L'accès des personnes est contrôlé et limité et si des précautions sont prises pour empêcher l'introduction/la propagation d'agents pathogènes par les personnes. L'accès des personnes devrait être limité et contrôlé. Des mesures doivent être prises pour empêcher l'introduction/la propagation d'agents pathogènes par les personnes. Variantes possibles a) Il y a des bacs de désinfection pour la désinfection des chaussures à toutes les entrées et sorties. b) Il y a des sprays désinfectants pour désinfecter les chaussures à toutes les entrées et sorties. c) Il y a des couvre-chaussures à usage unique, resp. des poubelles pour les couvre-chaussures utilisés à toutes les entrées et sorties"@fr,
-        "Soddisfatto se L'accesso di persone è limitato e sottoposto a controllo, e vengono adottati provvedimenti volti a evitare l'introduzione/propagazione di agenti patogeni dovuta alle persone. L'accesso di persone deve essere limitato e sottoposto a controllo. Occorre adottare le misure necessarie al fine di impedire l'introduzione/propagazione di agenti patogeni dovuta alle persone. Possibili varianti a) Predisporre vaschette per la disinfezione delle calzature a tutte le entrate e le uscite. b) Predisporre flaconi di spray disinfettante per le calzature a tutte le entrate e le uscite. c) Predisporre a tutte le entrate risp. uscite soprascarpe monouso risp. pattumiere per lo smaltimento di quelle usate."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB06D1D05E0532D0E870A0EAF" ;
         schema:name "02.3_82_v2, 02"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEB0711D05E0532D0E870A0EAF" ;
+        schema:name "02.3_82_v2, 06"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEB0721D05E0532D0E870A0EAF" ;
+        schema:name "02.3_82_v2, 07"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEB0731D05E0532D0E870A0EAF" ;
+        schema:name "02.3_82_v2, 08"
     ] ;
-    schema:position 3 ;
+    schema:position 2 ;
     schema:isPartOf checklist:6eb4c0ee-06e4-5255-867c-fbe7aa80b945 ;
     eCH-0264:checks condition:4891b4e3-c000-5523-9753-f48af188d31b ,
         condition:0fcb6a15-5066-53a1-af33-92fd602d91aa .
@@ -2242,107 +2234,31 @@ inspectionpoint:f07e5f1a-718c-582f-9435-a6e9a763a402 a eCH-0264:InspectionPoint 
         condition:a6665c99-3bac-5955-9d40-982a87d97843 .
 
 inspectionpoint:8f37e103-a420-58a6-b7d0-055fbf6e8d99 a eCH-0264:InspectionPoint ;
-    schema:name "Die Sauberkeit der Anlage ist in Ordnung."@de,
-        "L'installation est dans un bon état de propreté."@fr,
-        "L'impianto è in buone condizioni di pulizia."@it ;
-    schema:description "Erfüllt wenn Die Anlage ist ordentlich und sauber. Sauberkeit allgemein Die Anlage sollte einen ordentlichen Gesamteindruck machen. Um die Becken und in den Betriebsräumen sollte kein Unrat/Abfall herumliegen. Algenbewuchs & Ablagerungen in den Becken Die Beckenwände sollten möglichst wenig Algenbewuchs aufweisen und am Boden sollten sich möglichst wenig organische Ablagerungen/Faeces/Futterreste befinden. Tote Wassertiere in/um Becken In den Becken und um sie herum sollten keine bereits zerfallenden toten Wassertiere liegen."@de,
-        "Remplie si L'installation est propre et en ordre. Propreté générale : l'installation devrait donner une impression générale de bon ordre. Il ne devrait pas y avoir de saletés/déchets qui traînent autour des bassins et dans les locaux d'exploitation. Croissance d'algues et dépôts dans les bassins : les parois des bassins devraient présenter le moins de croissance d'algues possible et il devrait y avoir le moins de dépôts organiques/fèces/restes de nourriture possible au fond des bassins. Animaux aquatiques morts dans/autour des bassins : il ne devrait pas y avoir d'animaux aquatiques morts déjà en voie de décomposition qui traînent dans et autour des bassins."@fr,
-        "Soddisfatto se L'impianto è ordinato e pulito. Pulizia in generale L'impianto deve dare una generale impressione di ordine e pulizia. Intorno alle vasche e nei locali non devono trovarsi sporcizia/rifiuti. Alghe e depositi nelle vasche Le pareti delle vasche devono essere il più possibile prive di alghe e sul fondo deve trovarsi la minor quantità possibile di depositi organici/feci/resti di alimenti. Pesci Animali acquatici morti dentro e intorno alle vasche Nelle vasche e intorno a esse non devono trovarsi pesci animali acquatici morti già in decomposizione."@it ;
+    schema:name "Sauberkeit der Anlage und Massnahmen gegen Erregerverbreitung"@de,
+        "Propreté de l'installation et mesures contre la propagation d'agents pathogènes"@fr,
+        "Pulizia dell'impianto e misure contro la diffusione di agenti patogeni"@it ;
+    schema:description "Erfüllt wenn Die Anlage ist ordentlich und sauber. Sauberkeit allgemein Die Anlage sollte einen ordentlichen Gesamteindruck machen. Um die Becken und in den Betriebsräumen sollte kein Unrat/Abfall herumliegen. Algenbewuchs & Ablagerungen in den Becken Die Beckenwände sollten möglichst wenig Algenbewuchs aufweisen und am Boden sollten sich möglichst wenig organische Ablagerungen/Faeces/Futterreste befinden. Tote Wassertiere in/um Becken In den Becken und um sie herum sollten keine bereits zerfallenden toten Wassertiere liegen.\n\nErfüllt wenn Die Gerätschaften werden regelmässig desinfiziert und nicht in verschiedenen Produktionslinien eingesetzt. Die Becken werden vor jedem Neubesatz gründlich gereinigt und desinfiziert. Regelmässige Reinigung & Desinfektion der Gerätschaften Gerätschaften, wie z.B. Kescher oder Reinigungsbürsten, sollten sofort nach dem Gebrauch durch Eintauchen in eine Desinfektionsmittellösung desinfiziert werden. Alternativ dazu können sie auch gründlich heiss gespült und trocknen gelassen werden. Separate Gerätschaften für unterschiedliche Produktionslinien In Betrieben mit mehreren unabhängigen Produktionslinien sollten, zur Minimierung des Verschleppungsrisikos, für jede Produktionslinie eigene Gerätschaften zur Verfügung stehen. Innerhalb einer Beckenserie sollten die frisch desinfizierten Gerätschaften immer von oben nach unten bzw. in Fliessrichtung eingesetzt werden. D.h. beim Durcharbeiten der einzelnen Becken einer Beckenserie sollte immer beim ersten Becken begonnen und beim letzten Becken aufgehört werden. Danach sind die Gerätschaften neu zu desinfizieren. Reinigung & Desinfektion der Becken Becken sollten vor jedem Neubesatz gründlich gereinigt und desinfiziert werden. Anstelle einer Desinfektion mit Desinfektionsmittel können Becken auch heiss ausgespült und vollständig trockengelegt werden In Haltungseinrichtungen mit Naturboden muss eine andere Methode mit vergleichbarer Wirkung angewandt werden (z.B. vollständige Trockenlegung und anschliessendes Leerlassen für mindestens 1 Woche, Desinfektion mittels Branntkalk).\n\nErfüllt wenn Es besteht die Möglichkeit kranke/verdächtige Tiere abzusondern und Neuzugänge einer Quarantäne zu unterziehen. Absonderung von kranken Tieren Für mögliche Krankheits- bzw. Verdachtsfälle sollten separate Becken für die Absonderung zur Verfügung stehen (Anzahl der Becken je nach Grösse des Betriebes) oder es sollte die Möglichkeit bestehen, verdächtige Becken aus einer Beckenserie oder einem Kreislauf auszukoppeln. Anfängliche Haltung von Neuzugängen Um das Risiko einer Einschleppung von Wassertierseuchen durch Zukäufe zu minimieren, sollten frisch zugekaufte Tiere vor dem Einsetzen in die Anlage zuerst für eine gewisse Zeit (2 bis 4 Wochen, je nach Wassertemperatur) in einem vom Rest der Anlage abgetrennten Becken gehalten werden (bei Anlagen mit Beckenserien: neue Wassertiere in letztes Becken)."@de,
+        "Remplie si L'installation est propre et en ordre. Propreté générale : l'installation devrait donner une impression générale de bon ordre. Il ne devrait pas y avoir de saletés/déchets qui traînent autour des bassins et dans les locaux d'exploitation. Croissance d'algues et dépôts dans les bassins : les parois des bassins devraient présenter le moins de croissance d'algues possible et il devrait y avoir le moins de dépôts organiques/fèces/restes de nourriture possible au fond des bassins. Animaux aquatiques morts dans/autour des bassins : il ne devrait pas y avoir d'animaux aquatiques morts déjà en voie de décomposition qui traînent dans et autour des bassins.\n\nRemplie si zLes outils sont régulièrement désinfectés et s'ils ne sont pas utilisés dans différentes lignes de production. Les bassins sont nettoyés et désinfectés à fond avant chaque nouveau peuplement. Nettoyage régulier et désinfection régulière des outils Les outils, comme par ex. les épuisettes ou les brosses de nettoyage, devraient être immédiatement désinfectés après utilisation en les trempant dans une solution désinfectante. Comme alternative, ils peuvent aussi être rincés à l'eau chaude et laissés à sécher. Outils séparés pour les différentes lignes de production Dans les exploitations qui comptent plusieurs lignes de production indépendantes, il devrait y avoir des outils propres à chaque ligne de production pour réduire à un minimum le risque de transmission. Dans une série de bassins, les outils fraîchement désinfectés devraient toujours être utilisés « d'amont en aval », soit « dans la direction du courant ». C'est-à-dire qu'en effectuant le travail dans les différents bassins d'une série de bassins, il faudrait toujours commencer par le premier bassin et terminer par le dernier bassin. Les outils doivent ensuite être désinfectés une nouvelle fois. Nettoyage et désinfection des bassins Avant chaque nouveau peuplement, les bassins devraient être nettoyés et désinfectés à fond. Au lieu d'être désinfectés à l'aide d'un produit de désinfection, les bassins peuvent également être rincés à l'eau chaude et laissés complètement sécher. Dans les installations de détention avec des fonds naturels, il faut utiliser une autre méthode ayant les mêmes effets par ex. mise à sec complète suivie d'une période de vide d'au moins 1 semaine, désinfection avec de la chaux vive).\n\nRemplie si Il est possible d'isoler les animaux malades/suspects et de mettre les animaux nouvellement arrivés en quarantaine. Isolement des animaux malades Il devrait y avoir des bassins séparés pour isoler les poissons en cas de maladie ou de suspicion potentielle (nombre de bassins en fonction de la taille de l'exploitation) ou il devrait y avoir la possibilité de déconnecter les bassins suspects d'une série de bassins ou du circuit. Détention initiale des poissons nouvellement arrivés Pour minimiser le risque d'introduction d'épizooties des animaux aquatiques par les achats, les animaux qui viennent d'être achetés devraient d'abord être détenus durant un certain temps (2 à 4 semaines, en fonction de la température de l'eau) dans un bassin séparé du reste de l'installation (dans les installations avec série de bassins : nouveaux animaux aquatiques dans le dernier bassin) avant d'être placés dans l'installation."@fr,
+        "Soddisfatto se L'impianto è ordinato e pulito. Pulizia in generale L'impianto deve dare una generale impressione di ordine e pulizia. Intorno alle vasche e nei locali non devono trovarsi sporcizia/rifiuti. Alghe e depositi nelle vasche Le pareti delle vasche devono essere il più possibile prive di alghe e sul fondo deve trovarsi la minor quantità possibile di depositi organici/feci/resti di alimenti. Pesci Animali acquatici morti dentro e intorno alle vasche Nelle vasche e intorno a esse non devono trovarsi pesci animali acquatici morti già in decomposizione.\n\nSoddisfatto se Le attrezzature vengono regolarmente disinfettate e non impiegate in linee di produzione diverse. Le vasche vengono pulite e disinfettate accuratamente prima di ogni ripopolamento. Regolare pulizia e disinfezione delle attrezzature Le attrezzature, come guadini e spazzole, vanno disinfettate subito dopo l'uso mediante immersione in una soluzione disinfettante. In alternativa possono essere anche lavate accuratamente con acqua calda e lasciate ad asciugare. Attrezzature separate per linee di produzione diverse In aziende con più linee di produzione indipendenti, al fine di ridurre al minimo i rischi devono essere messe a disposizione attrezzature dedicate a ciascuna linea di produzione. Se sono presenti vasche in serie, le attrezzature appena disinfettate dovrebbero sempre essere utilizzate 'dall'altro verso il basso' ossia 'nella direzione di scorrimento'. Ciò significa che se si sta lavorando con vasche in serie si dovrebbe iniziare dalla prima vasca e terminare con l'ultima. In seguito, le attrezzature vanno disinfettate nuovamente. Pulizia e disinfezione delle vasche Le vasche vanno pulite e disinfettate accuratamente prima di ogni ripopolamento. In alternativa alla disinfezione tramite appositi prodotti, esse possono essere anche lavate con acqua calda e lasciate asciugare completamente. In impianti di detenzione che dispongono di suolo naturale deve essere impiegato un altro metodo che abbia un effetto analogo (ad es. prosciugare totalmente e in seguito lasciare vuoto per almeno una settimana, disinfettare con calce viva).\n\nSoddisfatto se Esiste la possibilità di isolare gli animali malati/sospetti e di mettere in quarantena i nuovi arrivi. Ricovero separato di animali malati Si dovrebbe disporre di vasche per isolare possibili casi di malattia o sospetti tali (numero delle vasche in linea con le dimensioni dell'azienda) o dovrebbe esistere la possibilità di isolare singole vasche sospette da una serie o da un circuito. Detenzione iniziale dei nuovi arrivi Per ridurre al minimo il rischio di introduzione di malattie degli animali acquatici i pesci legato all'arrivo di nuovi esemplari, questi ultimi andrebbero detenuti per un certo periodo di tempo (2-4 settimane a seconda della temperatura dell'acqua) in una vasca separata dal resto dell'impianto prima dell'effettiva immissione nello stesso (negli impianti con vasche in serie: pesci animali acquatici nuovi nell'ultima vasca). Sono esonerati gli animali provenienti da aziende/zone riconosciute indenni da epizoozie e/o gli animali provenienti da aziende che sottopongono regolarmente il proprio effettivo a controlli per il rilevamento di epizoozie soggette all'obbligo di notifica."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB06F1D05E0532D0E870A0EAF" ;
         schema:name "02.3_82_v2, 04"
-    ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:6eb4c0ee-06e4-5255-867c-fbe7aa80b945 ;
-    eCH-0264:checks condition:4891b4e3-c000-5523-9753-f48af188d31b .
-
-inspectionpoint:b1e77494-76f0-5fbe-95ff-a5f945429bd1 a eCH-0264:InspectionPoint ;
-    schema:name "Nötige Massnahmen gegen Erregerverbreitung innerhalb der Anlage getroffen"@de,
-        "Les mesures nécessaires sont prises pour empêcher la propagation des agents pathogènes au sein de l'installation"@fr,
-        "Vengono adottate le misure necessarie a impedire la propagazione di agenti patogeni all'interno dell'impianto."@it ;
-    schema:description "Erfüllt wenn Die Gerätschaften werden regelmässig desinfiziert und nicht in verschiedenen Produktionslinien eingesetzt. Die Becken werden vor jedem Neubesatz gründlich gereinigt und desinfiziert. Regelmässige Reinigung & Desinfektion der Gerätschaften Gerätschaften, wie z.B. Kescher oder Reinigungsbürsten, sollten sofort nach dem Gebrauch durch Eintauchen in eine Desinfektionsmittellösung desinfiziert werden. Alternativ dazu können sie auch gründlich heiss gespült und trocknen gelassen werden. Separate Gerätschaften für unterschiedliche Produktionslinien In Betrieben mit mehreren unabhängigen Produktionslinien sollten, zur Minimierung des Verschleppungsrisikos, für jede Produktionslinie eigene Gerätschaften zur Verfügung stehen. Innerhalb einer Beckenserie sollten die frisch desinfizierten Gerätschaften immer von oben nach unten bzw. in Fliessrichtung eingesetzt werden. D.h. beim Durcharbeiten der einzelnen Becken einer Beckenserie sollte immer beim ersten Becken begonnen und beim letzten Becken aufgehört werden. Danach sind die Gerätschaften neu zu desinfizieren. Reinigung & Desinfektion der Becken Becken sollten vor jedem Neubesatz gründlich gereinigt und desinfiziert werden. Anstelle einer Desinfektion mit Desinfektionsmittel können Becken auch heiss ausgespült und vollständig trockengelegt werden In Haltungseinrichtungen mit Naturboden muss eine andere Methode mit vergleichbarer Wirkung angewandt werden (z.B. vollständige Trockenlegung und anschliessendes Leerlassen für mindestens 1 Woche, Desinfektion mittels Branntkalk)."@de,
-        "Remplie si zLes outils sont régulièrement désinfectés et s'ils ne sont pas utilisés dans différentes lignes de production. Les bassins sont nettoyés et désinfectés à fond avant chaque nouveau peuplement. Nettoyage régulier et désinfection régulière des outils Les outils, comme par ex. les épuisettes ou les brosses de nettoyage, devraient être immédiatement désinfectés après utilisation en les trempant dans une solution désinfectante. Comme alternative, ils peuvent aussi être rincés à l'eau chaude et laissés à sécher. Outils séparés pour les différentes lignes de production Dans les exploitations qui comptent plusieurs lignes de production indépendantes, il devrait y avoir des outils propres à chaque ligne de production pour réduire à un minimum le risque de transmission. Dans une série de bassins, les outils fraîchement désinfectés devraient toujours être utilisés « d'amont en aval », soit « dans la direction du courant ». C'est-à-dire qu'en effectuant le travail dans les différents bassins d'une série de bassins, il faudrait toujours commencer par le premier bassin et terminer par le dernier bassin. Les outils doivent ensuite être désinfectés une nouvelle fois. Nettoyage et désinfection des bassins Avant chaque nouveau peuplement, les bassins devraient être nettoyés et désinfectés à fond. Au lieu d'être désinfectés à l'aide d'un produit de désinfection, les bassins peuvent également être rincés à l'eau chaude et laissés complètement sécher. Dans les installations de détention avec des fonds naturels, il faut utiliser une autre méthode ayant les mêmes effets par ex. mise à sec complète suivie d'une période de vide d'au moins 1 semaine, désinfection avec de la chaux vive)."@fr,
-        "Soddisfatto se Le attrezzature vengono regolarmente disinfettate e non impiegate in linee di produzione diverse. Le vasche vengono pulite e disinfettate accuratamente prima di ogni ripopolamento. Regolare pulizia e disinfezione delle attrezzature Le attrezzature, come guadini e spazzole, vanno disinfettate subito dopo l'uso mediante immersione in una soluzione disinfettante. In alternativa possono essere anche lavate accuratamente con acqua calda e lasciate ad asciugare. Attrezzature separate per linee di produzione diverse In aziende con più linee di produzione indipendenti, al fine di ridurre al minimo i rischi devono essere messe a disposizione attrezzature dedicate a ciascuna linea di produzione. Se sono presenti vasche in serie, le attrezzature appena disinfettate dovrebbero sempre essere utilizzate 'dall'altro verso il basso' ossia 'nella direzione di scorrimento'. Ciò significa che se si sta lavorando con vasche in serie si dovrebbe iniziare dalla prima vasca e terminare con l'ultima. In seguito, le attrezzature vanno disinfettate nuovamente. Pulizia e disinfezione delle vasche Le vasche vanno pulite e disinfettate accuratamente prima di ogni ripopolamento. In alternativa alla disinfezione tramite appositi prodotti, esse possono essere anche lavate con acqua calda e lasciate asciugare completamente. In impianti di detenzione che dispongono di suolo naturale deve essere impiegato un altro metodo che abbia un effetto analogo (ad es. prosciugare totalmente e in seguito lasciare vuoto per almeno una settimana, disinfettare con calce viva)."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB0701D05E0532D0E870A0EAF" ;
         schema:name "02.3_82_v2, 05"
-    ] ;
-    schema:position 6 ;
-    schema:isPartOf checklist:6eb4c0ee-06e4-5255-867c-fbe7aa80b945 ;
-    eCH-0264:checks condition:4891b4e3-c000-5523-9753-f48af188d31b .
-
-inspectionpoint:4a6015a5-0070-5010-87a3-5bc27a2f5a77 a eCH-0264:InspectionPoint ;
-    schema:name "Die Anlage ist sowohl gegen das Eindringen wie auch gegen das Entweichen von Wassertieren geschützt."@de,
-        "L'installation est protégée tant contre l'introduction que contre la fuite d'animaux aquatiques."@fr,
-        "L'impianto è protetto sia dall'intrusione sia dalla fuga degli animali acquatici."@it ;
-    schema:description "Erfüllt wenn Die Anlage ist sowohl gegen das Eindringen wie auch gegen das Entweichen von Wassertieren gesichert. Wasserzuflüsse in die Anlage und Wasserabflüsse in Gewässer müssen mit geeigneten Mitteln (z.B. Gittern oder Steinpackungen) gegen ein mögliches Eindringen bzw. Entweichen von Wassertieren gesichert werden."@de,
-        "Remplie si L'installation est sécurisée autant contre l'introduction que contre la fuite d'animaux aquatiques. Les eaux s'écoulant vers l'installation et les eaux s'écoulant dans les plans d'eau doivent être sécurisées avec des moyens appropriés (par ex. grillages ou amas de pierres) contre une introduction ou une fuite potentielle d'animaux aquatiques."@fr,
-        "Soddisfatto se L'impianto è in sicurezza per quanto concerne sia l'intrusione sia la fuga di pescidegli animali acquatici. Gli afflussi all'impianto e i deflussi nelle acque esterne devono essere messi in sicurezza con mezzi adeguati (ad es. grate o gabbioni di pietre) in modo da impedire l'intrusione o la fuga degli animali aquaticii pesci."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB0711D05E0532D0E870A0EAF" ;
-        schema:name "02.3_82_v2, 06"
-    ] ;
-    schema:position 7 ;
-    schema:isPartOf checklist:6eb4c0ee-06e4-5255-867c-fbe7aa80b945 ;
-    eCH-0264:checks condition:4891b4e3-c000-5523-9753-f48af188d31b ,
-        condition:0fcb6a15-5066-53a1-af33-92fd602d91aa .
-
-inspectionpoint:b909205d-8912-5b74-a979-d9acb6206249 a eCH-0264:InspectionPoint ;
-    schema:name "Anlage gegen Eindringen räuberischer Säugetiere gesichert"@de,
-        "L'installation est sécurisée contre l'introduction de mammifères prédateurs"@fr,
-        "L'impianto è in sicurezza per quanto concerne l'intrusione di mammiferi predatori"@it ;
-    schema:description "Erfüllt wenn Die Anlage ist so eingefriedet, dass keine räuberischen Säugetiere eindringen können. Die Anlage sollte eingefriedet sein. Die Mauerhöhe bzw. Zaunhöhe und Maschenweite sollte(n) so gewählt sein, dass räuberische Säugetiere nicht eindringen können."@de,
-        "Remplie si L'installation est entourée d'une clôture empêchant l'introduction de mammifères prédateurs. L'installation devrait être clôturée. La hauteur du mur ou de la clôture et la largeur des mailles devraient être choisies de manière à ce que les mammifères prédateurs ne puissent pas entrer."@fr,
-        "Soddisfatto se L'impianto è recintato in modo tale da impedire l'intrusione di mammiferi predatori. L'impianto deve essere recintato. L'altezza del muro o della rete di recinzione e la larghezza della relativa maglia vanno scelte in maniera tale da impedire l'intrusione di mammiferi predatori."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB0721D05E0532D0E870A0EAF" ;
-        schema:name "02.3_82_v2, 07"
-    ] ;
-    schema:position 8 ;
-    schema:isPartOf checklist:6eb4c0ee-06e4-5255-867c-fbe7aa80b945 ;
-    eCH-0264:checks condition:4891b4e3-c000-5523-9753-f48af188d31b ,
-        condition:0fcb6a15-5066-53a1-af33-92fd602d91aa .
-
-inspectionpoint:b156b35a-3d08-50e2-a2b8-7b7ad8ac79d1 a eCH-0264:InspectionPoint ;
-    schema:name "Die Becken/Haltungseinrichtungen sind gegen das Eindringen räuberischer Vögel gesichert."@de,
-        "Les bassins/installations de détention sont sécurisés contre l'introduction d'oiseaux prédateurs."@fr,
-        "Le vasche/gli impianti di detenzione sono in sicurezza per quanto concerne l'intrusione di uccelli predatori."@it ;
-    schema:description "Erfüllt wenn Die Becken bzw. Haltungseinrichtungen sind in einer Weise mit Abdeckungen oder einer anderen Vergrämungseinrichtung gesichert, dass keine fisch- oder krebsfressenden Vögel an die Wassertiere gelangen können. Die Becken bzw. Haltungseinrichtungen sollten so abgedeckt sein (z.B. mit Netzen oder Gittern), dass fischfressende Vögel, wie z.B. Reiher, Kormorane oder Gänsesäger, nicht an die Fische gelangen können. Anstelle von Abdeckungen kann auch eine andere Vergrämungseinrichtung verwendet werden, sofern diese gleich effektiv funktioniert."@de,
-        "Remplie si Les bassins, resp. les installations de détention sont sécurisés par un dispositif qui les recouvre ou par un autre dispositif de dissuasion, de manière à ce qu'aucun oiseau piscivore ou mangeur de décapodes ne puisse atteindre les animaux aquatiques. Les bassins, resp. les installations de détention devraient être recouverts (par ex. de filets ou de grillages) de manière à ce que les oiseaux piscivores, tels que par ex. hérons, cormorans ou harles bièvres ne puissent pas atteindre les poissons. Au lieu de recouvrir les bassins, il est également possible d'utiliser un autre dispositif de dissuasion pour autant qu'il ait la même efficacité."@fr,
-        "Soddisfatto se Le vasche e gli impianti di detenzione sono dotati di coperture o altri dispositivi di dissuasione in modo da assicurare che gli uccelli piscivori che si nutrono di pesci e decapodi non possano avvicinarsi agli animali acquaticii pesci. Le vasche e gli impianti di detenzione devono essere coperti (ad es. con reti o grate) in modo tale che gli uccelli piscivori, quali ad es. aironi, cormorani o smerghi maggiori, non possano avvicinarsi ai pesci. In luogo di una copertura possono essere impiegati anche altri dispositivi di dissuasione, purché funzionino con altrettanta efficacia."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB0731D05E0532D0E870A0EAF" ;
-        schema:name "02.3_82_v2, 08"
-    ] ;
-    schema:position 9 ;
-    schema:isPartOf checklist:6eb4c0ee-06e4-5255-867c-fbe7aa80b945 ;
-    eCH-0264:checks condition:4891b4e3-c000-5523-9753-f48af188d31b ,
-        condition:0fcb6a15-5066-53a1-af33-92fd602d91aa .
-
-inspectionpoint:eed617d5-539c-5e14-87eb-030c018c3794 a eCH-0264:InspectionPoint ;
-    schema:name "Es gibt die Möglichkeit kranke Tiere und Neuzugänge abzusondern."@de,
-        "Il est possible d'isoler les animaux malades et les animaux nouvellement arrivés."@fr,
-        "È possibile separare gli animali malati e i nuovi arrivi."@it ;
-    schema:description "Erfüllt wenn Es besteht die Möglichkeit kranke/verdächtige Tiere abzusondern und Neuzugänge einer Quarantäne zu unterziehen. Absonderung von kranken Tieren Für mögliche Krankheits- bzw. Verdachtsfälle sollten separate Becken für die Absonderung zur Verfügung stehen (Anzahl der Becken je nach Grösse des Betriebes) oder es sollte die Möglichkeit bestehen, verdächtige Becken aus einer Beckenserie oder einem Kreislauf auszukoppeln. Anfängliche Haltung von Neuzugängen Um das Risiko einer Einschleppung von Wassertierseuchen durch Zukäufe zu minimieren, sollten frisch zugekaufte Tiere vor dem Einsetzen in die Anlage zuerst für eine gewisse Zeit (2 bis 4 Wochen, je nach Wassertemperatur) in einem vom Rest der Anlage abgetrennten Becken gehalten werden (bei Anlagen mit Beckenserien: neue Wassertiere in letztes Becken)."@de,
-        "Remplie si Il est possible d'isoler les animaux malades/suspects et de mettre les animaux nouvellement arrivés en quarantaine. Isolement des animaux malades Il devrait y avoir des bassins séparés pour isoler les poissons en cas de maladie ou de suspicion potentielle (nombre de bassins en fonction de la taille de l'exploitation) ou il devrait y avoir la possibilité de déconnecter les bassins suspects d'une série de bassins ou du circuit. Détention initiale des poissons nouvellement arrivés Pour minimiser le risque d'introduction d'épizooties des animaux aquatiques par les achats, les animaux qui viennent d'être achetés devraient d'abord être détenus durant un certain temps (2 à 4 semaines, en fonction de la température de l'eau) dans un bassin séparé du reste de l'installation (dans les installations avec série de bassins : nouveaux animaux aquatiques dans le dernier bassin) avant d'être placés dans l'installation."@fr,
-        "Soddisfatto se Esiste la possibilità di isolare gli animali malati/sospetti e di mettere in quarantena i nuovi arrivi. Ricovero separato di animali malati Si dovrebbe disporre di vasche per isolare possibili casi di malattia o sospetti tali (numero delle vasche in linea con le dimensioni dell'azienda) o dovrebbe esistere la possibilità di isolare singole vasche sospette da una serie o da un circuito. Detenzione iniziale dei nuovi arrivi Per ridurre al minimo il rischio di introduzione di malattie degli animali acquatici i pesci legato all'arrivo di nuovi esemplari, questi ultimi andrebbero detenuti per un certo periodo di tempo (2-4 settimane a seconda della temperatura dell'acqua) in una vasca separata dal resto dell'impianto prima dell'effettiva immissione nello stesso (negli impianti con vasche in serie: pesci animali acquatici nuovi nell'ultima vasca). Sono esonerati gli animali provenienti da aziende/zone riconosciute indenni da epizoozie e/o gli animali provenienti da aziende che sottopongono regolarmente il proprio effettivo a controlli per il rilevamento di epizoozie soggette all'obbligo di notifica."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB0741D05E0532D0E870A0EAF" ;
         schema:name "02.3_82_v2, 09"
     ] ;
-    schema:position 10 ;
+    schema:position 5 ;
     schema:isPartOf checklist:6eb4c0ee-06e4-5255-867c-fbe7aa80b945 ;
     eCH-0264:checks condition:4891b4e3-c000-5523-9753-f48af188d31b .
 
