@@ -20,616 +20,207 @@ checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c a eCH-0264:Checklist ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:dddae68f-5fef-56b1-9931-30098cadcafe a eCH-0264:Checklist ;
-    schema:name "QI A - Extensiv genutzte Wiesen"@de,
-        "QI A - Prairies extensives"@fr,
-        "QI A - Prati sfruttati in modo estensivo"@it ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.01_2021"
-    ], [
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "03CBA0CCC0334AA497E94B0613BC4976" ;
+        schema:name "08.40_2023"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBC5F1D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 1 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:1c18554f-d1c0-523c-83da-aa80b25c3dfb ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:d0760b1f-acfe-547d-b5ea-67edf0821b17 a eCH-0264:Checklist ;
-    schema:name "QI B- Wenig intensiv genutzte Wiesen"@de,
-        "QI B - Prairies peu intensives"@fr,
-        "QI B - Prati sfruttati in modo poco intensivo"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.02_2021"
-    ], [
+        schema:value "57A74BCEB3AD1D05E0532D0E870A0EAF" ;
+        schema:name "08.06_2021"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBC631D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 2 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:4e9eeea4-e5c2-5cb2-8dcc-d151a3996553 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:a20ab313-c98a-59ae-b63f-b8d8be216c61 a eCH-0264:Checklist ;
-    schema:name "QI C - Extensiv genutzte Weiden"@de,
-        "QI C - Pâturages extensifs"@fr,
-        "QI C - Pascoli sfruttati in modo estensivo"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.03_2021"
-    ], [
+        schema:value "57A74BCEB3B11D05E0532D0E870A0EAF" ;
+        schema:name "08.07_2021"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEC6E71D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 3 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:596a0609-8f63-5092-9b79-53101c2f0d30 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:628b4fbf-dfc8-5c61-953a-e8957f8af0dc a eCH-0264:Checklist ;
-    schema:name "QI D - Waldweiden"@de,
-        "QI D - Pâturages boisés"@fr,
-        "QI D - Pascoli boschivi"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.04_2021"
-    ], [
+        schema:value "57A74BCEB3B51D05E0532D0E870A0EAF" ;
+        schema:name "08.10_2021"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB5321D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 4 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:7ff96d3b-595c-5c32-9cd4-4e48a3e8b584 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:dcc61665-f57e-51f4-8298-90736033ff54 a eCH-0264:Checklist ;
-    schema:name "QI E - Streueflächen"@de,
-        "QI E - Surfaces à litière"@fr,
-        "QI E - Terreni da strame"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.05_2021"
-    ], [
+        schema:value "57A74BCEB3B91D05E0532D0E870A0EAF" ;
+        schema:name "08.12_2021"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB5361D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 5 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:8cdf314f-2a3d-574d-9309-1e9b3d2f4e0d ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:80f7b26f-d485-594b-bc50-301361adb3b8 a eCH-0264:Checklist ;
-    schema:name "QI F - Hecken, Feld- und Ufergehölze"@de,
-        "QI F - haies, bosquets champêtres et berges boisées"@fr,
-        "QI F - Siepi, boschetti campestri e rivieraschi"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.06_2021"
-    ], [
+        schema:value "57A74BCEB3BD1D05E0532D0E870A0EAF" ;
+        schema:name "08.13_2021"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB3AD1D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 6 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:792a4fc7-30f9-5ef2-bb0c-6a83eb19f1cf ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:e6a3fa97-f380-5b11-b4e6-a960725dae7f a eCH-0264:Checklist ;
-    schema:name "QI G - Uferwiesen"@de,
-        "QI G - prairies riveraines"@fr,
-        "QI G - Prati rivieraschi"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.07_2021"
-    ], [
+        schema:value "57A74BCEB5321D05E0532D0E870A0EAF" ;
+        schema:name "08.04_2021"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB3B11D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 7 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:0e93d145-72fa-5d6b-b91e-b0033d71129b ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:1043b602-1c20-574d-8641-73733a5c5456 a eCH-0264:Checklist ;
-    schema:name "QI H - Buntbrachen"@de,
-        "QI H - Jachères florales"@fr,
-        "QI H - Maggesi fioriti"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.08_2021"
-    ], [
+        schema:value "57A74BCEB5361D05E0532D0E870A0EAF" ;
+        schema:name "08.05_2021"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBC671D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 8 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:7f25dea6-b4cd-592a-9051-6ff1f664de32 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:e3a9fbd3-76d6-5487-9bc4-a6d04833098b a eCH-0264:Checklist ;
-    schema:name "QI I - Rotationsbrachen"@de,
-        "QI I - Jachères tournantes"@fr,
-        "QI I - Maggesi da rotazione"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.09_2021"
-    ], [
+        schema:value "57A74BCEBC5F1D05E0532D0E870A0EAF" ;
+        schema:name "08.01_2021"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEC6EB1D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 9 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:492f856c-e371-551a-8e4b-287004858b4a ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:331b7b3e-e39b-5e16-8711-4197a8195da6 a eCH-0264:Checklist ;
-    schema:name "QI J - Ackerschonstreifen"@de,
-        "QI J - Bande culturale extensive"@fr,
-        "QI J - Fasce di colture estensive in campicoltura"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.10_2021"
-    ], [
+        schema:value "57A74BCEBC631D05E0532D0E870A0EAF" ;
+        schema:name "08.02_2021"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB3B51D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 10 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:3a77ac2b-61ae-5b0d-8d9d-bd5e392602db ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:49366caf-39e3-5042-b684-90b402c8f698 a eCH-0264:Checklist ;
-    schema:name "QI K - Saum auf Ackerfläche"@de,
-        "QI K - Ourlet sur terres assolées"@fr,
-        "QI K - Striscia su superficie coltiva"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.11_2021"
-    ], [
+        schema:value "57A74BCEBC671D05E0532D0E870A0EAF" ;
+        schema:name "08.08_2021"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBD101D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 11 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:849ee47e-2d35-59b7-8b1d-b92d306378e0 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:1f0043a6-beb6-56b6-a275-c7e76dd4c69a a eCH-0264:Checklist ;
-    schema:name "QI L - Hochstamm-Feldobstbäume"@de,
-        "QI L - Arbres fruitiers haute-tige"@fr,
-        "QI L - Alberi da frutto ad alto fusto nei campi"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.12_2021"
-    ], [
+        schema:value "57A74BCEBCDD1D05E0532D0E870A0EAF" ;
+        schema:name "08.26_2017"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB3B91D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 12 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:309fae3e-a96e-55b2-9dcf-e301c5c10ecb ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:3e487087-9bbe-52f5-b668-6f46ae2899fb a eCH-0264:Checklist ;
-    schema:name "QI M - Einheimische standortgerechte Einzelbäume und Alleen"@de,
-        "QI M - Arbres isolés indigènes adaptés au site et allées d'arbres"@fr,
-        "QI M - Alberi indigeni isolati adatti al luogo e in viali alberati"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.13_2021"
-    ], [
+        schema:value "57A74BCEBCE21D05E0532D0E870A0EAF" ;
+        schema:name "08.29_2017"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB3BD1D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 13 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:487b57e5-bc47-508c-912b-3cbbbd0e2a4a ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:7c079d15-112a-5da2-aa53-02922e8ad038 a eCH-0264:Checklist ;
-    schema:name "QI N - Rebflächen mit natürlicher Artenvielfalt"@de,
-        "QI N - Surfaces viticoles présentant une biodiversité naturelle"@fr,
-        "QI N - Vigneti con biodiversità naturale"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.14_2021"
-    ], [
+        schema:value "57A74BCEBD101D05E0532D0E870A0EAF" ;
+        schema:name "08.11_2021"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEC6EF1D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 14 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:487b57e5-bc47-508c-912b-3cbbbd0e2a4a ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:20f5de51-0715-5cc7-9cb9-1f13d4d0dbfe a eCH-0264:Checklist ;
-    schema:name "QI P - Regionsspezifische Biodiversitätsförderflächen"@de,
-        "QI P - Surfaces de promotion de la biodiversité spécifiques à la région"@fr,
-        "QI P - Superfici per la promozione della biodiversità specifiche di una regione"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.15_2021"
-    ], [
+        schema:value "57A74BCEBD141D05E0532D0E870A0EAF" ;
+        schema:name "08.20_2023"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEC6F31D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 15 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:afc15239-f781-5744-847a-61a02ab24bf6 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:edb281a9-34c2-5399-a7c7-31f21fd1d802 a eCH-0264:Checklist ;
-    schema:name "QII A - Extensiv genutzte Wiesen"@de,
-        "QII A - Prairies extensives"@fr,
-        "QII A - Prati sfruttati in modo estensivo"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.17_2023"
-    ], [
+        schema:value "57A74BCEBD191D05E0532D0E870A0EAF" ;
+        schema:name "08.21_2023"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEC6F81D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 16 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:882655a0-5ccc-5f3d-acf4-5c7a2f5e78d4 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:11e7f895-e49c-5be8-9386-b766377de264 a eCH-0264:Checklist ;
-    schema:name "QII B - Wenig intensiv genutzte Wiesen"@de,
-        "QII B - Prairies peu intensives"@fr,
-        "QII B - Prati sfruttati in modo poco intensivo"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.18_2023"
-    ], [
+        schema:value "57A74BCEBD931D05E0532D0E870A0EAF" ;
+        schema:name "08.18_2023"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBD931D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 17 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:db1c0d1a-b168-5652-ba4e-95834c1214a5 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:91ebdd10-198f-50f8-9e6f-bf15e35aacb2 a eCH-0264:Checklist ;
-    schema:name "QII C - Extensiv genutzte Weiden"@de,
-        "QII C - Pâturages extensifs"@fr,
-        "QII C - Pascoli sfruttati in modo estensivo"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.19_2023"
-    ], [
+        schema:value "57A74BCEBD971D05E0532D0E870A0EAF" ;
+        schema:name "08.19_2023"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBD971D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 18 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:209b4314-becb-5776-afbc-4ed1c8510066 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:b0eccbde-a3a5-5def-b5bd-3dfc62ef02b1 a eCH-0264:Checklist ;
-    schema:name "QII D - Waldweiden"@de,
-        "QII D - Pâturages boisés"@fr,
-        "QII D - Pascoli boschivi"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.20_2023"
-    ], [
+        schema:value "57A74BCEBD9C1D05E0532D0E870A0EAF" ;
+        schema:name "08.22_2017"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBD141D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 19 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:af986fd4-2e30-5df1-abbd-d1dc246096ec ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:adb0ddc1-c9e3-5c2d-9800-ce7cf19cea2c a eCH-0264:Checklist ;
-    schema:name "QII E - Streueflächen"@de,
-        "QII E - Surfaces à litière"@fr,
-        "QII E - Terreni da strame"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.21_2023"
-    ], [
+        schema:value "57A74BCEC3F01D05E0532D0E870A0EAF" ;
+        schema:name "08.25_2023"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBD191D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 20 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:96d9233d-e852-5e97-90a9-0c7def66b9cb ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:28f75ee5-6a3b-5d0c-b8b3-3026c5a40dee a eCH-0264:Checklist ;
-    schema:name "QII F - Hecken, Feld- und Ufergehölze"@de,
-        "QII F - Haies, bosquets champêtres et berges boisées"@fr,
-        "QII F - Siepi, boschetti campestri e rivieraschi"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.22_2017"
-    ], [
+        schema:value "57A74BCEC6E71D05E0532D0E870A0EAF" ;
+        schema:name "08.03_2021"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBD9C1D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 21 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:9a417a00-6523-5229-963e-5cb862fef8bb ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:1a6d3108-b094-5a64-9aa4-439e5e1cd60b a eCH-0264:Checklist ;
-    schema:name "QII L - Hochstamm-Feldobstbäume"@de,
-        "QII L - Arbres fruitiers haute-tige"@fr,
-        "QII L - Alberi da frutto ad alto fusto nei campi"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.23_2019"
-    ], [
+        schema:value "57A74BCEC6EB1D05E0532D0E870A0EAF" ;
+        schema:name "08.09_2021"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEC6FC1D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 22 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:745b5db0-a350-54d0-91c3-fb2e2b8a7dec ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:951a5bdb-3174-5472-a41e-57a5d74cf27d a eCH-0264:Checklist ;
-    schema:name "QII N - Rebflächen mit natürlicher Artenvielfalt"@de,
-        "QII N - Surfaces viticoles présentant une biodiversité naturelle"@fr,
-        "QII N - Vigneti con biodiversità naturale"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.24_2023"
-    ], [
+        schema:value "57A74BCEC6EF1D05E0532D0E870A0EAF" ;
+        schema:name "08.14_2021"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEC7051D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 23 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:23272f57-ecb2-5076-86fb-a7a84bab9cd2 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:6ac7acf1-334d-5851-85e2-392b2e864994 a eCH-0264:Checklist ;
-    schema:name "QII O - Artenreiche Flächen im Sömmerungsgebiet"@de,
-        "QII O - Surfaces riches en espèces dans la région d`estivage"@fr,
-        "QII O - Superfici ricche di specie nella regione d'estivazione"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.25_2023"
-    ], [
+        schema:value "57A74BCEC6F31D05E0532D0E870A0EAF" ;
+        schema:name "08.15_2021"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEC3F01D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 24 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:ae057ae0-e832-5d21-a110-3cc65f0fde70 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:8b3bf8c3-023b-574c-95b1-732a20119c70 a eCH-0264:Checklist ;
-    schema:name "Ohne Beitrag Q - Wassergraben, Tümpel Teich"@de,
-        "Sans contribution Q - Fossés humides, mares, étangs"@fr,
-        "Senza contributo Q - Fossati umidi, stagni, pozze"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.26_2017"
-    ], [
+        schema:value "57A74BCEC6F81D05E0532D0E870A0EAF" ;
+        schema:name "08.17_2023"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBCDD1D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 25 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:67fa885e-d0dc-5d51-8bb8-f5a70339f7fb a eCH-0264:Checklist ;
-    schema:name "Ohne Beitrag R - Ruderalflächen, Steinhaufen und -wälle"@de,
-        "Sans contribution R - Surfaces rudérales, tas d'épierrage et affleurements rocheux"@fr,
-        "Senza contributo R - Superfici ruderali, cumuli di pietra e affioramenti rocciosi"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.27_2017"
-    ], [
+        schema:value "57A74BCEC6FC1D05E0532D0E870A0EAF" ;
+        schema:name "08.23_2019"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEC7091D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 26 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:c10c74fa-27e2-543a-aaf5-84d28cfc9864 a eCH-0264:Checklist ;
-    schema:name "Ohne Beitrag S - Trockenmauern"@de,
-        "Sans contribution S - Murs de pierres sèches"@fr,
-        "Senza contributo S - Muri a secco"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.28_2017"
-    ], [
+        schema:value "57A74BCEC7051D05E0532D0E870A0EAF" ;
+        schema:name "08.24_2023"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEC70D1D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 27 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:ce319280-1007-5e55-a7dd-4c164851135d a eCH-0264:Checklist ;
-    schema:name "Für BFF ausgeschlossene Flächen"@de,
-        "Surfaces exclues des SPB"@fr,
-        "Superfici escluse dalle SPB"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.29_2017"
-    ], [
+        schema:value "57A74BCEC7091D05E0532D0E870A0EAF" ;
+        schema:name "08.27_2017"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBCE21D05E0532D0E870A0EAF"
+        schema:value "57A74BCEC70D1D05E0532D0E870A0EAF" ;
+        schema:name "08.28_2017"
     ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 28 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:10a9d79e-dc30-5d84-87a1-3f8ade6b24af ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:fe4d633f-6eee-53fd-a3d6-0458cb421db7 a eCH-0264:Checklist ;
-    schema:name "Funktionale Biodiversität_Nützlingsstreifen"@de,
-        "Biodiversité fonctionnelle_bandes semées pour organismes utiles"@fr,
-        "Biodiversità funzionale_strisce per organismi utili"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "08.40_2023"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "03CBA0CCC0334AA497E94B0613BC4976"
-    ] ;
-    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
-    schema:position 29 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:a63f7da1-e8c4-5e84-9ca5-ff20f5236e58 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
+    eCH-0264:appliesTo program:0e93d145-72fa-5d6b-b91e-b0033d71129b ,
+        program:10a9d79e-dc30-5d84-87a1-3f8ade6b24af ,
+        program:1c18554f-d1c0-523c-83da-aa80b25c3dfb ,
+        program:209b4314-becb-5776-afbc-4ed1c8510066 ,
+        program:23272f57-ecb2-5076-86fb-a7a84bab9cd2 ,
+        program:309fae3e-a96e-55b2-9dcf-e301c5c10ecb ,
+        program:3a77ac2b-61ae-5b0d-8d9d-bd5e392602db ,
+        program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ,
+        program:487b57e5-bc47-508c-912b-3cbbbd0e2a4a ,
+        program:492f856c-e371-551a-8e4b-287004858b4a ,
+        program:4e9eeea4-e5c2-5cb2-8dcc-d151a3996553 ,
+        program:596a0609-8f63-5092-9b79-53101c2f0d30 ,
+        program:745b5db0-a350-54d0-91c3-fb2e2b8a7dec ,
+        program:792a4fc7-30f9-5ef2-bb0c-6a83eb19f1cf ,
+        program:7f25dea6-b4cd-592a-9051-6ff1f664de32 ,
+        program:7ff96d3b-595c-5c32-9cd4-4e48a3e8b584 ,
+        program:849ee47e-2d35-59b7-8b1d-b92d306378e0 ,
+        program:882655a0-5ccc-5f3d-acf4-5c7a2f5e78d4 ,
+        program:8cdf314f-2a3d-574d-9309-1e9b3d2f4e0d ,
+        program:96d9233d-e852-5e97-90a9-0c7def66b9cb ,
+        program:9a417a00-6523-5229-963e-5cb862fef8bb ,
+        program:a63f7da1-e8c4-5e84-9ca5-ff20f5236e58 ,
+        program:ae057ae0-e832-5d21-a110-3cc65f0fde70 ,
+        program:af986fd4-2e30-5df1-abbd-d1dc246096ec ,
+        program:afc15239-f781-5744-847a-61a02ab24bf6 ,
+        program:db1c0d1a-b168-5652-ba4e-95834c1214a5 .
 
 inspectionpoint:118460b1-b1fa-5401-994f-f4a2864d6e4d a eCH-0264:InspectionPoint ;
     schema:name "Bewirtschaftung mit schwachen Konsequenzen"@de,
@@ -734,23 +325,8 @@ inspectionpoint:118460b1-b1fa-5401-994f-f4a2864d6e4d a eCH-0264:InspectionPoint 
         schema:value "57A74BCEC70F1D05E0532D0E870A0EAF" ;
         schema:name "08.28_2017, 02"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:dcc61665-f57e-51f4-8298-90736033ff54 ,
-        checklist:1043b602-1c20-574d-8641-73733a5c5456 ,
-        checklist:1f0043a6-beb6-56b6-a275-c7e76dd4c69a ,
-        checklist:331b7b3e-e39b-5e16-8711-4197a8195da6 ,
-        checklist:49366caf-39e3-5042-b684-90b402c8f698 ,
-        checklist:628b4fbf-dfc8-5c61-953a-e8957f8af0dc ,
-        checklist:67fa885e-d0dc-5d51-8bb8-f5a70339f7fb ,
-        checklist:7c079d15-112a-5da2-aa53-02922e8ad038 ,
-        checklist:80f7b26f-d485-594b-bc50-301361adb3b8 ,
-        checklist:8b3bf8c3-023b-574c-95b1-732a20119c70 ,
-        checklist:a20ab313-c98a-59ae-b63f-b8d8be216c61 ,
-        checklist:c10c74fa-27e2-543a-aaf5-84d28cfc9864 ,
-        checklist:d0760b1f-acfe-547d-b5ea-67edf0821b17 ,
-        checklist:dddae68f-5fef-56b1-9931-30098cadcafe ,
-        checklist:e3a9fbd3-76d6-5487-9bc4-a6d04833098b ,
-        checklist:e6a3fa97-f380-5b11-b4e6-a960725dae7f ;
+    schema:position 5 ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     eCH-0264:checks condition:c8007657-b867-562d-92b5-74e716dede81 ,
         condition:4b719346-64ec-5a24-8937-3f715095252a ,
         condition:4b8d27fd-8a18-5baf-b521-a81e1165dd51 ,
@@ -881,24 +457,8 @@ inspectionpoint:0ea350c1-6929-5157-9eaa-86d3f662af11 a eCH-0264:InspectionPoint 
         schema:value "57A74BCEC70E1D05E0532D0E870A0EAF" ;
         schema:name "08.28_2017, 01"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:e6a3fa97-f380-5b11-b4e6-a960725dae7f ,
-        checklist:1043b602-1c20-574d-8641-73733a5c5456 ,
-        checklist:1f0043a6-beb6-56b6-a275-c7e76dd4c69a ,
-        checklist:331b7b3e-e39b-5e16-8711-4197a8195da6 ,
-        checklist:3e487087-9bbe-52f5-b668-6f46ae2899fb ,
-        checklist:49366caf-39e3-5042-b684-90b402c8f698 ,
-        checklist:628b4fbf-dfc8-5c61-953a-e8957f8af0dc ,
-        checklist:67fa885e-d0dc-5d51-8bb8-f5a70339f7fb ,
-        checklist:7c079d15-112a-5da2-aa53-02922e8ad038 ,
-        checklist:80f7b26f-d485-594b-bc50-301361adb3b8 ,
-        checklist:8b3bf8c3-023b-574c-95b1-732a20119c70 ,
-        checklist:a20ab313-c98a-59ae-b63f-b8d8be216c61 ,
-        checklist:c10c74fa-27e2-543a-aaf5-84d28cfc9864 ,
-        checklist:d0760b1f-acfe-547d-b5ea-67edf0821b17 ,
-        checklist:dcc61665-f57e-51f4-8298-90736033ff54 ,
-        checklist:dddae68f-5fef-56b1-9931-30098cadcafe ,
-        checklist:e3a9fbd3-76d6-5487-9bc4-a6d04833098b ;
+    schema:position 13 ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     eCH-0264:checks condition:e3835f0e-3756-5d35-8d5b-54f95de411a2 ,
         condition:d634a612-fb14-5053-ac1b-5e6683099c1d ,
         condition:6460861c-c0ea-59b7-aedb-1b71625bfd3c ,
@@ -1041,24 +601,8 @@ inspectionpoint:f2e1ee9a-01d6-5224-b558-098ca762e57e a eCH-0264:InspectionPoint 
         schema:value "57A74BCEC7101D05E0532D0E870A0EAF" ;
         schema:name "08.28_2017, 03"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:3e487087-9bbe-52f5-b668-6f46ae2899fb ,
-        checklist:1043b602-1c20-574d-8641-73733a5c5456 ,
-        checklist:1f0043a6-beb6-56b6-a275-c7e76dd4c69a ,
-        checklist:331b7b3e-e39b-5e16-8711-4197a8195da6 ,
-        checklist:49366caf-39e3-5042-b684-90b402c8f698 ,
-        checklist:628b4fbf-dfc8-5c61-953a-e8957f8af0dc ,
-        checklist:67fa885e-d0dc-5d51-8bb8-f5a70339f7fb ,
-        checklist:7c079d15-112a-5da2-aa53-02922e8ad038 ,
-        checklist:80f7b26f-d485-594b-bc50-301361adb3b8 ,
-        checklist:8b3bf8c3-023b-574c-95b1-732a20119c70 ,
-        checklist:a20ab313-c98a-59ae-b63f-b8d8be216c61 ,
-        checklist:c10c74fa-27e2-543a-aaf5-84d28cfc9864 ,
-        checklist:d0760b1f-acfe-547d-b5ea-67edf0821b17 ,
-        checklist:dcc61665-f57e-51f4-8298-90736033ff54 ,
-        checklist:dddae68f-5fef-56b1-9931-30098cadcafe ,
-        checklist:e3a9fbd3-76d6-5487-9bc4-a6d04833098b ,
-        checklist:e6a3fa97-f380-5b11-b4e6-a960725dae7f ;
+    schema:position 6 ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     eCH-0264:checks condition:aa51e8bc-0b3e-5de4-8aa7-2c2166fb303a ,
         condition:3f1ef096-dada-5f51-8bcc-db6c6134229c ,
         condition:3f835a50-2dc6-575f-8252-2f47c23edf11 ,
@@ -1085,8 +629,8 @@ inspectionpoint:a97e8800-09da-571f-b74e-223725a1d2d9 a eCH-0264:InspectionPoint 
         schema:value "57A74BCEC6F41D05E0532D0E870A0EAF" ;
         schema:name "08.15_2021, 01"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:20f5de51-0715-5cc7-9cb9-1f13d4d0dbfe ;
+    schema:position 2 ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     eCH-0264:checks condition:717f61ca-f0fb-5181-aefc-c440e9cb6d08 .
 
 inspectionpoint:5ce7b3f4-ad3a-5c01-aa89-5cc4fa18eafb a eCH-0264:InspectionPoint ;
@@ -1145,14 +689,7 @@ inspectionpoint:5ce7b3f4-ad3a-5c01-aa89-5cc4fa18eafb a eCH-0264:InspectionPoint 
         schema:name "08.24_2023, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:edb281a9-34c2-5399-a7c7-31f21fd1d802 ,
-        checklist:11e7f895-e49c-5be8-9386-b766377de264 ,
-        checklist:91ebdd10-198f-50f8-9e6f-bf15e35aacb2 ,
-        checklist:b0eccbde-a3a5-5def-b5bd-3dfc62ef02b1 ,
-        checklist:adb0ddc1-c9e3-5c2d-9800-ce7cf19cea2c ,
-        checklist:28f75ee5-6a3b-5d0c-b8b3-3026c5a40dee ,
-        checklist:1a6d3108-b094-5a64-9aa4-439e5e1cd60b ,
-        checklist:951a5bdb-3174-5472-a41e-57a5d74cf27d ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     eCH-0264:checks condition:aa91a75e-e109-5076-baf9-a504c2d4fe37 ,
         condition:476149d9-6302-55d0-bb21-d5238c54b858 ,
         condition:ed54f59b-4b03-57d3-b6e6-e465ea718d8e ,
@@ -1204,13 +741,8 @@ inspectionpoint:b60b9d08-e586-51d8-b9e1-a087cb23ee7e a eCH-0264:InspectionPoint 
         schema:value "57A74BCEBDA31D05E0532D0E870A0EAF" ;
         schema:name "08.22_2017, 07"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:edb281a9-34c2-5399-a7c7-31f21fd1d802 ,
-        checklist:11e7f895-e49c-5be8-9386-b766377de264 ,
-        checklist:91ebdd10-198f-50f8-9e6f-bf15e35aacb2 ,
-        checklist:b0eccbde-a3a5-5def-b5bd-3dfc62ef02b1 ,
-        checklist:adb0ddc1-c9e3-5c2d-9800-ce7cf19cea2c ,
-        checklist:28f75ee5-6a3b-5d0c-b8b3-3026c5a40dee ;
+    schema:position 12 ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     eCH-0264:checks condition:d8523c6a-2895-50a6-a925-5ecde03e820e .
 
 inspectionpoint:87056011-b62d-57cc-b8b8-4d18ef82d68f a eCH-0264:InspectionPoint ;
@@ -1232,9 +764,8 @@ inspectionpoint:87056011-b62d-57cc-b8b8-4d18ef82d68f a eCH-0264:InspectionPoint 
         schema:value "57A74BCEBD171D05E0532D0E870A0EAF" ;
         schema:name "08.20_2023, 03"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:91ebdd10-198f-50f8-9e6f-bf15e35aacb2 ,
-        checklist:b0eccbde-a3a5-5def-b5bd-3dfc62ef02b1 ;
+    schema:position 7 ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     eCH-0264:checks condition:fae2e672-8800-5c99-be65-6188d0e40053 .
 
 inspectionpoint:2f67f918-cd1a-581e-95d3-9822e2484185 a eCH-0264:InspectionPoint ;
@@ -1274,8 +805,8 @@ inspectionpoint:2f67f918-cd1a-581e-95d3-9822e2484185 a eCH-0264:InspectionPoint 
         schema:value "57A74BCEBDA21D05E0532D0E870A0EAF" ;
         schema:name "08.22_2017, 06"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:28f75ee5-6a3b-5d0c-b8b3-3026c5a40dee ;
+    schema:position 9 ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     eCH-0264:checks condition:c90c7875-c58d-5d2d-a095-2fde83271499 ,
         condition:360c1035-5958-5f89-98a2-ea48f7fe9d71 ,
         condition:53bcdcc6-9c2e-597a-b9f2-375c781d5817 ,
@@ -1331,8 +862,8 @@ inspectionpoint:de74834e-b2b8-58ad-becc-ad097ab1c40f a eCH-0264:InspectionPoint 
         schema:value "57A74BCEC7041D05E0532D0E870A0EAF" ;
         schema:name "08.23_2019, 08"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:1a6d3108-b094-5a64-9aa4-439e5e1cd60b ;
+    schema:position 10 ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     eCH-0264:checks condition:fae2e672-8800-5c99-be65-6188d0e40053 ,
         condition:0d08a567-c9c6-5ecf-a83a-fa8927551ab9 ,
         condition:15daa6f3-cb4e-534b-ab04-c3abd961dc0a ,
@@ -1355,8 +886,8 @@ inspectionpoint:dcd70eef-9f9e-512f-8202-3334a7c11358 a eCH-0264:InspectionPoint 
         schema:value "57A74BCEC7081D05E0532D0E870A0EAF" ;
         schema:name "08.24_2023, 03"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:951a5bdb-3174-5472-a41e-57a5d74cf27d ;
+    schema:position 8 ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     eCH-0264:checks condition:fae2e672-8800-5c99-be65-6188d0e40053 ,
         condition:e9dd6bfb-18d8-51a0-9f35-2f06c80aaaff .
 
@@ -1373,8 +904,8 @@ inspectionpoint:c5837998-cac3-5a79-8c62-ac7b2036dd12 a eCH-0264:InspectionPoint 
         schema:value "57A74BCEC3F11D05E0532D0E870A0EAF" ;
         schema:name "08.25_2023, 01"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:6ac7acf1-334d-5851-85e2-392b2e864994 ;
+    schema:position 11 ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     eCH-0264:checks condition:98f50aaf-f3f4-5046-a56d-80c339a97f98 ,
         condition:d2a2c3c9-429c-568e-b58a-0a0df2483037 .
 
@@ -1392,7 +923,7 @@ inspectionpoint:36d6a29e-edd2-5747-9f30-1e00876c7a9e a eCH-0264:InspectionPoint 
         schema:name "08.26_2017, 04"
     ] ;
     schema:position 4 ;
-    schema:isPartOf checklist:8b3bf8c3-023b-574c-95b1-732a20119c70 ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     eCH-0264:checks condition:9b2b73de-a841-55df-855f-9272c16c50ed .
 
 inspectionpoint:739a1110-f80f-5f29-926a-6924237db2ef a eCH-0264:InspectionPoint ;
@@ -1414,8 +945,8 @@ inspectionpoint:739a1110-f80f-5f29-926a-6924237db2ef a eCH-0264:InspectionPoint 
         schema:value "57A74BCEBCE41D05E0532D0E870A0EAF" ;
         schema:name "08.29_2017, 02"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:ce319280-1007-5e55-a7dd-4c164851135d ;
+    schema:position 3 ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     eCH-0264:checks condition:110f68db-26d1-519b-b297-18f46aed58fc ,
         condition:b300edae-a4de-5573-a02e-670d1b6ab74b .
 
@@ -1432,8 +963,8 @@ inspectionpoint:91b568b2-ae04-5168-a705-46c953f3e62b a eCH-0264:InspectionPoint 
         schema:value "FA424832B37B4650B1F27EF3440A6C1C" ;
         schema:name "08.40_2023, 01"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:fe4d633f-6eee-53fd-a3d6-0458cb421db7 ;
+    schema:position 14 ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     eCH-0264:checks condition:9a7b4089-edb7-5f2b-b794-9e36a190cfaf ,
         condition:8835221b-b6a1-53fc-ab52-16bcf718bc67 ,
         condition:32a67c15-330f-5cac-9150-86bbbec74bba ,
@@ -1456,8 +987,8 @@ inspectionpoint:a1e576bd-1390-52c2-99ec-64cf79473ea2 a eCH-0264:InspectionPoint 
         schema:value "A42781279A2D4055A45EED6EF9E2A012" ;
         schema:name "08.40_2023, 02"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:fe4d633f-6eee-53fd-a3d6-0458cb421db7 ;
+    schema:position 15 ;
+    schema:isPartOf checklist:cd26482e-86a1-5c05-ba51-10cacbdb866c ;
     eCH-0264:checks condition:9a7b4089-edb7-5f2b-b794-9e36a190cfaf ,
         condition:8835221b-b6a1-53fc-ab52-16bcf718bc67 ,
         condition:aeecf426-edd2-5609-ab17-601aad842cb4 ,

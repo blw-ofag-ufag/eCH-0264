@@ -45,10 +45,10 @@ checklist:39ce49fe-b015-5137-ac7d-d98e92fd1fe0 a eCH-0264:Checklist ;
     eCH-0264:appliesTo program:2ca06fb2-9d46-5717-8fa7-8dd85bcfdd23 .
 
 inspectionpoint:7c74b77e-ca85-5e72-bd5b-916d331ce0a4 a eCH-0264:InspectionPoint ;
-    schema:name "Letzte RAUS-Kontrolle / Produktionsreglement, BTS und RAUS"@de,
-        "Dernier contrôle SRPA / Règlement de production, SST et SRPA"@fr,
-        "Ultima ispezione URA / Regolamento di produzione, in part. SSRA e URA"@it ;
-    schema:description "Die letzte RAUS-Kontrolle ist mit einer Bestätigung oder einem Beweis belegt. Für alle Tiere der Markenprogrammkategorien A2 bis A9 ist das Produktionsreglement erfüllt, insbesondere BTS und RAUS einschliesslich des täglichen Auslaufs."@de ;
+    schema:name "RAUS und GMF (gesetzliche Anforderungen)"@de,
+        "SRPA et PLVH (exigences légales)"@fr,
+        "URA e PLCSI (requisiti legali)"@it ;
+    schema:description "Dieser Punkt bündelt die öffentlich-rechtlichen Anforderungen an den regelmässigen Auslauf im Freien (RAUS) und an die graslandbasierte Milch- und Fleischproduktion (GMF). Die letzte RAUS- und die letzte GMF-Kontrolle sind je mit einer Bestätigung oder einem Beweis belegt; deren Ergebnis kann übernommen werden. Für alle Tiere des Markenprogramms ist das Produktionsreglement erfüllt, insbesondere BTS und RAUS einschliesslich des täglichen Auslaufs. Die GMF-Anforderungen des Bundes sind erfüllt bzw. für Mutterkühe, Kälber, Aufzuchttiere und Weidemasttiere erfüllt. Das Auslaufjournal ist vorhanden und nachgeführt."@de ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
@@ -60,6 +60,24 @@ inspectionpoint:7c74b77e-ca85-5e72-bd5b-916d331ce0a4 a eCH-0264:InspectionPoint 
         schema:propertyID "Agricheck key" ;
         schema:value "E0F212B23AABF799F93FB296CD946E98" ;
         schema:name "009"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "4877A5680E7F526A2118C74D0C308221" ;
+        schema:name "016"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "6DB2499B5F9770DC4B02CFA501A42C11" ;
+        schema:name "005"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "C1352D0D900FF7244D63435C17270952" ;
+        schema:name "013"
     ] ;
     schema:position 3 ;
     schema:isPartOf checklist:39ce49fe-b015-5137-ac7d-d98e92fd1fe0 ;
@@ -70,178 +88,100 @@ inspectionpoint:7c74b77e-ca85-5e72-bd5b-916d331ce0a4 a eCH-0264:InspectionPoint 
         condition:f38989d6-b642-5bed-90f6-88d8f5422e3f ,
         condition:85d85840-17f4-5b81-a54d-5cb8f78c46ae ,
         condition:59e60022-f999-5ca7-9b35-860ceb2958bf ,
-        condition:303b8cfc-dc35-575e-a36d-af17078bbe0b .
+        condition:303b8cfc-dc35-575e-a36d-af17078bbe0b ,
+        condition:066e4786-9870-519c-8507-6477feafa9b8 ,
+        condition:2ec08e01-78bd-5197-8aa0-4f7488146d17 ,
+        condition:37e0d69c-b5a9-528d-9684-5f62fd5b94f7 ,
+        condition:4c816760-5668-55f1-91ed-c2a86e006468 ,
+        condition:5f312c27-ca35-508e-8524-a65213066d4d ,
+        condition:601de974-bd48-54d9-a636-70fb17df2bee ,
+        condition:63108db4-b11d-5e2c-8f43-f0c0e550e2c0 ,
+        condition:8d3bf828-5ac5-547d-9161-cad1976d8adc ,
+        condition:98469412-db0f-5a78-812d-26c6c8cd8a4a ,
+        condition:ac1d5d42-2a07-54cd-a30b-0175ab72e2bd ,
+        condition:dc922350-dd7f-5068-9762-abe5a92d5208 ,
+        condition:fc31879e-90d1-526e-9a3f-d5c55f30b10b .
 
-inspectionpoint:9ce2a21b-9fb5-566b-acd0-28532db5adda a eCH-0264:InspectionPoint ;
-    schema:name "Letzte GMF-Kontrolle / GMF erfüllt"@de,
-        "Dernier contrôle PLVH / PLVH rempli"@fr,
-        "Ultima ispezione PLCSI / PLCSI"@it ;
-    schema:description "Die letzte GMF-Kontrolle ist mit einer Bestätigung oder einem Beweis belegt. Die GMF-Anforderungen des Bundes sind erfüllt bzw. für Mutterkühe, Kälber, Aufzuchttiere und Weidemasttiere erfüllt."@de ;
+inspectionpoint:08da80a8-53eb-5f08-8786-1da95b5749e5 a eCH-0264:InspectionPoint ;
+    schema:name "Auslauf und Weidegang der Mutterkuhherde"@de,
+        "Sorties et pâture du troupeau de vaches mères"@fr,
+        "Uscita e pascolo della mandria di vacche madri"@it ;
+    schema:description "Während der Vegetationszeit erhalten die Tiere täglich mehrstündigen Weidegang; dafür muss genügend Weidefläche vorhanden sein. Während der Nichtvegetationszeit und bei witterungsbedingtem Weideunterbruch erhalten sie täglich Auslauf."@de ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "6DB2499B5F9770DC4B02CFA501A42C11" ;
-        schema:name "005"
+        schema:value "0287E452F211379BAE0B5C9DC4A83917" ;
+        schema:name "014"
     ],
     [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "4877A5680E7F526A2118C74D0C308221" ;
-        schema:name "016"
-    ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:39ce49fe-b015-5137-ac7d-d98e92fd1fe0 ;
-    eCH-0264:checks condition:fc31879e-90d1-526e-9a3f-d5c55f30b10b ,
-        condition:63108db4-b11d-5e2c-8f43-f0c0e550e2c0 ,
-        condition:5f312c27-ca35-508e-8524-a65213066d4d ,
-        condition:066e4786-9870-519c-8507-6477feafa9b8 ,
-        condition:dc922350-dd7f-5068-9762-abe5a92d5208 ,
-        condition:37e0d69c-b5a9-528d-9684-5f62fd5b94f7 ,
-        condition:2ec08e01-78bd-5197-8aa0-4f7488146d17 ,
-        condition:4c816760-5668-55f1-91ed-c2a86e006468 ,
-        condition:8d3bf828-5ac5-547d-9161-cad1976d8adc ,
-        condition:98469412-db0f-5a78-812d-26c6c8cd8a4a ,
-        condition:ac1d5d42-2a07-54cd-a30b-0175ab72e2bd ,
-        condition:601de974-bd48-54d9-a636-70fb17df2bee .
-
-inspectionpoint:0a0c2d88-1b06-54ce-b0a1-93bd8ddec320 a eCH-0264:InspectionPoint ;
-    schema:name "Auslaufjournal"@de,
-        "Journal des sorties"@fr,
-        "Registro delle uscite"@it ;
-    schema:description "Auslaufjournal vorhanden und nachgeführt"@de ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "013"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "C1352D0D900FF7244D63435C17270952"
-    ] ;
-    schema:position 13 ;
-    schema:isPartOf checklist:39ce49fe-b015-5137-ac7d-d98e92fd1fe0 ;
-    eCH-0264:checks condition:af3ce23f-9031-5781-86ce-c42257e72377 .
-
-inspectionpoint:08da80a8-53eb-5f08-8786-1da95b5749e5 a eCH-0264:InspectionPoint ;
-    schema:name "Auslauf Nichtvegetationszeit"@de,
-        "Sorties hors végétation"@fr,
-        "Periodo di riposo veg. uscita giornaliera"@it ;
-    schema:description "Nichtvegetationszeit / witterungsbedingter Weideunterbruch: täglich Auslauf"@de ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "014"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "0287E452F211379BAE0B5C9DC4A83917"
+        schema:value "CE17846A0744CC3EE096AD1D9336FCBB" ;
+        schema:name "015"
     ] ;
     schema:position 14 ;
     schema:isPartOf checklist:39ce49fe-b015-5137-ac7d-d98e92fd1fe0 ;
-    eCH-0264:checks condition:c72d2966-4bfe-5345-87ad-a86ca3806c7a .
-
-inspectionpoint:482b51c0-543c-56b6-9f3f-2cd44a451f7c a eCH-0264:InspectionPoint ;
-    schema:name "Auslauf Vegetationszeit"@de,
-        "Sorties pendant la végétation"@fr,
-        "Periodo vegetativo: pascolo giornaliero"@it ;
-    schema:description "Auslauf Vegetationszeit: täglich mehrstündiger Weidegang und entsprechend genügend Weidefläche"@de ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "015"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "CE17846A0744CC3EE096AD1D9336FCBB"
-    ] ;
-    schema:position 15 ;
-    schema:isPartOf checklist:39ce49fe-b015-5137-ac7d-d98e92fd1fe0 ;
-    eCH-0264:checks condition:6853374c-3108-5516-84e7-6c857a28021d ,
-        condition:59e60022-f999-5ca7-9b35-860ceb2958bf .
+    eCH-0264:checks condition:c72d2966-4bfe-5345-87ad-a86ca3806c7a ,
+        condition:59e60022-f999-5ca7-9b35-860ceb2958bf ,
+        condition:6853374c-3108-5516-84e7-6c857a28021d .
 
 inspectionpoint:e45da72c-0f0c-5cb5-82f6-29628f1ef622 a eCH-0264:InspectionPoint ;
-    schema:name "Trinkwasser"@de,
-        "Approvisionnement en eau"@fr,
-        "Approvvigionamento con acqua"@it ;
-    schema:description "Versorgung mit einwandfreiem Trinkwasser gewährleistet"@de ;
+    schema:name "Fütterung und Tränke"@de,
+        "Alimentation et abreuvement"@fr,
+        "Foraggiamento e abbeveraggio"@it ;
+    schema:description "Die Versorgung mit einwandfreiem Trinkwasser ist gewährleistet. Eingesetzte und gelagerte Futtermittel sind konform: kein GVO, keine unerlaubten Zusatzstoffe und kein Palmfett. Es wird kein Soja eingesetzt, und säugende Kälber erhalten keine zusätzlichen Milchgaben."@de,
+        "L'approvisionnement en eau potable irréprochable est garanti. Les aliments pour animaux utilisés et stockés sont conformes: pas d'OGM, pas d'additifs non autorisés et pas de graisse de palme. Aucun soja n'est utilisé, et les veaux allaités ne reçoivent pas de lait supplémentaire."@fr,
+        "L'approvvigionamento con acqua potabile ineccepibile è garantito. Gli alimenti per animali impiegati e immagazzinati sono conformi: nessun OGM, nessun additivo non ammesso e nessun grasso di palma. Non è impiegata soia e i vitelli lattanti non ricevono latte supplementare."@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "017"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "D22A3B7CA6ED17B4A1153C974C71F265" ;
+        schema:name "017"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "D22A3B7CA6ED17B4A1153C974C71F265"
+        schema:value "79EC056289E2CF03C48AB71E408DCBE8" ;
+        schema:name "018"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "D6AE350A8C8D3BC9F995F5E40ED8F531" ;
+        schema:name "020"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "F9BA468698B63B89C72280AB0C6CC2C2" ;
+        schema:name "019"
     ] ;
     schema:position 17 ;
     schema:isPartOf checklist:39ce49fe-b015-5137-ac7d-d98e92fd1fe0 ;
-    eCH-0264:checks condition:d3781a83-f197-57b3-8f2d-73208394c202 .
-
-inspectionpoint:3952d4be-163d-5776-8356-35fb0f4b116b a eCH-0264:InspectionPoint ;
-    schema:name "Palmfett im Futter"@de,
-        "Huile/graisse de palme"@fr,
-        "olio/grasso di palma"@it ;
-    schema:description "kein Palmfett in eingesetzten Futtermitteln"@de ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "019"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "F9BA468698B63B89C72280AB0C6CC2C2"
-    ] ;
-    schema:position 19 ;
-    schema:isPartOf checklist:39ce49fe-b015-5137-ac7d-d98e92fd1fe0 ;
-    eCH-0264:checks condition:f7d14bba-d260-5395-a108-162b07f3a8f3 .
-
-inspectionpoint:d8b06759-ec91-5278-a66a-a2a22d6da059 a eCH-0264:InspectionPoint ;
-    schema:name "Fütterung"@de,
-        "Alimentation"@fr,
-        "Alimentazione"@it ;
-    schema:description "Kein Soja eingesetzt, keine zusätzl. Milchgaben an säugende Kälber"@de ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "020"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "D6AE350A8C8D3BC9F995F5E40ED8F531"
-    ] ;
-    schema:position 20 ;
-    schema:isPartOf checklist:39ce49fe-b015-5137-ac7d-d98e92fd1fe0 ;
-    eCH-0264:checks condition:e30e403c-4947-5ffc-b68f-ba223930101a ,
-        condition:5255ec22-0645-5d11-83b3-9fdaa242cbb5 .
+    eCH-0264:checks condition:d3781a83-f197-57b3-8f2d-73208394c202 ,
+        condition:2f4c9004-9169-5e87-bfa5-99c0e1bb7d63 ,
+        condition:5255ec22-0645-5d11-83b3-9fdaa242cbb5 ,
+        condition:81c5d7b9-2953-5d1f-a7c2-44ac8d0b4e39 ,
+        condition:82a21f6b-406d-5cdf-a654-facfa2bbe11d ,
+        condition:a9d0f4d1-fb63-545e-a149-2e0fe8d0d2fd ,
+        condition:e30e403c-4947-5ffc-b68f-ba223930101a ,
+        condition:f7d14bba-d260-5395-a108-162b07f3a8f3 ,
+        condition:ffb1bfe7-776c-5404-881c-a9d879c90793 .
 
 inspectionpoint:12b4c29d-fbbf-5db4-972f-5736193d97ed a eCH-0264:InspectionPoint ;
-    schema:name "Letzte ÖLN-/Bio-Kontrolle"@de,
-        "Dernier contrôle PER/Bio"@fr,
-        "Ultima ispezione PER/BIO"@it ;
-    schema:description "Letzte ÖLN-/Bio-Kontrolle: Bestätigung / Beweis"@de,
-        "Dernier contrôle PER/Bio, confirmation"@fr ;
+    schema:name "Berichte der öffentlich-rechtlichen Kontrollen"@de,
+        "Rapports des contrôles de droit public"@fr,
+        "Rapporti dei controlli di diritto pubblico"@it ;
+    schema:description "Die letzte ÖLN- bzw. Bio-Kontrolle, die letzte Tierschutz-Kontrolle und die letzte BTS-Kontrolle sind je mit einer Bestätigung oder einem Beweis belegt. Die Tierschutz-Kontrolle darf nicht vor dem 1.11.2020 stattgefunden haben."@de,
+        "Le dernier contrôle PER ou bio, le dernier contrôle de la protection des animaux et le dernier contrôle SST sont chacun attestés par une confirmation ou une preuve. Le contrôle de la protection des animaux ne doit pas avoir eu lieu avant le 1.11.2020."@fr,
+        "L'ultimo controllo PER o bio, l'ultimo controllo della protezione degli animali e l'ultimo controllo SSRA sono attestati ciascuno da una conferma o da una prova. Il controllo della protezione degli animali non deve aver avuto luogo prima del 1.11.2020."@it ;
     schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "001"
-    ], [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "F3F71330E5475BC5F0806AE798AEDD96"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:39ce49fe-b015-5137-ac7d-d98e92fd1fe0 ;
-    eCH-0264:checks condition:1780a6bf-8549-57f8-a15d-1b73e58b2a14 ,
-        condition:f8fcdae1-04a3-502e-9b59-1198b70149ba .
-
-inspectionpoint:e4be986e-dabd-5837-96f9-a03d7806b94e a eCH-0264:InspectionPoint ;
-    schema:name "Letzte Tierschutz-Kontrolle / Letzte BTS-Kontrolle"@de,
-        "Dernier contrôle Pani, SST"@fr,
-        "Ultima ispezione PAn, SSRA"@it ;
-    schema:description "Die letzte Tierschutz-Kontrolle und die letzte BTS-Kontrolle sind je mit einer Bestätigung oder einem Beweis belegt. Die Tierschutz-Kontrolle darf nicht vor dem 1.11.2020 stattgefunden haben."@de,
-        "Le dernier contrôle de la protection des animaux et le dernier contrôle SST sont chacun attestés par une confirmation ou une preuve. Le contrôle de la protection des animaux ne doit pas avoir eu lieu avant le 1.11.2020."@fr,
-        "L'ultimo controllo della protezione degli animali e l'ultimo controllo SSRA sono attestati ciascuno da una conferma o da una prova. Il controllo della protezione degli animali non deve aver avuto luogo prima dell'1.11.2020."@it ;
-    schema:identifier [
+        schema:value "F3F71330E5475BC5F0806AE798AEDD96" ;
+        schema:name "001"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
         schema:value "94393119EF603C458B7A2087D403EE6E" ;
@@ -253,9 +193,10 @@ inspectionpoint:e4be986e-dabd-5837-96f9-a03d7806b94e a eCH-0264:InspectionPoint 
         schema:value "AEBE03FF32A3646E02D1776330DBDE92" ;
         schema:name "004"
     ] ;
-    schema:position 2 ;
+    schema:position 1 ;
     schema:isPartOf checklist:39ce49fe-b015-5137-ac7d-d98e92fd1fe0 ;
-    eCH-0264:checks condition:1780a6bf-8549-57f8-a15d-1b73e58b2a14 .
+    eCH-0264:checks condition:1780a6bf-8549-57f8-a15d-1b73e58b2a14 ,
+        condition:f8fcdae1-04a3-502e-9b59-1198b70149ba .
 
 inspectionpoint:853f25d9-bf67-5d88-b923-f38822588ad9 a eCH-0264:InspectionPoint ;
     schema:name "Einstreu, Sauberkeit"@de,
@@ -280,70 +221,42 @@ inspectionpoint:853f25d9-bf67-5d88-b923-f38822588ad9 a eCH-0264:InspectionPoint 
         condition:d61e9b4a-681d-59bc-ab97-350e774e3dce .
 
 inspectionpoint:baa27fd6-81c4-5e3b-a2fb-328c3b0ca8c6 a eCH-0264:InspectionPoint ;
-    schema:name "Tierschutz Gebäude"@de,
-        "Opani bâtiments"@fr,
-        "Stabulazioni e attrezzature secondo OPAn"@it ;
-    schema:description "Stallungen und Einrichtungen gemäss TSCHV,"@de,
-        "Étables et installations conformes à l'Opani"@fr ;
+    schema:name "Tierschutz und Tierverkehr (gesetzliche Anforderungen)"@de,
+        "Protection et trafic des animaux (exigences légales)"@fr,
+        "Protezione e traffico degli animali (requisiti legali)"@it ;
+    schema:description "Dieser Punkt bündelt gesetzliche Anforderungen aus Tierschutz und Tierverkehr. Zu prüfen ist, ob Stallungen und Einrichtungen der Tierschutzverordnung (TSchV) entsprechen, die maximal zulässige Tierzahl nicht überschritten ist, die Tiere korrekt identifiziert sind und die Meldungen an die Tierverkehrsdatenbank (TVD) korrekt erfolgen."@de,
+        "Ce point regroupe des exigences légales relevant de la protection des animaux et du trafic des animaux. Il faut vérifier si les étables et les installations sont conformes à l'ordonnance sur la protection des animaux (OPAn), si le nombre maximal d'animaux admis n'est pas dépassé, si les animaux sont correctement identifiés et si les notifications à la banque de données sur le trafic des animaux (BDTA) sont correctes."@fr,
+        "Questo punto raggruppa requisiti legali in materia di protezione degli animali e di traffico di animali. Occorre verificare se le stalle e gli impianti sono conformi all'ordinanza sulla protezione degli animali (OPAn), se il numero massimo di animali ammesso non è superato, se gli animali sono identificati correttamente e se le notifiche alla banca dati sul traffico di animali (BDTA) sono corrette."@it ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "008"
-    ], [
+        schema:propertyID "Agricheck key" ;
+        schema:value "E11FCCD491479272EEDF795C7BFE7272" ;
+        schema:name "008"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Agricheck key" ;
-        schema:value "E11FCCD491479272EEDF795C7BFE7272"
+        schema:value "5A7C6C254964E522EE6FAA160A386F99" ;
+        schema:name "011"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Agricheck key" ;
+        schema:value "CDC9285C1F6E76AFE5E7491C32ED4DB1" ;
+        schema:name "010"
     ] ;
     schema:position 8 ;
     schema:isPartOf checklist:39ce49fe-b015-5137-ac7d-d98e92fd1fe0 ;
     eCH-0264:checks condition:9393a3c2-8d60-58c4-879e-2ea01428fd1b ,
         condition:5d9bb979-e9af-5e43-9079-413a03e7003f ,
-        condition:c42e8a59-3f41-5ab3-97c7-d6d9a14059d1 .
-
-inspectionpoint:63fbbc80-2e69-598f-9acf-61248e0dc0eb a eCH-0264:InspectionPoint ;
-    schema:name "Maximale Tierzahl"@de,
-        "Nombre maximum d'animaux"@fr,
-        "Numero massimo di animali"@it ;
-    schema:description "Max. zulässige Tierzahl nicht überschritten"@de,
-        "Nombre maximum d'animaux toléré respecté Nombre maximum d'animaux toléré respecté"@fr,
-        "Numero massimo di animali ammesso non superato"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "010"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "CDC9285C1F6E76AFE5E7491C32ED4DB1"
-    ] ;
-    schema:position 10 ;
-    schema:isPartOf checklist:39ce49fe-b015-5137-ac7d-d98e92fd1fe0 ;
-    eCH-0264:checks condition:815efa66-0b91-5837-b0a2-df2d0c30431e ,
-        condition:d1b1831a-659a-5355-ac7c-cc0f8b6fe8d5 .
-
-inspectionpoint:f091430f-76ca-5197-9696-5575a6ed5fd2 a eCH-0264:InspectionPoint ;
-    schema:name "Meldungen TVD, Tieridentifikation"@de,
-        "Annonces BDTA, Marquages"@fr,
-        "Identificazione degli animali, BDTA"@it ;
-    schema:description "Korrekte Tieridentifikation, korrekte Meldungen an TVD"@de,
-        "Marquage des animaux correct, annonces à la BDTA correctes Marquage des animaux correct, annonces à la BDTA correctes"@fr,
-        "Identificazione degli animali corretta, notifiche alla BDTA corrette"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "011"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "5A7C6C254964E522EE6FAA160A386F99"
-    ] ;
-    schema:position 11 ;
-    schema:isPartOf checklist:39ce49fe-b015-5137-ac7d-d98e92fd1fe0 ;
-    eCH-0264:checks condition:7df64e6c-7bd3-579b-ac2b-eba89b7be317 ,
-        condition:c1ecfb86-acc1-5c77-8d21-e9c8d9578a43 ,
+        condition:c42e8a59-3f41-5ab3-97c7-d6d9a14059d1 ,
+        condition:1965b787-51af-5619-8edc-7256ab108a6b ,
         condition:4812d34b-6d96-59c6-95a8-935501246dce ,
-        condition:dccc37ab-f188-55e6-9c70-ef74f5541cc9 ,
-        condition:1965b787-51af-5619-8edc-7256ab108a6b .
+        condition:7df64e6c-7bd3-579b-ac2b-eba89b7be317 ,
+        condition:815efa66-0b91-5837-b0a2-df2d0c30431e ,
+        condition:c1ecfb86-acc1-5c77-8d21-e9c8d9578a43 ,
+        condition:d1b1831a-659a-5355-ac7c-cc0f8b6fe8d5 ,
+        condition:dccc37ab-f188-55e6-9c70-ef74f5541cc9 .
 
 inspectionpoint:f1b5535a-eb64-5748-ae95-f4521238d42d a eCH-0264:InspectionPoint ;
     schema:name "Medikamente und TMV"@de,
@@ -369,29 +282,3 @@ inspectionpoint:f1b5535a-eb64-5748-ae95-f4521238d42d a eCH-0264:InspectionPoint 
         condition:1015120c-9887-5a0e-979f-ef8f392ae732 ,
         condition:828020d0-6148-58dc-a45d-a8841310e1d4 ,
         condition:54bea9e1-0edf-5fbd-b4c8-3604ba1ca9f7 .
-
-inspectionpoint:4f9e628d-430b-5e17-9f51-9cb213578773 a eCH-0264:InspectionPoint ;
-    schema:name "Konformität Futter"@de,
-        "Aliments conformes"@fr,
-        "foraggi conformi"@it ;
-    schema:description "Eingesetzte und gelagerte Futtermittel sind konform (kein GVO, keine unerlaubten Zusatzstoffe etc.)"@de,
-        "Aliments utilisés et stockés sont conformes (pas d'OGM, pas d'intrants non permis etc.)"@fr,
-        "I foraggi impiegati e stoccati sono conformi (niente OGM, niente additivi vietati ecc.)"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck code" ;
-        schema:value "018"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Agricheck key" ;
-        schema:value "79EC056289E2CF03C48AB71E408DCBE8"
-    ] ;
-    schema:position 18 ;
-    schema:isPartOf checklist:39ce49fe-b015-5137-ac7d-d98e92fd1fe0 ;
-    eCH-0264:checks condition:ffb1bfe7-776c-5404-881c-a9d879c90793 ,
-        condition:2f4c9004-9169-5e87-bfa5-99c0e1bb7d63 ,
-        condition:81c5d7b9-2953-5d1f-a7c2-44ac8d0b4e39 ,
-        condition:a9d0f4d1-fb63-545e-a149-2e0fe8d0d2fd ,
-        condition:82a21f6b-406d-5cdf-a654-facfa2bbe11d ,
-        condition:f7d14bba-d260-5395-a108-162b07f3a8f3 ,
-        condition:e30e403c-4947-5ffc-b68f-ba223930101a .

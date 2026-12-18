@@ -20,154 +20,53 @@ checklist:32744430-653a-589d-a4e7-766e7393f96c a eCH-0264:Checklist ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:8b498eb5-b24f-5e26-aa1d-e5438ae7a09d a eCH-0264:Checklist ;
-    schema:name "Sömmerung_Angaben"@de,
-        "Estivage_Données"@fr,
-        "Estivazione_Indicazioni"@it ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "14.01_2017"
-    ], [
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBE031D05E0532D0E870A0EAF" ;
+        schema:name "14.01_2017"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBE031D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
-    schema:position 1 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:a644d9cb-cb73-5218-8b57-a85319a88171 a eCH-0264:Checklist ;
-    schema:name "Sömmerung_Dokumente und Aufzeichnungen"@de,
-        "Estivage_Documents et enregistrements"@fr,
-        "Estivazione_Documenti e registrazioni"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "14.02_2024"
-    ], [
+        schema:value "57A74BCEBE951D05E0532D0E870A0EAF" ;
+        schema:name "14.02_2024"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBE951D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
-    schema:position 2 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a a eCH-0264:Checklist ;
-    schema:name "Sömmerung_Bewirtschaftungsanforderungen allgemein"@de,
-        "Estivage_Exigences générales en matière d'exploitation"@fr,
-        "Estivazione_Condizioni di gestione in generale"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "14.03_2024"
-    ], [
+        schema:value "57A74BCEBE9C1D05E0532D0E870A0EAF" ;
+        schema:name "14.03_2024"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBE9C1D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
-    schema:position 3 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:a7ac7721-821e-5887-817d-bb06ab8dab13 a eCH-0264:Checklist ;
-    schema:name "Sömmerung_Bewirtschaftungsanforderungen für Schafweiden mit ständiger Behirtung"@de,
-        "Estivage_Exigences concernant l'exploitation des pâturages de moutons avec surveillance permanente par un berger"@fr,
-        "Estivazione_Condizioni di gestione per i pascoli destinati agli ovini con sorveglianza permanente"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "14.04_2024"
-    ], [
+        schema:value "57A74BCEBEAE1D05E0532D0E870A0EAF" ;
+        schema:name "14.04_2024"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBEAE1D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
-    schema:position 4 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:5211fc74-749f-572f-b70d-10f596fa342a ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:bd40e25c-b828-5e61-8ebe-44a23cc6e1bf a eCH-0264:Checklist ;
-    schema:name "Sömmerung_Bewirtschaftungsanforderungen für Schafweiden mit Umtriebsweide"@de,
-        "Estivage_Exigences concernant l'exploitation des pâturages de moutons avec pâturage tournant"@fr,
-        "Estivazione_Condizioni di gestione per i pascoli destinati agli ovini con pascolo da rotazione"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "14.05_2024"
-    ], [
+        schema:value "57A74BCEBEBC1D05E0532D0E870A0EAF" ;
+        schema:name "14.05_2024"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBEBC1D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
-    schema:position 5 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:052a61d0-4694-5a51-a8a5-d4d15eda9404 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:35ecfe42-ce4b-5717-9ada-56997585eb2e a eCH-0264:Checklist ;
-    schema:name "Sömmerung: Gewässer-, Umwelt-, Natur- und Heimatschutz sowie Tierschutz"@de,
-        "Estivage: protection des eaux, de l'environnement, de la nature et du paysage et protection des animaux"@fr,
-        "Estivazione: protezione delle acque, dell'ambiente, della natura e del paesaggio nonché degli animali"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "14.06_2017"
-    ], [
+        schema:value "57A74BCEC3EC1D05E0532D0E870A0EAF" ;
+        schema:name "14.06_2017"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEC3EC1D05E0532D0E870A0EAF"
+        schema:value "D21C9F2A93694CB48564CE922D20643F" ;
+        schema:name "14.07_2024"
     ] ;
-    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
-    schema:position 6 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:bc3582bf-7567-5d58-9098-dd45ffdf8f59 a eCH-0264:Checklist ;
-    schema:name "Sömmerung_Herdenschutz"@de,
-        "Estivage_protection des troupeaux"@fr,
-        "Estivazione_protezione del bestiame"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "14.07_2024"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "D21C9F2A93694CB48564CE922D20643F"
-    ] ;
-    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
-    schema:position 7 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:9d8ff6af-6368-5e37-9263-c38742880b4d ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
+    eCH-0264:appliesTo program:052a61d0-4694-5a51-a8a5-d4d15eda9404 ,
+        program:5211fc74-749f-572f-b70d-10f596fa342a ,
+        program:9d8ff6af-6368-5e37-9263-c38742880b4d ,
+        program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
 
 inspectionpoint:50667b53-4578-5269-b124-9f2116442067 a eCH-0264:InspectionPoint ;
     schema:name "Angaben: Tierbestand, Flächen und Weidedauer"@de,
@@ -201,7 +100,7 @@ inspectionpoint:50667b53-4578-5269-b124-9f2116442067 a eCH-0264:InspectionPoint 
         schema:name "14.01_2017, 04"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:8b498eb5-b24f-5e26-aa1d-e5438ae7a09d ;
+    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
     eCH-0264:checks condition:fbc37aa0-15c8-5504-a372-17ffad3586a7 ,
         condition:8925930e-04ad-513c-a27f-e8383307babc ,
         condition:c807e2cd-4528-5756-9a82-ef159caa3943 ,
@@ -238,8 +137,8 @@ inspectionpoint:2c1e523b-4f69-54de-9233-58915d055a29 a eCH-0264:InspectionPoint 
         schema:value "A313DE0F49C74804A2A82E1A35FCE466" ;
         schema:name "14.02_2024, 02"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:a644d9cb-cb73-5218-8b57-a85319a88171 ;
+    schema:position 10 ;
+    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
     eCH-0264:checks condition:68267352-f56f-58f0-af86-f8efb7e27e55 ,
         condition:2e748fda-6491-54a0-a068-d194774fd23f ,
         condition:844a56cc-0248-5ba0-a801-fc008a0fac9a ,
@@ -264,8 +163,8 @@ inspectionpoint:bb80cfa6-312d-5516-aed2-e8174f99e572 a eCH-0264:InspectionPoint 
         schema:value "57A74BCEBE991D05E0532D0E870A0EAF" ;
         schema:name "14.02_2024, 04"
     ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:a644d9cb-cb73-5218-8b57-a85319a88171 ;
+    schema:position 7 ;
+    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
     eCH-0264:checks condition:e06d7eb5-29b6-5510-9b06-3446e22cf325 ,
         condition:300a8630-dc16-5537-9907-f3ea770bcfe6 .
 
@@ -282,8 +181,8 @@ inspectionpoint:fd371108-0940-5dd4-ab2e-14c03d11154d a eCH-0264:InspectionPoint 
         schema:value "57A74BCEBE9A1D05E0532D0E870A0EAF" ;
         schema:name "14.02_2024, 05"
     ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:a644d9cb-cb73-5218-8b57-a85319a88171 ;
+    schema:position 2 ;
+    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
     eCH-0264:checks condition:a6fdb8da-7935-5ec3-9f2a-2b04408601ad ,
         condition:c526d0f8-358c-5a25-a551-a78d8d42f27b ,
         condition:38287675-8160-5019-a092-23664a7e3625 .
@@ -301,8 +200,8 @@ inspectionpoint:bb4fdcfa-ed82-5eba-8e92-71a291a0cb1f a eCH-0264:InspectionPoint 
         schema:value "9B00C0D09306408BA45548E0CB2B8B78" ;
         schema:name "14.02_2024, 08"
     ] ;
-    schema:position 8 ;
-    schema:isPartOf checklist:a644d9cb-cb73-5218-8b57-a85319a88171 ;
+    schema:position 17 ;
+    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
     eCH-0264:checks condition:dfd03d13-d17e-5299-8248-72c8573c0299 ,
         condition:eeb0f49c-78e3-55ef-8c88-7910a67fdf0a .
 
@@ -319,8 +218,8 @@ inspectionpoint:718df9ed-fa38-5e93-9d54-4d9d43a85e26 a eCH-0264:InspectionPoint 
         schema:value "85E5D628AB5A4B998010A8A995BB0CCE" ;
         schema:name "14.02_2024, 09"
     ] ;
-    schema:position 9 ;
-    schema:isPartOf checklist:a644d9cb-cb73-5218-8b57-a85319a88171 ;
+    schema:position 6 ;
+    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
     eCH-0264:checks condition:176419f3-3599-5a57-9ead-6d980b05faee .
 
 inspectionpoint:24789def-049a-5ef7-b116-785a14aeb8d6 a eCH-0264:InspectionPoint ;
@@ -360,8 +259,8 @@ inspectionpoint:24789def-049a-5ef7-b116-785a14aeb8d6 a eCH-0264:InspectionPoint 
         schema:value "57A74BCEBEAD1D05E0532D0E870A0EAF" ;
         schema:name "14.03_2024, 17"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a ;
+    schema:position 16 ;
+    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
     eCH-0264:checks condition:fbe809d5-5909-5cf0-a521-2ac7604fe9d1 ,
         condition:7cedb895-bd24-5ec1-b1e3-9530b292848a ,
         condition:00604ae3-4de0-5732-816e-86153cef27b5 ,
@@ -382,8 +281,8 @@ inspectionpoint:ce16eb47-f9e5-5172-ae44-079ffa8b4735 a eCH-0264:InspectionPoint 
         schema:value "57A74BCEBE9E1D05E0532D0E870A0EAF" ;
         schema:name "14.03_2024, 02"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a ;
+    schema:position 8 ;
+    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
     eCH-0264:checks condition:a3878354-6c8e-5462-9ef0-56bdae943b1d .
 
 inspectionpoint:98b51c7b-8428-5cd9-892e-1a25f70cf491 a eCH-0264:InspectionPoint ;
@@ -423,8 +322,8 @@ inspectionpoint:98b51c7b-8428-5cd9-892e-1a25f70cf491 a eCH-0264:InspectionPoint 
         schema:value "F8CBD8B71F074F9A95EF49EE5BD57775" ;
         schema:name "14.03_2024, 18"
     ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a ;
+    schema:position 12 ;
+    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
     eCH-0264:checks condition:1d093700-53cb-58a0-af14-ae2678075ac3 ,
         condition:006adb25-57ee-53e6-b8d2-e8f997db8249 ,
         condition:022d5b7f-d78c-593d-9682-5005e1f16bbe ,
@@ -452,8 +351,8 @@ inspectionpoint:0aafb0c6-92fb-5488-8509-6d296ee6e40b a eCH-0264:InspectionPoint 
         schema:value "57A74BCEBEA21D05E0532D0E870A0EAF" ;
         schema:name "14.03_2024, 06"
     ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a ;
+    schema:position 11 ;
+    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
     eCH-0264:checks condition:8f2cf443-1241-5d87-9913-d43aa07975b2 ,
         condition:00842806-b34c-5434-8f01-282b5b99895f .
 
@@ -500,8 +399,8 @@ inspectionpoint:b4ae9138-390d-5c7d-9c48-c796c6ba454d a eCH-0264:InspectionPoint 
         schema:value "57A74BCEBEA81D05E0532D0E870A0EAF" ;
         schema:name "14.03_2024, 12"
     ] ;
-    schema:position 7 ;
-    schema:isPartOf checklist:5b1a3e52-5ba9-5314-be83-2beec4c2595a ;
+    schema:position 4 ;
+    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
     eCH-0264:checks condition:a93dbeb3-bf51-5967-97ae-0c73f290481c ,
         condition:111a5b24-1630-5177-9654-6fd9db5770a9 ,
         condition:388681cf-d9b1-5a48-9ee1-971300320b85 ,
@@ -540,8 +439,8 @@ inspectionpoint:9a6375d3-0aa3-5ba8-8b0a-401acfb7646e a eCH-0264:InspectionPoint 
         schema:value "57A74BCEBEB81D05E0532D0E870A0EAF" ;
         schema:name "14.04_2024, 10"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:a7ac7721-821e-5887-817d-bb06ab8dab13 ;
+    schema:position 14 ;
+    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
     eCH-0264:checks condition:22077b14-bd71-5bf9-887c-6a8e68f2984d ,
         condition:1dd5c8cb-abbe-5d1a-b848-bd8f7a9f9ca3 ,
         condition:96d22037-5e86-5fe2-8b9b-5e25b304d153 ,
@@ -566,8 +465,8 @@ inspectionpoint:d8430bbc-27a8-5304-8c56-4f098e94cc3b a eCH-0264:InspectionPoint 
         schema:value "57A74BCEBEC01D05E0532D0E870A0EAF" ;
         schema:name "14.05_2024, 04"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:bd40e25c-b828-5e61-8ebe-44a23cc6e1bf ;
+    schema:position 15 ;
+    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
     eCH-0264:checks condition:01e19d20-887b-5038-805a-2c9a9ac2596e ,
         condition:5474d804-94ce-595a-9a3c-57021533aeca .
 
@@ -626,9 +525,8 @@ inspectionpoint:a31cba7e-5bb4-52d6-962b-93fa82ee4835 a eCH-0264:InspectionPoint 
         schema:value "57A74BCEBEC61D05E0532D0E870A0EAF" ;
         schema:name "14.05_2024, 10"
     ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:bd40e25c-b828-5e61-8ebe-44a23cc6e1bf ,
-        checklist:a7ac7721-821e-5887-817d-bb06ab8dab13 ;
+    schema:position 13 ;
+    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
     eCH-0264:checks condition:b461cd15-08e8-5b16-a317-2271c0d1e1ff ,
         condition:025ac485-4897-5258-bddb-08d4953b45fb ,
         condition:e25fdca4-d538-590a-8eb2-141aadf6ce93 ,
@@ -647,8 +545,8 @@ inspectionpoint:a33225d1-6b64-5b60-a8b4-e89874d3bb43 a eCH-0264:InspectionPoint 
         schema:value "57A74BCEB24C1D05E0532D0E870A0EAF" ;
         schema:name "14.06_2017, 01"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:35ecfe42-ce4b-5717-9ada-56997585eb2e ;
+    schema:position 5 ;
+    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
     eCH-0264:checks condition:5d9204c7-a418-5609-a077-5beb104baa71 .
 
 inspectionpoint:90f4ad24-e51d-5325-8cac-d67e5743b20f a eCH-0264:InspectionPoint ;
@@ -676,8 +574,8 @@ inspectionpoint:90f4ad24-e51d-5325-8cac-d67e5743b20f a eCH-0264:InspectionPoint 
         schema:value "57A74BCEC3EF1D05E0532D0E870A0EAF" ;
         schema:name "14.06_2017, 04"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:35ecfe42-ce4b-5717-9ada-56997585eb2e ;
+    schema:position 9 ;
+    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
     eCH-0264:checks condition:1dfddcbc-948d-510d-ad4d-257daa320c4b ,
         condition:0958ee2d-0d03-5be3-b7b4-aede635be82f ,
         condition:e5a900ef-10fa-5c25-9289-4833133fc909 .
@@ -695,7 +593,7 @@ inspectionpoint:09b587a6-07ce-54ff-a3b7-c245b85a5a20 a eCH-0264:InspectionPoint 
         schema:value "6961D57786BF4B609119FD11F5ECD71E" ;
         schema:name "14.07_2024, 01"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:bc3582bf-7567-5d58-9098-dd45ffdf8f59 ;
+    schema:position 3 ;
+    schema:isPartOf checklist:32744430-653a-589d-a4e7-766e7393f96c ;
     eCH-0264:checks condition:896bb7e0-3602-5a95-b07d-6f17cd81ce9d ,
         condition:1916964d-48b1-5e92-a3e5-309d8435c351 .
