@@ -1,0 +1,57 @@
+# ==============================================================================
+# HALTUNGSFORM
+# ==============================================================================
+#
+# Housing systems for animals that conditions depend on. Own list.
+# See README.md for sources and organisation.
+
+@prefix codelist:        <https://agriculture.ld.admin.ch/eCH-0264/1/codelist/> .
+@prefix housing:         <https://agriculture.ld.admin.ch/eCH-0264/1/housing/> .
+@prefix schema:          <http://schema.org/> .
+
+codelist:HousingSystem a schema:CategoryCodeSet ;
+    schema:name "Haltungsform"@de ;
+    schema:description "Formen der Tierhaltung, von denen Anforderungen des Tierschutzes und von Labelprogrammen abhängen. Ein Betrieb kann mehrere Haltungsformen haben."@de ;
+    schema:hasCategoryCode housing:Tethered,
+        housing:LooseHousing,
+        housing:OutdoorRun,
+        housing:OutdoorClimateArea,
+        housing:Pasture,
+        housing:FreeRange .
+
+housing:Tethered a schema:CategoryCode ;
+    schema:inCodeSet codelist:HousingSystem ;
+    schema:codeValue "Tethered" ;
+    schema:name "Anbindehaltung"@de ;
+    schema:description "Die Tiere sind im Stall an einem Standplatz angebunden."@de .
+
+housing:LooseHousing a schema:CategoryCode ;
+    schema:inCodeSet codelist:HousingSystem ;
+    schema:codeValue "LooseHousing" ;
+    schema:name "Laufstallhaltung"@de ;
+    schema:description "Die Tiere bewegen sich im Stall frei, einzeln oder in Gruppen, zum Beispiel in einem Liegeboxenlaufstall oder in Buchten."@de .
+
+housing:OutdoorRun a schema:CategoryCode ;
+    schema:inCodeSet codelist:HousingSystem ;
+    schema:codeValue "OutdoorRun" ;
+    schema:name "Haltung mit Auslauf"@de ;
+    schema:description "Die Tiere haben Zugang zu einer befestigten oder unbefestigten Auslauffläche im Freien, zum Beispiel einem Laufhof."@de .
+
+housing:OutdoorClimateArea a schema:CategoryCode ;
+    schema:inCodeSet codelist:HousingSystem ;
+    schema:codeValue "OutdoorClimateArea" ;
+    schema:name "Haltung mit Aussenklimabereich"@de ;
+    schema:alternateName "AKB"@de ;
+    schema:description "Die Tiere haben Zugang zu einem überdachten Bereich mit Aussenklima, zum Beispiel einem Wintergarten bei Geflügel."@de .
+
+housing:Pasture a schema:CategoryCode ;
+    schema:inCodeSet codelist:HousingSystem ;
+    schema:codeValue "Pasture" ;
+    schema:name "Weidehaltung"@de ;
+    schema:description "Die Tiere haben während der Vegetationsperiode Zugang zu einer Weide."@de .
+
+housing:FreeRange a schema:CategoryCode ;
+    schema:inCodeSet codelist:HousingSystem ;
+    schema:codeValue "FreeRange" ;
+    schema:name "Freilandhaltung"@de ;
+    schema:description "Die Tiere werden dauernd im Freien gehalten und haben einen Witterungsschutz."@de .

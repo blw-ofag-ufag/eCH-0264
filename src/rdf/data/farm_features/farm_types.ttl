@@ -1,0 +1,151 @@
+# ==============================================================================
+# BETRIEBSFORM
+# ==============================================================================
+#
+# Farm types of AGIS (element farmType), with their counterparts in eCH-0309.
+# See README.md for sources and organisation.
+
+@prefix codelist:        <https://agriculture.ld.admin.ch/eCH-0264/1/codelist/> .
+@prefix farmtype:        <https://agriculture.ld.admin.ch/eCH-0264/1/farmtype/> .
+@prefix schema:          <http://schema.org/> .
+@prefix skos:            <http://www.w3.org/2004/02/skos/core#> .
+
+codelist:FarmType a schema:CategoryCodeSet ;
+    schema:name "Betriebsform"@de ;
+    schema:description "Formen von Betrieben und weiteren Einheiten, die im Agrarpolitischen Informationssystem (AGIS) geführt werden. Die Codes entsprechen dem Merkmal farmType der AGIS-Betriebsdaten."@de ;
+    schema:hasCategoryCode farmtype:01,
+        farmtype:02,
+        farmtype:04,
+        farmtype:05,
+        farmtype:06,
+        farmtype:09,
+        farmtype:10,
+        farmtype:11,
+        farmtype:12,
+        farmtype:13,
+        farmtype:14,
+        farmtype:15,
+        farmtype:16,
+        farmtype:17,
+        farmtype:20 .
+
+farmtype:01 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "01" ;
+    schema:name "Ganzjahresbetrieb"@de,
+        "Exploitation à l'année"@fr ;
+    schema:alternateName "Betrieb"@de ;
+    schema:description "Landwirtschaftliches Unternehmen, das Pflanzenbau oder Nutztierhaltung betreibt, eine oder mehrere Produktionsstätten umfasst, selbständig ist und während des ganzen Jahres bewirtschaftet wird (Art. 6 Abs. 1 LBV)."@de ;
+    skos:exactMatch <https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/1> .
+
+farmtype:02 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "02" ;
+    schema:name "Produktionsstätte"@de,
+        "Unité de production"@fr ;
+    schema:description "Einheit von Land, Gebäuden und Einrichtungen eines Betriebs, die räumlich als solche erkennbar und von anderen Produktionsstätten getrennt ist (Art. 6 Abs. 2 LBV)."@de ;
+    skos:exactMatch <https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/2> .
+
+farmtype:04 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "04" ;
+    schema:name "Gemeinschaftsweidebetrieb"@de,
+        "Exploitation de pâturage communautaire"@fr ;
+    schema:description "Landwirtschaftliches Unternehmen, das der gemeinschaftlichen Weidehaltung von Tieren dient und Gemeinschaftsweiden aufweist (Art. 8 LBV)."@de ;
+    skos:exactMatch <https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/4> .
+
+farmtype:05 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "05" ;
+    schema:name "Sömmerungsbetrieb"@de,
+        "Exploitation d'estivage"@fr ;
+    schema:description "Landwirtschaftliches Unternehmen, das der Sömmerung von Tieren dient, von den Betrieben der Bestösser örtlich getrennt ist und Sömmerungsweiden aufweist (Art. 9 LBV)."@de ;
+    skos:exactMatch <https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/5> .
+
+farmtype:06 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "06" ;
+    schema:name "Betriebsgemeinschaft"@de,
+        "Communauté d'exploitation"@fr ;
+    schema:alternateName "BG"@de ;
+    schema:description "Zusammenschluss von zwei oder mehr Betrieben zu einem einzigen Betrieb (Art. 10 LBV)."@de ;
+    skos:exactMatch <https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/6> .
+
+farmtype:09 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "09" ;
+    schema:name "Viehhandelsunternehmen mit Stallungen und Einrichtungen zum Halten von Tieren"@de,
+        "Entreprise de marchand de bétail disposant de locaux de stabulation et d'installations destinés à la détention d'animaux"@fr ;
+    schema:description "Unternehmen des Viehhandels, das Tiere in eigenen Stallungen und Einrichtungen hält. Viehhandel ohne Stallungen gehört nicht dazu."@de ;
+    skos:exactMatch <https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/9> .
+
+farmtype:10 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "10" ;
+    schema:name "Wanderherde"@de,
+        "Troupeaux en transhumance"@fr ;
+    schema:description "Herde, die ohne festen Standort von Weidegebiet zu Weidegebiet zieht."@de ;
+    skos:exactMatch <https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/10> .
+
+farmtype:11 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "11" ;
+    schema:name "Tierklinik"@de,
+        "Clinique vétérinaire"@fr ;
+    schema:description "Tierärztliche Einrichtung, in der Tiere zur Behandlung gehalten werden."@de ;
+    skos:exactMatch <https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/11> .
+
+farmtype:12 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "12" ;
+    schema:name "Schlachtbetrieb"@de,
+        "Abattoir"@fr ;
+    schema:description "Betrieb, in dem Tiere zur Gewinnung von Lebensmitteln geschlachtet werden."@de ;
+    skos:exactMatch <https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/12> .
+
+farmtype:13 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "13" ;
+    schema:name "Viehmarkt, Viehauktion, Viehausstellung und ähnliche Veranstaltung"@de,
+        "Marché de bétail, vente aux enchères de bétail, exposition de bétail et autre manifestation semblable"@fr ;
+    schema:description "Zeitlich begrenzte Veranstaltung, an der Tiere aus verschiedenen Tierhaltungen zusammenkommen."@de ;
+    skos:exactMatch <https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/13> .
+
+farmtype:14 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "14" ;
+    schema:name "Betriebszweiggemeinschaft"@de,
+        "Communauté partielle d'exploitation"@fr ;
+    schema:alternateName "BZG"@de ;
+    schema:description "Zusammenarbeit mehrerer Betriebe, die Nutztiere gemeinsam halten oder einen Teil ihrer Betriebszweige gemeinsam führen (Art. 12 LBV)."@de ;
+    skos:exactMatch <https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/14> .
+
+farmtype:15 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "15" ;
+    schema:name "Nichtkommerzielle Tierhaltung"@de,
+        "Unité d'élevage non commercial"@fr ;
+    schema:description "Tierhaltung ohne Erwerbszweck, zum Beispiel eine Hobbytierhaltung."@de ;
+    skos:exactMatch <https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/15> .
+
+farmtype:16 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "16" ;
+    schema:name "ÖLN-Gemeinschaft"@de,
+        "Communauté PER"@fr ;
+    schema:description "Zusammenschluss von Betrieben, die den ökologischen Leistungsnachweis (ÖLN) ganz oder teilweise gemeinsam erfüllen."@de .
+
+farmtype:17 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "17" ;
+    schema:name "Vergärungs- und Kompostierungsanlage sowie Nährstoffpool"@de,
+        "Installation de méthanisation et de compostage ainsi que pool d'éléments fertilisants"@fr ;
+    schema:description "Anlage, die Hofdünger und andere organische Stoffe vergärt oder kompostiert, sowie Zusammenschluss zur Verteilung von Nährstoffen."@de .
+
+farmtype:20 a schema:CategoryCode ;
+    schema:inCodeSet codelist:FarmType ;
+    schema:codeValue "20" ;
+    schema:name "Tierhaltung"@de,
+        "Unité d'élevage"@fr ;
+    schema:description "Stallungen und Einrichtungen zum regelmässigen Halten von Tieren auf einer Produktionsstätte, einem Sömmerungs- oder einem Gemeinschaftsweidebetrieb (Art. 11 LBV)."@de ;
+    skos:exactMatch <https://agriculture.ld.admin.ch/eCH-0309/1/farmtype/20> .

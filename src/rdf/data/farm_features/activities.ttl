@@ -1,0 +1,63 @@
+# ==============================================================================
+# TÄTIGKEIT
+# ==============================================================================
+#
+# Activities of a farm that conditions depend on. Own list.
+# See README.md for sources and organisation.
+
+@prefix codelist:        <https://agriculture.ld.admin.ch/eCH-0264/1/codelist/> .
+@prefix activity:        <https://agriculture.ld.admin.ch/eCH-0264/1/activity/> .
+@prefix schema:          <http://schema.org/> .
+
+codelist:Activity a schema:CategoryCodeSet ;
+    schema:name "Tätigkeit"@de ;
+    schema:description "Tätigkeiten eines Betriebs, von denen Anforderungen abhängen und die sich nicht aus seinen Tieren, Kulturen oder Programmen ergeben."@de ;
+    schema:hasCategoryCode activity:MilkProduction,
+        activity:OnFarmProcessing,
+        activity:Employment,
+        activity:FertilizerTransfer,
+        activity:Irrigation,
+        activity:Summering,
+        activity:AnimalTransport .
+
+activity:MilkProduction a schema:CategoryCode ;
+    schema:inCodeSet codelist:Activity ;
+    schema:codeValue "MilkProduction" ;
+    schema:name "Verkehrsmilchproduktion"@de ;
+    schema:description "Der Betrieb produziert Milch, die er abliefert, verarbeitet oder direkt vermarktet."@de .
+
+activity:OnFarmProcessing a schema:CategoryCode ;
+    schema:inCodeSet codelist:Activity ;
+    schema:codeValue "OnFarmProcessing" ;
+    schema:name "Hofverarbeitung und Direktvermarktung"@de ;
+    schema:description "Der Betrieb verarbeitet eigene Erzeugnisse oder verkauft Erzeugnisse direkt an Konsumentinnen und Konsumenten."@de .
+
+activity:Employment a schema:CategoryCode ;
+    schema:inCodeSet codelist:Activity ;
+    schema:codeValue "Employment" ;
+    schema:name "Beschäftigung von Arbeitskräften"@de ;
+    schema:description "Der Betrieb beschäftigt Angestellte, Lernende oder andere Arbeitskräfte, die nicht zur Betriebsleitung gehören."@de .
+
+activity:FertilizerTransfer a schema:CategoryCode ;
+    schema:inCodeSet codelist:Activity ;
+    schema:codeValue "FertilizerTransfer" ;
+    schema:name "Abgabe oder Abnahme von Hof- und Recyclingdüngern"@de ;
+    schema:description "Der Betrieb gibt Hofdünger ab oder nimmt Hofdünger, Gärgut, Kompost oder andere Recyclingdünger von Dritten an."@de .
+
+activity:Irrigation a schema:CategoryCode ;
+    schema:inCodeSet codelist:Activity ;
+    schema:codeValue "Irrigation" ;
+    schema:name "Bewässerung"@de ;
+    schema:description "Der Betrieb bewässert Kulturen."@de .
+
+activity:Summering a schema:CategoryCode ;
+    schema:inCodeSet codelist:Activity ;
+    schema:codeValue "Summering" ;
+    schema:name "Sömmerung eigener Tiere"@de ;
+    schema:description "Der Betrieb gibt Tiere zur Sömmerung auf einen Sömmerungs- oder Gemeinschaftsweidebetrieb."@de .
+
+activity:AnimalTransport a schema:CategoryCode ;
+    schema:inCodeSet codelist:Activity ;
+    schema:codeValue "AnimalTransport" ;
+    schema:name "Transport von Tieren"@de ;
+    schema:description "Der Betrieb transportiert Tiere selbst, zum Beispiel zur Schlachtung, auf Märkte oder zur Sömmerung."@de .

@@ -1,0 +1,38 @@
+# ==============================================================================
+# GEBIET
+# ==============================================================================
+#
+# Regions of AGIS (element area) that group the agricultural zones.
+# See README.md for sources and organisation.
+
+@prefix codelist:        <https://agriculture.ld.admin.ch/eCH-0264/1/codelist/> .
+@prefix region:          <https://agriculture.ld.admin.ch/eCH-0264/1/region/> .
+@prefix schema:          <http://schema.org/> .
+
+codelist:Region a schema:CategoryCodeSet ;
+    schema:name "Gebiet"@de ;
+    schema:description "Gebiete, in die die landwirtschaftlich genutzte Fläche nach der Landwirtschaftlichen Zonen-Verordnung (SR 912.1) unterteilt ist. Jede Zone gehört zu genau einem Gebiet."@de ;
+    schema:hasCategoryCode region:01,
+        region:02,
+        region:03 .
+
+region:01 a schema:CategoryCode ;
+    schema:inCodeSet codelist:Region ;
+    schema:codeValue "01" ;
+    schema:name "Talgebiet"@de,
+        "Région de plaine"@fr ;
+    schema:description "Umfasst die Talzone und die Hügelzone."@de .
+
+region:02 a schema:CategoryCode ;
+    schema:inCodeSet codelist:Region ;
+    schema:codeValue "02" ;
+    schema:name "Berggebiet"@de,
+        "Région de montagne"@fr ;
+    schema:description "Umfasst die Bergzonen I bis IV."@de .
+
+region:03 a schema:CategoryCode ;
+    schema:inCodeSet codelist:Region ;
+    schema:codeValue "03" ;
+    schema:name "Sömmerungsgebiet"@de,
+        "Région d'estivage"@fr ;
+    schema:description "Umfasst die traditionell alpwirtschaftlich genutzte Fläche."@de .

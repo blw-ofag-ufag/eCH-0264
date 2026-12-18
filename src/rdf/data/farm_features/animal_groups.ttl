@@ -1,0 +1,126 @@
+# ==============================================================================
+# TIERGRUPPE
+# ==============================================================================
+#
+# Groups of animals at the level at which most conditions are worded. Own list.
+# See README.md for sources and organisation.
+
+@prefix codelist:        <https://agriculture.ld.admin.ch/eCH-0264/1/codelist/> .
+@prefix animalgroup:     <https://agriculture.ld.admin.ch/eCH-0264/1/animalgroup/> .
+@prefix genus:           <https://agriculture.ld.admin.ch/eCH-0309/1/genus/> .
+@prefix schema:          <http://schema.org/> .
+@prefix skos:            <http://www.w3.org/2004/02/skos/core#> .
+
+codelist:AnimalGroup a schema:CategoryCodeSet ;
+    schema:name "Tiergruppe"@de ;
+    schema:description "Gruppen von Tieren, nach denen sich Anforderungen und Kontrollpunkte unterscheiden. Jede Tierkategorie gehört zu genau einer Tiergruppe."@de ;
+    schema:hasCategoryCode animalgroup:Cattle,
+        animalgroup:Equids,
+        animalgroup:Sheep,
+        animalgroup:Goats,
+        animalgroup:Pigs,
+        animalgroup:Poultry,
+        animalgroup:Rabbits,
+        animalgroup:Camelids,
+        animalgroup:FarmedGame,
+        animalgroup:Bees,
+        animalgroup:AquaticAnimals,
+        animalgroup:Insects,
+        animalgroup:Pets,
+        animalgroup:OtherAnimals .
+
+animalgroup:Cattle a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalGroup ;
+    schema:codeValue "Cattle" ;
+    schema:name "Rindergattung und Wasserbüffel"@de ;
+    schema:alternateName "Rindvieh"@de ;
+    schema:description "Tiere der Rindergattung, Wasserbüffel und Yaks jeden Alters und jeder Nutzung."@de ;
+    skos:closeMatch genus:Cattle .
+
+animalgroup:Equids a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalGroup ;
+    schema:codeValue "Equids" ;
+    schema:name "Pferdegattung"@de ;
+    schema:alternateName "Equiden"@de ;
+    schema:description "Pferde, Ponys, Esel, Maultiere und Maulesel."@de ;
+    skos:closeMatch genus:Equid .
+
+animalgroup:Sheep a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalGroup ;
+    schema:codeValue "Sheep" ;
+    schema:name "Schafgattung"@de ;
+    schema:alternateName "Schafe"@de ;
+    schema:description "Schafe jeden Alters und jeder Nutzung."@de ;
+    skos:closeMatch genus:Sheep .
+
+animalgroup:Goats a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalGroup ;
+    schema:codeValue "Goats" ;
+    schema:name "Ziegengattung"@de ;
+    schema:alternateName "Ziegen"@de ;
+    schema:description "Ziegen jeden Alters und jeder Nutzung."@de ;
+    skos:closeMatch genus:Goat .
+
+animalgroup:Pigs a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalGroup ;
+    schema:codeValue "Pigs" ;
+    schema:name "Schweinegattung"@de ;
+    schema:alternateName "Schweine"@de ;
+    schema:description "Zucht- und Mastschweine einschliesslich Ferkel, Wollschweine und Minipigs."@de ;
+    skos:closeMatch genus:Pig .
+
+animalgroup:Poultry a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalGroup ;
+    schema:codeValue "Poultry" ;
+    schema:name "Geflügel"@de ;
+    schema:description "Hühner, Truten, Enten, Gänse, Wachteln, Perlhühner und übriges Geflügel sowie, wie in AGIS, Strausse und Emus."@de ;
+    skos:closeMatch genus:Poultry .
+
+animalgroup:Rabbits a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalGroup ;
+    schema:codeValue "Rabbits" ;
+    schema:name "Kaninchen"@de ;
+    schema:description "Zibben, Jungtiere und andere Kaninchen."@de .
+
+animalgroup:Camelids a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalGroup ;
+    schema:codeValue "Camelids" ;
+    schema:name "Neuweltkameliden"@de ;
+    schema:description "Lamas und Alpakas."@de .
+
+animalgroup:FarmedGame a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalGroup ;
+    schema:codeValue "FarmedGame" ;
+    schema:name "Wild in Gehegen"@de ;
+    schema:description "In Gehegen gehaltene Paarhufer, namentlich Dam- und Rothirsche sowie Bisons."@de .
+
+animalgroup:Bees a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalGroup ;
+    schema:codeValue "Bees" ;
+    schema:name "Bienen"@de ;
+    schema:description "Bienenvölker und Bienenstände."@de .
+
+animalgroup:AquaticAnimals a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalGroup ;
+    schema:codeValue "AquaticAnimals" ;
+    schema:name "Fische und Panzerkrebse"@de ;
+    schema:alternateName "Wassertiere"@de ;
+    schema:description "In Aquakultur gehaltene Fische, Panzerkrebse und andere Wassertiere."@de .
+
+animalgroup:Insects a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalGroup ;
+    schema:codeValue "Insects" ;
+    schema:name "Insekten"@de ;
+    schema:description "Insekten, die zur Gewinnung von Lebens- oder Futtermitteln gehalten werden; ohne Bienen."@de .
+
+animalgroup:Pets a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalGroup ;
+    schema:codeValue "Pets" ;
+    schema:name "Heimtiere"@de ;
+    schema:description "Hunde, Katzen und andere Tiere, die nicht als Nutztiere gehalten werden, einschliesslich Hof- und Herdenschutzhunde."@de .
+
+animalgroup:OtherAnimals a schema:CategoryCode ;
+    schema:inCodeSet codelist:AnimalGroup ;
+    schema:codeValue "OtherAnimals" ;
+    schema:name "Übrige Tiere"@de ;
+    schema:description "Tiere, die zu keiner anderen Tiergruppe gehören, zum Beispiel Pelztiere."@de .
