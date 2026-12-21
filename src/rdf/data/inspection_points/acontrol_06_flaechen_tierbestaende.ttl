@@ -20,258 +20,133 @@ checklist:c74926f0-f190-50da-88f6-d5aa7678a152 a eCH-0264:Checklist ;
     schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:c8670650-782f-56cd-b740-0cccc281b4fa a eCH-0264:Checklist ;
-    schema:name "Flächendaten allgemein, Ganzjahresbetrieb"@de,
-        "Données générales sur les surfaces, exploitations à l'année"@fr,
-        "Dati generali sulle superfici, Azienda gestita tutto l'anno"@it ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "06.01_2021"
-    ], [
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEB8251D05E0532D0E870A0EAF" ;
+        schema:name "06.02_2023"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBD821D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:c74926f0-f190-50da-88f6-d5aa7678a152 ;
-    schema:position 1 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:f9f65115-ea09-56c5-bee3-222095fde48d a eCH-0264:Checklist ;
-    schema:name "Ernteverpflichtung - Einzelkulturbeiträge und Getreidezulage"@de,
-        "Obligations de récoltes - Contributions à des cultures particulières et supplément pour les céréales"@fr,
-        "Obbligo relativo al raccolto - Contributi per singola coltura e supplemento per i cereali"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "06.02_2023"
-    ], [
+        schema:value "57A74BCEB82A1D05E0532D0E870A0EAF" ;
+        schema:name "06.03_2018"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB8251D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:c74926f0-f190-50da-88f6-d5aa7678a152 ;
-    schema:position 2 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:64f06f42-ed80-53ab-af18-dccbba0fa686 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:1b495b9a-d602-5e9f-af36-0847ff8f150b a eCH-0264:Checklist ;
-    schema:name "Tierbestände Ganzjahresbetriebe, ohne Rindvieh, Wasserbüffel, Bisons, Equiden, Schafe und Ziegen"@de,
-        "Effectifs d'animaux des exploitations à l'année, sans les bovins, les buffles d'Asie, les bisons, les équidés, les moutons et les chèvres"@fr,
-        "Effettivi di animali Azienda gestita tutto l'anno, bovini e bufali, bisonti, equidi, ovini e caprini esclusi"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "06.03_2018"
-    ], [
+        schema:value "57A74BCEB82D1D05E0532D0E870A0EAF" ;
+        schema:name "06.04_2019"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB82A1D05E0532D0E870A0EAF"
+        schema:value "57A74BCEBD821D05E0532D0E870A0EAF" ;
+        schema:name "06.01_2021"
     ] ;
-    schema:isPartOf checklist:c74926f0-f190-50da-88f6-d5aa7678a152 ;
-    schema:position 3 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:36c09eaa-2d06-58ab-9b77-a058574b287d a eCH-0264:Checklist ;
-    schema:name "Tierbestände in der TVD - Ganzjahresbetrieb"@de,
-        "Effectifs d'animaux enregistré dans la BDTA - exploitation à l'année"@fr,
-        "Effettivi di animali nella BDTA - Azienda gestita tutto l'anno"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "06.04_2019"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB82D1D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:c74926f0-f190-50da-88f6-d5aa7678a152 ;
-    schema:position 4 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
+    eCH-0264:appliesTo program:64f06f42-ed80-53ab-af18-dccbba0fa686 ,
+        program:676c957e-d871-5f90-a85e-3eedda01910a .
 
 inspectionpoint:d05769a6-7d96-5212-bfd6-1baa533976f1 a eCH-0264:InspectionPoint ;
-    schema:name "Deklaration Flächenmasse korrekt Direktzahlungen, in-situ-Beiträge"@de,
-        "Déclaration correcte des dimensions des surfaces paiements directs, contributions in situ"@fr,
-        "Dichiarazione corretta delle dimensioni della superficie Pagamenti diretti, contributi in situ"@it ;
-    schema:description "Die angegebenen Flächenmasse sind auf Stufe der Bewirtschaftungsparzelle oder Bewirtschaftungseinheit korrekt. Sie sind nachvollziehbar und plausibel. Direktzahlungen, in-situ-Beiträge"@de,
-        "Les dimensions indiquées sont correctes au niveau des parcelles d`exploitation ou des unités d'exploitation. Elles sont traçables et plausibles. paiements directs, contributions in situ"@fr,
-        "Dimensioni della superficie dichiarate correttamente a livello di particella gestita o di unità gestita. Sono rintracciabili e plausibili. Pagamenti diretti, contributi in situ"@it ;
+    schema:name "Flächendeklaration: Masse, Kulturen, Bäume, Hanglagen, Zonen"@de,
+        "Déclaration: surfaces, cultures, arbres, pentes, zones"@fr,
+        "Dichiarazione: superfici, colture, alberi, pendenze, zone"@it ;
+    schema:description "Die angegebenen Flächenmasse müssen auf Stufe der Bewirtschaftungsparzelle oder Bewirtschaftungseinheit korrekt, nachvollziehbar und plausibel sein; dies gilt für Direktzahlungen, in-situ-Beiträge, Einzelkulturbeiträge und die Getreidezulage. Auf den Flächen sind die deklarierten Kulturen vorhanden und die Sortendeklarationen sind korrekt. Bei den Bäumen sind die Zuteilung zur Kategorie, die angegebene Anzahl und die Einteilung nach Qualitätsstufe und Vernetzung richtig."@de,
+        "Les dimensions de surface indiquées doivent être correctes, vérifiables et plausibles au niveau de la parcelle d'exploitation ou de l'unité d'exploitation; cela vaut pour les paiements directs, les contributions in situ, les contributions à des cultures particulières et le supplément pour les céréales. Les cultures déclarées sont présentes sur les surfaces et les déclarations de variétés sont correctes. Pour les arbres, l'attribution à la catégorie, le nombre indiqué et la répartition selon le niveau de qualité et la mise en réseau sont exacts."@fr,
+        "Le dimensioni delle superfici indicate devono essere corrette, verificabili e plausibili a livello di particella di gestione o di unità di gestione; ciò vale per i pagamenti diretti, i contributi in situ, i contributi per singole colture e il supplemento per i cereali. Sulle superfici sono presenti le colture dichiarate e le dichiarazioni delle varietà sono corrette. Per gli alberi sono esatti l'attribuzione alla categoria, il numero indicato e la ripartizione secondo livello qualitativo e interconnessione."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD831D05E0532D0E870A0EAF" ;
         schema:name "06.01_2021, 01"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa ;
-    eCH-0264:checks condition:99996efe-e898-55b5-bc5e-ada49ea37c7b .
-
-inspectionpoint:62d0fdcd-097b-5711-8799-0289d1490cdf a eCH-0264:InspectionPoint ;
-    schema:name "Deklaration Flächenmasse korrekt Einzelkulturbeiträge, Getreidezulage"@de,
-        "Déclaration correcte des dimensions des surfaces contributions à des cultures particulières, supplément céréales"@fr,
-        "Dichiarazione corretta delle dimensioni della superficie Contributi per singole colture, supplemento per i cereali"@it ;
-    schema:description "Die angegebenen Flächenmasse sind auf Stufe der Bewirtschaftungsparzelle oder Bewirtschaftungseinheit korrekt. Sie sind nachvollziehbar und plausibel. Einzelkulturbeiträge, Getreidezulage"@de,
-        "Les dimensions indiquées sont correctes au niveau des parcelles d`exploitation ou des unités d'exploitation. Elles sont traçables et plausibles. contributions à des cultures particulières, supplément céréales"@fr,
-        "Dimensioni della superficie dichiarate correttamente a livello di particella gestita o di unità gestita. Sono rintracciabili e plausibili. Contributi per singole colture, supplemento per i cereali"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD841D05E0532D0E870A0EAF" ;
         schema:name "06.01_2021, 02"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa ;
-    eCH-0264:checks condition:99996efe-e898-55b5-bc5e-ada49ea37c7b .
-
-inspectionpoint:987ae445-d28c-5bd7-9446-86a6bf3da756 a eCH-0264:InspectionPoint ;
-    schema:name "Deklaration Kultur oder Sorten korrekt"@de,
-        "Déclaration correcte de la culture ou de la variété"@fr,
-        "Dichiarazione corretta della coltura o delle varietà"@it ;
-    schema:description "Auf der Fläche sind die deklarierten Kulturen vorhanden. Sortendeklarationen sind korrekt."@de,
-        "Les cultures déclarées sont présentes sur la surface. Les déclarations de variétés sont correctes."@fr,
-        "Sulla superficie sono presenti le colture dichiarate. La dichiarazione delle varietà è corretta."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD851D05E0532D0E870A0EAF" ;
         schema:name "06.01_2021, 03"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa ;
-    eCH-0264:checks condition:e5870a8d-dc3b-5138-b3e2-2071f0d2fa07 .
-
-inspectionpoint:5e0502f6-e238-5fab-b2ac-be1f410e2b1f a eCH-0264:InspectionPoint ;
-    schema:name "Deklaration Einzelbäume / Hochstamm-Obstbäume korrekt"@de,
-        "Déclaration correcte des arbres isolés et des arbres fruitiers haute-tige"@fr,
-        "Dichiarazione corretta degli alberi isolati / da frutto ad alto fusto"@it ;
-    schema:description "Die Zuteilung zur Kategorie, angegebene Anzahl und die Einteilung nach Qualitätsstufen und Vernetzung ist richtig."@de,
-        "La répartition en catégories, le nombre indiqué et le classement selon le niveau de qualité et la mise en réseau sont corrects"@fr,
-        "L'assegnazione a una categoria, il numero indicato e la classificazione in base a livelli qualitativi e interconnessione sono corretti."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD861D05E0532D0E870A0EAF" ;
         schema:name "06.01_2021, 04"
-    ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa ;
-    eCH-0264:checks condition:b1ca90c3-7a96-551f-8c46-6929b10003ea .
-
-inspectionpoint:03519da1-d4e5-55aa-a08f-7676b8b2af42 a eCH-0264:InspectionPoint ;
-    schema:name "Deklaration Daten Flächen in Hanglagen sind korrekt"@de,
-        "La déclaration relative aux données de surfaces dans les terrains en pente est correcte"@fr,
-        "Dichiarazione corretta dei dati sulle superfici nelle zone declive"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD871D05E0532D0E870A0EAF" ;
         schema:name "06.01_2021, 05"
-    ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa ;
-    eCH-0264:checks condition:2353e674-2e40-5448-b2bf-ea6845829c48 .
-
-inspectionpoint:f5ddfdc0-cb4b-50a4-8a72-330d3ee158ee a eCH-0264:InspectionPoint ;
-    schema:name "Deklaration Daten Flächen nach Zonen ist korrekt"@de,
-        "La déclaration relative aux données de surfaces selon la zone est correcte"@fr,
-        "Dichiarazione corretta dei dati sulle superfici per zone"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD881D05E0532D0E870A0EAF" ;
         schema:name "06.01_2021, 06"
     ] ;
-    schema:position 6 ;
-    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa ;
-    eCH-0264:checks condition:3b5a94b1-6252-5c5c-bdd0-d38e58dcc09d .
+    schema:position 4 ;
+    schema:isPartOf checklist:c74926f0-f190-50da-88f6-d5aa7678a152 ;
+    eCH-0264:checks condition:99996efe-e898-55b5-bc5e-ada49ea37c7b ,
+        condition:2353e674-2e40-5448-b2bf-ea6845829c48 ,
+        condition:3b5a94b1-6252-5c5c-bdd0-d38e58dcc09d ,
+        condition:b1ca90c3-7a96-551f-8c46-6929b10003ea ,
+        condition:e5870a8d-dc3b-5138-b3e2-2071f0d2fa07 .
 
 inspectionpoint:d4f71dbe-f130-5d0c-9ed5-1a7c3d24f6df a eCH-0264:InspectionPoint ;
-    schema:name "Flächen sind sachgemäss bewirtschaftet Direktzahlungen, Einzelkulturbeiträge, Getreidezulage, in-situ-Beiträge"@de,
-        "Les surfaces sont exploitées dans les règles paiements directs et contributions à des cultures particulières, supplément céréales, contributions in situ"@fr,
-        "Le superfici sono gestite in maniera adeguata Pagamenti diretti, supplemento per i cereali, contributi in situ"@it ;
-    schema:description "Sachgemässe Bewirtschaftung (z.B. keine übermässige Verunkrautung oder Vergandung)"@de,
-        "Exploitation dans les règles (p. ex. pas d'envahissement excessif par les mauvaises herbes ou de friche)"@fr,
-        "Gestione adeguata (p.es. nessuna invasione eccessiva di malerbe o stato d'abbandono)."@it ;
+    schema:name "Sachgemässe Bewirtschaftung der Flächen und Selven"@de,
+        "Exploitation appropriée des surfaces et des selves"@fr,
+        "Gestione appropriata delle superfici e delle selve"@it ;
+    schema:description "Zu beurteilen ist, ob die Flächen sachgemäss bewirtschaftet werden: Es darf zum Beispiel keine übermässige Verunkrautung oder Vergandung vorliegen. Bei Selven gehört dazu unter anderem ein genügender Schnitt beziehungsweise eine genügende Auflichtung."@de,
+        "Il faut évaluer si les surfaces sont exploitées de manière appropriée: il ne doit par exemple pas y avoir d'envahissement excessif par les mauvaises herbes ni d'embroussaillement. Pour les selves, cela comprend notamment une taille ou un éclaircissement suffisants."@fr,
+        "Va valutato se le superfici sono gestite in modo appropriato: ad esempio non deve esservi un'infestazione eccessiva di malerbe né un inselvatichimento. Per le selve ciò comprende tra l'altro un taglio o un diradamento sufficienti."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD891D05E0532D0E870A0EAF" ;
         schema:name "06.01_2021, 07"
-    ] ;
-    schema:position 7 ;
-    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa ;
-    eCH-0264:checks condition:a50542a9-d273-595e-b747-0ea8cd137ee6 ,
-        condition:b079ddfe-d662-5f76-b458-87e4dee1f6cc .
-
-inspectionpoint:a2fdd388-0c91-56e7-8af3-358aadce96f0 a eCH-0264:InspectionPoint ;
-    schema:name "Fläche wird vom Betrieb bewirtschaftet Direktzahlungen, in-situ-Beiträge"@de,
-        "La surface est exploitée par l'exploitation paiements directs, contributions in situ"@fr,
-        "La superficie è gestita dall'azienda Pagamenti diretti, contributi in situ"@it ;
-    schema:description "Fläche wird vom Betrieb bewirtschaftet. Betriebsei-gene Arbeitskräfte oder Auftragsverhältnisse. Rechnung und Gefahr für die Fläche liegt beim Betrieb. Direktzahlungen, in-situ-Beiträge"@de,
-        "La surface est exploitée par la main-d'œuvre propre à l'exploitation. Main-d'œuvre ou relation contractuelle propre à l'exploitation. La surface est gérée au compte de l'exploitation et à ses risques et périls. paiements directs, contributions in situ"@fr,
-        "La superficie è gestita dall'azienda. Manodopera propria dell'azienda o in virtù di un mandato. L'azienda gestisce la superficie per proprio conto e a proprio rischio e pericolo. Pagamenti diretti, contributi in situ"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBD8A1D05E0532D0E870A0EAF" ;
-        schema:name "06.01_2021, 08"
-    ] ;
-    schema:position 8 ;
-    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa ;
-    eCH-0264:checks condition:4ce37391-2b61-547c-bde5-b85ecf7eea13 ,
-        condition:915c624e-3f18-5865-84ad-b3afec2d6006 .
-
-inspectionpoint:c487c2f5-ba13-5771-b5e7-55f49fa2c7eb a eCH-0264:InspectionPoint ;
-    schema:name "Fläche wird vom Betrieb bewirtschaftet Einzelkulturbeiträge, Getreidezulage"@de,
-        "La surface est exploitée par l'exploitation contributions à des cultures particulières, supplément céréales"@fr,
-        "La superficie è gestita dall'azienda Contributi per singole colture, supplemento per i cereali"@it ;
-    schema:description "Fläche wird vom Betrieb bewirtschaftet. Betriebsei-gene Arbeitskräfte oder Auftragsverhältnisse. Rechnung und Gefahr für die Fläche liegt beim Betrieb. Einzelkulturbeiträge, Getreidezulage"@de,
-        "La surface est exploitée par la main-d'œuvre propre à l'exploitation. Main-d'œuvre ou relation contractuelle propre à l'exploitation. La surface est gérée au compte de l'exploitation et à ses risques et périls. contributions à des cultures particulières, supplément céréales"@fr,
-        "La superficie è gestita dall'azienda. Manodopera propria dell'azienda o in virtù di un mandato. L'azienda gestisce la superficie per proprio conto e a proprio rischio e pericolo. Contributi per singole colture, supplemento per i cereali"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBD8B1D05E0532D0E870A0EAF" ;
-        schema:name "06.01_2021, 09"
-    ] ;
-    schema:position 9 ;
-    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa ;
-    eCH-0264:checks condition:4ce37391-2b61-547c-bde5-b85ecf7eea13 ,
-        condition:915c624e-3f18-5865-84ad-b3afec2d6006 .
-
-inspectionpoint:0a72f37e-44ea-5646-b2da-e91242ab98e3 a eCH-0264:InspectionPoint ;
-    schema:name "Gepflegte Selven von Edelkastanien sind sachgerecht bewirtschaftet"@de,
-        "Les châtaigneraies entretenues sont exploitées selon les règles de l'art"@fr,
-        "Le selve castanili curate sono gestite in modo adeguato"@it ;
-    schema:description "Sachgemässe Bewirtschaftung (z.B. genügender Schnitt oder Auflichtung etc.)"@de,
-        "Exploitation selon les règles de l'art (par ex. coupe suffisante ou éclaircissement, etc.)"@fr,
-        "Gestione adeguata (p.es. diradamento o sfalcio suffi-ciente, ecc.)"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD8C1D05E0532D0E870A0EAF" ;
         schema:name "06.01_2021, 10"
     ] ;
-    schema:position 10 ;
-    schema:isPartOf checklist:c8670650-782f-56cd-b740-0cccc281b4fa ;
-    eCH-0264:checks condition:62278881-f83e-5131-84d0-2adc0b469176 .
+    schema:position 6 ;
+    schema:isPartOf checklist:c74926f0-f190-50da-88f6-d5aa7678a152 ;
+    eCH-0264:checks condition:a50542a9-d273-595e-b747-0ea8cd137ee6 ,
+        condition:b079ddfe-d662-5f76-b458-87e4dee1f6cc ,
+        condition:62278881-f83e-5131-84d0-2adc0b469176 .
+
+inspectionpoint:a2fdd388-0c91-56e7-8af3-358aadce96f0 a eCH-0264:InspectionPoint ;
+    schema:name "Fläche wird vom Betrieb bewirtschaftet"@de,
+        "La surface est exploitée par l'exploitation"@fr,
+        "La superficie è gestita dall'azienda"@it ;
+    schema:description "Die Fläche wird vom Betrieb bewirtschaftet, mit betriebseigenen Arbeitskräften oder im Auftragsverhältnis; Rechnung und Gefahr für die Fläche liegen beim Betrieb. Dies gilt für Direktzahlungen, in-situ-Beiträge, Einzelkulturbeiträge und die Getreidezulage."@de,
+        "La surface est exploitée par l'exploitation, avec sa propre main-d'œuvre ou dans le cadre de mandats; l'exploitation assume les risques et périls liés à la surface. Cela vaut pour les paiements directs, les contributions in situ, les contributions à des cultures particulières et le supplément pour les céréales."@fr,
+        "La superficie è gestita dall'azienda, con manodopera propria o nell'ambito di mandati; l'azienda gestisce la superficie per proprio conto e a proprio rischio e pericolo. Ciò vale per i pagamenti diretti, i contributi in situ, i contributi per singole colture e il supplemento per i cereali."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBD8A1D05E0532D0E870A0EAF" ;
+        schema:name "06.01_2021, 08"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBD8B1D05E0532D0E870A0EAF" ;
+        schema:name "06.01_2021, 09"
+    ] ;
+    schema:position 3 ;
+    schema:isPartOf checklist:c74926f0-f190-50da-88f6-d5aa7678a152 ;
+    eCH-0264:checks condition:4ce37391-2b61-547c-bde5-b85ecf7eea13 ,
+        condition:915c624e-3f18-5865-84ad-b3afec2d6006 .
 
 inspectionpoint:4334b9cb-5427-5b68-9a3a-45fa0290cd98 a eCH-0264:InspectionPoint ;
     schema:name "Ernte und Verwertung der Kulturen erfolgt Einzelkulturbeiträge, Getreidezulage"@de,
@@ -286,8 +161,8 @@ inspectionpoint:4334b9cb-5427-5b68-9a3a-45fa0290cd98 a eCH-0264:InspectionPoint 
         schema:value "57A74BCEB8291D05E0532D0E870A0EAF" ;
         schema:name "06.02_2023, 01"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:f9f65115-ea09-56c5-bee3-222095fde48d ;
+    schema:position 2 ;
+    schema:isPartOf checklist:c74926f0-f190-50da-88f6-d5aa7678a152 ;
     eCH-0264:checks condition:6ac783f3-53f7-5cdf-b1b3-aeae5ed0e384 ,
         condition:d220f6f9-a8f5-5eb7-ab6e-ce358215b4b7 .
 
@@ -304,35 +179,24 @@ inspectionpoint:06ecb41b-e7e2-528c-a9f3-c86c234c7bb9 a eCH-0264:InspectionPoint 
         schema:value "57A74BCEB82C1D05E0532D0E870A0EAF" ;
         schema:name "06.03_2018, 02"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:1b495b9a-d602-5e9f-af36-0847ff8f150b ;
+    schema:position 7 ;
+    schema:isPartOf checklist:c74926f0-f190-50da-88f6-d5aa7678a152 ;
     eCH-0264:checks condition:bb2095ca-93fb-5830-958b-fbd79752bece .
 
 inspectionpoint:0306183e-b532-5909-bdaf-5c16338f0f00 a eCH-0264:InspectionPoint ;
-    schema:name "Anrechnung der gesömmerten Tiere am Bestand des Betriebs ist rechtmässig"@de,
-        "La prise en compte des animaux estivés dans l'effectif de l'exploitation est conforme au droit"@fr,
-        "Computo corretto degli animali estivati sull'effettivo dell'azienda"@it ;
-    schema:description "Selbstdeklaration von Tieren, die zur Sömmerung verstellt wurden, erfolgt gemäss der Absicht des abgebenden Betriebs"@de,
-        "L'autodéclaration d'animaux qui ont été mis à l'estivage a lieu conformément à l'intention de l'exploitation cédant le bétail"@fr,
-        "L'autodichiarazione per animali trasferiti per l'estivazione è effettuata come indicato dell'azienda cedente"@it ;
+    schema:name "Gesömmerte Tiere: Anzahl, Sömmerungstage und Anrechnung"@de,
+        "Animaux estivés: nombre, jours d'estivage et imputation"@fr,
+        "Animali estivati: numero, giorni d'estivazione e computo"@it ;
+    schema:description "Die Zahl der gesömmerten Tiere und der Sömmerungstage ist korrekt, plausibel und nachvollziehbar. Bei Tieren, die zur Sömmerung verstellt wurden, ist zu prüfen, ob die Zugangsmeldung in der TVD beziehungsweise die Selbstdeklaration der Absicht des abgebenden Betriebs entspricht."@de,
+        "Le nombre d'animaux estivés et de jours d'estivage est correct, plausible et vérifiable. Pour les animaux déplacés en vue de l'estivage, il faut vérifier que la notification d'entrée dans la BDTA ou l'autodéclaration correspond à l'intention de l'exploitation de provenance."@fr,
+        "Il numero degli animali estivati e dei giorni di estivazione è corretto, plausibile e verificabile. Per gli animali trasferiti per l'estivazione va verificato che la notifica di entrata nella BDTA o l'autodichiarazione corrisponda all'intenzione dell'azienda di provenienza."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "093AAC08C4CF4883901EF596B40E04FE" ;
         schema:name "06.03_2018, 03"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:1b495b9a-d602-5e9f-af36-0847ff8f150b ;
-    eCH-0264:checks condition:33bdda05-8dce-5620-ab15-b9ffb3f3a8a7 .
-
-inspectionpoint:9bd67fb2-ef14-5cfd-97a2-0dfc6756e591 a eCH-0264:InspectionPoint ;
-    schema:name "Deklaration der Zahl der gesömmerten Tiere und Tage ist korrekt"@de,
-        "La déclaration du nombre d'animaux estivés et du nombre de jours d'estivage est correct"@fr,
-        "Dichiarazione corretta del numero di animali estivati e di giorni"@it ;
-    schema:description "Die Zahl der gesömmerten Tiere und Tage ist korrekt, plausibel und nachvollziehbar"@de,
-        "Le nombre d'animaux estivés et du nombre de jours d'estivage est correct, compréhensible et plausible"@fr,
-        "Numero di animali estivati e di giorni corretto, plausibile e rintracciabile"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "66CE81E7A8F141958E258839EC66A8DD" ;
@@ -341,13 +205,19 @@ inspectionpoint:9bd67fb2-ef14-5cfd-97a2-0dfc6756e591 a eCH-0264:InspectionPoint 
     [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
+        schema:value "9AC0FB856FF949BE8DCCF6B7512230E8" ;
+        schema:name "06.04_2019, 03"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
         schema:value "BDF35D6844444FB79511385EA2FB9640" ;
         schema:name "06.04_2019, 04"
     ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:1b495b9a-d602-5e9f-af36-0847ff8f150b ,
-        checklist:36c09eaa-2d06-58ab-9b77-a058574b287d ;
-    eCH-0264:checks condition:be340830-94d0-5cc6-9577-d46ad9d546e4 .
+    schema:position 5 ;
+    schema:isPartOf checklist:c74926f0-f190-50da-88f6-d5aa7678a152 ;
+    eCH-0264:checks condition:33bdda05-8dce-5620-ab15-b9ffb3f3a8a7 ,
+        condition:be340830-94d0-5cc6-9577-d46ad9d546e4 .
 
 inspectionpoint:f6c8a44c-e03f-52bd-88d5-255daeed7a81 a eCH-0264:InspectionPoint ;
     schema:name "Bestand an Rindvieh, Wasserbüffeln, Bisons , Equiden, Schafen und Ziegen wird auf dem Betrieb gehalten"@de,
@@ -363,22 +233,5 @@ inspectionpoint:f6c8a44c-e03f-52bd-88d5-255daeed7a81 a eCH-0264:InspectionPoint 
         schema:name "06.04_2019, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:36c09eaa-2d06-58ab-9b77-a058574b287d ;
+    schema:isPartOf checklist:c74926f0-f190-50da-88f6-d5aa7678a152 ;
     eCH-0264:checks condition:fbc37aa0-15c8-5504-a372-17ffad3586a7 .
-
-inspectionpoint:edaac79e-52f0-556c-b3cf-a1bd8bd5ff28 a eCH-0264:InspectionPoint ;
-    schema:name "Anrechnu ng der gesömmerten Tiere am Bestand des Betriebs ist rechtmässig"@de,
-        "La prise en compte des animaux estivés dans l'effectif de l'exploitation est conforme au droit"@fr,
-        "Computo corretto degli animali estivati sull'effettivo dell'azienda"@it ;
-    schema:description "Zugangsmeldung in der TVD von Tieren, die zur Sömmerung verstellt wurden, erfolgt gemäss der Absicht des abgebenden Betriebs"@de,
-        "La notification d'entrée dans la BDTA d'animaux qui ont été mis à l'estivage a lieu conformément à l'intention de l'exploitation cédant le bétail"@fr,
-        "La notifica di entrata nella BDTA per animali trasferiti per l'estivazione è effettuata come indicato dell'azienda cedente"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "9AC0FB856FF949BE8DCCF6B7512230E8" ;
-        schema:name "06.04_2019, 03"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:36c09eaa-2d06-58ab-9b77-a058574b287d ;
-    eCH-0264:checks condition:33bdda05-8dce-5620-ab15-b9ffb3f3a8a7 .

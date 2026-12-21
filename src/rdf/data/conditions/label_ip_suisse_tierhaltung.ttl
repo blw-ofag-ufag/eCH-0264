@@ -58,8 +58,10 @@ condition:cae636ab-7a53-5016-9868-3f43c9934781 a eCH-0264:Condition ;
     schema:description "Zulässig sind kleine Mengen für das Coating von Futterzusatzstoffen sowie Nebenprodukte der Nahrungsmittelindustrie, die Palmöl oder Palmfett enthalten können; diese erfüllen die NDPE-Kriterien und den RSPO-Standard."@de ;
     prov:wasDerivedFrom passage:ca0ce2e4-9180-58d6-a704-3486a1e9ef97 ,
         passage:0d84e804-2813-58b2-bcd8-83339a658767 ,
-        passage:ccebb0a6-cacf-538f-bba5-234aa3d85bef ;
-    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 ;
+        passage:ccebb0a6-cacf-538f-bba5-234aa3d85bef ,
+        passage:a3b02d92-e1a0-5753-81fe-f3a0efaebc30 ;
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 ,
+        program:108fcf0d-609e-595a-89bb-517ca007dfaf ;
     eCH-0264:concerns animalgroup:Animals .
 
 condition:e1e8e850-2a89-5899-bf85-bfbaf794cf7e a eCH-0264:Condition ;
@@ -71,8 +73,10 @@ condition:e1e8e850-2a89-5899-bf85-bfbaf794cf7e a eCH-0264:Condition ;
 
 condition:92c4ac1f-30f9-5cb1-ab6a-f2c754deef54 a eCH-0264:Condition ;
     schema:name "Für zugekaufte Futtermittel und Futter-Rohkomponenten liegen Nachweise der Verkäufer mit der Bestätigung «QM» oder «QM-SF» vor (Lieferschein, Etikette oder elektronisches Dokument)."@de ;
-    prov:wasDerivedFrom passage:ca0ce2e4-9180-58d6-a704-3486a1e9ef97 ;
-    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 ;
+    prov:wasDerivedFrom passage:ca0ce2e4-9180-58d6-a704-3486a1e9ef97 ,
+        passage:a3b02d92-e1a0-5753-81fe-f3a0efaebc30 ;
+    eCH-0264:appliesTo program:db6f58eb-49f9-55e9-b0ad-bd964ef2e0f1 ,
+        program:108fcf0d-609e-595a-89bb-517ca007dfaf ;
     eCH-0264:concerns animalgroup:Animals .
 
 condition:7364eb61-40b6-592a-a1b7-8b4030965c32 a eCH-0264:Condition ;

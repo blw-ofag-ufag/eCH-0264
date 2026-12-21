@@ -79,12 +79,6 @@ condition:38ccd3e2-968d-523f-923a-4d698c6086e6 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:5fc9ca4c-f9d2-52a0-840c-624c5ff8b8f3 ;
     eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
 
-condition:b39dd50d-8231-5b9c-94a0-5b23c545ba42 a eCH-0264:Condition ;
-    schema:name "Palmöl und Palmfett werden weder als Einzelfuttermittel noch als Komponente in Mischfuttermitteln eingesetzt."@de ;
-    schema:description "Ausgenommen sind kleine Mengen für das Coating von Futtermittelzusatzstoffen sowie Nebenprodukte der Nahrungsmittelindustrie, die Palmöl oder Palmfett enthalten können."@de ;
-    prov:wasDerivedFrom passage:a3b02d92-e1a0-5753-81fe-f3a0efaebc30 ;
-    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
-
 condition:c745b90f-c620-5556-9c96-ad037501db79 a eCH-0264:Condition ;
     schema:name "Die in Misch- und Einzelfuttermitteln eingesetzte Soja stammt aus nachhaltigem Anbau."@de ;
     prov:wasDerivedFrom passage:a3b02d92-e1a0-5753-81fe-f3a0efaebc30 ;
@@ -98,11 +92,6 @@ condition:3a3aee64-74e7-58e7-8145-69fe0b27b4a5 a eCH-0264:Condition ;
 
 condition:06e0b3f0-38ce-5f35-8613-db5f36fcee2b a eCH-0264:Condition ;
     schema:name "Futterweizen, Futtergerste und Futterhafer stammen aus Anbau ohne Abreifebeschleunigung mit Glyphosat (Sikkation)."@de ;
-    prov:wasDerivedFrom passage:a3b02d92-e1a0-5753-81fe-f3a0efaebc30 ;
-    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
-
-condition:18605f01-5595-535f-99d9-8b223694e40f a eCH-0264:Condition ;
-    schema:name "Für zugekaufte Futtermittel und Futter-Rohkomponenten liegen Nachweise des Verkäufers mit der Bestätigung «QM» oder «QM-SF» vor, etwa auf Lieferschein, Etikette oder elektronischem Dokument."@de ;
     prov:wasDerivedFrom passage:a3b02d92-e1a0-5753-81fe-f3a0efaebc30 ;
     eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
 
