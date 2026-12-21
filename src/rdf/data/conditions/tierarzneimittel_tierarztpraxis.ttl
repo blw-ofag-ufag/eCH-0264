@@ -16,43 +16,52 @@
 @prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
 @prefix prov:            <http://www.w3.org/ns/prov#> .
 @prefix schema:          <http://schema.org/> .
+@prefix operationtype:   <https://agriculture.ld.admin.ch/eCH-0264/1/operationtype/> .
+@prefix animalgroup:     <https://agriculture.ld.admin.ch/eCH-0264/1/animalgroup/> .
 
 condition:43bb1a04-da08-5b37-b9eb-c74a4f8b3d3f a eCH-0264:Condition ;
     schema:name "Tierärztinnen und Tierärzte, die ihren Beruf in eigener fachlicher Verantwortung ausüben, verfügen über eine Berufsausübungsbewilligung des Kantons, in dem sie tätig sind."@de ;
     schema:description "Inhaberinnen und Inhaber einer kantonalen Bewilligung dürfen ihren Beruf während höchstens 90 Tagen pro Kalenderjahr in einem anderen Kanton ohne dessen Bewilligung ausüben; sie melden sich dort bei der zuständigen Behörde."@de ;
     prov:wasDerivedFrom passage:b74dcffd-64fb-5d8a-93fb-71babf12df30 ,
         passage:f51c4a12-f73e-50e7-82ca-dfddfdbafdf0 ,
-        passage:194cbbf2-becc-5ee7-b4b6-fbe708882a7e .
+        passage:194cbbf2-becc-5ee7-b4b6-fbe708882a7e ;
+    eCH-0264:concerns operationtype:VeterinaryPractice .
 
 condition:1adfaee0-7e86-5a93-8377-23c42bf80dad a eCH-0264:Condition ;
     schema:name "Tierärztinnen und Tierärzte, die ihren Beruf in eigener fachlicher Verantwortung ausüben, bilden sich kontinuierlich fort."@de ;
     prov:wasDerivedFrom passage:b9cea5f2-1c8e-57dc-bad1-63012f6fb07c ,
-        passage:ae05f5a3-18ef-5988-ae36-98c7e9988aca .
+        passage:ae05f5a3-18ef-5988-ae36-98c7e9988aca ;
+    eCH-0264:concerns operationtype:VeterinaryPractice .
 
 condition:c61736a0-a99f-57e7-aea1-bebf5a98e23a a eCH-0264:Condition ;
     schema:name "Tierärztinnen und Tierärzte, die ihren Beruf in eigener fachlicher Verantwortung ausüben, wirken nach den kantonalen Vorschriften im Notfalldienst mit."@de ;
     prov:wasDerivedFrom passage:b9cea5f2-1c8e-57dc-bad1-63012f6fb07c ,
-        passage:b3cbbeb3-81ed-5c6b-b995-dd50b676a859 .
+        passage:b3cbbeb3-81ed-5c6b-b995-dd50b676a859 ;
+    eCH-0264:concerns operationtype:VeterinaryPractice .
 
 condition:04020c2d-f0e4-5b6c-b7d1-8451a0e5b331 a eCH-0264:Condition ;
     schema:name "Tierärztinnen und Tierärzte, die Arzneimittel mit kontrollierten Substanzen in eigener fachlicher Verantwortung beziehen, lagern, verwenden oder abgeben, verfügen über die kantonale Berechtigung dazu."@de ;
     prov:wasDerivedFrom passage:59773296-479e-58b9-813e-0c0081d17241 ,
         passage:2d4348aa-7290-5621-8a84-91bdc19517f3 ,
-        passage:2aaa5cdb-33b6-5c28-8c8a-d7d78b561fd6 .
+        passage:2aaa5cdb-33b6-5c28-8c8a-d7d78b561fd6 ;
+    eCH-0264:concerns operationtype:VeterinaryPractice .
 
 condition:1b059238-1a1e-5a54-a50b-be000149ab02 a eCH-0264:Condition ;
     schema:name "Tierärztinnen und Tierärzte ohne Berufsausübungsbewilligung beziehen, verwenden und verschreiben Arzneimittel mit kontrollierten Substanzen nur im Rahmen ihrer Anstellung und unter Aufsicht einer dazu befugten Tierärztin oder eines dazu befugten Tierarztes."@de ;
     prov:wasDerivedFrom passage:43239d73-212c-5070-8061-f751ea97fb2b ,
         passage:9036f354-54dc-5d70-8741-f25d87212f08 ,
-        passage:59773296-479e-58b9-813e-0c0081d17241 .
+        passage:59773296-479e-58b9-813e-0c0081d17241 ;
+    eCH-0264:concerns operationtype:VeterinaryPractice .
 
 condition:14c89a2b-10c1-55de-86c0-f3177ce5ae33 a eCH-0264:Condition ;
     schema:name "Arzneimittel mit kontrollierten Substanzen werden nur von Apotheken oder von Unternehmen mit einer Betriebsbewilligung für den Umgang mit kontrollierten Substanzen bezogen."@de ;
-    prov:wasDerivedFrom passage:2aaa5cdb-33b6-5c28-8c8a-d7d78b561fd6 .
+    prov:wasDerivedFrom passage:2aaa5cdb-33b6-5c28-8c8a-d7d78b561fd6 ;
+    eCH-0264:concerns operationtype:VeterinaryPractice .
 
 condition:c9fc292a-f42f-552b-bd7a-18365a549a5e a eCH-0264:Condition ;
     schema:name "Jede Bestellung von Arzneimitteln mit kontrollierten Substanzen trägt die Global Location Number (GLN) und den Stempel der bestellenden Tierärztin oder des bestellenden Tierarztes."@de ;
-    prov:wasDerivedFrom passage:444818f7-1ff4-5944-a581-4191e876416f .
+    prov:wasDerivedFrom passage:444818f7-1ff4-5944-a581-4191e876416f ;
+    eCH-0264:concerns operationtype:VeterinaryPractice .
 
 condition:76150262-4800-5a3c-9291-b00e3be0723c a eCH-0264:Condition ;
     schema:name "Arzneimittel mit kontrollierten Substanzen der Verzeichnisse a und d werden schriftlich bestellt."@de ;
@@ -62,7 +71,8 @@ condition:76150262-4800-5a3c-9291-b00e3be0723c a eCH-0264:Condition ;
         passage:28bbb9fe-46dd-563c-af2e-eee8bae64009 ,
         passage:31c49f4f-128d-51db-8fae-70d022db6f84 ,
         passage:544277a3-e0e6-5ddc-97c2-10d140836797 ,
-        passage:69d4a2b3-b7d8-5667-8b96-8e1be4ef7537 .
+        passage:69d4a2b3-b7d8-5667-8b96-8e1be4ef7537 ;
+    eCH-0264:concerns operationtype:VeterinaryPractice .
 
 condition:48f10900-b1c7-5544-865c-a6614077ea38 a eCH-0264:Condition ;
     schema:name "Jeder Bezug von Arzneimitteln mit kontrollierten Substanzen der Verzeichnisse a, b und d ist durch einen Lieferschein belegt."@de ;
@@ -75,7 +85,8 @@ condition:48f10900-b1c7-5544-865c-a6614077ea38 a eCH-0264:Condition ;
         passage:28bbb9fe-46dd-563c-af2e-eee8bae64009 ,
         passage:31c49f4f-128d-51db-8fae-70d022db6f84 ,
         passage:544277a3-e0e6-5ddc-97c2-10d140836797 ,
-        passage:69d4a2b3-b7d8-5667-8b96-8e1be4ef7537 .
+        passage:69d4a2b3-b7d8-5667-8b96-8e1be4ef7537 ;
+    eCH-0264:concerns operationtype:VeterinaryPractice .
 
 condition:9eed224d-f070-5bd2-848f-b46dd4a7b889 a eCH-0264:Condition ;
     schema:name "Arzneimittel mit kontrollierten Substanzen der Verzeichnisse a und d sind vor Diebstahl gesichert aufbewahrt."@de ;
@@ -86,7 +97,8 @@ condition:9eed224d-f070-5bd2-848f-b46dd4a7b889 a eCH-0264:Condition ;
         passage:28bbb9fe-46dd-563c-af2e-eee8bae64009 ,
         passage:31c49f4f-128d-51db-8fae-70d022db6f84 ,
         passage:544277a3-e0e6-5ddc-97c2-10d140836797 ,
-        passage:69d4a2b3-b7d8-5667-8b96-8e1be4ef7537 .
+        passage:69d4a2b3-b7d8-5667-8b96-8e1be4ef7537 ;
+    eCH-0264:concerns operationtype:VeterinaryPractice .
 
 condition:deea50c7-fefe-52ca-9b52-c3877df12106 a eCH-0264:Condition ;
     schema:name "Arzneimittel mit kontrollierten Substanzen der Verzeichnisse b und c sind so aufbewahrt, dass Unbefugte keinen Zugang haben."@de ;
@@ -97,11 +109,13 @@ condition:deea50c7-fefe-52ca-9b52-c3877df12106 a eCH-0264:Condition ;
         passage:28bbb9fe-46dd-563c-af2e-eee8bae64009 ,
         passage:31c49f4f-128d-51db-8fae-70d022db6f84 ,
         passage:544277a3-e0e6-5ddc-97c2-10d140836797 ,
-        passage:69d4a2b3-b7d8-5667-8b96-8e1be4ef7537 .
+        passage:69d4a2b3-b7d8-5667-8b96-8e1be4ef7537 ;
+    eCH-0264:concerns operationtype:VeterinaryPractice .
 
 condition:435656d2-be82-57ab-870a-470a5abe12f5 a eCH-0264:Condition ;
     schema:name "Arzneimittel mit kontrollierten Substanzen werden nur für Tiere verschrieben, welche die verschreibende Tierärztin oder der verschreibende Tierarzt selbst untersucht hat."@de ;
-    prov:wasDerivedFrom passage:90a45838-eca2-5396-95c4-6fa4ddf7ed76 .
+    prov:wasDerivedFrom passage:90a45838-eca2-5396-95c4-6fa4ddf7ed76 ;
+    eCH-0264:concerns operationtype:VeterinaryPractice .
 
 condition:35f6e008-affb-5d79-a5b2-09b1a75d1e77 a eCH-0264:Condition ;
     schema:name "Für ambulant behandelte Tiere werden Arzneimittel mit kontrollierten Substanzen der Verzeichnisse a und d nur auf dem amtlichen Betäubungsmittelrezept verschrieben."@de ;
@@ -112,7 +126,8 @@ condition:35f6e008-affb-5d79-a5b2-09b1a75d1e77 a eCH-0264:Condition ;
         passage:28bbb9fe-46dd-563c-af2e-eee8bae64009 ,
         passage:31c49f4f-128d-51db-8fae-70d022db6f84 ,
         passage:544277a3-e0e6-5ddc-97c2-10d140836797 ,
-        passage:69d4a2b3-b7d8-5667-8b96-8e1be4ef7537 .
+        passage:69d4a2b3-b7d8-5667-8b96-8e1be4ef7537 ;
+    eCH-0264:concerns operationtype:VeterinaryPractice .
 
 condition:8ff7c7e4-3337-5610-b926-aebdbf601657 a eCH-0264:Condition ;
     schema:name "Jedes Betäubungsmittelrezept enthält Name, Adresse, Unterschrift und Stempel der verschreibenden Person, das Ausstellungsdatum, die Bezeichnung, Darreichungsform und Dosierung des Arzneimittels, die Menge und die Anwendungsanweisung."@de ;
@@ -122,22 +137,26 @@ condition:8ff7c7e4-3337-5610-b926-aebdbf601657 a eCH-0264:Condition ;
         passage:fec11ec0-b5ef-5664-aa2e-7edd2748367c ,
         passage:18039653-58a3-5c51-ad8c-d5ddd8f11cc2 ,
         passage:ff793600-1486-5227-92d5-8aae844fdb63 ,
-        passage:5af53f3b-9333-52f8-b4eb-5443b46b7697 .
+        passage:5af53f3b-9333-52f8-b4eb-5443b46b7697 ;
+    eCH-0264:concerns operationtype:VeterinaryPractice .
 
 condition:4f95f273-03cd-500d-8550-f6f46a590c82 a eCH-0264:Condition ;
     schema:name "Von jedem Betäubungsmittelrezept ist eine Kopie in der Krankengeschichte des behandelten Tieres aufbewahrt."@de ;
     prov:wasDerivedFrom passage:7e250d41-2b80-5141-b3a8-703055861c26 ,
-        passage:5af53f3b-9333-52f8-b4eb-5443b46b7697 .
+        passage:5af53f3b-9333-52f8-b4eb-5443b46b7697 ;
+    eCH-0264:concerns operationtype:VeterinaryPractice .
 
 condition:171c16e3-050a-5157-8021-41d051dc6430 a eCH-0264:Condition ;
     schema:name "Arzneimittel mit kontrollierten Substanzen werden nur in dem Umfang verwendet, abgegeben und verschrieben, der nach den anerkannten Regeln der Veterinärmedizin notwendig ist."@de ;
-    prov:wasDerivedFrom passage:15a2a8a3-6a16-517d-9ed7-cf3b47a9575e .
+    prov:wasDerivedFrom passage:15a2a8a3-6a16-517d-9ed7-cf3b47a9575e ;
+    eCH-0264:concerns operationtype:VeterinaryPractice .
 
 condition:898fb143-941c-5949-bd7e-e9549f9b52cc a eCH-0264:Condition ;
     schema:name "Über die Verwendung der als Vorrat bestellten Arzneimittel mit kontrollierten Substanzen wird Buch geführt."@de ;
     prov:wasDerivedFrom passage:f8716d0a-b5ef-57ce-9d81-38ae502177ab ,
         passage:fd7bb030-552a-5952-a099-74f53fc9d2de ,
-        passage:f3209fe3-8797-5ea9-8a96-11f482b91cb3 .
+        passage:f3209fe3-8797-5ea9-8a96-11f482b91cb3 ;
+    eCH-0264:concerns operationtype:VeterinaryPractice .
 
 condition:ace7faed-ce1e-5fc1-99d5-4f8ef732937c a eCH-0264:Condition ;
     schema:name "In Tierarztpraxen, die nach kantonalem Recht Arzneimittel selbst abgeben, ist für jedes Arzneimittel mit kontrollierten Substanzen der Verzeichnisse a, b und d, getrennt nach Dosierung und Darreichungsform, über Lager am Jahresanfang, Einfuhr, Kauf, Ausfuhr, Abgabe, Verluste, Entsorgung und Lager am Jahresende Buch geführt."@de ;
@@ -158,11 +177,13 @@ condition:ace7faed-ce1e-5fc1-99d5-4f8ef732937c a eCH-0264:Condition ;
         passage:28bbb9fe-46dd-563c-af2e-eee8bae64009 ,
         passage:31c49f4f-128d-51db-8fae-70d022db6f84 ,
         passage:544277a3-e0e6-5ddc-97c2-10d140836797 ,
-        passage:69d4a2b3-b7d8-5667-8b96-8e1be4ef7537 .
+        passage:69d4a2b3-b7d8-5667-8b96-8e1be4ef7537 ;
+    eCH-0264:concerns operationtype:VeterinaryPractice .
 
 condition:515f1773-b13c-5e12-8720-c5a7601f28e3 a eCH-0264:Condition ;
     schema:name "Die Belege, Daten und Datenträger über die Verschreibung, den Bezug, die Verwendung, die Abgabe, die Rücksendung und die Entsorgung von Arzneimitteln mit kontrollierten Substanzen sind während zehn Jahren aufbewahrt."@de ;
-    prov:wasDerivedFrom passage:c15dd7b7-1f0e-57e2-8903-fe747eeba79a .
+    prov:wasDerivedFrom passage:c15dd7b7-1f0e-57e2-8903-fe747eeba79a ;
+    eCH-0264:concerns operationtype:VeterinaryPractice .
 
 condition:48c57fcb-1cc3-5a97-9654-01d52669a01f a eCH-0264:Condition ;
     schema:name "Veränderte, verfallene und nicht mehr verwendete Arzneimittel mit kontrollierten Substanzen der Verzeichnisse a und d werden der zuständigen kantonalen Behörde zur Entsorgung übergeben."@de ;
@@ -172,7 +193,8 @@ condition:48c57fcb-1cc3-5a97-9654-01d52669a01f a eCH-0264:Condition ;
         passage:28bbb9fe-46dd-563c-af2e-eee8bae64009 ,
         passage:31c49f4f-128d-51db-8fae-70d022db6f84 ,
         passage:544277a3-e0e6-5ddc-97c2-10d140836797 ,
-        passage:69d4a2b3-b7d8-5667-8b96-8e1be4ef7537 .
+        passage:69d4a2b3-b7d8-5667-8b96-8e1be4ef7537 ;
+    eCH-0264:concerns operationtype:VeterinaryPractice .
 
 condition:c2bdea50-4a66-57fd-b7d5-c7a2d7e7c892 a eCH-0264:Condition ;
     schema:name "Jede Rücksendung von Arzneimitteln mit kontrollierten Substanzen der Verzeichnisse a und d zur Vernichtung ist mit einem Lieferschein versehen."@de ;
@@ -182,22 +204,26 @@ condition:c2bdea50-4a66-57fd-b7d5-c7a2d7e7c892 a eCH-0264:Condition ;
         passage:28bbb9fe-46dd-563c-af2e-eee8bae64009 ,
         passage:31c49f4f-128d-51db-8fae-70d022db6f84 ,
         passage:544277a3-e0e6-5ddc-97c2-10d140836797 ,
-        passage:69d4a2b3-b7d8-5667-8b96-8e1be4ef7537 .
+        passage:69d4a2b3-b7d8-5667-8b96-8e1be4ef7537 ;
+    eCH-0264:concerns operationtype:VeterinaryPractice .
 
 condition:30497071-dd1b-5dba-9808-4c0f91ad0eb1 a eCH-0264:Condition ;
     schema:name "Jede Verschreibung, Abgabe und Anwendung nicht topischer Antibiotika ist dem BLV spätestens am 20. des Folgemonats im Informationssystem Antibiotika in der Veterinärmedizin (IS ABV) gemeldet."@de ;
     prov:wasDerivedFrom passage:8df9e455-8387-5b07-b96c-aafc8d5ec20c ,
         passage:2b9288d9-b203-54fe-9cff-f89945417217 ,
-        passage:be4108fc-6131-55d2-bc4e-b92cf0fd6d2b .
+        passage:be4108fc-6131-55d2-bc4e-b92cf0fd6d2b ;
+    eCH-0264:concerns operationtype:VeterinaryPractice .
 
 condition:0e17baeb-a1fd-5dfe-a03d-6cfa652fa1bc a eCH-0264:Condition ;
     schema:name "Die Meldungen an das IS ABV erfolgen elektronisch mit der Formularvorlage des BLV oder, bei Einzeltiertherapie, Abgabe auf Vorrat und Therapie von Heimtieren und Nutzequiden, aus einer mit dem IS ABV kompatiblen Praxissoftware über eine sichere Übermittlung."@de ;
-    prov:wasDerivedFrom passage:44491a19-55c2-5f7a-ad11-3f5f67f403f7 .
+    prov:wasDerivedFrom passage:44491a19-55c2-5f7a-ad11-3f5f67f403f7 ;
+    eCH-0264:concerns operationtype:VeterinaryPractice .
 
 condition:20f43b9f-43e6-5423-8ed1-f437fa0ae94e a eCH-0264:Condition ;
     schema:name "In Tierarztpraxen und -kliniken, die Heimtiere oder Nutzequiden behandeln, ist die Anzahl Konsultationen pro Tierart des Vorjahres bis am 20. Februar im IS ABV gemeldet."@de ;
     prov:wasDerivedFrom passage:8df9e455-8387-5b07-b96c-aafc8d5ec20c ,
-        passage:71b47d25-8db5-5517-9f31-3e62f4069139 .
+        passage:71b47d25-8db5-5517-9f31-3e62f4069139 ;
+    eCH-0264:concerns operationtype:VeterinaryPractice .
 
 condition:a3a6db49-e7c4-50de-b205-eae2c0d1f916 a eCH-0264:Condition ;
     schema:name "Gebietsfremde Insekten und andere gebietsfremde wirbellose Kleintiere werden in geschlossenen Systemen gehalten."@de ;
@@ -207,7 +233,8 @@ condition:a3a6db49-e7c4-50de-b205-eae2c0d1f916 a eCH-0264:Condition ;
         passage:48151b5e-0380-5101-9afb-4f5371c9795d ,
         passage:d17e9b70-524b-5094-8020-5a862cda1808 ,
         passage:e440e7f8-93b3-5ff7-913a-01a966a8ef26 ,
-        passage:94a33e73-dddd-5d18-a213-0322f49edc8a .
+        passage:94a33e73-dddd-5d18-a213-0322f49edc8a ;
+    eCH-0264:concerns animalgroup:Insects .
 
 condition:bcdfb3e0-44b2-5119-aad9-748f89152f0a a eCH-0264:Condition ;
     schema:name "In Haltungen gebietsfremder Insekten ist an allen möglichen Austrittspfaden mit Sicherheitsmassnahmen sichergestellt, dass ein Entweichen der Insekten so begrenzt ist, dass Mensch, Tier und Umwelt nicht gefährdet und die biologische Vielfalt nicht beeinträchtigt werden."@de ;
@@ -216,16 +243,19 @@ condition:bcdfb3e0-44b2-5119-aad9-748f89152f0a a eCH-0264:Condition ;
         passage:fc65034b-c3d2-5d0f-bf4f-762352f447e6 ,
         passage:1632e90f-c4b8-5103-bd71-c1ac37900809 ,
         passage:e9a08d03-aa18-50f1-adca-c659f52a9463 ,
-        passage:295faa0d-499e-5080-bd97-074dd9bbed0b .
+        passage:295faa0d-499e-5080-bd97-074dd9bbed0b ;
+    eCH-0264:concerns animalgroup:Insects .
 
 condition:6737c3bd-e2c9-5c9f-b3ac-321de3ab5e41 a eCH-0264:Condition ;
     schema:name "Die Haltung gebietsfremder Insekten als Tätigkeit der Klasse 2 ist spätestens mit deren Beginn bei der Kontaktstelle Biotechnologie des Bundes gemeldet."@de ;
     prov:wasDerivedFrom passage:8f0b551a-a473-5a40-8ff2-ca83cc8af050 ,
         passage:4b7215d8-1c19-5eaa-a33e-8c5891491c2e ,
-        passage:ed78901b-8405-5079-9187-152e669dad31 .
+        passage:ed78901b-8405-5079-9187-152e669dad31 ;
+    eCH-0264:concerns animalgroup:Insects .
 
 condition:3ba5cc05-964a-5a25-aab0-39db2efd7e75 a eCH-0264:Condition ;
     schema:name "Die vom zuständigen Bundesamt für die Haltung gebietsfremder Insekten verfügten zusätzlichen Sicherheitsmassnahmen sind umgesetzt."@de ;
     prov:wasDerivedFrom passage:57db8336-f422-5958-a567-afdcec9a816c ,
         passage:4e91563f-6798-5aef-b523-d00f207f9425 ,
-        passage:1632e90f-c4b8-5103-bd71-c1ac37900809 .
+        passage:1632e90f-c4b8-5103-bd71-c1ac37900809 ;
+    eCH-0264:concerns animalgroup:Insects .

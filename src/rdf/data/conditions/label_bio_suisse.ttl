@@ -15,6 +15,12 @@
 @prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
 @prefix prov:            <http://www.w3.org/ns/prov#> .
 @prefix schema:          <http://schema.org/> .
+@prefix farmtype:        <https://agriculture.ld.admin.ch/eCH-0264/1/farmtype/> .
+@prefix animalgroup:     <https://agriculture.ld.admin.ch/eCH-0264/1/animalgroup/> .
+@prefix animalcategory:  <https://agriculture.ld.admin.ch/eCH-0264/1/animalcategory/> .
+@prefix cultivationtype: <https://agriculture.ld.admin.ch/crops/cultivationtype/> .
+@prefix activity:        <https://agriculture.ld.admin.ch/eCH-0264/1/activity/> .
+@prefix housing:         <https://agriculture.ld.admin.ch/eCH-0264/1/housing/> .
 
 condition:2ab6bebb-fcdf-565f-82f6-a6ebadf5a56a a eCH-0264:Condition ;
     schema:name "Bewirtschafter, die den Betrieb auf biologischen Landbau umstellen, haben bis Ende der Umstellung einen Einführungskurstag und Weiterbildungskurse im Umfang von vier Tagen besucht."@de ;
@@ -51,7 +57,8 @@ condition:b52bb0f7-a644-5fc3-a217-97283993094b a eCH-0264:Condition ;
     schema:name "Für familienfremde Mitarbeitende stehen auf dem Betrieb geeignete sanitäre Einrichtungen und Pausenräume zur Verfügung."@de ;
     prov:wasDerivedFrom passage:df725afd-dc19-5b4a-9194-7865d9746afb ,
         passage:063c46f5-9fd5-5a64-85b9-973eed35de37 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:Employment .
 
 condition:2b14f080-74bf-5ea8-b6a6-c6a70c2e8037 a eCH-0264:Condition ;
     schema:name "Der Hauptteil der Arbeit auf dem Betrieb wird von betriebseigenen Mitarbeitenden geleistet."@de ;
@@ -112,12 +119,15 @@ condition:b6dd0188-81af-516b-a53b-794e9bf708cc a eCH-0264:Condition ;
 condition:79efe6ec-37e0-5402-b945-cc88f6da8810 a eCH-0264:Condition ;
     schema:name "Private Sömmerungsbetriebe des Bewirtschafters werden biologisch bewirtschaftet."@de ;
     prov:wasDerivedFrom passage:89273cff-0eb2-5041-b11d-db07138fc22a ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns farmtype:05 .
 
 condition:903c65e1-6070-5c31-9476-849ee793a777 a eCH-0264:Condition ;
     schema:name "Bisher nicht biologisch bewirtschaftete Flächen werden nur zugepachtet oder genutzt, wenn sie mindestens drei Jahre vom Betrieb bewirtschaftet werden."@de ;
     prov:wasDerivedFrom passage:267eea18-a09a-5faa-bbe4-53f3afd85427 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:7 ,
+        cultivationtype:464 .
 
 condition:5ca91261-45f4-5b2f-9acc-06d7f759fca8 a eCH-0264:Condition ;
     schema:name "Eigenes Land ist nur langfristig, in der Regel für mindestens sechs Jahre, an nicht biologische Betriebe verpachtet, ausser ein kürzerer Vertrag ist vom Kanton anerkannt."@de ;
@@ -154,12 +164,16 @@ condition:cab234d9-67bf-5c6b-ab1b-24caeb100b50 a eCH-0264:Condition ;
     schema:name "Bei Parallelvermarktung von ein- oder mehrjährigen Kulturen nach Neulandantritt ist zum Zeitpunkt der Ansaat, der Pflanzung oder des Neulandantritts eine Meldung an die Zertifizierungsstelle erfolgt."@de ;
     prov:wasDerivedFrom passage:f9c0979a-b599-5fc2-9625-a404ffd96a6f ,
         passage:08bf75b6-fe01-56e4-bfbe-2baad8b4b8f8 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:7 ,
+        cultivationtype:464 .
 
 condition:ddfaa18b-3dee-51a6-86de-41ede98da29c a eCH-0264:Condition ;
     schema:name "Bei Parallelvermarktung einjähriger, äusserlich nicht unterscheidbarer Kulturen ist die erste Variante geerntet und abgeliefert, bevor die Ernte der zweiten Variante beginnt."@de ;
     prov:wasDerivedFrom passage:08bf75b6-fe01-56e4-bfbe-2baad8b4b8f8 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:7 ,
+        cultivationtype:464 .
 
 condition:ee7ed841-fd79-52ec-824f-ff1f35649a0f a eCH-0264:Condition ;
     schema:name "Ist ein Bienenhaus an einen nicht biologischen Imker vermietet, liegt ein Auslagerungsvertrag vor."@de ;
@@ -208,7 +222,8 @@ condition:60af25e7-0207-50a9-9744-3b9559fb8e1c a eCH-0264:Condition ;
     schema:name "Betriebe mit Milchkühen sind Mitglied einer von Bio Suisse zugelassenen Bio-Milchorganisation oder bei Bio Suisse registriert."@de ;
     prov:wasDerivedFrom passage:d134bf2b-0bad-5385-8888-cc4b604bbbaf ,
         passage:06620c8f-c755-56c2-b2b2-c09aef6722eb ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1110 .
 
 condition:15cb0713-c7c3-56e9-99cf-dfca8be568ab a eCH-0264:Condition ;
     schema:name "Betriebe, die jährlich 20 oder mehr Bio-Schweine über lizenzierte Handelsorganisationen oder an Verarbeiter vermarkten, sind Mitglied einer anerkannten Bio-Schweineorganisation und belegen dies mit einer schriftlichen Bestätigung oder der bezahlten Mitgliedschaftsrechnung."@de ;
@@ -216,12 +231,14 @@ condition:15cb0713-c7c3-56e9-99cf-dfca8be568ab a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:1422fd31-0c87-5d8d-8bf5-6658a056dc57 ,
         passage:8378f32c-7f9f-56ea-9aa8-e10102d27a39 ,
         passage:c6cd79fa-cdb9-5961-9f26-fce988e021b4 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:b1ec1ea7-cc9c-5b22-b7f5-47474df0c165 a eCH-0264:Condition ;
     schema:name "Betriebe, die Ferkel oder Mastschweine für den Detailhandel halten, nehmen an einem branchenanerkannten Plus-Gesundheitsprogramm teil."@de ;
     prov:wasDerivedFrom passage:61947938-95dd-5c3f-9ed6-3ed58e9b9c83 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:78716ff1-beea-52ac-98a7-70142071bb28 a eCH-0264:Condition ;
     schema:name "Die Einstreu landwirtschaftlichen Ursprungs hat Bio-Qualität."@de ;
@@ -232,7 +249,8 @@ condition:78716ff1-beea-52ac-98a7-70142071bb28 a eCH-0264:Condition ;
         passage:a4975d57-6efd-5293-9cb4-404071635d50 ,
         passage:3b7758de-87f7-5ca8-a73a-224645170ff9 ,
         passage:b347c9ef-547f-5239-b09d-baf18920f62f ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:770c6ab4-9997-5f38-8142-f98ecf278334 a eCH-0264:Condition ;
     schema:name "Bei Geflügel beträgt die Hellphase mit Kunstlicht höchstens 16 Stunden pro Tag."@de ;
@@ -240,21 +258,26 @@ condition:770c6ab4-9997-5f38-8142-f98ecf278334 a eCH-0264:Condition ;
         passage:a8d5ef52-8f33-5a35-a752-673ecb3e758f ,
         passage:88bec414-1b76-5a43-b5ad-5cee39aa1926 ,
         passage:03957f9c-8533-5123-bffb-3b3437489ede ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:4074de4e-3090-5199-9c22-b633a983de2f a eCH-0264:Condition ;
     schema:name "Ställe für Wachteln und Masttauben sind durch natürliches Tageslicht mit mindestens 15 Lux im Tierbereich beleuchtet."@de ;
     schema:description "Bei Tauben ausgenommen Ruhe- und Rückzugsbereiche."@de ;
     prov:wasDerivedFrom passage:a8d5ef52-8f33-5a35-a752-673ecb3e758f ,
         passage:2b69f563-4897-50c5-8ced-219ac9e4f998 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:8703aa07-b418-5c89-aae1-874d38f9a0d7 a eCH-0264:Condition ;
     schema:name "Ställe mit mehr als 450 Legehennen- oder Pouletmastplätzen oder mehr als 900 Junghennenplätzen sind im Rahmen einer Antrittskontrolle durch einen spezialisierten Kontrolleur abgenommen."@de ;
     prov:wasDerivedFrom passage:4170db73-91fa-5e33-82ce-0fea440793cb ,
         passage:8e10d57d-9212-5a24-9cb2-65c9486d9730 ,
         passage:5edf610d-e418-57bb-839e-1e6e302f7544 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 ,
+        animalcategory:1755 ,
+        animalcategory:1757 .
 
 condition:f4df723b-a17c-5501-8764-d55f203bc218 a eCH-0264:Condition ;
     schema:name "Eine Stalleinheit beherbergt höchstens 2000 Legehennen oder 4000 Junghennen."@de ;
@@ -262,7 +285,9 @@ condition:f4df723b-a17c-5501-8764-d55f203bc218 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:5ae86138-ce2a-5f46-9efe-21b5ede850f4 ,
         passage:4170db73-91fa-5e33-82ce-0fea440793cb ,
         passage:8e10d57d-9212-5a24-9cb2-65c9486d9730 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 ,
+        animalcategory:1755 .
 
 condition:d41dcc67-4d34-5343-9de3-a0e3b4da8836 a eCH-0264:Condition ;
     schema:name "Ein Betrieb hat höchstens zwei Stalleinheiten für Legehennen bzw. für Junghennen; zusätzlich ist eine Junghennen-Stalleinheit für die eigene Aufzucht zulässig."@de ;
@@ -270,638 +295,791 @@ condition:d41dcc67-4d34-5343-9de3-a0e3b4da8836 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:5ae86138-ce2a-5f46-9efe-21b5ede850f4 ,
         passage:4170db73-91fa-5e33-82ce-0fea440793cb ,
         passage:8e10d57d-9212-5a24-9cb2-65c9486d9730 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 ,
+        animalcategory:1755 .
 
 condition:e0755b9a-787e-5107-aae3-8e9cf6d59ef0 a eCH-0264:Condition ;
     schema:name "Stalleinheiten für Lege- oder Junghennen stehen frei mit einem Abstand von mindestens 20 m, in dem keine oberirdischen Bauten stehen."@de ;
     prov:wasDerivedFrom passage:ee64be3d-90aa-58d3-bea2-5f6f780788b8 ,
         passage:109e0a58-2f60-550f-bfc3-748d8f6aff7f ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 ,
+        animalcategory:1755 .
 
 condition:1074974d-048f-592c-8f50-b13d67628759 a eCH-0264:Condition ;
     schema:name "Die Weideflächen verschiedener Stalleinheiten für Lege- oder Junghennen sind durch eine vom Geflügel nicht nutzbare Zone von mindestens 10 m Breite getrennt."@de ;
     prov:wasDerivedFrom passage:e9792a7f-5e50-523c-b17d-7331df297566 ,
         passage:cc5288f1-e8ba-5325-8e4a-1a896a8aa7fd ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 ,
+        animalcategory:1755 .
 
 condition:b2e26523-fdb6-5684-90bd-ab3f96f1b22c a eCH-0264:Condition ;
     schema:name "Junghennen, Jung- und Zweinutzungshähne werden ab 500 Tieren in einem System mit mehreren Etagen und Entmistung aufgezogen."@de ;
     prov:wasDerivedFrom passage:199cb1d9-4676-5dc8-a915-dcb3f71c78e8 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:0e0c9bc4-cf44-5097-8027-c9f5c8a35b92 a eCH-0264:Condition ;
     schema:name "Im Legehennenstall werden höchstens 15 Legehennen pro m² Stallgrundfläche gehalten."@de ;
     prov:wasDerivedFrom passage:5fe8307c-acbc-5a34-b451-8203015c6cb5 ,
         passage:03957f9c-8533-5123-bffb-3b3437489ede ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 .
 
 condition:03bf2459-9fdf-5019-bf4a-36465fd4980b a eCH-0264:Condition ;
     schema:name "In Ställen mit integriertem Aussenklimabereich (AKB) beträgt der Tierbesatz in der Nacht höchstens 8 Legehennen pro m² begehbare Fläche."@de ;
     prov:wasDerivedFrom passage:5fe8307c-acbc-5a34-b451-8203015c6cb5 ,
         passage:374c3138-640e-55b7-a727-9d947a02d32b ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 .
 
 condition:4558d1eb-15d7-5aec-b699-0743828d96ca a eCH-0264:Condition ;
     schema:name "Im Junghennenstall beträgt die Besatzdichte höchstens 8 Junghennen pro m² begehbare Fläche, in Ställen mit integriertem AKB nachts höchstens 13."@de ;
     prov:wasDerivedFrom passage:fb4350d1-257f-53c4-a650-a6d374702a92 ,
         passage:03957f9c-8533-5123-bffb-3b3437489ede ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1755 .
 
 condition:81e59190-152f-5e51-83f5-b0aa3d77aa38 a eCH-0264:Condition ;
     schema:name "Ab dem 43. Alterstag werden höchstens 24 Junghennen pro m² Stallgrundfläche gehalten."@de ;
     prov:wasDerivedFrom passage:fb4350d1-257f-53c4-a650-a6d374702a92 ,
         passage:03957f9c-8533-5123-bffb-3b3437489ede ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1755 .
 
 condition:602706bd-264b-510f-8af5-71b08365666e a eCH-0264:Condition ;
     schema:name "Legehennen haben Zutritt zu einem AKB, der ausreichend Schutz vor Witterung und Feinden bietet."@de ;
     prov:wasDerivedFrom passage:374c3138-640e-55b7-a727-9d947a02d32b ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 .
 
 condition:f9b7cbb0-3d97-514e-a3b8-bf8f018bb9c3 a eCH-0264:Condition ;
     schema:name "Junghennen haben spätestens ab dem 43. Alterstag Zugang zum AKB."@de ;
     prov:wasDerivedFrom passage:ac53c212-4343-5d1e-a926-39bf41ee7290 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1755 .
 
 condition:c8a2f3af-6e4a-5656-a472-96cd694a5a6b a eCH-0264:Condition ;
     schema:name "Ein nicht integrierter AKB ist den Legehennen während des ganzen Tages zugänglich."@de ;
     schema:description "Ausnahmen gemäss RAUS-Bestimmungen; bei sehr tiefen Temperaturen bleiben mindestens 35 cm Stallöffnung pro 100 Legehennen offen."@de ;
     prov:wasDerivedFrom passage:374c3138-640e-55b7-a727-9d947a02d32b ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 .
 
 condition:bcfe8d04-c6ee-5c24-b28a-a4781e02de06 a eCH-0264:Condition ;
     schema:name "Ein integrierter AKB ist spätestens vier Stunden nach Lichtbeginn bis eine Stunde vor der Dunkelphase über alle Stallöffnungen zugänglich und verfügt über automatische Schieberöffnungen."@de ;
     prov:wasDerivedFrom passage:374c3138-640e-55b7-a727-9d947a02d32b ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 .
 
 condition:b214ff15-cc50-51b0-b82e-804f519fb5e0 a eCH-0264:Condition ;
     schema:name "Der AKB für Legehennen bietet eine Kopffreiheit von mindestens 150 cm bei festen und 120 cm bei mobilen Ställen."@de ;
     prov:wasDerivedFrom passage:374c3138-640e-55b7-a727-9d947a02d32b ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 .
 
 condition:c3eb813f-435b-5563-a0de-97970229d945 a eCH-0264:Condition ;
     schema:name "Der AKB für Lege- und Junghennen ist mit geeigneter Einstreu versehen."@de ;
     prov:wasDerivedFrom passage:ac53c212-4343-5d1e-a926-39bf41ee7290 ,
         passage:374c3138-640e-55b7-a727-9d947a02d32b ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 ,
+        animalcategory:1755 .
 
 condition:790a6930-e6d8-51ed-9b29-c42b966b9932 a eCH-0264:Condition ;
     schema:name "Im AKB stehen mindestens 1,5 m Sitzstangen pro 100 Legehennen bzw. pro 200 Junghennen zur Verfügung."@de ;
     schema:description "Die Hälfte kann durch 3–5 cm breite, abgerundete Ränder der Staubbäder abgedeckt werden."@de ;
     prov:wasDerivedFrom passage:ac53c212-4343-5d1e-a926-39bf41ee7290 ,
         passage:374c3138-640e-55b7-a727-9d947a02d32b ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 ,
+        animalcategory:1755 .
 
 condition:442e3aa1-d037-5a0f-b709-13ce8b9f045c a eCH-0264:Condition ;
     schema:name "Im AKB für Lege- und Junghennen ist ein Staubbad vorhanden."@de ;
     prov:wasDerivedFrom passage:ac53c212-4343-5d1e-a926-39bf41ee7290 ,
         passage:374c3138-640e-55b7-a727-9d947a02d32b ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 ,
+        animalcategory:1755 .
 
 condition:0ecf8896-f419-5668-bc78-4a53dc6b3147 a eCH-0264:Condition ;
     schema:name "Das Staubbad für Legehennen ist mindestens 10 cm tief und misst mindestens 1 m² pro 100 Tiere, jenes für Junghennen ist mindestens 5 cm tief und misst mindestens 1 m² pro 150 Tiere."@de ;
     prov:wasDerivedFrom passage:03957f9c-8533-5123-bffb-3b3437489ede ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 ,
+        animalcategory:1755 .
 
 condition:6842a2c9-b1fa-5715-85b0-91d837159f7b a eCH-0264:Condition ;
     schema:name "Mindestens 33 Prozent der anrechenbaren begehbaren Fläche inklusive der gesamten begehbaren Stallgrundfläche sind eingestreuter Scharrraum, bei Junghennen bis zum 42. Tag mindestens 50 Prozent."@de ;
     prov:wasDerivedFrom passage:20da5491-9ea8-5666-91e9-0ee40ad7e2d9 ,
         passage:03957f9c-8533-5123-bffb-3b3437489ede ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 ,
+        animalcategory:1755 .
 
 condition:37ce6911-8cf6-5497-9b87-5a956aa6428d a eCH-0264:Condition ;
     schema:name "Pro Legehenne stehen mindestens 16 cm und pro Junghenne ab dem 43. Tag mindestens 14 cm erhöhte Sitzstangen zur Verfügung."@de ;
     prov:wasDerivedFrom passage:6d246cab-fdcd-572d-8f12-91be81ebb059 ,
         passage:03957f9c-8533-5123-bffb-3b3437489ede ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 ,
+        animalcategory:1755 .
 
 condition:3cc1e90b-f065-592a-87ec-9c97adfdc9fc a eCH-0264:Condition ;
     schema:name "Alle anrechenbaren Rost- und Gitterflächen im Legehennenstall verfügen über eine direkt darunterliegende Entmistungsvorrichtung, und die Kotgrube ist abgetrennt."@de ;
     prov:wasDerivedFrom passage:20da5491-9ea8-5666-91e9-0ee40ad7e2d9 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 .
 
 condition:b7bf8cbd-b3fa-54de-9741-0f354553bff1 a eCH-0264:Condition ;
     schema:name "Ställe mit mehr als 100 Legehennen werden mit Ausnahme der Scharrflächen und des AKB mindestens alle 14 Tage entmistet."@de ;
     prov:wasDerivedFrom passage:20da5491-9ea8-5666-91e9-0ee40ad7e2d9 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 .
 
 condition:7fb14269-7110-5070-9f33-9efff1174f30 a eCH-0264:Condition ;
     schema:name "Der Junghennenstall wird spätestens sechs Wochen nach der Einstallung entmistet."@de ;
     prov:wasDerivedFrom passage:12aaeba7-578d-5020-a062-56d4ab1ac34e ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1755 .
 
 condition:e293d2b9-8101-5990-b751-9cfc6a3355db a eCH-0264:Condition ;
     schema:name "Auf der Weide erreichen Legehennen von jedem Punkt aus innerhalb von höchstens 20 m, Junghennen innerhalb von 15 m, eine Struktur wie Busch, Baum, Schutznetz oder Unterstand mit mindestens 2 m² Schattenfläche."@de ;
     prov:wasDerivedFrom passage:7596890f-ee85-519f-8fe3-f85253f2fa5f ,
         passage:16ad1c96-265b-535b-9208-9c480ae07beb ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 ,
+        animalcategory:1755 .
 
 condition:df6e08a6-0865-5f4a-9174-69de4d49e13e a eCH-0264:Condition ;
     schema:name "Pro 100 Legehennen ist mindestens eine anrechenbare Struktur auf der Weide vorhanden."@de ;
     prov:wasDerivedFrom passage:16ad1c96-265b-535b-9208-9c480ae07beb ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 .
 
 condition:6416f138-8c7c-5f6f-991e-c8f6f0153921 a eCH-0264:Condition ;
     schema:name "Ausser bei mobilen Ställen sind mindestens 50 Prozent der Weidestrukturen für Lege- und Junghennen Büsche und Bäume."@de ;
     schema:description "Bis die Gehölze die geforderte Schattenfläche erreichen, können sie vorübergehend mit künstlichen Elementen ergänzt werden."@de ;
     prov:wasDerivedFrom passage:7596890f-ee85-519f-8fe3-f85253f2fa5f ,
         passage:16ad1c96-265b-535b-9208-9c480ae07beb ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 ,
+        animalcategory:1755 .
 
 condition:d7a3f9c8-14ca-5e63-ae28-0325c249cd2c a eCH-0264:Condition ;
     schema:name "Ist ein Teil der Legehennenweide zur Regeneration ausgezäunt, stehen mindestens 70 Prozent der vorgeschriebenen Weidefläche zur Verfügung."@de ;
     prov:wasDerivedFrom passage:16ad1c96-265b-535b-9208-9c480ae07beb ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 .
 
 condition:74f2f56c-9e4a-5234-8f4f-e0a09c2b99e7 a eCH-0264:Condition ;
     schema:name "Legehennen haben ab Mittag während mindestens 50 Prozent des natürlichen Tages Weideauslauf."@de ;
     schema:description "Einschränkungen bei starkem Wind, während und bis einen Tag nach starkem Regen, bei Schnee und während der Vegetationsruhe (Schlechtwetterauslauf), festgehalten im Auslaufjournal."@de ;
     prov:wasDerivedFrom passage:16ad1c96-265b-535b-9208-9c480ae07beb ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 .
 
 condition:bd4b5e5c-4d19-5942-b50e-78b35265ec2b a eCH-0264:Condition ;
     schema:name "Junghennen haben spätestens ab dem 43. Alterstag Weideauslauf."@de ;
     prov:wasDerivedFrom passage:7596890f-ee85-519f-8fe3-f85253f2fa5f ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1755 .
 
 condition:5cda2a9d-f675-5103-b08a-126d00747ed3 a eCH-0264:Condition ;
     schema:name "Jung- und Zweinutzungshähne haben an mindestens 50 Prozent ihrer Lebenstage Zugang zur Weide."@de ;
     prov:wasDerivedFrom passage:7596890f-ee85-519f-8fe3-f85253f2fa5f ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:bf5f9eac-e52c-522e-861c-9ee4a0adf2ce a eCH-0264:Condition ;
     schema:name "Junghennen können ab der 14. Lebenswoche Wasser von einer offenen Wasserfläche aufnehmen."@de ;
     prov:wasDerivedFrom passage:f6c24537-9c5f-5a7b-8ede-4e9efb6e5b34 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1755 .
 
 condition:c077e2fa-6cd6-53b5-a92b-46517d28294b a eCH-0264:Condition ;
     schema:name "Für Legehennen werden keine Tränkenippel eingesetzt."@de ;
     prov:wasDerivedFrom passage:4e444c08-cf70-5603-92ed-26fe82f541b8 ,
         passage:03957f9c-8533-5123-bffb-3b3437489ede ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 .
 
 condition:cd581416-41a5-545c-b260-2b531fcd313a a eCH-0264:Condition ;
     schema:name "Legehennen erhalten geeignete Körner in die Einstreu oder auf den Boden, und der Körneranteil beträgt mindestens 5 Prozent der Futterration."@de ;
     prov:wasDerivedFrom passage:4e444c08-cf70-5603-92ed-26fe82f541b8 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 .
 
 condition:810ebcb2-a708-5c11-b49e-454212847bf1 a eCH-0264:Condition ;
     schema:name "Junghennen erhalten dem Alter entsprechend geeignete Körner."@de ;
     prov:wasDerivedFrom passage:f6c24537-9c5f-5a7b-8ede-4e9efb6e5b34 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1755 .
 
 condition:cc1993d7-54d4-5f67-bee8-63cd8da75434 a eCH-0264:Condition ;
     schema:name "Betriebe mit 500 oder mehr Legehennen verfügen über einen ungedeckten Schlechtwetterauslauf."@de ;
     prov:wasDerivedFrom passage:376651a7-b8f0-5e76-9b3d-b9a0e7dbdc28 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 .
 
 condition:5813d410-de14-5490-af8d-198c727037c2 a eCH-0264:Condition ;
     schema:name "Der Schlechtwetterauslauf für Legehennen ist höchstens zu einem Drittel überdacht."@de ;
     prov:wasDerivedFrom passage:376651a7-b8f0-5e76-9b3d-b9a0e7dbdc28 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 .
 
 condition:5bd47041-203e-55eb-ae35-0d64dc3dc417 a eCH-0264:Condition ;
     schema:name "Der ungedeckte Schlechtwetterauslauf ist ausreichend mit geeignetem, scharrbarem Material eingestreut."@de ;
     prov:wasDerivedFrom passage:62ee7195-fe53-5f6b-904e-1e0bf8dcec61 ,
         passage:376651a7-b8f0-5e76-9b3d-b9a0e7dbdc28 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:1c2ee648-8828-5a22-9cbe-65888531ac65 a eCH-0264:Condition ;
     schema:name "Mobilställe für Legehennen werden mindestens sechsmal pro Jahr verstellt."@de ;
     schema:description "Während der Vegetationsruhe kann der Mobilstall stationär bleiben, sofern ein Schlechtwetterauslauf zur Verfügung steht und der AKB eingestreut ist."@de ;
     prov:wasDerivedFrom passage:0b493a8a-fcd9-587b-acd4-13c7b6ea5904 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1753 .
 
 condition:f33aa7af-aa35-5974-a410-71cc608146cf a eCH-0264:Condition ;
     schema:name "Tiere in Mobilställen haben Zugang zu einem gedeckten AKB und zu einem überdachten Staubbad."@de ;
     prov:wasDerivedFrom passage:0b493a8a-fcd9-587b-acd4-13c7b6ea5904 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:23f55588-a3fd-5197-b0bd-c70a6b531b40 a eCH-0264:Condition ;
     schema:name "Bei Mastpoulets beträgt die durchschnittliche Tageszunahme bis zum 63. Alterstag höchstens 27,5 g."@de ;
     prov:wasDerivedFrom passage:fb0f3ff4-0eb0-5e13-8c9d-2654498759fb ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1757 .
 
 condition:440d0943-cc81-53db-a046-431b6b4006b3 a eCH-0264:Condition ;
     schema:name "Mastpoulets werden mindestens 63 Tage gemästet."@de ;
     prov:wasDerivedFrom passage:fb0f3ff4-0eb0-5e13-8c9d-2654498759fb ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1757 .
 
 condition:3b29300b-b1e5-55af-86f2-ee65dc52c367 a eCH-0264:Condition ;
     schema:name "Bei Mastpoulets umfasst eine Herde in der Vormast höchstens 2000 Tiere, mit höchstens drei Herden pro Stalleinheit, und in der Ausmast höchstens 500 Tiere, mit einer Herde pro Stalleinheit."@de ;
     schema:description "Beim Einstallen der Küken darf die Herdengrösse um 2 % überschritten werden. Für am 31. Dezember 2024 bestehende Ställe mit mehreren Ausmastherden gilt eine Übergangsfrist von 20 Jahren."@de ;
     prov:wasDerivedFrom passage:5edf610d-e418-57bb-839e-1e6e302f7544 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1757 .
 
 condition:721eac0a-c98a-5db6-85f4-cfcd77951277 a eCH-0264:Condition ;
     schema:name "Ein Betrieb hält höchstens 6000 Mastpoulets in der Ausmast."@de ;
     prov:wasDerivedFrom passage:5edf610d-e418-57bb-839e-1e6e302f7544 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1757 .
 
 condition:1d8f35da-3dd1-5c54-9c6f-7d5a5be78522 a eCH-0264:Condition ;
     schema:name "Bei Truten umfasst eine Herde in der Vormast höchstens 750 Tiere, mit höchstens vier Herden pro Stalleinheit, und in der Ausmast höchstens 250 Tiere, mit höchstens zwei Herden pro Stalleinheit."@de ;
     prov:wasDerivedFrom passage:5edf610d-e418-57bb-839e-1e6e302f7544 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1761 ,
+        animalcategory:1762 ,
+        animalcategory:1763 .
 
 condition:152bbd63-4c54-5144-8f93-93f91c4f275f a eCH-0264:Condition ;
     schema:name "Bei Enten und Gänsen umfasst eine Herde höchstens 250 Tiere, mit höchstens zwei Herden pro Stalleinheit."@de ;
     prov:wasDerivedFrom passage:5edf610d-e418-57bb-839e-1e6e302f7544 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1871 ,
+        animalcategory:1872 .
 
 condition:488a5bbf-bbae-5db1-9cdf-815afa762e03 a eCH-0264:Condition ;
     schema:name "Dieselbe Auslauf- und Weidefläche wird höchstens zweimal pro Jahr mit Mastgeflügel belegt."@de ;
     prov:wasDerivedFrom passage:5edf610d-e418-57bb-839e-1e6e302f7544 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:6c9bd718-05c8-54fb-b7f2-5c9a1a862e78 a eCH-0264:Condition ;
     schema:name "Zwischen zwei Belegungen derselben Auslauf- und Weidefläche mit Mastgeflügel liegt eine Pause von mindestens 12 Wochen."@de ;
     prov:wasDerivedFrom passage:5edf610d-e418-57bb-839e-1e6e302f7544 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:2646fcfa-954b-578d-b6b5-08077b5da1e4 a eCH-0264:Condition ;
     schema:name "Bei Mastpoulets beträgt der Tierbesatz im Stall bis höchstens zum 28. Alterstag 40 Tiere pro m², bei Umstallung am 21. Tag bis dahin 50 Tiere pro m²."@de ;
     prov:wasDerivedFrom passage:e9f50334-dffe-577c-96fc-ec4d05f08a20 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1757 .
 
 condition:b5bd14fd-36e8-5e73-980e-a052675c3f2e a eCH-0264:Condition ;
     schema:name "In der Pouletausmast beträgt der Tierbesatz im Stall höchstens 20 kg Lebendgewicht pro m², mit anrechenbarem AKB höchstens 25 kg."@de ;
     prov:wasDerivedFrom passage:e9f50334-dffe-577c-96fc-ec4d05f08a20 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1757 .
 
 condition:35a4bd2f-2eff-52b4-8254-e7e22f00f8f5 a eCH-0264:Condition ;
     schema:name "Bei Truten in der Vormast beträgt der Tierbesatz im Stall höchstens 20 kg Lebendgewicht und höchstens 50 Tiere pro m²."@de ;
     prov:wasDerivedFrom passage:e9f50334-dffe-577c-96fc-ec4d05f08a20 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1761 ,
+        animalcategory:1762 ,
+        animalcategory:1763 .
 
 condition:86fb9575-8d91-5060-a9b9-963ec3bf14ab a eCH-0264:Condition ;
     schema:name "Bei Truten in der Ausmast, Enten und Gänsen beträgt der Tierbesatz im Stall höchstens 20 kg Lebendgewicht pro m²."@de ;
     prov:wasDerivedFrom passage:e9f50334-dffe-577c-96fc-ec4d05f08a20 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1761 ,
+        animalcategory:1762 ,
+        animalcategory:1763 ,
+        animalcategory:1871 ,
+        animalcategory:1872 .
 
 condition:d768db6b-5cce-56e6-b915-82e4cf8e07bd a eCH-0264:Condition ;
     schema:name "Bei Mastgeflügel ist die ganze Bodenfläche im Stall ausreichend eingestreut."@de ;
     prov:wasDerivedFrom passage:3b7758de-87f7-5ca8-a73a-224645170ff9 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:280cfb01-7ab8-5c2d-9da6-c85d38c6852a a eCH-0264:Condition ;
     schema:name "Truten in der Vormast stehen zusätzlich zu den Sitzstangen ab der 2. Lebenswoche erhöhte Flächen (Podeste) zur Verfügung."@de ;
     prov:wasDerivedFrom passage:d329b2f9-e958-5185-8f9b-f1ffde425966 ,
         passage:62a30937-db2d-5059-9552-a80c6e61f396 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1761 ,
+        animalcategory:1762 ,
+        animalcategory:1763 .
 
 condition:8ad09e74-070f-524c-b210-a9713fddb8e8 a eCH-0264:Condition ;
     schema:name "Für Poulets, Truten, Perlhühner und Flugenten sind Sitzstangen in einer der Tiergattung und dem Alter entsprechenden Abmessung und Form vorhanden."@de ;
     prov:wasDerivedFrom passage:d329b2f9-e958-5185-8f9b-f1ffde425966 ,
         passage:62a30937-db2d-5059-9552-a80c6e61f396 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1757 ,
+        animalcategory:1761 ,
+        animalcategory:1762 ,
+        animalcategory:1763 ,
+        animalcategory:1871 ,
+        animalcategory:1887 .
 
 condition:ad084360-2a1f-5cfb-b7e4-5d1d3628ba9a a eCH-0264:Condition ;
     schema:name "Mastgeflügel, ausser Wassergeflügel, hat Zutritt zu einem überdachten AKB, der während des ganzen Tages zugänglich ist und eine Kopffreiheit von mindestens 50 cm bietet."@de ;
     schema:description "Zeitliche Einschränkung bei Minustemperaturen oder starkem Wind nur, solange der Tierbesatz im Stall höchstens 20 kg LG pro m² beträgt."@de ;
     prov:wasDerivedFrom passage:192b3e9a-67f1-5983-858e-989efdd966a1 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:de646589-38f8-5dfc-b13c-ff2173eef317 a eCH-0264:Condition ;
     schema:name "Mastgeflügel, ausser Wassergeflügel, hat Zugang zu einem überdachten Staubbad, das bei Mastpoulets mindestens 5 cm und bei Truten mindestens 10 cm tief ist."@de ;
     prov:wasDerivedFrom passage:192b3e9a-67f1-5983-858e-989efdd966a1 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:b0c0a94b-ff8d-5b6b-a72a-e15dd074bdd7 a eCH-0264:Condition ;
     schema:name "Wassergeflügel hat stets Zugang zu einer offenen Wasserfläche."@de ;
     prov:wasDerivedFrom passage:192b3e9a-67f1-5983-858e-989efdd966a1 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1871 ,
+        animalcategory:1872 .
 
 condition:1012b9fd-c16f-5760-98d0-4faa4fece47e a eCH-0264:Condition ;
     schema:name "Mastgeflügel hat während mindestens 75 Prozent des natürlichen Tages Weidezugang."@de ;
     schema:description "Einschränkung zwischen dem 22. und 28. Lebenstag bei unter 10 °C oder starkem Wind, ab dem 29. Lebenstag nur bei unter 0 °C oder starkem Wind, jeweils begründet im Auslaufjournal."@de ;
     prov:wasDerivedFrom passage:79953489-8524-5d65-a993-3bc2f7042ec1 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:cd84f86f-de31-5222-bf08-fb697f03bdbe a eCH-0264:Condition ;
     schema:name "Mastgeflügel, das Gras sinnvoll verwerten kann, kann einen erheblichen Futteranteil auf der Weide aufnehmen."@de ;
     prov:wasDerivedFrom passage:12660531-eb0c-52e9-9f72-2cda47ab6002 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:4770e393-dda4-5adb-b4a4-69fac50ebd88 a eCH-0264:Condition ;
     schema:name "Dem Mastgeflügel werden dem Alter entsprechend Körner angeboten."@de ;
     prov:wasDerivedFrom passage:12660531-eb0c-52e9-9f72-2cda47ab6002 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:8b5df8bb-b6da-593c-99ab-8328a2f3387f a eCH-0264:Condition ;
     schema:name "Pro Schlag werden höchstens 25 Taubenpaare gehalten."@de ;
     prov:wasDerivedFrom passage:44be1fd2-63e7-56e0-9de4-1cb059db9ce8 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:a9050d0a-78ec-5a47-92a2-56ffb1749ad9 a eCH-0264:Condition ;
     schema:name "Ein Betrieb hält höchstens 500 Elternpaare Masttauben inklusive Nachwuchs."@de ;
     prov:wasDerivedFrom passage:44be1fd2-63e7-56e0-9de4-1cb059db9ce8 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:a1d03f3d-c72c-5765-b033-915cb535bad8 a eCH-0264:Condition ;
     schema:name "Im Innengehege stehen pro Zuchtpaar mit Jungen bis zum Absetzen mindestens 0,75 m² und pro abgesetztem Jungtier mindestens 0,25 m² zur Verfügung, insgesamt mindestens 2 m² mit einer Höhe von mindestens 2 m."@de ;
     prov:wasDerivedFrom passage:44be1fd2-63e7-56e0-9de4-1cb059db9ce8 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:737a825b-ca4b-59ef-a070-e0c6bd2a3b07 a eCH-0264:Condition ;
     schema:name "Ein Aussengehege mit mindestens 75 Prozent der Fläche des Innengeheges und mindestens 4 m Länge, 2 m Breite und 2 m Höhe ist vorhanden und höchstens zur Hälfte überdacht."@de ;
     prov:wasDerivedFrom passage:085c48a8-c014-5184-8310-0876fc4f0a64 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:016e683f-3af7-543a-8901-09bb854c81da a eCH-0264:Condition ;
     schema:name "Das Aussengehege ist den Tauben während des ganzen Lichttages zugänglich."@de ;
     prov:wasDerivedFrom passage:085c48a8-c014-5184-8310-0876fc4f0a64 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:6b50e3e0-9deb-593c-8e76-db815f0a6d59 a eCH-0264:Condition ;
     schema:name "Pro Brutpaar steht ein Nistplatz von mindestens 0,5 m² mit einem Doppelnest oder zwei Einzelnestern und geeignetem Nistmaterial zur Verfügung."@de ;
     prov:wasDerivedFrom passage:068edbb0-8ad9-5a59-8e3c-827d278aa9db ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:5af7c3d4-d490-560b-be63-fff63185bc59 a eCH-0264:Condition ;
     schema:name "Im Innenbereich ist pro Taube mindestens eine erhöhte Sitzgelegenheit vorhanden, und die Sitzstangen sind nicht mit Sandhülsen überzogen."@de ;
     prov:wasDerivedFrom passage:068edbb0-8ad9-5a59-8e3c-827d278aa9db ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:5df52b98-c3e1-5b62-a157-f40164735516 a eCH-0264:Condition ;
     schema:name "Den Tauben wird mindestens zweimal pro Woche eine Badegelegenheit mit frischem Wasser angeboten."@de ;
     prov:wasDerivedFrom passage:068edbb0-8ad9-5a59-8e3c-827d278aa9db ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:e604dd62-b150-5136-8ec9-7be3fabb2659 a eCH-0264:Condition ;
     schema:name "Im Innenbereich des Taubenstalls sind höchstens 50 Prozent der begehbaren Fläche mit einem Rost ausgestattet und die übrige Fläche ist eingestreut."@de ;
     prov:wasDerivedFrom passage:b347c9ef-547f-5239-b09d-baf18920f62f ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:258e05f8-ea08-507f-b844-50adfcd36327 a eCH-0264:Condition ;
     schema:name "Den Tauben stehen Grit und Austernschalen zur freien Verfügung."@de ;
     prov:wasDerivedFrom passage:f810090d-c371-52e6-b56e-3779490310d7 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:3145333e-d3bb-514f-8d0f-0bfda8ae3b3b a eCH-0264:Condition ;
     schema:name "Für die Tauben sind genügend Fütterungs- und Tränkeeinrichtungen vorhanden."@de ;
     prov:wasDerivedFrom passage:f810090d-c371-52e6-b56e-3779490310d7 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:2df1df51-3d28-5dfa-b298-a44a48673405 a eCH-0264:Condition ;
     schema:name "In den Innengehegen der Tauben herrscht ein den Tieren angepasstes Raumklima, und die Frischluftzufuhr ist gewährleistet."@de ;
     prov:wasDerivedFrom passage:1914a050-1454-57dc-9b78-1fb3137cd0f5 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:979d2d2a-3ad4-52f0-82a9-c69f1489f9f2 a eCH-0264:Condition ;
     schema:name "Wachteln werden in einem Mehrklimazonenstall aus Stall und Aussenbereich gehalten, dessen Grundfläche mindestens 2,5 m² beträgt."@de ;
     prov:wasDerivedFrom passage:392aaa36-86da-5baf-b9ea-7ddc7687e535 ,
         passage:beb474d7-42be-5673-9a62-22faf8c0b1a3 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1876 .
 
 condition:031a5af7-a181-5cce-877a-fcae0fbc71d7 a eCH-0264:Condition ;
     schema:name "Im Aussenbereich des Wachtelstalls ist ein Teil regendicht überdacht und vollflächig eingestreut, und der Auslauf umfasst mindestens 50 Prozent des Aussenbereichs und ist mit einem engmaschigen Gitter abgedeckt."@de ;
     prov:wasDerivedFrom passage:392aaa36-86da-5baf-b9ea-7ddc7687e535 ,
         passage:a4975d57-6efd-5293-9cb4-404071635d50 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1876 .
 
 condition:5b90422e-0549-591e-bdf5-7faf4797f11c a eCH-0264:Condition ;
     schema:name "Im Mehrklimazonenstall werden während der Aktivitätszeit höchstens 10 Wachteln oder 2,2 kg Lebendgewicht pro m² und im Stall ab 16 Uhr und während der Dunkelphase höchstens 15 Wachteln oder 3,3 kg pro m² gehalten."@de ;
     prov:wasDerivedFrom passage:beb474d7-42be-5673-9a62-22faf8c0b1a3 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1876 .
 
 condition:698bb3f6-a940-572a-90b0-8c348e3db056 a eCH-0264:Condition ;
     schema:name "Ein Stallabteil beherbergt höchstens 150 Wachteln oder 33 kg Lebendgewicht."@de ;
     prov:wasDerivedFrom passage:384ada77-b88e-573e-abfb-8ee1bc075c17 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1876 .
 
 condition:ac17028e-3e8c-5939-8b43-9a72a23bd3ab a eCH-0264:Condition ;
     schema:name "Ein Stallgebäude beherbergt höchstens 1500 Wachteln."@de ;
     prov:wasDerivedFrom passage:384ada77-b88e-573e-abfb-8ee1bc075c17 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1876 .
 
 condition:2442c549-a791-555a-8ef0-c96649cf395f a eCH-0264:Condition ;
     schema:name "Für 100 Wachteln oder 22 kg Lebendgewicht stehen mindestens 0,4 m² Staubbadfläche von mindestens 5 cm Tiefe zur Verfügung, mindestens 30 x 35 cm."@de ;
     prov:wasDerivedFrom passage:c1d32344-c721-5406-b0ef-19a7871ec96c ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1876 .
 
 condition:60ec585a-0564-5f98-94bb-4aa8688b5f33 a eCH-0264:Condition ;
     schema:name "Mindestens 80 Prozent der Stallfläche für Wachteln sind eingestreut."@de ;
     prov:wasDerivedFrom passage:a4975d57-6efd-5293-9cb4-404071635d50 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1876 .
 
 condition:308003dd-bf36-5979-a3d8-ab65e55fb397 a eCH-0264:Condition ;
     schema:name "Wachteln wird offenes Wasser angeboten, mit mindestens zwei Bechertränken pro Stallabteil oder einer Bechertränke pro 25 Wachteln oder 1 cm Rundtränke pro Tier."@de ;
     prov:wasDerivedFrom passage:6e61fa07-08f8-55e7-82dd-6b602bdd5fa2 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1876 .
 
 condition:87b64992-f516-5749-b3c9-5b8972bcbbef a eCH-0264:Condition ;
     schema:name "Für ausgewachsene Wachteln beträgt die Fressplatzlänge mindestens 2 cm am Rundtrog, 5 cm am Längsfuttertrog bei manueller Fütterung und 4 cm an der automatischen Futterkette."@de ;
     prov:wasDerivedFrom passage:6e61fa07-08f8-55e7-82dd-6b602bdd5fa2 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1876 .
 
 condition:0e7d8b4c-a4b1-5624-aa22-ace254add6a7 a eCH-0264:Condition ;
     schema:name "Im Stall und im Aussenbereich stehen den Wachteln eingestreute Unterschlupf- und Versteckmöglichkeiten wie Büsche, Zweige, Steine oder Holzstücke zur Verfügung."@de ;
     prov:wasDerivedFrom passage:4fe3c34f-a5b8-55ad-9c91-d2fcea7a1cc6 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1876 .
 
 condition:20dec45d-8f00-50b7-9f6e-4d83d38216be a eCH-0264:Condition ;
     schema:name "Die Liegeflächen der Schweine sind nicht perforiert und eingestreut."@de ;
     prov:wasDerivedFrom passage:1754c0d0-5f5d-5098-ab1f-cbdf3614faad ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:04821f58-5b73-5dab-8f1c-79e3f818900c a eCH-0264:Condition ;
     schema:name "Mastschweinen, Galtsauen und Ebern stehen Scheuermöglichkeiten wie Holzbalken oder Kratzbürsten zur Verfügung."@de ;
     prov:wasDerivedFrom passage:1754c0d0-5f5d-5098-ab1f-cbdf3614faad ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1615 ,
+        animalcategory:1621 ,
+        animalcategory:1639 .
 
 condition:35db24f9-0e30-5812-ae05-0a3434fb181f a eCH-0264:Condition ;
     schema:name "Alle Schweine haben ab dem 24. Lebenstag täglich Zutritt zu einem Auslauf, ausgenommen Muttersauen in den ersten 24 Tagen nach dem Abferkeln."@de ;
     prov:wasDerivedFrom passage:de2b03ae-e0f5-5512-9004-a3829a63bd86 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:f4d04424-edbe-512d-a405-03e1c860dde8 a eCH-0264:Condition ;
     schema:name "Galtsauen, Aufzuchtferkel, Mastschweine, Remonten und Eber haben einen permanent zugänglichen Auslauf."@de ;
     prov:wasDerivedFrom passage:de2b03ae-e0f5-5512-9004-a3829a63bd86 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:47d9ec4c-41de-59c6-8176-1ddcad661ce8 a eCH-0264:Condition ;
     schema:name "Säugende Sauen und ihre Ferkel haben während der Säugezeit an mindestens 20 Tagen, spätestens ab dem 24. Lebenstag der Ferkel, Zugang zu einem Auslauf."@de ;
     prov:wasDerivedFrom passage:4bda7d3e-b6e6-5ee3-8d02-1e62478a23a4 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1611 .
 
 condition:a467100f-11fe-51c4-bc11-bdc36b15e5b0 a eCH-0264:Condition ;
     schema:name "Galtsauen steht eine Weide oder ein Wühlbereich zur Verfügung, mindestens ein Kasten von 0,5 m x 2 m pro 10 Muttersauen."@de ;
     prov:wasDerivedFrom passage:de2b03ae-e0f5-5512-9004-a3829a63bd86 ,
         passage:b9559e95-e52c-5a45-880b-faa9e32c5c48 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1615 .
 
 condition:f1f6df8f-9760-5e15-ad73-6a3978930ecf a eCH-0264:Condition ;
     schema:name "Muttersauen werden nicht fixiert, und in den Abferkelbuchten sind keine fest installierten Fixierungsmöglichkeiten (Kastenstände) vorhanden."@de ;
     prov:wasDerivedFrom passage:de2b03ae-e0f5-5512-9004-a3829a63bd86 ,
         passage:4bda7d3e-b6e6-5ee3-8d02-1e62478a23a4 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1611 ,
+        animalcategory:1615 .
 
 condition:5e762885-e2c6-5b48-a8b8-db2acf1f6a1a a eCH-0264:Condition ;
     schema:name "Einzelstände für Sauen werden nur während der Fütterung und höchstens 30 Minuten abgesperrt."@de ;
     prov:wasDerivedFrom passage:4bda7d3e-b6e6-5ee3-8d02-1e62478a23a4 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1611 ,
+        animalcategory:1615 .
 
 condition:9a717fcb-bb64-550e-9bbb-aac1fcde2764 a eCH-0264:Condition ;
     schema:name "Für verunfallte, kranke oder nicht herdenfähige Schweine ist eine Ausweichbucht vorhanden."@de ;
     prov:wasDerivedFrom passage:4bda7d3e-b6e6-5ee3-8d02-1e62478a23a4 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:7afbb866-e3a5-5057-8af2-3918f116cb1d a eCH-0264:Condition ;
     schema:name "Ferkel werden frühestens nach 42 Tagen abgesetzt und während dieser Zeit mit unveränderter Milch ernährt."@de ;
     prov:wasDerivedFrom passage:de2b03ae-e0f5-5512-9004-a3829a63bd86 ,
         passage:4bda7d3e-b6e6-5ee3-8d02-1e62478a23a4 ,
         passage:a26352b9-fb98-5ef5-a311-a6b01e4edb6e ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1611 ,
+        animalcategory:1635 .
 
 condition:ebe3d656-d5c7-56dc-8a8e-18a0608c7d8a a eCH-0264:Condition ;
     schema:name "Den Schweinen stehen mindestens die Stall- und Auslaufflächen nach der Masstabelle der Bio Suisse Richtlinien zur Verfügung, etwa für säugende Muttersauen in Einzelhaltung 7 m² Buchtenfläche und 3,5 m² eingestreute Liegefläche pro Sau."@de ;
     prov:wasDerivedFrom passage:563f3911-edaf-576b-9ea9-81b5d8bce79e ,
         passage:8616849c-6680-51ce-8bea-da959cc8756a ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:2ffb55e2-5741-5ff1-953c-deb06dd043d3 a eCH-0264:Condition ;
     schema:name "Ab 25 °C Aussentemperatur steht den Schweinen, ausser säugenden Sauen und ihren Ferkeln, eine Dusche oder Suhle zur Abkühlung zur Verfügung."@de ;
     prov:wasDerivedFrom passage:6ab667fd-742c-51de-9cfe-680dbe62a863 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:bc2aedc5-a181-5a6e-870a-b418ad2ab86b a eCH-0264:Condition ;
     schema:name "Im Aussenbereich der Schweine sind Schattenplätze vorhanden."@de ;
     prov:wasDerivedFrom passage:6ab667fd-742c-51de-9cfe-680dbe62a863 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:ebe4c80a-02e1-5f98-9e89-1d38acb6b51c a eCH-0264:Condition ;
     schema:name "Den Schweinen steht zur Beschäftigung langes Knospe-Stroh oder gleichwertiges Material in Knospe-Qualität zur Verfügung."@de ;
     prov:wasDerivedFrom passage:3ff9727e-5fd4-57e1-b62a-e96f4875a40d ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:b0ee6132-3966-5894-a42a-5f801a66ca23 a eCH-0264:Condition ;
     schema:name "Die Betriebe eines Rings der arbeitsteiligen Ferkelproduktion (AFP) liegen innerhalb eines Radius von 20 km Luftlinie."@de ;
     schema:description "Am 1. Januar 2019 bestehende AFP-Ringe dürfen in bestehender Form weitergeführt werden."@de ;
     prov:wasDerivedFrom passage:fc2bca82-3787-5253-a727-aa8cd5106380 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:a9d8212b-c873-51d0-ab56-367b8bd322f1 a eCH-0264:Condition ;
     schema:name "Am Produktionsprozess eines AFP-Rings vom Absetzen der Muttersau bis zum Verkauf der Ferkel des folgenden Wurfs sind höchstens zwei Stufen beteiligt."@de ;
     schema:description "Am 1. Januar 2019 bestehende AFP-Ringe dürfen in bestehender Form weitergeführt werden."@de ;
     prov:wasDerivedFrom passage:fc2bca82-3787-5253-a727-aa8cd5106380 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:323fd135-1516-5a22-aa6a-a27e49639283 a eCH-0264:Condition ;
     schema:name "Ferkel sind mit Ohrmarken mit grünem Knospe-Labelteil gekennzeichnet."@de ;
     prov:wasDerivedFrom passage:fc2bca82-3787-5253-a727-aa8cd5106380 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:3c7876aa-4c0e-5521-a7c2-ff3fe5893792 a eCH-0264:Condition ;
     schema:name "Insekten werden erst ab der dritten Generation (F3) nach Umstellungsbeginn oder nach Zukauf nicht biologischer Insekten mit der Knospe vermarktet."@de ;
     prov:wasDerivedFrom passage:d86620ef-1d19-5ba1-a96c-33d332e5b14f ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Insects .
 
 condition:585c5675-caa4-5e6b-ade8-3369b0fb7c37 a eCH-0264:Condition ;
     schema:name "Die Zuchteinheiten werden systematisch auf gesundheitliche Anomalien inspiziert, und die Befunde sind lückenlos dokumentiert."@de ;
     prov:wasDerivedFrom passage:69cc18f3-d232-57cf-bd74-3f89ce797974 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Insects .
 
 condition:c3e10f61-fac7-5517-88bb-81a63e212a89 a eCH-0264:Condition ;
     schema:name "Material und Ausrüstung der Insektenzucht werden einmal pro Generation mit Mitteln der FiBL-Betriebsmittelliste gereinigt und desinfiziert."@de ;
     prov:wasDerivedFrom passage:69cc18f3-d232-57cf-bd74-3f89ce797974 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Insects .
 
 condition:1f6457b6-bcdd-5d8a-b23b-750fcb1c5786 a eCH-0264:Condition ;
     schema:name "Die Insektenboxen bestehen aus lebensmitteltauglichen, wiederverwendbaren Materialien."@de ;
     prov:wasDerivedFrom passage:c9004ae1-3483-5886-b631-dcc42ddf3b6a ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Insects .
 
 condition:eb4d8c73-e735-5c19-ace8-6d3a11741eda a eCH-0264:Condition ;
     schema:name "Der Lebensraum der Insekten ist ausreichend strukturiert und bietet Versteck- und Rückzugsmöglichkeiten."@de ;
     prov:wasDerivedFrom passage:c9004ae1-3483-5886-b631-dcc42ddf3b6a ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Insects .
 
 condition:bf0de6c7-7df7-5704-b411-0e92e11dabb3 a eCH-0264:Condition ;
     schema:name "Für die Eiablage der Insekten werden nur organische und kompostierbare Materialien verwendet."@de ;
     prov:wasDerivedFrom passage:c9004ae1-3483-5886-b631-dcc42ddf3b6a ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Insects .
 
 condition:afd4101a-e3c0-5ad8-8446-9b8b693e40ed a eCH-0264:Condition ;
     schema:name "Zum Schutz der Materialien der Insektenzucht gegen Schädlinge werden nur die Stoffe der FiBL-Betriebsmittelliste für Imkereihilfsmittel oder physikalische Behandlungen wie Dampf oder Flamme eingesetzt."@de ;
     prov:wasDerivedFrom passage:c9004ae1-3483-5886-b631-dcc42ddf3b6a ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Insects .
 
 condition:61443001-fd6c-5a2d-8cdb-942805ce9a37 a eCH-0264:Condition ;
     schema:name "Zur Reinigung und Desinfektion von Materialien, Gebäuden, Einrichtungen, Werkzeug und Erzeugnissen der Insektenzucht werden nur Stoffe der FiBL-Betriebsmittelliste oder UV-Licht verwendet."@de ;
     prov:wasDerivedFrom passage:c9004ae1-3483-5886-b631-dcc42ddf3b6a ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Insects .
 
 condition:f928cd2d-152c-5556-9d57-1c6bfee20921 a eCH-0264:Condition ;
     schema:name "Die verschiedenen Entwicklungsstadien der Insekten werden getrennt gehalten oder haben geeignete Versteckmöglichkeiten."@de ;
     prov:wasDerivedFrom passage:420ff494-3286-5247-8c0a-51a8be107d0c ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Insects .
 
 condition:4f91ac63-b5e7-52c3-a620-be6e10860930 a eCH-0264:Condition ;
     schema:name "Neu gebaute Zuchträume für Insekten haben eine Wärmedämmung nach Minergie-Standard."@de ;
     prov:wasDerivedFrom passage:c414528b-c246-58d4-8fea-26ebdd93fac8 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Insects .
 
 condition:9b8c9413-8950-5b6b-ad90-ba4430c73dcc a eCH-0264:Condition ;
     schema:name "Insekten erhalten 100 Prozent Knospe-Futter."@de ;
     prov:wasDerivedFrom passage:d701d7e8-3d42-5631-b0c1-4dec3409f7e5 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Insects .
 
 condition:a0538848-5fd6-52c3-8486-56bc054b3d63 a eCH-0264:Condition ;
     schema:name "Insekten werden ad libitum gefüttert."@de ;
     prov:wasDerivedFrom passage:d701d7e8-3d42-5631-b0c1-4dec3409f7e5 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Insects .
 
 condition:f45ffc4a-ba65-5458-9fcc-2ff9293adcd5 a eCH-0264:Condition ;
     schema:name "Verbrauchtes Substrat-Kot-Gemisch aus der Insektenzucht wird nur an Bio-Betriebe abgegeben."@de ;
     prov:wasDerivedFrom passage:db514b01-7d39-5ce1-9fdb-ff51c89f038a ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Insects .
 
 condition:a5444024-d99c-59f9-a973-e18a4b327eb4 a eCH-0264:Condition ;
     schema:name "Zuchttiere, Remonten und Mastkaninchen werden in Gruppen gehalten."@de ;
     prov:wasDerivedFrom passage:5dec41af-6598-515f-815f-8fa7d0f886c5 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Rabbits .
 
 condition:54655fe3-a2d6-5a30-8340-d6a5f8872c2f a eCH-0264:Condition ;
     schema:name "Mastkaninchen und Remonten stehen mindestens 2 m² pro Gruppe und bis zum Alter von 76 Tagen 0,15 m², ab 77 Tagen 0,25 m² pro Tier zur Verfügung."@de ;
     schema:description "Erhöhte Flächen werden zu einem Drittel angerechnet."@de ;
     prov:wasDerivedFrom passage:1de3c837-ada0-562e-a347-f02b135c146e ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Rabbits .
 
 condition:a3a1d9ea-df00-566c-8fda-dc5474425b9e a eCH-0264:Condition ;
     schema:name "Zuchtgruppen stehen mindestens 1,6 m² pro Zibbe einschliesslich Platz für Jungtiere und Rammler zur Verfügung."@de ;
     prov:wasDerivedFrom passage:1de3c837-ada0-562e-a347-f02b135c146e ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Rabbits .
 
 condition:c1446b56-12fe-5583-bec2-326470285a44 a eCH-0264:Condition ;
     schema:name "Ställe für Kaninchen haben Tageslicht und sind gut belüftbar."@de ;
     prov:wasDerivedFrom passage:e4b56d8c-f52f-5584-a01d-3904d0e790e4 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Rabbits .
 
 condition:5179436c-df88-53c0-aad2-b4226d9c9a48 a eCH-0264:Condition ;
     schema:name "Eine Zuchtgruppe umfasst höchstens 5 Zibben und einen Zuchtbock mit ihren Jungen bis zum Absetzalter."@de ;
     prov:wasDerivedFrom passage:5ddee40c-710a-53ab-974a-900adf727e8d ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Rabbits .
 
 condition:d5481a78-6f88-5c4b-b414-268d1120f23b a eCH-0264:Condition ;
     schema:name "Mastgruppen umfassen bis zum Alter von 60 Tagen höchstens 60 und danach höchstens 15 Kaninchen."@de ;
     schema:description "Bei permanentem Zugang zu einer Weide sind grössere Gruppen zulässig."@de ;
     prov:wasDerivedFrom passage:17efe124-dbfc-5a4f-8008-272f3673a5c9 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Rabbits .
 
 condition:2beca868-7bd1-5dcc-8d51-ed129c22e807 a eCH-0264:Condition ;
     schema:name "Jede Anlage für Remonten und Mastkaninchen verfügt über einen Rückzugsbereich mit festen Wänden ohne Sichtkontakt."@de ;
     prov:wasDerivedFrom passage:17efe124-dbfc-5a4f-8008-272f3673a5c9 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Rabbits .
 
 condition:f6e04ab0-6b72-5c17-b6ee-66afc4ab6958 a eCH-0264:Condition ;
     schema:name "Den Kaninchen steht jederzeit genügend Raufutter von guter Qualität zur Verfügung."@de ;
     prov:wasDerivedFrom passage:1a1af065-ee44-5887-9029-584c70aa2db5 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Rabbits .
 
 condition:eff68f33-1607-5269-a9cf-a024da6dd08d a eCH-0264:Condition ;
     schema:name "Männliche Kaninchen in Mastgruppen werden nicht kastriert."@de ;
     prov:wasDerivedFrom passage:e8ad9fad-8432-550f-be2d-93ced4729452 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Rabbits .
 
 condition:05db2a62-3a7d-5467-b150-0c725a8b8b15 a eCH-0264:Condition ;
     schema:name "Tiere der Rindergattung und Wasserbüffel über 160 Tage, ausser Stiere und Tiere zur Kälbermast, erhalten Auslauf auf einer Weide nach den RAUS-Bestimmungen; ein permanent zugänglicher Laufhof ersetzt die Weide nicht."@de ;
@@ -910,109 +1088,132 @@ condition:05db2a62-3a7d-5467-b150-0c725a8b8b15 a eCH-0264:Condition ;
         passage:c4a0dbaf-1674-5558-929e-1bd96806bbac ,
         passage:cb1e380c-5142-5630-aa09-825573bfa21f ,
         passage:d467b446-9f0f-54d0-974a-cf6da1599aea ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:37aec77d-7df2-5646-9441-8a0b9b913fda a eCH-0264:Condition ;
     schema:name "Tiere der Rindergattung und Wasserbüffel können an Tagen mit Auslauf auf der Weide mindestens 25 Prozent ihres Tagesbedarfs an Trockensubstanz durch Weidefutter decken."@de ;
     prov:wasDerivedFrom passage:dfe313fe-d9d0-54ec-b76a-ec4d5cf0281b ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:9d0a8915-2527-5999-8e41-3cba6ac96afe a eCH-0264:Condition ;
     schema:name "Es werden keine elektrischen Kuhtrainer eingesetzt."@de ;
     prov:wasDerivedFrom passage:cb1e380c-5142-5630-aa09-825573bfa21f ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:6811d67f-3ca3-5b49-acf0-fe3ecde5d2e7 a eCH-0264:Condition ;
     schema:name "Kälber werden höchstens bis zum Alter von acht Wochen in Einzeliglus gehalten."@de ;
     prov:wasDerivedFrom passage:cb1e380c-5142-5630-aa09-825573bfa21f ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:4c3fd651-92f0-5193-a14d-4097c9f4b5f7 a eCH-0264:Condition ;
     schema:name "Jede Milchkuh hat in der Tierverkehrsdatenbank einen Namen."@de ;
     prov:wasDerivedFrom passage:cb1e380c-5142-5630-aa09-825573bfa21f ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalcategory:1110 .
 
 condition:f85c9fdc-30c2-5e96-b098-d81676aff5a8 a eCH-0264:Condition ;
     schema:name "In der Kälbermast und Remontenaufzucht mit betriebsfremden Tieren umfasst eine Gruppe bis zum Abtränken höchstens 20 Tiere."@de ;
     prov:wasDerivedFrom passage:5e2e5c35-cfba-5768-abfd-e68ac0657a46 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:6f13c996-700d-5166-89ff-8413d1075076 a eCH-0264:Condition ;
     schema:name "Tränkekälber werden am gleichen Tag und ohne Zwischenstallung vom Geburts- auf den Zielbetrieb verstellt."@de ;
     prov:wasDerivedFrom passage:5e2e5c35-cfba-5768-abfd-e68ac0657a46 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:313f2986-6563-5f46-bd0d-20410496c00c a eCH-0264:Condition ;
     schema:name "Mastkälbern werden mindestens 1000 Liter Vollmilch vertränkt."@de ;
     prov:wasDerivedFrom passage:a26352b9-fb98-5ef5-a311-a6b01e4edb6e ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:abd55ae3-1a8e-5c82-8b8d-4def0929b197 a eCH-0264:Condition ;
     schema:name "Schafe werden in Gruppen auf der Weide oder im Laufstall mit Auslaufmöglichkeit gehalten."@de ;
     prov:wasDerivedFrom passage:28add567-2efc-5343-9fec-19d9a41f6c13 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Sheep .
 
 condition:3e92aef9-6261-5421-95cf-8c7016cc4bf1 a eCH-0264:Condition ;
     schema:name "Mutterschafe und Mutterziegen werden nur über die Ablamm- bzw. Abgitzelzeit während höchstens sieben Tagen oder bei Krankheit einzeln gehalten."@de ;
     schema:description "Böcke können einzeln gehalten werden."@de ;
     prov:wasDerivedFrom passage:28add567-2efc-5343-9fec-19d9a41f6c13 ,
         passage:98e2e3a8-5a6c-5eed-8bb2-e02c0d89b67a ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Goats ,
+        animalgroup:Sheep .
 
 condition:6ed717a2-9636-5b95-aca0-dfe92aee31a0 a eCH-0264:Condition ;
     schema:name "Schafe und Ziegen werden während der Vegetationsperiode täglich geweidet."@de ;
     schema:description "Bei schlechtem bzw. sehr kaltem oder nassem Wetter genügt ein Laufhof."@de ;
     prov:wasDerivedFrom passage:28add567-2efc-5343-9fec-19d9a41f6c13 ,
         passage:98e2e3a8-5a6c-5eed-8bb2-e02c0d89b67a ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Goats ,
+        animalgroup:Sheep .
 
 condition:120712b3-6f23-5eb4-b072-ded03fb7aea4 a eCH-0264:Condition ;
     schema:name "Im Winter erhalten alle Schafe mindestens 13-mal pro Monat Auslauf."@de ;
     prov:wasDerivedFrom passage:28add567-2efc-5343-9fec-19d9a41f6c13 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Sheep .
 
 condition:d681242f-7517-5d32-899c-dec2e75be4b5 a eCH-0264:Condition ;
     schema:name "Den Schafen stehen im Auslauf pro Tier mindestens 1,0 m² (Aue ohne Lämmer), 1,5 m² (Aue mit Lämmern, Bock), 0,7 m² (Jährling) bzw. 0,5 m² (abgesetzte Lämmer, Mastlämmer) zur Verfügung."@de ;
     prov:wasDerivedFrom passage:6171d1c9-e08b-5ec6-85f9-5cb1fb7c192b ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Sheep .
 
 condition:538d5398-28b3-5ba5-ba72-85b3d111d4ee a eCH-0264:Condition ;
     schema:name "Schwänze von Lämmern werden nur bei Einzeltieren, auf Verordnung des Tierarztes und unter Schmerzausschaltung kupiert, und der Eingriff ist im Behandlungsjournal dokumentiert."@de ;
     prov:wasDerivedFrom passage:b90a334c-2994-561e-a3d0-8a09025cb5ea ,
         passage:5960bffd-76b6-5f6b-8e28-e3a7eb3368d6 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Sheep .
 
 condition:0693f7b6-fa8c-5dc0-8795-80ede1b81455 a eCH-0264:Condition ;
     schema:name "Tiere aus der Wanderschäferei werden nicht mit der Knospe vermarktet."@de ;
     schema:description "Tiere aus dem Heimbetrieb dürfen mit der Knospe vermarktet werden, wenn die Wanderschafe nicht auf den Betrieb zurückgenommen werden."@de ;
     prov:wasDerivedFrom passage:e2860944-56ae-5200-b08d-d428c3a3db9d ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Sheep .
 
 condition:8b619a1e-27b9-597a-aebf-25cccca9f3cf a eCH-0264:Condition ;
     schema:name "Tiere in Wanderherden und gesömmerte, nicht gemolkene Tiere nehmen auf nicht biologisch bewirtschafteten Flächen höchstens 5 Prozent der jährlichen Gesamtfuttermenge (bezogen auf die Trockensubstanz) auf."@de ;
     prov:wasDerivedFrom passage:3d9b0294-39bd-5efd-b203-a642fccbb0bf ,
         passage:e2860944-56ae-5200-b08d-d428c3a3db9d ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:fe89915b-8be1-5a69-99aa-ee51e18c11f3 a eCH-0264:Condition ;
     schema:name "Ziegen jeden Alters werden nach den RAUS-Bestimmungen gehalten."@de ;
     prov:wasDerivedFrom passage:98e2e3a8-5a6c-5eed-8bb2-e02c0d89b67a ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Goats .
 
 condition:f5027bc7-6941-57a2-ba6d-c5a27115cab6 a eCH-0264:Condition ;
     schema:name "Ziegen sind beim Weidegang nicht angebunden."@de ;
     prov:wasDerivedFrom passage:237533de-8a80-5d24-9323-e48a739cd35c ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Goats .
 
 condition:cb527e0f-cdda-5e97-a1de-9ed4d0c64cfd a eCH-0264:Condition ;
     schema:name "Ziegen in Laufstallhaltung stehen mindestens die Fressplatzbreiten, Gesamt- und Liegeflächen nach der Masstabelle der Bio Suisse Richtlinien zur Verfügung, etwa für Ziegen von 40–70 kg 40 cm Fressplatz, 2 m² Gesamtfläche und 1,2 m² Liegefläche."@de ;
     prov:wasDerivedFrom passage:e96e4631-9a9a-52ce-a477-972765a35cbb ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Goats ,
+        housing:LooseHousing .
 
 condition:3cf411ff-a377-5edf-acf2-d48d2431ec1b a eCH-0264:Condition ;
     schema:name "Bei Beständen von über 10 Ziegen sind Rückzugsmöglichkeiten wie Liegenischen, ein permanent zugänglicher Auslauf oder Abschrankungen vorhanden."@de ;
     prov:wasDerivedFrom passage:e96e4631-9a9a-52ce-a477-972765a35cbb ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Goats .
 
 condition:cb37ca25-a2aa-548e-bc66-ab2e789d0233 a eCH-0264:Condition ;
     schema:name "Auf Betrieben mit bodengebundener Produktion machen die Biodiversitätsförderflächen mindestens 7 Prozent der gesamten landwirtschaftlichen Nutzfläche einschliesslich der Spezialkulturen und der weiteren kultivierten Betriebsfläche aus."@de ;
@@ -1024,7 +1225,13 @@ condition:cb37ca25-a2aa-548e-bc66-ab2e789d0233 a eCH-0264:Condition ;
 condition:82909c66-27e0-55e2-a377-95a5f16a8f3e a eCH-0264:Condition ;
     schema:name "In Gärtnereien, bei Zierpflanzenproduzenten und Baumschulen sind mindestens 7 Prozent der gärtnerischen Nutzfläche Biodiversitätsförderflächen."@de ;
     prov:wasDerivedFrom passage:62052e5a-5588-59b8-ab63-e3318e8c1582 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:329 ,
+        cultivationtype:554 ,
+        cultivationtype:721 ,
+        cultivationtype:803 ,
+        cultivationtype:808 ,
+        cultivationtype:1065 .
 
 condition:d1e4be66-8496-584d-baea-b3c4bcf6ce6b a eCH-0264:Condition ;
     schema:name "Auf Betrieben mit mindestens 2 ha landwirtschaftlicher Nutzfläche sind mindestens 12 Massnahmen aus dem Massnahmenkatalog zur Förderung der Biodiversität umgesetzt."@de ;
@@ -1041,47 +1248,55 @@ condition:7762f1d8-1bd6-5747-9ed0-229c0cf5b163 a eCH-0264:Condition ;
 condition:5384e6bf-8fda-588e-9c6d-80ecf7306d91 a eCH-0264:Condition ;
     schema:name "Der natürliche Alkoholgehalt von Knospe-Wein ist durch Zugabe von Zucker, Traubenmostkonzentrat oder rektifiziertem Traubenmostkonzentrat um höchstens 1,5 Volumenprozent erhöht."@de ;
     prov:wasDerivedFrom passage:f5349656-1f65-5420-b644-87d3573b4a76 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:4 .
 
 condition:eeb39b86-29c2-53b6-a620-f07581a86a6e a eCH-0264:Condition ;
     schema:name "Bei Knospe-Wein zugegebener Zucker hat aus dem Inland Knospe-Qualität und aus dem Ausland Bio-Qualität."@de ;
     prov:wasDerivedFrom passage:f5349656-1f65-5420-b644-87d3573b4a76 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:4 .
 
 condition:714cc785-2cf6-5b38-b11e-d2b8f1a2f16e a eCH-0264:Condition ;
     schema:name "Wird Traubenmost mittels Vakuumverdampfung oder Umkehrosmose aufkonzentriert, wird kein Zucker, Traubenmostkonzentrat oder rektifiziertes Traubenmostkonzentrat zugegeben."@de ;
     prov:wasDerivedFrom passage:ef84d2c6-2833-5bde-bd09-f059426408f5 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:4 .
 
 condition:53458660-a7b0-5af8-8045-5bb3e5239953 a eCH-0264:Condition ;
     schema:name "Der Gesamt-SO2-Gehalt von Knospe-Wein beträgt bei Weiss- und Roséwein höchstens 120 mg/l bis 5 g/l Restzucker, bei Rotwein höchstens 100 mg/l unter 2 g/l und 120 mg/l bei 2–5 g/l Restzucker, bei allen Weinen höchstens 170 mg/l über 5 g/l und bei Süsswein über 50 g/l höchstens 300 mg/l mit bzw. 250 mg/l ohne Botrytis."@de ;
     schema:description "Bei Schaumweinen gilt für die Schwefelung die Bio-Verordnung bzw. EU-Bio-Verordnung."@de ;
     prov:wasDerivedFrom passage:11de83c5-225e-5786-9afa-7b945117d4a9 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:4 .
 
 condition:c72a0502-928c-5c07-a81e-dc75be730a33 a eCH-0264:Condition ;
     schema:name "Alle landwirtschaftlichen Zutaten von Knospe-Wein haben Knospe-Qualität, ausser jene, die die Bio Suisse Richtlinien ausdrücklich in Bio- oder nicht biologischer Qualität zulassen."@de ;
     prov:wasDerivedFrom passage:f5349656-1f65-5420-b644-87d3573b4a76 ,
         passage:56eeb4dd-2980-5392-8de0-255298877436 ,
         passage:4460c460-2afd-5c07-a57b-89d980c98b7b ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:4 .
 
 condition:7439eb3c-8e12-5d0f-a2ea-2b1f106ef306 a eCH-0264:Condition ;
     schema:name "Bei Knospe-Wein werden nur die in den Bio Suisse Richtlinien für Wein aufgeführten Zusatz- und Verarbeitungshilfsstoffe, Mikroorganismen und Filtrationshilfsmittel verwendet."@de ;
     prov:wasDerivedFrom passage:56eeb4dd-2980-5392-8de0-255298877436 ,
         passage:4460c460-2afd-5c07-a57b-89d980c98b7b ,
         passage:11de83c5-225e-5786-9afa-7b945117d4a9 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:4 .
 
 condition:60827be6-bc2b-5a09-8011-6e2ee69d733c a eCH-0264:Condition ;
     schema:name "Die Maische von Knospe-Wein wird auf höchstens 65 °C erhitzt."@de ;
     prov:wasDerivedFrom passage:ef84d2c6-2833-5bde-bd09-f059426408f5 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:4 .
 
 condition:1b9b531c-eed7-5780-b11d-49a2332d785a a eCH-0264:Condition ;
     schema:name "Bei Knospe-Wein werden nur die zugelassenen Verfahren angewendet, ohne Nano- und Ultrafiltration und ohne Filtration mit Porengrösse unter 0,2 Mikrometer."@de ;
     prov:wasDerivedFrom passage:ef84d2c6-2833-5bde-bd09-f059426408f5 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:4 .
 
 condition:1c365db5-2a7f-564c-9f73-f17336c0acb7 a eCH-0264:Condition ;
     schema:name "Für im Lohn verarbeitete Produkte liegen das Produkte-Zertifikat des zertifizierten Lohnverarbeiters und die Lieferscheine der gelieferten Rohstoffe vor."@de ;
@@ -1096,13 +1311,15 @@ condition:6c186bf4-aa57-5433-8926-1d56a295e136 a eCH-0264:Condition ;
 condition:2aa42c58-652f-5d12-8e54-3060fe3a7699 a eCH-0264:Condition ;
     schema:name "Produzenten, die Knospe-Produkte im Ankaufswert von mehr als CHF 150 000 pro Jahr zukaufen und als Direktvermarkter weiterverkaufen, haben einen Lizenzvertrag mit Bio Suisse."@de ;
     prov:wasDerivedFrom passage:b197999c-4f29-5a2b-aa15-c38a388a76b0 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:OnFarmProcessing .
 
 condition:cff37ee0-1c8a-5707-8e85-6dd0efb6e4e5 a eCH-0264:Condition ;
     schema:name "Für jeden Zukauf nicht vorverpackter Produkte und Zutaten liegen Lieferscheine oder Rechnungen vor, aus denen Qualität (Knospe, Bio-Verordnung, nicht biologisch), Herkunft, Art und Menge hervorgehen."@de ;
     prov:wasDerivedFrom passage:be25fd3b-23d5-5976-8e27-90d5971c9909 ,
         passage:2f2a811a-2d8a-5980-aa33-18a452567672 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:OnFarmProcessing .
 
 condition:4ab0e8e4-7790-5091-a5c1-555da10b7e3a a eCH-0264:Condition ;
     schema:name "Bio-Zertifikat und Knospe-Status der Lieferanten werden jährlich überprüft."@de ;
@@ -1115,29 +1332,34 @@ condition:8826f4e6-4cdc-52bd-b3f7-7a0cd4121143 a eCH-0264:Condition ;
         passage:64393229-ea15-57f5-9b0a-437c88c4c09d ,
         passage:e9500d7b-19d7-5e0b-b461-61ee16eb6a7d ,
         passage:e3848b9a-bd41-5880-aee4-f6aaa866e2a3 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:OnFarmProcessing .
 
 condition:6defda10-1102-5dd6-9b04-c2e4ccff5cb6 a eCH-0264:Condition ;
     schema:name "Hofverarbeitete Knospe-Produkte sind aus Knospe-Rohstoffen und -Zutaten hergestellt, soweit die produktspezifischen Weisungen nichts anderes zulassen."@de ;
     prov:wasDerivedFrom passage:0651e360-cd7a-5a80-85db-49237ccd47ff ,
         passage:402b0986-22d1-5d90-9826-56a12ffe9b60 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:OnFarmProcessing .
 
 condition:195cf6d7-1312-5590-bb07-9ee324384592 a eCH-0264:Condition ;
     schema:name "Nicht biologische Zutaten machen höchstens 5 Prozent der landwirtschaftlichen Zutaten eines Knospe-Produkts aus."@de ;
     prov:wasDerivedFrom passage:402b0986-22d1-5d90-9826-56a12ffe9b60 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:OnFarmProcessing .
 
 condition:f9bd73a5-608d-54ef-b4a7-c37786a4c290 a eCH-0264:Condition ;
     schema:name "Für hofverarbeitete Produkte liegen Rezepturen, eine vollständige Sortimentsliste und ein Verarbeitungsjournal mit Menge und Qualität der Rohstoffe und Menge der hergestellten Produkte vor."@de ;
     prov:wasDerivedFrom passage:2f2a811a-2d8a-5980-aa33-18a452567672 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:OnFarmProcessing .
 
 condition:e71d6706-f606-56c7-bd31-da6bc16fc5a4 a eCH-0264:Condition ;
     schema:name "Knospe-Produkte werden nur durch schonende mechanische und physikalische Verfahren, Garung oder Fermentation hergestellt, ohne chemische Verarbeitung."@de ;
     prov:wasDerivedFrom passage:c667130e-b3dd-5c8a-b038-89eeaeb34b22 ,
         passage:ca8f3ea9-2007-5d4b-bdb2-7742c20d0195 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:OnFarmProcessing .
 
 condition:eb75a1ff-b49f-5d78-83c1-c8a4c4bc9a95 a eCH-0264:Condition ;
     schema:name "Für Knospe-Produkte werden keine chlorhaltigen Verpackungsmaterialien wie PVC oder PVdC verwendet."@de ;
@@ -1154,72 +1376,88 @@ condition:6908d29d-f64f-556b-95c4-7fb3f6b32ae4 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:2b28e30e-1f8b-5e3e-a7a3-464c32620161 ,
         passage:c9c93a5e-2134-5dcb-9b00-634aed427580 ,
         passage:ad7c60e6-46b3-5b6a-adbf-f4db5dd78ad1 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:OnFarmProcessing .
 
 condition:81416e6b-a190-509f-b387-610a426eadf4 a eCH-0264:Condition ;
     schema:name "Auf Knospe-Produkten sind alle Zusatzstoffe mit Gattungsbezeichnung und E-Nummer oder Einzelbezeichnung deklariert."@de ;
     prov:wasDerivedFrom passage:41b8d9f0-fab2-5455-bd92-cc7f2eaaf1b2 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:OnFarmProcessing .
 
 condition:62c43179-5a5e-51ba-ac29-eb92933969cd a eCH-0264:Condition ;
     schema:name "Auf Knospe-Produkten ist die Herkunft der Rohstoffe deklariert."@de ;
     prov:wasDerivedFrom passage:2b28e30e-1f8b-5e3e-a7a3-464c32620161 ,
         passage:a9573c9e-8ca0-5ebc-ac6a-d55ff7b3bf60 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:OnFarmProcessing .
 
 condition:782cf352-6fa1-5e37-be9a-359bd8022525 a eCH-0264:Condition ;
     schema:name "Die Knospe wird in Inseraten und Verkaufsräumen nicht irreführend mit Produkten in Verbindung gebracht, die nicht nach den Bio Suisse Richtlinien produziert sind."@de ;
     prov:wasDerivedFrom passage:f6ea97a6-9e71-53aa-932e-0e9ffb382a91 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:OnFarmProcessing .
 
 condition:f33f15c4-ced3-50dd-b95f-5cd9755c85ea a eCH-0264:Condition ;
     schema:name "Betriebe, die selbst Früchte oder Gemüse produzieren, handeln nicht mit nicht biologischen Früchten oder Gemüse, ausser mit einer zusätzlichen Kontrolle nach den Massstäben von Verarbeitung und Handel."@de ;
     prov:wasDerivedFrom passage:e3848b9a-bd41-5880-aee4-f6aaa866e2a3 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:5 ,
+        cultivationtype:22 ,
+        cultivationtype:471 .
 
 condition:0ca4c6ba-bd30-52f3-bf08-ef72b2cde406 a eCH-0264:Condition ;
     schema:name "Dasselbe Produkt wird nicht gleichzeitig in biologischer und nicht biologischer Qualität angeboten."@de ;
     schema:description "Ausnahmen: gleichartige, eindeutig unterscheidbare Produkte, verkaufsfertig verpackte Zukaufsprodukte und Betriebe mit zusätzlicher Kontrolle nach den Massstäben von Verarbeitung und Handel."@de ;
     prov:wasDerivedFrom passage:e3848b9a-bd41-5880-aee4-f6aaa866e2a3 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:OnFarmProcessing .
 
 condition:2050caa5-668f-5851-b1eb-81495700b323 a eCH-0264:Condition ;
     schema:name "Nicht biologische Produkte sind im Verkaufslokal und am Marktstand klar gekennzeichnet, räumlich getrennt angeboten und postenweise mit «Bio-Verordnung» bzw. «nicht biologisch» deklariert."@de ;
     prov:wasDerivedFrom passage:bed5dbbc-49da-5b19-a857-a2c30d8a9419 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:OnFarmProcessing .
 
 condition:9fe9d07e-42b1-5223-a443-e4a5e25c4875 a eCH-0264:Condition ;
     schema:name "Auf nicht biologischen Produkten wird kein Bezug zum Bio-Landwirtschaftsbetrieb gemacht."@de ;
     prov:wasDerivedFrom passage:bed5dbbc-49da-5b19-a857-a2c30d8a9419 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:OnFarmProcessing .
 
 condition:e6e1ede1-1578-5ef0-9d89-bbb76557d4ab a eCH-0264:Condition ;
     schema:name "Betriebe, die Eier vermarkten, lassen jährlich mindestens eine Untersuchung auf Salmonella enteritidis durchführen, und die Untersuchungsberichte liegen vor."@de ;
     prov:wasDerivedFrom passage:477d0d5b-0be9-550c-b0d2-8d1d95331e4f ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:fe319bf9-e853-5ce8-8bfa-14d983e54932 a eCH-0264:Condition ;
     schema:name "Jede Einzelfläche der Fruchtfolge ist mindestens einmal in zehn Kalenderjahren während mindestens 12 Monaten mit Kunstwiese, Saum auf Ackerfläche, Rotations- oder Buntbrache begrünt."@de ;
     prov:wasDerivedFrom passage:1b78c99f-07f3-534e-9a28-5e8d6055fa74 ,
         passage:4d59db83-97f6-5302-ba93-aa6ddc4a5d81 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:1 .
 
 condition:954f7175-72f0-59a8-a51c-ba205a95647f a eCH-0264:Condition ;
     schema:name "Die Fruchtfolgerapporte werden während zehn Jahren aufbewahrt."@de ;
     prov:wasDerivedFrom passage:1b78c99f-07f3-534e-9a28-5e8d6055fa74 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:1 .
 
 condition:8023b65d-a0a6-5ac0-a20c-c0442d71096c a eCH-0264:Condition ;
     schema:name "Im Gemüsebau liegt zwischen zwei Hauptkulturen der gleichen Familie eine Anbaupause von mindestens 24 Monaten."@de ;
     schema:description "Als Hauptkultur gelten Kulturen mit mehr als 14 Wochen Feldbelegung oder mehrere Kurzkulturen der gleichen Familie im selben Jahr."@de ;
     prov:wasDerivedFrom passage:0ccb929e-6707-578e-9f33-da92e258f3e0 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:22 .
 
 condition:e5a2773d-8886-5645-9312-588ae4e15e2f a eCH-0264:Condition ;
     schema:name "Es werden nur Handelsdünger eingesetzt, die in der FiBL-Betriebsmittelliste aufgeführt sind."@de ;
     prov:wasDerivedFrom passage:4e64df54-226a-5b4c-b051-3ff5ec0ddb73 ,
         passage:d3c2c209-8196-5465-a30c-f834783d4f89 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:7 ,
+        cultivationtype:464 .
 
 condition:00222cfe-5d66-57ae-b466-8f07e196d965 a eCH-0264:Condition ;
     schema:name "Auf dem Betrieb werden nur Hilfsstoffe gelagert, umgeschlagen oder eingesetzt, die in der FiBL-Betriebsmittelliste aufgeführt sind."@de ;
@@ -1233,65 +1471,76 @@ condition:6560ae0e-ef6b-5c3a-8582-91dff6fc4000 a eCH-0264:Condition ;
         passage:8a1e1d11-5932-5da1-ae3f-fa8a48987b8e ,
         passage:11e081e3-6521-5e69-b62d-fba798129c54 ,
         passage:df69dea8-506e-558d-865d-ade7a8d5042e ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:FertilizerTransfer .
 
 condition:51515a75-159a-5174-960a-e6089d685da8 a eCH-0264:Condition ;
     schema:name "Höchstens die Hälfte des Bedarfs an Stickstoff bzw. Phosphor gemäss Suisse-Bilanz wird mit Hofdünger von nicht biologischen Betrieben gedeckt."@de ;
     prov:wasDerivedFrom passage:8a1e1d11-5932-5da1-ae3f-fa8a48987b8e ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:FertilizerTransfer .
 
 condition:32f5d29e-66fe-5094-bd9e-07ca14696b68 a eCH-0264:Condition ;
     schema:name "Vor der Zufuhr von Hof- oder Recyclingdünger mit Hofdünger aus nicht biologischen Betrieben ist mit einem Ausdruck von biomondo.ch pro Kalenderjahr nachgewiesen, dass innerhalb der Distanzlimiten kein Bio-Hofdünger angeboten wird."@de ;
     prov:wasDerivedFrom passage:8a1e1d11-5932-5da1-ae3f-fa8a48987b8e ,
         passage:11e081e3-6521-5e69-b62d-fba798129c54 ,
         passage:df69dea8-506e-558d-865d-ade7a8d5042e ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:FertilizerTransfer .
 
 condition:be425eb0-2701-5966-b84a-c685baa88850 a eCH-0264:Condition ;
     schema:name "Bei einer jährlichen Hofdüngerzufuhr von mehr als 1 DGVE und bei Zufuhr über Biogasanlage oder Nährstoffpool liegt ein Hofdüngerabnahmevertrag vor."@de ;
     prov:wasDerivedFrom passage:8a1e1d11-5932-5da1-ae3f-fa8a48987b8e ,
         passage:2d819aae-e466-502c-b2ca-5f9119b76c8c ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:FertilizerTransfer .
 
 condition:ec81c193-3a4f-596e-b9ec-7eff10d752f5 a eCH-0264:Condition ;
     schema:name "Der Betrieb kann mindestens 50 Prozent des anfallenden Hofdüngers gemäss Suisse-Bilanz auf der hofeigenen Fläche ausbringen."@de ;
     schema:description "Ausgenommen sind Kleinbetriebe mit höchstens 2 DGVE Hofdüngeranfall."@de ;
     prov:wasDerivedFrom passage:2d819aae-e466-502c-b2ca-5f9119b76c8c ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:d7027c46-72a3-5fce-8ee0-ddd8089bec69 a eCH-0264:Condition ;
     schema:name "Hofdünger wird nur an Bio-Betriebe oder an Düngerhersteller mit nachweislich ausgeglichener Bio-Warenflussbilanz abgegeben."@de ;
     prov:wasDerivedFrom passage:2d819aae-e466-502c-b2ca-5f9119b76c8c ,
         passage:df69dea8-506e-558d-865d-ade7a8d5042e ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:FertilizerTransfer .
 
 condition:c70efb8a-0e4e-5918-98b1-c936e5bbc802 a eCH-0264:Condition ;
     schema:name "Hofdüngerabgaben an Hobbygärtner und Nichtbiobetriebe sind in der Nährstoffbilanz nicht abgezogen."@de ;
     prov:wasDerivedFrom passage:2d819aae-e466-502c-b2ca-5f9119b76c8c ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:FertilizerTransfer .
 
 condition:c0e7432d-31c8-5f7c-b5e9-553caddd7323 a eCH-0264:Condition ;
     schema:name "Hofdünger wird nur innerhalb folgender Luftliniendistanzen zu- oder weggeführt: Gülle und Gärgülle 20 km, Geflügelmist 80 km, Mist anderer Tiere 40 km."@de ;
     prov:wasDerivedFrom passage:b04d350f-5906-54be-9004-94b7e8e31d29 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:FertilizerTransfer .
 
 condition:a7d026cb-a6fc-59cf-a018-643beeae2617 a eCH-0264:Condition ;
     schema:name "Es werden keine getrockneten Hofdünger zugeführt, ausser mit Ausnahmebewilligung der Zertifizierungsstelle."@de ;
     prov:wasDerivedFrom passage:b04d350f-5906-54be-9004-94b7e8e31d29 ,
         passage:710fd0c8-eb3d-5cfc-aa3f-a77e297fbfdc ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:FertilizerTransfer .
 
 condition:7197bd32-e1ed-5c0c-b2b2-84e12d4092f0 a eCH-0264:Condition ;
     schema:name "Recyclingdünger werden nur innerhalb folgender Luftliniendistanzen von der Anlage zugeführt: lose Komposte und Pilzsubstrat mit Hofdünger 80 km, Kompost-Rohmaterial und festes Gärgut 40 km, flüssiges Gärgut 20 km."@de ;
     schema:description "Nicht anwendbar auf Komposte, Pilzsubstrat und Gärgut als Bestandteil von Handelsdüngern und Substraten sowie auf Pilzsubstrat ohne Hofdünger."@de ;
     prov:wasDerivedFrom passage:c7f4ae75-c814-59f8-863a-4e3d665462c9 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:FertilizerTransfer .
 
 condition:7b6becce-d25f-57a9-98ba-c4da64928e97 a eCH-0264:Condition ;
     schema:name "Höchstens 50 Prozent des Gesamtnährstoffbedarfs gemäss Suisse-Bilanz sind mit zugeführter Gärgülle und zugeführtem Gärgut aus Biogasanlagen gedeckt."@de ;
     schema:description "Nährstoffe der eigenen Tiere oder Pflanzen, die in einer Biogasanlage vergoren wurden, dürfen darüber hinaus zurückgeführt werden."@de ;
     prov:wasDerivedFrom passage:11e081e3-6521-5e69-b62d-fba798129c54 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:FertilizerTransfer .
 
 condition:c6a40691-561b-5508-a708-65c6671f8ab0 a eCH-0264:Condition ;
     schema:name "In einer Biogasanlage auf einem Knospe-Betrieb oder mit Beteiligung eines Knospe-Betriebs werden nur Rohmaterialien nach der Positivliste der Inspektoratskommission der Kompostier- und Vergärbranche vergoren."@de ;
@@ -1306,14 +1555,17 @@ condition:72905033-8ba0-51a8-8052-b0efbd67faf3 a eCH-0264:Condition ;
 condition:6cc27639-e704-52bc-8970-25f54b89b70b a eCH-0264:Condition ;
     schema:name "Ein Knospe-Betrieb, der Hofdünger an eine Biogasanlage liefert, nimmt von dieser so viele Nährstoffe zurück, wie er geliefert hat, und gibt keinen Hofdünger über die Biogasanlage an nicht biologische Betriebe ab."@de ;
     prov:wasDerivedFrom passage:df69dea8-506e-558d-865d-ade7a8d5042e ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:FertilizerTransfer .
 
 condition:6fe288fe-5041-58d8-a8be-e6cbd9e47867 a eCH-0264:Condition ;
     schema:name "Die ausgebrachte Nährstoffmenge überschreitet im Durchschnitt der düngbaren Fläche die Höchstwerte nicht: Talzone 2,5 DGVE bzw. 135 kg verfügbarer Stickstoff pro ha, Hügelzone 2,1 bzw. 113, Bergzone I 1,8 bzw. 97, Bergzone II 1,4 bzw. 76, Bergzone III 1,2 bzw. 65, Bergzone IV 1,1 bzw. 59."@de ;
     schema:description "Die Zertifizierungsstelle kann in begründeten Fällen höhere Werte zulassen; im gedeckten Anbau sind bei nachgewiesenem Bedarf höhere Mengen möglich."@de ;
     prov:wasDerivedFrom passage:1030e0cd-8bb1-5665-8220-3da106041f72 ,
         passage:461ed1bb-2842-5726-b354-56d0776cd00c ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:7 ,
+        cultivationtype:464 .
 
 condition:39320606-28ec-50d9-8f93-f0c8be28cf4b a eCH-0264:Condition ;
     schema:name "Auf dem Betrieb sind keine leeren Gebinde von unerlaubten Pflanzenschutzmitteln vorhanden."@de ;
@@ -1324,128 +1576,167 @@ condition:4e91ec3a-1fd8-55cc-8d03-9e71fc51a860 a eCH-0264:Condition ;
     schema:name "Es werden nur Pflanzenschutzmittel eingesetzt, die in der FiBL-Betriebsmittelliste aufgeführt sind, und nur in den dort aufgeführten Kulturen."@de ;
     prov:wasDerivedFrom passage:bbbd571c-d611-5295-9920-99ca495dd6de ,
         passage:26ae65f9-f3aa-53c3-8c94-a5df507ca301 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:6740345f-b4d8-5e26-b68e-64ec7338adbb a eCH-0264:Condition ;
     schema:name "In Ackerkulturen ausser Kartoffeln und Hopfen wird kein Kupfer eingesetzt."@de ;
     prov:wasDerivedFrom passage:26ae65f9-f3aa-53c3-8c94-a5df507ca301 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:1 .
 
 condition:caf8a320-5f06-5082-a04b-2482891f746c a eCH-0264:Condition ;
     schema:name "Im Kernobst werden höchstens 3 kg Reinkupfer pro ha und Jahr eingesetzt, im Durchschnitt über die gesamtbetriebliche Kernobstfläche und fünf Jahre höchstens 2 kg."@de ;
     schema:description "Bei Strategien gegen Feuerbrand bis 4 kg. Der Fünfjahresdurchschnitt ist ab Kontrolljahr 2031 kontrollrelevant."@de ;
     prov:wasDerivedFrom passage:26ae65f9-f3aa-53c3-8c94-a5df507ca301 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:309 .
 
 condition:3986c979-85f3-545c-8424-266678ce140a a eCH-0264:Condition ;
     schema:name "Pro ha behandelte Fläche und Jahr werden im Beerenobst höchstens 2 kg und im Steinobst höchstens 3 kg Reinkupfer eingesetzt."@de ;
     prov:wasDerivedFrom passage:26ae65f9-f3aa-53c3-8c94-a5df507ca301 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:471 ,
+        cultivationtype:704 .
 
 condition:6452c7b2-1a67-5d21-bdfb-95bfe804221a a eCH-0264:Condition ;
     schema:name "Im Rebbau werden im Durchschnitt der gesamtbetrieblichen Rebfläche höchstens 3 kg und auf einzelnen Parzellen höchstens 4 kg Reinkupfer pro ha und Jahr eingesetzt, bilanzierbar über fünf Jahre."@de ;
     schema:description "Einsatzmengen über 4 kg pro ha und Jahr sind der Zertifizierungsstelle zu melden."@de ;
     prov:wasDerivedFrom passage:26ae65f9-f3aa-53c3-8c94-a5df507ca301 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:4 .
 
 condition:624d5a92-4be0-5188-941e-ed75d05b82b1 a eCH-0264:Condition ;
     schema:name "In den übrigen Spezialkulturen sowie bei Kartoffeln und Hopfen werden höchstens 4 kg Reinkupfer pro ha behandelte Fläche und Jahr eingesetzt."@de ;
     prov:wasDerivedFrom passage:26ae65f9-f3aa-53c3-8c94-a5df507ca301 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:410 ,
+        cultivationtype:465 .
 
 condition:99aebf26-3816-5d0a-8d5c-53ac30c5df26 a eCH-0264:Condition ;
     schema:name "Abflammen zur Beikrautregulierung erfolgt nur oberflächlich und nicht im Bearbeitungsfluss der Maschine."@de ;
     prov:wasDerivedFrom passage:a9776f78-6c35-5149-93b0-0bd3672dd34a ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:7 ,
+        cultivationtype:464 .
 
 condition:0fd63cb1-cdf7-5e62-8efe-44370896ea94 a eCH-0264:Condition ;
     schema:name "Nicht oder teilselektive Verfahren zur Beikrautregulierung werden nur zur Bekämpfung von Neophyten sowie auf befestigten und halbbefestigten Plätzen und Wegen angewendet."@de ;
     prov:wasDerivedFrom passage:a9776f78-6c35-5149-93b0-0bd3672dd34a ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:7 ,
+        cultivationtype:464 .
 
 condition:4803765e-bd95-5532-b27b-1512216a91c5 a eCH-0264:Condition ;
     schema:name "Zur Beikrautregulierung werden weder Essig noch Salz noch Fettsäuren eingesetzt."@de ;
     prov:wasDerivedFrom passage:130502c6-5a0f-5a9a-bafd-9182300d61c6 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:7 ,
+        cultivationtype:464 .
 
 condition:90e2429e-7331-5065-817d-59656a24dc92 a eCH-0264:Condition ;
     schema:name "Auf den Produkten sind keine Rückstände chemisch-synthetischer oder im Biolandbau nicht zugelassener Pflanzenschutzmittel nachweisbar, ausser aus allgemeiner Umweltbelastung."@de ;
     prov:wasDerivedFrom passage:363a2c21-0c48-5f21-bcc3-08a8d78f06fb ,
         passage:87c68161-536b-5885-b65f-5e9ec0e04768 ,
         passage:e9702e07-d1d1-504b-b23a-2fb1f5b92861 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:7 ,
+        cultivationtype:464 .
 
 condition:6fe77225-ce3a-53b0-9f0d-83ceb1a2a311 a eCH-0264:Condition ;
     schema:name "Pflanzgut von einjährigen Kulturen stammt aus Knospe-Produktion."@de ;
     prov:wasDerivedFrom passage:96b6dfbf-44ad-579e-9e1d-25f66d58e36a ,
         passage:ffba5dec-1fe2-5317-82e4-86efa1b83895 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:7 ,
+        cultivationtype:464 .
 
 condition:a2e28a97-38b7-51ec-a28a-98e6910fb079 a eCH-0264:Condition ;
     schema:name "Nicht Bio Suisse zertifiziertes biologisches Pflanzgut wird nur mit Ausnahmebewilligung der Bio-Saatgutstelle eingesetzt."@de ;
     prov:wasDerivedFrom passage:96b6dfbf-44ad-579e-9e1d-25f66d58e36a ,
         passage:ffba5dec-1fe2-5317-82e4-86efa1b83895 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:7 ,
+        cultivationtype:464 .
 
 condition:6665a99a-b728-5a5d-bddb-a646677dcc4f a eCH-0264:Condition ;
     schema:name "Nicht-Knospe- oder nicht biologisches Vermehrungsmaterial der Stufen 1A, 1 und 2 wird nur mit einer vor der Lieferung über organicxseeds.com oder schriftlich bei der Bio-Saatgutstelle beantragten Ausnahmebewilligung eingesetzt."@de ;
     schema:description "Keine Ausnahmebewilligung nötig für Material der Stufe 3 und die in Teil II Art. 2.2.3.4 genannten Fälle."@de ;
     prov:wasDerivedFrom passage:c3af53a0-d463-50dc-a67c-7570229cf15a ,
         passage:4fcdfa33-3c66-5ac4-8304-04f2dddcf04a ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:7 ,
+        cultivationtype:464 .
 
 condition:13e08c05-1996-5200-8686-05302175df26 a eCH-0264:Condition ;
     schema:name "Für sämtliches zugeführtes Vermehrungsmaterial liegen Lieferschein oder Rechnung, der Vermerk der Bio-Zertifizierung und wo nötig die Ausnahmebewilligung und die Quittung der Lenkungsabgabe vor."@de ;
     prov:wasDerivedFrom passage:7cfd3bcc-6e55-5dd9-8a59-a5226bad760f ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:7 ,
+        cultivationtype:464 .
 
 condition:85a7d256-a4b6-5ea1-8d3f-16da2a5cfa50 a eCH-0264:Condition ;
     schema:name "Vegetatives Vermehrungsmaterial für Obst, Reben und Beeren stammt aus Schweizer Knospe-Produktion oder ist mit Ausnahmebewilligung der Bio-Saatgutstelle bezogen."@de ;
     prov:wasDerivedFrom passage:6dc5be7d-9f97-55e8-980c-54bc1d3c7c48 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:4 ,
+        cultivationtype:5 ,
+        cultivationtype:471 .
 
 condition:b080d335-dd8d-55ad-bd34-a2294b8496af a eCH-0264:Condition ;
     schema:name "Bei Getreide ausser Mais und bei Raps ausser HOLL-Raps werden keine Hybridsorten angebaut."@de ;
     prov:wasDerivedFrom passage:eb4bf507-f0ff-552f-9a5e-b311400a05f8 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:14 ,
+        cultivationtype:494 .
 
 condition:e320a6f4-ef42-525d-892c-3d0a522c2847 a eCH-0264:Condition ;
     schema:name "Es werden keine Sorten aus Zellfusionszüchtung verwendet, ausser bei Blumenkohl, Brokkoli, Weisskohl, Wirz und Chicorée."@de ;
     prov:wasDerivedFrom passage:eb4bf507-f0ff-552f-9a5e-b311400a05f8 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:7 ,
+        cultivationtype:464 .
 
 condition:50d0d9fc-da9b-5185-8ddd-041f869f5662 a eCH-0264:Condition ;
     schema:name "Es wird kein chemisch-synthetisch gebeiztes Saat-, Pflanzgut oder vegetatives Vermehrungsmaterial verwendet, ausser bei gesetzlich vorgeschriebener Beizung mit vorgängiger Ausnahmebewilligung."@de ;
     prov:wasDerivedFrom passage:8f8dfbcb-dc35-5b8e-b18c-422c9fdc9f98 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:7 ,
+        cultivationtype:464 .
 
 condition:dfe68207-4420-5caf-9835-569e4c71bb5c a eCH-0264:Condition ;
     schema:name "Der Boden wird nur mit Ausnahmebewilligung tief gedämpft; im gedeckten Anbau und bei der Setzlingsanzucht wird höchstens 10 cm tief gedämpft."@de ;
     prov:wasDerivedFrom passage:cf3338fe-e19d-5d36-b662-a3536c46886e ,
         passage:2c6b44ca-7739-5876-b2e9-57110a01b0cd ,
         passage:a9776f78-6c35-5149-93b0-0bd3672dd34a ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:7 ,
+        cultivationtype:464 .
 
 condition:e516e023-c2af-5c90-9140-628d13d243b7 a eCH-0264:Condition ;
     schema:name "Gewächshäuser für Gemüse und Topfkräuter, welche die baulichen Anforderungen an die Gebäudehülle erfüllen, werden vom 1. Dezember bis 28. Februar auf höchstens 10 °C geheizt."@de ;
     schema:description "Ab 1. Januar 2030 gilt die Heizbeschränkung vom 1. November bis 31. Januar; Betriebe mit erneuerbaren Energiequellen dürfen sie ab 2026 verschieben."@de ;
     prov:wasDerivedFrom passage:cdd1c624-6e0c-5f36-88f8-b727d06055a0 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:7 .
 
 condition:157c9f79-61b6-5593-a239-10414edf9496 a eCH-0264:Condition ;
     schema:name "Gewächshäuser für Gemüse und Topfkräuter, welche die baulichen Anforderungen an die Gebäudehülle nicht erfüllen, werden vom 1. November bis 31. März höchstens frostfrei auf 5 °C gehalten."@de ;
     prov:wasDerivedFrom passage:cdd1c624-6e0c-5f36-88f8-b727d06055a0 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:7 .
 
 condition:9911b005-0e5b-5620-8708-25b9ee00349e a eCH-0264:Condition ;
     schema:name "Bestehende Gewächshäuser haben eine Gebäudehülle mit einem mittleren U-Wert von höchstens 2,4 W/m²K oder isolierte Wände und Dachflächen, neu gebaute Warmhäuser einen U-Wert von höchstens 2,1 W/m²K."@de ;
     prov:wasDerivedFrom passage:2c6b44ca-7739-5876-b2e9-57110a01b0cd ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:7 .
 
 condition:d58fcb9f-9895-5360-b94b-25ba0575c940 a eCH-0264:Condition ;
     schema:name "Assimilationsbeleuchtung wird nur bei der Anzucht von Pflanzgut und Vermehrungsmaterial sowie bei Mutterpflanzenkulturen zur Stecklingsgewinnung eingesetzt."@de ;
     prov:wasDerivedFrom passage:2c6b44ca-7739-5876-b2e9-57110a01b0cd ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:7 .
 
 condition:0ccb6102-721f-5196-afc2-ff825407fbae a eCH-0264:Condition ;
     schema:name "Im Hausgarten werden nur Hilfsstoffe der FiBL-Betriebsmittelliste eingesetzt."@de ;
@@ -1456,129 +1747,208 @@ condition:1595e5db-5cac-5eb9-988c-d188de25daae a eCH-0264:Condition ;
     schema:name "Stroh zum Schutz der Früchte und für die Bodenabdeckung hat Bio-Qualität."@de ;
     prov:wasDerivedFrom passage:a9bc723b-ee43-5b82-841b-f02d83312cac ,
         passage:c098002b-bfd5-575e-9a18-155bc7f9f09d ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:7 ,
+        cultivationtype:464 .
 
 condition:568e0ea7-c5b7-51e0-94ee-727b8ceb15e2 a eCH-0264:Condition ;
     schema:name "Nicht in den Boden eingearbeitete Abdeckmaterialien aus Kunststoff werden nach der Kulturführung von den Flächen weggeführt, wiederverwendet oder entsorgt."@de ;
     prov:wasDerivedFrom passage:a9bc723b-ee43-5b82-841b-f02d83312cac ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:7 ,
+        cultivationtype:464 .
 
 condition:211934d9-ce9f-55b4-b233-0c309432447b a eCH-0264:Condition ;
     schema:name "Technisch gefertigte Mulchmaterialien, die nach der Kulturführung in den Boden eingearbeitet werden, sind in der FiBL-Betriebsmittelliste gelistet."@de ;
     prov:wasDerivedFrom passage:a9bc723b-ee43-5b82-841b-f02d83312cac ,
         passage:a9776f78-6c35-5149-93b0-0bd3672dd34a ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:7 ,
+        cultivationtype:464 .
 
 condition:f2721b9d-0263-56fd-887a-915f5f126fce a eCH-0264:Condition ;
     schema:name "Obstanlagen sind ganzjährig begrünt; die Baumstreifen können offengehalten oder abgedeckt werden."@de ;
     prov:wasDerivedFrom passage:25838bbb-6be4-5f6b-b87f-952c5e342c9c ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:5 .
 
 condition:d977448b-ea6b-534d-80ab-914528b5a917 a eCH-0264:Condition ;
     schema:name "Rebberge im Ertrag sind ganzjährig begrünt oder zeitweise mit einer Mulchdecke aus organischem Material oder einer Einsaat bedeckt."@de ;
     schema:description "Der Boden von Neuanlagen kann oberflächlich mechanisch bearbeitet werden."@de ;
     prov:wasDerivedFrom passage:c098002b-bfd5-575e-9a18-155bc7f9f09d ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:4 .
 
 condition:5b41bffa-4b57-5edd-902a-3aed17921b58 a eCH-0264:Condition ;
     schema:name "Substrat und Deckerde für Speisepilze werden nur thermisch hygienisiert."@de ;
     prov:wasDerivedFrom passage:41e72b35-5993-5673-9a5a-5b0c837f7ae3 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:477 ,
+        cultivationtype:711 ,
+        cultivationtype:810 .
 
 condition:f86f0c35-e344-5ec4-8fdd-bb4cee34cae7 a eCH-0264:Condition ;
     schema:name "Die Kulturräume für Speisepilze werden nur mit Hitze oder den von Bio Suisse zugelassenen Mitteln desinfiziert."@de ;
     prov:wasDerivedFrom passage:41e72b35-5993-5673-9a5a-5b0c837f7ae3 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:477 ,
+        cultivationtype:711 ,
+        cultivationtype:810 .
 
 condition:ba1b1189-8ad3-5521-b7b7-22e60cb6026b a eCH-0264:Condition ;
     schema:name "Das Stroh im Pilzsubstrat stammt zu 100 Prozent aus Bio-Produktion, in erster Linie von Knospe-Betrieben, und für importiertes Stroh liegt pro Charge eine Bestätigung der gesamtbetrieblichen Umstellung vor."@de ;
     prov:wasDerivedFrom passage:b9cdc095-f24d-5f23-9bcf-702e130c2e58 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:477 ,
+        cultivationtype:711 ,
+        cultivationtype:810 .
 
 condition:19d8dad4-a447-5cb7-b7e6-5cf7887279bc a eCH-0264:Condition ;
     schema:name "Der Mist im Pilzsubstrat stammt von gesamtbetrieblich umgestellten Bio-Betrieben, ausser bei einer Ausnahmebewilligung für höchstens 25 Prozent nicht biologischen Mist."@de ;
     prov:wasDerivedFrom passage:f022b059-e7b1-5c19-80db-2d8b27d81ffa ,
         passage:294ea462-424a-5784-a3ae-b761cb5ebf13 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:477 ,
+        cultivationtype:711 ,
+        cultivationtype:810 .
 
 condition:4c8ce5ee-e6ef-5842-8fb4-e3c29a33b435 a eCH-0264:Condition ;
     schema:name "Mindestens 75 Prozent des Gewichts jedes Substratbestandteils landwirtschaftlichen Ursprungs für Speisepilze stammen aus Bio-Produktion."@de ;
     prov:wasDerivedFrom passage:dc617888-eb1e-5d19-b505-0f0397c637f3 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:477 ,
+        cultivationtype:711 ,
+        cultivationtype:810 .
 
 condition:c06a20f1-d56a-5b47-a4af-c42c7318d2f6 a eCH-0264:Condition ;
     schema:name "Für Speisepilze wird biologische Brut eingesetzt, wenn sie in guter Qualität verfügbar ist, und die Nichtverfügbarkeit ist mit einem Ausdruck von organicxseeds.com belegt."@de ;
     prov:wasDerivedFrom passage:16677203-6f4c-51c0-a5e2-c1e96974430e ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns cultivationtype:477 ,
+        cultivationtype:711 ,
+        cultivationtype:810 .
 
 condition:c46ecca6-5e68-52b5-937b-e8ad088dd8e1 a eCH-0264:Condition ;
     schema:name "Das Futter der Wiederkäuer stammt zu 100 Prozent aus Schweizer Knospe-Anbau, ausgenommen Mühlennebenprodukte."@de ;
     schema:description "Ausnahmen für Grundfutter von eigenen Flächen in der ausländischen Grenzzone nach Teil II Art. 4.2.4.1."@de ;
     prov:wasDerivedFrom passage:02970be3-a962-5f1e-965a-7498939516a5 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Camelids ,
+        animalgroup:Cattle ,
+        animalgroup:FarmedGame ,
+        animalgroup:Goats ,
+        animalgroup:Sheep .
 
 condition:afcb5da2-5ab2-5dc5-99d2-8ad299e5a485 a eCH-0264:Condition ;
     schema:name "Wiederkäuer erhalten in der Jahresration höchstens 5 Prozent Kraftfutter, ausgenommen Mühlennebenprodukte."@de ;
     prov:wasDerivedFrom passage:02970be3-a962-5f1e-965a-7498939516a5 ,
         passage:13d042fc-49d8-5b6d-a09b-8de928501e6f ,
         passage:cc604c48-86fb-5e09-96a9-cf48fb8d994a ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Camelids ,
+        animalgroup:Cattle ,
+        animalgroup:FarmedGame ,
+        animalgroup:Goats ,
+        animalgroup:Sheep .
 
 condition:bcea0449-be8e-5cf3-97eb-32310fb4236a a eCH-0264:Condition ;
     schema:name "Die Jahresration der Wiederkäuer besteht im Talgebiet zu mindestens 75 Prozent und im Berggebiet zu mindestens 85 Prozent aus frischem, siliertem oder getrocknetem Wiesen- und Weidefutter."@de ;
     prov:wasDerivedFrom passage:02970be3-a962-5f1e-965a-7498939516a5 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Camelids ,
+        animalgroup:Cattle ,
+        animalgroup:FarmedGame ,
+        animalgroup:Goats ,
+        animalgroup:Sheep .
 
 condition:cd06a320-ae17-5142-950e-5c513c284509 a eCH-0264:Condition ;
     schema:name "Zugeführte Siloballen tragen eine Etikette mit Knospe-Logo, Produktbezeichnung, Name, Adresse und Bio-Betriebsnummer des Produzenten sowie Code der Zertifizierungsstelle."@de ;
     prov:wasDerivedFrom passage:489870a8-5b3e-5e45-b86b-63f41b187b89 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:5d39b724-bd78-5ccd-94e3-f7ac683636a5 a eCH-0264:Condition ;
     schema:name "Knospe-Einzelfuttermittel und bewilligte EU-Bio-, CH-Bio- und konventionelle Futtermittel stammen aus Europa, ausgenommen Kräuter, Gewürze und Komponenten in Produkten der Betriebsmittelliste und in Vormischungen."@de ;
     prov:wasDerivedFrom passage:489870a8-5b3e-5e45-b86b-63f41b187b89 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:d797f727-9be8-59cd-97c1-b4e25c4c8c72 a eCH-0264:Condition ;
     schema:name "Betriebe, die Futtergetreide für Nichtwiederkäuer direkt aus dem Ausland importieren, decken ihren Bedarf an Futtergetreide zu mindestens 49,57 Prozent mit inländischem Futtergetreide."@de ;
     prov:wasDerivedFrom passage:489870a8-5b3e-5e45-b86b-63f41b187b89 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:AquaticAnimals ,
+        animalgroup:Bees ,
+        animalgroup:Camelids ,
+        animalgroup:Equids ,
+        animalgroup:Insects ,
+        animalgroup:OtherAnimals ,
+        animalgroup:Pigs ,
+        animalgroup:Poultry ,
+        animalgroup:Rabbits .
 
 condition:9f610b07-952e-5bc3-be43-112867783b9a a eCH-0264:Condition ;
     schema:name "Nichtwiederkäuer, ausser Speisefische, werden mit 100 Prozent biologischen Futtermitteln gefüttert, ausgenommen Molkereiabfälle für Schweine."@de ;
     schema:description "Übergangsfristen bis 31. Dezember 2030 für höchstens 5 Prozent nicht biologisches Eiweissfutter bei Ferkeln bis 35 kg, Junggeflügel und Kartoffelprotein im Schweinefutter."@de ;
     prov:wasDerivedFrom passage:2eabd81b-edd0-517f-b932-bc257d33791d ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:AquaticAnimals ,
+        animalgroup:Bees ,
+        animalgroup:Camelids ,
+        animalgroup:Equids ,
+        animalgroup:Insects ,
+        animalgroup:OtherAnimals ,
+        animalgroup:Pigs ,
+        animalgroup:Poultry ,
+        animalgroup:Rabbits .
 
 condition:49bf4a36-77d4-563d-892d-452584640e3f a eCH-0264:Condition ;
     schema:name "Mindestens 90 Prozent der Futtermittel für Nichtwiederkäuer, ausser Speisefische und Bienen, haben Knospe-Qualität."@de ;
     prov:wasDerivedFrom passage:2eabd81b-edd0-517f-b932-bc257d33791d ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:AquaticAnimals ,
+        animalgroup:Bees ,
+        animalgroup:Camelids ,
+        animalgroup:Equids ,
+        animalgroup:Insects ,
+        animalgroup:OtherAnimals ,
+        animalgroup:Pigs ,
+        animalgroup:Poultry ,
+        animalgroup:Rabbits .
 
 condition:37f8ef73-2522-5bda-86bb-46d3b23f4bb5 a eCH-0264:Condition ;
     schema:name "Als Mineral- und Ergänzungsfuttermittel und Futtermittel für besondere Ernährungszwecke werden nur Produkte der FiBL-Betriebsmittelliste verwendet, ausser reine Ausgangssubstanzen der Futtermittelliste."@de ;
     prov:wasDerivedFrom passage:2d97187c-c428-593d-8554-72f4aad0cfbb ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:758e3637-22fd-5f24-832e-1a65b9965794 a eCH-0264:Condition ;
     schema:name "Nicht der Futtermittelliste Bio Suisse/FiBL entsprechende Futtermittel werden nur zeitlich beschränkt auf Anordnung des Tierarztes und mit Ausnahmebewilligung des FiBL eingesetzt und sind im Behandlungsjournal eingetragen."@de ;
     prov:wasDerivedFrom passage:2d97187c-c428-593d-8554-72f4aad0cfbb ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:9d7ea8fc-e213-562c-928a-68b8ec1863fa a eCH-0264:Condition ;
     schema:name "Es werden keine chemisch-synthetischen Futterzusatzstoffe wie Harnstoff, antimikrobielle Leistungsförderer, Enzyme oder synthetische Aminosäuren verfüttert."@de ;
     prov:wasDerivedFrom passage:769f6f38-bda2-5d0a-9d30-60d2a2899e7f ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:a6321a1a-d873-51f0-b2f8-ca5ee2adf9ce a eCH-0264:Condition ;
     schema:name "Es werden keine Gastroabfälle verfüttert."@de ;
     prov:wasDerivedFrom passage:769f6f38-bda2-5d0a-9d30-60d2a2899e7f ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:d098cecf-5512-5bef-b30c-386a56e6c8e7 a eCH-0264:Condition ;
     schema:name "Futtermittel für Wiederkäuer enthalten keine tierischen Eiweisse und Fette, keine geschützten Fette und Eiweisse, kein Propylenglykol und keine Propionsäure."@de ;
     prov:wasDerivedFrom passage:7d01d5c5-240c-5e0e-9721-0ecae43c943b ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Camelids ,
+        animalgroup:Cattle ,
+        animalgroup:FarmedGame ,
+        animalgroup:Goats ,
+        animalgroup:Sheep .
 
 condition:eed96d24-c251-505d-aa90-45b582de668d a eCH-0264:Condition ;
     schema:name "Als Siliermittel werden nur die in der FiBL-Betriebsmittelliste aufgeführten Siliermittel oder Salzwasserlösung mit Wasserpresse verwendet."@de ;
@@ -1589,86 +1959,106 @@ condition:2a82d02b-9fd6-52e2-8ab7-f9fd40a6b85b a eCH-0264:Condition ;
     schema:name "Selbst- und Lohnmischer verfügen für jeden Wareneingang kritischer Futtermittelkomponenten über eine Zusicherungserklärung des Herstellers zur Einhaltung des Gentechnikverbots."@de ;
     prov:wasDerivedFrom passage:18800c59-6fd2-5ce2-a6cc-06a8e49bce2f ,
         passage:a2e0f6b2-13b9-5f81-ac70-e79eb1ba608d ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:d0ea81b7-ef62-514c-a125-81c062c1456d a eCH-0264:Condition ;
     schema:name "Für Erstbehandlungen werden keine Antibiotika kritischer Wirkstoffgruppen (Cephalosporine der 3. und 4. Generation, Makrolide, Fluorchinolone) eingesetzt, ausser wenn nur ein solches Mittel zugelassen ist oder ein Antibiogramm es als einzig wirksames ausweist."@de ;
     prov:wasDerivedFrom passage:520abd78-690f-54f0-844c-1cc72de2e011 ,
         passage:aacc5884-69c2-5616-a613-18bfdb353703 ,
         passage:a316e6aa-1189-5029-9f36-6265621d19f6 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:9a3d4db1-3541-5aba-b5cd-884ad0fdc46b a eCH-0264:Condition ;
     schema:name "Vor jeder Euterbehandlung wird eine Milchprobe genommen und analysiert oder fachgerecht aufbewahrt."@de ;
     prov:wasDerivedFrom passage:ab1495e4-dd5b-5c8c-b246-157c3fe4d92e ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        animalgroup:Goats ,
+        animalgroup:Sheep .
 
 condition:b09dd627-c14c-591d-9de9-df3fb51a227d a eCH-0264:Condition ;
     schema:name "Antibiotische Trockensteller werden nur eingesetzt, wenn eine bakteriologische Analyse die Notwendigkeit aufzeigt, und der Wirkstoff ist anhand eines Antibiogramms ausgewählt."@de ;
     prov:wasDerivedFrom passage:ab1495e4-dd5b-5c8c-b246-157c3fe4d92e ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        animalgroup:Goats ,
+        animalgroup:Sheep .
 
 condition:9e9b436a-1077-5204-8c4b-1acae05b45db a eCH-0264:Condition ;
     schema:name "Es werden keine PMSG-haltigen Hormonpräparate, kein Improvac bei Schweinen, Kleinwiederkäuern und Pferden und keine Boli zur Langzeitentwurmung eingesetzt."@de ;
     schema:description "Boli sind auf Alpen und Gemeinschaftsweiden erlaubt, wo sie vorgeschrieben sind."@de ;
     prov:wasDerivedFrom passage:d61bacc1-30f4-57f2-895a-e5a00318d562 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:e432f6cb-d414-53e5-9517-805f3f82afd9 a eCH-0264:Condition ;
     schema:name "Chemisch-synthetische Wurmkuren und Impfungen werden nur auf tierärztliche Verordnung angewendet."@de ;
     prov:wasDerivedFrom passage:e5f118f4-e2fa-55b2-bd79-a762e9e54e08 ,
         passage:496f24ec-1d3e-555d-a565-32840f0b62ac ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:fe716cfe-c5a6-5c4a-8b7b-30eef684b909 a eCH-0264:Condition ;
     schema:name "Tierarzneimittel mit dem Wirkstoff Fluralaner gegen Vogelmilben werden nur auf tierärztliche Verordnung und mit Ausnahmebewilligung der MKA eingesetzt."@de ;
     prov:wasDerivedFrom passage:496f24ec-1d3e-555d-a565-32840f0b62ac ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:56d9451e-1344-5edd-95d1-c54871625971 a eCH-0264:Condition ;
     schema:name "Für Melkgerätschaften werden keine QAV-haltigen (quartäre Ammoniumverbindungen) Reinigungs- und Desinfektionsmittel eingesetzt; für Mittel ausserhalb der Betriebsmittelliste liegt eine Bestätigung des Lieferanten über QAV-Freiheit vor."@de ;
     prov:wasDerivedFrom passage:3879e5f4-cb92-5b2a-8991-f97e8f491ffa ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:MilkProduction .
 
 condition:fbd55eac-0297-541d-be37-3a7cfeb0545f a eCH-0264:Condition ;
     schema:name "Hobby- und Selbstversorgungstiere werden in Fütterung und Haltung vollumfänglich nach den Bio Suisse Richtlinien gehalten, und die Journale sind im Rahmen der gesetzlichen Vorgaben geführt."@de ;
     prov:wasDerivedFrom passage:d4e50db0-3975-5aa3-a137-b3ea5f449f0e ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:8fae0108-e6a2-58f1-9584-9711e036c607 a eCH-0264:Condition ;
     schema:name "Die Nutztiere stammen aus Knospe-Betrieben, ausgenommen nicht zur Nahrungsmittelproduktion eingesetzte Equiden, männliche Zuchttiere, Hobbytiere und bewilligte Zukäufe."@de ;
     prov:wasDerivedFrom passage:37da0c13-a321-5481-8c64-a44e6eb1fa1a ,
         passage:513d62d9-f94f-5621-a631-916323f0580a ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:b2436b7b-6d45-5807-b98a-a224889123fe a eCH-0264:Condition ;
     schema:name "Legehennen, Mastgeflügel und Schweine werden nur aus anerkannten Bio Suisse Betrieben zugeführt."@de ;
     prov:wasDerivedFrom passage:7af036fd-bca6-5426-940a-33e842db0005 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Pigs ,
+        animalgroup:Poultry .
 
 condition:307bd41e-ec05-5e45-b5ad-9e9263c77ff6 a eCH-0264:Condition ;
     schema:name "Nicht biologische Küken und Bruteier werden nur mit vorgängiger Ausnahmebewilligung der MKA zugekauft, und die Küken sind spätestens am dritten Lebenstag eingestallt."@de ;
     prov:wasDerivedFrom passage:918b5408-3c15-5ebe-ba6c-970c0a899e79 ,
         passage:7cf4c80e-7b8a-574f-adf0-5fc6f835ee4c ,
         passage:39c51baa-a272-5787-a504-6ed0318e9a0e ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:15a6cac7-3856-5236-a71b-d34122929649 a eCH-0264:Condition ;
     schema:name "Von Bio-Betrieben ohne Knospe-Anerkennung zugekaufte Tiere werden vor der Vermarktung mit der Knospe mindestens drei Monate nach den Bio Suisse Richtlinien gehalten."@de ;
     prov:wasDerivedFrom passage:7af036fd-bca6-5426-940a-33e842db0005 ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Animals .
 
 condition:ba24c7c6-d472-5c22-94e3-9d31c26afd5b a eCH-0264:Condition ;
     schema:name "Es werden keine direkt aus Embryotransfer stammenden oder geklonten Stiere und kein Sperma solcher Stiere eingesetzt."@de ;
     schema:description "Ausgenommen sind nicht biologische Aufzuchttiere im Aufzuchtvertrag, die auf den Ursprungsbetrieb zurückkehren."@de ;
     prov:wasDerivedFrom passage:a2e0f6b2-13b9-5f81-ac70-e79eb1ba608d ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Cattle .
 
 condition:e67d1ad6-7b56-5a01-9695-85d50ed7c988 a eCH-0264:Condition ;
     schema:name "Bei Geflügel wird keine Geschlechtserkennung im Ei als Selektionsmethode angewendet."@de ;
     prov:wasDerivedFrom passage:5ae86138-ce2a-5f46-9efe-21b5ede850f4 ,
         passage:a2e0f6b2-13b9-5f81-ac70-e79eb1ba608d ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns animalgroup:Poultry .
 
 condition:14635bc1-7092-5ac5-90b5-7bccaa356c08 a eCH-0264:Condition ;
     schema:name "Die Selbstdeklaration soziale Anforderungen ist ausgefüllt und unterschrieben."@de ;
@@ -1678,7 +2068,8 @@ condition:14635bc1-7092-5ac5-90b5-7bccaa356c08 a eCH-0264:Condition ;
 condition:f2807a0c-d1b9-52a2-b307-90f94e69fd6c a eCH-0264:Condition ;
     schema:name "Für alle Mitarbeitenden liegt ein schriftlicher Arbeitsvertrag vor."@de ;
     prov:wasDerivedFrom passage:9cf145c9-441a-5fad-a8d2-89acfc3dfbaa ;
-    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c .
+    eCH-0264:appliesTo program:f1783a68-2550-50e9-bca0-42bc709d850c ;
+    eCH-0264:concerns activity:Employment .
 
 condition:153bc177-4c68-522d-bc3e-fb23157f7015 a eCH-0264:Condition ;
     schema:name "Der Betrieb ist Mitglied einer Branchenorganisation zur Arbeitssicherheit gemäss EKAS."@de ;

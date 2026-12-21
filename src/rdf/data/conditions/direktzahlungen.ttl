@@ -17,6 +17,11 @@
 @prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
 @prefix prov:            <http://www.w3.org/ns/prov#> .
 @prefix schema:          <http://schema.org/> .
+@prefix farmtype:        <https://agriculture.ld.admin.ch/eCH-0264/1/farmtype/> .
+@prefix animalgroup:     <https://agriculture.ld.admin.ch/eCH-0264/1/animalgroup/> .
+@prefix animalcategory:  <https://agriculture.ld.admin.ch/eCH-0264/1/animalcategory/> .
+@prefix cultivationtype: <https://agriculture.ld.admin.ch/crops/cultivationtype/> .
+@prefix activity:        <https://agriculture.ld.admin.ch/eCH-0264/1/activity/> .
 
 condition:84c90f8f-a0c5-52bd-8151-ddf579c3742c a eCH-0264:Condition ;
     schema:name "Auf Ganzjahresbetrieben ist das Gesuch zwischen dem 15. Januar und dem 15. März bei der vom Kanton bezeichneten Behörde eingereicht."@de ;
@@ -35,7 +40,9 @@ condition:84c90f8f-a0c5-52bd-8151-ddf579c3742c a eCH-0264:Condition ;
         passage:ef478b2f-43e8-5e0d-91d2-e7132d80f105 ;
     eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ,
         program:64f06f42-ed80-53ab-af18-dccbba0fa686 ,
-        program:4ef49282-3864-5274-a33a-948e72002a3b .
+        program:4ef49282-3864-5274-a33a-948e72002a3b ;
+    eCH-0264:concerns farmtype:01 ,
+        farmtype:06 .
 
 condition:00f1d8e2-15c8-5462-93a0-5cc8e7b2d8ba a eCH-0264:Condition ;
     schema:name "Auf Sömmerungs- und Gemeinschaftsweidebetrieben ist das Gesuch für die Beiträge im Sömmerungsgebiet zwischen dem 1. August und dem 30. September bei der vom Kanton bezeichneten Behörde eingereicht."@de ;
@@ -43,7 +50,9 @@ condition:00f1d8e2-15c8-5462-93a0-5cc8e7b2d8ba a eCH-0264:Condition ;
         passage:b586275c-a690-5cf6-b5ff-8f94dd785fa5 ,
         passage:1b003003-87e4-53ff-b464-447f415babcf ,
         passage:1e8aa1de-fb3f-5121-b5e5-49a2b1d52cee ;
-    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a .
+    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ;
+    eCH-0264:concerns farmtype:04 ,
+        farmtype:05 .
 
 condition:a397112b-4c77-5b16-8ee9-c050bc73ad01 a eCH-0264:Condition ;
     schema:name "Das Gesuch und die Erhebungsformulare sind vollständig ausgefüllt und die Angaben darin sind korrekt."@de ;
@@ -119,7 +128,9 @@ condition:bb1c0b15-c073-5465-81df-4e4dc7c64234 a eCH-0264:Condition ;
         passage:62f485b4-be39-54dc-be0f-7c9167ab10d2 ;
     eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ,
         program:64f06f42-ed80-53ab-af18-dccbba0fa686 ,
-        program:4ef49282-3864-5274-a33a-948e72002a3b .
+        program:4ef49282-3864-5274-a33a-948e72002a3b ;
+    eCH-0264:concerns farmtype:01 ,
+        farmtype:06 .
 
 condition:915c624e-3f18-5865-84ad-b3afec2d6006 a eCH-0264:Condition ;
     schema:name "Auf Ganzjahresbetrieben werden mindestens 50 Prozent der für die Bewirtschaftung des Betriebs erforderlichen Arbeiten mit betriebseigenen Arbeitskräften ausgeführt."@de ;
@@ -132,7 +143,9 @@ condition:915c624e-3f18-5865-84ad-b3afec2d6006 a eCH-0264:Condition ;
         passage:62f485b4-be39-54dc-be0f-7c9167ab10d2 ;
     eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ,
         program:64f06f42-ed80-53ab-af18-dccbba0fa686 ,
-        program:4ef49282-3864-5274-a33a-948e72002a3b .
+        program:4ef49282-3864-5274-a33a-948e72002a3b ;
+    eCH-0264:concerns farmtype:01 ,
+        farmtype:06 .
 
 condition:4ce37391-2b61-547c-bde5-b85ecf7eea13 a eCH-0264:Condition ;
     schema:name "Die angemeldeten Flächen werden vom Betrieb auf eigene Rechnung und Gefahr bewirtschaftet und sind keinem anderen Bewirtschafter zur Verfügung gestellt."@de ;
@@ -250,7 +263,8 @@ condition:b1ca90c3-7a96-551f-8c46-6929b10003ea a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:4d36d52d-3af4-5584-ab87-ca53959587b8 ,
         passage:b49d6fe4-3af3-516e-b688-885edee651a3 ,
         passage:21c493ad-3f52-5fc9-9b52-ad3c9edc170c ;
-    eCH-0264:appliesTo program:10a9d79e-dc30-5d84-87a1-3f8ade6b24af .
+    eCH-0264:appliesTo program:10a9d79e-dc30-5d84-87a1-3f8ade6b24af ;
+    eCH-0264:concerns cultivationtype:20 .
 
 condition:62278881-f83e-5131-84d0-2adc0b469176 a eCH-0264:Condition ;
     schema:name "Gepflegte Selven von Edelkastanien werden sachgerecht bewirtschaftet: Die Fläche wird genügend geschnitten und aufgelichtet, Kastanienigel und Laub sind auf mindestens 50 Prozent der Fläche entfernt, Totholz und Wurzelschösslinge sind entfernt."@de ;
@@ -258,7 +272,8 @@ condition:62278881-f83e-5131-84d0-2adc0b469176 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:f4e52f78-fa0a-5975-af19-86c08629b640 ,
         passage:d3515509-54e1-523f-8a6d-8e77c7bbfe42 ,
         passage:4ab026c7-7f59-5eaa-98df-f832e81e2040 ;
-    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a .
+    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ;
+    eCH-0264:concerns cultivationtype:720 .
 
 condition:a50542a9-d273-595e-b747-0ea8cd137ee6 a eCH-0264:Condition ;
     schema:name "Die angemeldeten Flächen werden bewirtschaftet und sind nicht vergandet oder verbuscht."@de ;
@@ -286,7 +301,13 @@ condition:bb2095ca-93fb-5830-958b-fbd79752bece a eCH-0264:Condition ;
         passage:959e634a-d8d7-57dc-94bb-0642dba358ee ,
         passage:1183c664-48bb-58ea-8e65-66b41ebb11fc ,
         passage:956e0391-a84c-5ec0-877c-b3bbdc819dd8 ;
-    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a .
+    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ;
+    eCH-0264:concerns animalgroup:Camelids ,
+        animalgroup:FarmedGame ,
+        animalgroup:OtherAnimals ,
+        animalgroup:Pigs ,
+        animalgroup:Poultry ,
+        animalgroup:Rabbits .
 
 condition:fbc37aa0-15c8-5504-a372-17ffad3586a7 a eCH-0264:Condition ;
     schema:name "Der in der Tierverkehrsdatenbank (TVD) für den Betrieb erfasste Bestand an Tieren der Rindergattung, Wasserbüffeln, Bisons sowie Tieren der Pferde-, Schaf- und Ziegengattung stimmt mit dem auf dem Betrieb gehaltenen Bestand überein."@de ;
@@ -294,7 +315,12 @@ condition:fbc37aa0-15c8-5504-a372-17ffad3586a7 a eCH-0264:Condition ;
         passage:ec47855c-b64c-55fc-8f1b-eb6c1738082e ,
         passage:956e0391-a84c-5ec0-877c-b3bbdc819dd8 ,
         passage:6463f520-1d7d-540e-911c-a2c4226da8ec ;
-    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a .
+    eCH-0264:appliesTo program:676c957e-d871-5f90-a85e-3eedda01910a ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        animalgroup:Equids ,
+        animalgroup:FarmedGame ,
+        animalgroup:Goats ,
+        animalgroup:Sheep .
 
 condition:33bdda05-8dce-5620-ab15-b9ffb3f3a8a7 a eCH-0264:Condition ;
     schema:name "Die Zugangsmeldung in der TVD oder die Selbstdeklaration von Tieren, die zur Sömmerung verstellt werden, erfolgt gemäss der Absicht des abgebenden Betriebs."@de ;
@@ -447,19 +473,26 @@ condition:b47452c6-c955-58fe-af80-937f7f655deb a eCH-0264:Condition ;
     schema:name "Für Milchkühe, Milchziegen und Milchschafe werden zusätzlich höchstens 100 kg Dürrfutter pro NST und Sömmerungsperiode zugeführt."@de ;
     prov:wasDerivedFrom passage:58500f1a-cc13-53ed-89ef-2eb15dbb5523 ,
         passage:33f23d6f-e53d-52c7-b21b-011c5393fd92 ;
-    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 ;
+    eCH-0264:concerns animalcategory:1110 ,
+        animalcategory:1351 ,
+        animalcategory:1461 .
 
 condition:f51c816f-d2e2-5a9f-b470-5691431179c9 a eCH-0264:Condition ;
     schema:name "Für Milchkühe, Milchziegen und Milchschafe werden zusätzlich höchstens insgesamt 100 kg Kraftfutter (ohne Mineralsalze), Trockengras oder Trockenmais pro NST und Sömmerungsperiode zugeführt."@de ;
     prov:wasDerivedFrom passage:58500f1a-cc13-53ed-89ef-2eb15dbb5523 ,
         passage:33f23d6f-e53d-52c7-b21b-011c5393fd92 ;
-    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 ;
+    eCH-0264:concerns animalcategory:1110 ,
+        animalcategory:1351 ,
+        animalcategory:1461 .
 
 condition:388681cf-d9b1-5a48-9ee1-971300320b85 a eCH-0264:Condition ;
     schema:name "Schweinen wird Kraftfutter nur als Ergänzung zu den alpeigenen Milchnebenprodukten verfüttert."@de ;
     prov:wasDerivedFrom passage:afcefff1-460f-5f38-967c-54f4a2d64699 ,
         passage:33f23d6f-e53d-52c7-b21b-011c5393fd92 ;
-    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 ;
+    eCH-0264:concerns animalgroup:Pigs .
 
 condition:8e6e0320-a250-5017-bf97-d6bbfd9a1b01 a eCH-0264:Condition ;
     schema:name "Für jede Zufuhr von Futter (Dürrfutter, Silage, Kraftfutter) sind Zeitpunkt, Art, Menge und Herkunft des Futters in einem Journal festgehalten."@de ;
@@ -477,7 +510,8 @@ condition:022d5b7f-d78c-593d-9682-5005e1f16bbe a eCH-0264:Condition ;
     schema:name "Herbizide werden nur zur Einzelstockbehandlung eingesetzt, ausser bei Flächenbehandlungen mit Bewilligung der zuständigen kantonalen Fachstelle im Rahmen eines Sanierungsplans."@de ;
     prov:wasDerivedFrom passage:585c546c-d42f-5b50-9718-bc297dbb753b ,
         passage:33f23d6f-e53d-52c7-b21b-011c5393fd92 ;
-    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 .
+    eCH-0264:appliesTo program:c9073425-0c0e-54b0-9979-20798d3cefa0 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:00604ae3-4de0-5732-816e-86153cef27b5 a eCH-0264:Condition ;
     schema:name "Die weitergehenden Anforderungen und Vorgaben eines allfälligen Bewirtschaftungsplans sind eingehalten."@de ;
@@ -757,7 +791,8 @@ condition:b37c3aaa-f6f0-56e4-9520-0fa645175d6c a eCH-0264:Condition ;
         passage:3db992d7-7c14-52d5-8813-e2c488813d2c ,
         passage:79d947c3-0ce5-50ab-b39a-182e0573991e ,
         passage:5628c96e-8058-5570-a9d8-d2c76935ab8e ;
-    eCH-0264:appliesTo program:e850fc52-a3c2-5460-a568-9bf18225ad83 .
+    eCH-0264:appliesTo program:e850fc52-a3c2-5460-a568-9bf18225ad83 ;
+    eCH-0264:concerns cultivationtype:910 .
 
 condition:d361675f-4464-5c92-ac54-52435ae77a7f a eCH-0264:Condition ;
     schema:name "Bei einjährigem Freilandgemüse, einjährigen Beerenkulturen sowie einjährigen Gewürz- und Medizinalpflanzen werden auf der Fläche während eines Jahres keine Herbizide eingesetzt, ausser zur Einzelstockbehandlung oder zur Bandbehandlung ab der Saat auf höchstens 50 Prozent der Fläche."@de ;
@@ -769,7 +804,10 @@ condition:d361675f-4464-5c92-ac54-52435ae77a7f a eCH-0264:Condition ;
         passage:5a9543d6-9031-5d17-b8c8-3793426f80fa ,
         passage:c474e2d2-753c-5c7e-8e10-3f7f66886997 ;
     eCH-0264:appliesTo program:e850fc52-a3c2-5460-a568-9bf18225ad83 ,
-        program:8c001867-c6c9-5066-b9b9-5555395f28b4 .
+        program:8c001867-c6c9-5066-b9b9-5555395f28b4 ;
+    eCH-0264:concerns cultivationtype:24 ,
+        cultivationtype:551 ,
+        cultivationtype:553 .
 
 condition:0f80f0e9-508c-57ae-b5f2-08c14b97388c a eCH-0264:Condition ;
     schema:name "In Dauerkulturen werden keine Herbizide eingesetzt, ausser bei gezielter Behandlung mit Blattherbiziden direkt um den Stock beziehungsweise den Stamm."@de ;
@@ -845,7 +883,8 @@ condition:b2933bea-93c7-5633-bb0b-2c384a9a4ff0 a eCH-0264:Condition ;
 condition:8b967764-3098-5c38-98a8-6ed07840d562 a eCH-0264:Condition ;
     schema:name "Beim Einsatz von Glyphosat werden höchstens 1,5 kg Wirkstoff pro Hektare ausgebracht."@de ;
     prov:wasDerivedFrom passage:ce89c6c8-d92e-5a11-986d-2358cdab9014 ;
-    eCH-0264:appliesTo program:4a5b82f2-1178-5ed5-bacb-bc914078b3f0 .
+    eCH-0264:appliesTo program:4a5b82f2-1178-5ed5-bacb-bc914078b3f0 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:212f4087-fce2-5687-b9bb-c4a6f5198866 a eCH-0264:Condition ;
     schema:name "Die Flächen mit schonender Bodenbearbeitung umfassen mindestens 60 Prozent der offenen Ackerfläche des Betriebs ohne Buntbrachen, Rotationsbrachen und Säume auf Ackerfläche."@de ;
@@ -894,13 +933,15 @@ condition:f4b51e02-7a8a-5fb7-bc25-b3b40b715115 a eCH-0264:Condition ;
     schema:name "In der Schweinemast werden während der Mastdauer mindestens zwei Futterrationen mit unterschiedlichem Gehalt an Rohprotein in g/MJ VES eingesetzt."@de ;
     prov:wasDerivedFrom passage:41521c57-133e-547f-a044-aa21b4362000 ,
         passage:0149ff02-fe30-5c93-b6ec-54592042b474 ;
-    eCH-0264:appliesTo program:4cff822d-a660-5601-b7a4-fb879d685a06 .
+    eCH-0264:appliesTo program:4cff822d-a660-5601-b7a4-fb879d685a06 ;
+    eCH-0264:concerns animalcategory:1639 .
 
 condition:8b536671-0ac0-5807-95c5-11c28a7b5c7f a eCH-0264:Condition ;
     schema:name "In der Schweinemast macht die in der Endmastphase eingesetzte Futterration mindestens 30 Prozent der während der Mastdauer eingesetzten Futtermittel aus, bezogen auf die Trockensubstanz."@de ;
     prov:wasDerivedFrom passage:41521c57-133e-547f-a044-aa21b4362000 ,
         passage:0149ff02-fe30-5c93-b6ec-54592042b474 ;
-    eCH-0264:appliesTo program:4cff822d-a660-5601-b7a4-fb879d685a06 .
+    eCH-0264:appliesTo program:4cff822d-a660-5601-b7a4-fb879d685a06 ;
+    eCH-0264:concerns animalcategory:1639 .
 
 condition:f1ea84e8-e210-58d2-a788-5da033060078 a eCH-0264:Condition ;
     schema:name "Die Aufzeichnungen zur Fütterung sind nach den Weisungen zur Berücksichtigung von nährstoffreduziertem Futter in der Suisse-Bilanz (lineare Korrektur nach Futtergehalten oder Import/Export-Bilanz) korrekt und vollständig geführt."@de ;

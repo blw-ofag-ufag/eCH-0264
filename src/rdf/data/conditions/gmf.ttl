@@ -19,6 +19,7 @@
 @prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
 @prefix prov:            <http://www.w3.org/ns/prov#> .
 @prefix schema:          <http://schema.org/> .
+@prefix region:          <https://agriculture.ld.admin.ch/eCH-0264/1/region/> .
 
 # ------------------------------------------------------------------------------
 # Composition of the annual ration
@@ -39,7 +40,8 @@ condition:63108db4-b11d-5e2c-8f43-f0c0e550e2c0 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:ea88a68d-76e4-5f28-8a7e-71c9f91e4755 ,
         passage:044d8c0f-a738-5574-8bde-394bc546619f ,
         passage:b0272a7c-c172-5d64-b346-2b36b497ad0a ;
-    eCH-0264:appliesTo program:2d53c282-a809-5af4-82db-f989aada3014 .
+    eCH-0264:appliesTo program:2d53c282-a809-5af4-82db-f989aada3014 ;
+    eCH-0264:concerns region:01 .
 
 condition:5f312c27-ca35-508e-8524-a65213066d4d a eCH-0264:Condition ;
     schema:name "Im Berggebiet besteht die Jahresration aller raufutterverzehrenden Nutztiere des Betriebs zu mindestens 85 Prozent der TS aus frischem, siliertem oder getrocknetem Wiesen- und Weidefutter."@de ;
@@ -47,7 +49,8 @@ condition:5f312c27-ca35-508e-8524-a65213066d4d a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:ea88a68d-76e4-5f28-8a7e-71c9f91e4755 ,
         passage:ba6032ef-94c0-5a66-8047-93ff85892885 ,
         passage:b0272a7c-c172-5d64-b346-2b36b497ad0a ;
-    eCH-0264:appliesTo program:2d53c282-a809-5af4-82db-f989aada3014 .
+    eCH-0264:appliesTo program:2d53c282-a809-5af4-82db-f989aada3014 ;
+    eCH-0264:concerns region:02 .
 
 condition:066e4786-9870-519c-8507-6477feafa9b8 a eCH-0264:Condition ;
     schema:name "Grundfutter aus Zwischenkulturen ist in der Ration mit höchstens 25 Dezitonnen TS pro Hektare und Nutzung als Wiesenfutter angerechnet."@de ;

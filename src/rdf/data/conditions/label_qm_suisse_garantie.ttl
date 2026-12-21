@@ -18,6 +18,8 @@
 @prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
 @prefix prov:            <http://www.w3.org/ns/prov#> .
 @prefix schema:          <http://schema.org/> .
+@prefix cultivationtype: <https://agriculture.ld.admin.ch/crops/cultivationtype/> .
+@prefix housing:         <https://agriculture.ld.admin.ch/eCH-0264/1/housing/> .
 
 condition:658c7f5e-fee6-5440-b5c7-6c73aa13b2fb a eCH-0264:Condition ;
     schema:name "Als QM-Tiere gelieferte Tiere wurden vor der Schlachtung während der Mindesthaltedauer ununterbrochen auf einem QM-Schweizer Fleisch anerkannten Betrieb gehalten: Bankvieh, Kühe, Schlachtmoren und Eber 5 Monate; Kälber, Mastschweine, Gitzi und Mastkaninchen die gesamte Mastdauer; Mastlämmer, Jährlinge, Mutterschafe, Widder, Jungziegen, Ziegen und Böcke 3 Monate; Zuchtkaninchen 2 Monate."@de ;
@@ -193,7 +195,8 @@ condition:6f43e558-0587-530c-9eed-8bfd0aba8a04 a eCH-0264:Condition ;
 condition:09cd11e2-5860-511b-bf61-273c7c8cefd4 a eCH-0264:Condition ;
     schema:name "Bei Gruppen- und Buchtenhaltung, ausgenommen Rinder in Laufställen mit Liegeboxen, liegt ein aktueller Stallplan oder eine Skizze mit Stallgrundriss, Buchtenmassen, Fressplatzverhältnissen und Fensterflächen vor."@de ;
     prov:wasDerivedFrom passage:f222be1f-d14d-520a-9a1b-f71a1e064c72 ;
-    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf .
+    eCH-0264:appliesTo program:108fcf0d-609e-595a-89bb-517ca007dfaf ;
+    eCH-0264:concerns housing:LooseHousing .
 
 condition:5baeee8d-9c53-51d0-92f4-cbd82a0140ca a eCH-0264:Condition ;
     schema:name "Ferkel stammen von QM-Schweizer Fleisch anerkannten Zuchtbetrieben."@de ;
@@ -357,7 +360,8 @@ condition:65fc6be3-37aa-5ade-9bac-9353b56328a4 a eCH-0264:Condition ;
 condition:03c36f20-50d8-5921-b345-7ec88d945573 a eCH-0264:Condition ;
     schema:name "Die angebauten Kartoffelsorten sind auf der Schweizer Sortenliste für Kartoffeln (swisspatat) aufgeführt oder befinden sich im Aufnahmeverfahren (Praxisversuche)."@de ;
     prov:wasDerivedFrom passage:f2c19d14-a69a-5117-8b5f-eb8ab40765ac ;
-    eCH-0264:appliesTo program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .
+    eCH-0264:appliesTo program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb ;
+    eCH-0264:concerns cultivationtype:410 .
 
 condition:7729cde2-ea4b-5a99-a158-de7dfbe69f08 a eCH-0264:Condition ;
     schema:name "Bei Verwendung von importiertem Saat- oder Pflanzgut entstehen mindestens 80 Prozent des Zuwachses des Erntegutes (Frischgewicht) in der Schweiz."@de ;
@@ -379,15 +383,22 @@ condition:49402149-3afe-5d0b-8de6-50ad4a5fbbd0 a eCH-0264:Condition ;
 condition:beed370d-df68-5de5-8ad3-cfa7523384b9 a eCH-0264:Condition ;
     schema:name "In Hochstammanlagen werden keine Herbizide eingesetzt, um die Stammbasis freizuhalten, ausser bei Jungbäumen bis und mit dem vierten Standjahr mit Blattherbiziden in einem Radius von 0,5 m um die Stammbasis."@de ;
     prov:wasDerivedFrom passage:1ba2d634-a407-563e-a768-192340fdb6a1 ;
-    eCH-0264:appliesTo program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .
+    eCH-0264:appliesTo program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb ;
+    eCH-0264:concerns cultivationtype:5 ,
+        cultivationtype:921 .
 
 condition:afbdc747-aa34-5b2e-a76b-fe6eea2ab654 a eCH-0264:Condition ;
     schema:name "In Mittel- und Niederstammanlagen für Kern- und Steinobst einschliesslich Tafeltrauben werden mit Herbiziden höchstens 30 Prozent des Reihenabstandes oder höchstens 180 cm offen gehalten, ausser der Baumstreifen ist abgedeckt (z. B. mit Rinde oder Plastikfolie)."@de ;
     schema:description "Der Agricheck-Kontrollpunkt spricht von Halbstamm- statt Mittelstammanlagen und verlangt zusätzlich, die Richtlinien zur Abschwemmung gemäss AGRIDEA-Merkblatt einzuhalten; diese Anforderung steht nicht in der Checkliste."@de ;
     prov:wasDerivedFrom passage:1ba2d634-a407-563e-a768-192340fdb6a1 ;
-    eCH-0264:appliesTo program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .
+    eCH-0264:appliesTo program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb ;
+    eCH-0264:concerns cultivationtype:5 ,
+        cultivationtype:1138 ,
+        cultivationtype:1140 .
 
 condition:8b2b6c07-9223-5355-8682-35be050fd2be a eCH-0264:Condition ;
     schema:name "In extensiven Obstanlagen werden Herbizide höchstens auf einer Fläche mit 0,5 m Radius um die Stammbasis eingesetzt."@de ;
     prov:wasDerivedFrom passage:1ba2d634-a407-563e-a768-192340fdb6a1 ;
-    eCH-0264:appliesTo program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb .
+    eCH-0264:appliesTo program:e3ceae50-1b82-5eb8-aeda-19a0b4d8b6cb ;
+    eCH-0264:concerns cultivationtype:5 ,
+        cultivationtype:921 .

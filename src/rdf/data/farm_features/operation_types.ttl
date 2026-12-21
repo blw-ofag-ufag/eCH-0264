@@ -1,0 +1,49 @@
+# ==============================================================================
+# WEITERE BETRIEBSART
+# ==============================================================================
+#
+# Operations that conditions address but that have no AGIS farm type. Own list.
+# See README.md for sources and organisation.
+
+@prefix codelist:        <https://agriculture.ld.admin.ch/eCH-0264/1/codelist/> .
+@prefix operationtype:   <https://agriculture.ld.admin.ch/eCH-0264/1/operationtype/> .
+@prefix schema:          <http://schema.org/> .
+
+codelist:OperationType a schema:CategoryCodeSet ;
+    schema:name "Weitere Betriebsart"@de ;
+    schema:description "Arten von Betrieben, an die sich Anforderungen richten, für die AGIS aber keine Betriebsform kennt. Sie ergänzen die Liste der Betriebsformen."@de ;
+    schema:hasCategoryCode operationtype:VeterinaryPractice,
+        operationtype:SpecialistShop,
+        operationtype:AnimalByproductPlant,
+        operationtype:CommercialAnimalKeeping,
+        operationtype:InseminationStation .
+
+operationtype:VeterinaryPractice a schema:CategoryCode ;
+    schema:inCodeSet codelist:OperationType ;
+    schema:codeValue "VeterinaryPractice" ;
+    schema:name "Tierarztpraxis"@de ;
+    schema:description "Tierärztliche Praxis mit tierärztlicher Privatapotheke, die Tierarzneimittel lagert, verschreibt und abgibt."@de .
+
+operationtype:SpecialistShop a schema:CategoryCode ;
+    schema:inCodeSet codelist:OperationType ;
+    schema:codeValue "SpecialistShop" ;
+    schema:name "Zoo- und Imkerfachgeschäft"@de ;
+    schema:description "Fachgeschäft, das mit Bewilligung bestimmte Tierarzneimittel lagert und abgibt."@de .
+
+operationtype:AnimalByproductPlant a schema:CategoryCode ;
+    schema:inCodeSet codelist:OperationType ;
+    schema:codeValue "AnimalByproductPlant" ;
+    schema:name "Anlage für tierische Nebenprodukte"@de ;
+    schema:description "Sammelstelle oder Anlage, die tierische Nebenprodukte sammelt, verarbeitet oder entsorgt, einschliesslich der Hersteller von Heimtierfutter."@de .
+
+operationtype:CommercialAnimalKeeping a schema:CategoryCode ;
+    schema:inCodeSet codelist:OperationType ;
+    schema:codeValue "CommercialAnimalKeeping" ;
+    schema:name "Gewerbsmässige Wildtierhaltung und Tierbetreuung"@de ;
+    schema:description "Bewilligungspflichtige Haltung oder Betreuung von Tieren ausserhalb der Landwirtschaft, zum Beispiel Zoo, Tierheim, Tierbetreuungsdienst oder Versuchstierhaltung."@de .
+
+operationtype:InseminationStation a schema:CategoryCode ;
+    schema:inCodeSet codelist:OperationType ;
+    schema:codeValue "InseminationStation" ;
+    schema:name "Besamungsstation"@de ;
+    schema:description "Betrieb, der Samen von Tieren gewinnt, aufbereitet oder lagert."@de .

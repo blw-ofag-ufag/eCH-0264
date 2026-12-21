@@ -16,6 +16,8 @@
 @prefix eCH-0264:        <https://agriculture.ld.admin.ch/eCH-0264/1/> .
 @prefix prov:            <http://www.w3.org/ns/prov#> .
 @prefix schema:          <http://schema.org/> .
+@prefix cultivationtype: <https://agriculture.ld.admin.ch/crops/cultivationtype/> .
+@prefix activity:        <https://agriculture.ld.admin.ch/eCH-0264/1/activity/> .
 
 condition:4f94ff53-d68d-551c-938e-ee5f8dae2602 a eCH-0264:Condition ;
     schema:name "Mindestens einmal pro Kalenderjahr ist eine vollständige Selbstkontrolle anhand der SwissGAP-Checkliste für alle angemeldeten Kulturen und Standorte durchgeführt."@de ;
@@ -106,7 +108,8 @@ condition:7ba4f651-69a4-5ea9-a49f-c9ec49decc50 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:90ba17f3-79e8-5412-8af7-20c29545bddd ,
         passage:96cc8e92-3112-5951-9452-40234b8a37de ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:d100c5ce-bdd3-5be2-a90a-418bba1dbfb7 a eCH-0264:Condition ;
     schema:name "Alle Arbeitskräfte einschliesslich Betriebsleitung sind in den Hygieneanweisungen des Betriebs geschult."@de ;
@@ -167,7 +170,8 @@ condition:74e6fd65-074b-5f6b-8332-f8ceaafbfecd a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:eac4a65f-8a64-5b0c-b41b-92777f95c43a ,
         passage:54306bd4-c664-51a0-87df-cfc2f104e10a ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:Irrigation .
 
 condition:ab053f9c-b7ed-53e5-9e64-a488a506cad8 a eCH-0264:Condition ;
     schema:name "Für die Bewässerung wird kein unbehandeltes Abwasser verwendet."@de ;
@@ -175,7 +179,8 @@ condition:ab053f9c-b7ed-53e5-9e64-a488a506cad8 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:2904011b-eb45-5951-9856-8f605544ab90 ,
         passage:2bd3d19c-1c08-5cf6-8699-d8dc6b7af0ba ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:Irrigation .
 
 condition:a2a1e955-e8d7-5431-bb2a-b5a66a243339 a eCH-0264:Condition ;
     schema:name "Vor der Ausbringung organischer Dünger, die nicht von zertifizierten Herstellern stammen, ist eine Gefahrenanalyse durchgeführt, die Art und Herkunft des Düngers, Herstellungsmethode, Unkrautsamen, Schwermetallgehalte sowie Zeitpunkt und Art der Ausbringung berücksichtigt."@de ;
@@ -183,7 +188,8 @@ condition:a2a1e955-e8d7-5431-bb2a-b5a66a243339 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:3697a819-21d6-528c-9967-7ac6c452f34c ,
         passage:e37422c8-cc9b-57d5-9709-68d8ae6d2a06 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:ManureHandling .
 
 condition:f94d1280-33f8-597f-82c3-28e2ca4df342 a eCH-0264:Condition ;
     schema:name "Eine schriftliche Risikoanalyse zu Arbeitssicherheit und Gesundheitsschutz liegt vor und ist bei Änderungen, die Sicherheit und Gesundheit der Arbeitskräfte betreffen, überprüft."@de ;
@@ -452,7 +458,8 @@ condition:7fcf7dc8-5b0c-536e-85f5-47717413e752 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:3c8ca4fb-8c7f-5bcf-9955-d28033ae23c6 ,
         passage:92093c5c-7451-5414-bca2-815bab95953e ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:ManureHandling .
 
 condition:c38b95e7-501e-515b-b4bb-724bf0b45e8a a eCH-0264:Condition ;
     schema:name "Soweit erforderlich, liegen Bewilligungen für die Wasserentnahme, die betriebliche Wassernutzung und Wasserspeicherbecken vor."@de ;
@@ -497,7 +504,8 @@ condition:fb66c237-c748-5a40-ba24-3dd321255d5b a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:fec7e4bf-f748-5d02-8a22-c06e1c28eb79 ,
         passage:9814b0e7-2a7b-5be0-8f22-945dabfe91c8 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:Irrigation .
 
 condition:567316ed-8807-50e7-9914-a058185becdc a eCH-0264:Condition ;
     schema:name "Der Wasserverbrauch für Bewässerung und Bewässerungsdüngung ist gemessen oder geschätzt aufgezeichnet."@de ;
@@ -505,7 +513,8 @@ condition:567316ed-8807-50e7-9914-a058185becdc a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:536dee98-526a-5849-929d-e81b1b372d7e ,
         passage:dd086bb6-47db-5b93-9231-8e35a4d099d0 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:Irrigation .
 
 condition:8e551c78-9210-5dca-8eff-bcef19ca06f4 a eCH-0264:Condition ;
     schema:name "Der gesamte Wasserverbrauch des Betriebs einschliesslich des nicht für die Bewässerung verwendeten Wassers ist gemessen oder geschätzt aufgezeichnet."@de ;
@@ -557,7 +566,8 @@ condition:7e70ae9f-0076-5b96-983d-c307c9ff7595 a eCH-0264:Condition ;
     schema:description "Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
     prov:wasDerivedFrom passage:322b766c-fe27-502b-9637-e2e776758d6b ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:c916276f-d13c-5121-9621-34af37d54a20 a eCH-0264:Condition ;
     schema:name "Nach Kulturende sind die Kulturprobleme und getroffenen Massnahmen ausgewertet und der Massnahmenplan bei Bedarf angepasst."@de ;
@@ -585,14 +595,16 @@ condition:861bf881-3ac8-51a7-ae43-e06c477fdfa0 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:d7c8bfdc-93d4-5d03-89b5-f9659d1ce061 ,
         passage:12be4f7e-0420-573c-b6e2-f36f05a06b7e ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:a2864967-f711-5433-8be7-50f9a5acad81 a eCH-0264:Condition ;
     schema:name "Rechnungen oder Lieferscheine der verwendeten Pflanzenschutz- und Nacherntebehandlungsmittel sind aufbewahrt."@de ;
     prov:wasDerivedFrom passage:ac49d346-789b-55f4-8d6d-a6efa941b58f ,
         passage:ac560397-f6fe-593b-9a94-166001e467a1 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:4b31b7a2-87d3-59be-ba13-9c53af803761 a eCH-0264:Condition ;
     schema:name "In den Aufzeichnungen zu Pflanzenschutzmittelanwendungen sind für jede Anwendung die behandelte Kultur und Sorte festgehalten, bei Nacherntebehandlungen das behandelte Erzeugnis und die Charge."@de ;
@@ -601,7 +613,8 @@ condition:4b31b7a2-87d3-59be-ba13-9c53af803761 a eCH-0264:Condition ;
         passage:bce854f5-657a-5ce9-8a4e-7a0abd75a0ad ,
         passage:b191b5c2-2662-59e4-953f-4b565453bae5 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:e3483c06-49f9-5086-856e-d89f14e7f1e6 a eCH-0264:Condition ;
     schema:name "In den Aufzeichnungen zu Pflanzenschutzmittelanwendungen ist für jede Anwendung die Parzelle, das Gewächshaus oder der Anwendungsort festgehalten."@de ;
@@ -610,7 +623,8 @@ condition:e3483c06-49f9-5086-856e-d89f14e7f1e6 a eCH-0264:Condition ;
         passage:d057a8be-7e6b-5195-9846-cb7764e5b4cd ,
         passage:ea839d18-d6aa-5fe3-bdf4-a294e22ca3a4 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:fa993927-3056-566e-9447-102873b54988 a eCH-0264:Condition ;
     schema:name "In den Aufzeichnungen zu Pflanzenschutzmittelanwendungen ist für jede Anwendung das Datum (Tag, Monat, Jahr) festgehalten."@de ;
@@ -619,7 +633,8 @@ condition:fa993927-3056-566e-9447-102873b54988 a eCH-0264:Condition ;
         passage:4e72b24e-6d87-53ca-aba1-b2d9e9fd7055 ,
         passage:cddd8d53-f759-5b62-86fa-bbaadde1e97f ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:89bff402-bc5c-5343-8339-3651419535f5 a eCH-0264:Condition ;
     schema:name "In den Aufzeichnungen zu Pflanzenschutzmittelanwendungen sind für jede Anwendung Handelsname und Wirkstoff des Mittels festgehalten."@de ;
@@ -629,7 +644,8 @@ condition:89bff402-bc5c-5343-8339-3651419535f5 a eCH-0264:Condition ;
         passage:84641b1d-827b-50c0-ba02-cd92d23e6525 ,
         passage:7e55b201-0625-5df6-911f-d803118b23f1 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:8dae5b2e-ecb5-5393-8a8b-81c66729fceb a eCH-0264:Condition ;
     schema:name "In den Aufzeichnungen zu Pflanzenschutzmittelanwendungen ist für jede Anwendung der Hauptgrund (Schädling, Krankheit oder Unkraut) festgehalten."@de ;
@@ -639,7 +655,8 @@ condition:8dae5b2e-ecb5-5393-8a8b-81c66729fceb a eCH-0264:Condition ;
         passage:dc4888b2-f820-5900-ae84-69506377a92e ,
         passage:fb93ea69-ac0e-597d-9c3a-519c03650576 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:2e0b2179-4bc1-5327-9612-e88dfb7a7570 a eCH-0264:Condition ;
     schema:name "In den Aufzeichnungen zu Pflanzenschutzmittelanwendungen ist für jede Anwendung die Aufwandmenge oder Konzentration festgehalten."@de ;
@@ -648,7 +665,8 @@ condition:2e0b2179-4bc1-5327-9612-e88dfb7a7570 a eCH-0264:Condition ;
         passage:be76972a-b0d5-57c3-ae28-221570f19cd8 ,
         passage:cf92eee3-7f03-56f2-99bb-7616aadccd51 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:f6bcec2b-ddb7-552d-9df6-5c206b741066 a eCH-0264:Condition ;
     schema:name "In den Aufzeichnungen zu Pflanzenschutzmittelanwendungen ist der Name der anwendenden Person festgehalten."@de ;
@@ -658,7 +676,8 @@ condition:f6bcec2b-ddb7-552d-9df6-5c206b741066 a eCH-0264:Condition ;
         passage:0d217192-c8ea-51f2-9f34-97084f597c18 ,
         passage:e8b9ee6f-f2d5-55a6-8f7c-110054ff992b ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:457828e2-1be9-5987-9cee-c1151a2645ae a eCH-0264:Condition ;
     schema:name "In den Aufzeichnungen zu Pflanzenschutzmittelanwendungen ist für jede Anwendung das Gerät oder die Anwendungstechnik festgehalten."@de ;
@@ -668,7 +687,8 @@ condition:457828e2-1be9-5987-9cee-c1151a2645ae a eCH-0264:Condition ;
         passage:4f92b12c-46a3-517d-a309-4b1fd26f2974 ,
         passage:30a37a21-02d6-5627-a1cd-8ac18a1ac3b1 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:4d7fe430-d0e2-54c4-be39-98fa37b23fb0 a eCH-0264:Condition ;
     schema:name "In den Aufzeichnungen zu Pflanzenschutzmittelanwendungen ist die fachlich verantwortliche Person festgehalten."@de ;
@@ -676,14 +696,16 @@ condition:4d7fe430-d0e2-54c4-be39-98fa37b23fb0 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:ff2d50d9-a81f-5ee9-bb2e-1a7689f62032 ,
         passage:b502496b-11e4-571b-acaf-928f217a571c ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:b02f0291-26a8-51ba-be86-f3cc8e7c56e1 a eCH-0264:Condition ;
     schema:name "Für den Pflanzenschutzmitteleinsatz ist die eingesetzte Wirkstoffmenge in kg je Kultur oder Kulturgruppe, Hektare und Jahr berechnet."@de ;
     schema:description "In SwissGAP Hortikultur eine Empfehlung. Bei kleineren Strukturen kann eine kleinere Bezugsfläche gewählt werden. Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
     prov:wasDerivedFrom passage:71fcc022-885c-576d-b768-f16aa4f2c39e ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:aa8569f8-766d-554c-aea3-244d1088a975 a eCH-0264:Condition ;
     schema:name "Bei Anwendung anderer Substanzen als Pflanzenschutzmittel oder Dünger (z. B. Pflanzenstärkungsmittel, Bodenverbesserer) sind Bezeichnung der Substanz, Kultur, Parzelle und Anwendungsdatum aufgezeichnet."@de ;
@@ -706,28 +728,32 @@ condition:e04059e2-00d7-51e3-85ef-3f6230167cf5 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:7f534c7e-3fd3-5804-8500-7196d49174c9 ,
         passage:a61569f4-d341-5b8e-9158-bea24fe29259 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:0bd99e54-575f-52ac-a86c-62345f57617c a eCH-0264:Condition ;
     schema:name "Pflanzenschutzmittel sind ausser während laufender Arbeiten unter Verschluss gelagert."@de ;
     prov:wasDerivedFrom passage:09564653-07d4-5e5b-9bd8-10fc4adbd6d5 ,
         passage:4ff632c9-b925-5d98-be36-bf6c9632653b ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:259fe50c-683e-5033-a515-1eb4c578887a a eCH-0264:Condition ;
     schema:name "Der Zugang zum Pflanzenschutzmittellager ist auf Personen mit einer Instruktion im Umgang mit Pflanzenschutzmitteln beschränkt."@de ;
     prov:wasDerivedFrom passage:a5376a34-00a8-57e7-949d-d184a87c38ad ,
         passage:4ff632c9-b925-5d98-be36-bf6c9632653b ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:994074dd-0526-5217-9068-649ef63596b5 a eCH-0264:Condition ;
     schema:name "Pflanzenschutzmittel sind in der Originalverpackung gelagert oder, bei beschädigter Originalverpackung, in einem Gebinde mit allen Angaben der Originalverpackung."@de ;
     prov:wasDerivedFrom passage:09564653-07d4-5e5b-9bd8-10fc4adbd6d5 ,
         passage:ef362130-a1aa-5043-afb8-408cca42cd6c ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:12aef25d-dda2-5763-95a6-b910fff07afa a eCH-0264:Condition ;
     schema:name "Zum Abmessen und Anmischen von Pflanzenschutzmitteln sind geeignete Messgeräte (z. B. Messbecher, Waagen), Utensilien (z. B. Eimer) und ein Wasseranschluss vorhanden."@de ;
@@ -736,7 +762,8 @@ condition:12aef25d-dda2-5763-95a6-b910fff07afa a eCH-0264:Condition ;
         passage:7ca49ec1-5010-5b02-a4d8-0738e9cd23fa ,
         passage:39d60d10-aa7c-5868-9c23-8a6cfe877ada ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:0bd1a901-12e0-5974-8cb1-9cd6fca7161e a eCH-0264:Condition ;
     schema:name "Begehbare Pflanzenschutzmittellager sind gut belüftet."@de ;
@@ -744,63 +771,72 @@ condition:0bd1a901-12e0-5974-8cb1-9cd6fca7161e a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:17451ba8-6bf0-55ca-ae22-b987f68e669e ,
         passage:dc1bf7cf-1936-57aa-ba60-dfbd7dab937f ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:03904042-3fe0-53f5-b1dd-5a9bf418d865 a eCH-0264:Condition ;
     schema:name "Das Pflanzenschutzmittellager ist robust gebaut und bietet ausreichend Platz für alle Pflanzenschutz- und Nacherntebehandlungsmittel."@de ;
     prov:wasDerivedFrom passage:b81cbd38-6f46-5170-83ea-e551e7aec873 ,
         passage:2de3527c-18f9-5ccc-996f-e9787b4bc67d ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:95ef7bec-075f-5e61-bad2-db7e4bfd3457 a eCH-0264:Condition ;
     schema:name "Das Pflanzenschutzmittellager ist so beleuchtet, dass alle Etiketten gut lesbar sind."@de ;
     prov:wasDerivedFrom passage:14a7ff32-206e-58b2-aabd-fcd6fddaeead ,
         passage:4f7315e8-9cb0-56a6-b7b7-d1a5d35efb65 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:41935b14-28f7-5e64-8c87-6c49b882323f a eCH-0264:Condition ;
     schema:name "Die Regale im Pflanzenschutzmittellager sind aus nicht absorbierendem Material wie Metall, Hartplastik oder mit undurchlässiger Auflage."@de ;
     prov:wasDerivedFrom passage:c1456d82-758d-5c48-a31d-ee6d8ef0b921 ,
         passage:64ec23b2-a6bf-59cf-9a8c-aa8812859762 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:35a0eb58-e5b1-54ba-a653-eccb6aee00ee a eCH-0264:Condition ;
     schema:name "Das Pflanzenschutzmittellager verfügt über Auffangwannen oder eine Einfassung, die mindestens 110 Prozent des Volumens des grössten Flüssigkeitsbehälters fasst."@de ;
     prov:wasDerivedFrom passage:0d8c07f3-7ec0-56b3-a3ef-59b0d25f896f ,
         passage:7be5cdb5-99b2-5c3d-82c5-a708b16443e6 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:7c2facc6-c8e2-52c1-af7d-6563aa4a80d7 a eCH-0264:Condition ;
     schema:name "Pflanzenschutzmittel in Pulver- oder Granulatform sind oberhalb flüssiger Pflanzenschutzmittel gelagert, ausser jede Etage hat eine eigene Auffangwanne."@de ;
     prov:wasDerivedFrom passage:2702fccf-fd06-5364-a56b-2b90ce5dc8c5 ,
         passage:0c87c549-333e-5b3e-83c1-623df9396936 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:c604e536-ca47-5d22-a6a0-c39747a9fc60 a eCH-0264:Condition ;
     schema:name "Pflanzenschutzmittel, die nicht für die Kulturen des Betriebs bestimmt sind (z. B. für den Hausgarten), sind im Lager gekennzeichnet und getrennt aufbewahrt."@de ;
     prov:wasDerivedFrom passage:4f01ba21-ce09-58ff-a0b8-3b2ef8a05289 ,
         passage:6676eff7-9f68-5626-ba7f-1184f6d40b73 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:77c879d5-a057-5968-9dcf-4bbc0eec72c4 a eCH-0264:Condition ;
     schema:name "Innerhalb von 10 m vom Pflanzenschutzmittellager und von den Anmischplätzen ist ein gut sichtbarer, dauerhafter Notfallplan angebracht."@de ;
     prov:wasDerivedFrom passage:e3579097-ee5f-560d-9fee-a84a36f6a3ff ,
         passage:f7832bcb-c416-59d6-b911-8ab37a7e865d ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:51426cb0-4204-5f8a-bf2a-db8b94bdabc2 a eCH-0264:Condition ;
     schema:name "Innerhalb von 10 m vom Pflanzenschutzmittellager und von den Anmischplätzen sind eine Möglichkeit zum Auswaschen der Augen und ausreichend sauberes Wasser vorhanden."@de ;
     prov:wasDerivedFrom passage:22e91a2f-7603-57f7-8866-af2c9c521e63 ,
         passage:f2b3f843-2ab7-5b44-8852-b7bfc4bf57e0 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:41c803b5-2c8a-5ca9-8abe-bfbbf8d6382b a eCH-0264:Condition ;
     schema:name "Für gesundheitsgefährdende Mittel sind Sicherheitsdatenblätter oder gleichwertige Informationen zur sicheren Handhabung sofort verfügbar."@de ;
@@ -815,7 +851,8 @@ condition:81c11335-e485-54b8-8b26-afcd880155db a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:c5aa8213-66a4-5792-adb6-fb21ad859a22 ,
         passage:cbbc3d8e-2ab8-5c42-8f82-e7ca012b75d1 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:a4830c2f-f0a6-5ed1-810f-d16d77f62f64 a eCH-0264:Condition ;
     schema:name "Abdrift von Pflanzenschutzmitteln von eigenen Parzellen auf angrenzende Kulturen wird mit Applikationstechnik, Barrieren oder Pufferstreifen vermieden."@de ;
@@ -823,14 +860,16 @@ condition:a4830c2f-f0a6-5ed1-810f-d16d77f62f64 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:c5aa8213-66a4-5792-adb6-fb21ad859a22 ,
         passage:4b299d54-423a-55a0-88db-8f33b79010b6 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:08df7f7b-8822-5adf-bb80-7a5b1595cb45 a eCH-0264:Condition ;
     schema:name "Abdrift von Pflanzenschutzmitteln von angrenzenden Parzellen auf eigene Kulturen wird vermieden, z. B. durch Absprache mit Nachbarn oder Pufferzonen."@de ;
     schema:description "Nicht anwendbar, wenn keine Gefahr besteht. Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
     prov:wasDerivedFrom passage:0f99c155-c9eb-5e6a-9c1e-ca62188376e6 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:e48b6635-585e-5037-b0af-2af1bb0576f0 a eCH-0264:Condition ;
     schema:name "Behandelte Kulturen werden erst nach Ablauf der Wiederbetretungsfrist der Etikette, ohne solche Angabe erst nach dem Antrocknen des Mittels auf den Pflanzen, wieder betreten."@de ;
@@ -838,49 +877,56 @@ condition:e48b6635-585e-5037-b0af-2af1bb0576f0 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:858adcc6-074e-54a6-8c4a-f57ab662a36a ,
         passage:983d43f1-0fd0-5405-9fa8-b269c28ec168 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:f72a629a-dd78-57b0-8410-bd73190d6e30 a eCH-0264:Condition ;
     schema:name "Arbeitskräfte, die mit Pflanzenschutzmitteln umgehen, können sich jährlich freiwillig einem Gesundheitscheck unterziehen."@de ;
     prov:wasDerivedFrom passage:4104ce52-ab4a-5148-b13d-58ba106cfa46 ,
         passage:469a9c72-9369-5429-864c-113e68aaf803 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:20855a17-2c2a-5d76-884d-d1415535a464 a eCH-0264:Condition ;
     schema:name "Arbeitskräfte, die einen Gesundheitscheck wünschen, sind dafür von der Arbeit freigestellt."@de ;
     prov:wasDerivedFrom passage:4104ce52-ab4a-5148-b13d-58ba106cfa46 ,
         passage:469a9c72-9369-5429-864c-113e68aaf803 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:Employment .
 
 condition:fa5eab59-1576-51f2-8d6a-f455ba45a1b3 a eCH-0264:Condition ;
     schema:name "Leere Pflanzenschutzmittelbehälter werden vor der Entsorgung mit einem integrierten Druckspülsystem oder dreimal von Hand ausgespült."@de ;
     prov:wasDerivedFrom passage:f45e6f13-0a75-51d7-9c76-4f159b061194 ,
         passage:cc6818b7-140f-53d9-b2cb-665628a0ec42 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:8a08ba2b-9079-5f90-8be5-0d8dcaf024e7 a eCH-0264:Condition ;
     schema:name "Das Spülwasser leerer Pflanzenschutzmittelbehälter wird in den Tank der Pflanzenschutzspritze entleert."@de ;
     prov:wasDerivedFrom passage:f45e6f13-0a75-51d7-9c76-4f159b061194 ,
         passage:cc6818b7-140f-53d9-b2cb-665628a0ec42 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:befb0082-d032-5657-a510-3915331c3f1b a eCH-0264:Condition ;
     schema:name "Leere Pflanzenschutzmittelbehälter werden nur zur Aufbewahrung und zum Transport des ursprünglichen Mittels verwendet."@de ;
     prov:wasDerivedFrom passage:163bc29a-79a6-5c61-bc9b-6823296e9191 ,
         passage:30201a00-ff0a-5048-97ed-aa65ac7b18df ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:5b5bafef-e787-5c4d-9512-ed550fc1469b a eCH-0264:Condition ;
     schema:name "Leere Pflanzenschutzmittelbehälter sind bis zur Entsorgung in Abfallbehältern oder im Pflanzenschutzmittelraum, für Unberechtigte unzugänglich, zwischengelagert."@de ;
     prov:wasDerivedFrom passage:32f41fbf-c43d-554b-a0a2-70e66339ac0a ,
         passage:0386dbda-62bb-58ff-a81b-6ed334bc5c5c ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:a79fbb33-262d-55a9-9eff-fae9a5ee6e6b a eCH-0264:Condition ;
     schema:name "Leere Pflanzenschutzmittelbehälter werden über die Kehrichtabfuhr der Gemeinde, durch direkte Lieferung an eine Kehrichtverbrennungsanlage oder durch Rückgabe an den Lieferanten entsorgt."@de ;
@@ -888,14 +934,16 @@ condition:a79fbb33-262d-55a9-9eff-fae9a5ee6e6b a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:cb61e305-182f-5814-acd0-be51e44af809 ,
         passage:cc4d24e1-a1c7-5989-8924-c073f34fee17 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:46f2439a-7aa4-5221-9c43-86f47d87d7c5 a eCH-0264:Condition ;
     schema:name "Nicht mehr verwendbare Pflanzenschutzmittel werden über den Lieferanten oder ein ausgewiesenes Entsorgungsunternehmen entsorgt."@de ;
     prov:wasDerivedFrom passage:2fc56cf7-0bee-58d4-938b-7d88dae3e9ee ,
         passage:d2c8f81a-fad3-5763-8c6c-361c43f9578a ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:05dda432-93df-532a-ab5b-f319b95435f0 a eCH-0264:Condition ;
     schema:name "Applikationsgeräte für Dünger und Pflanzenschutzmittel, Bewässerungssysteme und Waagen sind funktionstüchtig."@de ;
@@ -923,7 +971,8 @@ condition:53dbd4a0-bf66-5aff-97a2-4b6e17c214c8 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:21b22b17-6346-5df7-a85c-1777efe8dfca ,
         passage:91b763ca-40d4-53aa-9ee1-2ec435cb0781 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:182a5cbc-ae50-5c97-8b67-cc83d7d617fd a eCH-0264:Condition ;
     schema:name "Die im Betrieb anfallenden Abfallstoffe (z. B. Papier, Karton, Kunststoffe, Öl) sind im Abfallkonzept der Gemeinde oder des Betriebs erfasst."@de ;
@@ -1002,7 +1051,8 @@ condition:7d16bd06-25db-552a-b5b0-24b6485af602 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:0df7ac3f-c63c-5391-bba4-e15291fd6dc0 ,
         passage:fc67f306-1a89-5a42-b6b5-3b0e2c3029c2 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:a562a19c-bdfb-5846-8492-e5bad1e6e078 a eCH-0264:Condition ;
     schema:name "Vollständige Erste-Hilfe-Kästen sind in der Nähe der Arbeitsplätze und bei Feldarbeiten vorhanden und zugänglich."@de ;
@@ -1017,7 +1067,8 @@ condition:f638d94a-d106-53d6-b853-57e5039c2f41 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:69593807-23ff-5c73-b6e9-f81df302e223 ,
         passage:40a82fa1-6b88-5d2d-a1f3-70c92dd19528 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:Employment .
 
 condition:2713a0fd-ed51-5ca1-9443-567b222274e2 a eCH-0264:Condition ;
     schema:name "Den Arbeitskräften steht die für ihre Arbeiten nötige Schutzausrüstung zur Verfügung (z. B. Gummistiefel, wasserdichte Kleidung, Schutzanzüge, Handschuhe, Atem-, Gehör- und Augenschutz), entsprechend den Gebrauchsanweisungen der verwendeten Mittel."@de ;
@@ -1075,14 +1126,16 @@ condition:7d1fd15e-3749-5603-a3f3-b61c0c07567e a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:8f95b02e-c501-5873-a8f2-d81d10752068 ,
         passage:462ac198-a0a7-549f-aa06-e09a549eaf62 ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:Employment .
 
 condition:87ebfd66-b0e0-5a2a-9e04-9fcc3dd07aa8 a eCH-0264:Condition ;
     schema:name "Werden auf dem Betrieb Mahlzeiten eingenommen, stehen den Arbeitskräften ein Platz zum Aufbewahren der Lebensmittel und ein Ess- oder Pausenraum zur Verfügung."@de ;
     prov:wasDerivedFrom passage:45a6e17f-8f22-58f6-b345-f9e9988b24c6 ,
         passage:efbd82c5-12d1-566c-a14e-19cea93c561c ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:Employment .
 
 condition:f4f2b428-65d4-5b9c-b07c-0db59cfadf12 a eCH-0264:Condition ;
     schema:name "Den Arbeitskräften steht Trinkwasser zur Verfügung."@de ;
@@ -1090,7 +1143,8 @@ condition:f4f2b428-65d4-5b9c-b07c-0db59cfadf12 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:45a6e17f-8f22-58f6-b345-f9e9988b24c6 ,
         passage:efbd82c5-12d1-566c-a14e-19cea93c561c ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:Employment .
 
 condition:10e216cf-0b07-5c6c-a77d-fe58de6cb929 a eCH-0264:Condition ;
     schema:name "Wohnen Arbeitskräfte auf dem Betrieb, entsprechen Unterkünfte und sanitäre Einrichtungen normalen schweizerischen Verhältnissen."@de ;
@@ -1098,7 +1152,8 @@ condition:10e216cf-0b07-5c6c-a77d-fe58de6cb929 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:b38923b6-4b10-5613-b848-48cb4ee6f37f ,
         passage:564558f1-05a4-5941-b68f-360d329c40af ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:Employment .
 
 condition:e82085f9-39c9-5438-b4e8-1c810c3f64ea a eCH-0264:Condition ;
     schema:name "Ein Beschwerdeformular für interne und externe Beschwerden zu allen Belangen des Standards ist vorhanden."@de ;
@@ -1120,7 +1175,8 @@ condition:b9d28634-80f9-5aca-a92d-9f47e65c646c a eCH-0264:Condition ;
     schema:description "Die Checkliste SwissGAP Produktion 2017_V3.1 (Technische Anforderungen FGK) enthält keinen entsprechenden Kontrollpunkt; für SwissGAP Früchte, Gemüse, Kartoffeln stützt sich die Bedingung auf den gleichlautenden Kontrollpunkt der Agricheck-Checkliste und auf SwissGAP Hortikultur."@de ;
     prov:wasDerivedFrom passage:68d045aa-8120-559b-ab29-ff400deb04fc ;
     eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ,
-        program:9c9dc475-bb84-5783-a366-55b4083377a6 .
+        program:9c9dc475-bb84-5783-a366-55b4083377a6 ;
+    eCH-0264:concerns activity:Employment .
 
 condition:e68cc7c0-12c8-507b-b9d3-750cf7f28ddc a eCH-0264:Condition ;
     schema:name "Der Zeitrahmen für die Behandlung von Beschwerden ist geregelt."@de ;
@@ -1266,23 +1322,29 @@ condition:753ec9bb-4dae-5ffe-9a65-1f9e17dcb9d4 a eCH-0264:Condition ;
 condition:f00f5f69-cdc4-51a5-bbca-439e1395e30d a eCH-0264:Condition ;
     schema:name "Einjährige Freilandkulturen werden in einer Fruchtfolge angebaut."@de ;
     prov:wasDerivedFrom passage:b93742e6-eefd-5c27-b913-62097d5dce91 ;
-    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ;
+    eCH-0264:concerns cultivationtype:24 ,
+        cultivationtype:410 ,
+        cultivationtype:551 .
 
 condition:ae5aef73-57b4-5b71-aec1-7fb58b92894e a eCH-0264:Condition ;
     schema:name "Gülle und Mist werden nur vor dem Pflanzen oder Säen, bei Baumkulturen vor dem Abblühen oder nach der Ernte ausgebracht, nicht während der Kultur- und Reifezeit."@de ;
     schema:description "Die Agricheck-Checkliste SwissGAP FGK verlangt zusätzlich mindestens 60 Tage zwischen Ausbringung und Ernte; die Checkliste SwissGAP Produktion 2017_V3.1 nennt keine Frist."@de ;
     prov:wasDerivedFrom passage:56c587aa-58d4-56ec-81b1-bdb222a40500 ;
-    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ;
+    eCH-0264:concerns activity:ManureHandling .
 
 condition:10d880eb-4b30-50b6-ad69-3e4fd3da03f4 a eCH-0264:Condition ;
     schema:name "Pflanzenschutzmittelkonzentrate werden in geschlossenen Behältern transportiert."@de ;
     prov:wasDerivedFrom passage:282f9838-7532-5cdf-ab61-1166b096b9f3 ;
-    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:69d90fa4-636a-523d-8854-6e315e17efba a eCH-0264:Condition ;
     schema:name "Pflanzenschutzmittel sind entsprechend den Angaben auf der Verpackung vor extremen Temperaturen geschützt gelagert."@de ;
     prov:wasDerivedFrom passage:642e5e43-d25d-5dfb-82dd-8d84fe5efa91 ;
-    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 .
+    eCH-0264:appliesTo program:4b1f3c41-e202-5485-8e63-e810bc2e34c9 ;
+    eCH-0264:concerns activity:PlantProtection .
 
 condition:50f9f1f7-7d86-51c4-a771-ac6e0e591f98 a eCH-0264:Condition ;
     schema:name "Eine auf den Betrieb zugeschnittene Hygiene-Risikoanalyse liegt vor, die Produktion und Produktionsumfeld, Ernte, inner- und ausserbetriebliche Transporte und die Handhabung der Produkte nach der Ernte unter Berücksichtigung der technischen Ausstattung und der Kulturen abdeckt."@de ;

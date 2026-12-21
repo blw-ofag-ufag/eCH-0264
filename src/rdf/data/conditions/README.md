@@ -8,6 +8,7 @@ A condition is a single requirement a farm has to meet. It is derived from one o
 flowchart LR
   InspectionPoint["Inspection point"] -- checks --> Condition
   Condition -- appliesTo --> Program
+  Condition -- concerns --> Feature["Farm feature"]
   Condition -- wasDerivedFrom --> Passage
 ```
 
@@ -82,7 +83,8 @@ Alternatives between conditions ("either pasture days or permanent access to an 
 | `rdf:type` | yes | `eCH-0264:Condition` |
 | `schema:name` | yes | The statement, following the rules above, at least in German (`@de`). One sentence ending with a full stop. |
 | `prov:wasDerivedFrom` | yes | One or more passages (`passage:…`) the condition follows from, including the definitions it relies on. |
-| `eCH-0264:appliesTo` | yes, with one exception | The program or programs (`program:…`) the condition applies to. Programs that require this program inherit the condition via `dcterms:requires` and are not listed. Exception: conditions from legislation that applies to everyone regardless of a program (e.g. animal protection, animal health, veterinary medicines, food hygiene, slaughter, water protection) have no `appliesTo`; who is concerned follows from the condition text ("Bei Schweinen …", "In Schlachtbetrieben …"). |
+| `eCH-0264:appliesTo` | yes, with one exception | The program or programs (`program:…`) the condition applies to. Programs that require this program inherit the condition via `dcterms:requires` and are not listed. Exception: conditions from legislation that applies to everyone regardless of a program (e.g. animal protection, animal health, veterinary medicines, food hygiene, slaughter, water protection) have no `appliesTo`; who is concerned is recorded with `concerns`. |
+| `eCH-0264:concerns` | yes, if there is no program | The farm features a farm must have for the condition to be relevant to it: values of the lists in `../farm_features/` or cultivation types of eCH-0265 (`cultivationtype:…`). See "Farm features" below. |
 | `schema:description` | no | Explanation, if the statement needs interpretation. |
 
 IRI: `https://agriculture.ld.admin.ch/inspections/condition/{uuid}`, prefix `condition:`. The UUID carries no meaning. A condition keeps its IRI as long as the fact it describes stays the same, even if its wording is improved.
@@ -97,7 +99,44 @@ condition:2ec08e01-78bd-5197-8aa0-4f7488146d17 a eCH-0264:Condition ;
     prov:wasDerivedFrom passage:65e43834-f595-54d0-adaa-18a67bc484cc ,   # Anhang 5 Ziff. 3.1 DZV
         passage:7428bcfc-1321-5fc7-ae9b-63075f0f7486 ;                   # Anhang 5 Ziff. 3.4 DZV
     eCH-0264:appliesTo program:2d53c282-a809-5af4-82db-f989aada3014 .    # GMF
+
+condition:17d6a6c5-9d0d-5c04-a9c1-3a4d5e0e3b52 a eCH-0264:Condition ;
+    schema:name "Angebunden gehaltene Rinder bleiben höchstens zwei Wochen ohne Auslauf."@de ;
+    prov:wasDerivedFrom passage:… ;
+    eCH-0264:concerns animalgroup:Cattle ,
+        housing:Tethered .
 ```
+
+## Farm features
+
+A program says which conditions a farm has signed up for. The farm features say which of them, and which of the conditions without a program, concern the farm at all: a farm without pigs does not need the conditions on pig keeping. `eCH-0264:concerns` points from a condition to the features a farm must have for the condition to be relevant.
+
+### How to read the values
+
+- **Same list**: several values mean "any of them". `animalgroup:Pigs`, `animalgroup:Poultry` = farms that keep pigs or poultry. Animal groups and animal categories count as one list, zones and regions as one list, all cultivation types as one list.
+- **Different lists**: all must hold. `animalgroup:Cattle`, `housing:Tethered` = farms that keep cattle and tether animals.
+- **No value of a list**: no restriction in that respect.
+- **Hierarchy**: a value covers everything below it. `animalgroup:Animals` covers every animal group, `animalgroup:Livestock` every group of farm animals, `animalgroup:Pigs` every pig category, `region:02` its zones, `cultivationtype:1` «Ackerfläche» every arable crop.
+- **Program**: `appliesTo` and `concerns` combine with "and". A Bio Suisse condition that concerns pigs is for Bio Suisse farms that keep pigs.
+
+The features are a filter, not a legal scope. The filter may show a condition too many, never one too few; whether a shown condition really applies is decided by its text.
+
+| Not expressed | Example | What is recorded |
+|:---|:---|:---|
+| Exceptions | "Rinder, ausser Kälber" | `animalgroup:Cattle` |
+| Either-or across lists | "in Schlachtbetrieben oder beim Tiertransport" | Neither value; a more general value that holds for both, or none |
+| Paired combinations | "Schweine im Freiland, Rinder angebunden" | Only the list that applies to all |
+| Thresholds | "ab 10 GVE", "über 400 Liter" | Nothing |
+
+### How to choose the values
+
+1. Record what a farm must **be, have or do** for the condition to be relevant, not everything the sentence mentions.
+2. Use the **most general value that is still true**: "Bei Schweinen" is `animalgroup:Pigs`, not the pig categories. Use an animal category only if the condition is specific to it and the category fits cleanly (Milchkühe, Zuchtsauen, Legehennen). Never combine a value with a value above it.
+3. Do not repeat what the **program** already says. A condition with programs gets a feature only if the feature is narrower than every program it applies to. The general conditions of a program ("Eine Buchhaltung wird geführt.") have no feature.
+4. A condition **without a program** has at least one feature. Order of preference: animal, crop, activity, housing system, operation type, and as a last resort the farm types it can concern.
+5. When in doubt, choose the **more general** value. A missing restriction costs the farmer a line; a wrong one hides a duty.
+6. "Any farm that grows crops" is `cultivationtype:464` «Landwirtschaftliche Nutzfläche» together with `cultivationtype:7` «Geschützter Anbau», because protected cultivation is not below the agricultural area in eCH-0265. Look up cultivation types in the eCH-0265 graph; do not guess a number.
+7. If no value fits, do not bend an existing one. Propose a new value for the list in `../farm_features/` if about five or more conditions need it.
 
 ## Review checklist
 
@@ -108,3 +147,4 @@ condition:2ec08e01-78bd-5197-8aa0-4f7488146d17 a eCH-0264:Condition ;
 - [ ] Is it understandable without reading the passage?
 - [ ] Is a limiting case stated at the beginning of the sentence?
 - [ ] Does it reference all passages it follows from and at least one program (unless it follows from legislation that applies to everyone)?
+- [ ] Does it have a program or at least one farm feature, and are the features no narrower than the text?
