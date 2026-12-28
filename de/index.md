@@ -7,34 +7,21 @@ eCH Fachgruppe AgriFood
   - [<span class="toc-section-number">1.1</span> Status](#sec-status)
   - [<span class="toc-section-number">1.2</span> Zielbild der
     Arbeitsgruppe](#sec-target-picture)
-  - [<span class="toc-section-number">1.3</span> Landwirtschaftliche
-    Kontrollen](#sec-agricultural-inspections)
-  - [<span class="toc-section-number">1.4</span> Datenflüsse von
-    Kontrolldaten](#sec-data-flows)
-  - [<span class="toc-section-number">1.5</span> Hierarchie und
-    Entstehung von Kontrollpunkten](#sec-control-point-hierarchy)
-  - [<span class="toc-section-number">1.6</span> Kontrolldaten
-    heute](#sec-inspection-data)
-- [<span class="toc-section-number">2</span> Akteure und
-  Anwendungsfälle](#sec-actors-use-cases)
-  - [<span class="toc-section-number">2.1</span> Akteure](#sec-actors)
-  - [<span class="toc-section-number">2.2</span>
-    Anwendungsfälle](#sec-use-cases)
-  - [<span class="toc-section-number">2.3</span> Einschränkungen der
-    heutigen Kontrolldaten](#sec-limitations)
-- [<span class="toc-section-number">3</span> Fachglossar
+  - [<span class="toc-section-number">1.3</span>
+    Ausgangslage](#sec-limitations)
+- [<span class="toc-section-number">2</span> Fachglossar
   Kontrollwesen](#sec-glossary)
-  - [<span class="toc-section-number">3.1</span> Aufbau des
+  - [<span class="toc-section-number">2.1</span> Aufbau des
     Glossars](#sec-glossary-structure)
-  - [<span class="toc-section-number">3.2</span> Grundsätze der
+  - [<span class="toc-section-number">2.2</span> Grundsätze der
     Terminologiearbeit](#sec-glossary-principles)
-  - [<span class="toc-section-number">3.3</span>
+  - [<span class="toc-section-number">2.3</span>
     Governance](#sec-governance)
-- [<span class="toc-section-number">4</span> Logisches
+- [<span class="toc-section-number">3</span>
   Datenmodell](#sec-data-model)
-- [<span class="toc-section-number">5</span>
+- [<span class="toc-section-number">4</span>
   Haftungsausschluss](#sec-disclaimer)
-- [<span class="toc-section-number">6</span>
+- [<span class="toc-section-number">5</span>
   Urheberrechte](#sec-copyrights)
 - [Anhang A - Referenzen](#sec-appendix-a)
 - [Anhang B - Mitwirkung und Prüfung](#sec-appendix-b)
@@ -103,265 +90,31 @@ Arbeitsgruppe hat sich am 4. März 2026 auf folgendes Hauptziel geeinigt:
 > transparent sein, was genau kontrolliert wird und was die
 > Anforderungen sind.
 
-## Landwirtschaftliche Kontrollen
+## Ausgangslage
 
-Betriebe, die Direktzahlungen beziehen, müssen den ökologischen
-Leistungsnachweis (ÖLN) erfüllen und können sich zusätzlich für
-freiwillige Direktzahlungsprogramme anmelden \[DZV\]. Darüber hinaus
-können sich Betriebe bei privaten Label-Organisationen für
-Produktionsweisen zertifizieren lassen, die über die
-öffentlich-rechtlichen Anforderungen hinausgehen, zum Beispiel für die
-integrierte Produktion (IP-Suisse) oder die biologisch-dynamische
-Landwirtschaft (Demeter) \[Dem26; IPS26\]. Anforderungen an die
-biologische Landwirtschaft werden sowohl öffentlich-rechtlich
-(Bio-Verordnung) als auch privatrechtlich vorgegeben (Bio Suisse)
-\[BioS26; BIOV\].
+Daten aus öffentlich-rechtlichen Kontrollen fliessen heute im System
+Acontrol zusammen und sind mit Einwilligung der Bewirtschafterinnen und
+Bewirtschafter über agridata.ch verfügbar. Sie enthalten keine
+Stammdaten von Betrieben und Personen, sondern verweisen über
+Identifikatoren darauf. Ihre Weiterverwendung ist aber eingeschränkt:
 
-Die Einhaltung der gesetzlichen Anforderungen, des ÖLN und der
-Direktzahlungsprogramme wird im Rahmen von Grundkontrollen und
-risikobasierten Kontrollen überprüft \[VKKL\]. Ganzjahresbetriebe müssen
-innerhalb von acht Jahren mindestens zweimal vor Ort kontrolliert
-werden, Sömmerungsbetriebe mindestens einmal; für weitere
-Direktzahlungsbereiche gilt in der Regel eine Mindesthäufigkeit von
-einmal in acht Jahren \[VKKL\]. Zusätzlich werden risikobasierte
-Kontrollen durchgeführt, etwa bei Mängeln in früheren Kontrollen, bei
-begründetem Verdacht, bei wesentlichen betrieblichen Änderungen oder in
-jährlich festgelegten Bereichen mit höherem Risiko \[VKKL\]. Zentraler
-Bestandteil der Grundkontrollen ist ein Betriebsrundgang; hinzu kommen
-die Prüfung von Aufzeichnungen und Dokumenten sowie Gespräche mit den
-Bewirtschafterinnen und Bewirtschaftern \[VKKL\]. Werden Mängel
-festgestellt, können je nach Art und Schwere die Direktzahlungen gekürzt
-werden \[DZV\].
+- **Uneinheitliche Begriffe.** Die Begriffe in den Kontrollpunkten sind
+  nicht einheitlich definiert. Das erschwert die Interpretation der
+  Kontrolldaten.
+- **Nicht erkennbar, was kontrolliert wurde.** Fehlt ein Ergebnis, gilt
+  ein Kontrollpunkt als «ohne Mangel». Es ist deshalb nicht erkennbar,
+  welche Kontrollpunkte tatsächlich kontrolliert wurden.
+- **Unklarer Bezug zu den Anforderungen.** Manche Kontrollpunkte fassen
+  viele Anforderungen zusammen. Label-Organisationen können dann nicht
+  beurteilen, ob ihre spezifischen Anforderungen geprüft wurden.
+- **Fehlende Angaben.** Massnahmen, die Qualifikation der
+  Kontrollperson, die Art der Erhebung und Nachweise wie Fotos fehlen in
+  den heutigen Kontrolldaten.
 
-## Datenflüsse von Kontrolldaten
-
-Die Daten öffentlich-rechtlicher Kontrollen fliessen im System Acontrol
-zusammen, das vom Bundesamt für Landwirtschaft (BLW) und vom Bundesamt
-für Lebensmittelsicherheit und Veterinärwesen (BLV) gemeinsam genutzt
-wird \[BLW26a\]. Die Datenflüsse unterscheiden sich je nach Kanton:
-
-- Kontrollpersonen erfassen die Resultate bei der Kontrolle auf dem
-  Betrieb mit einer Tablet-Applikation, zum Beispiel ACmobile oder
-  eControls. Je nach Kanton gehen die Daten zuerst in das kantonale
-  Agrarinformationssystem (KAIS) und von dort an Acontrol. Sie können
-  auch direkt von der Applikation an Acontrol gehen. Teilweise fehlen
-  Schnittstellen, zum Beispiel im Wallis: eControls generiert für einen
-  Teil der Kontrolldaten eine für Acontrol passende XML-Datei auf. Der
-  Kanton lädt die Daten dann manuell herunter und importiert sie in
-  Acontrol. Das kantonale System im Wallis speichert keine
-  Kontrolldaten, nur die Beträge von Kürzungen. Der Kanton bezieht die
-  Resultate für die Prüfung und die Bearbeitung von Mängeln aus
-  Acontrol.
-- Kontrollstellen im Auftrag der Kantone übermitteln ihre Resultate an
-  die Kantone. Mängel sind meldepflichtig. Ein Teil dieser Angaben geht
-  per E-Mail an bis zu 18 Kantone, weil das Acontrol-Schema nicht alle
-  nötigen Felder enthält. Auch Kantonschemiker und Gewässerschutzstellen
-  ohne KAIS-Zugriff, zum Beispiel im Tessin, erhalten meldepflichtige
-  Daten per E-Mail.
-- Bio-Kontrollstellen führen jährlich Kontrollen im privatrechtlichen
-  und alle vier jahre im öffentlich-rechtlichen Auftrag durch. Die
-  Kantone erhalten nur die öffentlich-rechtlichen und die
-  meldepflichtigen Resultate. Einige Kontrollstellen, zum Beispiel Bio
-  Test Agro, senden auch privatrechtliche Resultate an die Kantone. Im
-  Wallis erfassen Bio-Kontrollstellen ihre Resultate direkt in Acontrol.
-  Der Kanton wertet alle diese Resultate aus und bearbeitet so auch
-  Mängel, die ausserhalb der kantonal beauftragten Kontrollen
-  festgestellt wurden.
-- Datenbezügerinnen und Datenbezüger können seit September 2026
-  Acontrol-Daten mit Einverständnis der Bewirtschafterinnen und
-  Bewirtschafter über agridata.ch (früher «Meine Agrardatenfreigabe»,
-  MAF) beziehen.
-
-Privatrechtliche Kontrolldaten werden nicht an Acontrol übermittelt.
-Einige Kantone speichern sie trotzdem. Kontrollorganisationen müssen sie
-deshalb bei jedem Kanton einzeln abholen. Auch kantonale Kontrollpunkte
-der Landwirtschaftsämter, zum Beispiel zu Vernetzungs- und
-Landschaftsqualitätsprojekten, gehen nicht an Acontrol. Die
-Veterinärämter erfassen ihre Kontrollpunkte direkt in Acontrol.
-
-## Hierarchie und Entstehung von Kontrollpunkten
-
-Öffentlich-rechtliche Kontrollpunkte sind hierarchisch gegliedert:
-
-- Kontrollbereich (zum Beispiel Lebensmittelsicherheit)
-  - Kontrollrubrik (zum Beispiel Tierarzneimittel)
-    - Punktegruppe (optional, zum Beispiel Schweinehaltung)
-      - Kontrollpunkt (zum Beispiel «Aufbewahrungs- und
-        Lagerungsvorschriften eingehalten»)
-
-Das BLW legt die Kontrollrubriken und Kontrollpunkte des
-Direktzahlungssystems fest, das BLV jene zu Tierschutz, Tiergesundheit
-und Lebensmittelsicherheit. Zusätzlich führt das BLW seit 2020 eine
-Kontrollrubrik «Gewässerschutz» für das Bundesamt für Umwelt (BAFU). Die
-Rubriken und Punkte werden jeweils im Herbst mit Gültigkeit ab dem 1.
-Januar des Folgejahres veröffentlicht. Kontrollpunkte können nicht zu
-Rubriken hinzugefügt, oder entfernt werden. Kantonale Veterinärämter
-erstellen zusätzliche kantonsspezifische Kontrollrubriken direkt in
-Acontrol; die kantonsspezifischen Kontrollrubriken der
-Landwirtschaftsämter werden nicht an Acontrol übermittelt.
-Label-Organisationen erstellen ihre Kontrollpunkte selbständig und
-passen Richtlinien und Ausnahmeregelungen bei Bedarf unterjährig an.
-Führt eine Kontrollstelle öffentlich-rechtliche und privatrechtliche
-Kontrollen gemeinsam durch, zum Beispiel bei Bio-Kontrollen, erhält sie
-die öffentlich-rechtlichen Kontrollpunkte vom Kanton und die
-privatrechtlichen von der Label-Organisation, zum Beispiel von Bio
-Suisse. Sie führt dann eine Kontrolle mit allen Kontrollpunkten durch.
-Bei der Kontrollplanung werden die Kontrollpunkte zusammengestellt und
-die möglichen Ergebnisse, Massnahmen und Sanktionen definiert.
-
-Damit bestehen vier Quellen von Kontrollpunkten: der Bund (BLW, BLV,
-BAFU), die kantonalen Veterinärämter, die kantonalen
-Landwirtschaftsämter und die Label-Organisationen. Die Anzahl der
-Kontrollpunkte je Programm ist sehr unterschiedlich: Der Beitrag für den
-Verzicht auf Pflanzenschutzmittel im Ackerbau umfasst einen
-Kontrollpunkt, RAUS für Milchkühe rund zehn. Insgesamt gibt es in der
-Schweiz mehrere tausend öffentlich-rechtliche und privatrechtliche
-Kontrollpunkte; die Webanwendung Agricheck macht sie für
-Bewirtschaftende zugänglich \[BLW26b\].
-
-## Kontrolldaten heute
-
-Daten aus öffentlich-rechtlichen Kontrollen sind für alle Betriebe,
-deren Bewirtschafterinnen und Bewirtschafter der Weitergabe zustimmen,
-über agridata.ch verfügbar. Pro Kontrollbereich wird ein Datenprodukt
-angeboten; alle Datenprodukte haben dieselben Merkmale. Sie umfassen
-Kontrollen aus dem laufenden und den drei vorangehenden Kalenderjahren
-beziehungsweise seit dem letzten Bewirtschafterwechsel. Die tiefste
-Ebene ist der Kontrollpunkt mit dem Kontrollergebnis und gegebenenfalls
-der Mangelbeschreibung; Massnahmen sind nicht enthalten.
-
-> [!IMPORTANT]
->
-> Kontrolldaten enthalten keine Stammdaten von Betrieben und Personen,
-> sondern nur Identifikatoren, die als Fremdschlüssel auf die Stammdaten
-> im Agrarpolitischen Informationssystem (AGIS) verweisen. Dieser
-> Grundsatz soll im künftigen Datenmodell
-> (<a href="#sec-data-model" class="quarto-xref">Kapitel 4</a>)
-> beibehalten werden.
-
-# Akteure und Anwendungsfälle
-
-## Akteure
-
-<div id="tbl-actors">
-
-Tabelle 1: Akteure des landwirtschaftlichen Kontrollwesens
-
-| Akteur | Rolle im Kontrollwesen | Hauptinteresse an Kontrolldaten |
-|:---|:---|:---|
-| Bewirtschafterinnen und Bewirtschafter | Kontrollierte Personen, Datenproduzentinnen und Datenproduzenten | Weniger und besser koordinierte Kontrollen, Transparenz über die geltenden Anforderungen |
-| BLW, BLV, BAFU | Herausgeber öffentlich-rechtlicher Kontrollpunkte, Oberaufsicht, Betrieb von Acontrol | Vergleichbare, vollständige und plausible Kontrolldaten |
-| Kantonale Vollzugsbehörden und Kontrollkoordinationsstellen | Auftraggeber und Verwerter öffentlich-rechtlicher Kontrollen | Einheitliche Datenlieferungen, automatisierte Mängelmeldungen |
-| Kontrollstellen (zum Beispiel bio.inspecta, Agrosolution, KUT, KOL) | Durchführung öffentlich-rechtlicher und privatrechtlicher Kontrollen | Ein nationales Schema statt vieler kantonaler Lösungen, Zugriff auf Basisinformationen |
-| Label-Organisationen (zum Beispiel Bio Suisse, IP-Suisse, Mutterkuh Schweiz, QM Schweizer Fleisch) | Herausgeber privatrechtlicher Kontrollpunkte, Datenbezüger | Öffentlich-rechtliche Ergebnisse wiederverwenden und eigene Kontrollen reduzieren |
-| agridata.ch | Datenübertragungsdienst | Klar beschriebene Datenprodukte, rechtlich abgestützte Einwilligungen |
-
-</div>
-
-## Anwendungsfälle
-
-<div id="tbl-use-cases">
-
-Tabelle 2: Anwendungsfälle des landwirtschaftlichen Kontrollwesens
-
-| ID | Anwendungsfall | Akteure | Benötigte Geschäftsobjekte | Quelle |
-|:---|:---|:---|:---|:---|
-| UC-01 | Eine Label-Organisation bezieht mit Einwilligung der Bewirtschafterin oder des Bewirtschafters öffentlich-rechtliche Kontrolldaten, um auf eigene Kontrollen zu verzichten oder sie zu vereinfachen (zum Beispiel beef control für Mutterkuh Schweiz, IP-Suisse). | Label-Organisation, BLW, Bewirtschafter/in | Kontrolle, Kontrollumfang, Kontrollergebnis, Mangel, Programmteilnahme | Entwurf, Mutterkuh Schweiz, IP-Suisse |
-| UC-02 | Eine Label-Organisation will wissen, ob ein öffentlich-rechtliches Programm (ÖLN, BTS, RAUS, GMF) erfüllt ist; ein Programm kann auch mit einzelnen Mängeln erfüllt sein (der ÖLN gilt zum Beispiel erst ab 110 Sanktionspunkten als nicht erfüllt). | Label-Organisation | Programmteilnahme mit Programmerfüllung, Zertifikat, Sanktion | Entwurf, erweitert (Mutterkuh Schweiz) |
-| UC-03 | Eine Kontrollstelle meldet meldepflichtige Mängel strukturiert an die zuständigen Akteure (Landwirtschaftsamt, Kantonschemiker, Gewässerschutz) statt per E-Mail. Die Empfänger filtern die für sie relevanten Resultate. | Kontrollstelle, Kantone, Kantonschemiker, Gewässerschutz | Mangel, Massnahme, Organisation, Kontrollpunkt mit zu informierenden Akteuren | Entwurf, erweitert (Bio.Inspecta) |
-| UC-04 | Eine Organisation prüft, welche ihrer Kontrollpunkte durch Kontrollpunkte einer anderen Herausgeberin bereits abgedeckt sind (zum Beispiel QM Schweizer Fleisch und Tierschutz, Demeter und Bio Suisse). | Label-Organisationen, Bund | Kontrollpunkt, Anforderung, Entsprechung von Kontrollpunkten | Entwurf, QM-SF |
-| UC-05 | Kontrollergebnisse werden bei einem Bewirtschafterwechsel der verantwortlichen Person zugeordnet, damit Nachfolgerinnen und Nachfolger nicht mit Mängeln konfrontiert werden. | Kantone, Label-Organisationen | Kontrolle, Bewirtschafter/in | Entwurf, KIP |
-| UC-06 | Kontrollergebnisse eines Betriebs mit Produktionsstätten in mehreren Kantonen werden der richtigen Produktionsstätte zugeordnet. | Kantone, Kontrollstellen | Betrieb, Produktionsstätte, Tierhaltung | Entwurf, KIP |
-| UC-07 | Das BLW plausibilisiert die jährlich gelieferten Kontrolldaten und erkennt, welche Kontrollpunkte tatsächlich kontrolliert wurden. | BLW, Kantone | Kontrollumfang, Kontrollergebnis | Entwurf |
-| UC-08 | Kontrollergebnisse werden durch Fotos, Dokumente oder Satellitenbilder belegt und automatisiert oder aufgrund von Selbstdeklarationen erzeugt. | Kontrollstellen, Kantone, BLV | Nachweis, Erhebungsmethode | Entwurf |
-| UC-09 | Bewirtschafterinnen und Bewirtschafter und Kontrollstellen sehen, welche Kontrollpunkte für einen Betrieb gelten. | Bewirtschafter/in, Kontrollstellen | Kontrollpunkt, Programmteilnahme | Entwurf |
-| UC-10 | Kantonale Landwirtschafts- und Veterinärämter koordinieren ihre öffentlich-rechtlichen Kontrollen, damit ein Betrieb nicht mehrmals pro Jahr von verschiedenen Kontrollpersonen kontrolliert wird. | Kantone (Landwirtschaftsämter, Veterinärämter), Kontrollstellen | Kontrolle, Kontrollumfang, Betrieb | IP-Suisse |
-| UC-11 | Eine Label-Organisation bezieht Mängel, Tierzahlen und -kategorien sowie Tierwohlprogramme ohne Rückfrage beim Produzenten (setzt einen rechtlich erlaubten Austausch voraus). | Label-Organisation, Bewirtschafter/in | Mangel, Tierhaltung, Programmteilnahme | QM-SF |
-| UC-12 | Eine Label-Organisation bezieht die Ergebnisse kontrollierter Nährstoffbilanzen für die wenigen Betriebe, die sie benötigt, heute per Post oder E-Mail. | Label-Organisation, Kantone | Kontrolle, Kontrollergebnis, Nachweis | Mutterkuh Schweiz |
-| UC-13 | Eine Kontrollstelle führt öffentlich-rechtliche und privatrechtliche Kontrollpunkte in einer Kontrolle durch. Die Kantone erhalten nur die öffentlich-rechtlichen Resultate. | Kontrollstelle, Kantone, Label-Organisation | Kontrollpunkt, Kontrolle, Kontrollergebnis | Bio.Inspecta |
-| UC-14 | Auf demselben Kontrollpunkt entstehen mehrere Sanktionsarten (zum Beispiel nach Bio-Verordnung und nach Bio Suisse), die getrennt ausgewiesen werden. | Kontrollstellen, Kantone, Label-Organisationen | Kontrollpunkt, Mangel, Sanktion | Bio.Inspecta |
-| UC-15 | Kontrollorganisationen beziehen privatrechtliche Kontrolldaten, die Kantone speichern, zentral, standardisiert und tagesaktuell (agridata.ch) statt einzeln bei jedem Kanton. | Kontrollorganisationen, Kantone, BLW | Kontrolle, Kontrollergebnis, Mangel | Bio.Inspecta |
-| UC-16 | Alle Kontrollresultate eines Betriebs aus allen Kontrollen sind an einer Stelle verfügbar. | Kantone, Kontrollstellen, Label-Organisationen | Betrieb, Kontrolle, Kontrollergebnis | Bio.Inspecta |
-| UC-17 | Bei Feststellungen ausserhalb des Kontrollauftrags (zum Beispiel ungepflegte Klauen) ist erkennbar, ob die Kontrollperson dafür qualifiziert ist. So lässt sich beurteilen, ob eine Folgekontrolle (zum Beispiel durch Veterinärinnen und Veterinäre) nötig ist. | Kontrollstellen, Kantone | Kontrollperson mit Qualifikation, Kontrollergebnis | Bio.Inspecta |
-| UC-18 | Kontrollorganisationen planen Kontrollen anhand aktueller Anmeldedaten für die Direktzahlungsprogramme. | Kontrollorganisationen, Kantone, BLW | Programmteilnahme, Kontrollpunkt, Kontrollumfang | Bio.Inspecta |
-| UC-19 | Private Kontrollorganisationen melden Mängel zu Anforderungen der Direktzahlungsprogramme an Acontrol oder die Kantone, damit Kürzungen geprüft werden können (offen, ob und wie das heute geschieht). | Label-Organisationen, Kontrollstellen, Kantone | Mangel, Kontrollpunkt, Massnahme | Marie Zufferey |
-| UC-20 | Acontrol setzt Kontrollpunkte von Programmen, für die ein Betrieb nicht angemeldet ist, anhand der AGIS-Anmeldedaten beim Import automatisch auf «nicht zutreffend». | BLW, Kantone | Kontrollpunkt, Programmteilnahme, Kontrollergebnis | Marie Zufferey |
-
-</div>
-
-## Einschränkungen der heutigen Kontrolldaten
-
-Die Wiederverwendbarkeit öffentlich-rechtlicher Kontrolldaten entspricht
-nicht den Bedürfnissen der Akteure. Das liegt teils an der Form der
-Daten, die ihre Interpretation erschwert, teils am Umfang der erhobenen
-Daten. Während die Form der bereits erhobenen Daten durch einheitliche
-Begriffe und ein künftiges Datenmodell verbessert werden kann, lässt
-sich die Datenerhebung selbst nur mit grossem Aufwand erweitern.
-
-**Fehlende einheitliche Definitionen.** Datenbezügerinnen und
-Datenbezüger haben Schwierigkeiten, Kontrolldaten zu interpretieren,
-weil die Begriffe in den Kontrollpunkten nicht einheitlich definiert
-sind. Semantische Interoperabilität setzt voraus, dass alle Akteure
-Begriffsdefinitionen aus demselben Glossar verwenden
-(<a href="#sec-glossary" class="quarto-xref">Kapitel 3</a>).
-
-**Begrenzter Informationsgehalt der Kontrollergebnisse.** In Acontrol
-können nur die Ergebnisse «Mangel», «nicht zutreffend» (NZ) und «nicht
-kontrolliert» (NK) erfasst werden; fehlt ein Ergebnis, gilt der
-Kontrollpunkt als «ohne Mangel». Bei Grundkontrollen müssen zudem nur
-die Fokuskontrollpunkte geprüft werden, und nicht geprüfte übrige
-Kontrollpunkte müssen nicht als «nicht kontrolliert» gekennzeichnet
-werden. Das senkt den Erfassungsaufwand, führt aber dazu, dass nicht
-erkennbar ist, welche Kontrollpunkte tatsächlich kontrolliert wurden. In
-der Applikation eControls im Kanton Wallis wird für jeden Kontrollpunkt
-ein explizites Ergebnis («in Ordnung», «Mangel», «nicht kontrolliert»
-oder «nicht zutreffend») verlangtund setzen bei Fokuskontrollen nicht
-gezielt geprüfte Kontrollpunkte automatisch auf «nicht kontrolliert». Es
-gibt noch Fehlerquellen und teilweise werden Kontrollpunkte von
-Programmen, für die ein Betrieb nicht angemeldet ist, mit «in Ordnung»
-statt «nicht zutreffend» erfasst. Das betrifft insbesondere die
-Tierwohlprogramme: Die Tierbestandsdaten für die Berechnung der
-Direktzahlungen liegen ein Jahr zurück, und die Anmeldungen für
-Direktzahlungsprogramme werden nicht immer geprüft.
-
-> [!NOTE]
->
-> ### Das Chüngeli-Problem
->
-> Acontrol kennt die Kontrollrubriken nur als Ganzes. Planen Kantone
-> Kontrollen mit einzelnen Kontrollpunkten und liefern nur diese,
-> ergänzt Acontrol die übrigen Kontrollpunkte der Rubrik automatisch mit
-> dem Ergebnis «ohne Mangel». So entstehen Ergebnisse zu
-> Kontrollpunkten, die gar nicht kontrolliert wurden, zum Beispiel zur
-> Haltung von Straussen auf Betrieben, die nur Hühner halten.
-
-**Sammel-Kontrollpunkte.** Manche Kontrollpunkte fassen viele
-Anforderungen zusammen, zum Beispiel «BFF-Auflagen eingehalten».
-Label-Organisationen können dann nicht beurteilen, ob ihre spezifischen
-Anforderungen geprüft wurden.
-
-**Identifikation der Kontrollobjekte.** Kontrollergebnisse beziehen sich
-je nach Bereich auf den Betrieb, die Produktionsstätte oder die
-Tierhaltung. Label-Organisationen identifizieren ihre Mitglieder
-teilweise nur über die TVD-Nummer, agridata.ch dagegen über UID und
-BUR-Nummer; nicht bei jeder Tierhaltung ist eine TVD-Nummer hinterlegt.
-
-**Limitierte historische Daten und Aktualität.** Über agridata.ch sind
-höchstens die Kontrollen der letzten vier Kalenderjahre verfügbar, der
-Kontrollrhythmus beträgt aber bis zu acht Jahre. Vor 2020 sind die Daten
-lückenhaft. Zudem stehen Ergebnisse oft erst nach der Plausibilisierung
-im Folgejahr zur Verfügung – für die Planung privatrechtlicher
-Kontrollen häufig zu spät.
-
-**Fehlende Angaben.** Fehlende Angaben in den heute verfügbaren
-Kontrolldaten umfassen Massnahmen und Sanktionen, die Qualifikation der
-Kontrollperson, die Erhebungsmethode und Nachweise wie Fotos. Auf einem
-Kontrollpunkt können zudem verschiedene Massnahmen und Sanktionen
-zutreffen, insbesondere wenn der Kontrollpunkt gleichzeitig im Rahmen
-mehrerer Aufträge kontrolliert wurde (z.B. Bio-Verordnung und
-Bio-Suisse). Die Qualifikation der Kontrollperson ist nötig, um bei
-Feststellungen ausserhalb des Auftrags zu beurteilen, ob eine
-Folgekontrolle ausgelöst werden muss.
+Das Kontrollwesen, die Datenflüsse, die Akteure und ihre Anwendungsfälle
+sind im [Wiki des
+Projekts](https://github.com/blw-ofag-ufag/eCH-0264/wiki) ausführlicher
+beschrieben.
 
 # Fachglossar Kontrollwesen
 
@@ -369,7 +122,7 @@ Das Fachglossar Kontrollwesen definiert die für das landwirtschaftliche
 Kontrollwesen relevanten Begriffe und ihre Beziehungen. Es dient als
 *Single Source of Truth* für Begriffsdefinitionen und bildet die
 Grundlage für das künftige logische Datenmodell
-(<a href="#sec-data-model" class="quarto-xref">Kapitel 4</a>). Das
+(<a href="#sec-data-model" class="quarto-xref">Kapitel 3</a>). Das
 Glossar wird vom BLW gepflegt und kann aufgrund der Bedürfnisse des
 Sektors erweitert und angepasst werden.
 
@@ -441,32 +194,50 @@ umgesetzt:
   Veröffentlichung der öffentlich-rechtlichen Kontrollpunkte im Herbst
   abgestimmt.
 
-# Logisches Datenmodell
+# Datenmodell
 
-> [!NOTE]
->
-> ### In Erarbeitung
->
-> Das logische Datenmodell ist noch in Erarbeitung, es wird in einer
-> späteren Version ergänzt.
+Das Datenmodell beschreibt die Geschäftsobjekte des landwirtschaftlichen
+Kontrollwesens und ihre Beziehungen
+(<a href="#fig-conceptual-model" class="quarto-xref">Abbildung 1</a>).
+Es baut auf den Begriffen des Fachglossars
+(<a href="#sec-glossary" class="quarto-xref">Kapitel 2</a>) auf und legt
+fest, welche Objekte für den Austausch von Kontrolldaten benötigt
+werden. Es schreibt nicht vor, wie einzelne Systeme ihre Daten intern
+speichern.
 
-Das logische Datenmodell beschreibt die Geschäftsobjekte des
-landwirtschaftlichen Kontrollwesens, ihre Merkmale und Beziehungen sowie
-die zugehörigen Codelisten. Es baut auf den Begriffen des Fachglossars
-(<a href="#sec-glossary" class="quarto-xref">Kapitel 3</a>) auf und
-leitet sich aus den Anwendungsfällen und Bedürfnissen der Akteure ab
-(<a href="#sec-use-cases" class="quarto-xref">Kapitel 2.2</a>). Damit
-soll es insbesondere die heutigen Einschränkungen der Kontrolldaten
-(<a href="#sec-limitations" class="quarto-xref">Kapitel 2.3</a>)
-adressieren, etwa die fehlende Unterscheidung zwischen kontrollierten
-und nicht kontrollierten Kontrollpunkten.
+<div id="fig-conceptual-model">
 
-Das Datenmodell legt fest, welche Objekte und Merkmale für den Austausch
-von Kontrolldaten benötigt werden und was sie bedeuten. Es schreibt
-nicht vor, wie einzelne Systeme ihre Daten intern speichern. Wie die
-heutigen Kontrolldaten soll es keine Stammdaten von Betrieben und
-Personen enthalten, sondern auf diese über Identifikatoren verweisen
-(<a href="#sec-inspection-data" class="quarto-xref">Kapitel 1.6</a>).
+<img src="assets/img/conceptual_model.svg" style="width:100.0%" />
+
+Abbildung 1: Konzeptionelles Datenmodell von eCH-0264. Gestrichelt
+dargestellt sind Stammdaten, auf die über Identifikatoren verwiesen
+wird.
+
+</div>
+
+Damit rückverfolgbar ist, welche Kontrollpunkte aus welchen
+Rechtsgrundlagen stammen und welche Anforderungen sie prüfen,
+modellieren wir Dokument, Textstelle, Anforderung und Kontrollpunkt.
+Damit Label-Organisationen beurteilen können, ob ihre spezifischen
+Anforderungen geprüft wurden
+(<a href="#sec-limitations" class="quarto-xref">Kapitel 1.3</a>), ist
+jede Anforderung einem Programm zugeordnet.
+
+Damit erkennbar ist, welche Kontrollpunkte tatsächlich kontrolliert
+wurden (<a href="#sec-limitations" class="quarto-xref">Kapitel 1.3</a>),
+hält eine Kontrolle zu jedem geprüften Kontrollpunkt einen Befund fest,
+nicht nur zu den Mängeln. Ein Mangel ist ein Befund, bei dem eine
+Anforderung nicht erfüllt ist.
+
+Damit die heute fehlenden Angaben zu Massnahmen und zur Qualifikation
+der Kontrollperson ausgetauscht werden können
+(<a href="#sec-limitations" class="quarto-xref">Kapitel 1.3</a>),
+modellieren wir Massnahme und Qualifikation.
+
+Personen, Organisationen sowie örtliche und rechtliche Einheiten sind
+Stammdaten gemäss eCH-0261 und werden wie in den heutigen Kontrolldaten
+über Identifikatoren referenziert
+(<a href="#sec-limitations" class="quarto-xref">Kapitel 1.3</a>).
 
 # Haftungsausschluss
 
@@ -521,69 +292,12 @@ Standards enthalten die entsprechenden Hinweise auf Rechte Dritter.
 
 <div id="refs" class="references csl-bib-body">
 
-<div id="ref-biosuisse" class="csl-entry">
-
-<span class="csl-left-margin">\[BioS26\]
-</span><span class="csl-right-inline">Bio-Suisse:
-[Bio-Suisse](https://www.bio-suisse.ch/de.html).</span>
-
-</div>
-
-<div id="ref-biov" class="csl-entry">
-
-<span class="csl-left-margin">\[BIOV\]
-</span><span class="csl-right-inline">Schweizerischer Bundesrat:
-*[Verordnung über die biologische Landwirtschaft und die Kennzeichnung
-biologisch produzierter Erzeugnisse und Lebensmittel (Bio-Verordnung,
-BIOV; SR
-910.18)](https://www.fedlex.admin.ch/eli/cc/1997/2498_2498_2498/de)* :
-Schweizerische Eidgenossenschaft, 1997</span>
-
-</div>
-
 <div id="ref-blw2025aktionsplan" class="csl-entry">
 
 <span class="csl-left-margin">\[BLW25\]
 </span><span class="csl-right-inline"><span class="nocase">Bundesamt für
 Landwirtschaft (BLW) u. a.</span>: [Aktionsplan Kontrollen auf
 Landwirtschaftsbetrieben](https://www.blw.admin.ch/dam/de/sd-web/HtCH-BMgy5II/Aktionsplan%20Kontrollen%20Landwirtschaft%20-%20DE%20-%20von%20allen%20Teilnehmern%20unterzeichnet%2C%2004.09.25.pdf).</span>
-
-</div>
-
-<div id="ref-acontrol" class="csl-entry">
-
-<span class="csl-left-margin">\[BLW26a\]
-</span><span class="csl-right-inline">Bundesamt für Landwirtschaft
-(BLW): [Anwendung
-Acontrol](https://www.blw.admin.ch/de/anwendung-acontrol).</span>
-
-</div>
-
-<div id="ref-agricheck" class="csl-entry">
-
-<span class="csl-left-margin">\[BLW26b\]
-</span><span class="csl-right-inline">Bundesamt für Landwirtschaft
-(BLW): [Agricheck – Kontrollpunkte der Schweizer
-Landwirtschaft](https://blw-ofag-ufag.github.io/agricheck/).</span>
-
-</div>
-
-<div id="ref-demeter" class="csl-entry">
-
-<span class="csl-left-margin">\[Dem26\]
-</span><span class="csl-right-inline">Demeter: [Biologisch-dynamische
-Landwirtschaft Demeter](https://demeter.ch/).</span>
-
-</div>
-
-<div id="ref-dzv" class="csl-entry">
-
-<span class="csl-left-margin">\[DZV\]
-</span><span class="csl-right-inline">Schweizerischer Bundesrat:
-*[Verordnung vom 23. Oktober 2013 über die Direktzahlungen an die
-Landwirtschaft (Direktzahlungsverordnung, DZV; SR
-910.13)](https://www.fedlex.admin.ch/eli/cc/2013/765/de)* :
-Schweizerische Eidgenossenschaft, 2013</span>
 
 </div>
 
@@ -594,14 +308,6 @@ Schweizerische Eidgenossenschaft, 2013</span>
 Terminologie</span>: *[eCH-0128 Fachsprachliche Glossare in
 eCH-Dokumenten](https://www.ech.ch/de/ech/ech-0128/1.1)*
 (eCH-Standard) : Verein eCH, 2016</span>
-
-</div>
-
-<div id="ref-ipsuisse" class="csl-entry">
-
-<span class="csl-left-margin">\[IPS26\]
-</span><span class="csl-right-inline">IP-Suisse: [Integrierte Produktion
-IP-Suisse](https://www.ipsuisse.ch/).</span>
 
 </div>
 
@@ -647,7 +353,7 @@ Kontrolldaten der eCH-Fachgruppe AgriFood mit.
 
 <div id="tbl-authors">
 
-Tabelle 3: Mitglieder der Arbeitsgruppe Landwirtschaftliche
+Tabelle 1: Mitglieder der Arbeitsgruppe Landwirtschaftliche
 Kontrolldaten
 
 | Name | Organisation |
@@ -686,7 +392,7 @@ Kontrolldaten
 
 <div id="tbl-glossary">
 
-Tabelle 4: **Fachglossar Kontrollwesen:** Das Fachglossar Kontrollwesen
+Tabelle 2: **Fachglossar Kontrollwesen:** Das Fachglossar Kontrollwesen
 definiert die Begriffe des landwirtschaftlichen Kontrollwesens der
 Schweiz, die für den Austausch und die Wiederverwendung von
 Kontrolldaten zwischen Bund, Kantonen, Kontrollstellen und
