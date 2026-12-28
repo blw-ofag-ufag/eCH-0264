@@ -232,19 +232,23 @@ Damit das Glossar verlässlich bleibt, wird folgende Governance umgesetzt:
 - **Versionierung:** Das Glossar wird nach Semantic Versioning versioniert. Nur eine inkompatible Änderung erhöht die Hauptversion und damit den Namensraum (`https://agriculture.ld.admin.ch/eCH-0264/1/`).
 - **Jahreszyklus:** Änderungen am Glossar werden auf die jährliche Veröffentlichung der öffentlich-rechtlichen Kontrollpunkte im Herbst abgestimmt.
 
-# Logisches Datenmodell {#sec-data-model}
+# Datenmodell {#sec-data-model}
 
-::: {.callout-note title="In Erarbeitung"}
-Das logische Datenmodell ist noch in Erarbeitung, es wird in einer späteren Version ergänzt.
-:::
-
-Das logische Datenmodell beschreibt die Geschäftsobjekte des landwirtschaftlichen Kontrollwesens, ihre Merkmale und Beziehungen sowie die zugehörigen Codelisten.
-Es baut auf den Begriffen des Fachglossars (@sec-glossary) auf und leitet sich aus den Anwendungsfällen und Bedürfnissen der Akteure ab (@sec-use-cases).
-Damit soll es insbesondere die heutigen Einschränkungen der Kontrolldaten (@sec-limitations) adressieren, etwa die fehlende Unterscheidung zwischen kontrollierten und nicht kontrollierten Kontrollpunkten.
-
-Das Datenmodell legt fest, welche Objekte und Merkmale für den Austausch von Kontrolldaten benötigt werden und was sie bedeuten.
+Das Datenmodell beschreibt die Geschäftsobjekte des landwirtschaftlichen Kontrollwesens und ihre Beziehungen (@fig-conceptual-model).
+Es baut auf den Begriffen des Fachglossars (@sec-glossary) auf und legt fest, welche Objekte für den Austausch von Kontrolldaten benötigt werden.
 Es schreibt nicht vor, wie einzelne Systeme ihre Daten intern speichern.
-Wie die heutigen Kontrolldaten soll es keine Stammdaten von Betrieben und Personen enthalten, sondern auf diese über Identifikatoren verweisen (@sec-inspection-data).
+
+![Konzeptionelles Datenmodell von eCH-0264. Gestrichelt dargestellt sind Stammdaten, auf die über Identifikatoren verwiesen wird.](assets/img/conceptual_model.svg){#fig-conceptual-model width="100%"}
+
+Damit rückverfolgbar ist, welche Kontrollpunkte aus welchen Rechtsgrundlagen stammen und welche Anforderungen sie prüfen, modellieren wir Dokument, Textstelle, Anforderung und Kontrollpunkt.
+Damit Label-Organisationen beurteilen können, ob ihre spezifischen Anforderungen geprüft wurden (@sec-limitations), ist jede Anforderung einem Programm zugeordnet.
+
+Damit erkennbar ist, welche Kontrollpunkte tatsächlich kontrolliert wurden (@sec-limitations), hält eine Kontrolle zu jedem geprüften Kontrollpunkt einen Befund fest, nicht nur zu den Mängeln.
+Ein Mangel ist ein Befund, bei dem eine Anforderung nicht erfüllt ist.
+
+Damit die heute fehlenden Angaben zu Massnahmen und zur Qualifikation der Kontrollperson ausgetauscht werden können (@sec-limitations), modellieren wir Massnahme und Qualifikation.
+
+Personen, Organisationen sowie örtliche und rechtliche Einheiten sind Stammdaten gemäss eCH-0261 und werden wie in den heutigen Kontrolldaten über Identifikatoren referenziert (@sec-inspection-data).
 
 # Haftungsausschluss {#sec-disclaimer}
 
