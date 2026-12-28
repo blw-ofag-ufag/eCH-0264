@@ -582,12 +582,12 @@ Grundkontrollen und risikobasierten Kontrollen erstellen kann.</p>
 <tr>
 <td style="text-align: left;"><strong>BUR-Nummer</strong> (Nummer im
 Betriebs- und Unternehmensregister)</td>
-<td style="text-align: left;"><p>Identifikationsnummer einer lokalen
-Einheit (Standort) im Betriebs- und Unternehmensregister (BUR), zum
-Beispiel eines Betriebs, einer Produktionsstätte oder einer
-Tierhaltung.</p>
+<td style="text-align: left;"><p>Identifikationsnummer einer örtlichen
+Einheit im Betriebs- und Unternehmensregister (BUR), zum Beispiel eines
+Betriebs, einer Produktionsstätte oder einer Tierhaltung.</p>
 <p><em>Oberbegriff</em>: Identifikator</p>
-<p><em>Verwandt</em>: Unternehmens-Identifikationsnummer</p></td>
+<p><em>Verwandt</em>: TVD-Nummer,
+Unternehmens-Identifikationsnummer</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Chüngeli-Problem</strong></td>
@@ -1306,7 +1306,7 @@ Identifikationsnummer einer Tierhaltung oder eines registrierten
 Fleischverarbeitungs- oder Fleischhandelsbetriebs in der
 Tierverkehrsdatenbank.</p>
 <p><em>Oberbegriff</em>: Identifikator</p>
-<p><em>Verwandt</em>: Tierhaltung</p></td>
+<p><em>Verwandt</em>: BUR-Nummer, Tierhaltung</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Unangemeldete Kontrolle</strong>
@@ -1320,10 +1320,12 @@ kurzfristig per Telefon.</p>
 <td
 style="text-align: left;"><strong>Unternehmens-Identifikationsnummer</strong>
 (UID)</td>
-<td style="text-align: left;"><p>Vom Bundesamt für Statistik vergebene,
-eindeutige Identifikationsnummer eines Unternehmens in der Schweiz im
-Format CHE-123.456.789.</p>
-<p><em>Oberbegriff</em>: Identifikator</p></td>
+<td style="text-align: left;"><p>Vom Bundesamt für Statistik
+zugewiesene, unveränderliche Nummer im Format CHE-123.456.789, die eine
+rechtliche Einheit (UID-Einheit) im UID-Register eindeutig
+identifiziert.</p>
+<p><em>Oberbegriff</em>: Identifikator</p>
+<p><em>Verwandt</em>: BUR-Nummer</p></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>Verdachtskontrolle</strong></td>
