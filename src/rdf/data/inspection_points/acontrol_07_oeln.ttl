@@ -21,267 +21,85 @@ checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be a eCH-0264:Checklist ;
     schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
     eCH-0264:appliesTo program:3cf5bfe9-f6da-5ef8-a046-08c59b10601c ;
     schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:7cfbf07e-5234-5b36-a9d6-87ee2bfb703b a eCH-0264:Checklist ;
-    schema:name "ÖLN Allgemeines"@de,
-        "PER Généralités"@fr,
-        "PER Aspetti generali"@it ;
+    schema:validThrough "2026-12-31"^^xsd:date ;
     schema:identifier [
         a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "07.01_2023"
-    ], [
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "1D0B4931DC8C42C1A2DB50F8EB7961D4" ;
+        schema:name "07.12_2023"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB82F1D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
-    schema:position 1 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:6a37ac1b-640c-55be-8d13-33c7dac9a386 a eCH-0264:Checklist ;
-    schema:name "ÖLN Dokumente / Aufzeichnungen"@de,
-        "PER Documents / enregistrements"@fr,
-        "PER Documenti / registrazioni"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "07.02_2024"
-    ], [
+        schema:value "25502ED4E5AC443FB25B7708CFBD797C" ;
+        schema:name "07.13_2025"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBD8D1D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
-    schema:position 2 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:d871e564-706c-5126-a26d-8e4f625ce7bf a eCH-0264:Checklist ;
-    schema:name "ÖLN Angemessener Anteil Biodiversitätsförderfläche"@de,
-        "PER Part appropriée de surface de promotion de la biodiversité"@fr,
-        "PER Quota adeguata di superfici per la promozione della biodiversità"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "07.03_2025"
-    ], [
+        schema:value "57A74BCEB1981D05E0532D0E870A0EAF" ;
+        schema:name "07.04_2021"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEC5661D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
-    schema:position 3 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:e9a85ded-9bb6-5326-b791-031a05db61b6 a eCH-0264:Checklist ;
-    schema:name "ÖLN Pufferstreifen"@de,
-        "PER Bordures tampon"@fr,
-        "PER Fasce tampone"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "07.04_2021"
-    ], [
+        schema:value "57A74BCEB82F1D05E0532D0E870A0EAF" ;
+        schema:name "07.01_2023"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB1981D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
-    schema:position 4 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:2f2974f2-9feb-54a2-8547-df1a9a6764bb a eCH-0264:Checklist ;
-    schema:name "ÖLN Objekte in Inventaren nationaler Bedeutung"@de,
-        "PER Objets des inventaire d'importance nationale"@fr,
-        "PER Oggetti in inventari d'importanza nazionale"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "07.05_2016"
-    ], [
+        schema:value "57A74BCEB8371D05E0532D0E870A0EAF" ;
+        schema:name "07.10_2021"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEC5681D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
-    schema:position 5 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:7388bb1d-3096-5d63-bbfc-de3a67cbf6a1 a eCH-0264:Checklist ;
-    schema:name "ÖLN Acker- und Gemüsebau / Grünfläche: Fruchtfolge"@de,
-        "PER Grandes cultures et culture maraîchère / surface herbagère : rotation des cultures"@fr,
-        "PER Campicoltura e orticoltura / superficie inerbita: avvicendamento delle colture"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "07.06_2021"
-    ], [
+        schema:value "57A74BCEBD8D1D05E0532D0E870A0EAF" ;
+        schema:name "07.02_2024"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEC0911D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
-    schema:position 6 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:27f78490-0508-528a-b00c-afcffefd3ebc a eCH-0264:Checklist ;
-    schema:name "ÖLN Acker- und Gemüsebau: Bodenschutz"@de,
-        "PER Grandes cultures et culture maraîchère : Protection du sol"@fr,
-        "PER Campicoltura e orticoltura: protezione del suolo"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "07.07_2021"
-    ], [
+        schema:value "57A74BCEC0911D05E0532D0E870A0EAF" ;
+        schema:name "07.06_2021"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEC2501D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
-    schema:position 7 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:32c18e1c-d69a-5b2b-bba7-baf3f3cac312 a eCH-0264:Checklist ;
-    schema:name "ÖLN Acker- und Gemüsebau / Grünfläche: Pflanzenschutz"@de,
-        "PER Grandes cultures et culture maraîchère / surface herbagère : protection phytosanitaire"@fr,
-        "PER Campicoltura e orticoltura / superficie inerbita: protezione dei vegetali"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "07.08_2025"
-    ], [
+        schema:value "57A74BCEC0981D05E0532D0E870A0EAF" ;
+        schema:name "07.09_2021"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEC56A1D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
-    schema:position 8 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:8f106bfb-8474-5e81-81c0-1712337b454d a eCH-0264:Checklist ;
-    schema:name "ÖLN Obstbau"@de,
-        "PER Arboriculture"@fr,
-        "PER Frutticoltura"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "07.09_2021"
-    ], [
+        schema:value "57A74BCEC0A01D05E0532D0E870A0EAF" ;
+        schema:name "07.11_2021"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEC0981D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
-    schema:position 9 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:a426dc7b-57b8-5280-8688-e25c51b66650 a eCH-0264:Checklist ;
-    schema:name "ÖLN Beerenbau"@de,
-        "PER Baies"@fr,
-        "PER Bacche"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "07.10_2021"
-    ], [
+        schema:value "57A74BCEC2501D05E0532D0E870A0EAF" ;
+        schema:name "07.07_2021"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB8371D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
-    schema:position 10 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:ba7fa376-c74e-5373-b6b8-60606de778a1 a eCH-0264:Checklist ;
-    schema:name "ÖLN Rebbau"@de,
-        "PER Viticulture"@fr,
-        "PER Viticoltura"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "07.11_2021"
-    ], [
+        schema:value "57A74BCEC5661D05E0532D0E870A0EAF" ;
+        schema:name "07.03_2025"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEC0A01D05E0532D0E870A0EAF"
-    ] ;
-    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
-    schema:position 11 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:a188c983-0ead-5afe-b23a-f76500c8e670 a eCH-0264:Checklist ;
-    schema:name "ÖLN Allgemeines Hof & Feld"@de,
-        "PER Généralités ferme & champ"@fr,
-        "PER Aspetti generali fattoria & campo"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "07.12_2023"
-    ], [
+        schema:value "57A74BCEC5681D05E0532D0E870A0EAF" ;
+        schema:name "07.05_2016"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
-        schema:value "1D0B4931DC8C42C1A2DB50F8EB7961D4"
-    ] ;
-    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
-    schema:position 12 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:7be94505-ddde-5ecd-b455-da449465a834 a eCH-0264:Checklist ;
-    schema:name "ÖLN Abschwemmung und Abdrift"@de,
-        "PER ruissellement et dérive"@fr,
-        "PER dilavamento e deriva"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "07.13_2025"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "25502ED4E5AC443FB25B7708CFBD797C"
-    ] ;
-    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
-    schema:position 13 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
+        schema:value "57A74BCEC56A1D05E0532D0E870A0EAF" ;
+        schema:name "07.08_2025"
+    ] .
 
 inspectionpoint:22dc2e18-f80f-5a0a-9d60-e7cc7e9ed25c a eCH-0264:InspectionPoint ;
     schema:name "Flächenabtausch nur mit ÖLN-Betrieben"@de,
@@ -296,158 +114,105 @@ inspectionpoint:22dc2e18-f80f-5a0a-9d60-e7cc7e9ed25c a eCH-0264:InspectionPoint 
         schema:value "57A74BCEB8311D05E0532D0E870A0EAF" ;
         schema:name "07.01_2023, 07.1.1, 01"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:7cfbf07e-5234-5b36-a9d6-87ee2bfb703b ;
+    schema:position 8 ;
+    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
     eCH-0264:checks condition:f1d4a4e7-84c4-5a35-b7b7-3e9192c94ad9 .
 
 inspectionpoint:32becae7-0ba9-55fe-85b7-3baf4b6606cd a eCH-0264:InspectionPoint ;
-    schema:name "Ausgeglichene Nährstoffbilanz"@de,
-        "Bilan de fumure équilibré"@fr,
-        "Bilancio equilibrato delle sostanze nutritive"@it ;
-    schema:description "Nährstoffbilanz ist im Stickstoff und Phosphor ausgeglichen."@de,
-        "Le bilan de fumure est équilibré du point de vue de l'azote et du phosphore."@fr,
-        "Il bilancio delle sostanze nutritive è equilibrato in azoto e fosforo."@it ;
+    schema:name "Ausgeglichene Nährstoffbilanz und Bodenanalysen"@de,
+        "Bilan de fumure équilibré et analyses du sol"@fr,
+        "Bilancio di concimazione equilibrato e analisi del suolo"@it ;
+    schema:description "Die Nährstoffbilanz ist bei Stickstoff und Phosphor ausgeglichen. Bodenanalysen sind gültig, wenn sie weniger als zehn Jahre alt sind und von einem anerkannten Labor stammen; verlangt ist eine Analyse für jede Parzelle beziehungsweise Bewirtschaftungseinheit von mehr als 1 ha. Ausgenommen sind Flächen mit Düngungsverbot, Dauerweiden und wenig intensiv genutzte Wiesen. Für Obst- und Rebbauflächen gilt die Mindestgrösse von 1 ha nicht."@de,
+        "Le bilan de fumure est équilibré pour l'azote et le phosphore. Les analyses du sol sont valables si elles datent de moins de dix ans et proviennent d'un laboratoire reconnu; une analyse est exigée pour chaque parcelle ou unité d'exploitation de plus de 1 ha. Font exception les surfaces soumises à une interdiction de fumure, les pâturages permanents et les prairies peu intensives. La taille minimale de 1 ha ne s'applique pas aux surfaces arboricoles et viticoles."@fr,
+        "Il bilancio delle sostanze nutritive è equilibrato per l'azoto e il fosforo. Le analisi del suolo sono valide se risalgono a meno di dieci anni e provengono da un laboratorio riconosciuto; è richiesta un'analisi per ogni particella o unità di gestione di oltre 1 ha. Sono escluse le superfici con divieto di concimazione, i pascoli perenni e i prati sfruttati in modo poco intensivo. La dimensione minima di 1 ha non si applica alle superfici frutticole e viticole."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB8331D05E0532D0E870A0EAF" ;
         schema:name "07.01_2023, 07.1.2, 01"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:7cfbf07e-5234-5b36-a9d6-87ee2bfb703b ;
-    eCH-0264:checks condition:f9fdcae8-234d-5067-a252-3c2b4b87b8b2 ,
-        condition:18e1fae1-806d-5410-a314-87caf871dcb0 .
-
-inspectionpoint:bd36df46-2a72-5f5b-9d1d-da4adc4514ae a eCH-0264:InspectionPoint ;
-    schema:name "Bodenanalysen vorhanden"@de,
-        "Analyse du sol disponible"@fr,
-        "Analisi del suolo disponibili"@it ;
-    schema:description "Bodenanalysen vorhanden und gültig (weniger als 10 jährig und von einem anerkannten Labor analysiert) Für jede Parzelle (Bewirtschaftungseinheit grösser 1 ha) ist eine Analyse gefordert. Ausgenommen sind Flächen mit Düngungsverbot, Dauerweiden und wenig intensiv benutzte Wiesen. Von der Regelung bzgl. 1 ha Mindestgrösse ausgeschlossen sind alle Obst- und Rebbauflächen."@de,
-        "Analyses du sol disponibles et valables (datant de moins de 10 ans et analysées par un laboratoire reconnu) Une analyse est requise pour chaque parcelle (unité d'exploitation supérieure à 1 ha). A l'exception des surfaces soumises à une interdiction de fumure, des pâturages permanents et des prairies peu intensives. Les surfaces affectées à l'arboriculture fruitière et à la viticulture sont exclues de la réglementation relative à la superficie minimale de 1 ha."@fr,
-        "Analisi del suolo disponibili e valide (risalenti a meno di 10 anni prima e effettuate da un laboratorio riconosciuto) Per ogni particella (unità di gestione superiore a 1 ha) è necessaria un'analisi, eccezion fatta per le superfici con divieto di concimazione, i pascoli perenni e i prati sfruttati in modo poco intensivo. I frutteti e i vigneti sono esclusi dalla norma concernente la dimensione minima di 1 ha"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB8341D05E0532D0E870A0EAF" ;
         schema:name "07.01_2023, 07.1.2, 02"
     ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:7cfbf07e-5234-5b36-a9d6-87ee2bfb703b ;
-    eCH-0264:checks condition:118dfd4d-fa8a-5ae6-b15a-0312e8e8e6a2 ,
-        condition:2108dc3a-144c-5d79-a071-54e113f64043 ,
-        condition:0f74c467-0ca2-51e8-aa8f-febe5dfd32c1 .
+    schema:position 2 ;
+    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
+    eCH-0264:checks condition:f9fdcae8-234d-5067-a252-3c2b4b87b8b2 ,
+        condition:18e1fae1-806d-5410-a314-87caf871dcb0 ,
+        condition:0f74c467-0ca2-51e8-aa8f-febe5dfd32c1 ,
+        condition:118dfd4d-fa8a-5ae6-b15a-0312e8e8e6a2 ,
+        condition:2108dc3a-144c-5d79-a071-54e113f64043 .
 
 inspectionpoint:974f6d8c-b74a-516e-8529-cc81e04342b2 a eCH-0264:InspectionPoint ;
-    schema:name "Betriebsplan und Parzellenverzeichnis vorhanden und vollständig (BFF eingezeichnet)"@de,
-        "Plan d'exploitation et liste des parcelles (sur lesquels figurent les SPB) disponibles et complets"@fr,
-        "Piano aziendale ed elenco delle particelle disponibili e completi (SPB riportate)"@it ;
-    schema:description "Betriebsplan: Die einzelnen Parzellen müssen mit Namen und / oder Nummern und Flächeneintrag gekennzeichnet sein. Die Biodiversitätsförderflächen müssen als solche gekennzeichnet und mit Parzellenname und Flächenangaben versehen sein. Die Anzahl der Hochstamm-Feldobstbäume ist einzutragen. Parzellenverzeichnis: Die einzelnen Flächen müssen mit Namen und Nummern eingetragen sein, bei den Biodiversitätsförderflächen ist der jeweilige Typ einzutragen."@de,
-        "Plan d'exploitation : les différentes parcelles doivent être signalisées avec un nom et/ou un numéro et l'indication de la superficie. Les surfaces de promotion de la biodiversité doivent être signalisées en tant que telles et munies du nom de la parcelle et de l'indication de la superficie. Le nombre d'arbres fruitiers haute-tige doit être indiqué. Liste des parcelles : les différentes parcelles doivent être mentionnées au moyen du nom et du numéro. Dans le cas des surfaces de promotion de la biodiversité, il faut indiquer le type de SPB."@fr,
-        "Piano aziendale: le singole particelle devono essere indicate con nome e/o numero e dati delle superfici. Le superfici per la promozione della biodiversità devono essere indicate come tali riportandone il nome delle particelle e i dati delle superfici. Va riportato il numero di alberi da frutto ad alto fusto nei campi Elenco delle particelle: le singole superfici devono essere indicate con nome e numero; per quelle per la promozione della biodiversità deve essere indicato il tipo."@it ;
+    schema:name "Betriebsplan, Feldkalender und Fruchtfolgerapport"@de,
+        "Plan d'exploitation, carnet des champs, rapport d'assolement"@fr,
+        "Piano aziendale, schede colturali e rapporto di rotazione"@it ;
+    schema:description "Im Betriebsplan sind die Parzellen mit Namen und/oder Nummer und Fläche gekennzeichnet, die Biodiversitätsförderflächen als solche bezeichnet und mit Parzellenname und Fläche versehen, und die Anzahl der Hochstamm-Feldobstbäume ist eingetragen. Im Parzellenverzeichnis stehen die Flächen mit Namen und Nummer, bei Biodiversitätsförderflächen zusätzlich der Typ. Der Feldkalender enthält mindestens Sorte, Vorkultur, Bodenbearbeitung, Düngung, Pflanzenbehandlung und Ernte, das Wiesenjournal Nutzungsart, Düngung und Pflanzenbehandlung. Der Fruchtfolgerapport ist nur für Betriebe mit mehr als 3 ha offener Ackerfläche verlangt; werden Flächen auf anderen Betrieben bewirtschaftet, ist auch deren Fruchtfolgerapport vorzulegen."@de,
+        "Sur le plan d'exploitation, les parcelles sont désignées par un nom et/ou un numéro et leur surface, les surfaces de promotion de la biodiversité sont signalées comme telles avec le nom de la parcelle et la surface, et le nombre d'arbres fruitiers haute-tige est inscrit. La liste des parcelles mentionne les surfaces avec leur nom et leur numéro et, pour les surfaces de promotion de la biodiversité, également le type. Le carnet des champs contient au moins la variété, le précédent cultural, le travail du sol, la fumure, les traitements phytosanitaires et la récolte; le carnet des prés contient le mode d'utilisation, la fumure et les traitements phytosanitaires. Le rapport d'assolement n'est exigé que pour les exploitations comptant plus de 3 ha de terres ouvertes; si des surfaces sont exploitées sur d'autres exploitations, le rapport d'assolement de celles-ci doit également être présenté."@fr,
+        "Nel piano aziendale le particelle sono contrassegnate con nome e/o numero e superficie, le superfici per la promozione della biodiversità sono indicate come tali con nome della particella e superficie, ed è riportato il numero degli alberi da frutto ad alto fusto nei campi. Nell'elenco delle particelle figurano le superfici con nome e numero e, per le superfici per la promozione della biodiversità, anche il tipo. Il calendario delle colture contiene almeno varietà, coltura precedente, lavorazione del suolo, concimazione, trattamenti fitosanitari e raccolto; il registro dei prati contiene tipo di utilizzazione, concimazione e trattamenti fitosanitari. Il rapporto sull'avvicendamento delle colture è richiesto solo per le aziende con più di 3 ha di superficie coltiva aperta; se si gestiscono superfici in altre aziende, va presentato anche il rapporto sull'avvicendamento di queste ultime."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD8E1D05E0532D0E870A0EAF" ;
         schema:name "07.02_2024, 01"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:6a37ac1b-640c-55be-8d13-33c7dac9a386 ;
-    eCH-0264:checks condition:71d5e949-795b-535b-9926-f5838a7c4f3a .
-
-inspectionpoint:0961419f-b2a7-524b-bde9-d6fbdccc9e77 a eCH-0264:InspectionPoint ;
-    schema:name "Feldkalender oder Kulturblätter, Wiesenkalender oder Wiesenjournal vorhanden und vollständig"@de,
-        "Carnet des champs ou fiches de cultures, calendrier fourrager ou carnet des prés disponibles et complets"@fr,
-        "Libretto dei campi o schede delle colture, calendario foraggero o libretto dei prati disponibili e completi"@it ;
-    schema:description "Es müssen min. folgende Angaben eingetragen sein: Feldkalender: - Sorte - Vorkultur - Bodenbearbeitung - Düngung - Pflanzenbehandlung - Ernte Wiesenjournal: - Nutzungsart - Düngung - Pflanzenbehandlung"@de,
-        "Les indications suivantes doivent figurer au minimum : Carnet des champs: - variété - culture précédente - travail du sol - fumure - traitement phytosanitaire - récolte Carnet des prés: - mode d'utilisation - fumure - traitement phytosanitaire"@fr,
-        "Vanno inseriti almeno i seguenti dati: Libretto dei campi: - varietà - coltura precendente - lavorazione del suolo - concimazione - trattamento delle piante - raccolto Registro dei prati: - tipo di utilizzo - concimazione - trattamento delle piante"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD8F1D05E0532D0E870A0EAF" ;
         schema:name "07.02_2024, 02"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:6a37ac1b-640c-55be-8d13-33c7dac9a386 ;
-    eCH-0264:checks condition:e3349ab5-0265-5494-a274-eb077ccaeb03 ,
-        condition:891a9e1a-b17b-5a6f-8a3e-b9296b9c37c4 ,
-        condition:f0d5b425-58da-5f1d-b141-e99345fbf2e2 ,
-        condition:9f047433-117f-5e83-8585-2ab3ce32baa0 .
-
-inspectionpoint:2d065772-6c04-5870-9f0d-265102e54244 a eCH-0264:InspectionPoint ;
-    schema:name "Nährstoffbilanz vorhanden und vollständig"@de,
-        "Bilan de fumure disponible et complet"@fr,
-        "Bilancio delle sostanze nutritive disponibile e completo"@it ;
-    schema:description "Bei der Kontrolle ist die abgeschlossene Nährstoffbilanz des Vorjahres (mit den Bewirtschaftungsdaten des Vorjahres) massgebend. Berechnungsperiode ist das Kalenderjahr. Die Auszüge aus HODUFLU sind auf der Kontrolle vorzuweisen."@de,
-        "Lors du contrôle c'est le bilan de fumure bouclé de l'année précédente (comprenant les données relatives à la gestion) qui est déterminant. L'exercice comptable correspond à l'année civile. Les extraits issus de HODUFLU doivent être présentés lors du contrôle."@fr,
-        "Per il controllo è determinante il bilancio delle sostanze nutritive chiuso dell'anno precedente (con i dati sulla gestione dell'anno precedente). Il periodo di calcolo è l'anno civile. Nel controllo vanno presentati gli estratti di HODUFLU"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBD901D05E0532D0E870A0EAF" ;
-        schema:name "07.02_2024, 03"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:6a37ac1b-640c-55be-8d13-33c7dac9a386 ;
-    eCH-0264:checks condition:574a5010-62b5-5700-90f0-07e7bbfbeea4 ,
-        condition:44e33988-b709-5d99-baf0-4e50ee260b0c ,
-        condition:1791b4e3-33cc-55dd-9b4e-8d38ffc31af0 .
-
-inspectionpoint:dc4d6438-4ccc-5036-89be-9d62a77f4b85 a eCH-0264:InspectionPoint ;
-    schema:name "Vereinfachte Nährstoffbilanzierung vorhanden und vollständig"@de,
-        "Bilan de fumure simplifié disponible et complet"@fr,
-        "Bilancio semplificato delle sostanze nutritive disponibile e completo"@it ;
-    schema:description "Bei der Kontrolle der vereinfachten Nährstoffbilanz ist die abgeschlossene Nährstoffbilanz des Vorjahres (mit den Bewirtschaftungsdaten des Vorjahres) massgebend. Berechnungsperiode ist das Kalenderjahr. Die Auszüge aus HODUFLU sind auf der Kontrolle vorzuweisen."@de,
-        "Lors du contrôle c'est le bilan de fumure bouclé de l'année précédente (comprenant les données relatives à la gestion) qui est déterminant. L'exercice comptable correspond à l'année civile. Les extraits issus de HODUFLU doivent être présentés lors du contrôle."@fr,
-        "Per il controllo è determinante il bilancio delle sostanze nutritive chiuso dell'anno precedente (con i dati sulla gestione dell'anno precedente). Il periodo di calcolo è l'anno civile. Nel controllo vanno presentati gli estratti di HODUFLU"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "060383F0A1EE4D03AF6BFE3D879B7A82" ;
-        schema:name "07.02_2024, 04"
-    ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:6a37ac1b-640c-55be-8d13-33c7dac9a386 ;
-    eCH-0264:checks condition:574a5010-62b5-5700-90f0-07e7bbfbeea4 .
-
-inspectionpoint:d0c83c9d-d0c4-59e1-a5a8-ec24df1f5f1e a eCH-0264:InspectionPoint ;
-    schema:name "Fruchtfolgerapport oder Formular der Kulturanteile vorhanden und vollständig"@de,
-        "Rapport sur la rotation des cultures ou formulaire sur les parts de cultures disponible et complet"@fr,
-        "Rapporto sulla rotazione delle colture o modulo delle quote delle diverse colture disponibile e completo"@it ;
-    schema:description "Nur für Betriebe mit mehr als 3 ha offener Ackerfläche. Bei Flächenbewirtschaftung auf anderen Betrieben muss der Fruchtfolgerapport dieser Betriebe vorgelegt werden."@de,
-        "Uniquement pour les exploitations comptant plus de 3 ha de terres ouvertes. En cas d'exploitation de surfaces appartenant à d'autres exploitations, le rapport d'assolement de ces exploitations doit être présenté."@fr,
-        "Solo per aziende con più di 3 ha di superficie coltiva aperta. Per la gestione di superfici di altre aziende deve essere presentato il rapporto di avvicendamento delle colture di tali aziende."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD911D05E0532D0E870A0EAF" ;
         schema:name "07.02_2024, 05"
     ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:6a37ac1b-640c-55be-8d13-33c7dac9a386 ;
-    eCH-0264:checks condition:9f047433-117f-5e83-8585-2ab3ce32baa0 .
+    schema:position 4 ;
+    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
+    eCH-0264:checks condition:71d5e949-795b-535b-9926-f5838a7c4f3a ,
+        condition:891a9e1a-b17b-5a6f-8a3e-b9296b9c37c4 ,
+        condition:9f047433-117f-5e83-8585-2ab3ce32baa0 ,
+        condition:e3349ab5-0265-5494-a274-eb077ccaeb03 ,
+        condition:f0d5b425-58da-5f1d-b141-e99345fbf2e2 .
 
-inspectionpoint:ee0b56ab-161a-533d-984b-8d2aa7e0ac4d a eCH-0264:InspectionPoint ;
-    schema:name "Übrige Formulare vorhanden und vollständig"@de,
-        "Autres formulaires disponibles et complets"@fr,
-        "Altri moduli disponibili e completi"@it ;
-    schema:description "Übrige Formulare: Hofdüngerlieferscheine bzw. Auszüge aus HODUFLU, Aufzeichnungen NPr-Futter usw. vorhanden und vollständig"@de,
-        "Autres formulaires : bulletins de livraison des engrais de ferme ou extraits de HODUFLU, enregistrements des aliments appauvris NPr, etc. disponibles et complets"@fr,
-        "Altri moduli: bollettini di consegna per il concime aziendale o estratti da HODUFLU, registrazioni alimenti NPr, ecc. disponibili e completi"@it ;
+inspectionpoint:2d065772-6c04-5870-9f0d-265102e54244 a eCH-0264:InspectionPoint ;
+    schema:name "Nährstoffbilanz-Unterlagen und HODUFLU-Auszüge"@de,
+        "Documents du bilan de fumure et extraits HODUFLU"@fr,
+        "Documenti del bilancio di concimazione ed estratti HODUFLU"@it ;
+    schema:description "Massgebend ist die abgeschlossene Nährstoffbilanz des Vorjahres mit den Bewirtschaftungsdaten des Vorjahres, auch bei der vereinfachten Nährstoffbilanz; Berechnungsperiode ist das Kalenderjahr. Die Auszüge aus HODUFLU sind bei der Kontrolle vorzuweisen. Auch die übrigen Unterlagen wie Hofdüngerlieferscheine und Aufzeichnungen zum NPr-Futter müssen vorhanden und vollständig sein."@de,
+        "Le bilan de fumure bouclé de l'année précédente, établi avec les données d'exploitation de l'année précédente, est déterminant, également pour le bilan de fumure simplifié; la période de calcul est l'année civile. Les extraits de HODUFLU doivent être présentés lors du contrôle. Les autres documents, tels que les bulletins de livraison d'engrais de ferme et les enregistrements concernant les aliments NPr, doivent également être disponibles et complets."@fr,
+        "È determinante il bilancio delle sostanze nutritive concluso dell'anno precedente, con i dati di gestione dell'anno precedente, anche per il bilancio semplificato; il periodo di calcolo è l'anno civile. Gli estratti di HODUFLU vanno esibiti al momento del controllo. Anche gli altri documenti, come i bollettini di consegna dei concimi aziendali e le registrazioni relative ai foraggi NPr, devono essere disponibili e completi."@it ;
     schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBD901D05E0532D0E870A0EAF" ;
+        schema:name "07.02_2024, 03"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "060383F0A1EE4D03AF6BFE3D879B7A82" ;
+        schema:name "07.02_2024, 04"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD921D05E0532D0E870A0EAF" ;
         schema:name "07.02_2024, 06"
     ] ;
-    schema:position 6 ;
-    schema:isPartOf checklist:6a37ac1b-640c-55be-8d13-33c7dac9a386 ;
-    eCH-0264:checks condition:44e33988-b709-5d99-baf0-4e50ee260b0c .
+    schema:position 14 ;
+    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
+    eCH-0264:checks condition:574a5010-62b5-5700-90f0-07e7bbfbeea4 ,
+        condition:44e33988-b709-5d99-baf0-4e50ee260b0c ,
+        condition:1791b4e3-33cc-55dd-9b4e-8d38ffc31af0 .
 
 inspectionpoint:8be4de45-f9ed-5536-a53f-a64b670b5c27 a eCH-0264:InspectionPoint ;
-    schema:name "Angemessener Anteil Biodiversitätsförderflächen"@de,
-        "Part appropriée de surfaces de promotion de la biodiversité"@fr,
-        "Quota adeguata di superfici per la promozione della biodiversità"@it ;
+    schema:name "Anteil Biodiversitätsförderflächen und Inventarobjekte"@de,
+        "Part de SPB et objets des inventaires nationaux"@fr,
+        "Quota di SPB e oggetti degli inventari nazionali"@it ;
     schema:description "Biodiversitätsförderfläche: mindestens 7 Prozent der LN (3,5 Prozent bei Spezialkulturen). Betriebe mit Auslandflächen: geforderter Anteil BFF nur auf der Inlandfläche Für jede Produktionsstätte: nur BFF in einer Fahrdistanz von max. 15 km Hochstammbäume werden bis max. zur Hälfte des geforderten Anteils BFF angerechnet."@de,
         "Surface de promotion de la biodiversité : au moins 7 % de la SAU (3,5 % pour les cultures spéciales). Exploitations avec surfaces situées à l'étranger : part requise de SPB uniquement sur la surface suisse. Pour chaque unité de production : uniquement les SPB situées à 15 km de distance par la route, au max. Les arbres fruitiers haute-tige ne peuvent pas représenter plus de la moitié de la part requise de SPB."@fr,
         "Superficie per la promozione della biodiversità: almeno 7% della SAU (3,5% per le colture speciali) Aziende con superfici all'estero: quota richiesta di SPB soltanto sulla superficie all'interno del Paese Per ogni unità di produzione: soltanto SPB a una distanza di percorso massima di 15 km Gli alberi ad alto fusto vengono computati al massimo per la metà della quota richiesta di SPB."@it ;
@@ -456,80 +221,53 @@ inspectionpoint:8be4de45-f9ed-5536-a53f-a64b670b5c27 a eCH-0264:InspectionPoint 
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC5671D05E0532D0E870A0EAF" ;
         schema:name "07.03_2025, 01"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:d871e564-706c-5126-a26d-8e4f625ce7bf ;
-    eCH-0264:checks condition:06412d9a-53c3-5796-9221-d8a2c1e8df24 ,
-        condition:eb95f2d4-a750-52af-b9f5-41609c856b7c .
-
-inspectionpoint:f3b60756-a05a-5f9a-b087-00bab7803907 a eCH-0264:InspectionPoint ;
-    schema:name "Wiesenstreifen entlang Wegen und Strassen"@de,
-        "Bande herbeuse le long des chemins et des routes"@fr,
-        "Bordi inerbiti lungo sentieri e strade"@it ;
-    schema:description "Wiesenstreifen von mindestens 0.5 m entlang Wegen und Strassen (gemessen ab Kofferung)"@de,
-        "Bande herbeuse d'au moins 0,5 m le long des chemins et des routes (mesurée à partir du coffre)"@fr,
-        "Bordi inerbiti di almeno 0.5 m lungo sentieri e strade (misurati dalla massicciata)"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB1991D05E0532D0E870A0EAF" ;
-        schema:name "07.04_2021, 01"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:e9a85ded-9bb6-5326-b791-031a05db61b6 ;
-    eCH-0264:checks condition:53d2a88e-c3a6-50db-bdfc-9f15200a6040 .
-
-inspectionpoint:2ac15346-66e8-5f25-9340-1b111ab56519 a eCH-0264:InspectionPoint ;
-    schema:name "Pufferstreifen an Wäldern, Hecken, Feld- und Ufergehölzen und an Gewässern"@de,
-        "Bordures tampon le long de cours d'eau, de lisières de forêt, de haies, de bosquets champêtres et de berges boisées"@fr,
-        "Fasce tampone lungo boschi, siepi, boschetti campestri e rivieraschi e corsi d'acqua"@it ;
-    schema:description "Pufferstreifen (Grün- oder Streueflächenstreifen) entlang Wäldern, Hecken, Feld- und Ufergehölzen von mindestens 3 m. Kein PSM-Einsatz, ausser Einzelstockbehandlungen, und keine Düngung. Pufferstreifen entlang von Oberflächengewässern: ein Grün- oder Streueflächenstreifen oder ein Ufergehölz von mindestens 6 Metern Breite. Auf den ersten 3 Metern dürfen weder Dünger noch PSM ausgebracht werden. Ab dem dritten Meter dürfen keine PSM (Ausnahme Einzelstock-behandlungen) ausgebracht werden. Der Pufferstreifen entlang von Oberflächengewässern darf nur umgebrochen werden, wenn im Rahmen von Anhang 4 Ziffer 1.1.4 DZV die Fläche ökologisch aufgewertet wird."@de,
-        "Bordures tampon (bande de surface herbagère ou de surface à litière) d'au moins 3 m le long de lisières de forêt, de haies, de bosquets champêtres et de berges boisées. Pas de PPh, à l'exception du traitement plante par plante, et pas de fumure. Bordures tampon le long des eaux superficielles : une bande de surface herbagère ou de surface à litière ou une berge boisée, d'une largeur minimale de 6 m. Sur les 3 premiers mètres aucune fumure ni aucun PPh ne doit être épandu. A partir du 3e mètre, aucun PPh ne doit être utilisé (à l'exception du traitement plante par plante). La bordure tampon le long des eaux superficielles ne peut être labourée que si, dans le cadre de l’annexe 4, ch. 1.1.4, OPD la surface est revalorisée sur le plan écologique."@fr,
-        "Fasce tampone (fascia di superficie inerbita o da strame) lungo boschi, siepi, boschetti campestri e rivieraschi di almeno 3 m. Nessun utilizzo di PF, fatti salvi i trattamenti pianta per pianta, e nessun concime. Fasce tampone lungo i corsi d'acqua superficiali: fascia di superficie inerbita o da strame o boschetto rivierasco di al-mento 6 metri di larghezza. Sui primi 3 m non devono essere utilizzati concimi né PF. Dal terzo metro non devono essere utilizzati PF (fatti salvi i trattamenti pianta per pianta). La fascia tampone lungo i corsi d’acqua superficiali può essere arata soltanto se nel quadro dell’allegato 4 numero 1.1.4 OPD la superficie è oggetto di una valorizzazione ecologica."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB19A1D05E0532D0E870A0EAF" ;
-        schema:name "07.04_2021, 02"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:e9a85ded-9bb6-5326-b791-031a05db61b6 ;
-    eCH-0264:checks condition:df5a2dfc-158c-5209-bb79-a169c920c392 ,
-        condition:1c8c4fe5-5ea9-5931-b72d-809a5d2cf7a4 ,
-        condition:2b82d5f7-98e0-5711-b6db-19cfb4d6610b ,
-        condition:7c49f650-03e4-5090-92ac-ed627b1af9fb .
-
-inspectionpoint:9a75036a-e73c-54b8-a723-524a4bae89bb a eCH-0264:InspectionPoint ;
-    schema:name "Keine Lagerung nicht zugelassener Materialien auf Pufferstreifen"@de,
-        "Pas de dépôt de matériel non admis sur les bordures tampons"@fr,
-        "Nessun deposito sulle fasce tampone di materiale non autorizzato"@it ;
-    schema:description "Keine Lagerung nicht zugelassener Materialien auf Pufferstreifen (Siloballen, Hofdünger oder Kompost etc.). Vorübergehende Holzlagerung erlaubt, falls Holz unbehandelt und als BFF angemeldete Flächen in ihrer Qualität nicht beeinträchtigt werden."@de,
-        "Pas de dépôt de matériel non admis sur les bordures tampons (balles d'ensilage, tas de fumier ou compost, etc.). Le stockage temporaire de bois est admis, à condition que le bois ne soit pas traité et que cela ne porte pas atteinte à la qualité des surfaces enregistrées comme surfaces SPB."@fr,
-        "Nessun deposito sulle fasce tampone di materiale non autorizzato (balle d'insilati, concime aziendale o compost, ecc.) È consentito lo stoccaggio temporaneo di legname se quest'ultimo non è trattato e non viene pregiudicata la qualità delle superfici notificate come SPB."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB19B1D05E0532D0E870A0EAF" ;
-        schema:name "07.04_2021, 03"
-    ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:e9a85ded-9bb6-5326-b791-031a05db61b6 ;
-    eCH-0264:checks condition:cb77097e-aeeb-5cf2-8e90-a7d4c8631ce8 .
-
-inspectionpoint:12822a22-ffc0-5aa6-be1e-854e8566b35d a eCH-0264:InspectionPoint ;
-    schema:name "Vorschriftsgemässe Bewirtschaftung von Objekten in Inventaren nationaler Bedeutung, inklusive der dazugehörigen Pufferzonen, bei vorliegendem rechtskräftigen Entscheid"@de,
-        "Exploitation conforme aux prescriptions des objets inscrits dans les inventaires d'importance nationale, y compris les zones tampon, lorsqu'il existe une décision exécutoire"@fr,
-        "Gestione conforme alle prescrizioni di oggetti in inventari d'importanza nazionale, inclusa quella delle rispettive zone tampone, con decisione cresciuta in giudicato"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC5691D05E0532D0E870A0EAF" ;
         schema:name "07.05_2016, 01"
     ] ;
     schema:position 1 ;
-    schema:isPartOf checklist:2f2974f2-9feb-54a2-8547-df1a9a6764bb ;
-    eCH-0264:checks condition:c0344f2d-d696-570e-b0f3-1d0174a17682 ,
+    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
+    eCH-0264:checks condition:06412d9a-53c3-5796-9221-d8a2c1e8df24 ,
+        condition:eb95f2d4-a750-52af-b9f5-41609c856b7c ,
+        condition:c0344f2d-d696-570e-b0f3-1d0174a17682 ,
         condition:da6145a1-2e85-5ceb-b314-5d48ab92ef0d .
+
+inspectionpoint:f3b60756-a05a-5f9a-b087-00bab7803907 a eCH-0264:InspectionPoint ;
+    schema:name "Pufferstreifen entlang von Wegen, Gehölzen und Gewässern"@de,
+        "Bordures tampon le long des chemins, haies, forêts et eaux"@fr,
+        "Fasce tampone lungo strade, siepi, boschi e acque"@it ;
+    schema:description "Entlang von Wegen und Strassen wird der Wiesenstreifen ab der Kofferung gemessen. Die Pufferstreifen entlang von Wäldern, Hecken, Feld- und Ufergehölzen sind Grün- oder Streueflächenstreifen; Pflanzenschutzmittel sind dort nur als Einzelstockbehandlung zulässig. Entlang von Oberflächengewässern besteht der Pufferstreifen aus einem Grün- oder Streueflächenstreifen oder einem Ufergehölz: Auf den ersten 3 m sind weder Dünger noch Pflanzenschutzmittel erlaubt, ab dem dritten Meter keine Pflanzenschutzmittel ausser Einzelstockbehandlungen. Umgebrochen werden darf er nur, wenn die Fläche im Rahmen von Anhang 4 Ziffer 1.1.4 DZV ökologisch aufgewertet wird. Nicht gelagert werden dürfen etwa Siloballen, Hofdünger oder Kompost; vorübergehende Holzlagerung ist erlaubt, wenn das Holz unbehandelt ist und als BFF angemeldete Flächen in ihrer Qualität nicht beeinträchtigt werden."@de,
+        "Le long des chemins et des routes, la bande herbeuse est mesurée à partir du coffre. Les bordures tampon le long des forêts, des haies, des bosquets champêtres et des berges boisées sont des bandes de surface herbagère ou de surface à litière; les produits phytosanitaires n'y sont admis que pour le traitement plante par plante. Le long des eaux de surface, la bordure tampon consiste en une bande de surface herbagère ou de surface à litière ou en une berge boisée: sur les trois premiers mètres, ni engrais ni produits phytosanitaires ne sont autorisés; à partir du troisième mètre, aucun produit phytosanitaire, sauf pour le traitement plante par plante. Elle ne peut être labourée que si la surface est revalorisée sur le plan écologique dans le cadre de l'annexe 4, ch. 1.1.4, OPD. Il est interdit d'y entreposer par exemple des balles d'ensilage, des engrais de ferme ou du compost; l'entreposage temporaire de bois est permis si le bois n'est pas traité et si la qualité des surfaces annoncées comme SPB n'est pas altérée."@fr,
+        "Lungo sentieri e strade la striscia di prato è misurata a partire dalla massicciata. Le fasce tampone lungo boschi, siepi, boschetti campestri e rivieraschi sono strisce di superficie inerbita o di terreno da strame; i prodotti fitosanitari vi sono ammessi solo per il trattamento pianta per pianta. Lungo le acque superficiali la fascia tampone consiste in una striscia di superficie inerbita o di terreno da strame oppure in un boschetto rivierasco: sui primi tre metri non sono consentiti né concimi né prodotti fitosanitari; dal terzo metro nessun prodotto fitosanitario, salvo il trattamento pianta per pianta. Può essere dissodata solo se la superficie viene rivalorizzata ecologicamente nell'ambito dell'allegato 4 numero 1.1.4 OPD. Non possono esservi depositati ad esempio balle di insilato, concimi aziendali o composta; il deposito temporaneo di legname è consentito se il legno non è trattato e se la qualità delle superfici annunciate come SPB non è compromessa."@it ;
+    schema:identifier [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEB1991D05E0532D0E870A0EAF" ;
+        schema:name "07.04_2021, 01"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEB19A1D05E0532D0E870A0EAF" ;
+        schema:name "07.04_2021, 02"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEB19B1D05E0532D0E870A0EAF" ;
+        schema:name "07.04_2021, 03"
+    ] ;
+    schema:position 18 ;
+    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
+    eCH-0264:checks condition:53d2a88e-c3a6-50db-bdfc-9f15200a6040 ,
+        condition:1c8c4fe5-5ea9-5931-b72d-809a5d2cf7a4 ,
+        condition:2b82d5f7-98e0-5711-b6db-19cfb4d6610b ,
+        condition:7c49f650-03e4-5090-92ac-ed627b1af9fb ,
+        condition:cb77097e-aeeb-5cf2-8e90-a7d4c8631ce8 ,
+        condition:df5a2dfc-158c-5209-bb79-a169c920c392 .
 
 inspectionpoint:b9f21855-8184-5415-bf6a-54e504c5525e a eCH-0264:InspectionPoint ;
     schema:name "Variante 1: Anbaupausen eingehalten"@de,
@@ -544,44 +282,34 @@ inspectionpoint:b9f21855-8184-5415-bf6a-54e504c5525e a eCH-0264:InspectionPoint 
         schema:value "57A74BCEC0921D05E0532D0E870A0EAF" ;
         schema:name "07.06_2021, 01"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:7388bb1d-3096-5d63-bbfc-de3a67cbf6a1 ;
+    schema:position 20 ;
+    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
     eCH-0264:checks condition:19caefc0-d6e7-5139-95ae-b36a5fc3d868 .
 
 inspectionpoint:6c1090c8-cad8-5563-9ca5-c264c84fad50 a eCH-0264:InspectionPoint ;
-    schema:name "Variante 2: Mindestens 4 Kulturen auf der Ackerfläche"@de,
-        "Variante 2 : au moins 4 cultures sur la surface arable"@fr,
-        "Variante 2: almeno 4 colture sulla superficie coltiva"@it ;
-    schema:description "Für Betriebe mit mehr als 3 ha offener Ackerfläche: Mindestens vier verschiedene Ackerkulturen vorhanden (auf der Alpensüdseite gelten jährlich drei Kulturen als Minimum). Buntbrache, Rotationsbrache, Ackersaum und Kunstwiesen (max. 6 J. alt) gelten auch als anrechenbare Kulturen. Kulturen mit weniger als 10 % können zusammengezählt werden und gelten beim Überschreiten von 10 % als eine bis drei Kulturen gemäss Tabelle."@de,
-        "Pour les exploitations de plus de 3 ha de terres ouvertes: au moins quatre cultures différentes (sur le versant sud des Alpes : au minimum 3 cultures). Les jachères florales, les ourlets sur terre assolée et les prairies artificielles (max. 6 ans en place) comptent aussi comme cultures imputables. Les cultures avec moins de 10 % peuvent être additionnées ; si le total dépasse 10 %, elles comptent comme une à trois cultures selon le tableau."@fr,
-        "Per le aziende con oltre 3 ha di superficie coltiva aperta: almeno 4 colture campicole diverse (a Sud delle Alpi: almeno 3 colture all'anno). I maggesi fioriti, i maggesi da rotazione, le strisce su superficie coltiva e i prati artificiali (di 6 anni max.) sono altresì considerati colture computabili. Le quote di colture inferiori al 10% possono essere sommate e se superano il 10% vengono considerate come 1-3 colture conformemente alla tabella."@it ;
+    schema:name "Fruchtfolge Variante 2: Anzahl Kulturen und Kulturanteile"@de,
+        "Assolement variante 2: nombre et parts des cultures"@fr,
+        "Avvicendamento variante 2: numero e quote delle colture"@it ;
+    schema:description "Die Anforderungen gelten für Betriebe mit mehr als 3 ha offener Ackerfläche. Auf der Alpensüdseite genügen jährlich drei Kulturen. Buntbrache, Rotationsbrache, Ackersaum und höchstens sechs Jahre alte Kunstwiesen gelten als anrechenbare Kulturen. Kulturen mit weniger als 10 Prozent Anteil können zusammengezählt werden und gelten beim Überschreiten von 10 Prozent gemäss Tabelle als eine bis drei Kulturen. Zudem wird der jährliche maximale Anteil der Hauptkulturen an der Ackerfläche eingehalten."@de,
+        "Les exigences s'appliquent aux exploitations comptant plus de 3 ha de terres ouvertes. Au sud des Alpes, trois cultures par année suffisent. Les jachères florales, les jachères tournantes, les ourlets sur terres assolées et les prairies temporaires de six ans au plus sont considérés comme des cultures imputables. Les cultures représentant moins de 10 % peuvent être additionnées et comptent, lorsqu'elles dépassent ensemble 10 %, pour une à trois cultures selon le tableau. En outre, la part annuelle maximale des cultures principales dans les terres assolées est respectée."@fr,
+        "Le esigenze si applicano alle aziende con più di 3 ha di superficie coltiva aperta. Sul versante sud delle Alpi bastano tre colture all'anno. Maggesi fioriti, maggesi da rotazione, strisce su superficie coltiva e prati artificiali di al massimo sei anni valgono come colture computabili. Le colture con una quota inferiore al 10 per cento possono essere sommate e, se insieme superano il 10 per cento, valgono come una fino a tre colture secondo la tabella. Inoltre è rispettata la quota annua massima delle colture principali rispetto alla superficie coltiva."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC0931D05E0532D0E870A0EAF" ;
         schema:name "07.06_2021, 02"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:7388bb1d-3096-5d63-bbfc-de3a67cbf6a1 ;
-    eCH-0264:checks condition:9993b9a4-579d-558a-88d5-9b79c49d725e .
-
-inspectionpoint:294f39c1-b171-5efc-a1bf-f19cde835b18 a eCH-0264:InspectionPoint ;
-    schema:name "Variante 2: Kulturanteile eingehalten"@de,
-        "Variante 2 : respecter les parts de cultures"@fr,
-        "Variante 2: quote colturali rispettate"@it ;
-    schema:description "Für Betriebe mit mehr als 3 ha offener Ackerfläche: Der jährliche maximale Anteil der Hauptkulturen an der Ackerfläche wird eingehalten"@de,
-        "Pour les exploitations de plus de 3 ha de terres ouvertes : la part annuelle maximale des cultures principales sur les terres assolées est respectée"@fr,
-        "Per le aziende con oltre 3 ettari di superficie coltiva aperta: la quota annua massima delle colture principali rispetto alla superficie coltiva è rispettata"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC0941D05E0532D0E870A0EAF" ;
         schema:name "07.06_2021, 03"
     ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:7388bb1d-3096-5d63-bbfc-de3a67cbf6a1 ;
-    eCH-0264:checks condition:6192693d-20d3-5aad-b244-be8e560ba3eb ,
-        condition:15cf5d44-1c3e-5046-8e7e-7bf71ef74eec .
+    schema:position 9 ;
+    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
+    eCH-0264:checks condition:9993b9a4-579d-558a-88d5-9b79c49d725e ,
+        condition:15cf5d44-1c3e-5046-8e7e-7bf71ef74eec ,
+        condition:6192693d-20d3-5aad-b244-be8e560ba3eb .
 
 inspectionpoint:c42d05b4-1c4f-557c-9b03-0b954afb2ded a eCH-0264:InspectionPoint ;
     schema:name "Gemüsebau: Anforderungen bezüglich Belegungen bzw. Anbaupausen eingehalten"@de,
@@ -596,87 +324,67 @@ inspectionpoint:c42d05b4-1c4f-557c-9b03-0b954afb2ded a eCH-0264:InspectionPoint 
         schema:value "57A74BCEC0951D05E0532D0E870A0EAF" ;
         schema:name "07.06_2021, 04"
     ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:7388bb1d-3096-5d63-bbfc-de3a67cbf6a1 ;
+    schema:position 10 ;
+    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
     eCH-0264:checks condition:8b263ef4-d004-5926-b6f7-16e0a11dbf7d .
 
 inspectionpoint:292dd5fc-cc02-5bb2-beaf-e61bd8a93235 a eCH-0264:InspectionPoint ;
-    schema:name "Bio-Betriebe: Anforderungen bezüglich Begrünung der offenen Ackerfläche eingehalten"@de,
-        "Exploitations bio: respecter les exigences concernant l'enherbement des terres ouvertes"@fr,
-        "Aziende biologiche: esigenze relative all'inerbimento della superficie coltiva aperta adempiute"@it ;
-    schema:description "Anforderungen an Grünlandanteil und Begrünung im Winter gemäss fachspezifischen und anerkannten Richtlinien erfüllt"@de,
-        "Respecter les exigences concernant la part de surfaces herbagères et l'enherbement en hiver selon les directives spécifiques et reconnues"@fr,
-        "Esigenze relative alla quota di superficie inerbita e all'inerbimento invernale secondo le direttive tecniche specifiche e riconosciute adempiute"@it ;
+    schema:name "Bio-Betriebe: Begrünung der Ackerfläche und Anbaupausen"@de,
+        "Exploitations bio: couverture du sol et pauses de culture"@fr,
+        "Aziende bio: copertura del suolo e pause colturali"@it ;
+    schema:description "Massgebend sind die fachspezifischen und anerkannten Richtlinien: Deren Anforderungen an den Grünlandanteil und an die Begrünung im Winter sowie an die Anbaupausen sind erfüllt."@de,
+        "Les directives spécifiques reconnues sont déterminantes: leurs exigences concernant la part de surfaces herbagères, la couverture du sol en hiver ainsi que les pauses entre les cultures sont remplies."@fr,
+        "Sono determinanti le direttive specifiche riconosciute: le loro esigenze relative alla quota di superficie inerbita, all'inerbimento invernale e alle pause colturali sono adempiute."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC0961D05E0532D0E870A0EAF" ;
         schema:name "07.06_2021, 05"
-    ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:7388bb1d-3096-5d63-bbfc-de3a67cbf6a1 ;
-    eCH-0264:checks condition:709cede9-1620-515d-bc05-11686ebc9f94 ,
-        condition:06a89769-2fd1-5a07-b3e9-44df20d504b7 .
-
-inspectionpoint:b055e3e7-5ef7-5c07-a53b-bad32fd1dcb0 a eCH-0264:InspectionPoint ;
-    schema:name "Bio-Betriebe: Anbaupausen eingehalten"@de,
-        "Exploitations biologiques: les pauses entre les cultures sont respectées"@fr,
-        "Aziende biologiche: pause colturali rispettate"@it ;
-    schema:description "Anforderungen an Anbaupausen gemäss fachspezifischen und anerkannten Richtlinien erfüllt"@de,
-        "Les exigences relatives aux pauses entre les cultures selon les directives spécifiques reconnues sont remplies"@fr,
-        "Esigenze relative alle pause colturali secondo le direttive tecniche specifiche e riconosciute adempiute"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC0971D05E0532D0E870A0EAF" ;
         schema:name "07.06_2021, 06"
     ] ;
-    schema:position 6 ;
-    schema:isPartOf checklist:7388bb1d-3096-5d63-bbfc-de3a67cbf6a1 ;
-    eCH-0264:checks condition:45fe0633-e59b-57bf-9803-6fb1f263a6e9 .
+    schema:position 5 ;
+    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
+    eCH-0264:checks condition:709cede9-1620-515d-bc05-11686ebc9f94 ,
+        condition:06a89769-2fd1-5a07-b3e9-44df20d504b7 ,
+        condition:45fe0633-e59b-57bf-9803-6fb1f263a6e9 .
 
 inspectionpoint:ba5b4b63-dbbe-5d07-be52-485896b85fe4 a eCH-0264:InspectionPoint ;
-    schema:name "Anforderungen bezüglich Bodenbedeckung eingehalten"@de,
-        "Respecter les exigences en matière de couverture du sol"@fr,
-        "Esigenze relative alla copertura del suolo adempiute"@it ;
-    schema:description "Für Betriebe mit mehr als 3 ha offene Ackerfläche in der Talzone, Hügelzone oder Bergzone I: Bodenbedeckung vorhanden, Saat vorhanden. Für die Biolandwirte gelten andere, spezifische Regelungen."@de,
-        "Pour les exploitations comprenant plus de 3 ha de terres ouvertes dans la région de plaine, celle des collines ou dans la zone de montagne I : Couverture du sol présente, semis effectué. Pour les exploitations bio: respecter les exigences selon les directives spécifiques et reconnues."@fr,
-        "Per le aziende con più di 3 ha di superfici coltive aperte nella zona di pianura, nella zona collinare o nella zona di montagna I: Copertura del suolo effettuata, semina effettuata. Per gli agricoltori dediti all'agricoltura biologica si applicano le esigenze secondo le direttive specifiche riconosciute."@it ;
+    schema:name "Bodenschutz: Bodenbedeckung und Erosion"@de,
+        "Protection du sol: couverture du sol et érosion"@fr,
+        "Protezione del suolo: copertura del suolo ed erosione"@it ;
+    schema:description "Die Bodenbedeckung ist für Betriebe mit mehr als 3 ha offener Ackerfläche in der Talzone, der Hügelzone oder der Bergzone I zu prüfen: Die Saat beziehungsweise die Bodenbedeckung ist vorhanden. Für Biobetriebe gelten andere, spezifische Regelungen. Auf den Flächen sind keine bewirtschaftungsbedingten Bodenabträge sichtbar."@de,
+        "La couverture du sol est à vérifier pour les exploitations comptant plus de 3 ha de terres ouvertes en zone de plaine, en zone des collines ou en zone de montagne I: le semis ou la couverture du sol est en place. D'autres règles, spécifiques, s'appliquent aux exploitations bio. Aucune perte de sol due à l'exploitation n'est visible sur les surfaces."@fr,
+        "La copertura del suolo va verificata per le aziende con più di 3 ha di superficie coltiva aperta nella zona di pianura, nella zona collinare o nella zona di montagna I: la semina o la copertura del suolo è presente. Per le aziende biologiche valgono altre regole specifiche. Sulle superfici non sono visibili perdite di suolo dovute alla gestione."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC2511D05E0532D0E870A0EAF" ;
         schema:name "07.07_2021, 01"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:27f78490-0508-528a-b00c-afcffefd3ebc ;
-    eCH-0264:checks condition:fb552f3a-6ba9-5aad-a856-640230012d94 .
-
-inspectionpoint:b66886ab-ccf5-53ce-a576-8e799d4ccb73 a eCH-0264:InspectionPoint ;
-    schema:name "Anforderungen bezüglich Erosionsschutz eingehalten"@de,
-        "Respecter les exigences en matière de protection contre l'érosion"@fr,
-        "Esigenze relative alla protezione contro l'erosione adempiute"@it ;
-    schema:description "Keine bewirtschaftungsbedingten Bodenabträge sichtbar"@de,
-        "Pas de pertes de sol visible due à l'exploitation"@fr,
-        "Nessuna perdita visibile di suolo dovuta alla gestione"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC2521D05E0532D0E870A0EAF" ;
         schema:name "07.07_2021, 02"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:27f78490-0508-528a-b00c-afcffefd3ebc ;
-    eCH-0264:checks condition:16ef95d6-019b-5004-b5cd-6bb52ecf1e13 ,
+    schema:position 6 ;
+    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
+    eCH-0264:checks condition:fb552f3a-6ba9-5aad-a856-640230012d94 ,
+        condition:16ef95d6-019b-5004-b5cd-6bb52ecf1e13 ,
         condition:4f6578cd-9fd4-5fa0-b72e-13f15a4cfc79 .
 
 inspectionpoint:33658996-2116-5440-bbe5-9982c20215bc a eCH-0264:InspectionPoint ;
-    schema:name "Korrekter Einsatz von Pflanzenschutzmitteln (Getreide, Mais, Kartoffeln, Rüben)"@de,
-        "Utilisation correcte des produits phytosanitaires (céréales, maïs, pommes de terre, betteraves)"@fr,
-        "Corretto impiego di prodotti fitosanitari (cereali, mais, patate, barbabietole)"@it ;
-    schema:description "Nur zugelassene PSM eingesetzt (gemäss PSM-Verzeichnis des BLV); keine Winterbehandlung (15. Nov - 15. Feb); Schadschwelle erhoben und eingetragen; Einsatz von Herbiziden und Insektiziden gemäss ÖLN-Anforderungen (u.a. Sonderbewilligungen vorhanden)."@de,
-        "Seuls des PPh autorisés sont utilisés (selon l'index PPh de l'OSAV); pas de traitement durant la saison d'hiver (15 nov. au 15 févr.); seuil de tolérance établi et enregistré; utilisation d'herbicides et d'insecticides selon les exigences PER (entre autre, autorisation spéciale disponible)."@fr,
-        "Impiego esclusivo di PF autorizzati (secondo l'elenco PF dell'USAV); nessun trattamento invernale (15. nov. - 15. feb.); soglia critica rilevata e registrata; impiego di erbicidi e insetticidi secondo gli oneri della PER (autorizzazinoi speciali presenti, tra l'altro)."@it ;
+    schema:name "Pflanzenschutzmitteleinsatz im Acker-, Futter- und Gemüsebau"@de,
+        "Produits phytosanitaires: champs, herbages et légumes"@fr,
+        "Impiego di prodotti fitosanitari: campi, prati e orticoltura"@it ;
+    schema:description "Zugelassen sind nur Pflanzenschutzmittel gemäss PSM-Verzeichnis des BLV. Die Schadschwelle muss erhoben und eingetragen sein. Herbizide und Insektizide werden gemäss den ÖLN-Anforderungen eingesetzt; erforderliche Sonderbewilligungen müssen vorhanden sein. Zwischen dem 15. November und dem 15. Februar erfolgt keine Behandlung."@de,
+        "Seuls sont admis les produits phytosanitaires figurant dans l'index des produits phytosanitaires de l'OSAV. Le seuil de tolérance doit être relevé et inscrit. Les herbicides et les insecticides sont utilisés conformément aux exigences PER; les autorisations spéciales requises doivent être disponibles. Aucun traitement n'est effectué entre le 15 novembre et le 15 février."@fr,
+        "Sono ammessi solo i prodotti fitosanitari che figurano nell'elenco dei prodotti fitosanitari dell'USAV. La soglia di tolleranza deve essere rilevata e registrata. Erbicidi e insetticidi sono impiegati conformemente alle esigenze PER; le autorizzazioni speciali necessarie devono essere disponibili. Tra il 15 novembre e il 15 febbraio non si effettuano trattamenti."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
@@ -700,136 +408,65 @@ inspectionpoint:33658996-2116-5440-bbe5-9982c20215bc a eCH-0264:InspectionPoint 
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "DD68D8A5260B47F5BC012540DA0C05B3" ;
         schema:name "07.08_2025, E, 02"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:32c18e1c-d69a-5b2b-bba7-baf3f3cac312 ;
-    eCH-0264:checks condition:8778ccaf-35a3-518b-bf40-b85d6d1bc67f ,
-        condition:c5303072-647a-5c23-a4e0-a3f39c1d575c ,
-        condition:b1a54d53-befe-5e4b-bbc8-96a59f99e067 ,
-        condition:154c579f-3599-524c-b155-0c55b2dd6bd8 ,
-        condition:c81a33b2-80b1-5933-93c3-63ce791f9d2f ,
-        condition:8ce28d44-d7a1-511e-a37f-266f8b94f9f6 ,
-        condition:321a84a6-e9b9-5781-8998-2cacbc524684 .
-
-inspectionpoint:1d6360bb-138c-5040-af7a-1834f479015e a eCH-0264:InspectionPoint ;
-    schema:name "Korrekter Einsatz von Pflanzenschutzmitteln (Raps)"@de,
-        "Utilisation correcte des produits phytosanitaires (colza)"@fr,
-        "Corretto impiego di prodotti fitosanitari (colza)"@it ;
-    schema:description "Nur zugelassene PSM eingesetzt (gemäss PSM-Verzeichnis des BLV); keine Winterbehandlung (15. Nov - 15. Feb) Schadschwelle erhoben und eingetragen. Einsatz von Herbiziden und Insektiziden gemäss ÖLN-Anforderungen (u.a. Sonderbewilligungen vorhanden)."@de,
-        "Seuls des PPh autorisés sont utilisés (selon l'index PPh de l'OSAV); pas de traitement durant la saison d'hiver (15 nov. au 15 févr.) seuil de tolérance établi et enregistré. utilisation d'herbicides et d'insecticides selon les exigences PER (entre autre, autorisation spéciale disponible)."@fr,
-        "Impiego esclusivo di PF autorizzati (secondo l'elenco PF dell'USAV); nessun trattamento invernale (15. nov. - 15. feb.) soglia critica rilevata e registrata. impiego di erbicidi e insetticidi secondo gli oneri della PER (autorizzazinoi speciali presenti, tra l'altro)."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "4C9ED1D52CDA4D319E3919FCCA8731AC" ;
         schema:name "07.08_2025, B, 03"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:32c18e1c-d69a-5b2b-bba7-baf3f3cac312 ;
-    eCH-0264:checks condition:8778ccaf-35a3-518b-bf40-b85d6d1bc67f ,
-        condition:c5303072-647a-5c23-a4e0-a3f39c1d575c ,
-        condition:b1a54d53-befe-5e4b-bbc8-96a59f99e067 ,
-        condition:154c579f-3599-524c-b155-0c55b2dd6bd8 ,
-        condition:c81a33b2-80b1-5933-93c3-63ce791f9d2f ,
-        condition:8ce28d44-d7a1-511e-a37f-266f8b94f9f6 ,
-        condition:321a84a6-e9b9-5781-8998-2cacbc524684 .
-
-inspectionpoint:3db7653e-51ee-55c9-a70e-fe22da166b16 a eCH-0264:InspectionPoint ;
-    schema:name "Korrekter Einsatz von Pflanzenschutzmitteln (Eiweisserbsen, Ackerbohnen, Soja, Sonnenblumen, Tabak)"@de,
-        "Utilisation correcte des produits phytosanitaires (pois protéagineux, féveroles, soja, tournesol, tabac)"@fr,
-        "Corretto impiego di prodotti fitosanitari (piselli proteici, favette, soia, girasoli, tabacco)"@it ;
-    schema:description "Nur zugelassene PSM eingesetzt (gemäss PSM-Verzeichnis des BLV); keine Winterbehandlung (15. Nov - 15. Feb); Schadschwelle erhoben und eingetragen; Einsatz von Herbiziden und Insektiziden gemäss ÖLN-Anforderungen (u.a. Sonderbewilligungen vorhanden)."@de,
-        "Seuls des PPh autorisés sont utilisés (selon l'index PPh de l'OSAV); pas de traitement durant la saison d'hiver (15 nov. au 15 févr.); seuil de tolérance établi et enregistré; utilisation d'herbicides et d'insecticides selon les exigences PER (entre autre, autorisation spéciale disponible)."@fr,
-        "Impiego esclusivo di PF autorizzati (secondo l'elenco PF dell'USAV); nessun trattamento invernale (15. nov. - 15. feb.); soglia critica rilevata e registrata; impiego di erbicidi e insetticidi secondo gli oneri della PER (autorizzazinoi speciali presenti, tra l'altro)."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "763254A554004C7DA629158A3A8E7D59" ;
         schema:name "07.08_2025, F, 04"
-    ] ;
-    schema:position 6 ;
-    schema:isPartOf checklist:32c18e1c-d69a-5b2b-bba7-baf3f3cac312 ;
-    eCH-0264:checks condition:8778ccaf-35a3-518b-bf40-b85d6d1bc67f ,
-        condition:c5303072-647a-5c23-a4e0-a3f39c1d575c ,
-        condition:b1a54d53-befe-5e4b-bbc8-96a59f99e067 ,
-        condition:154c579f-3599-524c-b155-0c55b2dd6bd8 ,
-        condition:c81a33b2-80b1-5933-93c3-63ce791f9d2f ,
-        condition:8ce28d44-d7a1-511e-a37f-266f8b94f9f6 ,
-        condition:321a84a6-e9b9-5781-8998-2cacbc524684 .
-
-inspectionpoint:0336e901-cf63-528c-ad28-1316b78c2a93 a eCH-0264:InspectionPoint ;
-    schema:name "Korrekter Einsatz von Pflanzenschutzmitteln (Grünfläche)"@de,
-        "Utilisation correcte des produits phytosanitaires (herbages)"@fr,
-        "Corretto impiego di prodotti fitosanitari (superficie inerbita)"@it ;
-    schema:description "Nur zugelassene PSM eingesetzt (gemäss PSM-Verzeichnis des BLV); Einsatz von Herbiziden gemäss ÖLN-Anforderungen (u.a. Sonderbewilligungen vorhanden)."@de,
-        "Seuls des PPh autorisés sont utilisés (selon l'index PPh de l'OSAV); utilisation d'herbicides selon les exigences PER (entre autre, autorisation spéciale disponible)."@fr,
-        "Impiego esclusivo di PF autorizzati (secondo l'elenco PF dell'USAV); impiego di erbicidi secondo gli oneri della PER (autorizzazinoi speciali presenti, tra l'altro)."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "34EBD90EF59A472494F4A193699F4458" ;
         schema:name "07.08_2025, G, 05"
-    ] ;
-    schema:position 7 ;
-    schema:isPartOf checklist:32c18e1c-d69a-5b2b-bba7-baf3f3cac312 ;
-    eCH-0264:checks condition:8778ccaf-35a3-518b-bf40-b85d6d1bc67f ,
-        condition:0c9ffefa-0b05-5594-8459-896aff3f1126 ,
-        condition:8ce28d44-d7a1-511e-a37f-266f8b94f9f6 ,
-        condition:321a84a6-e9b9-5781-8998-2cacbc524684 .
-
-inspectionpoint:b227bc1a-23a5-5222-be31-4f223cb2e44d a eCH-0264:InspectionPoint ;
-    schema:name "Korrekter Einsatz von Pflanzenschutzmitteln (Gemüsebau)"@de,
-        "Utilisation correcte des produits phytosanitaires (maraîchère)"@fr,
-        "Corretto impiego di prodotti fitosanitari (orticultura)"@it ;
-    schema:description "Nur zugelassene PSM eingesetzt (gemäss PSM-Verzeichnis des BLV); Schadschwelle erhoben und eingetragen. Einsatz von Herbiziden und Insektiziden gemäss ÖLN-Anforderungen (u.a. Sonderbewilligungen vorhanden)."@de,
-        "Seuls des PPh autorisés sont utilisés (selon l'index PPh de l'OSAV); seuil de tolérance établi et enregistré. utilisation d'herbicides et d'insecticides selon les exigences PER (entre autre, autorisation spéciale disponible)."@fr,
-        "Impiego esclusivo di PF autorizzati (secondo l'elenco PF dell'USAV); soglia critica rilevata e registrata. impiego di erbicidi e insetticidi secondo gli oneri della PER (autorizzazinoi speciali presenti, tra l'altro)."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "654D76C480EA42439553D0C1EA640A54" ;
         schema:name "07.08_2025, H, 06"
     ] ;
-    schema:position 8 ;
-    schema:isPartOf checklist:32c18e1c-d69a-5b2b-bba7-baf3f3cac312 ;
+    schema:position 17 ;
+    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
     eCH-0264:checks condition:8778ccaf-35a3-518b-bf40-b85d6d1bc67f ,
+        condition:c5303072-647a-5c23-a4e0-a3f39c1d575c ,
         condition:b1a54d53-befe-5e4b-bbc8-96a59f99e067 ,
+        condition:154c579f-3599-524c-b155-0c55b2dd6bd8 ,
+        condition:c81a33b2-80b1-5933-93c3-63ce791f9d2f ,
         condition:8ce28d44-d7a1-511e-a37f-266f8b94f9f6 ,
-        condition:321a84a6-e9b9-5781-8998-2cacbc524684 .
+        condition:321a84a6-e9b9-5781-8998-2cacbc524684 ,
+        condition:0c9ffefa-0b05-5594-8459-896aff3f1126 .
 
 inspectionpoint:d696316a-07a5-5e89-9eec-49f8e5cf763d a eCH-0264:InspectionPoint ;
-    schema:name "Spezielle Düngervorschriften der Branche: Auflagen des Fachzentrums Anbau und Schutz der Kulturen im Obstbau eingehalten"@de,
-        "Prescriptions spéciales de la branche en matière de fumure: respecter les exigences du centre spécial cultures et protection des plantes en arboriculture"@fr,
-        "Norme di concimazione speciali della categoria: oneri del Centro specializzato Coltivazione e protezione delle colture in frutticoltura rispettati"@it ;
-    schema:description "Die Details sind den \"Mindestanforderungen für den ökologischen Leistungsnachweis (ÖLN) im Obst- und Beerenbau in der Schweiz\" (Kapitel 3.1.2 - 3.1.3) zu entnehmen."@de,
-        "Les prescriptions détaillées figurent dans « Exigences minimales auxquelles doivent satisfaire les prestations écologiques requises (PER) dans le domaine de la culture des fruits et des petits fruits en Suisse « (chap. 3.1.2 ' 3.1.3)."@fr,
-        "Per i dettagli si rimanda alle \"Direttive per la prova che le esigenze ecologiche sono rispettate (PER) per la frutticoltura e la coltivazione di bacche in Svizzera\" (cap. 3.1.2 - 3.1.3)."@it ;
+    schema:name "Obstbau: Düngung und Bodenanalysen"@de,
+        "Arboriculture: fumure et analyses du sol"@fr,
+        "Frutticoltura: concimazione e analisi del suolo"@it ;
+    schema:description "Die Details zur Düngung sind den Mindestanforderungen für den ökologischen Leistungsnachweis (ÖLN) im Obst- und Beerenbau in der Schweiz (Kapitel 3.1.2–3.1.3) zu entnehmen. Bei den Bodenanalysen ist das Minimalanalysenprogramm mit P, K, Mg und Ca einzuhalten; das Analysenintervall beträgt zehn Jahre."@de,
+        "Les détails concernant la fumure figurent dans les exigences minimales relatives aux prestations écologiques requises (PER) en arboriculture fruitière et en culture de petits fruits en Suisse (chapitres 3.1.2 à 3.1.3). Pour les analyses du sol, le programme d'analyse minimal comprenant P, K, Mg et Ca doit être respecté; l'intervalle entre les analyses est de dix ans."@fr,
+        "I dettagli relativi alla concimazione figurano nelle esigenze minime per la prova che le esigenze ecologiche sono rispettate (PER) nella frutticoltura e nella coltivazione di bacche in Svizzera (capitoli 3.1.2–3.1.3). Per le analisi del suolo va rispettato il programma minimo di analisi con P, K, Mg e Ca; l'intervallo tra le analisi è di dieci anni."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC09A1D05E0532D0E870A0EAF" ;
         schema:name "07.09_2021, 07.9.1, 01"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:8f106bfb-8474-5e81-81c0-1712337b454d ;
-    eCH-0264:checks condition:ef80106c-b545-56c6-a372-a93b43187d55 .
-
-inspectionpoint:e07324fa-a6f6-5885-bf37-8eccb7e35b44 a eCH-0264:InspectionPoint ;
-    schema:name "Bodenanalysen"@de,
-        "Analyses du sol"@fr,
-        "Analisi del suolo"@it ;
-    schema:description "Minimalanalysenprogramm P, K, Mg, Ca eingehalten (Analysenintervall 10 Jahre)"@de,
-        "Le programme d'analyses minimales P, K, Mg, Ca est respecté (intervalle de 10 ans entre les analyses)"@fr,
-        "Rispetto del programma di analisi minimo P, K, Mg, Ca (intervallo tra le analisi 10 anni)"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC09B1D05E0532D0E870A0EAF" ;
         schema:name "07.09_2021, 07.9.1, 02"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:8f106bfb-8474-5e81-81c0-1712337b454d ;
-    eCH-0264:checks condition:118dfd4d-fa8a-5ae6-b15a-0312e8e8e6a2 .
+    schema:position 15 ;
+    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
+    eCH-0264:checks condition:ef80106c-b545-56c6-a372-a93b43187d55 ,
+        condition:118dfd4d-fa8a-5ae6-b15a-0312e8e8e6a2 .
 
 inspectionpoint:aa6ec14f-464f-5011-9da1-86d83ca6e61e a eCH-0264:InspectionPoint ;
     schema:name "Korrekter Einsatz von Pflanzenschutzmitteln und ÖLN-Auflagen gemäss dem Fachzentrum Anbau und Schutz der Kulturen im Obstbau eingehalten"@de,
@@ -844,8 +481,8 @@ inspectionpoint:aa6ec14f-464f-5011-9da1-86d83ca6e61e a eCH-0264:InspectionPoint 
         schema:value "9B26AD47E40842749843DF4CA3E07F4B" ;
         schema:name "07.09_2021, 07.9.2, 01"
     ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:8f106bfb-8474-5e81-81c0-1712337b454d ;
+    schema:position 11 ;
+    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
     eCH-0264:checks condition:8778ccaf-35a3-518b-bf40-b85d6d1bc67f ,
         condition:8ce28d44-d7a1-511e-a37f-266f8b94f9f6 .
 
@@ -862,60 +499,39 @@ inspectionpoint:5b574031-a77d-515f-8e8a-ee745945cfd8 a eCH-0264:InspectionPoint 
         schema:value "57A74BCEB8391D05E0532D0E870A0EAF" ;
         schema:name "07.10_2021, 07.10.1, 01"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:a426dc7b-57b8-5280-8688-e25c51b66650 ;
+    schema:position 7 ;
+    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
     eCH-0264:checks condition:c8a5e8b6-f037-54fc-bbec-025df32dd38b .
 
 inspectionpoint:337d0010-1bc5-545d-a94d-88ff09347097 a eCH-0264:InspectionPoint ;
-    schema:name "Spezielle Düngungsvorschriften der Branche: Auflagen des Fachzentrums Anbau und Schutz der Kulturen im Obstbau eingehalten"@de,
-        "Prescriptions spéciales de la branche en matière de fumure: respecter les exigences du centre spécial cultures et protection des plantes en arboriculture"@fr,
-        "Norme di concimazione speciali della categoria: oneri del Centro specializzato Coltivazione e protezione delle colture in frutticoltura rispettati"@it ;
-    schema:description "Die Details sind den \"Mindestanforderungen für den ökologischen Leistungsnachweis (ÖLN) im Obst- und Beerenbau in der Schweiz\" (Kapitel 3.1.2 - 3.1.3) zu entnehmen."@de,
-        "Les prescriptions détaillées figurent dans « Exigences minimales auxquelles doivent satisfaire les prestations écologiques requises (PER) dans le domaine de la culture des fruits et des petits fruits en Suisse « (chap. 3.1.2 ' 3.1.3)."@fr,
-        "Per i dettagli si rimanda alle \"Direttive per la prova che le esigenze ecologiche sono rispettate (PER) per la frutticoltura e la coltivazione di bacche in Svizzera\" (cap. 3.1.2 - 3.1.3)."@it ;
+    schema:name "Beerenbau: Düngung und Nährlösungsrecycling"@de,
+        "Petits fruits: fumure et recyclage de la solution nutritive"@fr,
+        "Bacche: concimazione e riciclaggio della soluzione nutritiva"@it ;
+    schema:description "Die Details zur Düngung sind den Mindestanforderungen für den ökologischen Leistungsnachweis (ÖLN) im Obst- und Beerenbau in der Schweiz (Kapitel 3.1.2–3.1.3) zu entnehmen. Bei Erdbeeren muss die Anlage so konstruiert sein, dass das Über- beziehungsweise Restwasser (Nährlösung) gesammelt und agronomisch sinnvoll verwendet wird. Bei Strauchbeeren muss das Perkolat nicht gesammelt werden, sofern die Töpfe auf begrüntem Boden stehen, mit einer den Bedürfnissen der Pflanze angepassten Nährlösung bewässert werden und die Drainage 10 Prozent nicht übersteigt; andernfalls gelten dieselben Anforderungen wie bei Erdbeeren."@de,
+        "Les détails concernant la fumure figurent dans les exigences minimales relatives aux prestations écologiques requises (PER) en arboriculture fruitière et en culture de petits fruits en Suisse (chapitres 3.1.2 à 3.1.3). Pour les fraises, l'installation doit être construite de manière à ce que l'eau excédentaire ou résiduelle (solution nutritive) soit récupérée et utilisée de façon judicieuse sur le plan agronomique. Pour les baies d'arbustes, le percolat ne doit pas être récupéré si les pots se trouvent sur un sol enherbé, s'ils sont irrigués avec une solution nutritive adaptée aux besoins de la plante et si le drainage ne dépasse pas 10 %; dans le cas contraire, les mêmes exigences que pour les fraises s'appliquent."@fr,
+        "I dettagli relativi alla concimazione figurano nelle esigenze minime per la prova che le esigenze ecologiche sono rispettate (PER) nella frutticoltura e nella coltivazione di bacche in Svizzera (capitoli 3.1.2–3.1.3). Per le fragole l'impianto deve essere costruito in modo che l'acqua eccedente o residua (soluzione nutritiva) sia raccolta e utilizzata in modo agronomicamente sensato. Per le bacche di arbusti il percolato non deve essere raccolto se i vasi poggiano su suolo inerbito, sono irrigati con una soluzione nutritiva adeguata alle esigenze della pianta e il drenaggio non supera il 10 per cento; in caso contrario valgono le stesse esigenze previste per le fragole."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB5511D05E0532D0E870A0EAF" ;
         schema:name "07.10_2021, 07.10.2, 01"
-    ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:a426dc7b-57b8-5280-8688-e25c51b66650 ;
-    eCH-0264:checks condition:ef80106c-b545-56c6-a372-a93b43187d55 .
-
-inspectionpoint:4deebd90-fd10-5458-99bd-8870528ade74 a eCH-0264:InspectionPoint ;
-    schema:name "Erdbeeren: Nährlösungsrecycling in Hors-sol-Kulturen"@de,
-        "Fraises: recyclage des éléments fertilisants dans les cultures hors-sol"@fr,
-        "Fragole: riciclaggio delle sostanze nutritive nelle colture hors sol"@it ;
-    schema:description "Erdbeeren: Die Anlage muss so konstruiert sein, dass das Über-/Restwasser (Nährlösung) gesammelt und agronomisch sinnvoll verwendet wird"@de,
-        "Fraises: l'installation doit être conçue de sorte que l'eau restante ou le surplus d'eau (solution d'éléments fertilisants) soit collectée et utilisée de manière optimale au plan agronomique"@fr,
-        "Fragole: l'impianto deve essere costruito in maniera tale da consentire la raccolta e un utilizzo appropriato in termini agronomici dell'acqua in eccesso (soluzione nutritiva)."@it ;
-    schema:identifier [
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEB61E1D05E0532D0E870A0EAF" ;
+        schema:name "07.10_2021, 07.10.2, 03"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEB7511D05E0532D0E870A0EAF" ;
         schema:name "07.10_2021, 07.10.2, 02"
     ] ;
     schema:position 3 ;
-    schema:isPartOf checklist:a426dc7b-57b8-5280-8688-e25c51b66650 ;
-    eCH-0264:checks condition:aedbff39-0085-54dc-93a4-dc957df1d7ea .
-
-inspectionpoint:4595e7e0-15f9-57d4-9ea5-a7609360dfb2 a eCH-0264:InspectionPoint ;
-    schema:name "Strauchbeeren: Nährlösungsrecycling"@de,
-        "Petits fruits arbustifs: recyclage des éléments fertilisants"@fr,
-        "Bacche: riciclaggio delle sostanze nutritive"@it ;
-    schema:description "Strauchbeeren: Sofern die Töpfe auf begrüntem Boden stehen, mit einer den spezifischen Bedürfnissen der Pflanze angepassten Nährlösung bewässert werden und die Drainage 10% nicht übersteigt, muss das Über-/Restwasser (Perkolat) nicht gesammelt werden. Andernfalls gelten dieselben Anforderungen wie bei Erdbeeren."@de,
-        "Petits fruits arbustifs : pour autant que les pots sont placés sur une surface enherbée, que les arbustes sont arrosés au moyen d'une solution nutritive spécifique, adaptée aux besoins de la plante et que le drainage n'excède pas 10 %, il n'est pas nécessaire de collecter l'eau excédentaire/restante (percolat). Si tel n'est pas le cas, les mêmes exigences que celles pour les fraises s'appliquent."@fr,
-        "Bacche: se i vasi poggiano su terreni erbosi, vengono irrigati con una soluzione nutritiva adatta alle esigenze specifiche delle piante e il drenaggio non supera il 10 per cento, l'acqua residua / in eccesso (percolato) non deve essere raccolta. Altrimenti si applicano le stesse esigenze delle fragole."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEB61E1D05E0532D0E870A0EAF" ;
-        schema:name "07.10_2021, 07.10.2, 03"
-    ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:a426dc7b-57b8-5280-8688-e25c51b66650 ;
-    eCH-0264:checks condition:aedbff39-0085-54dc-93a4-dc957df1d7ea .
+    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
+    eCH-0264:checks condition:ef80106c-b545-56c6-a372-a93b43187d55 ,
+        condition:aedbff39-0085-54dc-93a4-dc957df1d7ea .
 
 inspectionpoint:2b4836f9-bd9b-5e18-ac06-6d86f2924d92 a eCH-0264:InspectionPoint ;
     schema:name "Korrekter Einsatz von Pflanzenschutzmitteln und ÖLN-Auflagen gemäss Fachzentrum Anbau und Schutz der Kulturen im Obstbau eingehalten"@de,
@@ -930,44 +546,34 @@ inspectionpoint:2b4836f9-bd9b-5e18-ac06-6d86f2924d92 a eCH-0264:InspectionPoint 
         schema:value "598DDB684C4E4669A7E290E1C54E5579" ;
         schema:name "07.10_2021, 07.10.3, 01"
     ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:a426dc7b-57b8-5280-8688-e25c51b66650 ;
+    schema:position 12 ;
+    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
     eCH-0264:checks condition:8778ccaf-35a3-518b-bf40-b85d6d1bc67f ,
         condition:8ce28d44-d7a1-511e-a37f-266f8b94f9f6 .
 
 inspectionpoint:743510f3-e77f-500d-b444-38aa63854753 a eCH-0264:InspectionPoint ;
-    schema:name "Jede 2. Reihe begrünt"@de,
-        "Enherbement tous les deux rangs"@fr,
-        "Ogni 2a fila inerbita"@it ;
-    schema:description "Jede zweite Rebzeile in Anlagen mit mittleren Abständen (1,4 m) ist begrünt. Ausnahmen: sehr trockene Zonen, sehr oberflächliche (wenig tiefgründige) Böden, junge Reben."@de,
-        "Enherbement tous les deux rangs dans les plantations comprenant un espacement moyen (1,4 m). Exceptions: zones très arides, sols très superficiels (peu profonds), jeunes vignes."@fr,
-        "Ogni secondo filare dell'impiato a distanza media (1.4 m) è inerbito. Eccezioni: zone molto secche, suoli molto superficiali (poco profondi), vigna giovane."@it ;
+    schema:name "Rebbau: Begrünung und Schnittholz"@de,
+        "Viticulture: enherbement et bois de taille"@fr,
+        "Viticoltura: inerbimento e legno di potatura"@it ;
+    schema:description "In Anlagen mit mittleren Abständen (1,4 m) ist jede zweite Rebzeile begrünt; ausgenommen sind sehr trockene Zonen, sehr oberflächliche, wenig tiefgründige Böden und junge Reben. Schnittholz wird nicht im Freien verbrannt, sondern auf dem Betrieb belassen oder kompostiert; Ausnahmen müssen vom Kanton bewilligt sein."@de,
+        "Dans les plantations à interlignes moyens (1,4 m), une ligne de vigne sur deux est enherbée; font exception les zones très sèches, les sols très superficiels et peu profonds ainsi que les jeunes vignes. Les sarments ne sont pas brûlés en plein air, mais laissés sur l'exploitation ou compostés; les exceptions doivent être autorisées par le canton."@fr,
+        "Negli impianti con interfile medie (1,4 m) un filare su due è inerbito; fanno eccezione le zone molto secche, i suoli molto superficiali e poco profondi e le viti giovani. I sarmenti non vengono bruciati all'aperto, ma lasciati in azienda o compostati; le eccezioni devono essere autorizzate dal Cantone."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC0A21D05E0532D0E870A0EAF" ;
         schema:name "07.11_2021, 07.11.1, 01"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:ba7fa376-c74e-5373-b6b8-60606de778a1 ;
-    eCH-0264:checks condition:0bab410d-a50b-57fb-8813-055ef9daee4b .
-
-inspectionpoint:0ab3cc43-b14c-516d-b130-9fe12b5aa09e a eCH-0264:InspectionPoint ;
-    schema:name "Schnittholz ist nicht verbrannt"@de,
-        "Les sarments taillées ne sont pas brûlés"@fr,
-        "Il legno segato non è bruciato"@it ;
-    schema:description "Schnittholz wird nicht im Freien verbrannt; es wird auf dem Betrieb belassen oder kompostiert. Ausnahmen sind vom Kanton bewilligt."@de,
-        "Les sarments taillées ne sont pas brûlés à l'air libre; il est laissé dans l'exploitation ou composté. Des exceptions sont autorisées par le canton."@fr,
-        "Il legno segato non è bruciato all'aperto, ma lasciato in azienda o compostato. Deroghe sono autorizzate dal Cantone."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEC0A31D05E0532D0E870A0EAF" ;
         schema:name "07.11_2021, 07.11.1, 02"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:ba7fa376-c74e-5373-b6b8-60606de778a1 ;
-    eCH-0264:checks condition:ef6afd2b-0ec9-5447-a2d5-fc1311d3b2c4 .
+    schema:position 19 ;
+    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
+    eCH-0264:checks condition:0bab410d-a50b-57fb-8813-055ef9daee4b ,
+        condition:ef6afd2b-0ec9-5447-a2d5-fc1311d3b2c4 .
 
 inspectionpoint:c7dfb023-a688-56b6-9cc8-4a4bdb4875b0 a eCH-0264:InspectionPoint ;
     schema:name "Korrekter Einsatz von Pflanzenschutzmitteln und ÖLN-Auflagen gemäss VITISWISS eingehalten"@de,
@@ -982,58 +588,38 @@ inspectionpoint:c7dfb023-a688-56b6-9cc8-4a4bdb4875b0 a eCH-0264:InspectionPoint 
         schema:value "597E3A0D77C74B49A35CE566AA934A4E" ;
         schema:name "07.11_2021, 07.11.2, 01"
     ] ;
-    schema:position 3 ;
-    schema:isPartOf checklist:ba7fa376-c74e-5373-b6b8-60606de778a1 ;
+    schema:position 13 ;
+    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
     eCH-0264:checks condition:8778ccaf-35a3-518b-bf40-b85d6d1bc67f ,
         condition:8ce28d44-d7a1-511e-a37f-266f8b94f9f6 .
 
 inspectionpoint:71bdd77c-cd95-554d-a4a1-6c4d19003422 a eCH-0264:InspectionPoint ;
-    schema:name "Pflanzenschutz: Spritzentest vorhanden"@de,
-        "Protection des végétaux: Test du pulvérisateur disponible"@fr,
-        "Protezione dei vegetali: Controllo delle irroratrici disponibile"@it ;
-    schema:description "Spritzentest nicht älter als 3 Jahre und durch eine anerkannte Stelle durchgeführt Massgebend ist die SVLT-Regelung"@de,
-        "Test du pulvérisateur datant de 3 ans ou moins et effectué par un service reconnu La règlementation de l'ASETA est déterminante."@fr,
-        "Controllo delle irroratrici risa-lente a non più di 3 anni prima ed effettuato da un ente rico-nosciuto È determinante la normativa ASETA"@it ;
+    schema:name "Pflanzenschutz: Spritzentest, Abdrift und Abschwemmung"@de,
+        "Test du pulvérisateur, dérive et ruissellement"@fr,
+        "Test dell'irroratrice, deriva e dilavamento"@it ;
+    schema:description "Der Spritzentest ist nicht älter als drei Jahre und wurde von einer anerkannten Stelle durchgeführt; massgebend ist die SVLT-Regelung. Mit den Massnahmen zur Reduktion der Abdrift und mit jenen zur Reduktion der Abschwemmung wurde jeweils mindestens 1 Punkt erreicht."@de,
+        "Le test du pulvérisateur ne date pas de plus de trois ans et a été effectué par un service reconnu; la réglementation de l'ASETA est déterminante. Les mesures de réduction de la dérive et celles de réduction du ruissellement ont chacune permis d'atteindre au moins 1 point."@fr,
+        "Il test dell'irroratrice non risale a più di tre anni ed è stato eseguito da un servizio riconosciuto; è determinante la regolamentazione dell'ASETA. Con le misure di riduzione della deriva e con quelle di riduzione del dilavamento è stato raggiunto in ciascun caso almeno 1 punto."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "D988A204F48646B8B64DCF5986C13AE6" ;
         schema:name "07.12_2023, 01"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:a188c983-0ead-5afe-b23a-f76500c8e670 ;
-    eCH-0264:checks condition:5569036c-96b9-5c1f-ad46-69a3df2268e3 .
-
-inspectionpoint:aa2d8a08-436a-5829-bb64-bd0b92e38f56 a eCH-0264:InspectionPoint ;
-    schema:name "Massnahmen zur Reduktion der Abdrift"@de,
-        "Mesures de réduction de la dérive"@fr,
-        "Misure per la riduzione della deriva"@it ;
-    schema:description "Mit den Massnahmen zur Reduktion der Abdrift wurde mindestens 1 Punkt erreicht"@de,
-        "Les mesures de réduction de la dérive ont permis d'obtenir au moins 1 point"@fr,
-        "Punteggio minimo di 1 punto raggiunto con le misure per la riduzione della deriva"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "0CD25C6BDC46433AB1520F75C88A18EB" ;
         schema:name "07.13_2025, 01"
-    ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:7be94505-ddde-5ecd-b455-da449465a834 ;
-    eCH-0264:checks condition:1457abd3-bd44-50ce-8e09-7cc3b7164b6d .
-
-inspectionpoint:5d123eb5-ff38-5755-8c3b-316ed73804e7 a eCH-0264:InspectionPoint ;
-    schema:name "Massnahmen zur Reduktion der Abschwemmung"@de,
-        "Mesures de réduction du ruissellement"@fr,
-        "Misure per la riduzione del dilavamento"@it ;
-    schema:description "Mit den Massnahmen zur Reduktion der Abschwemmung wurde mindestens 1 Punkt erreicht"@de,
-        "Les mesures de réduction du ruissellement ont permis d'obtenir au moins 1 point"@fr,
-        "Punteggio minimo di 1 punto raggiunto con le misure per la riduzione del dilavamento"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "217FC1026FBB47739F936D0699A61B01" ;
         schema:name "07.13_2025, 02"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:7be94505-ddde-5ecd-b455-da449465a834 ;
-    eCH-0264:checks condition:d417bc3c-2bab-5a49-8118-786d62c1f03f .
+    schema:position 16 ;
+    schema:isPartOf checklist:41c33c8e-a32e-548d-bb2d-794b0bb2c3be ;
+    eCH-0264:checks condition:5569036c-96b9-5c1f-ad46-69a3df2268e3 ,
+        condition:1457abd3-bd44-50ce-8e09-7cc3b7164b6d ,
+        condition:d417bc3c-2bab-5a49-8118-786d62c1f03f .

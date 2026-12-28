@@ -12,59 +12,6 @@
 @prefix schema:          <http://schema.org/> .
 @prefix xsd:             <http://www.w3.org/2001/XMLSchema#> .
 
-checklist:d2a86b5c-2506-541c-968f-ecb438597cb7 a eCH-0264:Checklist ;
-    schema:name "Bodenfruchtbarkeit"@de,
-        "Fertilité du sol"@fr,
-        "Fertilità del suolo"@it ;
-    schema:position 22 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:87288a98-dd51-5bd3-8fb3-7ee8df8f95ca ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:442a5ca5-ea68-5981-89eb-1e80666bd61c a eCH-0264:Checklist ;
-    schema:name "Angemessene Bodenbedeckung"@de,
-        "Couverture appropriée du sol"@fr,
-        "Copertura adeguata del suolo"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "18.01_2023"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "1F44218E7A46479B8A982149FD01B279"
-    ] ;
-    schema:isPartOf checklist:d2a86b5c-2506-541c-968f-ecb438597cb7 ;
-    schema:position 1 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:6dc43c2d-ade0-5432-8a0b-5bd140dc4695 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
-checklist:874a0325-44cd-59a8-a469-16acab50779a a eCH-0264:Checklist ;
-    schema:name "Schonende Bodenbearbeitung"@de,
-        "Techniques culturales préservant le sol"@fr,
-        "Lavorazione rispettosa del suolo"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol conjunctElementId" ;
-        schema:value "18.02_2024"
-    ], [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "D14116474BB345F5A176DB200E40A8DD"
-    ] ;
-    schema:isPartOf checklist:d2a86b5c-2506-541c-968f-ecb438597cb7 ;
-    schema:position 2 ;
-    schema:publisher organization:abd289cb-3c63-57a9-b502-7458df457e04 ;
-    schema:isBasedOn document:04e69d1d-300d-5e46-bace-f176d90913a7 ;
-    eCH-0264:appliesTo program:4a5b82f2-1178-5ed5-bacb-bc914078b3f0 ;
-    schema:validFrom "2026-01-01"^^xsd:date ;
-    schema:validThrough "2026-12-31"^^xsd:date .
-
 inspectionpoint:ab34f8fd-d175-521b-b424-3a03aaec7e43 a eCH-0264:InspectionPoint ;
     schema:name "Voraussetzungen und Auflagen für die angemessene Bodenbedeckung bei Hauptkulturen auf der offenen Ackerfläche eingehalten"@de,
         "Conditions et charges respectées pour la couverture appropriée du sol dans les cultures principales sur terres ouvertes"@fr,
@@ -78,8 +25,8 @@ inspectionpoint:ab34f8fd-d175-521b-b424-3a03aaec7e43 a eCH-0264:InspectionPoint 
         schema:value "B86483110FF44532B1691AADCDA36C28" ;
         schema:name "18.01_2023, 01"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:442a5ca5-ea68-5981-89eb-1e80666bd61c ;
+    schema:position 15 ;
+    schema:isPartOf checklist:52fc9fab-772a-544e-9281-60e8dd3e0280 ;
     eCH-0264:checks condition:22d8fd94-ad90-5b5b-939e-946f0166fea1 ,
         condition:63d7eba8-93c8-5a84-ab52-c7ec18e6672c ,
         condition:77863222-f7f3-53ce-89e6-02507f54fd2a .
@@ -97,8 +44,8 @@ inspectionpoint:695f0cb7-69fb-53c7-8ac7-2dc2e8415b48 a eCH-0264:InspectionPoint 
         schema:value "ABD4908EC59B4B7D9CB08891C95DD200" ;
         schema:name "18.01_2023, 02"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:442a5ca5-ea68-5981-89eb-1e80666bd61c ;
+    schema:position 16 ;
+    schema:isPartOf checklist:52fc9fab-772a-544e-9281-60e8dd3e0280 ;
     eCH-0264:checks condition:a605d70c-15a7-50e3-b995-b9b6776e33c8 .
 
 inspectionpoint:70c77e08-f186-57e6-bb55-ab8a659476ee a eCH-0264:InspectionPoint ;
@@ -114,8 +61,8 @@ inspectionpoint:70c77e08-f186-57e6-bb55-ab8a659476ee a eCH-0264:InspectionPoint 
         schema:value "C15EAF9055B4418DB38F0D41D8447CD4" ;
         schema:name "18.02_2024, 02"
     ] ;
-    schema:position 1 ;
-    schema:isPartOf checklist:874a0325-44cd-59a8-a469-16acab50779a ;
+    schema:position 18 ;
+    schema:isPartOf checklist:52fc9fab-772a-544e-9281-60e8dd3e0280 ;
     eCH-0264:checks condition:a4ec7931-9614-5a82-8b17-e748b0fd874b ,
         condition:0d1a2192-4ec3-5e53-a8f9-79ebe72ebe46 ,
         condition:55d0e668-201c-534b-b1a4-0774c5a993ba ,
@@ -135,6 +82,6 @@ inspectionpoint:7ea57dae-0f79-5667-af15-3b780a589c49 a eCH-0264:InspectionPoint 
         schema:value "F6691CDD1A6A43C1AE01AF18E797388F" ;
         schema:name "18.02_2024, 03"
     ] ;
-    schema:position 2 ;
-    schema:isPartOf checklist:874a0325-44cd-59a8-a469-16acab50779a ;
+    schema:position 1 ;
+    schema:isPartOf checklist:52fc9fab-772a-544e-9281-60e8dd3e0280 ;
     eCH-0264:checks condition:212f4087-fce2-5687-b9bb-c4a6f5198866 .

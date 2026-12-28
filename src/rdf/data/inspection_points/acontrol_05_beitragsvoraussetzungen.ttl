@@ -70,127 +70,67 @@ inspectionpoint:4e23f2e1-2bfa-5fc2-a59f-e93687d979f0 a eCH-0264:InspectionPoint 
         condition:a397112b-4c77-5b16-8ee9-c050bc73ad01 .
 
 inspectionpoint:c043830d-a0ff-5706-a57d-cb391bb59eec a eCH-0264:InspectionPoint ;
-    schema:name "Fristgerechte Gesuchseinreichung: in-situ-Beitrag"@de,
-        "Dépôt de la demande dans les délais: contribution in situ"@fr,
-        "Inoltro tempestivo della domanda: contributo in situ"@it ;
-    schema:description "Gesuch ist korrekt ausgefüllt und fristgerecht der zuständigen Instanz übermittelt: in-situ-Beitrag"@de,
-        "Le formulaire de demande est correctement rempli et transmis dans les délais aux autorités compétentes: contribution in situ"@fr,
-        "La domanda è compilata correttamente e trasmessa alla competente istanza entro i termini fissati: contributo in situ"@it ;
+    schema:name "Fristgerechte Gesuchseinreichung: in-situ-Beitrag, Einzelkulturbeiträge, Getreidezulage"@de,
+        "Dépôt de la demande dans les délais: contribution in situ, Contribution à des cultures particulières, supplément céréales"@fr,
+        "Inoltro tempestivo della domanda: contributo in situ, Conributi per singole colture, supplemento per i cereali"@it ;
+    schema:description "Das Gesuch ist korrekt ausgefüllt und fristgerecht der zuständigen Instanz übermittelt. Dies gilt für den in-situ-Beitrag, die Einzelkulturbeiträge und die Getreidezulage."@de,
+        "La demande est remplie correctement et transmise dans les délais à l'instance compétente. Cela vaut pour la contribution in situ, les contributions à des cultures particulières et le supplément pour les céréales."@fr,
+        "La domanda è compilata correttamente e trasmessa entro i termini all'istanza competente. Ciò vale per il contributo in situ, i contributi per singole colture e il supplemento per i cereali."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "75DA3063F5364C5B980B87AA8A39241D" ;
         schema:name "05.01_2026, 2, 02"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "41437CB8CF734270A12FCDE025DD551A" ;
+        schema:name "05.01_2026, 2, 04"
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "57A74BCEBD7D1D05E0532D0E870A0EAF" ;
+        schema:name "05.01_2026, 2, 03"
     ] ;
     schema:position 3 ;
     schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 ;
     eCH-0264:checks condition:84c90f8f-a0c5-52bd-8151-ddf579c3742c ,
         condition:a397112b-4c77-5b16-8ee9-c050bc73ad01 .
 
-inspectionpoint:17c16513-b475-5a19-af7f-c529555c8ff2 a eCH-0264:InspectionPoint ;
-    schema:name "Fristgerechte Gesuchseinreichung: Einzelkulturbeiträge"@de,
-        "Dépôt de la demande dans les délais: Contribution à des cultures particulières"@fr,
-        "Inoltro tempestivo della domanda: Conributi per singole colture"@it ;
-    schema:description "Gesuch ist korrekt ausgefüllt und fristgerecht der zuständigen Instanz übermittelt: Einzelkulturbeiträge"@de,
-        "Le formulaire de demande est correctement rempli et transmis dans les délais aux autorités compétentes: Contribution à des cultures particulières"@fr,
-        "La domanda è compilata correttamente e trasmessa alla competente istanza entro i termini fissati.: Contributi per singole colture"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "57A74BCEBD7D1D05E0532D0E870A0EAF" ;
-        schema:name "05.01_2026, 2, 03"
-    ] ;
-    schema:position 4 ;
-    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 ;
-    eCH-0264:checks condition:84c90f8f-a0c5-52bd-8151-ddf579c3742c ,
-        condition:a397112b-4c77-5b16-8ee9-c050bc73ad01 .
-
-inspectionpoint:1f52c86f-33b8-5f08-9516-7223de027204 a eCH-0264:InspectionPoint ;
-    schema:name "Fristgerechte Gesuchseinreichung: Getreidezulage"@de,
-        "Dépôt de la demande dans les délais: supplément céréales"@fr,
-        "Inoltro tempestivo della domanda: supplemento per i cereali"@it ;
-    schema:description "Gesuch ist korrekt ausgefüllt und fristgerecht der zuständigen Instanz übermittelt: Getreidezulage"@de,
-        "Le formulaire de demande est correctement rempli et transmis dans les délais aux autorités compétentes: supplément céréales"@fr,
-        "La domanda è compilata correttamente e trasmessa alla competente istanza entro i termini fissati: supplemento per i cereali"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "41437CB8CF734270A12FCDE025DD551A" ;
-        schema:name "05.01_2026, 2, 04"
-    ] ;
-    schema:position 5 ;
-    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 ;
-    eCH-0264:checks condition:84c90f8f-a0c5-52bd-8151-ddf579c3742c ,
-        condition:a397112b-4c77-5b16-8ee9-c050bc73ad01 .
-
 inspectionpoint:6d83d45d-f180-5f9a-9250-ea819bb8b907 a eCH-0264:InspectionPoint ;
-    schema:name "Keine Erschwerung der Kontrollen: Direktzahlungen"@de,
-        "Pas d'entrave aux contrôles: Paiements directs"@fr,
-        "Nessun ostacolo ai controlli: pagamenti diretti"@it ;
-    schema:description "Kontrollen können vollumfänglich und ungehindert durchgeführt werden: Direktzahlungen"@de,
-        "Les contrôles peuvent être effectués entièrement et en bonne et due forme: Paiements directs"@fr,
-        "I controlli possono essere eseguiti in maniera completa e liberamente: Pagamenti diretti"@it ;
+    schema:name "Keine Erschwerung der Kontrollen"@de,
+        "Pas d'entrave aux contrôles"@fr,
+        "Nessun ostacolo ai controlli"@it ;
+    schema:description "Die Kontrollen können vollumfänglich und ungehindert durchgeführt werden. Dies gilt für die Kontrollen zu den Direktzahlungen, den in-situ-Beiträgen, den Einzelkulturbeiträgen und der Getreidezulage."@de,
+        "Les contrôles peuvent être effectués intégralement et sans entrave. Cela vaut pour les contrôles relatifs aux paiements directs, aux contributions in situ, aux contributions à des cultures particulières et au supplément pour les céréales."@fr,
+        "I controlli possono essere eseguiti integralmente e senza ostacoli. Ciò vale per i controlli relativi ai pagamenti diretti, ai contributi in situ, ai contributi per singole colture e al supplemento per i cereali."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD7E1D05E0532D0E870A0EAF" ;
         schema:name "05.01_2026, 3, 01"
-    ] ;
-    schema:position 6 ;
-    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 ;
-    eCH-0264:checks condition:6cbcf1b7-7ec4-53f9-8da7-907eefc9ec27 ,
-        condition:57d763f7-fb9a-54e5-926c-bb02f6c6695a .
-
-inspectionpoint:695eecf1-16b0-542b-96db-8e55343aaba0 a eCH-0264:InspectionPoint ;
-    schema:name "Keine Erschwerung der Kontrollen: in-situ-Beiträge"@de,
-        "Pas d'entrave aux contrôles: contributions in situ"@fr,
-        "Nessun ostacolo ai controlli: contributi in situ"@it ;
-    schema:description "Kontrollen können vollumfänglich und ungehindert durchgeführt werden: in-situ-Beiträge"@de,
-        "Les contrôles peuvent être effectués entièrement et en bonne et due forme: contributions in situ"@fr,
-        "I controlli possono essere eseguiti in maniera completa e liberamente: contributi in situ"@it ;
-    schema:identifier [
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "07B09B54FA3E4E03A60FB669E04DCE45" ;
+        schema:name "05.01_2026, 3, 04"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "2820DEB8D35A4A62A83E7EDF69B5AC5E" ;
         schema:name "05.01_2026, 3, 02"
-    ] ;
-    schema:position 7 ;
-    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 ;
-    eCH-0264:checks condition:6cbcf1b7-7ec4-53f9-8da7-907eefc9ec27 ,
-        condition:57d763f7-fb9a-54e5-926c-bb02f6c6695a .
-
-inspectionpoint:49f6c429-8838-5304-972d-778c35608517 a eCH-0264:InspectionPoint ;
-    schema:name "Keine Erschwerung der Kontrollen Einzelkulturbeiträge"@de,
-        "Pas d'entrave aux contrôles Contribution à des cultures particulières"@fr,
-        "Nessun ostacolo ai controlli contributi per singole colture"@it ;
-    schema:description "Kontrollen können vollumfänglich und ungehindert durchgeführt werden: Einzelkulturbeiträge"@de,
-        "Les contrôles peuvent être effectués entièrement et en bonne et due forme: Contribution à des cultures particulières"@fr,
-        "I controlli possono essere eseguiti in maniera completa e liberamente: Contributi per singole colture"@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "57A74BCEBD7F1D05E0532D0E870A0EAF" ;
         schema:name "05.01_2026, 3, 03"
     ] ;
-    schema:position 8 ;
-    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 ;
-    eCH-0264:checks condition:6cbcf1b7-7ec4-53f9-8da7-907eefc9ec27 ,
-        condition:57d763f7-fb9a-54e5-926c-bb02f6c6695a .
-
-inspectionpoint:845b8f80-f2ae-5048-87f3-46cc5f64ab05 a eCH-0264:InspectionPoint ;
-    schema:name "Keine Erschwerung der Kontrollen: Getreidezulage"@de,
-        "Pas d'entrave aux contrôles: supplément céréales"@fr,
-        "Nessun ostacolo ai controlli: supplemento per i cereali"@it ;
-    schema:description "Kontrollen können vollumfänglich und ungehindert durchgeführt werden: Getreidezulage"@de,
-        "Les contrôles peuvent être effectués entièrement et en bonne et due forme: supplément céréales"@fr,
-        "I controlli possono essere eseguiti in maniera completa e liberamente: supplemento per i cereali"@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "07B09B54FA3E4E03A60FB669E04DCE45" ;
-        schema:name "05.01_2026, 3, 04"
-    ] ;
-    schema:position 9 ;
+    schema:position 6 ;
     schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 ;
     eCH-0264:checks condition:6cbcf1b7-7ec4-53f9-8da7-907eefc9ec27 ,
         condition:57d763f7-fb9a-54e5-926c-bb02f6c6695a .
@@ -224,69 +164,36 @@ inspectionpoint:f3b8dc65-653e-500c-87bc-798b32983896 a eCH-0264:InspectionPoint 
     eCH-0264:checks condition:f8577973-d050-5852-9704-759206436287 .
 
 inspectionpoint:623ba6f3-b0b8-5fd0-85cb-d32a0bbb68b5 a eCH-0264:InspectionPoint ;
-    schema:name "ÖLN erbracht, Direktzahlungen"@de,
-        "PER fournies, paiements directs"@fr,
-        "PER fornita, pagamenti diretti"@it ;
-    schema:description "Ökologischer Leistungsnachweis als Voraussetzung für die Direktzahlungen ist erbracht."@de,
-        "Prestations écologiques requises comme conditions pour les paiements directs sont fournies."@fr,
-        "Prova che le esigenze ecologiche sono rispettate come condizione per i pagamenti diretti è stato fornita."@it ;
+    schema:name "ÖLN erbracht"@de,
+        "PER fournies"@fr,
+        "PER adempiuta"@it ;
+    schema:description "Der ökologische Leistungsnachweis ist erbracht. Er ist Voraussetzung für die Direktzahlungen, die Einzelkulturbeiträge, die Getreidezulage und den in-situ-Beitrag."@de,
+        "Les prestations écologiques requises (PER) sont fournies. Elles sont la condition préalable à l'octroi des paiements directs, des contributions à des cultures particulières, du supplément pour les céréales et de la contribution in situ."@fr,
+        "La prova che le esigenze ecologiche sono rispettate (PER) è fornita. Essa è il presupposto per i pagamenti diretti, i contributi per singole colture, il supplemento per i cereali e il contributo in situ."@it ;
     schema:identifier [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "B189E55D804D4EA988DBFDE77CD5BB7A" ;
         schema:name "05.01_2026, 5, 01"
-    ] ;
-    schema:position 12 ;
-    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 ;
-    eCH-0264:checks condition:bb1c0b15-c073-5465-81df-4e4dc7c64234 .
-
-inspectionpoint:3ad77124-b720-57de-b06b-e983e762e001 a eCH-0264:InspectionPoint ;
-    schema:name "ÖLN erbracht, Einzelkulturbeiträge"@de,
-        "PER fournies, contributions à des cultures particulières"@fr,
-        "PER fornita, contributi per singole colture"@it ;
-    schema:description "Ökologischer Leistungsnachweis als Voraussetzung für die Einzelkulturbeiträge ist erbracht."@de,
-        "Prestations écologiques requises comme conditions pour les contributions à des cultures particulières sont fournies."@fr,
-        "Prova che le esigenze ecologiche sono rispettate come condizione per i contributi per singole colture è stato fornita."@it ;
-    schema:identifier [
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "1E59108029CC4C099EE8C312B196B303" ;
         schema:name "05.01_2026, 5, 02"
-    ] ;
-    schema:position 13 ;
-    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 ;
-    eCH-0264:checks condition:bb1c0b15-c073-5465-81df-4e4dc7c64234 .
-
-inspectionpoint:de8767ad-cc26-5bf4-886e-4f0353b6ffaa a eCH-0264:InspectionPoint ;
-    schema:name "ÖLN erbracht, Getreidezulage"@de,
-        "PER fournies, supplément pour les céréales"@fr,
-        "PER fornita, supplemento per i cereali"@it ;
-    schema:description "Ökologischer Leistungsnachweis als Voraussetzung für die Getreidezulage ist erbracht."@de,
-        "Prestations écologiques requises comme conditions pour le supplément pour les céréales sont fournies."@fr,
-        "Prova che le esigenze ecologiche sono rispettate come condizione per il supplemento per i cereali è stato fornita."@it ;
-    schema:identifier [
+    ],
+    [
+        a schema:PropertyValue ;
+        schema:propertyID "Acontrol versionStableId" ;
+        schema:value "64282055D6064A2187B9BB33B1EA8798" ;
+        schema:name "05.01_2026, 5, 04"
+    ],
+    [
         a schema:PropertyValue ;
         schema:propertyID "Acontrol versionStableId" ;
         schema:value "C0B881ADF083442991316A8B544A3305" ;
         schema:name "05.01_2026, 5, 03"
     ] ;
-    schema:position 14 ;
-    schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 ;
-    eCH-0264:checks condition:bb1c0b15-c073-5465-81df-4e4dc7c64234 .
-
-inspectionpoint:451ea3a7-d3c9-5891-8cac-b874f114d663 a eCH-0264:InspectionPoint ;
-    schema:name "ÖLN erbracht, in-situ-Beitrag"@de,
-        "PER fournies, contribution in situ"@fr,
-        "PER fornita, contributo in situ"@it ;
-    schema:description "Ökologischer Leistungsnachweis als Voraussetzung für den in-situ-Beitrag ist erbracht."@de,
-        "Prestations écologiques requises comme conditions pour la contribution in situ sont fournies."@fr,
-        "Prova che le esigenze ecologiche sono rispettate come condizione per il contributo in situ è stato fornita."@it ;
-    schema:identifier [
-        a schema:PropertyValue ;
-        schema:propertyID "Acontrol versionStableId" ;
-        schema:value "64282055D6064A2187B9BB33B1EA8798" ;
-        schema:name "05.01_2026, 5, 04"
-    ] ;
-    schema:position 15 ;
+    schema:position 12 ;
     schema:isPartOf checklist:2ddcd590-4555-50c8-9906-d6db325e1f75 ;
     eCH-0264:checks condition:bb1c0b15-c073-5465-81df-4e4dc7c64234 .
